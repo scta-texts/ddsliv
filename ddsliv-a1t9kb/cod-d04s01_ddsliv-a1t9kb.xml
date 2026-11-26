@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Prooemium</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Prooemium</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="A1r"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a1t9kb"><!-- l4prol -->
+        <head xml:id="ddsliv-a1t9kb-Hd1e99">Prooemium</head>
+        <p xml:id="ddsliv-a1t9kb-d1e101">
+          <pb ed="#V" n="A1r"/>
+          <lb ed="#V" n="1"/>F. DOMINICI SOT
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e108">
+          <lb ed="#V" n="2"/>IOBIENSIS, THEOLOG
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e113">
+          <lb ed="#V" n="3"/>ORDINIS PRAEDICATORVM,
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e118">
+          <lb ed="#V" n="4"/>Publici apud Salmanticenses professoris,
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e124">
+          <lb ed="#V" n="5"/>In Quartum Sententiarum
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e129">
+          <lb ed="#V" n="6"/>Commentarij.
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e134">
+          <lb ed="#V" n="7"/>PROOEMIVM.
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e139">
+          <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="initial"/> ENTENTIAS patrum, quas Petrus
+          <lb ed="#V" n="9"/>Lombardus, de sacra Theologia bene
+          <lb ed="#V" n="10"/>meritus, in quatuor libros graphice
+          di<lb ed="#V" n="11" break="no"/>gessit, animus mihi semper tulerat a
+          <lb ed="#V" n="12"/>primo libro exordiri, vt meo tenui
+          cala<lb ed="#V" n="13" break="no"/>mo totas exponerem.
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e156">
+          At vero quoniam
+          <lb ed="#V" n="14"/>mihi, alijs laboribus iam protrito, omnes
+          <lb ed="#V" n="15"/>cernunt, vires in dies elanguescere, me
+          <lb ed="#V" n="16"/>tuentes ne me in medio cursu spiritus deficeret,
+          instantius<lb ed="#V" n="17" break="no"/>precando ex me multi efflagitarunt, vt a quarto libro rem au
+          <lb ed="#V" n="18"/>spicarer, quem libris de Iustitia &amp; Iure adhiberem. Sunt enim
+          <lb ed="#V" n="19"/>huiusmodi materiae adeo, tum germanae, tum praecipue
+          mo<lb ed="#V" n="20" break="no"/>ribus populi componendis, informandis que accommodae, ac
+          <lb ed="#V" n="21"/>perinde tam iurisconsultis, quam theologis scitu necessariae,
+          <lb ed="#V" n="22"/>vt facile mihi persuaserint, si qua mihi suppetit scribendi
+          fa<lb ed="#V" n="23" break="no"/>cultas, nullibi a me fructuosius collocari potuisse. Annui
+          er<lb ed="#V" n="24" break="no"/>go, diuino numini confisus, petentium votis. Qua de causa,
+          <lb ed="#V" n="25"/>cum eum bis iam publicitus praelegerim, hoc vigesimo anno
+          <lb ed="#V" n="26"/>nostrae praelegendi prouinciae, quo, velut in iubileo, iugo
+          so<lb ed="#V" n="27" break="no"/>luti, ocio donamur, hic idem liber tertio nobis
+          interpretan<lb ed="#V" n="28" break="no"/>dus assignatus est. Nihil vero aliud quam operaepretium duxi
+          <lb ed="#V" n="29"/>(nescio quo nam sit ab alijs calculo denotandum) breuiuscu.
+          <lb ed="#V" n="30"/>lum textum sententiarum compilare, qui sit veluti epitome,
+          <lb ed="#V" n="31"/>vbi theologiae axiomata, &amp; veritates, quae vel omnibus citra
+          <lb ed="#V" n="32"/>controuersiam, vel probatissimis authoribus receptissimae
+          <lb ed="#V" n="33"/>sunt, compendiose &amp; lucide connecterentur. Nam
+          senten<lb ed="#V" n="34" break="no"/>tiarum magister, licet sua laude non careat, longe tamen di,
+          <lb ed="#V" n="35"/>uersum habuit propositum: videlicet, asserta cuncta &amp; scita
+          <pb ed="#V" n="A1v"/>
+          <lb ed="#V" n="1"/>Patrum, etiam si multa ad eandem pertinerent sententiam
+          <lb ed="#V" n="2"/>congerere. Qui quidem labor tunc temporis, dum studiosi
+          <lb ed="#V" n="3"/>nimia librorum raritate laborabant, pretiosissimus fuit. Iam
+          <lb ed="#V" n="4"/>vero quando priscorum opera in tanta sunt nobis copia
+          im<lb ed="#V" n="5" break="no"/>pressa, congestio illa non apparet vsque adeo necessaria.
+          Prae<lb ed="#V" n="6" break="no"/>terquam quod nec ita multa luce ordinis fulget, quippe quod
+          <lb ed="#V" n="7"/>de eadem re multis in locis meminerit &amp; in eodem loco de
+          <lb ed="#V" n="8"/>rebus diuersis.
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e226">
+          Neque vero conclusiones ex authorum
+          di<lb ed="#V" n="9" break="no"/>ctis tam liquido enucleauerit. Id quod, salua eius nominis
+          <lb ed="#V" n="10"/>celebritate, occasionem scriptoribus deinceps obtulit, vt rem
+          <lb ed="#V" n="11"/>theologam minori multo, quam par erat, ordinis
+          perspicuta<lb ed="#V" n="12" break="no"/>te tractarent, ac subinde eiusdem sacrae facultatis studiosis
+          cau<lb ed="#V" n="13" break="no"/>sam dedit, vt &amp; temporis non mediocre dispendium, &amp;
+          stu<lb ed="#V" n="14" break="no"/>diorum non minorem iacturam facerent. Quamobrem D.
+          <lb ed="#V" n="15"/>Tho. in summa dispositiorem alium ordinem secutus est.
+          <lb ed="#V" n="16"/>Quod autem nos in praefato textu molimur, hoc prorsum
+        </p>
+        <p xml:id="ddsliv-a1t9kb-d1e247">
+          <lb ed="#V" n="17"/>st, vt conclusionum epithome, quae sunt quaestionibus
+          exc<lb ed="#V" n="18" break="no"/>minandae, in fronte cuiusque distinctionis appendatur. Ita vt
+          <lb ed="#V" n="19"/>possit etiam seorsum quasi enchiridion in subsidium
+          memo<lb ed="#V" n="20" break="no"/>riae circunferri. In processu ergo operam pro mea virili dabo,
+          <lb ed="#V" n="21"/>vt ordine D. Tho. cuius potissimum expositor prodeo,
+          obser<lb ed="#V" n="22" break="no"/>uato, a Magistri serie quam minime potero deflectam. Imo
+          <lb ed="#V" n="23"/>vero distinctionum quinquagenario numero cum ipso
+          con<lb ed="#V" n="24" break="no"/>ueniam. In quarum singulis, si quid aut varium, aut
+          diuer<lb ed="#V" n="25" break="no"/>sum inter ambos patres sese obtulerit, lectorem
+          admonen<lb ed="#V" n="26" break="no"/>dum curabo. Deus ergo Opt. Max. in quem vnice cogitatum
+          <lb ed="#V" n="27"/>nostrum iactamus, ea nobis siiggerat, quae &amp; a me, &amp; ad
+          Theo<lb ed="#V" n="28" break="no"/>logos, &amp; de hac diuina sapientia pro rei dignitate dicantur:
+          <lb ed="#V" n="29"/>nempe, vt inter tam multos rei huius authores atque
+          inter<lb ed="#V" n="30" break="no"/>pretes labor noster non sit superuacaneus, ac subinde
+          mole<lb ed="#V" n="31" break="no"/>stum potius onus, quam vtilis fructus. Quo vtique malo
+          <lb ed="#V" n="32"/>postquam chalcographorum vsus percrebuit, scientiarum
+          om<lb ed="#V" n="33" break="no"/>nium scholae plurimum laborant. Nam, vt nihil probatis
+          <lb ed="#V" n="34"/>autoribus detraham, nonnullos (quod bona venia dixerim)
+          <lb ed="#V" n="35"/>offendas, quos non tam docendi facultas, quam
+          impressionum<lb ed="#V" n="36" break="no"/>facilitas allexit, vt aliena icompte transcribendo, suam
+          scri<lb ed="#V" n="37" break="no"/>bendi libidinem traduxerint. Quem ego lapidem cum
+          prae<lb ed="#V" n="38" break="no"/>spexerim, si in eundem impegero, absurdius deliquisse me
+          fa<pb ed="#V" n="A2r"/><lb ed="#V" n="1" break="no"/>teor. Sin vero aut quae apud graues autores suboscura extant,
+          <lb ed="#V" n="2"/>elucidando, siue quae alij minoris notae commenti sunt,
+          re<lb ed="#V" n="3" break="no"/>secando, siue aliqua pro captu nostro adhibendo,
+          locuple<lb ed="#V" n="4" break="no"/>tando, amplificando, &amp; in ordinem digerendo, quidpiam
+          <lb ed="#V" n="5"/>emolumenti in gazophylacium Domini mea diligentia &amp;
+          la<lb ed="#V" n="6" break="no"/>bor improbus contulerit, ipsi luminum fonti, cuius
+          eccle<lb ed="#V" n="7" break="no"/>siae censurae asserta nostra submittimus, acceptum
+          refera<lb ed="#V" n="8" break="no"/>tur. In cuius proinde laudem &amp; gloriam totum
+          conferen<lb ed="#V" n="9" break="no"/>dum est
+          <pb ed="#V" n="A2v"/>
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

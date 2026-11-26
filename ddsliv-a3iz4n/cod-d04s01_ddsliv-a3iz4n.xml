@@ -1,0 +1,1386 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 18, Quaestio 3</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 18, Quaestio 3</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="328-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3iz4n"><!-- l4d18q3 -->
+        <head xml:id="ddsliv-a3iz4n-Hd1e101">Quaestio 3</head>
+        <head xml:id="ddsliv-a3iz4n-Hd1e103" type="question-title">De effectibus et defectibus confessionis</head>
+        <p xml:id="ddsliv-a3iz4n-d1e106">
+          <lb ed="#V" n="91"/>DE EFFECTIBVS
+          <lb ed="#V" n="92"/>&amp; defcctibus
+          con<lb ed="#V" n="93" break="no"/>fessionis.
+          <lb ed="#V" n="94"/>Distinctionis decimae octauae,
+          <lb ed="#V" n="95"/>Quaestio tertia.
+        </p>
+        <div xml:id="ddsliv-a3iz4n-Dd1e119">
+          <head xml:id="ddsliv-a3iz4n-Hd1e121">Articulus 1</head>
+          <head xml:id="ddsliv-a3iz4n-Hd1e123" type="question-title">Utrum confessio liberet a morte peccati</head>
+          <p xml:id="ddsliv-a3iz4n-d1e126">
+            <lb ed="#V" n="96"/>ARTICVLVS. I.
+            <lb ed="#V" n="97"/>Utrum confessio liberet a morte peccaui
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e133">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="initial"/> Vaestio tertia est de effectibus.
+            <lb ed="#V" n="99"/>&amp; defectibus peccati, circa
+            <lb ed="#V" n="100"/>quam tria sunt disputanda.
+            <lb ed="#V" n="101"/>Primum de effectibus
+            con<lb ed="#V" n="102" break="no"/>fessionis. Secundum, de
+            con<lb ed="#V" n="103" break="no"/>fessione informi, &amp; tertium
+            <lb ed="#V" n="104"/>de cius iteratione.
+            Argui<lb ed="#V" n="105" break="no"/>tur ergo, quod eius effedus non
+            <lb ed="#V" n="106"/>sit liberare a morte peccati. Confessio
+            contri<lb ed="#V" n="107" break="no"/>tionem ptaerequirit: contritio autem, vt supra
+            <lb ed="#V" n="108"/>diximus, sufficiens est ad peccatorum
+            remissio<lb ed="#V" n="109" break="no"/>nem: ergo per confessionem non liber atur
+            ho<lb ed="#V" n="110" break="no"/>mo a morte peccati.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e165">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Secando, quia si ex opere operato gratia
+            sa<lb ed="#V" n="112" break="no"/>cramentalis per sacramentum poenitentiae
+            con<lb ed="#V" n="113" break="no"/>fertur, id potissimum absolutioni conuenit, quae
+            <lb ed="#V" n="114"/>est vsus clauium sacerdotalium.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e178">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod confessio, vt
+            su<lb ed="#V" n="116" break="no"/>pra diximus, est pars sacramenti: sed
+            sacra<lb ed="#V" n="117" break="no"/>mentum poenitentiae liberat a culpa: quis
+            in<lb ed="#V" n="118" break="no"/>stitutum est in remistonem peccatorum:
+            er<lb ed="#V" n="119" break="no"/>go &amp; confessio.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e192">
+            <lb ed="#V" n="120"/><milestone ed="#V" unit="p" rend="indent"/> Articulus, hic ad explicandum mouetur;
+            <pb ed="#V" n="329-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quemadmodum, tam eousessio, quam contri.
+            <lb ed="#V" n="2"/>tio, &amp; absolutio gratiam conferat. Ad cuius
+            <lb ed="#V" n="3"/>intellectum recolendum ex superioribus est, quod
+            <lb ed="#V" n="4"/>i tam contritio, quam consesto duplici modo
+            <lb ed="#V" n="5"/>considerari potest: scilicet, ex qua ratione est
+            <lb ed="#V" n="6"/>actus virtutis: &amp; qua ratone est pars
+            sacramen<lb ed="#V" n="7" break="no"/>ti. Et quidem contritio quatenus est actus
+            vir<lb ed="#V" n="8" break="no"/>tutis, iam supra dictum est, quemadmodam
+            cau<lb ed="#V" n="9" break="no"/>sa esse possit per auxilium Dei remissionis
+            pec<lb ed="#V" n="10" break="no"/>cati per gratiam. Et eadem ratione consesto
+            <lb ed="#V" n="11"/>per mnodum meriti potest eandem gratiam
+            au<lb ed="#V" n="12" break="no"/>gere. Et haec consideratio non pertinet ad
+            prae<lb ed="#V" n="13" break="no"/>sentem locum, sed solum quatenus confessio
+            <lb ed="#V" n="14"/>est pars sacramenti.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e232">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur ergo sex conclusionibus.
+            Pri<lb ed="#V" n="16" break="no"/>ma. Confessio, quatenus est pars sacramenti,
+            <lb ed="#V" n="17"/>est partalis causa instrumentalis gratiae, per
+            <lb ed="#V" n="18"/>quam actuale peccatum remittitur post
+            bapu<lb ed="#V" n="19" break="no"/>smum commissum. Probatur, quia ad illum
+            <lb ed="#V" n="20"/>effectum sacramentum poenitentiae est
+            institu<lb ed="#V" n="21" break="no"/>tum, cuius pars materialis est confessio: vnde
+            <lb ed="#V" n="22"/>sicut in baptismo non solum per verborum
+            sor<lb ed="#V" n="23" break="no"/>mam, verum &amp; per ablutionem, quɇ est
+            ma<lb ed="#V" n="24" break="no"/>teria, confertur gratia: ita &amp; in proposito
+            <lb ed="#V" n="25"/>per confessionem ratione adiunctae formae
+            ab<lb ed="#V" n="26" break="no"/>solutionis. Id ipsum afleruit Diuus Thomas.
+            <lb ed="#V" n="27"/>3. part. quaestione. 86, articulo tertio. &amp; in
+            <lb ed="#V" n="28"/>quarto, distinct, decima septima. quaest.
+            ter<lb ed="#V" n="29" break="no"/>tia, articulo quinto.
+            <lb ed="#V" n="30"/>Sequitur secunda conclusio. Per
+            confessio<lb ed="#V" n="31" break="no"/>nem in voto, quae in contritione includitur,
+            <lb ed="#V" n="32"/>fic saepe peccatorum remissio: nam quia
+            legi<lb ed="#V" n="33" break="no"/>tima contritio propositum sacramenti
+            poeni<lb ed="#V" n="34" break="no"/>tentiae includit: &amp; voluntas apud Deum pro
+            <lb ed="#V" n="35"/>facto reputatur, eadem contritio habet, vt sit
+            <lb ed="#V" n="36"/>conuersio in Deum, licet tunc nulla
+            sacra<lb ed="#V" n="37" break="no"/>mentalis gratia conferatur, sed per modum
+            <lb ed="#V" n="38"/>duntaxat conuersionis. Hoc patet per
+            simili<lb ed="#V" n="39" break="no"/>tudinem ad baptiimum, qui in voto ad
+            gratia<lb ed="#V" n="40" break="no"/>tiam remishonis peccatorum sufficit.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e292">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Per confessionem in re ac
+            <lb ed="#V" n="42"/>cedente absolutione contrito augetur gratia,
+            <lb ed="#V" n="43"/>attrito vero confertur prima. Vtraque pars
+            <lb ed="#V" n="44"/>eandem baptismi similitudinem constat: nam
+            <lb ed="#V" n="45"/>pariter hoc in remistonem peccatorum est
+            in<lb ed="#V" n="46" break="no"/>stitutum. Quare gratiam, si inuenit, auget, etsi
+            <lb ed="#V" n="47"/>non inuenit, neque obex obstat, confert. Hanc
+            <lb ed="#V" n="48"/>vero secundam partem in subsequentibus
+            lu<lb ed="#V" n="49" break="no"/>culentius explicabimus.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e315">
+            Quarta conclusio.
+            <lb ed="#V" n="50"/>Sacerdos siue gratiam augeat, siue primam
+            <lb ed="#V" n="51"/>conferat, vere absoluit, atque id negare,
+            senten<lb ed="#V" n="52" break="no"/>tiae cuangelicz dissonat. Hanc conclusionem
+            <lb ed="#V" n="53"/>distind 13 quaest. 1. artic. 3. contra Magist.
+            Sen<lb ed="#V" n="54" break="no"/>tentiarum satis stabiliuimus, qui distinct. 18.
+            <lb ed="#V" n="55"/>ait, sacerdotem non absoluere, sed absolutum
+            <lb ed="#V" n="56"/>ostendere. Est enim contra illud. Q
+            uodcun<lb ed="#V" n="57" break="no"/>que solueritis, &amp; quorum retinueritis: non
+            <lb ed="#V" n="58"/>enim inquit. Quorum ostenderitis remissa,
+            <lb ed="#V" n="59"/>sed. Quorum remiseritis. Alioqui forma, Ego
+            <lb ed="#V" n="60"/>te absoluo, falsa esset.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e341">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Vvitcleff, quidem, vt est videre apud
+            Vval<lb ed="#V" n="62" break="no"/>densem tomo secundo de sacramentali. capite.
+            <lb ed="#V" n="63"/>144 ordinem horum verborum sic
+            peruerte<lb ed="#V" n="64" break="no"/>bat, vt cum Christus dixit, Quodcunque
+            sol<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ueris super terram, erit solutum &amp; in caelis,
+            sen<lb ed="#V" n="66" break="no"/>sus esset. Nihil tu solues in terra, nisi quod ti
+            <lb ed="#V" n="67"/>solutum fuerit in caelo, &amp; nihil tu remittes, nitt
+            <lb ed="#V" n="68"/>quod iam fuerit remissum. Etc autem
+            impu<lb ed="#V" n="69" break="no"/>dentissima peruersio: nam tunc nullam
+            apo<lb ed="#V" n="70" break="no"/>stolis concederet facultatem: imo esset quasi
+            <lb ed="#V" n="71"/>irrisio, Nihil tu poteris absoluere, sed totum
+            <lb ed="#V" n="72"/>sine te ministro erit absolutum in caelo.
+            Qua<lb ed="#V" n="73" break="no"/>re nullas Petro tradidisset claues aperiendi, &amp;
+            <lb ed="#V" n="74"/>claudendi regni. Verius ergo August. contra in
+            <lb ed="#V" n="75"/>hb. de adul coniu. Per claues, inquit, ecclesiae
+            <lb ed="#V" n="76"/>regni caelorum non dubitatur remissio fieri
+            <lb ed="#V" n="77"/>peccatorum. Et lib. de vera &amp; falsa poenitent.
+            <lb ed="#V" n="78"/>Ipsi, inquit, sacerdotes nostri plus iam possunt
+            <lb ed="#V" n="79"/>proficere, quam veteres, qui lepram non
+            mun<lb ed="#V" n="80" break="no"/>dabant, sed mundatos ollendebant, plus
+            pos<lb ed="#V" n="81" break="no"/>sunt confitentibus parcere, quibus crimen
+            re<lb ed="#V" n="82" break="no"/>mittit dominus, scilicet per eos. Lazarum
+            Chri<lb ed="#V" n="83" break="no"/>stus, quem de monumento iam suscitauit,
+            obtu<lb ed="#V" n="84" break="no"/>lit discipulis soluendum: per hoc ostendens
+            <lb ed="#V" n="85"/>potestatem soluendi concessam sacerdoti, Et
+            <lb ed="#V" n="86"/>lib. j. de sacer. Chry. Sacerdotes, inquit,
+            anti<lb ed="#V" n="87" break="no"/>qui lepram non mundabant, sed mundatam
+            o<lb ed="#V" n="88" break="no"/>ilendebant.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e407">
+            At vero nostris non corporis
+            le<lb ed="#V" n="89" break="no"/>pram, verum animae sordes non dico
+            purgata<lb ed="#V" n="90" break="no"/>probare, verum purgare, prorsus concessum est.
+            <lb ed="#V" n="91"/>Quocirca in concilio Constan. in bulla Mate.
+            <lb ed="#V" n="92"/>5. definitum est, sacerdotes per sacramenta
+            re<lb ed="#V" n="93" break="no"/>mittere peccata. Est ergo indigna glossa
+            de<lb ed="#V" n="94" break="no"/>creti illa super can. 1. d. 1. de poeniten. quae ait,
+            <lb ed="#V" n="95"/>neque cordis contritione, neque oris confessio
+            <lb ed="#V" n="96"/>ne peccata remitti, sed tantum gratia Dei. Nam
+            <lb ed="#V" n="97"/>etsi nemo tollat peccata nisi solus Deus, de
+            con<lb ed="#V" n="98" break="no"/>sec. d. 4. can. nemo. ido; formaliter faciat pet
+            <lb ed="#V" n="99"/>gratiam, tamen illam instrumentaliter per
+            sa<lb ed="#V" n="100" break="no"/>cramenta producit.
+            <lb ed="#V" n="101"/>Vnde ad argumentum supra factum
+            non<lb ed="#V" n="102" break="no"/>nulli respondent, quod dum homo
+            contritu<lb ed="#V" n="103" break="no"/>ad sacramentum accedit, absoluitur a poena,
+            <lb ed="#V" n="104"/>vel, quemadmodum alij dicunt, a praecepto
+            con<lb ed="#V" n="105" break="no"/>fessionis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e446">
+            At vero solutiones istae non consonant
+            <lb ed="#V" n="106"/>formae, Ego te absoluo. Quare respondetur,
+            <lb ed="#V" n="107"/>quod vere tunc etiam sacerdos absoluit a culpis:
+            <lb ed="#V" n="108"/>sensus enim est, vt illic cum Sancto Thoma diximus,
+            <lb ed="#V" n="109"/>Ego sacramentum absolutionis tibi impendo,
+            <lb ed="#V" n="110"/>cuius voto remissionem obtinuisti, &amp; cuius vit
+            <lb ed="#V" n="111"/>tus sufficeret tibi si modo eadem peccata, si
+            si<lb ed="#V" n="112" break="no"/>ne obice illa haberes, remitteret. Idem enim est
+            <lb ed="#V" n="113"/>sensus in forma, Ego te baptizo, quando
+            cate<lb ed="#V" n="114" break="no"/>chumenus in gratia existens baptizatur. Ad
+            se<lb ed="#V" n="115" break="no"/>cundum respondetur, quod confessio non liberat
+            <lb ed="#V" n="116"/>a morte nisi dum accedente gratia
+            informa<lb ed="#V" n="117" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e475">
+            Quinta conclusio. Confessio cum
+            abso<lb ed="#V" n="118" break="no"/>lutione non solum a culpa, verum &amp; a poena
+            <lb ed="#V" n="119"/>liberat, tam aeterna quam temporali.
+            Proba<lb ed="#V" n="120" break="no"/>tur: nam dum liberat a culpa, siue in re, siue
+            <lb ed="#V" n="121"/>in voto applicetur, simul liberat a poena
+            cter<lb ed="#V" n="122" break="no"/>na: quum autem applicatur in re, tunc virtute
+            <lb ed="#V" n="123"/>clauium, quod aiunt ex opere operato,
+            remit<lb ed="#V" n="124" break="no"/>titur pars poenae, quɇ crat in purgatorio
+            luce<lb ed="#V" n="125" break="no"/>dae, siue culpa fuerit per contritionem remissa,
+            <lb ed="#V" n="126"/>siue tunc per sacramentum remittatur. Imo tam
+            <lb ed="#V" n="127"/>parua esse potest, vt totam remittat. Probatur.
+            <lb ed="#V" n="128"/>quia vis clauium ad culpam se extendit, &amp;
+            poe<pb ed="#V" n="329-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>nam, vnde licet tam per contritionem, quam
+            <lb ed="#V" n="2"/>per confessionem per modum meriti aliquid
+            <lb ed="#V" n="3"/>poenae temporalis remittatur: tamen superueniem
+            <lb ed="#V" n="4"/>e absolutione plus virtute clauium
+            condona<lb ed="#V" n="5" break="no"/>cur.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e514">
+            Sexta conclusio. Per sacramentum
+            poe<lb ed="#V" n="6" break="no"/>nitentiae ianua paradisi referatur, vt per
+            baptis<lb ed="#V" n="7" break="no"/>mum, &amp; spes subinde tribuitur salutis:
+            quan<lb ed="#V" n="8" break="no"/>doquidem obstaculum introitus regni non est
+            <lb ed="#V" n="9"/>nisi peccatum, quod sacramentalis confessio, &amp;
+            <lb ed="#V" n="10"/>absolutio tollit. Atqui spes salutis nostrae in
+            <lb ed="#V" n="11"/>Christo fita est, cuius clauibus se homo per
+            <lb ed="#V" n="12"/>confessionem subiicit.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3iz4n-Dd1e533">
+          <head xml:id="ddsliv-a3iz4n-Hd1e535">Articulus 2</head>
+          <head xml:id="ddsliv-a3iz4n-Hd1e537" type="question-title">Utrum confessio possit esse informis</head>
+          <p xml:id="ddsliv-a3iz4n-d1e540">
+            <lb ed="#V" n="13"/>ARTICVLVS. II.
+            <lb ed="#V" n="14"/>Vtrum confisin possit esse informis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e547">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="initial"/> Irca defectus confessionis
+            argui<lb ed="#V" n="16" break="no"/>tur, quod non possit esse informis.
+            <lb ed="#V" n="17"/>Contessio est vna trium partium
+            <lb ed="#V" n="18"/>sacramenti, sed contritio, &amp;
+            sa<lb ed="#V" n="19" break="no"/>tistactio nequeunt esse informes:
+            <lb ed="#V" n="20"/>nam detestatio peccati, vt supra
+            <lb ed="#V" n="21"/>diximus, non est contritio, nisi gratia
+            insor<lb ed="#V" n="22" break="no"/>metur, &amp; impletio poenitentiae, vt distinct. seq.
+            <lb ed="#V" n="23"/>videbimus, non est satisfactio nisi ex gratia pro
+            <lb ed="#V" n="24"/>cedat: ergo &amp; accusatio peccatorum, quamuis
+            <lb ed="#V" n="25"/>habeat alias conditiones, nisi fiat in gratia, non
+            <lb ed="#V" n="26"/>erit confessio. Secundo arg. Accusatio quae sit
+            <lb ed="#V" n="27"/>ore debet cordi fideliter correspondere, vt sit
+            <lb ed="#V" n="28"/>sicramentalis confessio: dum quis autem in
+            <lb ed="#V" n="29"/>peccato consitetur, os cordi non consonat:
+            <lb ed="#V" n="30"/>quia quodore condemnat, corde approbat.
+            <lb ed="#V" n="31"/>Adde, quod qui sic confitetur mortuus est per
+            pec<lb ed="#V" n="32" break="no"/>catum. Eccl. vero. 17. legitur. A mortuo, velut
+            <lb ed="#V" n="33"/>qui non est, perit confessio. Et potissimum
+            <lb ed="#V" n="34"/>omnium arguitur tertio. Dictum est. d. praeced.
+            <lb ed="#V" n="35"/>q2. art. 6. praeceptum esse de contritione, idenque
+            <lb ed="#V" n="36"/>praeter articulum mortis obligare dum
+            occur<lb ed="#V" n="37" break="no"/>rit confessionis praeceptum: ergo confessio quae
+            <lb ed="#V" n="38"/>sit sine contritione vera aut existimata, quae
+            suf<lb ed="#V" n="39" break="no"/>ficit ad gratam non est valida. In
+            contra<lb ed="#V" n="40" break="no"/>rium est, quod caetera sacramenta, vt de baptismo,
+            <lb ed="#V" n="41"/>&amp; eucharistia diximus, possunt esse vere
+            sacra<lb ed="#V" n="42" break="no"/>menta licet a ficto recipiantur, qui gratiam
+            <lb ed="#V" n="43"/>propter obicem non suscipit: quo fit vt idem
+            <lb ed="#V" n="44"/>accidat sacramento poenitentiae.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e616">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Titulus articuli huius, qui est S. Thom. dist.
+            <lb ed="#V" n="46"/>17. questio. j. articul. 4. anceps est. Potest enim
+            <lb ed="#V" n="47"/>esse sensus generalis. Vtrum talis defectus
+            ac<lb ed="#V" n="48" break="no"/>cidere possit consessioni, vt fiat non modo
+            in<lb ed="#V" n="49" break="no"/>formis, verum &amp; inualida. Et hic neque in
+            du<lb ed="#V" n="50" break="no"/>bium cadit, neque ad nostrum attinet propositum.
+            <lb ed="#V" n="51"/>Potest enim ex parte poenitentis, vel defectu
+            <lb ed="#V" n="52"/>intentionis, vel quia non fit integre, vel aliis
+            <lb ed="#V" n="53"/>de causis irrita fieri confessio.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e640">
+            Praeterea ex
+            <lb ed="#V" n="54"/>parte sacerdotis, absolutio esse potest nulla,
+            <lb ed="#V" n="55"/>quia legitimam non habet, vel intentionem,
+            <lb ed="#V" n="56"/>vel iurisdictionem absoluendi. Secundus
+            sen<lb ed="#V" n="57" break="no"/>sus est ad rem pertinens praesentem: videlicet,
+            <lb ed="#V" n="58"/>vtrum possit esse legitima confessio quoad
+            sub<lb ed="#V" n="59" break="no"/>stantiam sacramenti, licet effectu gratiae careat:
+            <lb ed="#V" n="60"/>quemadmodum de baptismo &amp; eucharistia
+            di<lb ed="#V" n="61" break="no"/>cum est. Circa hunc vero scusum
+            adnctan<cb ed="#V" n="b"/><lb ed="#V" n="62" break="no"/>dum est quod nullum aliud sacramentorum
+            diei<lb ed="#V" n="63" break="no"/>tur informe, &amp; si effectu careat, sed inessicax.
+            <lb ed="#V" n="64"/>Nam etsi omnia sint causa gratiae, nullum
+            ta<lb ed="#V" n="65" break="no"/>men candem in se recipit, quia eorum
+            mate<lb ed="#V" n="66" break="no"/>ria est res extrinsecus suscipienti appofita. In
+            <lb ed="#V" n="67"/>hoc vero est peculiare, quod cum confessio,
+            qu<lb ed="#V" n="68" break="no"/>est actus poenitentis, sit materia sacramenti,
+            <lb ed="#V" n="69"/>dicitur informari gratia, &amp; charitate, quae sunt
+            <lb ed="#V" n="70"/>effectus sacramenti: atque adeo dum
+            sacramen<lb ed="#V" n="71" break="no"/>tum est inefficax dicitur informis. De hac
+            <lb ed="#V" n="72"/>ergo quaestione duae sunt extremae opiniones,
+            <lb ed="#V" n="73"/>in quarum medio consistit veritas. Est enim
+            <lb ed="#V" n="74"/>vna opinio vno extremo, cuius fautor etc
+            <lb ed="#V" n="75"/>Ioannes Maior. in 4. distinct. 17. quaestio. ii~z
+            <lb ed="#V" n="76"/>expressius quaestio. 9. Sed explicatius Adrian.
+            <lb ed="#V" n="77"/>quaestio. 5. de confessione. dubio 5. Hi enim
+            <lb ed="#V" n="78"/>auctores regulam generalem constituunt, quod
+            <lb ed="#V" n="79"/>omnis confessio quomodocunque informis
+            <lb ed="#V" n="80"/>ob aliquod impedimentum gratiae est prorsus
+            <lb ed="#V" n="81"/>inualida, ac perinde iteranda. Quae quidem
+            <lb ed="#V" n="82"/>opinio negatiue subinde ad quaestionem
+            re<lb ed="#V" n="83" break="no"/>spondet, scilicet, non posse confessionem
+            sec<lb ed="#V" n="84" break="no"/>uata substantia sacramenti esse informem. Imo
+            <lb ed="#V" n="85"/>vero ad hoc vt confessio sit valida, requiritur,
+            <lb ed="#V" n="86"/>inquiunt, vera contritio poenitentis, per quama
+            <lb ed="#V" n="87"/>iam accedat cum gratia, atque adeo secundum
+            <lb ed="#V" n="88"/>hanc opinionem nemo potest ex attrito per su
+            <lb ed="#V" n="89"/>cramentum fieri contritus. Alia est opinto
+            eu<lb ed="#V" n="90" break="no"/>iusdam Bernardi de Ganaco, quam
+            Capreolue<lb ed="#V" n="91" break="no"/>retert. dist. 17. q. 2. tenentis per alterum
+            extre<lb ed="#V" n="92" break="no"/>mum: quod nulla confessio, dum modo fit
+            in<lb ed="#V" n="93" break="no"/>tegra, ex defectu contritionis sit irrita. Quare
+            <lb ed="#V" n="94"/>Ircet nulla, inquit, prorsus adsit contritiomeque
+            <lb ed="#V" n="95"/>attritio, est valida, neque vlla est obligatio eius
+            <lb ed="#V" n="96"/>dem iterandae. Haec igitur opinio affirmatiue
+            <lb ed="#V" n="97"/>respondet ad quaestionem.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e739">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen inter has opiniones media via
+            <lb ed="#V" n="99"/>est legitima: atque adeo ad quaestionem
+            dua<lb ed="#V" n="100" break="no"/>bus conclusionibus respondendum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e749">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ad quartum intellectum supponendum est,
+            <lb ed="#V" n="102"/>quod confessio, quae non est valida, quantum
+            <lb ed="#V" n="103"/>ad substantiam sacramenti nec informis diei.
+            <lb ed="#V" n="104"/>tur neque formata: quia non est confessio.
+            Ioi<lb ed="#V" n="105" break="no"/>tur quando confessio dicitur esse ii fo mis vel
+            <lb ed="#V" n="106"/>formata, supponitur esse confessio, nisi quod
+            <lb ed="#V" n="107"/>informis est imperfecta, &amp; formata per pratiama
+            <lb ed="#V" n="108"/>est perfecta. Hoc supposito de confessione
+            lo<lb ed="#V" n="109" break="no"/>qui possumus, aut qua ratione etc actus
+            virtu<lb ed="#V" n="110" break="no"/>tis, aut qua est pars sacramenti.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e774">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Est ergo prima conclusio S. Thom. loco
+            cita<lb ed="#V" n="112" break="no"/>to. Confessio qua ratione est actus virtutis
+            poc<lb ed="#V" n="113" break="no"/>nitentiz non potest esse insormie: quia
+            couses<lb ed="#V" n="114" break="no"/>sio veluti contritio: qua parte est actio
+            vittu<lb ed="#V" n="115" break="no"/>tis, est actus meritorius. Quia nullum opus
+            di<lb ed="#V" n="116" break="no"/>citur simpliciter aut est officium virtutis nisi
+            <lb ed="#V" n="117"/>sit Deo acceptum, atque adeo ex charitate
+            pro<lb ed="#V" n="118" break="no"/>cedat, quae est principium merendi.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e795">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio eiusdem S. Thom.
+            Conses<lb ed="#V" n="120" break="no"/>sio quatenus est pars sacramenti, potest
+            quan<lb ed="#V" n="121" break="no"/>tum ad substantiam esse vera confessio, &amp;
+            di<lb ed="#V" n="122" break="no"/>hilominus informis. Probatur: quia conseisio
+            <lb ed="#V" n="123"/>prout elt pars sacramenti nihil aliud est
+            quara<lb ed="#V" n="124" break="no"/>suedam accusatio, qua homo suam
+            conscien<lb ed="#V" n="125" break="no"/>tian sacerdoti clauibus ecclesiae fungenti
+            side<pb ed="#V" n="330-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>liter manifestat. Potest autem peccator in
+            pec<lb ed="#V" n="2" break="no"/>cato persistens cuncta sua peccata fideliter
+            sa<lb ed="#V" n="3" break="no"/>cerdoti patefacere, subdendo se illi, vt remedium
+            <lb ed="#V" n="4"/>ei ptouideat: erpo potest confessio esse
+            insor<lb ed="#V" n="5" break="no"/>mis. Nempe vt sit impletio praecepti absque
+            <lb ed="#V" n="6"/>effectu gratiae.
+            <lb ed="#V" n="7"/>Sed quo ex falsitate contrariae opinionis
+            ve<lb ed="#V" n="8" break="no"/>riras elucescat, fundamentum Maioris est, quod
+            <lb ed="#V" n="9"/>iecit in 4. d. 9. q. 1 de eucharistia, seilieet, quod
+            <lb ed="#V" n="10"/>quilibet existens in gratia sacramentum digne,
+            <lb ed="#V" n="11"/>&amp; meritorie sumit: quicunque autem in mortali
+            <lb ed="#V" n="12"/>sascipit, mortaliter peccat: si autem
+            suscipien<lb ed="#V" n="13" break="no"/>do peccat, confessionis praeceptum non implet:
+            <lb ed="#V" n="14"/>vt etiam Adtianus infert: atque ideo iterum
+            con<lb ed="#V" n="15" break="no"/>fiteri tenetur. Addit praeterea Maior loco
+            cita<lb ed="#V" n="16" break="no"/>to. distinctio. 17. quod qui putat diligentiam
+            <lb ed="#V" n="17"/>sufficientem fecisse, en ipso est in gratia. Et
+            <lb ed="#V" n="18"/>idem consequenter affirmare censetur, si putat
+            <lb ed="#V" n="19"/>vere se esse contritum. Quare eius confessio
+            <lb ed="#V" n="20"/>non potest esse informis. Illud autem suum
+            <lb ed="#V" n="21"/>primum fundamentum, vt supra dist. 12, quaest.
+            <lb ed="#V" n="22"/>1. articul. 4 monstrauimus, falsissimum est.
+            <lb ed="#V" n="23"/>Imo sicut quispiam in gratia existens, indigne
+            <lb ed="#V" n="24"/>potest accedere ad eucharistiam, si putet se esse
+            <lb ed="#V" n="25"/>in peccato: ita econuerso potest, qui est in
+            <lb ed="#V" n="26"/>peccato, si bona fide putet se fecisse
+            sufficien<lb ed="#V" n="27" break="no"/>tem probationem, digne accedere ad
+            sacra<lb ed="#V" n="28" break="no"/>mentum. Non caim sequitur, si quis
+            proba<lb ed="#V" n="29" break="no"/>biliter putat se sufficientem fecisse diligentiam,
+            <lb ed="#V" n="30"/>&amp; esse contritum, vere ita esse. Quando ergo
+            <lb ed="#V" n="31"/>isti arguunt, vel peccator dum accedit ad
+            sa<lb ed="#V" n="32" break="no"/>cramentum fecit sufficientem diligentiam, vel
+            <lb ed="#V" n="33"/>non.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e887">
+            Respondeo, non fecisse: sed negatur
+            il<lb ed="#V" n="34" break="no"/>»latio, dum infertur: ergo peccat accedendo:
+            <lb ed="#V" n="35"/>quia potest muincibiliter credere se talem
+            se<lb ed="#V" n="36" break="no"/>cisse diligentiam. Sed cum ex hoc rursus
+            infer<lb ed="#V" n="37" break="no"/>tur, ergo iam est in gratia ante absolutionem
+            <lb ed="#V" n="38"/>&amp; haec quoque consequentia negatur, quia
+            <lb ed="#V" n="39"/>peior est quam prima: est enim error dicere,
+            <lb ed="#V" n="40"/>quod ignorantia quae excusat a noua culpa,
+            <lb ed="#V" n="41"/>sufficiat delere peccatum, in quo homo
+            existe<lb ed="#V" n="42" break="no"/>bat. Actus enim intellectus non sufficit
+            ho<lb ed="#V" n="43" break="no"/>minem in gratia constituere, &amp; multo minus
+            <lb ed="#V" n="44"/>ignorantia. Alioqui sequeretur, posse
+            con<lb ed="#V" n="45" break="no"/>tingere, vt qui modo non est in gratia absque
+            <lb ed="#V" n="46"/>noua detestatione, &amp; susceptione sacramenti
+            <lb ed="#V" n="47"/>per solam mutationem opinionis
+            consequere<lb ed="#V" n="48" break="no"/>tur illam: vt si quis modo non fecit
+            sufficien<lb ed="#V" n="49" break="no"/>tem diligentiam &amp; ita crederet, persuaderet
+            <lb ed="#V" n="50"/>vero alter ei. illam fuisse diligentiam
+            sufficien<lb ed="#V" n="51" break="no"/>tem: tunc enim secundum istos fit conseques,
+            <lb ed="#V" n="52"/>quod esset statim in gratia, quod est delirium.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e932">
+            Item
+            <lb ed="#V" n="53"/>dicere, quod ad dignam susceptionem
+            sacra<lb ed="#V" n="54" break="no"/>menti praerequiritur digna contritio, &amp; gratia,
+            <lb ed="#V" n="55"/>&amp; quod sacramentum nunquam faciat ex
+            jat<lb ed="#V" n="56" break="no"/>trito contritum, est vniuersali omnium
+            docto<lb ed="#V" n="57" break="no"/>rum sententiae contrauenire. Quinetiam &amp;
+            ca<lb ed="#V" n="58" break="no"/>tholicae veritati quod sacramenta gratiam
+            con<lb ed="#V" n="59" break="no"/>ferunt iustificatricem, vt d. 1. quaestio. 3.
+            mon<lb ed="#V" n="60" break="no"/>stratum est, &amp; in concilio Flo. assertum. Qui
+            <lb ed="#V" n="61"/>enim negat ex attrito fieri contritum, subinde
+            <lb ed="#V" n="62"/>negat vllum sacramentum gratiam conferre.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e956">
+            <lb ed="#V" n="63"/>Praeterea, dicere, quod quicunque cogitat se
+            <lb ed="#V" n="64"/>sufficientem fecisse dilgentiam, fit subinde
+            se<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>curus eam fecisse, est homines nimium securos
+            <lb ed="#V" n="66"/>facere: sunt enim aliqui tam desides &amp; ignari,
+            <lb ed="#V" n="67"/>vt facile credant se sufficientem fecisse.
+            Quin<lb ed="#V" n="68" break="no"/>ctiam, vt postremum verbum addamus, ex
+            il<lb ed="#V" n="69" break="no"/>la opimone fieret consequens, vt homines esse
+            <lb ed="#V" n="70"/>certi possent, se esse in gratia. Nam si haec etc
+            <lb ed="#V" n="71"/>bona illatio, homo probabiliter putat ctiam
+            <lb ed="#V" n="72"/>ad iudicium prudentum se esse in gratia, ergo
+            <lb ed="#V" n="73"/>est in gratia: cum antecedens cuique possit esse
+            <lb ed="#V" n="74"/>certum, fit vt conclusio sit certa. Colltgitur
+            er<lb ed="#V" n="75" break="no"/>go, quod confessio posiit esse legitima, ctiam si
+            <lb ed="#V" n="76"/>non fiat in gratia.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e990">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> At vero conclusio nostra plus affirmat,
+            nem<lb ed="#V" n="78" break="no"/>pe, quod etiam si, nec per sacramentum conferatur
+            <lb ed="#V" n="79"/>gratia, quia culpabili ignorantia homo putat
+            <lb ed="#V" n="80"/>se esse legitime dispositum, cum vere non fit,
+            <lb ed="#V" n="81"/>potest confessio effe valida. Cuius vtique
+            egre<lb ed="#V" n="82" break="no"/>giam rationem meditatus est loco citato Sanct.
+            <lb ed="#V" n="83"/>Th. sequeretur enim dato opposito, quod semper
+            <lb ed="#V" n="84"/>homo esset ambiguus, vtrum praeceptum
+            conses<lb ed="#V" n="85" break="no"/>sionis impleuerit. Si enim verum esset, quod illius
+            <lb ed="#V" n="86"/>qui sine gratia accedit ad sacramentum neque
+            il<lb ed="#V" n="87" break="no"/>lam per ipsum suscipit, confessio non est valida:
+            <lb ed="#V" n="88"/>cum nullus sit certus in gratia sustepisse
+            sacra<lb ed="#V" n="89" break="no"/>mentum, nunquam esset certus consesiionem
+            se<lb ed="#V" n="90" break="no"/>cisse legitimam. &amp; praeceptum impleuisse. Atque
+            <lb ed="#V" n="91"/>adeo sacramentum, quod nobis ad
+            placandas<lb ed="#V" n="92" break="no"/>conscientias institutum est, illas potius
+            turbu<lb ed="#V" n="93" break="no"/>lentia &amp; tremore inquietaret. Accedit quod vitae
+            <lb ed="#V" n="94"/>norma ex prudentium more &amp; vsu sumenda
+            est<lb ed="#V" n="95" break="no"/>viti tamen prudentes licet certi esse nequeant
+            <lb ed="#V" n="96"/>sintne in gratiam Dei, non subinde anxiantur
+            du<lb ed="#V" n="97" break="no"/>bij, an praeceptum sumendi sacramentum im
+            <lb ed="#V" n="98"/>pleuerint. Adde tandem, quod omnia alia
+            praece<lb ed="#V" n="99" break="no"/>pta, vt charos honorare parentes, ieiunare. &amp;c.
+            <lb ed="#V" n="100"/>possunt quantum ab substantiam operis extra
+            <lb ed="#V" n="101"/>gratiam impleri, cur ergo non impleantur &amp;
+            <lb ed="#V" n="102"/>praecepta suscipiendi sacramenta, quamuis obex
+            <lb ed="#V" n="103"/>adsit gratiae? Secundo arguieur. Baptismus,
+            <lb ed="#V" n="104"/>vt supra diximus, ficte receptus est vere
+            sacra<lb ed="#V" n="105" break="no"/>mentum, si recipiatur cum intentione
+            suscipien<lb ed="#V" n="106" break="no"/>di, quod Christus instituit, quanquam obicem
+            <lb ed="#V" n="107"/>forte gratiae in suscipiente reperiat: ergo id con
+            <lb ed="#V" n="108"/>tingit in sacramento poenitentiae. Scio Adrian.
+            <lb ed="#V" n="109"/>negare consequentiam, quia per baptismt
+            im<lb ed="#V" n="110" break="no"/>primitur character, non autem per
+            poeniten<lb ed="#V" n="111" break="no"/>tiam, atque ille non est iterabilis, vt
+            poenitenti<lb ed="#V" n="112" break="no"/>sacramentum. Attamen discrimen hoc nihil ad
+            <lb ed="#V" n="113"/>rem. Ratio enim cur hoc conuenit baptismo,
+            <lb ed="#V" n="114"/>non est nisi quia sacramentum, &amp; eius
+            effectu<lb ed="#V" n="115" break="no"/>sunt duae res distinctae. Et ideo ait vetat,
+            quomi<lb ed="#V" n="116" break="no"/>nus possit homo suscipere substantiam
+            lacra<lb ed="#V" n="117" break="no"/>menti cum obice gratiae, quae est cius effectus.
+            <lb ed="#V" n="118"/>Quare licet baptismus nulli imprimeret
+            chara<lb ed="#V" n="119" break="no"/>cterem, id ipsum nihilominus accideret.
+            Velu<lb ed="#V" n="120" break="no"/>ti si sacramentum extremae vnctionis non
+            im<lb ed="#V" n="121" break="no"/>primens characterem cum obice gratiae
+            suscipe<lb ed="#V" n="122" break="no"/>tur, nihilominus esset vere sacramentum. De
+            al<lb ed="#V" n="123" break="no"/>tero vero extremo citatae opinionis, quod scilicet,
+            <lb ed="#V" n="124"/>absque vllo prorsus dolore, qui sit, vel
+            contri<lb ed="#V" n="125" break="no"/>tio, vel attritio, confessio sit valida,
+            dicemu<lb ed="#V" n="126" break="no"/>art. proximo.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1102">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum responde-,
+            <lb ed="#V" n="128"/>tur, quod contritio, &amp; satisfactio fiunt coram
+            <pb ed="#V" n="330-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Deo, in cuius conspectu nihil est solidum, &amp;
+            <lb ed="#V" n="2"/>gratum, nisi quod ex eius charitate procedit:
+            <lb ed="#V" n="3"/>confesto autem, prout est pars sacramenti, fit
+            <lb ed="#V" n="4"/>homini, cui licet sit vicarius Christi, potest
+            fie<lb ed="#V" n="5" break="no"/>ri legitima peccatorum accusatio, &amp; ideo quam
+            <lb ed="#V" n="6"/>quam non fiat secundum finem Dei
+            praeci<lb ed="#V" n="7" break="no"/>pientis, atque adeo nec sit ei accepta, est
+            ta<lb ed="#V" n="8" break="no"/>men valida quantum ab substantiam
+            confec<lb ed="#V" n="9" break="no"/>sionis, &amp; sacramenti.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1134">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Quod si in contrarium arguas: contritio
+            <lb ed="#V" n="11"/>est vna trium patrium sacramenti, vt in
+            con<lb ed="#V" n="12" break="no"/>cilio Florentino definitum est: vbi autem est
+            <lb ed="#V" n="13"/>confesto informis non est contritio: ergo
+            il<lb ed="#V" n="14" break="no"/>lic aullum est sacramen. um.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1148">
+            Respondetur per
+            <lb ed="#V" n="15"/>candem distinct. quod contritio, vt est
+            vir<lb ed="#V" n="16" break="no"/>aus significat actum gratia informatum. Sed
+            <lb ed="#V" n="17"/>vt est pars sacramenti, quantum ad- eius
+            sub<lb ed="#V" n="18" break="no"/>stantiam non dicit nisi ordinem ad
+            sacerdo<lb ed="#V" n="19" break="no"/>rem, puta, detestationem, vt consestio sit
+            pec<lb ed="#V" n="20" break="no"/>catorum explicatiua, per modum
+            accutatio<lb ed="#V" n="21" break="no"/>nis. Vnde in concilio solum determinatur in
+            <lb ed="#V" n="22"/>genere, quod contritio est. pars sacramenti:
+            <lb ed="#V" n="23"/>quod autem contritio formata sit necessaria,
+            <lb ed="#V" n="24"/>vi sacramentum sit perfectum, &amp; efficax, vel
+            <lb ed="#V" n="25"/>attritio sufficiat ad substantiam sacramenti,
+            <lb ed="#V" n="26"/>Theologorum scholis rel ictum est
+            explican<lb ed="#V" n="27" break="no"/>dum. In secundo argumento tangitur
+            dif<lb ed="#V" n="28" break="no"/>ficultas praecipua, vtrum ad sacramentum
+            poe<lb ed="#V" n="29" break="no"/>nitentiae, vt gratiam conferat, requiratur
+            con<lb ed="#V" n="30" break="no"/>tritio in se, vel saltem in opinione peccatoris,
+            <lb ed="#V" n="31"/>vt putet se esse contritum, an vero sufficiat
+            <lb ed="#V" n="32"/>attritio etiam cognita. Et ratio dubitandi est,
+            <lb ed="#V" n="33"/>quia vt supra di. 6 quaest 1. artic. 7.
+            constitui<lb ed="#V" n="34" break="no"/>mus, ad digne suscipiendum baptismum
+            suf<lb ed="#V" n="35" break="no"/>Ecit attritio, per quam tollitur obex, vt gratia
+            <lb ed="#V" n="36"/>recipiatur. &amp; D. Thom. 3. par. q. 79. artic. 3.
+            ex<lb ed="#V" n="37" break="no"/>presse ait, quod potest quis digne accedere
+            <lb ed="#V" n="38"/>ad baptismum habens conscientiam peccati
+            <lb ed="#V" n="39"/>mortalis. Et illico. quaestio. 8 c. articul. 4. ad
+            <lb ed="#V" n="40"/>2. aequiparare omnino videtur sacramentum
+            <lb ed="#V" n="41"/>poenitentiae, &amp; baptismi, dicens vtrumque esse
+            <lb ed="#V" n="42"/>institutum ad tollendum febrem peccati. Atque
+            <lb ed="#V" n="43"/>adeo licet quis sciat se non esse contritum,
+            nem<lb ed="#V" n="44" break="no"/>pe dolere solum propter poenas inferni, sicut
+            <lb ed="#V" n="45"/>ad baptismum digne potest, ita &amp; ad
+            confes<lb ed="#V" n="46" break="no"/>sionem accedere.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1221">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Nthilominus, vt dist. 12. quaest. L. artic. 4. ita
+            <lb ed="#V" n="48"/>&amp; nunc fateor, id mihi persuaderi non posse.
+            <lb ed="#V" n="49"/>Nam etsi tam hoc sacramentum quam
+            baptis<lb ed="#V" n="50" break="no"/>mus fit ad delendum peccatum institutum,
+            <lb ed="#V" n="51"/>diuersimode tamen. Ille siquidem est
+            institu<lb ed="#V" n="52" break="no"/>tus ad delendum originale, quod non propria
+            <lb ed="#V" n="53"/>voluntate contraximus, &amp; consecutise alia,
+            <lb ed="#V" n="54"/>auae cum illo simul inuenit: atque adeo est re
+            <lb ed="#V" n="55"/>generatio in nouam vitam. Sacramentum
+            ve<lb ed="#V" n="56" break="no"/>ro pesnitentie elt ad rollenda peccata, quae
+            <lb ed="#V" n="57"/>nos propria voluntate commilimus: &amp; idco
+            ba<lb ed="#V" n="58" break="no"/>ptismus non requirit aliam detestationem,
+            <lb ed="#V" n="59"/>quam que obicem gratiae tollat: sed tamca
+            <lb ed="#V" n="60"/>hoc sacramentum requirit accusationem
+            poe<lb ed="#V" n="61" break="no"/>nitentis, tanquam eiusdem sacramenti
+            mate<lb ed="#V" n="62" break="no"/>riam, ac perinde detestationem, quae eidem
+            <lb ed="#V" n="63"/>confessioni fideliter respondeat. Qui auzem
+            <lb ed="#V" n="64"/>non se accusat offendisse Deum, non se
+            legi<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>time coram Deo aceusat: ergo vt pectus on
+            <lb ed="#V" n="66"/>fideliter consonet, requiritur detestatio
+            pecca<lb ed="#V" n="67" break="no"/>ti quatenus est offensa Dei. Saltem secundum
+            <lb ed="#V" n="68"/>iudicium poenitentis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1273">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="indent"/> Secundo, sacramentum poenitentiae est
+            ue<lb ed="#V" n="70" break="no"/>rum, qui cum per proprium actum, &amp;
+            volun<lb ed="#V" n="71" break="no"/>tatem auersi sunt a Deo, eadem voluntate in
+            <lb ed="#V" n="72"/>ipsum conuertuntur: at vero quem peccati,
+            <lb ed="#V" n="73"/>quatenus offensa Dei est, non poenitet, certe
+            <lb ed="#V" n="74"/>non conuertitur. Nam ad amicitiam
+            resarcien<lb ed="#V" n="75" break="no"/>dam requiritur poenitentia offensae amico
+            illa<lb ed="#V" n="76" break="no"/>tae. Accedit demum, quod doctrina haec de
+            <lb ed="#V" n="77"/>attritione, quae m sacramento fit contritio,
+            li<lb ed="#V" n="78" break="no"/>cet sit vera, non est tamen ita multum vetus,
+            <lb ed="#V" n="79"/>Patres enim antiqui, solam contritionem
+            agno<lb ed="#V" n="80" break="no"/>scebant necessariam ad consestionem. Reuera
+            <lb ed="#V" n="81"/>eum qui mihi diceret non se poenitere propter
+            <lb ed="#V" n="82"/>Deum, absoluere non auderem.
+            <lb ed="#V" n="83"/>lguur ad Sanctum Thomam respondetur, quod in priori
+            <lb ed="#V" n="84"/>loco nihil de sacramento poenitentiae meminit,
+            <lb ed="#V" n="85"/>sed praecise de baptismo dixit, quod potest quisque
+            <lb ed="#V" n="86"/>cum conscientia peccati mortalis ad ipsum ac
+            <lb ed="#V" n="87"/>cedere, quod nunquam de poenitentia
+            dixis<lb ed="#V" n="88" break="no"/>se inuenitur. Quoniam nec causa, quam in
+            <lb ed="#V" n="89"/>baptismo aslignauit, scilicet, quod est
+            spiri<lb ed="#V" n="90" break="no"/>tualis regeneratio &amp; ablutio, sacramento
+            poe<lb ed="#V" n="91" break="no"/>nitentiae competit. Vnde ad secundam eius
+            au<lb ed="#V" n="92" break="no"/>thoritatem respondetur, quod illic, quia
+            so<lb ed="#V" n="93" break="no"/>lum faciebat comparationem ad
+            lacramen<lb ed="#V" n="94" break="no"/>tum eucharistiae, quod est viuentium
+            nutri<lb ed="#V" n="95" break="no"/>mentum eatenus sacramentum hoc cum
+            ba<lb ed="#V" n="96" break="no"/>puismo coniunxit, vt ostenderet hoe etiam
+            <lb ed="#V" n="97"/>esse institutum in remissionem peccatorum:
+            <lb ed="#V" n="98"/>quod forma ipsa, Ego te absoluo, declarat.
+            <lb ed="#V" n="99"/>sed tamen non inde colligitur,
+            administran<lb ed="#V" n="100" break="no"/>dum esse, nisi accusanti se offencisse Deum,
+            <lb ed="#V" n="101"/>in quo verum se dicere putat.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1348">
+            Imo vero in
+            <lb ed="#V" n="102"/>4. distinct. 21. quaestio. 2. ait, quod confessio de
+            <lb ed="#V" n="103"/>se operatur, praesupposita contritione, quae
+            <lb ed="#V" n="104"/>culpam delet. Et in praesentiarum ad
+            argu<lb ed="#V" n="105" break="no"/>mentum, quod hoc loco tractamus, scilicet,
+            <lb ed="#V" n="106"/>quod in confessione oportet, vt os cordi
+            con<lb ed="#V" n="107" break="no"/>cordet, respondet, quod is, qui absque
+            con<lb ed="#V" n="108" break="no"/>tritione peccata vere narrat, cor habet
+            ver<lb ed="#V" n="109" break="no"/>bis concors, quantum ad subllanciam
+            confese<lb ed="#V" n="110" break="no"/>sionis: quamuis discordet a confessionis fine.
+            <lb ed="#V" n="111"/>Et codem modo respondet ad illud Eccles. 17.
+            <lb ed="#V" n="112"/>scilicet, quod ab eo, qui est in peccato
+            confes<lb ed="#V" n="113" break="no"/>fio perit, quantum ad fructum. Vnde
+            colliei<lb ed="#V" n="114" break="no"/>tur, nemmem accedere digne ad confestiont,
+            <lb ed="#V" n="115"/>nisi iudicio suo sit contritus.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1381">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur, quod qui sciens se
+            <lb ed="#V" n="117"/>non esse contritum confitetur, non implet
+            con<lb ed="#V" n="118" break="no"/>tritionis praeceptum. Si verum est, quod dist.
+            <lb ed="#V" n="119"/>praecedenti diximus, esse tale singulare
+            prae<lb ed="#V" n="120" break="no"/>ceptum, idque obligare dum ecclesia praecipit
+            <lb ed="#V" n="121"/>confiteri. Secus si putet se esse contritum, ita
+            <lb ed="#V" n="122"/>vt sacerdotis iudicio, vr statim dicemus,
+            ve<lb ed="#V" n="123" break="no"/>niat absoluendus
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3iz4n-Dd1e1404">
+          <head xml:id="ddsliv-a3iz4n-Hd1e1406">Articulus 3</head>
+          <head xml:id="ddsliv-a3iz4n-Hd1e1408" type="question-title">Utrum informis confessio eatenus sit valida ut non sit necessario iteranda</head>
+          <p xml:id="ddsliv-a3iz4n-d1e1411">
+            <pb ed="#V" n="331-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS III.
+            <lb ed="#V" n="2"/>Vtaeꝵ informis confesiie eatomus sit valida, vi
+            <lb ed="#V" n="3"/>von sit necessario iteranda.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1424">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> D maiorem explicationem
+            <lb ed="#V" n="5"/>praecedentis articuli arg. 9
+            <lb ed="#V" n="6"/>nulla informis confessio sit
+            <lb ed="#V" n="7"/>valida, sed omnis sit
+            iteran<lb ed="#V" n="8" break="no"/>da. Primo. Actio ministri
+            <lb ed="#V" n="9"/>debet ad normam
+            principa<lb ed="#V" n="10" break="no"/>lis agentis exerceri: iudicium
+            <lb ed="#V" n="11"/>autem poenitentale est ministri Dei: ergo debet
+            <lb ed="#V" n="12"/>iudicio Dei congruere, vt fiat secundum eius
+            mo<lb ed="#V" n="13" break="no"/>tionem, qui est agens principaliter absoluens:
+            <lb ed="#V" n="14"/>confessio autem intormis non fit secundum Dei
+            <lb ed="#V" n="15"/>motionem: ergo cum fit eius ministro non est
+            <lb ed="#V" n="16"/>valida. Secundo. si confessio informis esset
+            <lb ed="#V" n="17"/>valida, sequeretur, quod per ipsam impleretur
+            prae<lb ed="#V" n="18" break="no"/>ceptum non solum ecclesiasticum, verum &amp;
+            di<lb ed="#V" n="19" break="no"/>uinum: consequens tamen inde apparet
+            fal<lb ed="#V" n="20" break="no"/>sum, quod intentio diuini praecepti est
+            homi<lb ed="#V" n="21" break="no"/>nis iustificatio, quae per informem
+            confessio<lb ed="#V" n="22" break="no"/>nem non fit.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1469">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, si confessio informis esset valida
+            se<lb ed="#V" n="24" break="no"/>queretur, quod etiam si quis sinistro fine
+            con<lb ed="#V" n="25" break="no"/>fiteretur, confessio esset valida, vt si quis
+            pro<lb ed="#V" n="26" break="no"/>pter vanam gloriam confiteretur, imo propter
+            <lb ed="#V" n="27"/>peiorem finem, puta, vt Deus suos vsurarios
+            con<lb ed="#V" n="28" break="no"/>tractus prosperaret: consequens tamen est
+            sal<lb ed="#V" n="29" break="no"/>sum, &amp; contra illam conditionem, vt sit pura
+            <lb ed="#V" n="30"/>quantum ad intentionem.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1491">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Si confeis io informis esset valida,
+            se<lb ed="#V" n="32" break="no"/>queretur, quod postea recedente fictione
+            sacramen<lb ed="#V" n="33" break="no"/>tum praecedens suum sortiretur effectum: hoc
+            <lb ed="#V" n="34"/>autem priuiles ium soli baptismo tribuitur, vt
+            <lb ed="#V" n="35"/>supra dist. 6. q. 1. ar. S. ostensum est.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1505">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod finis praecepti non
+            <lb ed="#V" n="37"/>cadit sub praecepto, &amp;ideo potest absque
+            gratia<lb ed="#V" n="38" break="no"/>tia quantum ad substantiam impleri. &amp;
+            pari<lb ed="#V" n="39" break="no"/>ter praeceptum confessionis, quare tunc non est
+            <lb ed="#V" n="40"/>necessarium, vt repetatur.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1519">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio haec ad pusillorum conscientias
+            <lb ed="#V" n="42"/>sedandas est scitu necessaria. Scrupuli enim
+            <lb ed="#V" n="43"/>qui homines in hac re magis molestant, sunt
+            <lb ed="#V" n="44"/>de iteranda consessionc. Vbi hec primum est
+            <lb ed="#V" n="45"/>iaciendum fundamentum, quod tria haec mutuo
+            <lb ed="#V" n="46"/>se consequuntur, scilicet confessionem esse
+            va<lb ed="#V" n="47" break="no"/>lidam, &amp; per illam impleri praeceptum, saltem
+            <lb ed="#V" n="48"/>quoad substantiam, &amp; non essc iterandam. Ob
+            <lb ed="#V" n="49"/>id enim, quod est valida, fit vt per ipsam
+            prae<lb ed="#V" n="50" break="no"/>cepto satisfiat, ac perinde, vt non sit
+            iteran<lb ed="#V" n="51" break="no"/>da: &amp; econuerso, eo quod non est valida, fit vt
+            <lb ed="#V" n="52"/>nec sit impletiua praecepti, ac perinde, vt sit
+            <lb ed="#V" n="53"/>iteranda.
+            <lb ed="#V" n="54"/>Rursus est supponendum, vt ait Caie. q. de
+            <lb ed="#V" n="55"/>confessione informi, quam ad tertiam partem
+            <lb ed="#V" n="56"/>adhibuit, duo esse hic extrema vitanda:
+            scili<lb ed="#V" n="57" break="no"/>cet, vt nec credatur omnem informem
+            confes<lb ed="#V" n="58" break="no"/>sionem esse validam, neque vero nullam.
+            Quo<lb ed="#V" n="59" break="no"/>circa iudicium, vtrum sit inualida, non satis
+            su<lb ed="#V" n="60" break="no"/>mitur ex eo quod sit informis, sed
+            penetran<lb ed="#V" n="61" break="no"/>dam est ad causas: cur sit informis. In illis
+            e<lb ed="#V" n="62" break="no"/>nim perspiciendum est quae sit ficta, &amp;
+            nihilo<cb ed="#V" n="b"/><lb ed="#V" n="63" break="no"/>minus valida. Quanquam quae inualida est, ve
+            <lb ed="#V" n="64"/>supra diximus, non est confessio: sed nunc non
+            <lb ed="#V" n="65"/>procedimus in tanto rigore. His suppositis
+            <lb ed="#V" n="66"/>ad quaestionem respondetur sex
+            conclusioni<lb ed="#V" n="67" break="no"/>bus, discurrendo per omnes causas. Enimuero,
+            <lb ed="#V" n="68"/>quod confessio sit informis, euenire potest, aut
+            <lb ed="#V" n="69"/>ex parte sacerdotis, aut ex parte poenitentis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1587">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Sit ergo prima conclusio. Confessio, que
+            <lb ed="#V" n="71"/>fit sacerdoti non habenti, vel iurisdictionem,
+            <lb ed="#V" n="72"/>vel intentionem absoluendi, est inualida, per
+            <lb ed="#V" n="73"/>quam adeo non impletur praeceptum, sed est
+            ite<lb ed="#V" n="74" break="no"/>randa. Probatur, quoniam absoluere non est
+            <lb ed="#V" n="75"/>actus solius characteris sacerdotalis, pet quem
+            <lb ed="#V" n="76"/>sacerdos potestatem habet in corpus Christi
+            ve<lb ed="#V" n="77" break="no"/>rum, sed exigit praeterea iurisdictionem, quia
+            <lb ed="#V" n="78"/>absoluere, vt quaestio. sequenti repetemus, est
+            <lb ed="#V" n="79"/>munus pastoris collatum Petro, quum
+            Chri<lb ed="#V" n="80" break="no"/>stus ei dixit, Pasce oues meas. Pascere autem
+            <lb ed="#V" n="81"/>actus iuridicus est, ac perinde absoluere ad
+            iu<lb ed="#V" n="82" break="no"/>dicium attinet. Ex quo fit, vt etiam si quis
+            bo<lb ed="#V" n="83" break="no"/>na fide confiteatur sacerdoti, quem arbitretur
+            <lb ed="#V" n="84"/>habere iurisdictionem, cum primum
+            resciue<lb ed="#V" n="85" break="no"/>rit eam habere, tenetur iterum confiteri
+            eo<lb ed="#V" n="86" break="no"/>dem anno, quia confessio non fuit maioris
+            va<lb ed="#V" n="87" break="no"/>loris, quam facta laico. Et secundo
+            subsequi<lb ed="#V" n="88" break="no"/>tur, quod potest confeszio esse formata, &amp;
+            nihi<lb ed="#V" n="89" break="no"/>lominus inualida. Formata, inquam, non per
+            <lb ed="#V" n="90"/>gratiam sacramentalem, sed per illam quae
+            da<lb ed="#V" n="91" break="no"/>tur virtute perfectae contritionis. In casu enim
+            <lb ed="#V" n="92"/>praesenti qui bona fide illegitimo sacerdoti
+            con<lb ed="#V" n="93" break="no"/>fitetur, per ignorantiam tunc excusatur,
+            quous<lb ed="#V" n="94" break="no"/>que sciat non esse legitimam. Et ideo suo
+            me<lb ed="#V" n="95" break="no"/>rito non fraudatur. Idemque dixerim de eo, qui
+            <lb ed="#V" n="96"/>est ab eadem iurisdictione suspensus,
+            velex<lb ed="#V" n="97" break="no"/>commanicatus nominatim, aut propter
+            mani<lb ed="#V" n="98" break="no"/>festam clerici percussionem, iuxta decretum
+            <lb ed="#V" n="99"/>Constantien. concilii. Nam vt dist. 1.
+            qnaestio<lb ed="#V" n="100" break="no"/>5. articul. 6. diximus, alios
+            excommunicatos<lb ed="#V" n="101" break="no"/>euitare non tenemur, etiam si sciamus esse
+            ex<lb ed="#V" n="102" break="no"/>communicatos. Et ideo absolutio ab eis
+            im<lb ed="#V" n="103" break="no"/>pensa tenet. Secus si sunt suspensi, aut
+            degrada<lb ed="#V" n="104" break="no"/>ti. Pari ratione si minister non habuit
+            inten<lb ed="#V" n="105" break="no"/>tionem absoluendi, absolutio est nulla. Sed hac
+            <lb ed="#V" n="106"/>solicitudine nemo debet pertubari: nam nisi ma
+            <lb ed="#V" n="107"/>nifettisime constaret, sicerdotem non
+            habuis<lb ed="#V" n="108" break="no"/>se intentionem absoluendi, certus poenitens
+            <lb ed="#V" n="109"/>esse debet illam habuisse.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1677">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Ex parte vero poenitentis confessio fit
+            insor<lb ed="#V" n="111" break="no"/>mis, aut ex defectu intentionis, aut ex defectu
+            <lb ed="#V" n="112"/>integritatis confessionis: aut ex defectu
+            contri<lb ed="#V" n="113" break="no"/>tionis. Sit ergo secunda conclusio. Si deest
+            <lb ed="#V" n="114"/>poenitenti intentio suscipiendi sacramentum
+            <lb ed="#V" n="115"/>ecclesiae consess io est nulla, &amp; ideo est
+            iteran<lb ed="#V" n="116" break="no"/>da. Et semper intelligitur eodem anno, quia per
+            <lb ed="#V" n="117"/>illam non impletur praeceptum ecclesiae.
+            <lb ed="#V" n="118"/>Conclusio est clara, quia, vt in baptismo
+            dixi<lb ed="#V" n="119" break="no"/>mus, intentio suscipiendi est de essentia
+            sacra<lb ed="#V" n="120" break="no"/>menti.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1704">
+            Tertia conclusio. Confessio per se, &amp;
+            <lb ed="#V" n="121"/>ex intentione dimidiata est nulla, neque
+            imple<lb ed="#V" n="122" break="no"/>tiua praecepti, sed iteranda. Quod autem
+            dixi<lb ed="#V" n="123" break="no"/>mus ex intentione per se. quaestio. praeceden.
+            <lb ed="#V" n="124"/>articul. 5. explanatum est, dimidiatio enim &amp;
+            <lb ed="#V" n="125"/>mutilatio per accidens, in casibus iure
+            permis<lb ed="#V" n="126" break="no"/>fis, quos illic enarrauimus, confcstionem non
+            <pb ed="#V" n="331-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>vitiat, quia truncatio illa non fit ex intentione,
+            <lb ed="#V" n="2"/>&amp; voluntate celandi aliqua peccata, sed ex
+            ne<lb ed="#V" n="3" break="no"/>cessitate. Neque vero si illa praetermittantur,
+            <lb ed="#V" n="4"/>quae non sunt de necessitate confestonis, vt
+            ve<lb ed="#V" n="5" break="no"/>nialia peccata, &amp;c.
+            <lb ed="#V" n="6"/>Animaduertendum hic tamen cum Caietano.
+            <lb ed="#V" n="7"/>in summa ver. confessio. conditione. 1o. bifariam
+            <lb ed="#V" n="8"/>contingere, vt confessio mutiletur, &amp; dimidietur
+            <lb ed="#V" n="9"/>.. directe &amp; indirecte. Directe enim mutilatur, dum
+            <lb ed="#V" n="10"/>quis ob verccundiam, aut ex pusillanimitate,
+            <lb ed="#V" n="11"/>vel alia de causa mortale aliquod peccatum, &amp;
+            <lb ed="#V" n="12"/>circunstantiam inter confitendum silet, &amp; haec est
+            <lb ed="#V" n="13"/>mutilatio sacrilega, atque adeo peccatum per se
+            <lb ed="#V" n="14"/>nouum confessionem faciens irritam. Et eade
+            <lb ed="#V" n="15"/>ratione si consulto diceret, nolo facere
+            dilipen<lb ed="#V" n="16" break="no"/>tiam more illorum, qui nolunt intellipere, vt
+            <lb ed="#V" n="17"/>bene agant. Haec enim directa est etiam
+            dimi<lb ed="#V" n="18" break="no"/>diutio, sicut cum consulto tacetur peccatum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1764">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Secundo potest contingere indirecte, nempe
+            <lb ed="#V" n="20"/>dum homo ex culpabili negligentia omisit
+            le<lb ed="#V" n="21" break="no"/>gitimam indaginem facere peccatorum.
+            Negli<lb ed="#V" n="22" break="no"/>gentia enim, quando est crassa, reducitur in
+            na<lb ed="#V" n="23" break="no"/>turam actus. Cum enim quis incaute occidit
+            ho<lb ed="#V" n="24" break="no"/>minem, licet minuatur quodammodo culpa,
+            <lb ed="#V" n="25"/>nihilominus est homicidium, ob defectum
+            dili<lb ed="#V" n="26" break="no"/>gentiae, quae facienda erat.
+            <lb ed="#V" n="27"/>Sed est hic tamen valde annotandum, quod
+            <lb ed="#V" n="28"/>non omnis negligentia, quae homini culpam
+            im<lb ed="#V" n="29" break="no"/>pingit ne fructum sacramenti suscipiat, pro
+            <lb ed="#V" n="30"/>inde reddit confessionem inualidam, sed
+            distin<lb ed="#V" n="31" break="no"/>guere oportet. Enimuero dum negligentia
+            <lb ed="#V" n="32"/>adeo est crassa, &amp; supina, vt nulla prorsus
+            re<lb ed="#V" n="33" break="no"/>putetur, illa conseflionem annullat, perinde
+            <lb ed="#V" n="34"/>ac si homo nollet facere diligentiam. Sunt
+            <lb ed="#V" n="35"/>cnim homines adeo vecordes, &amp; desides, vt
+            <lb ed="#V" n="36"/>videntes se plurimis criminibus implicatos,
+            <lb ed="#V" n="37"/>fere nullam faciant diligentiam, quod
+            perin<lb ed="#V" n="38" break="no"/>de est, ac si nollent facere. Quando vero
+            ho<lb ed="#V" n="39" break="no"/>mo facit diligentiam, quae apparet sutficiens,
+            <lb ed="#V" n="40"/>sed reuera non est sufficiens, vt art. praecedenti
+            <lb ed="#V" n="41"/>dicebamus, tunc licet culpa lateat, vt confessio
+            <lb ed="#V" n="42"/>maneat informis, nihilominus confessio est
+            va<lb ed="#V" n="43" break="no"/>lda, quia non est ex intentione dimidiata.
+            <lb ed="#V" n="44"/>Itaque licet negligentia sit culpabilis in
+            ex<lb ed="#V" n="45" break="no"/>plorando iure, aut facto, nisi sit nimium
+            cras<lb ed="#V" n="46" break="no"/>sa, quamuis poenitens peccatum omittat
+            mor<lb ed="#V" n="47" break="no"/>tale in confessione, siue ex ignorantia facti,
+            <lb ed="#V" n="48"/>quia non recordatur illius, siue ex ignorantia
+            <lb ed="#V" n="49"/>iuris, quia non putabat esse peccatum, non
+            <lb ed="#V" n="50"/>tenetur consesnonem repetere, &amp; iterare, sed
+            <lb ed="#V" n="51"/>satis est, dum intellexerit diligentiam non fuisse
+            <lb ed="#V" n="52"/>sufficientem, negligenuam confiteri, idque
+            an<lb ed="#V" n="53" break="no"/>no sequenti. Nam postquam illo anno validam
+            <lb ed="#V" n="54"/>fecit confessionem, absolutus est a praecepto.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1846">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Restat ergo dubium, an ex parte
+            coutritio<lb ed="#V" n="56" break="no"/>nis confessio vsque adeo sit inualida, vt sit
+            repe<lb ed="#V" n="57" break="no"/>tenda? Ad hoc respondetur quarta
+            conclusio<lb ed="#V" n="58" break="no"/>ne.. Vbi nulla prorsus est detestatio peccati,
+            <lb ed="#V" n="59"/>ouɇ aliquo saltem modo sit attritio, nulla est
+            <lb ed="#V" n="60"/>confessio, siue fictionem illam homo confiteatur,
+            <lb ed="#V" n="61"/>siue ignoret putans satis se esse disposi. um. Ta.
+            <lb ed="#V" n="62"/>lis enim elt impoenitentium consesito.
+            Conclu<lb ed="#V" n="63" break="no"/>so est Capreoli loco citato. dist. 17. quaest. 2.
+            <lb ed="#V" n="64"/>contra illum suum Bernard. &amp; Durand. q. 13.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>&amp; Caieta. quaest. citata, de consestione. Et
+            ra<lb ed="#V" n="66" break="no"/>tio est, quiae vbi nulla est contritionis scintilla,
+            <lb ed="#V" n="67"/>confessio ipsa non habet accusationis
+            imdpi<lb ed="#V" n="68" break="no"/>nem, sed est simplex quaedam peccatorum
+            nar<lb ed="#V" n="69" break="no"/>ratio, &amp; simulam accusatio.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1884">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Quinta demum conclusio sit. Vbicunque
+            <lb ed="#V" n="71"/>est aliqua detestatio cum aliquo proposito
+            mu<lb ed="#V" n="72" break="no"/>tandi vitam, quamuis illa non semper nec pet
+            <lb ed="#V" n="73"/>se, nec per sacramentum ad gratiam sufficiat,
+            <lb ed="#V" n="74"/>erit validum sacramentum, si reliqua quidem
+            <lb ed="#V" n="75"/>concurrant, quae sunt de essentia sacramenti,
+            <lb ed="#V" n="76"/>vt intentio, integritas, &amp;c. Dixerim, cum
+            ali<lb ed="#V" n="77" break="no"/>quo proposito: quia cum contritio, &amp; dolorem
+            <lb ed="#V" n="78"/>includat praeteriti peccati, &amp; propositum in
+            <lb ed="#V" n="79"/>futurum, qua ratione vbi nulla esset
+            detesta<lb ed="#V" n="80" break="no"/>tio, anullaretur consestio, eadem itidem
+            ratio<lb ed="#V" n="81" break="no"/>ne, si nullum esset propositum mutandi vitam.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1914">
+            <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tamen omnium praecipuum hic
+            <lb ed="#V" n="83"/>a Caieta. &amp; alijs interpretibus S. Thom.
+            silen<lb ed="#V" n="84" break="no"/>tio praeteritum video: quomodo scilicet
+            intel<lb ed="#V" n="85" break="no"/>ligatur conclusio. S. Thom, praecedentis
+            arti<lb ed="#V" n="86" break="no"/>culi, &amp; haec modo asterta, de confessione
+            infor<lb ed="#V" n="87" break="no"/>mi, quae nihilominus est valida vtrum hoc
+            in<lb ed="#V" n="88" break="no"/>telligatur etiam vbi non accedit absolutio.
+            Vi<lb ed="#V" n="89" break="no"/>detur enim Caieta. sentire atque alii, quod
+            si<lb ed="#V" n="90" break="no"/>quis integre confiteatur cum aliquo dolore
+            <lb ed="#V" n="91"/>insufficienti, quae dicitur fictio, dummodo
+            ean<lb ed="#V" n="92" break="no"/>dem confiteatur fictionem, vt confessio fiat
+            <lb ed="#V" n="93"/>integra, tunc confessio est valida Id quod
+            con<lb ed="#V" n="94" break="no"/>firmari posset ex canone. Omnis vtriusque
+            se<lb ed="#V" n="95" break="no"/>xus. de poenit. &amp; remiss. vbi iubetur, vt sancta
+            <lb ed="#V" n="96"/>cuchariltia in paschate accipiatur, nisi forte de
+            <lb ed="#V" n="97"/>proprii sacerdotis consilio ob aliquam
+            ratio<lb ed="#V" n="98" break="no"/>nabilem causam ad tempus poenitens
+            duxe<lb ed="#V" n="99" break="no"/>rit abstinendum. His enim verbis denotari
+            vi<lb ed="#V" n="100" break="no"/>detur, quod ille tunc non est absoluendus, &amp;
+            <lb ed="#V" n="101"/>nihilominus satis fecit praecepto.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e1961">
+            Praeterea
+            ac<lb ed="#V" n="102" break="no"/>cedit expressior can. quod quidam. codem
+            ti<lb ed="#V" n="103" break="no"/>tu vbi Alexand. teruus iubet, consestonem
+            il<lb ed="#V" n="104" break="no"/>lius admitti, qui dicit se a peccato abstinere non
+            <lb ed="#V" n="105"/>posse. Quo casu manisellum est, illum non esse
+            <lb ed="#V" n="106"/>absoluendum, &amp; nihilominus videtur
+            praece<lb ed="#V" n="107" break="no"/>pto satis facere. His tamen non obstantibus
+            <lb ed="#V" n="108"/>subiungitur sexta conclusio. Confessio, quam
+            <lb ed="#V" n="109"/>non subsequitur absolutio, licet possit vuliter
+            <lb ed="#V" n="110"/>fieri, neutiquam tamen est valida ad
+            complen<lb ed="#V" n="111" break="no"/>dum praeceptum: imo est iteranda. Est enim
+            <lb ed="#V" n="112"/>animaduertendum, quod quandocunque
+            sacer<lb ed="#V" n="113" break="no"/>dos intellexerit, poenitentem non esse
+            legiti<lb ed="#V" n="114" break="no"/>me dispositum, vt gratiam sacramenti suscipiat,
+            <lb ed="#V" n="115"/>aullatenus potest eum absoluere. Esset enim
+            <lb ed="#V" n="116"/>sacrilegus error, eum absoluere, qui noscitur
+            <lb ed="#V" n="117"/>a Deo non absolui. Contra verbum Christi,
+            <lb ed="#V" n="118"/>quorum remiseritis, remissa erunt. Et quod
+            sol<lb ed="#V" n="119" break="no"/>ueris super terram, erit solutum &amp; in caelo.
+            <lb ed="#V" n="120"/>Et ideo qui ficte accederet ad confeshonem,
+            <lb ed="#V" n="121"/>nisi fictionem confiteretur dicens, se non esse
+            <lb ed="#V" n="122"/>dispositum sacrilegus esset, &amp; dimidiator
+            con<lb ed="#V" n="123" break="no"/>festionis, &amp; sacerdotis seductor, qui posset eum
+            <lb ed="#V" n="124"/>tanquam idoneum incassum absoluere. Si
+            <lb ed="#V" n="125"/>vero fictionem confiteretur, possent aliqui
+            <lb ed="#V" n="126"/>opinari, quod licet non absol uatur,
+            nihilo<lb ed="#V" n="127" break="no"/>minus per talem confessionem impleiur
+            prae<lb ed="#V" n="128" break="no"/>ceptum ecclesiae, postquam homo iam facit,
+            <pb ed="#V" n="332-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quod sua pro fragilitate potest.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2029">
+            <lb ed="#V" n="2"/><milestone ed="#V" unit="p" rend="indent"/> Contra hoc autem asserta est sexta haec
+            con<lb ed="#V" n="3" break="no"/>clusio. Et probatur ex intelligentia eiusdem
+            <lb ed="#V" n="4"/>canonis. Omnis vtriusque sexus. Dum enim
+            <lb ed="#V" n="5"/>omnis illic christianus iubetur, vt confiteatur
+            <lb ed="#V" n="6"/>semel in anno, idem est, confiteatur, quod
+            sa<lb ed="#V" n="7" break="no"/>cramentum poenitentiae suscipiat: nam cum
+            <lb ed="#V" n="8"/>illico subiungatur, &amp; sacramentum
+            euchari<lb ed="#V" n="9" break="no"/>stiae suscipiat, illic docemus in simili sensu
+            di<lb ed="#V" n="10" break="no"/>xisse, confiteatur, id est, sacramentum
+            susci<lb ed="#V" n="11" break="no"/>piat.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2055">
+            Et confirmatur hoc, quia si dixisset,
+            ba<lb ed="#V" n="12" break="no"/>ptizetur, aut consirmetur, plane
+            intelligere<lb ed="#V" n="13" break="no"/>tur, idem esse quod tacramentum baptismi, &amp;
+            <lb ed="#V" n="14"/>confirmationis suscipiat. Eodem ergo modo,
+            <lb ed="#V" n="15"/>quia homo ex se ad suscipiendum
+            sacramen<lb ed="#V" n="16" break="no"/>tum poenitentiae non aliud debet facere, quam
+            <lb ed="#V" n="17"/>confiteri, dictum est confiteatur, pro eo quod
+            <lb ed="#V" n="18"/>est, sacramentum suscipiat: at vbi non
+            acce<lb ed="#V" n="19" break="no"/>dit absolutio nullum est sacramen: um: ergo
+            <lb ed="#V" n="20"/>huiusmodi confessio non est valida ad
+            com<lb ed="#V" n="21" break="no"/>plendum praeceptum. Quod si arguas finis
+            <lb ed="#V" n="22"/>praecepti non cadit sub praecepto: sed
+            absolu<lb ed="#V" n="23" break="no"/>tio est finis confessionis: ergo potest impleri
+            <lb ed="#V" n="24"/>praeceptum confessionis sine absolutone.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2086">
+            Re<lb ed="#V" n="25" break="no"/>spondetur ad minorem, quod &amp; si absolutio
+            <lb ed="#V" n="26"/>in hoc sensu dicatur confessionis finis, quod
+            con<lb ed="#V" n="27" break="no"/>fessio, fit, vt subinde absolutio fiat,
+            nihilomi<lb ed="#V" n="28" break="no"/>nus totum sacramentum ex ambabus
+            parti<lb ed="#V" n="29" break="no"/>bus constans, est medium ad obtinendam
+            gratia<lb ed="#V" n="30" break="no"/>tiam, qui est eius vltimus finis: &amp; ideo
+            contes<lb ed="#V" n="31" break="no"/>sio quae cadit sub praeceptum est illa, cui
+            iudi<lb ed="#V" n="32" break="no"/>cio sacerdotis debet adiungi absolutio: adeptio
+            <lb ed="#V" n="33"/>autem gratiae non cadit sub praecepto:
+            Quam<lb ed="#V" n="34" break="no"/>obrem confessio informis, quam quis putat
+            es<lb ed="#V" n="35" break="no"/>se legitimam: potest esse valida.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2112">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> secundo probatur conclusio per
+            similitudi<lb ed="#V" n="37" break="no"/>nem ad baptismum, &amp; alia sacramenta: nam
+            <lb ed="#V" n="38"/>bapuismus ob id est validus etiam dum a ficto
+            <lb ed="#V" n="39"/>recipitur: quod suscipitur totum
+            sacramen<lb ed="#V" n="40" break="no"/>tum cum materia, &amp; forma. Atqui si eum, qui
+            <lb ed="#V" n="41"/>baptismum petit, constaret esse in peccato,
+            <lb ed="#V" n="42"/>cuius obicem opponeret gratiae, nullatenus
+            <lb ed="#V" n="43"/>esset baptizandus, licet si re vera baptizetur
+            <lb ed="#V" n="44"/>cum legitima intentione, vel quia poenitens
+            <lb ed="#V" n="45"/>obicem suum celat, 'vel quia sacerdos errando
+            <lb ed="#V" n="46"/>baptizat, sit nihilominus validus. Pari ergo
+            iu<lb ed="#V" n="47" break="no"/>re confessio informis non est valida nisi, vel
+            <lb ed="#V" n="48"/>ex ignorantia sacerdotis, aut poenitentis
+            abso<lb ed="#V" n="49" break="no"/>lutio accedat. Sed est discrimen, quod quia in
+            <lb ed="#V" n="50"/>baptismo nulla requiritur confessio licet qui
+            <lb ed="#V" n="51"/>baptizatur maligne occultaret suam fictionem
+            <lb ed="#V" n="52"/>nihilomiaus sacramentum teneret: hic vero
+            <lb ed="#V" n="53"/>minime, quia confessio trunca tunc esset &amp;
+            di<lb ed="#V" n="54" break="no"/>midiata. Tertio. Praeceptum contritionis, vt
+            <lb ed="#V" n="55"/>dictum est, simul currit cum confetsione,
+            prae<lb ed="#V" n="56" break="no"/>sertim tempore, quo ab ecclesia iussa est
+            conses<lb ed="#V" n="57" break="no"/>sio. Q uan tunc requiritur, vt qui confitetur,
+            <lb ed="#V" n="58"/>cum dolorem habeat, vel sacerdotis iudicio
+            ha<lb ed="#V" n="59" break="no"/>bere putetur, qui cum sacramento sufficit: per
+            <lb ed="#V" n="60"/>illum nanque dolorem arbitror tunc impleri
+            <lb ed="#V" n="61"/>contritionis praeceptum. Igitur qui non
+            cense<lb ed="#V" n="62" break="no"/>tur absolutione indignus, praeceptum
+            contri<lb ed="#V" n="63" break="no"/>tionis non implet, atque adeo, nec confessionis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2176">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Quod eadem fit in praesentiarum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sententia Sancti Thomae probatur. Primo ex eius
+            <lb ed="#V" n="66"/>loquendi modo. s: quod confessio informis
+            re<lb ed="#V" n="67" break="no"/>cedente fictione suum habet effectum: vbi
+            in<lb ed="#V" n="68" break="no"/>sinuat contessionem informem esse materiam
+            <lb ed="#V" n="69"/>sacramenti per absolutionem: alioqui nunquam
+            <lb ed="#V" n="70"/>sortiretur effectum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2197">
+            Item id colligitur ex eius
+            <lb ed="#V" n="71"/>ratione. Ait quippe conses sionem informem
+            pos<lb ed="#V" n="72" break="no"/>se esse validam, quia alias, cum nullus sciat
+            cha<lb ed="#V" n="73" break="no"/>ritatem habere, nunquam homo sciret se esse
+            <lb ed="#V" n="74"/>confessum: totum ergo defectum ponit in
+            de<lb ed="#V" n="75" break="no"/>sectu gratir, non in defectu absolutionis: nam
+            <lb ed="#V" n="76"/>qui scit se non essu absolutum, nil mirum si sciat
+            <lb ed="#V" n="77"/>de non legitime esse confessum. Nullum ergo
+            <lb ed="#V" n="78"/>dubium, quin S. Thom, nunquam censuerit
+            con<lb ed="#V" n="79" break="no"/>festionem informem esse validam, nisi cui adsit
+            <lb ed="#V" n="80"/>absolutio, &amp; ita tenendum. Vnde ad primum
+            <lb ed="#V" n="81"/>argumentum negatur, confitentem facere
+            quan<lb ed="#V" n="82" break="no"/>tum debet, quousque sic confiteatur, vt iudicio
+            <lb ed="#V" n="83"/>sacerdotis absoluatur. Nam quamuis omnes
+            <lb ed="#V" n="84"/>dum confitentur accusent se non fecisse
+            diligen<lb ed="#V" n="85" break="no"/>tiam, neque esse pro dignitate paratos, illud
+            ta<lb ed="#V" n="86" break="no"/>men non est consuetum intelligi, nisi ad
+            exag<lb ed="#V" n="87" break="no"/>gerandam humlitatem, &amp; reuerentiam, quae
+            sa<lb ed="#V" n="88" break="no"/>cramento debetur: quo igitur verbo non
+            obstan<lb ed="#V" n="89" break="no"/>te censetur poenitens digne accedere. Ad
+            ca<lb ed="#V" n="90" break="no"/>nonem, Omnis vtriusque sexus respondetur, quod
+            li<lb ed="#V" n="91" break="no"/>cet quandoque; poenitenti sacerdos const lat
+            abstine<lb ed="#V" n="92" break="no"/>re ab eucharistia in tempus, non inde colligitur,
+            <lb ed="#V" n="93"/>quod non eum tunc absoluat. Nam aliae causae
+            interce<lb ed="#V" n="94" break="no"/>dere possunt abstinendi. Secum do, licet aliqua
+            cau<lb ed="#V" n="95" break="no"/>sa interueniat differendi absolutione, non
+            sub<lb ed="#V" n="96" break="no"/>inde fit consequens, vt confessio sine absolutio
+            <lb ed="#V" n="97"/>ne sit praecepti impletiua, imo contrarium in
+            fa<lb ed="#V" n="98" break="no"/>uorem praesentis conclusionis elicitur. Enimuero
+            <lb ed="#V" n="99"/>quoties absolutio differtur, nullus arbitratur se
+            <lb ed="#V" n="100"/>satisfecisse praecepto quousque ex consilio
+            sacer<lb ed="#V" n="101" break="no"/>dotis occasiones peccandi auferant, &amp; tandem
+            ab<lb ed="#V" n="102" break="no"/>soluatur. Hic enim est mos vniuersalis ecclesiae,
+            <lb ed="#V" n="103"/>quo praedicta conclusio solide confirmatur.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2271">
+            <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Decretum vero canonis. quod quidam, quo
+            <lb ed="#V" n="105"/>nonnulli existimant, confessionem illam
+            impoe<lb ed="#V" n="106" break="no"/>nitentis recipi tanquam praecepti impletiuam:
+            <lb ed="#V" n="107"/>plane mihi videtur, falno aliorum iudicio,
+            con<lb ed="#V" n="108" break="no"/>trartum docere. Verba enim de creti sunt.
+            Eo<lb ed="#V" n="109" break="no"/>rum confessionem (. s. non valentium
+            abitine<lb ed="#V" n="110" break="no"/>re ) recipere debes: &amp; eis de criminibus
+            consi<lb ed="#V" n="111" break="no"/>lium exhibere, quia licet non sit vera eiusmodi
+            <lb ed="#V" n="112"/>poenitentia, admittenda tamen est eorum
+            con<lb ed="#V" n="113" break="no"/>festio, &amp; crebris, &amp; salubribus monitis
+            poeni<lb ed="#V" n="114" break="no"/>tentia indicenda. Intelligit ergo textus, illam
+            <lb ed="#V" n="115"/>non esse poenitentiam, quae fieri debet
+            secun<lb ed="#V" n="116" break="no"/>dum praescriptum ecclesiae sed esse vtilem, tum
+            <lb ed="#V" n="117"/>propter humilitatem, verecundiam &amp;
+            obedien<lb ed="#V" n="118" break="no"/>tiam, tum etiam vt homo inducatur ad legitimam
+            <lb ed="#V" n="119"/>faciendam confessionem, quam secundum titum
+            <lb ed="#V" n="120"/>ecclesiae tenetur facere.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2312">
+            Quare ille non
+            pro<lb ed="#V" n="121" break="no"/>prie est ficus, quia suum expandit pectus.
+            Ne<lb ed="#V" n="122" break="no"/>que petit absolui. Ex his ergo colligere
+            quis<lb ed="#V" n="123" break="no"/>que poust casus, quibus vsu venire potest, vt
+            <lb ed="#V" n="124"/>confessio iuxta sententiam D. Thom. in
+            praeceden<lb ed="#V" n="125" break="no"/>ti articulo. Plures enim in praesata quaestione
+            <lb ed="#V" n="126"/>Caietan. atque alij congerunt. Primus quem
+            il<lb ed="#V" n="127" break="no"/>le ponit est, quando quis dolet, &amp; odio habet
+            <lb ed="#V" n="128"/>peccatum, sed non supra omnc odibile, yt pio
+            <pb ed="#V" n="332-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ponat pro nulla re mundi iterum peccare. Et
+            co<lb ed="#V" n="2" break="no"/>gitat plerosque sie confiteri, non tamen
+            obtint<lb ed="#V" n="3" break="no"/>re gratiam, licet adimpleant praeceptum. At
+            ve<lb ed="#V" n="4" break="no"/>ro non sic auderem conturbare conscientias,
+            <lb ed="#V" n="5"/>quia illae comparationes non sunt factum
+            neces<lb ed="#V" n="6" break="no"/>sariae, vt dist. praeceden. qui 2. dicebamus, sed sat
+            <lb ed="#V" n="7"/>est absolute dolere de offensa Dei, vt confessio
+            <lb ed="#V" n="8"/>sit fructuosa. Primus igitur casus est ille
+            supe<lb ed="#V" n="9" break="no"/>rius positus, dum quis putat se secisse
+            sufficien<lb ed="#V" n="10" break="no"/>tem diligentiam, quae tamen non fuit sufficiens,
+            <lb ed="#V" n="11"/>sed tamen cum sua credulitate absoluit eum
+            sa<lb ed="#V" n="12" break="no"/>cerdos. Iam enim diximus contra Ioannem
+            <lb ed="#V" n="13"/>Maior. quod credulitas haec potest quandoque
+            <lb ed="#V" n="14"/>excusare hominem a noua culpa, licet peccata
+            <lb ed="#V" n="15"/>non deleat, &amp; nunc etiam adiicimus, quod nec
+            <lb ed="#V" n="16"/>sacramentum cum tali credulitate sufficit:
+            prae<lb ed="#V" n="17" break="no"/>terquam quod potest esse culpabilis ignorantia, &amp;
+            <lb ed="#V" n="18"/>tunc ipsa confessio erit peccatum, &amp;
+            nihilomi<lb ed="#V" n="19" break="no"/>nus si tam poenitens, quam sacerdos putant
+            suf<lb ed="#V" n="20" break="no"/>ficientem fuisse diligentiam, potest absolutio
+            <lb ed="#V" n="21"/>subsequi, infructuosa tamen. Secundus casus
+            <lb ed="#V" n="22"/>est, dum quis accedit cum dolo, putans se
+            habe<lb ed="#V" n="23" break="no"/>re legitimum propositum abstinendi, &amp; tamen
+            <lb ed="#V" n="24"/>illud vere non habet, sed tantum conditionale,
+            <lb ed="#V" n="25"/>vellem, si bono modo possem abstinere a
+            pec<lb ed="#V" n="26" break="no"/>cato, quale est impoenitentium propositum.
+            <lb ed="#V" n="27"/>Quando enim attritio hac infirmitate
+            proposi<lb ed="#V" n="28" break="no"/>ti claudicat, licet absolutio accedat, nunquam
+            <lb ed="#V" n="29"/>tamen sufficit ad gratiam. Nam quicquid sit
+            <lb ed="#V" n="30"/>de dolore, propositum tamen semper debet
+            es<lb ed="#V" n="31" break="no"/>se absolutum. Et hoc forsitan Caietanus
+            appel<lb ed="#V" n="32" break="no"/>lauit odium peccati, sed non supra omne
+            odibi<lb ed="#V" n="33" break="no"/>le. Atque hoc genus informis consestionis
+            ve<lb ed="#V" n="34" break="no"/>reor, ne sit multum frequens in vulgo. Quare
+            <lb ed="#V" n="35"/>in legitimo proposito persuadendo deberent
+            <lb ed="#V" n="36"/>sacerdotes sedulo insudare.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2414">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Atqui meminisse oportet ex superioribus
+            con<lb ed="#V" n="38" break="no"/>tritionem ab attritione nulla intensione
+            dis<lb ed="#V" n="39" break="no"/>ferre, sed solum obiecto: detestatio enim
+            pec<lb ed="#V" n="40" break="no"/>cati sub ratione offensae Dei sub quacunque in
+            <lb ed="#V" n="41"/>tentione est contritio, quae si fiat per speciale
+            <lb ed="#V" n="42"/>auxilium Dei, per se sufficit ad gratiam:
+            sive<lb ed="#V" n="43" break="no"/>ro per vires naturales, arbitror cum
+            sacramen<lb ed="#V" n="44" break="no"/>to satis esse, sicuti attritionem. Dolor vero
+            pec<lb ed="#V" n="45" break="no"/>cati propter poenas inferni, quantuncunque
+            in<lb ed="#V" n="46" break="no"/>tensus, non est nisi attritio. Est autem
+            poeniten<lb ed="#V" n="47" break="no"/>ti per quam difficile dignoscere, quando vnum
+            <lb ed="#V" n="48"/>habeat, quandoue alium dolorem. Et ideo con
+            <lb ed="#V" n="49"/>sessarii non debent ita multum incumbere, vt
+            <lb ed="#V" n="50"/>eum plebeijs poenitentibus discutiant, ex quo
+            <lb ed="#V" n="51"/>fonte eorum dolor nascatur, sed satis est cos ad
+            <lb ed="#V" n="52"/>mouere, quod debet nasci ex amore.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2452">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Scio quosdam nec sine probabilitate de
+            hu<lb ed="#V" n="54" break="no"/>iusmodi attritione distinguere, quae si sit
+            pro<lb ed="#V" n="55" break="no"/>ptet poenas inferni, sufficit cum sacramento:
+            <lb ed="#V" n="56"/>quia illic Deus timetur, vt vltor, &amp; inflictor
+            il<lb ed="#V" n="57" break="no"/>lerum poenarum: quum tamen dolor ex timore
+            <lb ed="#V" n="58"/>detrimentorum temporalium nascitur, vt timo
+            <lb ed="#V" n="59"/>se honoris, aut infamiz, aut mortis, aut
+            iactu<lb ed="#V" n="60" break="no"/>** bonorum, aiunt, neque cum sacramento
+            suf<lb ed="#V" n="61" break="no"/>ficere ad gratiam, tametsi confessio sit valida.
+            <lb ed="#V" n="62"/>At vero probabilius fortasse dicitur, quod cum
+            il<lb ed="#V" n="63" break="no"/>le umor sit bonus, quia illa sunt vere mala, &amp;
+            <lb ed="#V" n="64"/>a Deo, licet per causas naturales inflida: illa
+            at<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tritio dummodo existimetur contritio
+            adiun<lb ed="#V" n="66" break="no"/>co sacramento sufficit.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2487">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="68" break="no"/>tur, quod in confessione informi consideratur, &amp;
+            <lb ed="#V" n="69"/>ipsa confessio, quae est actus poenitentis, &amp;
+            ab<lb ed="#V" n="70" break="no"/>solutio, quae est actus sacerdotis. Concludit
+            igi<lb ed="#V" n="71" break="no"/>tur argumentum, quod sacerdos non debet
+            poeni<lb ed="#V" n="72" break="no"/>tentem absoluere, quem scit non esse idoneum,
+            <lb ed="#V" n="73"/>et gratiam recipiat, vt iam retro monstraui.
+            <lb ed="#V" n="74"/>mus. At vero confessio informis fit ex
+            motio<lb ed="#V" n="75" break="no"/>ne Dei, non quidem mouentis ad gratiam, sed
+            <lb ed="#V" n="76"/>confessionem iubentis: sicuti qui honorat
+            pa<lb ed="#V" n="77" break="no"/>rentes in peccato mortali, illud ex motione
+            <lb ed="#V" n="78"/>Dei, hoc est, iussu eius facit. Et ideo si putat se
+            <lb ed="#V" n="79"/>esse dispositum, &amp; absoluitur, praeceptum
+            im<lb ed="#V" n="80" break="no"/>plet quo ad substantiam, sicut qui fictus
+            bapti<lb ed="#V" n="81" break="no"/>zatur, licet neutrum impleatur ad intentionem
+            <lb ed="#V" n="82"/>praecipientis.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2525">
+            Ad secundum argumentum
+            con<lb ed="#V" n="83" break="no"/>ceditur per confessionem informem impleri
+            prae<lb ed="#V" n="84" break="no"/>ceptum confessionis, non solum ecclesiasticum,
+            <lb ed="#V" n="85"/>verum etiam diuinum quantum ab substantiam
+            <lb ed="#V" n="86"/>actus. Nam ecclesiasticum est diuini
+            determina<lb ed="#V" n="87" break="no"/>tio. Quod si arguas, intentio Dei iubentis
+            con<lb ed="#V" n="88" break="no"/>fessionem fuit, vt per iptam homo in eius
+            gratia<lb ed="#V" n="89" break="no"/>tiam reconcilietur: ergo absque illo non
+            imple<lb ed="#V" n="90" break="no"/>tur praeceptum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2545">
+            Respondetur, argumentum
+            con<lb ed="#V" n="91" break="no"/>cludere, quod non impletur ad intentionem, &amp;
+            fi<lb ed="#V" n="92" break="no"/>nem praecipientis, sed tamen quia finis non
+            ca<lb ed="#V" n="93" break="no"/>dit sub praecepto, impletur quantum ad tubstan
+            <lb ed="#V" n="94"/>tiam. Ex his aute contra illa quae dicta sunt,
+            <lb ed="#V" n="95"/>exurgit argumentum. Per opus, quod est
+            pecca<lb ed="#V" n="96" break="no"/>tum, non impletut praeceptum, vel Dei, vel
+            ec<lb ed="#V" n="97" break="no"/>clesix, quae in suis praeceptis authoritate Der
+            vti<lb ed="#V" n="98" break="no"/>tur: qui autem vel sciens, vel ex erassa
+            ignoran<lb ed="#V" n="99" break="no"/>tia facit confessionem informem peccat, ergo per
+            il<lb ed="#V" n="100" break="no"/>lam quae est peccatum, non implet praeceptum.
+            <lb ed="#V" n="101"/>Hoc argumentum loco citato Adrianus q. 4.
+            <lb ed="#V" n="102"/>de confessione nepare conuincitur, vllam
+            con<lb ed="#V" n="103" break="no"/>fessionem informem esse inualidam. Et pariter
+            <lb ed="#V" n="104"/>dicit, quod qui indigne suscipit eucharistiam in
+            pa<lb ed="#V" n="105" break="no"/>schate, non satisfacit praecepto ecclesiae.
+            Quin<lb ed="#V" n="106" break="no"/>uero eo prorumpit vt dicat, vt qui soluit aes alit,
+            <lb ed="#V" n="107"/>num co animo, vt creditor eo male vtatur, non
+            <lb ed="#V" n="108"/>soluit praeceptum iustitiɇ.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2588">
+            At vero negatur in
+            <lb ed="#V" n="109"/>primis illa eius maxima, imo per peccatum
+            mot<lb ed="#V" n="110" break="no"/>tale potest quantum ad substantiam impleri
+            prae<lb ed="#V" n="111" break="no"/>ceptum. Vt, dum quis vadit ad audiendum
+            fa<lb ed="#V" n="112" break="no"/>crum die festo intentione furandi: si vere
+            au<lb ed="#V" n="113" break="no"/>dit, praeceptum implet, quanquam intentio etus
+            <lb ed="#V" n="114"/>grauius peccatum sit, quam fuisse omissio
+            prae<lb ed="#V" n="115" break="no"/>cepti. Et negare, quod qui malo fine soluit
+            de<lb ed="#V" n="116" break="no"/>bitum creditori, non satisfaciat praecepto
+            iusti<lb ed="#V" n="117" break="no"/>tiae, est rem inopinabilem dicere. Idem ergo
+            <lb ed="#V" n="118"/>contingere potest in confessione, dum quis vel
+            <lb ed="#V" n="119"/>non fecit diligentiam sufficientem, vel non
+            ha<lb ed="#V" n="120" break="no"/>bet sufficiens propositum, putat nihilominus
+            <lb ed="#V" n="121"/>digne accedere, tanta enim potest esse
+            ignoran<lb ed="#V" n="122" break="no"/>tia, vt peccet accedendo, &amp; nihilominus
+            satissa<lb ed="#V" n="123" break="no"/>ciat praecepto. Quando vero sciens accedit
+            in<lb ed="#V" n="124" break="no"/>dispositus, si fictionem oc cultet, non implet
+            pre<lb ed="#V" n="125" break="no"/>ceptum: quia dimidiat confessionem. Si vero
+            <lb ed="#V" n="126"/>adit praelatum suum non intentione, vt
+            absol<lb ed="#V" n="127" break="no"/>uatur, sed vt audita confessione consilium et, &amp;
+            <lb ed="#V" n="128"/>remedium adhibeat, iuxta tenorem capituli,
+            <pb ed="#V" n="333-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Quod quidam. non peccat nouo peccato, imo
+            <lb ed="#V" n="2"/>facit actum obedientiae, &amp; prudentiae, remedium
+            <lb ed="#V" n="3"/>procurando. Et idem est de praecepto
+            cuchari<lb ed="#V" n="4" break="no"/>stiae. Si enim quis accedit, putans se bona fide
+            <lb ed="#V" n="5"/>accedere quanquam fallatur, neque grati-m
+            re<lb ed="#V" n="6" break="no"/>cipiat, satisfacit praecepto. Si vero manifeste
+            sci<lb ed="#V" n="7" break="no"/>ret in peccato accedere, non solum
+            lacrilegium<lb ed="#V" n="8" break="no"/>committeret indigne sumens, verum nec
+            satis<lb ed="#V" n="9" break="no"/>faceret praecepto: non solum quia obicem op
+            <lb ed="#V" n="10"/>ponit gratiae: sed quia excellentia dignitatis
+            il<lb ed="#V" n="11" break="no"/>lius sacramenti singulari ratione exigit
+            acce<lb ed="#V" n="12" break="no"/>dentis dignitatem: &amp; ideo qui aliter accederet,
+            <lb ed="#V" n="13"/>contemneret potius, quam impleret praeceptum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2666">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Tertio argumento mouetur Syluestr. verb.
+            <lb ed="#V" n="15"/>confessio. 5. 7. vt dicat, confessonem, quae
+            prin<lb ed="#V" n="16" break="no"/>cipaliter fit propter inanem gloriam, non esse
+            <lb ed="#V" n="17"/>validam, nec per illam impleri ecclesiae
+            prae<lb ed="#V" n="18" break="no"/>ceptum. Nam de essentia confessionis est, vt fiat
+            <lb ed="#V" n="19"/>spe veniae. Nihilominus respondetur primo.
+            <lb ed="#V" n="20"/>quod licet tulis confessio non, sit actus virtutis,
+            <lb ed="#V" n="21"/>quia est peccatum veniale, tamen quia peccatum
+            <lb ed="#V" n="22"/>veniale non est obex gratiae, fieri potest, vt non
+            <lb ed="#V" n="23"/>solum illa confessio sit valida, si alium non
+            <lb ed="#V" n="24"/>habeat effectum, verum &amp; absolutio sit
+            fru<lb ed="#V" n="25" break="no"/>ctuosa. Quoniam nil obstat, quominus quis
+            pos<lb ed="#V" n="26" break="no"/>sit spe veniae obtinendae, &amp; gratiae habendae
+            con<lb ed="#V" n="27" break="no"/>fiteri &amp; nihilominus id simul faciat ob vanam
+            <lb ed="#V" n="28"/>gloriam. Quando vero adiungitur finis
+            morta<lb ed="#V" n="29" break="no"/>lis, longe alia ratio est: quia tunc neque
+            attri<lb ed="#V" n="30" break="no"/>tionis iatio interuenit. cum neq, sit verus
+            do<lb ed="#V" n="31" break="no"/>lor, nec absolutum propositum: quare
+            conses<lb ed="#V" n="32" break="no"/>sio iuxta ca quae dicta sunt non est valida.!
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2711">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Quartum mihi argumentum maiorem
+            diffi<lb ed="#V" n="34" break="no"/>cultatem affert, propter verbum S. Thom. quo
+            <lb ed="#V" n="35"/>quibusdam videri potest huius fuisse
+            senten<lb ed="#V" n="36" break="no"/>tiae, vt confessio informis recedente fictione
+            <lb ed="#V" n="37"/>suum sortiatur effectum, sicut de baptismo
+            asse<lb ed="#V" n="38" break="no"/>rit Augustin. Veruntamen haec opinio neque
+            <lb ed="#V" n="39"/>clare est S. Thom. neque solida ratone fulcitur.
+            <lb ed="#V" n="40"/>Primum enim, vbi confessioni non
+            adiungi<lb ed="#V" n="41" break="no"/>tur absolutio, quia non est sacramentum,
+            nul<lb ed="#V" n="42" break="no"/>lum vnquam potest habere fructum.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2736">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> secundo etiam si confessio sit informis per
+            <lb ed="#V" n="44"/>ignorantiam adiuncta absolutione, vt
+            explica<lb ed="#V" n="45" break="no"/>tum est, non est cur recedente fictione gratiam
+            <lb ed="#V" n="46"/>conferat, quia vt dist. 6. quaest. 1. artic. 8.
+            osten<lb ed="#V" n="47" break="no"/>dere nitebamur, priuilegium hoc August. vni
+            <lb ed="#V" n="48"/>duntaxat baptismo tribuit, ia eo canon. tune
+            <lb ed="#V" n="49"/>valere. de consecrat. distinct. 4. Et ratio est, vt
+            <lb ed="#V" n="50"/>illic diximus, non quia Imprimat characterem:
+            <lb ed="#V" n="51"/>alioqui, &amp; confirmationi &amp; ordini etiam
+            con<lb ed="#V" n="52" break="no"/>grueret: sed quia patres sic verbum Christi
+            in<lb ed="#V" n="53" break="no"/>tellexerunt, Nisi quis renatus fuerit ex aqua &amp;
+            <lb ed="#V" n="54"/>spiritu sancto, &amp;c. vt originale non nisi solius
+            <lb ed="#V" n="55"/>baptismi virtute remittatur: inde nanque
+            colle<lb ed="#V" n="56" break="no"/>gerunt, vt baptismus ficte receptus recedente
+            <lb ed="#V" n="57"/>fictione gratiam conferat, quia originale
+            remit<lb ed="#V" n="58" break="no"/>titur, &amp; quae cum eo praecesserant mortalia, haec
+            <lb ed="#V" n="59"/>autem ratio in nullo alio sacramento
+            reperi<lb ed="#V" n="60" break="no"/>tur. Vnde Sanctus Thomas licet in quarto fuerit de hac
+            <lb ed="#V" n="61"/>re varie locutus, nam dist. 4. quaest.;. artic. 2.
+            <lb ed="#V" n="62"/>idem priuilegium videtur tribuere omnibus
+            <lb ed="#V" n="63"/>sacramentis imprimentibus characterem: &amp;
+            <lb ed="#V" n="64"/>hic ctiam sacramento poenitentiae: tamen. 3.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>part. q. 69. artic. 10. soli baptismo illud videtur
+            <lb ed="#V" n="66"/>ascribere: eo quod est quaedam regeneratio,
+            <lb ed="#V" n="67"/>per quam originale tollitur. Dum autem
+            sacra<lb ed="#V" n="68" break="no"/>mentum poenitentiae absque gratia ficte
+            susci<lb ed="#V" n="69" break="no"/>pitur, contritio postea, &amp; etiam iterata
+            confes<lb ed="#V" n="70" break="no"/>sio sufficit ad delendum non solum peccatum
+            <lb ed="#V" n="71"/>illud fictionis: verum omnia tquae confessione
+            <lb ed="#V" n="72"/>iuformi fuerat homo confessus, ergo non
+            opu<lb ed="#V" n="73" break="no"/>est, vt sacramentum praecedens tunc gratiam
+            <lb ed="#V" n="74"/>conferat. Nam baptismus, vt diximus, qua illa
+            <lb ed="#V" n="75"/>sola causa, quod nec originale neque peccata
+            ba<lb ed="#V" n="76" break="no"/>ptismum praecedentia possunt per aliud
+            sacra<lb ed="#V" n="77" break="no"/>mentum remitti, &amp; ipse non est iterabilis,
+            inci<lb ed="#V" n="78" break="no"/>pit, vt ait Augustinus recedente fictione tunc
+            vale<lb ed="#V" n="79" break="no"/>re. De peccatis vero, quae in confessione
+            infor<lb ed="#V" n="80" break="no"/>mi non delentur non est eadem ratio: quia
+            pos<lb ed="#V" n="81" break="no"/>sunt per aliam confessionem in re, vel in voto
+            <lb ed="#V" n="82"/>deleri. Vnde ad Sanct. Thom. respondetur
+            <lb ed="#V" n="83"/>primum, quod fortasse loquebatur in 4 cum
+            com<lb ed="#V" n="84" break="no"/>muni vulgo, quod quidem in summa correxit,
+            <lb ed="#V" n="85"/>&amp; correxisset clarius, si huc usque peruenisset.
+          </p>
+          <p xml:id="ddsliv-a3iz4n-d1e2835">
+            Se<lb ed="#V" n="86" break="no"/>cundo respondetur, quod non videtur idem
+            tri<lb ed="#V" n="87" break="no"/>buisse huic sacramento quod baptismo: ait enim
+            <lb ed="#V" n="88"/>quod quamuis tunc confessus non percipiat
+            absolu<lb ed="#V" n="89" break="no"/>tionis fructum, tamen recedente fictione
+            reci<lb ed="#V" n="90" break="no"/>pere incipiet, sicut est in aliis sacramentis. De
+            <lb ed="#V" n="91"/>aliis autem sacramentis non imprimentibus
+            <lb ed="#V" n="92"/>characterem nullibi hoc ipse opinatus est, sed
+            <lb ed="#V" n="93"/>Capreol. &amp; Paludan. qui fictitium illum
+            orna<lb ed="#V" n="94" break="no"/>tum per sacramentum hoc imprimi
+            autu<lb ed="#V" n="95" break="no"/>mant, illum gratiae fructum recedente
+            fictio<lb ed="#V" n="96" break="no"/>ne, &amp; hic quoque fingunt. Attamen S. Tho.
+            <lb ed="#V" n="97"/>vt arbitror, non aliud sibi vult, quam quod
+            rece<lb ed="#V" n="98" break="no"/>dente fictione per contritionem incipiat
+            ho<lb ed="#V" n="99" break="no"/>mo habere gratiam, &amp; remissionem
+            peccato<lb ed="#V" n="100" break="no"/>rum, quam non habuit per prius sacramentum:
+            <lb ed="#V" n="101"/>&amp; si iterum confiteatur, habebit etiam gradum
+            <lb ed="#V" n="102"/>sacramentalem gratiae, similem illi, quem
+            ha<lb ed="#V" n="103" break="no"/>buisset per primum sacramentum. Nunquam
+            <lb ed="#V" n="104"/>tamen cundem numero.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 45, Quaestio 3</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 45, Quaestio 3</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="204-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3h5uj"><!-- l4d45q3 -->
+        <head xml:id="ddsliv-b3h5uj-Hd1e101">Quaestio 3</head>
+        <head xml:id="ddsliv-b3h5uj-Hd1e103" type="question-title">De orandis sanctis</head>
+        <p xml:id="ddsliv-b3h5uj-d1e106">
+          <lb ed="#V" n="40"/>DE ORANDI
+          <lb ed="#V" n="41"/>sanctis.
+          <lb ed="#V" n="42"/>QVAESTIO. III.
+        </p>
+        <div xml:id="ddsliv-b3h5uj-Dd1e115">
+          <head xml:id="ddsliv-b3h5uj-Hd1e117">Articulus 1</head>
+          <head xml:id="ddsliv-b3h5uj-Hd1e119" type="question-title">Utrum sancti sint a nobis orandi</head>
+          <p xml:id="ddsliv-b3h5uj-d1e122">
+            <lb ed="#V" n="43"/>ARTICVLVS I.
+            <lb ed="#V" n="44"/>Vtrum sancti sint a nobis orandi.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e129">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="initial"/> Ertia haec quaestio, de
+            oran<lb ed="#V" n="46" break="no"/>dis sanctis adhiberi hic
+            so<lb ed="#V" n="47" break="no"/>lita est, ut simul cum
+            suf<lb ed="#V" n="48" break="no"/>fragiis quibus nos
+            existen<lb ed="#V" n="49" break="no"/>tes in purgatorio iuuamus,
+            <lb ed="#V" n="50"/>orationes componamus,
+            qui<lb ed="#V" n="51" break="no"/>bus nobis uicissim sancti
+            suf<lb ed="#V" n="52" break="no"/>fragantur. At uero quoniam materia haec
+            <lb ed="#V" n="53"/>de oratione non est loci huius propria, sed
+            <lb ed="#V" n="54"/>ad materiam spectat religionis, de qua ideo
+            <lb ed="#V" n="55"/>D. Thomas. 2. 2. quaestione. 83. locupletis sime
+            <lb ed="#V" n="56"/>dist eruit, solam hanc particulam de orandis
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="57"/>sanctis hie breuiter disputabimus. Est ergo
+            pri<lb ed="#V" n="58" break="no"/>mus articulus, utrum sancti sint orandi. Et
+            a<lb ed="#V" n="59" break="no"/>guitur a parte negatiua. Vanum est illos
+            ora<lb ed="#V" n="60" break="no"/>re qui nostras non audiunt orationes, sancti
+            <lb ed="#V" n="61"/>uero nec nobiscum conuersantur, nec nos
+            exau<lb ed="#V" n="62" break="no"/>dire possunt: ergo uanum est cum illis nos
+            o<lb ed="#V" n="63" break="no"/>rando colloqui. Minorem Augustinus un
+            li<lb ed="#V" n="64" break="no"/>bro, de cura pro mortuis gerenda: multis id ut
+            <lb ed="#V" n="65"/>detur probare. Inducens enim illud Isaiae. 61.
+            <lb ed="#V" n="66"/>Pater noster es, &amp; Abraham nesciuit nos, &amp;
+            <lb ed="#V" n="67"/>Israel ignorauit nos, hoc pacto colligit. Si
+            tan<lb ed="#V" n="68" break="no"/>ti patriarchae quid erga populum ab eis
+            pro<lb ed="#V" n="69" break="no"/>creatum ageretur ignorauerunt, quomodo
+            <lb ed="#V" n="70"/>mortui uiuoru rebus arq actibus
+            cognoscen<lb ed="#V" n="71" break="no"/>dis adiuuandisque miscentur? Quasi dicat nullo
+            <lb ed="#V" n="72"/>modo. Idemque confirmat ex historia iusti
+            Io<lb ed="#V" n="73" break="no"/>siae. 4. Regu. 22. quem Deus morte praeuenit, ne
+            <lb ed="#V" n="74"/>mala gentis suae uideret.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e200">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Non opus est amicos
+            <lb ed="#V" n="76"/>principis a iure, qui pro nobis interpellent, nisi
+            <lb ed="#V" n="77"/>quia eos, aut clementiores arbitramur quam
+            <lb ed="#V" n="78"/>principem ipsum, in nos magis propensos, Deus
+            <lb ed="#V" n="79"/>autem infinitum clementior est in nos quam
+            <lb ed="#V" n="80"/>onnes sancti, &amp; paratior nobis suppetias ire,
+            <lb ed="#V" n="81"/>quippe, qui ut habetur Apocalyps. 3. ad ostium
+            <lb ed="#V" n="82"/>nostrum semper assistit pulsans, ergo nihil opus
+            <lb ed="#V" n="83"/>est sanctos inter ipsum &amp; nos interponere. imo
+            <lb ed="#V" n="84"/>uidemur iniuriam illi irrogare, dum per alios
+            <lb ed="#V" n="85"/>impetrare cogitamus, quod ipse paratissimus
+            <lb ed="#V" n="86"/>est nobis conferre.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e231">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur, Alium quemuis mediatorem
+            <lb ed="#V" n="88"/>inter nos &amp; Deum agnoscere, haeresis est
+            con<lb ed="#V" n="89" break="no"/>tra illud Pauli. 1. ad Timot. 2. Vnus Deus, unus
+            <lb ed="#V" n="90"/>&amp; mediator Dei &amp; hominum, homo Christus
+            le<lb ed="#V" n="91" break="no"/>sus, qui dedit redemptionem semetipsum pro
+            om<lb ed="#V" n="92" break="no"/>nibus. Quicunque autem diuum aliquem precatur,
+            <lb ed="#V" n="93"/>qui pro ipso apud Deu intercedat, uidetur
+            di<lb ed="#V" n="94" break="no"/>uum illum facere mediatorem, ergo illud
+            hareti<lb ed="#V" n="95" break="no"/>cum est, tantum abest, ut sit licitum. Et
+            confirma<lb ed="#V" n="96" break="no"/>tur ex uerbo ipsius. Quicquid petieritis patrem
+            <lb ed="#V" n="97"/>in nomine meo dabit uobis. Non dicit in
+            nomi<lb ed="#V" n="98" break="no"/>ne alius cuiuspiam, sed in nomine meo.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e261">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Quarto arguitur. Sancti iam sunt extra uiam
+            <lb ed="#V" n="100"/>merendi aut demerendi: ergo quamuis iusti in
+            <lb ed="#V" n="101"/>hac uita mutuis se inuicem apud Deum
+            ora<lb ed="#V" n="102" break="no"/>tionibus iuuare queant, tamen postquam sunt in
+            <lb ed="#V" n="103"/>patria, minime eandem habent potestatem.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e275">
+            <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Incontrarium autem est illud Iob. 5. Voca
+            <lb ed="#V" n="105"/>si est qui tibi respondeat, &amp; ad aliquem
+            sancto<lb ed="#V" n="106" break="no"/>rum conuertere. Super quo loco ait Gregorius.
+            <lb ed="#V" n="107"/>Vocare nostrum est humili Deum prece
+            depo<lb ed="#V" n="108" break="no"/>scere, ergo ad propitiandum Deo, sanum est
+            <lb ed="#V" n="109"/>sanctos interponere. De hac quaestione
+            uetu<lb ed="#V" n="110" break="no"/>stissima est haeresis orationes negansium,
+            qui<lb ed="#V" n="111" break="no"/>bus sanctorum charitate pulsamus. Fuit enim
+            <lb ed="#V" n="112"/>uetustissimus Eustachius, qui primus reperitur
+            <lb ed="#V" n="113"/>huius haerestos author, de qua fuit in concilio
+            <lb ed="#V" n="114"/>Gangrensi condemnatus. Quae subinde haeresis
+            <lb ed="#V" n="115"/>per Vigilantium reuixit, &amp; contra ipsum de
+            ea<lb ed="#V" n="116" break="no"/>dem re bis scripsit abunde Hieronymus.
+            Post<lb ed="#V" n="117" break="no"/>modum uero Valdenses eandem haeresim
+            su<lb ed="#V" n="118" break="no"/>scitarunt, ac subinde VVitcleff protegit.
+            Atq<lb ed="#V" n="119" break="no"/>illa tandem haereticorum progenies usque ad
+            <lb ed="#V" n="120"/>Lutherum propagata fuit. Et est haeresis
+            h<pb ed="#V" n="204-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>illius germana, quae contra uenerat ionem
+            san<lb ed="#V" n="2" break="no"/>dorum oblatrat. Bona enum pars uenerationis
+            <lb ed="#V" n="3"/>sanctorum est, illos, ¡ceu patronos nostros apud
+            <lb ed="#V" n="4"/>Deum agnoscere.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e326">
+            Quare qui sanctos erant, non
+            <lb ed="#V" n="5"/>possunt non eos uenerari, neque qui eos non,
+            ue<lb ed="#V" n="6" break="no"/>nerantur possunt precationibus adire. Summa
+            <lb ed="#V" n="7"/>argumentorum quibus utuntur, est illa quadrifi
+            <lb ed="#V" n="8"/>da, quam inter proponendum attulimus. Sed
+            <lb ed="#V" n="9"/>est haeresis etiam ipsa, qua ruplici nomine
+            dan<lb ed="#V" n="10" break="no"/>nanda. Etc, inquam, in sanctos contumeliosa,
+            <lb ed="#V" n="11"/>impia, blasphema, &amp; temeraria: quippe, quos
+            <lb ed="#V" n="12"/>negat &amp; miserias nostras cognoscere, &amp; earum
+            <lb ed="#V" n="13"/>unsereri, &amp; illo esse apud Deum, tum honore,
+            <lb ed="#V" n="14"/>tun etiam facultate, ut pro nobis apud ipsum
+            <lb ed="#V" n="15"/>interueniant. Ad quaestionem igitur unica
+            <lb ed="#V" n="16"/>conclusione resnondetur. Sanctos tanquam
+            patro<lb ed="#V" n="17" break="no"/>nos nostros orare, qui apud Deum nobis
+            suf<lb ed="#V" n="18" break="no"/>fragentur, religio est christiana, cui qui
+            recla<lb ed="#V" n="19" break="no"/>mat, haereticus est. Ad intellectu conclusionis
+            <lb ed="#V" n="20"/>notandum orationem bifariam alicui ofsetri.
+            <lb ed="#V" n="21"/>Vno modo, ut quasi per ipsum sit implenda,
+            <lb ed="#V" n="22"/>atque alio quasi per ipsum impetranda. Et
+            pri<lb ed="#V" n="23" break="no"/>mo quidem modo com stantis simum est, soli Deo
+            <lb ed="#V" n="24"/>uniuersas orationes nostras esse porrigendas.
+            <lb ed="#V" n="25"/>Et ratio est haec. Omnes orationes ad gratiam
+            <lb ed="#V" n="26"/>&amp; gloriam obtinendam relatas esse oportet.
+            Quic<lb ed="#V" n="27" break="no"/>quid enim Deum poscimus, aut hic finis esse
+            de<lb ed="#V" n="28" break="no"/>bet, aut medium ad huius consequutionem
+            re<lb ed="#V" n="29" break="no"/>tatu, hoc quippe est quod spiritus sanctos
+            ora<lb ed="#V" n="30" break="no"/>re nos docet, ut ad Roma. 8. ait Apostolus, &amp;
+            <lb ed="#V" n="31"/>de quo ait ipse, Quicquid petieritis patrem in
+            <lb ed="#V" n="32"/>nomine meo dabit uobis, quoniam gratia &amp;
+            glo<lb ed="#V" n="33" break="no"/>ria sunt, quas per suam nobis passionem
+            merca<lb ed="#V" n="34" break="no"/>tus est.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e394">
+            Vnde Iacobus non ait. Si quis uestrum
+            <lb ed="#V" n="35"/>re quacunque indiget postulet a Deo, sed si quis
+            <lb ed="#V" n="36"/>uestrum indiget sapientia, postulet a Deo qui
+            <lb ed="#V" n="37"/>dat omnibus affiuenter: &amp; non improperat: &amp;
+            <lb ed="#V" n="38"/>dabitur ei, postulet autem in fide mhil hae sitans.
+            <lb ed="#V" n="39"/>Vbi nomine sapientiae intelligit uirtutem &amp;
+            <lb ed="#V" n="40"/>gratiam Dei, quam absque, haesitatione petere
+            <lb ed="#V" n="41"/>debemus. Nam si quid aliud diuersum petamus,
+            <lb ed="#V" n="42"/>nescimus quid petamus Gratiae, autem &amp; glo.
+            <lb ed="#V" n="43"/>riaelsolus Deus est author, iuxta illud psalmi.
+            <lb ed="#V" n="44"/>Gratiam &amp; gloriam dabit dominus: ergo
+            uni<lb ed="#V" n="45" break="no"/>uersas ora iones, si rectae sint, soli Deo sunt per
+            <lb ed="#V" n="46"/>rigendae ac dirigendae, tanquam per ipsum
+            adim<lb ed="#V" n="47" break="no"/>plendɇ Quocirca de hoc orandi modo, non
+            lo<lb ed="#V" n="48" break="no"/>quitur nostra conclusio, sed de altero, quo
+            pre<lb ed="#V" n="49" break="no"/>ces ad quempiam dirigimus, tanquam per ipsum
+            <lb ed="#V" n="50"/>impetrandas. Quo sensu probatur haec ueritas,
+            <lb ed="#V" n="51"/>nempe, quod religio sit sanctos orare, non ut p
+            <lb ed="#V" n="52"/>ipsos oratrones nostrae Deo innotescant,
+            uelu<lb ed="#V" n="53" break="no"/>ti aulicos precamur, ut petitiones nostras in
+            re<lb ed="#V" n="54" break="no"/>gis notitiam deferant, sed ut Deus, qui illas prius
+            <lb ed="#V" n="55"/>agnoscit, precibus &amp; meritis ipsorum annues,
+            <lb ed="#V" n="56"/>id quod poscimus, largiatur nobis. Ordo nanque
+            <lb ed="#V" n="57"/>diuinae sapientiae secundum Dionysium. cap. 4.
+            <lb ed="#V" n="58"/>de coelesti hierarchia, esteut per superiora
+            infe<lb ed="#V" n="59" break="no"/>riora dispenset &amp; gubernet.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e451">
+            Quocirca, ut per
+            <lb ed="#V" n="60"/>coelestes oibes terrena ista fecundat, ita &amp; per
+            <lb ed="#V" n="61"/>superiores angelorum hierarchias, mysteria in
+            <lb ed="#V" n="62"/>ferioribus reuelat, &amp; per angelos docebat
+            pro<lb ed="#V" n="63" break="no"/>phetas, qui populum erudirent, &amp; in ecclesia
+            <lb ed="#V" n="64"/>per supaeriores praelatos influit in populum
+            sa<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>cramenta gratiae. Badem erpo ratione per
+            am<lb ed="#V" n="66" break="no"/>gelos &amp; foelices animas, quae in patria
+            triun<lb ed="#V" n="67" break="no"/>phartes requiescunt, res nostras, qui inde in
+            <lb ed="#V" n="68"/>hoc seculo peregrinamur, nobis saepe dispesat.
+            <lb ed="#V" n="69"/>Et cum per eandem uiam, qua a Deo
+            guberna<lb ed="#V" n="70" break="no"/>mur, debeamus in ipsum reduci: consentaneum
+            <lb ed="#V" n="71"/>est, ut ad eosdem sanctos angelos atque animas,
+            <lb ed="#V" n="72"/>qui diuina nobis, tam, uam Dei famuli afferunt,
+            <lb ed="#V" n="73"/>per nostras orationes recurramus. In quare:
+            <lb ed="#V" n="74"/>non modo nihil honoris Deo detrahitur, imo
+            <lb ed="#V" n="75"/>multum ei defertur: quippe qui eo honore seruos
+            <lb ed="#V" n="76"/>suos dignatur, ut quae sua ipse authoritate
+            fa<lb ed="#V" n="77" break="no"/>curus est, per ipsos, tanquam per ueros amicos,
+            <lb ed="#V" n="78"/>uelit dispensare. Id ipsum Dauid
+            contemplatus<lb ed="#V" n="79" break="no"/>aiebat. Mihi autem nimis honorati sunt amici
+            <lb ed="#V" n="80"/>tui Deus Et Christus. Ia non dicam uos seruos,
+            <lb ed="#V" n="81"/>sed amicos, Et si quis mihi ministrauerit
+            hono<lb ed="#V" n="82" break="no"/>rificabit eum pater meus, qui in coelis est.
+            Ioan<lb ed="#V" n="83" break="no"/>nis. 12. Non enim ob id solum gloriofus est Deus
+            <lb ed="#V" n="84"/>in sanctis suis, quod an eo gloriam recipiunt, &amp;
+            ei<lb ed="#V" n="85" break="no"/>uicissim gloriam decantant: uerum &amp; quod
+            ta<lb ed="#V" n="86" break="no"/>li eos honore extulit, ur tanquam nostros inter
+            <lb ed="#V" n="87"/>cessores &amp; aduocatos iu suum conspectum
+            ad<lb ed="#V" n="88" break="no"/>mittat. Pollicitus est illis Christus, qui
+            relin<lb ed="#V" n="89" break="no"/>quentes omnia sequuti sunt ipsun, quod
+            astes<lb ed="#V" n="90" break="no"/>suri essent illi in regeneratione, &amp; iudicaturi
+            <lb ed="#V" n="91"/>cum eo tribus Israel. Quos ergo admissurus est,
+            <lb ed="#V" n="92"/>ut causas nostras secum iudicent, cur non
+            admit<lb ed="#V" n="93" break="no"/>tet, ut apud ipsum eas tractent: ut qui futuri sunt
+            <lb ed="#V" n="94"/>postea iudices nostri, sint prius nostri patronio
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e532">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Secundo aliis sacris testimoniis arguitur,
+            le<lb ed="#V" n="96" break="no"/>gimus enim Gene. 20. quod Abraham pro
+            re<lb ed="#V" n="97" break="no"/>ge Abime lech Deum deprecatus, ueniam illi
+            ob<lb ed="#V" n="98" break="no"/>tinuit. Et Moyses, ut Exod. 32. legitur, ueniam
+            <lb ed="#V" n="99"/>populo de conflato uitulo precatus obtinuit..
+            <lb ed="#V" n="100"/>Vnde illud citatum uerbum, Eliphat, amici
+            <lb ed="#V" n="101"/>Iob. Ad aliquem sanctorum conuertere,
+            indi<lb ed="#V" n="102" break="no"/>cat in more fuisse celeberrimo, ut iusti
+            homp<lb ed="#V" n="103" break="no"/>nes pro aliis orarent. Cauillabaiur autt
+            hae<lb ed="#V" n="104" break="no"/>reticus ille Vigilantius seu Dormitantius,
+            ue<lb ed="#V" n="105" break="no"/>luti nunc Lutherani faciont, dicens, posse uiros
+            <lb ed="#V" n="106"/>sanctos in hac lu brica uita orare pro aliis,
+            quia<lb ed="#V" n="107" break="no"/>funt in uia &amp; statu merendi, cognoscendique
+            alie<lb ed="#V" n="108" break="no"/>nas miserias, caeterum postq sunt in
+            paradisum<lb ed="#V" n="109" break="no"/>recepti: quoniem iam tunc uistuni praemium
+            <lb ed="#V" n="110"/>suorum meritorum adepti sunt, nostra neque
+            <lb ed="#V" n="111"/>cognoscere, neque curare, quia neque uindict am
+            <lb ed="#V" n="112"/>sui sanguins martyres impetrare possunt,
+            quam<lb ed="#V" n="113" break="no"/>uis, ut Apocalyp. 6. legitur clament, Vindica
+            <lb ed="#V" n="114"/>domine sanguinem sanctorum tuorum., qui
+            <lb ed="#V" n="115"/>effusus est. Egregie tamen Hieronymus in
+            al<lb ed="#V" n="116" break="no"/>tero duorum librorum quos in ipsum aedidir,
+            <lb ed="#V" n="117"/>sie eum redarguit. Dicis in libello tuo, quod
+            <lb ed="#V" n="118"/>dum uiuimus, mutuo orare possumus: sed dum
+            <lb ed="#V" n="119"/>mortui tuerimus, nullius sit pro alio exaudien
+            <lb ed="#V" n="120"/>da oratio: praesertim cu. n martyres ultionem
+            <lb ed="#V" n="121"/>sui sanguinis orantes impetrare nequiuere. Si
+            <lb ed="#V" n="122"/>apostoli &amp; martyres adhuc in corpore
+            consti<lb ed="#V" n="123" break="no"/>tuti possunt orare pro caeteris, quando de se
+            ad<lb ed="#V" n="124" break="no"/>huc debent esse soliciti, quanto magis post ui.
+            <lb ed="#V" n="125"/>Rorias, coronas, &amp;triumphos? Vnus homo
+            Moy<lb ed="#V" n="126" break="no"/>ses sexcentis millibus armatorum impetrat a
+            <lb ed="#V" n="127"/>domino ueniam: &amp; Stephanus imitator domini
+            <lb ed="#V" n="128"/>sui, &amp; primus mart yr in Christo, persecutor
+            <pb ed="#V" n="205-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>bus veniam deprecamur, &amp; postquam cum
+            domi<lb ed="#V" n="2" break="no"/>no esse coeperint, minus valebunt. Paulus
+            apo<lb ed="#V" n="3" break="no"/>stolus Actu. 27. ducentas sexaginta sex libr
+            di<lb ed="#V" n="4" break="no"/>et in naui animas condonatas, &amp; postquam
+            reso<lb ed="#V" n="5" break="no"/>lutus esse coeperit cum Christo, tunc orae
+            clausu<lb ed="#V" n="6" break="no"/>rus est, &amp; pro uis qui in toto orbe ad suum
+            euan<lb ed="#V" n="7" break="no"/>gelium crediderunt, mutire non poterit,
+            melior<lb ed="#V" n="8" break="no"/>que erit Vigilanius canis uiuens, quamrille leo
+            <lb ed="#V" n="9"/>mo laus. Hactenus. Hieronymus.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e633">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Sic ergo argumentum contra istos instruitur.
+            <lb ed="#V" n="11"/>Radix motuarum orationum inter amicos est
+            <lb ed="#V" n="12"/>charitas, illa autem in beaus, non solu permanet
+            <lb ed="#V" n="13"/>[quia charitas, ut ait Paulus, nunquam excidit ]
+            <lb ed="#V" n="14"/>uerum est in perpetuum confirmata, ergo non
+            <lb ed="#V" n="15"/>est cur non multo illic instantius quam hic, oret
+            <lb ed="#V" n="16"/>pro nobis. Atque adeo cum poisit Deo
+            reuelan<lb ed="#V" n="17" break="no"/>te nostras percipere petitiones comodum est
+            <lb ed="#V" n="18"/>&amp; congruum, ut illas nos eis offeremus.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e656">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Accedit &amp; illud iacob. Gen. 48. qui sic
+            nepo<lb ed="#V" n="20" break="no"/>tibus benedixit, Angelus qui eruit me de
+            cun<lb ed="#V" n="21" break="no"/>dis malis, benedicat pueris istis, &amp; inuocetur
+            <lb ed="#V" n="22"/>super eos nomen meum, nomina quoque
+            pa<lb ed="#V" n="23" break="no"/>trum meorum Abraham &amp; Isaac. Vbi
+            doce<lb ed="#V" n="24" break="no"/>mur tam angelos quam sanctos defunctos, in
+            <lb ed="#V" n="25"/>uocato eorum nomine, nobis esse subdito.
+            Ba<lb ed="#V" n="26" break="no"/>dem enim ratione Moyses loco supra citato
+            <lb ed="#V" n="27"/>merita Abrahae, Isaac, &amp; Iacob, ante Dei
+            ocu<lb ed="#V" n="28" break="no"/>los proposuit, ut populo indulgeret. Et
+            Danie<lb ed="#V" n="29" break="no"/>lis. 3. Azarias positus in fornace. Ne quesumus
+            <lb ed="#V" n="30"/>inquit, tradas nos in perpet uu propter nomen
+            <lb ed="#V" n="31"/>tuum, neque auferas misericordiam tuam a no
+            <lb ed="#V" n="32"/>his, propter Abraham dilectum tuum, &amp; Isaac
+            <lb ed="#V" n="33"/>seruum tuum, &amp; Israel sanctum tuum. Si ergo
+            <lb ed="#V" n="34"/>sancorummerita nobis praesidio sunt &amp;
+            auxi<lb ed="#V" n="35" break="no"/>lio, cur &amp; eorum orationes non nagnopere
+            confe<lb ed="#V" n="36" break="no"/>rant. Hac pertinet uisio Iudae Machabe. 2.
+            Ma<lb ed="#V" n="37" break="no"/>chabae. 1 3. qua uidit Oniam sanctum sacerdotem,
+            <lb ed="#V" n="38"/>in limbo orantem pro omni populo
+            ludzo<lb ed="#V" n="39" break="no"/>rum, ac subinde Ieremiam, de quo Onias dixit,
+            <lb ed="#V" n="40"/>Hic est fi atrum amator, &amp; populi Israel, hic est,
+            <lb ed="#V" n="41"/>qui naultum orat pro populo, &amp; uniuersa
+            san<lb ed="#V" n="42" break="no"/>cta ciuitate, Ieremias propheta Dei.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e712">
+            Praeterea,
+            <lb ed="#V" n="43"/>&amp; ad honorem diuinae maiestatis accedit, ut
+            <lb ed="#V" n="44"/>quas ipse nouit petitiones nostras, sancti
+            an<lb ed="#V" n="45" break="no"/>geli, ac perinde animae illis insertae easdem
+            ei<lb ed="#V" n="46" break="no"/>dem maiest ati offerant. Vnde Apocaly. 5.
+            Ioan<lb ed="#V" n="47" break="no"/>nes uidisse refert quatuor animalia, &amp; uiginti
+            <lb ed="#V" n="48"/>quatuor seniores, qui reciderunt coram agno
+            <lb ed="#V" n="49"/>habentes singuli citharas, &amp; phialas aureas
+            ple<lb ed="#V" n="50" break="no"/>nas odoramentorum, quae sunt orationes
+            san<lb ed="#V" n="51" break="no"/>dorum. Et Apocalyp. 8. ait uidisse angelum
+            <lb ed="#V" n="52"/>stantem ante altare, habentem thuribulum
+            au<lb ed="#V" n="53" break="no"/>reum, &amp; data illi esse incesa multa, ut daret de
+            <lb ed="#V" n="54"/>orationibus sanctorum omnium, super altare
+            <lb ed="#V" n="55"/>aureum, quod est ante thrronum Dei. Et subdit
+            <lb ed="#V" n="56"/>quod ascendit fumus incensorum de orationibus
+            <lb ed="#V" n="57"/>sandorum, de manu angeli coram Deo.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e747">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Testimonia sanctorum huc percensere
+            immen<lb ed="#V" n="59" break="no"/>sum opus esset, ab antiquissimo enim
+            Diony<lb ed="#V" n="60" break="no"/>sio Ateopagita, qui capit. 7. de caelesti hierar.
+            <lb ed="#V" n="61"/>chia, de ueneratione &amp; orationem sanctorum
+            <lb ed="#V" n="62"/>religiose scripsit, longa patrum series eandem
+            <lb ed="#V" n="63"/>ueritatem contestata est. Et Hieronymus ad
+            <lb ed="#V" n="64"/>uersus Vigilantium. E Cirillus libro. 6. aduer
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>7 sus Iulianum apostatam. Et Bernardus
+            sermo<lb ed="#V" n="66" break="no"/>ne. 66. super Cantica, eos ceu haereticos
+            obiur<lb ed="#V" n="67" break="no"/>gant, qui orandos sanctos denegant.
+            <lb ed="#V" n="68"/>sed prae omntbus eiuscemodi testimoniis re
+            <lb ed="#V" n="69"/>stabilire sufficit ecclesiae consuetudo
+            celeberri<lb ed="#V" n="70" break="no"/>ma, plurimis concilits constabilita. Non enimy
+            <lb ed="#V" n="71"/>solum inter secra mistarum solennis,
+            sanctorum<lb ed="#V" n="72" break="no"/>merita commemorat, qui pro nobis assistant
+            <lb ed="#V" n="73"/>apud Deum, uerum &amp; in solennibus litaniis,
+            <lb ed="#V" n="74"/>post quam sanctam trinitatem tanquam
+            primum<lb ed="#V" n="75" break="no"/>gratiae &amp; gloriae omniumque bonorum fontem,
+            <lb ed="#V" n="76"/>precatur, ut misereatur nostri, diuorum
+            subin<lb ed="#V" n="77" break="no"/>de ordinem subiungit, quos tanquam nostros
+            <lb ed="#V" n="78"/>aduocatos obsecrat, ut orent pro nobis. Quo
+            <lb ed="#V" n="79"/>uei borum discrimine. Miserere nobis, &amp;
+            Ora<lb ed="#V" n="80" break="no"/>pro nobis, declarat diuersos modos &amp; gradus
+            <lb ed="#V" n="81"/>quibus Deum debeamus ac sanctos orare.
+            Vn<lb ed="#V" n="82" break="no"/>de in concilio Gangrensi capit zo. condemni
+            <lb ed="#V" n="83"/>tur, qui basilicas martyrum carumque
+            memo<lb ed="#V" n="84" break="no"/>rias contempserint. Et in concilio Aurelianensi,
+            <lb ed="#V" n="85"/>&amp; in conciliis Toletanis. 3. &amp; 6. &amp; in concilio
+            <lb ed="#V" n="86"/>Bracharensi, eiusmodi litaniarum, hoc est,
+            ro<lb ed="#V" n="87" break="no"/>gationum ritus sancitur. De consecratio. dist.
+            <lb ed="#V" n="88"/>J. can. Rogationes. Accedit tandem, &amp; festorum
+            <lb ed="#V" n="89"/>obseruatio in honorem sanctorum, quae tum in
+            <lb ed="#V" n="90"/>eorum uenerationem, tum ob eorum, quibus
+            <lb ed="#V" n="91"/>iuuamur patrocinia sancte instituta sunt, unde
+            <lb ed="#V" n="92"/>sancta consideratione duo sunt quotannis die
+            <lb ed="#V" n="93"/>coniuncti, quorum altero sanctorum omnium,
+            <lb ed="#V" n="94"/>qui nobis suffragantur, eltero uero animarum,
+            <lb ed="#V" n="95"/>uuae nostris sufftagiis expiantur memoria
+            cele<lb ed="#V" n="96" break="no"/>braretur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e837">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum iam supra
+            <lb ed="#V" n="98"/>responsum est, qui si naturae tantum animarum se
+            <lb ed="#V" n="99"/>paratarum consideretur, nequeunt, quae apudi
+            <lb ed="#V" n="100"/>nos fiunt agnoscere. Si tamen naturam diuinae
+            <lb ed="#V" n="101"/>essentiae, quam intuentur, cont emplemur, illic
+            <lb ed="#V" n="102"/>uident quae ad suum attinent statum. Essentia
+            <lb ed="#V" n="103"/>quippe diuina speculum est suapte natura
+            om<lb ed="#V" n="104" break="no"/>nia representans. Ob idque Deus ipse, qui se
+            com<lb ed="#V" n="105" break="no"/>prehendit, uniuersa in le ipso conspicit.
+            Crea<lb ed="#V" n="106" break="no"/>turae autem quae ipsum non comprehendunt, nd
+            <lb ed="#V" n="107"/>cuncta, quae in eo sunt uident, sed est illis
+            uolun<lb ed="#V" n="108" break="no"/>tarium speculum, eis scilicet repesentans
+            quic<lb ed="#V" n="109" break="no"/>quid eis nosse congruit Condecet autem
+            san<lb ed="#V" n="110" break="no"/>dos orationes quae ad ipsos legitime
+            offerun<lb ed="#V" n="111" break="no"/>tur intelligere, quas ideo illic perspiciunt.
+            Vn<lb ed="#V" n="112" break="no"/>de Gregorio Iuper illud Iob. 13. Siue nobiles
+            fue<lb ed="#V" n="113" break="no"/>rint fili siue ignobiles, non intelligent. Hoc de
+            <lb ed="#V" n="114"/>animabus, inquit, sanctis sentiendum non est,
+            <lb ed="#V" n="115"/>quia quae intus omnipotentis Dei claritatem
+            <lb ed="#V" n="116"/>uident, nullo modo credendum est, quod si
+            fo<lb ed="#V" n="117" break="no"/>ris aliquid quod ignorent. Ad eorum, scilicet,
+            <lb ed="#V" n="118"/>statum pertinens. Patres uero in limbo, quia
+            <lb ed="#V" n="119"/>non uidebant, nou cognoscebant de rebus
+            no¬<lb ed="#V" n="120" break="no"/>stris, nisi quae Deus illis in proprio genere
+            re<lb ed="#V" n="121" break="no"/>uelabat. Et ideo Iubas illic existens, mala
+            gen<lb ed="#V" n="122" break="no"/>tis suae non uidebat.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e898">
+            Ad secundum respende.
+            <lb ed="#V" n="123"/>tur, quod quamuis clementissimus Deus
+            paratissi<lb ed="#V" n="124" break="no"/>mus sit nobis opem forte, non inde colligitur
+            <lb ed="#V" n="125"/>superfluum esse orare sanctos. Alioqui, nec
+            no<lb ed="#V" n="126" break="no"/>bis opus esset pro nobis ipsis orare. Vnde enim
+            <lb ed="#V" n="127"/>ea quae nobis largiri percupit, ut ab ipso
+            super<lb ed="#V" n="128" break="no"/>plices flagitemus. Quia hoc &amp; ad gloriam suam
+            <pb ed="#V" n="205-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>confert, &amp; ad nostram utilitatem, ut in eius
+            a<lb ed="#V" n="2" break="no"/>morem excitemur, &amp; nostras miserias
+            confiten<lb ed="#V" n="3" break="no"/>tes humiliemur. Et eadem ratione uult, ut ad
+            <lb ed="#V" n="4"/>sanctos recurramus, qui in sua sunt amicitia
+            <lb ed="#V" n="5"/>confirmati. Nam per hoc &amp; indignitatem
+            no<lb ed="#V" n="6" break="no"/>stram humil: us confitemur, &amp; cum non solum
+            <lb ed="#V" n="7"/>in se, verum in suis sanctis glorificamus.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e933">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Quod si redarguas. Oratio est religionis
+            cul<lb ed="#V" n="9" break="no"/>tus, qui soli Deo debetur. Respondetur, quod per
+            <lb ed="#V" n="10"/>hoc ei soli impendimus latriae cultum, quod ad eum
+            <lb ed="#V" n="11"/>duntaxat orationis fundimus, tanquam ad cum q
+            <lb ed="#V" n="12"/>solus potest illas implere. Interponere autem san
+            <lb ed="#V" n="13"/>cos, qui pro nobis interpellent, non est cos
+            co<lb ed="#V" n="14" break="no"/>lere, ut Deum, sed cultu duliae, ut Dei amicos.
+            <lb ed="#V" n="15"/>Et ideo ecclesia uniuersas collectas, etiam
+            il<lb ed="#V" n="16" break="no"/>las quibus in sanctorum celebritatibus utitur
+            <lb ed="#V" n="17"/>non ad ipsos, sed ad Den ipsum dirigit, quia non
+            <lb ed="#V" n="18"/>sunt illi unde nobis auxilia pueniunt, sed Deus
+            <lb ed="#V" n="19"/>qui ob eorum patrocinia nobis succurrit. Ob id
+            <lb ed="#V" n="20"/>que non in sanctis, sed in Deo solo, quem fides
+            <lb ed="#V" n="21"/>ac perinde spes nostra tendit, collocanda est
+            no<lb ed="#V" n="22" break="no"/>stra fiducia. Vnde Augustinus super illud psal. 120.
+            <lb ed="#V" n="23"/>Leuaui oculos meos in montes vnde veniet
+            au<lb ed="#V" n="24" break="no"/>xilium mihi. Nulli, inquit, praelumant de
+            mon<lb ed="#V" n="25" break="no"/>tibus, quia ipsi montes non a se lucent, sed ab illo
+            <lb ed="#V" n="26"/>de quo dictum est. Erat lux uera, quae
+            illumi<lb ed="#V" n="27" break="no"/>nat omnem hominem uenientem in hunc
+            mun<lb ed="#V" n="28" break="no"/>dum. Montes possunt intelligi homines clari, ceu
+            <lb ed="#V" n="29"/>Ioannes Baptista, quo nemo surrexit maior, &amp;
+            <lb ed="#V" n="30"/>tame confitetur, quod nos omnes atq. adeo montes
+            <lb ed="#V" n="31"/>ipsi de plenitudine Christi accepimus.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e989">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Sic ergo sancti sunt orandi, ut tamen non in
+            <lb ed="#V" n="33"/>ipsis, led in misericordia Dei, unici salutis
+            no<lb ed="#V" n="34" break="no"/>strae aut horis confidendum nobis sit, ipsum enim
+            <lb ed="#V" n="35"/>non sanctos precamur, ut misereatur nostri.
+            Qua<lb ed="#V" n="36" break="no"/>re abusus loque di est, parcat mihi Deus &amp;
+            bea<lb ed="#V" n="37" break="no"/>ta uirgo, hoc est enim ipsam Deo aequare. In
+            <lb ed="#V" n="38"/>solum nanque Deum peccamus, iuxta illud Psal.
+            <lb ed="#V" n="39"/>Tibi soli peccaui, &amp; ideo solus ipse est, qui
+            pec<lb ed="#V" n="40" break="no"/>cata dimitt t, ut Pharisaei, Mar. 11. onfessi sunt.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1012">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur, quod si mediatoris
+            <lb ed="#V" n="42"/>nomen proprio significatu vsurpetur, solus
+            Chri<lb ed="#V" n="43" break="no"/>stus est, ut ait Paulus, mediator Dei &amp;
+            homi<lb ed="#V" n="44" break="no"/>num, eo quod solus ipse de condigno sic nobis gratiam
+            <lb ed="#V" n="45"/>&amp; gloriam meruit, ut quicunque cius membrum
+            <lb ed="#V" n="46"/>fiat, sit patri ad uitam aeternd acceptus. Quo
+            <lb ed="#V" n="47"/>pacto nulla creatura esse potest mediatrix. Et
+            <lb ed="#V" n="48"/>ideo sancti potius dicuntur nostri, uel patroni,
+            <lb ed="#V" n="49"/>vel aduocati, uel intercessores. Quod si dicantur
+            <lb ed="#V" n="50"/>mediatores, in hoc sentu est nomen
+            intelligen<lb ed="#V" n="51" break="no"/>dum. Quapropter Christum non vt caeteros
+            lan<lb ed="#V" n="52" break="no"/>ctos oramus, ut oret pro nobis, sed vt nostri
+            <lb ed="#V" n="53"/>commisereat. Vt enim ad patrem &amp; spiritum
+            san<lb ed="#V" n="54" break="no"/>ctum dicimus Kyrie eley son, ita dicimus
+            Chri<lb ed="#V" n="55" break="no"/>ste eleyson, hoc est, Christo miserere.
+            <lb ed="#V" n="56"/>At uero, licet, quia ipsa est proprie mediator
+            <lb ed="#V" n="57"/>nomine eius debeamus Deum orare, ut exoratum
+            <lb ed="#V" n="58"/>habeamus, quia utique ratione ecclesia omnes
+            col<lb ed="#V" n="59" break="no"/>lectas concludit dicens. Per dominum nostrum
+            <lb ed="#V" n="60"/>Iesum Christum, Nihilominus, ut Deus
+            glo<lb ed="#V" n="61" break="no"/>riatur in sanctis filii suis, per quos uult orati,
+            <lb ed="#V" n="62"/>ita &amp; Christus gloriatur in membris suis, ut
+            <lb ed="#V" n="63"/>etiam suo ordine &amp; loco, a nobis orentur, ut
+            <lb ed="#V" n="64"/>apud patrem, &amp; apud ipsum, &amp; apud spiritum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sanctum pro nobis intercedant. Nam &amp;i
+            me<lb ed="#V" n="66" break="no"/>rica Christi, nostrorum sint causa, nihilominus
+            <lb ed="#V" n="67"/>&amp; nostra, quae fauore suo &amp; gratia nituntur,
+            ue<lb ed="#V" n="68" break="no"/>re sunt merita, quibus in hac uita gloriam
+            mere<lb ed="#V" n="69" break="no"/>mur, &amp; sancti meruerunt, ut in patria sint quo
+            <lb ed="#V" n="70"/>que interpellatores pro nobis.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1083">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc solutum restat quartum
+            argumen<lb ed="#V" n="72" break="no"/>tum, quod nobis hxretici obiiciunt,
+            colligen<lb ed="#V" n="73" break="no"/>tes, quod cum sancti in patria mereri non uale autem,
+            <lb ed="#V" n="74"/>nequeant pro nobis otare. Respondemus, inquam
+            <lb ed="#V" n="75"/>collectionem nullam esse. Eodem enim pacto
+            col<lb ed="#V" n="76" break="no"/>ligerent, quod neque eorum merita nobis prosunt.
+            <lb ed="#V" n="77"/>Igitur licet illic non mereantur, meruerunt
+            ta<lb ed="#V" n="78" break="no"/>men in hac uita, ut in patria tum sua merita
+            <lb ed="#V" n="79"/>nobis prodessent, tum pro nobis orarent.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1106">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Quod si redarguas eadem ratione eos qui
+            <lb ed="#V" n="81"/>sunt in purgatorio, orandos a nobis esse,
+            nega<lb ed="#V" n="82" break="no"/>tur consequentia. Quia cum non sint beati,
+            ora<lb ed="#V" n="83" break="no"/>tiones nostras non au diunt. Et fortasse
+            tormen<lb ed="#V" n="84" break="no"/>ta quibus affliguntur, facultatem eis non
+            taciunt<lb ed="#V" n="85" break="no"/>orandi pro nobis. Sicut illi qui erant in limbo
+            <lb ed="#V" n="86"/>credendi sunt oraste pro suis. Quanquam cum
+            <lb ed="#V" n="87"/>in purgatorio sint in charitate tortasse non
+            im<lb ed="#V" n="88" break="no"/>pediuntur quin orent pro nobis. Sed hoc est
+            <lb ed="#V" n="89"/>tenuissimis coniecturis agere.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1132">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Vnum autem hic admonere non pi eteribo,
+            <lb ed="#V" n="91"/>sic, inquam, in sanctos esse debemus affecti, ut
+            <lb ed="#V" n="92"/>in Dominum Iesum Christum, per quem ipsi
+            <lb ed="#V" n="93"/>sunt sancti, prae cunctis debeamus esse deuoti.
+            <lb ed="#V" n="94"/>Videas in repentinis necessit atibus
+            sacrosan<lb ed="#V" n="95" break="no"/>ctam virginem [quod sanctissimum est ] atque
+            <lb ed="#V" n="96"/>alios diuos inuocare, nomen uero Iesus, quam
+            <lb ed="#V" n="97"/>raritsime. Cum tame illud fit, in quo nos
+            opor<lb ed="#V" n="98" break="no"/>teat saluos fieri, &amp; in quo omne sit geuu si. dtem
+            <lb ed="#V" n="99"/>dum. Non enim sanctorum ullus, sed iofcpro
+            <lb ed="#V" n="100"/>nobis mortuus est, a quo subinde cuncta
+            no<lb ed="#V" n="101" break="no"/>bis bona proueniunt, quare nomen hoc Iesus,
+            <lb ed="#V" n="102"/>deberet in cordibus nostris esse sculptum, ut
+            <lb ed="#V" n="103"/>aspirando &amp; respirando nunquam illud
+            pro<lb ed="#V" n="104" break="no"/>ferre desineremus, atque hanc religionem debe.
+            <lb ed="#V" n="105"/>rent concionatores plebes, &amp; Magistri scholares
+            <lb ed="#V" n="106"/>&amp; parentes suos natos docere, &amp; omni cura ac
+            <lb ed="#V" n="107"/>diligentia admonere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3h5uj-Dd1e1176">
+          <head xml:id="ddsliv-b3h5uj-Hd1e1178">Articulus 2</head>
+          <head xml:id="ddsliv-b3h5uj-Hd1e1180" type="question-title">Utrum sanctorum preces quas pro nobis Deo fundunt semper exaudiantur</head>
+          <p xml:id="ddsliv-b3h5uj-d1e1183">
+            <lb ed="#V" n="108"/>ARTICVLVS II.
+            <lb ed="#V" n="109"/>Vtrum sanctorum preces, quas pre
+            <lb ed="#V" n="110"/>nobis Deo fundunt, semper
+            <lb ed="#V" n="111"/>cxaudiantur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1194">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="initial"/> Vm de nostris orationibus ad
+            <lb ed="#V" n="113"/>sandos dictum sit, subsequitux
+            <lb ed="#V" n="114"/>ut de illis, quas ipsi pro nobis
+            <lb ed="#V" n="115"/>fundunt, indagemus, utrum
+            sem<lb ed="#V" n="116" break="no"/>per exaudtantur. Et arguitur a
+            <lb ed="#V" n="117"/>parte negatiua. Primo ex illo
+            <lb ed="#V" n="118"/>loco Apocaly. 6. quem supra
+            di<lb ed="#V" n="119" break="no"/>ximus Vigilantium allegare. Si diui pro
+            nobi<lb ed="#V" n="120" break="no"/>orantes exaudirentur, citius quae pro se
+            postulant<lb ed="#V" n="121" break="no"/>impetrarent. clamant tamen ad Deum martyres,
+            <lb ed="#V" n="122"/>ut uindicet eorum sanguinem, quod tamen non
+            <lb ed="#V" n="123"/>obtinent, ergo neque pro nobis exaudiuntur
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1224">
+            <pb ed="#V" n="206-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Secundo Ieremiae. 1tait dominus. Si steterit
+            <lb ed="#V" n="2"/>Moyses &amp; Samuel coram me, non est anima
+            <lb ed="#V" n="3"/>mea ad populum istum, ergo sancti pro nobis
+            <lb ed="#V" n="4"/>orantes non exaudiuntur. Tertio Angeli in
+            pa<lb ed="#V" n="5" break="no"/>tria &amp; animae, ut Mattb. 22. legitur pares sunt,
+            <lb ed="#V" n="6"/>sed angeli non semper exaudiuntur, legitur enim
+            <lb ed="#V" n="7"/>Dan 10. quod angelus captiui populi venerat ad
+            <lb ed="#V" n="8"/>prophetam propter sermones eius, sed tamen
+            <lb ed="#V" n="9"/>princeps regni Per sarum restitit ei uiginti uno
+            <lb ed="#V" n="10"/>diebus.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1255">
+            In contrarium tamen est illad 2. Macha
+            <lb ed="#V" n="11"/>bae. vl. Postquam Onias dixit est, qui multum
+            <lb ed="#V" n="12"/>orat pro populo leremias propheta Dei,
+            subdi<lb ed="#V" n="13" break="no"/>tur, quod extendit Ieremias dexteram, &amp; dedit
+            Iu<lb ed="#V" n="14" break="no"/>dae glaudium dicens. Accipe sanctum gladium
+            mu<lb ed="#V" n="15" break="no"/>nus a Deo, quasi exaudita esset eius oratio.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1268">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem vnica bimembri conclusione
+            <lb ed="#V" n="17"/>respondetur. Sanctorum rationes, suapte
+            ratio<lb ed="#V" n="18" break="no"/>ne semper exaudiuntur, sed nililominus ex
+            par<lb ed="#V" n="19" break="no"/>te nostra saepe euenit, vt non exaudiantur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1280">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Ad intelligentiam huius notandum, b.
+            sariam<lb ed="#V" n="21" break="no"/>diuos Deum pro nobis orares nam pro ipsi
+            ni<lb ed="#V" n="22" break="no"/>hil habent quod petant ] Vno modo oratione
+            <lb ed="#V" n="23"/>expressa, dum votis suis, vt ait Thomas aures
+            diui<lb ed="#V" n="24" break="no"/>nae clementiae pro nobis pul sant. Sed alio
+            mo<lb ed="#V" n="25" break="no"/>do ratione interpretatiua, per sua merita, in
+            <lb ed="#V" n="26"/>hoc seculo praestita, quae licet ipsi nullam
+            ora<lb ed="#V" n="27" break="no"/>tionem ad Deum dirigant, sunt tamen semper
+            <lb ed="#V" n="28"/>in conspectu Dei. Non solum in suam gloriam
+            <lb ed="#V" n="29"/>cedentia, verum &amp; tanquam suffragia nos
+            adiu<lb ed="#V" n="30" break="no"/>uantia. Veluti sanguis Christi sine aliqua
+            uo<lb ed="#V" n="31" break="no"/>ce, aut clamore, nobis iugiter suffragatur.
+            Igi<lb ed="#V" n="32" break="no"/>tur quod utroque modo illius modi orationes
+            <lb ed="#V" n="33"/>suapte natura nisi a nobis effectus impediatur,
+            <lb ed="#V" n="34"/>semper exaudiuntur, probatur. Quoniam ipsi
+            <lb ed="#V" n="35"/>semper suam habent uoluntatem diuinae
+            con<lb ed="#V" n="36" break="no"/>formem, neque quippiam in uotis habent nisi
+            <lb ed="#V" n="37"/>quod iustum esse noscunt, atque adeo Deum
+            <lb ed="#V" n="38"/>uelle, quicquid autem Deus, uult uoluntate
+            con<lb ed="#V" n="39" break="no"/>sequenti &amp; beneplaciti fit, quicquid ergo illa
+            <lb ed="#V" n="40"/>ratione sancti postulant, dum uoluntatem
+            di<lb ed="#V" n="41" break="no"/>uinam norunt, impetrant. Nos enim ideo non
+            <lb ed="#V" n="42"/>quicquid petimus impetramus, quia
+            ignora<lb ed="#V" n="43" break="no"/>mus, &amp; quid nobis expediat, &amp; quae sit
+            uolun<lb ed="#V" n="44" break="no"/>tas beneplaciti Dei. Non autem quicquid Deus
+            <lb ed="#V" n="45"/>uult uoluntate antecedenti impletur, vult enim
+            <lb ed="#V" n="46"/>omnes hoines saluos fieri, cum ad id assequendum,
+            <lb ed="#V" n="47"/>&amp; leges, &amp; consilia, &amp; caetera requisita nobis
+            <lb ed="#V" n="48"/>prouiderit, &amp; tamen non omnes salui fiunt,
+            <lb ed="#V" n="49"/>quia in nostra voluntate &amp; arbitrio positum
+            <lb ed="#V" n="50"/>est, eisdem diuinis auxiliis non uti. Eadem ergo
+            <lb ed="#V" n="51"/>ratione, possunt sancti aliquid erga nos uelle,
+            <lb ed="#V" n="52"/>nobisque optare, quod non impleatur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1355">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Arguitur aute contra hoc. Sancti nihil uane
+            <lb ed="#V" n="54"/>&amp; inaniter possunt optare aut petere, si aut
+            <lb ed="#V" n="55"/>sciunt quepiam non assecuturum quod petit,
+            <lb ed="#V" n="56"/>uane &amp; inaniter pro illo orarent, ergo nihil uo
+            <lb ed="#V" n="57"/>Iunt aut petunt, quod non sint impetraturi.
+            Vn<lb ed="#V" n="58" break="no"/>de colligitur quod pro praescitis &amp; reprobis
+            <lb ed="#V" n="59"/>non erant, ut salui fiant.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1374">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Ad hoc respondet in primis, non esse
+            necessa<lb ed="#V" n="61" break="no"/>rium, ut beati in uerbo 'numerum omnium
+            prae<lb ed="#V" n="62" break="no"/>destinatorum ac reproborum uideant. Et ideo
+            <lb ed="#V" n="63"/>possunt petere etiam absoluta petitione
+            salu<lb ed="#V" n="64" break="no"/>tem pro reprobo parente suo aut filio,
+            quous<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>que illi Deus illius reprobationem detegat.
+            Se<lb ed="#V" n="66" break="no"/>cundo quia reprobi crebro in gratiam Dei in tom
+            <lb ed="#V" n="67"/>pus recipiuntur possunt pro illis illa ratione
+            <lb ed="#V" n="68"/>orare. Tertio, possunt etiam reprobis bona
+            tem<lb ed="#V" n="69" break="no"/>poralia impetrare, quae cedere possunt in bonum
+            <lb ed="#V" n="70"/>reipublicae, &amp; gloriam ipsius Dei. Quarto
+            deni<lb ed="#V" n="71" break="no"/>que respondetur, quod etiam reprobis ipsis possunt
+            <lb ed="#V" n="72"/>antecedenter uelle &amp; optare salutem, siquidem
+            <lb ed="#V" n="73"/>reprobari etiam possunt saluari, quia non sunt
+            <lb ed="#V" n="74"/>damnati, ut infernales atque adeo sub
+            condi<lb ed="#V" n="75" break="no"/>tione, uelle ut Deus illis auxilietur, nisi per
+            <lb ed="#V" n="76"/>eos steterit. Quae quidem est conditionalis
+            uo<lb ed="#V" n="77" break="no"/>luntas &amp; quam appellat uelleitatem. Et ista
+            ra<lb ed="#V" n="78" break="no"/>tione possunt quoque sub conditione orare,
+            ne<lb ed="#V" n="79" break="no"/>que oratio est uana &amp; inanis, nam pertinet ad
+            <lb ed="#V" n="80"/>auxilia ipsa quae Deus reprobis, offert, si uellent
+            <lb ed="#V" n="81"/>illis uti. Quippe cum &amp; Christus sub
+            conditio<lb ed="#V" n="82" break="no"/>ne orauent, ut transiret a se calix, licet oratio
+            <lb ed="#V" n="83"/>eius non fuerit exaudita.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1431">
+            Imo uero quando in
+            <lb ed="#V" n="84"/>cruce orauit dicens. Pater ignosce illis, quia ne
+            <lb ed="#V" n="85"/>sciunt quid faciunt, non est necessarium dicere
+            <lb ed="#V" n="86"/>sic fuisse orationem absolutam, ut in omnibus
+            <lb ed="#V" n="87"/>sortirerur effectum. Sed quod pro aliqubius
+            es<lb ed="#V" n="88" break="no"/>set quasi antecedens, nisi per eos stetisset.
+            Abso<lb ed="#V" n="89" break="no"/>lute enim &amp; uoluntate bencplaciti &amp;
+            consequen<lb ed="#V" n="90" break="no"/>ti, nihil orare potuit quod non ilico
+            implere<lb ed="#V" n="91" break="no"/>tur. Et ideo Ioan. 17. ubi pro apostolis rogauit
+            <lb ed="#V" n="92"/>patrem de quibus ait. Tui erant &amp; mihi eos de
+            <lb ed="#V" n="93"/>distin, ad significandum pro eis absoluta
+            uolun<lb ed="#V" n="94" break="no"/>tate rogare, subiunxit Ego pro eis rogo. Non
+            <lb ed="#V" n="95"/>pro mundo rogo, sed pro eis quos dedisti
+            mi<lb ed="#V" n="96" break="no"/>hi, quia tui sunt. Vbi nomine mundi, reprobos
+            <lb ed="#V" n="97"/>denotauit, &amp; obstinatos, qui pretio sui
+            sangui<lb ed="#V" n="98" break="no"/>nis potituri non erant. Pro quibus ideo
+            abso<lb ed="#V" n="99" break="no"/>lute non rogabat, ne inanis &amp; quassa sua esset
+            <lb ed="#V" n="100"/>precatio.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1471">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="102" break="no"/>tur, quod verbum illud, Vindica sanguinem,
+            <lb ed="#V" n="103"/>&amp;c. non significat martyrum desiderium, quo
+            <lb ed="#V" n="104"/>malum aliorum cupiunt, sed consensum in
+            di<lb ed="#V" n="105" break="no"/>uinam iustitiam, quam in voluntate Dei
+            con<lb ed="#V" n="106" break="no"/>spiciunt, qui decreuit obstinatam tyrannidem
+            <lb ed="#V" n="107"/>occident ium martyres aeternis suppliciis
+            vl<lb ed="#V" n="108" break="no"/>cisci. Significatque adeo desiderium, ut
+            adue<lb ed="#V" n="109" break="no"/>niente suprema vindicta malorum, &amp;
+            retribu<lb ed="#V" n="110" break="no"/>tione bonorum, secunda stola gloriae resumptis
+            <lb ed="#V" n="111"/>corporibus vestiantur, &amp; pleno fruantur
+            san<lb ed="#V" n="112" break="no"/>Gorum contubernio.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1501">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod loquitur
+            <lb ed="#V" n="114"/>illic propheta de Moyse &amp; Samuele secundum
+            <lb ed="#V" n="115"/>statum vitae praesentis, quo solebant ad
+            pla<lb ed="#V" n="116" break="no"/>candam Dei iram pro populo orare, ne illum
+            <lb ed="#V" n="117"/>temporalibus bellis &amp; calamitatibus
+            afflige<lb ed="#V" n="118" break="no"/>ret, &amp; castigaret, &amp; tamen quandoque tam
+            iu<lb ed="#V" n="119" break="no"/>sta erat vitio, vt Deum non deceret, eorum
+            pre<lb ed="#V" n="120" break="no"/>cibus omnino flecti. In quibus casibus beati non
+            <lb ed="#V" n="121"/>erant pro nobis.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1524">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium, nonnulli respondent, certamen
+            <lb ed="#V" n="123"/>illud angelo custodi populi Israelitici non
+            ac<lb ed="#V" n="124" break="no"/>cidisse cum angelo bono Persis praesidente, sed
+            <lb ed="#V" n="125"/>cum malo. Historia enim erat, quod
+            Daniet<lb ed="#V" n="126" break="no"/>precabatur Deum, vt populus a captiuitate
+            Ba<lb ed="#V" n="127" break="no"/>bylonica eriperetur. Et daemon pei suadebat
+            ei<lb ed="#V" n="128" break="no"/>dem populo, ut mallet illic manere, propter
+            <pb ed="#V" n="206-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>uoluptates &amp; delicias indec entes, quibus illic
+            frue<lb ed="#V" n="2" break="no"/>bantur, vel persuadebat Persis, ne populum
+            di<lb ed="#V" n="3" break="no"/>mitteret. Sed tamen Gregorius. 17. libro
+            mora<lb ed="#V" n="4" break="no"/>lium cap. 7. non interpretatur pugnam illam
+            ni<lb ed="#V" n="5" break="no"/>si inter angelos bonos. Enimuero, vt singulis
+            <lb ed="#V" n="6"/>personis deputatur custos Angelus ex infima,
+            <lb ed="#V" n="7"/>hierarchia, ita &amp; singulis prouinciis
+            praeferun<lb ed="#V" n="8" break="no"/>tur principes angeli ex illa hierarchia quae
+            in<lb ed="#V" n="9" break="no"/>de nomen principatus sortitur. Quare Michael
+            <lb ed="#V" n="10"/>generalis erat princeps totius synagogae, sicut
+            <lb ed="#V" n="11"/>nunc est ecclesiae Christianae. Sed sub illo erat
+            a<lb ed="#V" n="12" break="no"/>dius princeps illius plebis tenebatur in
+            Babylo<lb ed="#V" n="13" break="no"/>ne captiua. Cum ergo Daniel pro liberatione
+            <lb ed="#V" n="14"/>populi deprecaretur, princeps Persarum orabat
+            <lb ed="#V" n="15"/>sub conditione Deum contra, ne populum
+            aB<lb ed="#V" n="16" break="no"/>bylone &amp; Perside dimitteret, quia non'satis
+            ex<lb ed="#V" n="17" break="no"/>piata ei videbatur eorum iniquitas, vt ait
+            Gre<lb ed="#V" n="18" break="no"/>gorius, vel sicut alii dicunt, propter fructum,
+            <lb ed="#V" n="19"/>quem illic populus faciebat, eo quod multi ex
+            <lb ed="#V" n="20"/>gentibus conuertebantur ad fidem, quae quidem
+            <lb ed="#V" n="21"/>lis inter priucipem captiu i populi &amp; principem
+            <lb ed="#V" n="22"/>Persarum viginti &amp; vno diebus durauit. Sed
+            tan<lb ed="#V" n="23" break="no"/>dem quia expedientior erat liberatio populi
+            Mi<lb ed="#V" n="24" break="no"/>chael princeps synagogae partes egit angeli
+            li<lb ed="#V" n="25" break="no"/>berationem procurantis, &amp; obtinuerunt. At
+            ve<lb ed="#V" n="26" break="no"/>ro principes illi litigantes, non erant inter se
+            <lb ed="#V" n="27"/>simpliciter dissidentes, sed quia in diuina
+            volu<lb ed="#V" n="28" break="no"/>tate non nouerant, quid esset expedientius,
+            vter<lb ed="#V" n="29" break="no"/>que arbitraba ur causam agere meliorem. Cum
+            <lb ed="#V" n="30"/>autem eandem Dei uoluntatem intellexerunt,
+            <lb ed="#V" n="31"/>ambo consenserunt. Vnde Cregorius. Sublimes
+            <lb ed="#V" n="32"/>inquit, spiritus gentibus principantes, nequaquam
+            <lb ed="#V" n="33"/>pro iniusta agentibus decertant, sed eorum
+            fa<lb ed="#V" n="34" break="no"/>ca recte iudicantes examinant, cumque
+            unius<lb ed="#V" n="35" break="no"/>cuius que gentis uel culpa uel iustitia ad super
+            <lb ed="#V" n="36"/>nae curie solium ducitur, eiusdem gentis
+            prae<lb ed="#V" n="37" break="no"/>positus, uel obtinuisse in certamine, uel non
+            ob<lb ed="#V" n="38" break="no"/>tinuisse perhibetur. Quorum tamen omnium
+            <lb ed="#V" n="39"/>una uictoria est, sui super se opificis uoluntate
+            <lb ed="#V" n="40"/>summa, quam dum semper aspiciunt, quod
+            obti<lb ed="#V" n="41" break="no"/>nere non ualent, unde neque petunt. Ex quo
+            se<lb ed="#V" n="42" break="no"/>quitur quod illa quae absolute petunt semper
+            <lb ed="#V" n="43"/>obtinent, sed quae haesitantes sub conditione
+            <lb ed="#V" n="44"/>poscunt, non est necesse, ut consequatur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1642">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc aliud soluitur argumentum
+            hu<lb ed="#V" n="46" break="no"/>iusmodi. Sancti semper habent suam
+            uolunta<lb ed="#V" n="47" break="no"/>tem diuinae conformem, quare neque uolunt
+            ni<lb ed="#V" n="48" break="no"/>si quae Deum uelle noscunt, quod autem nobis
+            <lb ed="#V" n="49"/>largiti Deus, uult, sine suis orationibus
+            conse<lb ed="#V" n="50" break="no"/>ret, ergo superuacanea &amp; sine fructu est eorum
+            <lb ed="#V" n="51"/>oratio. Respondetur, inquam, quod etsi
+            sancto<lb ed="#V" n="52" break="no"/>rum uoluntas, semper sit diuinae conformis,
+            ni<lb ed="#V" n="53" break="no"/>hilominus, quia non cuncta cognoscunt quae
+            <lb ed="#V" n="54"/>Deus vult, quia nec numerum prae dest inatorn
+            <lb ed="#V" n="55"/>sciunt, possunt aliqua sub conditione
+            postula<lb ed="#V" n="56" break="no"/>re. Praeterea &amp; quae norunt Deum nobis statuis
+            <lb ed="#V" n="57"/>se donare etiam ab ipso efflagitant, quia
+            intel<lb ed="#V" n="58" break="no"/>ligunt per suas orationes ea velle donare. Ait
+            <lb ed="#V" n="59"/>quippe August. in libt. de praedestinatione
+            san<lb ed="#V" n="60" break="no"/>eorum, orationes etiam praedestinatis
+            prodes<lb ed="#V" n="61" break="no"/>se, quia forte praedestinat um est, ut orati oni
+            <lb ed="#V" n="62"/>bus intercedent ium saluentur.
+          </p>
+          <p xml:id="ddsliv-b3h5uj-d1e1685">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Vltima tamen hic restat dubitatio, utrum
+            san<lb ed="#V" n="64" break="no"/>cti pro is orent, qui sunt in purgatorio..
+            Appa<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ret enim non minus pro illis quam pro
+            nott<lb ed="#V" n="66" break="no"/>orare quandoquidem eos uident in charitate
+            <lb ed="#V" n="67"/>firmatos, quos subinde percipere videntur in
+            <lb ed="#V" n="68"/>suo ipsorum consortio esse recipiendos. Sed
+            ta<lb ed="#V" n="69" break="no"/>men ex alvera parte arguitur. Quod tunc non
+            <lb ed="#V" n="70"/>pro quibusdam, sed pro cunctis iuges
+            funderent<lb ed="#V" n="71" break="no"/>preces, &amp; cum ecclesia illa triumphans, citius
+            <lb ed="#V" n="72"/>audiatur &amp; efficacius quam militans, eorum
+            <lb ed="#V" n="73"/>orationes ad euacuandum purgatorium
+            sussi<lb ed="#V" n="74" break="no"/>cerent. Respondetur, quod sancti non sunt in
+            <lb ed="#V" n="75"/>statu satis faciendi sicut uiui, &amp; quia suffragia
+            <lb ed="#V" n="76"/>existentibus in purgatorio non prosunt nisi
+            <lb ed="#V" n="77"/>per modum satis factionis, fit ut pro illis sancti
+            <lb ed="#V" n="78"/>non orent
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

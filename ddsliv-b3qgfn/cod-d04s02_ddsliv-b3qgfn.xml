@@ -1,0 +1,956 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 48, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 48, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="228-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3qgfn"><!-- l4d48q2 -->
+        <head xml:id="ddsliv-b3qgfn-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b3qgfn-Hd1e103" type="question-title">De mundi innovatione</head>
+        <p xml:id="ddsliv-b3qgfn-d1e106">
+          <lb ed="#V" n="88"/>DE MVNDI
+          INNO<lb ed="#V" n="89" break="no"/>uatione.
+          <lb ed="#V" n="90"/>QVAESTIO. II.
+        </p>
+        <div xml:id="ddsliv-b3qgfn-Dd1e115">
+          <head xml:id="ddsliv-b3qgfn-Hd1e117">Articulus 1</head>
+          <head xml:id="ddsliv-b3qgfn-Hd1e119" type="question-title">Utrum mundus sit innovandus</head>
+          <p xml:id="ddsliv-b3qgfn-d1e122">
+            <lb ed="#V" n="91"/>ARTICVLVS I.
+            <lb ed="#V" n="92"/>Vtrum mundus sit innouandus,
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e129">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="initial"/> Est mundi purgationem
+            sequi<lb ed="#V" n="94" break="no"/>tur de eius innouatione, quae
+            <lb ed="#V" n="95"/>erit eius effectus. Quaeritur
+            er<lb ed="#V" n="96" break="no"/>go utrum sit mnouandus. Et
+            <lb ed="#V" n="97"/>arguitur a parte negatiua.
+            Le<lb ed="#V" n="98" break="no"/>gitur G-ne. 1. 9 Deus die
+            sep<lb ed="#V" n="99" break="no"/>Emo requieuit ab omni
+            tem<lb ed="#V" n="100" break="no"/>pore, quid patrarat. Vbi sancti interpretes
+            requie<lb ed="#V" n="101" break="no"/>uisse aiunt a nouis condendis creaturis, mundus
+            <lb ed="#V" n="102"/>aute innouatus noua uidetur creatura, quod
+            <lb ed="#V" n="103"/>esset incidere in dogma illud Empedoclis que
+            <lb ed="#V" n="104"/>secutus fertur Orige, quod uidelicet post hunc
+            <lb ed="#V" n="105"/>mundum futurus sit alius. Secundo dispositio
+            <lb ed="#V" n="106"/>quam nunc mundus habet est ei naturalis, ergo
+            <lb ed="#V" n="107"/>si in alteram post innouandus est, illa dispositio
+            <lb ed="#V" n="108"/>erit innaturalis, ac perinde uiolenta,
+            uiolen<lb ed="#V" n="109" break="no"/>tum autem ut. 1. caeli, ait Philos, nequit esse
+            per<lb ed="#V" n="110" break="no"/>petuum. Tertio arguitur. Innouatio
+            creatu<lb ed="#V" n="111" break="no"/>rae est propter gloriae praemium, creaturae autem
+            <lb ed="#V" n="112"/>homine inferiores non sunt gloriae capaces,
+            er<lb ed="#V" n="113" break="no"/>go non sunt innouandae.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e178">
+            In contrarium est
+            <lb ed="#V" n="114"/>illud Apoca. 21. Vidi caelum nouum &amp; terram
+            no<lb ed="#V" n="115" break="no"/>uam, primum enim caelum &amp; prima
+            terraa<lb ed="#V" n="116" break="no"/>biit. Ad quaestionem hanc unica conclusione
+            <lb ed="#V" n="117"/>affirmatiua respondetur. Mundus est
+            innouan<lb ed="#V" n="118" break="no"/>dus, ut perpetuo maneat innouatus. Vnde
+            Isa<lb ed="#V" n="119" break="no"/>6e. Ecce ego creo nouos caelos &amp; nouam
+            ter<lb ed="#V" n="120" break="no"/>ram, &amp; non erunt in memoria priora. Id quod
+            <lb ed="#V" n="121"/>disserit Diuus Petrus loco citato dicens. I
+            <pb ed="#V" n="229-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>uos caelos &amp; terram nouam secundum ipsius pro
+            <lb ed="#V" n="2"/>missionem expectamus, in quibus iustitia
+            in<lb ed="#V" n="3" break="no"/>habiter. Vbi rationem ipsius conclusionis insi.
+            <lb ed="#V" n="4"/>nuat, uidelicet ut mundus aptus fiat beatorum
+            <lb ed="#V" n="5"/>glorir, quam per opera iustitiae, ex diuina
+            mise<lb ed="#V" n="6" break="no"/>ticordia profecta, meruerunt. Enimuero cum
+            mun<lb ed="#V" n="7" break="no"/>dus, ut supra dictu est, propter homines fuerit
+            <lb ed="#V" n="8"/>conditus, congruens est, diuinaeque sapientiae
+            con<lb ed="#V" n="9" break="no"/>decens, ut secundum uarios humani generis sia
+            <lb ed="#V" n="10"/>tus uarie disponatur, quandiu autem uita haec
+            <lb ed="#V" n="11"/>humana mortalis durat, duplex nobis mondus
+            <lb ed="#V" n="12"/>obsequium exhibet, seruit enim nobis primo
+            <lb ed="#V" n="13"/>ad alendum propagandumq genus nostrum
+            <lb ed="#V" n="14"/>per terrae nascentia &amp; animalium anzilla,
+            prae<lb ed="#V" n="15" break="no"/>terea ad Dei cognitionem, per haec entm
+            uisibi<lb ed="#V" n="16" break="no"/>lia, 'ut ait Paulus sempiternam D. i uirtutem
+            contem<lb ed="#V" n="17" break="no"/>plamur, ergo his transactis necess itatibus hu
+            <lb ed="#V" n="18"/>madoq genere innouato congruit, ut mundus
+            <lb ed="#V" n="19"/>quoque innouetvr. Iam euim inde a
+            resurredtio<lb ed="#V" n="20" break="no"/>ne carnis, neque homo mundo indigebit ad
+            ui<lb ed="#V" n="21" break="no"/>uendum, neque ad Deum contemplandum,
+            quip<lb ed="#V" n="22" break="no"/>pe cum in illa aeternitate Deum facit ad faciem
+            <lb ed="#V" n="23"/>contemplabitur.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e253">
+            At uero cum corporeus oculus
+            <lb ed="#V" n="24"/>diuinam essentiam contueri nequeat, oblect abun
+            <lb ed="#V" n="25"/>tur beati uisu tum corporis imprimis Christi,
+            <lb ed="#V" n="26"/>ac subinde aliorum beatorum, tum &amp; aspectu
+            <lb ed="#V" n="27"/>diuinorn operum, atque hac de causa opport ebit
+            <lb ed="#V" n="28"/>totum o bem specie sum esse &amp; aspectu
+            pulcherri<lb ed="#V" n="29" break="no"/>mum. Quocirca innouatio mundi non erit
+            so<lb ed="#V" n="30" break="no"/>Ium purificatio, sed, nobiliracio, tam in
+            perspi<lb ed="#V" n="31" break="no"/>cuitate elementorum quam in lucis
+            cremento<lb ed="#V" n="32" break="no"/>astrorum caeli, ut illico artic. 4. uidebimus.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e275">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur respondetur, quod Deus
+            quie<lb ed="#V" n="34" break="no"/>uit die septimo a creatione nouarum specierum,
+            <lb ed="#V" n="35"/>imo neque deinceps indiuidua creauit praeter
+            <lb ed="#V" n="36"/>animas rationales, innouatio autem mundi non
+            <lb ed="#V" n="37"/>crit creatio, quandoquidem caeli, &amp; elementa
+            se<lb ed="#V" n="38" break="no"/>cundum substantiam permanebunt,
+            quemadmo<lb ed="#V" n="39" break="no"/>dum in sex diebus creata fuerunt, quod si arguas
+            <lb ed="#V" n="40"/>ad minus erit res noua contra illud Ecclesia.
+            Ni<lb ed="#V" n="41" break="no"/>hil sub sole nouum. Quid est quod fuit, ipsum
+            <lb ed="#V" n="42"/>quod futurum est. Retpondetur, sapientem ibi
+            <lb ed="#V" n="43"/>de iis rebus loqui, quae orbium circulationi
+            su<lb ed="#V" n="44" break="no"/>biectae sunt, propterea enim dixit. Nihil sub
+            so<lb ed="#V" n="45" break="no"/>le nouum? Quae quidem res in circulo secundum
+            <lb ed="#V" n="46"/>eandem speciem, numero disterentes
+            continen<lb ed="#V" n="47" break="no"/>ter per uenerationes reuertuntur. Illa autem
+            <lb ed="#V" n="48"/>mundi innouatio non fiet per causas naturales
+            <lb ed="#V" n="49"/>quae solis orbiunque citcunlarionibus
+            guber<lb ed="#V" n="50" break="no"/>nantur, sed super naturam, &amp; ideo nihil mirum,
+            <lb ed="#V" n="51"/>si futurum fuerit nouum.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e320">
+            <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc ad secundum respondetur.
+            Inno<lb ed="#V" n="53" break="no"/>uationem illam, non fore naturalem, sed tamen
+            <lb ed="#V" n="54"/>neque inntauralem, seu contra naturam, atque
+            <lb ed="#V" n="55"/>adeo neque uiolentam, sed supernaturalem,
+            qua<lb ed="#V" n="56" break="no"/>lis est gratia, &amp; gloria. Quapropter erit
+            perpe<lb ed="#V" n="57" break="no"/>tua, quemadmodum &amp; Dei uirtus.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e337">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod quamuis
+            <lb ed="#V" n="59"/>mundus illam innouationem non fuerit
+            com<lb ed="#V" n="60" break="no"/>meritus, homo tamen per Dei gratiam illam
+            <lb ed="#V" n="61"/>meruit, quippe qui ad eius gloriam pertinebit.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3qgfn-Dd1e350">
+          <head xml:id="ddsliv-b3qgfn-Hd1e352">Articulus 2</head>
+          <head xml:id="ddsliv-b3qgfn-Hd1e354" type="question-title">Utrum motus caelestium orbium per illam innovationem sit cessaturus</head>
+          <p xml:id="ddsliv-b3qgfn-d1e357">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>ARTICVLVS II.
+            <lb ed="#V" n="63"/>Vtrum motus coelestium orbium per illam
+            <lb ed="#V" n="64"/>innouationem sit cessaturus,
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e368">
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="initial"/> T innouatio illa per partes melius
+            <lb ed="#V" n="66"/>innotescan, quaeritur primum de
+            cae<lb ed="#V" n="67" break="no"/>lis, utrum ad eorum innouationem
+            <lb ed="#V" n="68"/>attineat, ut nmotu requiscant,
+            argui<lb ed="#V" n="69" break="no"/>tur a parte negatiua. Motus coeli est
+            <lb ed="#V" n="70"/>finis creationis eorum, etenim propter motum
+            <lb ed="#V" n="71"/>conditi sunt frustra ergo erunt superstites, si
+            <lb ed="#V" n="72"/>sunt a motu cessaturi, ea si quidem sunt frustra
+            <lb ed="#V" n="73"/>quae suo orbantur fine, nih'l autem tunc erit
+            <lb ed="#V" n="74"/>frustra, argo perseuerabunt, in suo motu.
+            Prae<lb ed="#V" n="75" break="no"/>sertim eum illa innouatio sit rerum perfectio
+            <lb ed="#V" n="76"/>&amp; de perfectione coelorum sit moueri.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e398">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Sol indifferens est, ut hac
+            <lb ed="#V" n="78"/>uel illa plaga mundi persistat, ergo nulla est si
+            <lb ed="#V" n="79"/>nabilis ratio cur potius in una parte debeat
+            <lb ed="#V" n="80"/>gradum sistere quam in alia, atque adeo in nulla
+            <lb ed="#V" n="81"/>quiescet. Eo uel maxime, quod si in oriente
+            per<lb ed="#V" n="82" break="no"/>stiterit, pars terrae occidentalis orizontis erit
+            <lb ed="#V" n="83"/>in perpetais tenebris, quod illi foelici statui
+            or<lb ed="#V" n="84" break="no"/>bis minime congruit.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e420">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod cum tempus sit
+            mensu<lb ed="#V" n="86" break="no"/>ra motus, quandiu durabit motus, durabit
+            tem<lb ed="#V" n="87" break="no"/>pus, sed Apoca. 10. iurauit angelus per
+            uiueu<lb ed="#V" n="88" break="no"/>tem in secula, quod postquam septimus
+            auge<lb ed="#V" n="89" break="no"/>lus tuba cecinerit, scilicet, ut mortui resurgant,
+            <lb ed="#V" n="90"/>tempus amplius non erit, ergo neque erit
+            am<lb ed="#V" n="91" break="no"/>plius circu latio caeli.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e439">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Quaestionis huius solutio propemodum ex
+            <lb ed="#V" n="93"/>saperiorit us colligitur, bimembri ergo
+            conclu<lb ed="#V" n="94" break="no"/>sione respondetur. Motus coeli in mundi
+            inno<lb ed="#V" n="95" break="no"/>uatione cessabit, non quidem suapte natura,
+            <lb ed="#V" n="96"/>sed per Dei voluntatem motrices causas
+            suspem<lb ed="#V" n="97" break="no"/>dentis. Duae nanque per extremum sunt de
+            <lb ed="#V" n="98"/>hac re errantium opiniones. Prior
+            philosopho<lb ed="#V" n="99" break="no"/>rum, tam eorum, qui Peripatetici funt,
+            Aristo<lb ed="#V" n="100" break="no"/>te. sequuti, quam Academicorum sub Platone
+            <lb ed="#V" n="101"/>Philosophantium. Isti enim cum non nisi
+            cau<lb ed="#V" n="102" break="no"/>sas naturales fuerint perscrutari, nullam in
+            cae<lb ed="#V" n="103" break="no"/>lis causam quietis rimati sunt, quia cum sint
+            <lb ed="#V" n="104"/>substantiae incortuptibiles, lassari motu illo
+            <lb ed="#V" n="105"/>nequeunt, aut deleri. Rursus cum eorum
+            mo<lb ed="#V" n="106" break="no"/>tus sit orbicularis, n om habet terminum, quo
+            de<lb ed="#V" n="107" break="no"/>beat finiri. Quod autem Deus suo arbitratu
+            me<lb ed="#V" n="108" break="no"/>tum illum interrumpere ualeat minime
+            cogno<lb ed="#V" n="109" break="no"/>uerunt. Alii uero Philosophi per aliud
+            extre<lb ed="#V" n="110" break="no"/>mum somniarunt, mundum infinities posse, &amp;
+            <lb ed="#V" n="111"/>interire, &amp; redire. Contra haec uero dogmata
+            <lb ed="#V" n="112"/>statuitur nostra conclusio. Disciplina enim
+            il<lb ed="#V" n="113" break="no"/>la philosophorum theologae veritati e
+            diame<lb ed="#V" n="114" break="no"/>tro contra pugnat. Est enim certus
+            finitusque<lb ed="#V" n="115" break="no"/>praedestinatorum numerus, qui scripti sunt in
+            <lb ed="#V" n="116"/>libro uitae, ut in libro de correctione, &amp; gratia
+            <lb ed="#V" n="117"/>ait August. qui quidem numerus neque
+            augebi<lb ed="#V" n="118" break="no"/>tur, neque minuetur. Iuxta illud Paul. ad
+            Ro<lb ed="#V" n="119" break="no"/>ma. 8. Quos praesciuit &amp; praedestinauit
+            con<lb ed="#V" n="120" break="no"/>formes fieri maginis filii sui, quos autem prae
+            <lb ed="#V" n="121"/>destiuauit hos &amp; uocauit. Si autem munduz
+            <pb ed="#V" n="229-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>esset perpetuus, numerus ille certus esse non
+            <lb ed="#V" n="2"/>posset. Altera uero opinio rei physicae
+            aduer<lb ed="#V" n="3" break="no"/>satur, quoniam neque in coelis, neque extra ulla
+            <lb ed="#V" n="4"/>est naturalis potentia, quae eis esse ualet
+            quie<lb ed="#V" n="5" break="no"/>scendi causa, sit ergo consequens, quod cessabunt
+            <lb ed="#V" n="6"/>suspendente Deo concursum, qui est ad illum
+            <lb ed="#V" n="7"/>motum necessarius, interd centeque intelligentiis
+            <lb ed="#V" n="8"/>mouendi minus, ob rationes supra expositas
+            <lb ed="#V" n="9"/>scilicet, quoniam finis illius motus est humanum
+            <lb ed="#V" n="10"/>genus, quandiu corruptibile est, conseruare. Qua
+            <lb ed="#V" n="11"/>propter cum diuina opera non sint frustra, illa
+            <lb ed="#V" n="12"/>necessitate cessante, cellabit motus, unde palam
+            <lb ed="#V" n="13"/>fiet nobis propter nos mundi machinam esse
+            fa<lb ed="#V" n="14" break="no"/>bricatam.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e542">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Secundo luminaria coeli, ut Gene. 1. refertur
+            <lb ed="#V" n="16"/>edita sunt, ut sint in dies menses &amp; annos,
+            qui<lb ed="#V" n="17" break="no"/>bus nostra nos metimur actiones, post diem
+            <lb ed="#V" n="18"/>uero iudicii non alia utemur mensura, quam
+            <lb ed="#V" n="19"/>diuina aeternitate, neque opus erit dierum
+            no<lb ed="#V" n="20" break="no"/>ciumque uicissitudine. At per hoc
+            responde<lb ed="#V" n="21" break="no"/>tur ad illud Gre. 8. Cunctis diebus terrae
+            fri<lb ed="#V" n="22" break="no"/>gus &amp; aestus, aestas &amp; hyems, nox &amp; dies non
+            <lb ed="#V" n="23"/>requiescent. Intelligitur enim de terra quandiu
+            <lb ed="#V" n="24"/>uiciss itudine illatum rerum indigebit, nam post
+            <lb ed="#V" n="25"/>iudicium, ait Isa. cap. 6c. Non occidet ultra sol
+            <lb ed="#V" n="26"/>tuus, &amp; luna tua non minuctur. Circa illam
+            <lb ed="#V" n="27"/>uero insinuatam rationem, quod cum finis coe
+            <lb ed="#V" n="28"/>Iestium motu um sint generationes horum
+            in<lb ed="#V" n="29" break="no"/>fernorum, cessante illo fine frustra
+            perma<lb ed="#V" n="30" break="no"/>nebit motus, solet hic disputari utrum
+            ces<lb ed="#V" n="31" break="no"/>satio motus coeli sit sufficiens causa, ut
+            genera<lb ed="#V" n="32" break="no"/>tiones cessent. Ricardus enim, atque alii
+            <lb ed="#V" n="33"/>arbitrantur, non consequi, neque sushcere
+            coele<lb ed="#V" n="34" break="no"/>stis motus cessationem, ut generationes cessent,
+            <lb ed="#V" n="35"/>quoniam ut Iosue. 10. legitur. Soie motum
+            si<lb ed="#V" n="36" break="no"/>stente minime generatione cessarunt, imo
+            pu<lb ed="#V" n="37" break="no"/>gnauit ille cum luo exercitu strenue.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e595">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Deinde arguitur. Coeli non tantom per motum
+            <lb ed="#V" n="39"/>verum &amp; per lucem, atque alias occultas
+            influe<lb ed="#V" n="40" break="no"/>tias in hac agunt inferiora, ergo cessante
+            mo<lb ed="#V" n="41" break="no"/>tu non fit consequent, ut generationes cessent.
+            <lb ed="#V" n="42"/>Accedit uerbum Augu. 11. confessio. dicentis,
+            <lb ed="#V" n="43"/>quod si corpora coelestia starent, adhuc figuli rota
+            <lb ed="#V" n="44"/>posset moueri. Quare Staphenus Parisientis
+            epi<lb ed="#V" n="45" break="no"/>scopus hunc anathemate condemnauit
+            articu<lb ed="#V" n="46" break="no"/>Ium, dicentium, quod si coelum staret, ignis in
+            stu<lb ed="#V" n="47" break="no"/>pam non ageret.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e620">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec autem primum respondemus
+            potit<lb ed="#V" n="49" break="no"/>simam causam cessationis generationum fore
+            <lb ed="#V" n="50"/>post diem iudicii, quod Deus ad id nullum
+            gene<lb ed="#V" n="51" break="no"/>rale praestabit auxilium, atque hec ad nostrum
+            <lb ed="#V" n="52"/>propositum sufficiens est responsio, nam inde
+            <lb ed="#V" n="53"/>fit consequens motum coeli fore deinceps
+            lu<lb ed="#V" n="54" break="no"/>peruacaneum. Sed respondetur secundo, &amp;
+            e<lb ed="#V" n="55" break="no"/>iusmodi motus cessaclonis causam esse
+            sufficien<lb ed="#V" n="56" break="no"/>tem, non quidem, vt omnia mixta illico interim
+            <lb ed="#V" n="57"/>rent, quare supra diximus cuncta esse, ut ait
+            <lb ed="#V" n="58"/>Petrus Aposto. exurenda per ignem, sed tamen
+            <lb ed="#V" n="59"/>ut nulla fiert postea posset naturalis generatio
+            <lb ed="#V" n="60"/>imo neque actio, quamuis de actionibus laberis,
+            <lb ed="#V" n="61"/>de quibus loquitur de Aug., non id omnino
+            con<lb ed="#V" n="62" break="no"/>sequatur. Et rationem docet primo de genera.
+            <lb ed="#V" n="63"/>Aristoteles, nempe, quod per accessum &amp; recessum
+            <lb ed="#V" n="64"/>solis ad nos alteurnantur hyems, &amp; uer, &amp;
+            ae<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>stas, &amp; autumnus, atque adeo cuncta
+            generan<lb ed="#V" n="66" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e666">
+            Quocirca ad argumentum respondetur.
+            <lb ed="#V" n="67"/>quod &amp;si coeli per alias quoque influentias &amp; lucem
+            <lb ed="#V" n="68"/>in hunc modum inferiorem operentur, tamen
+            <lb ed="#V" n="69"/>per motum fit illarum influentiarum
+            applica<lb ed="#V" n="70" break="no"/>tio.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e678">
+            Quocirca saltem hoc manifeste sequitur,
+            <lb ed="#V" n="71"/>quod sine motu caeli fructus terrae nec crescere,
+            <lb ed="#V" n="72"/>nec maturescere possent. Imo neque animalia
+            <lb ed="#V" n="73"/>neque plantae ullo temporis spacio possent ui.
+            <lb ed="#V" n="74"/>uere, quippe quoium uita consistit in continuo
+            <lb ed="#V" n="75"/>motu, &amp; praecipue animalium uita in actione
+            <lb ed="#V" n="76"/>caloris in humidum, quapropter illico animas ex
+            <lb ed="#V" n="77"/>pirarent. Secus de lapidibus &amp; met alii. Quod
+            <lb ed="#V" n="78"/>aute Aug. ait est quod si aliquis impelleret rotam
+            <lb ed="#V" n="79"/>figuli moueretur. Episcopus autem Parisiem sis
+            <lb ed="#V" n="80"/>non est Romanus Pontifex. Ad illud autem
+            <lb ed="#V" n="81"/>miraculum tempore Iosue non desunt qui
+            re<lb ed="#V" n="82" break="no"/>spondeant, quod &amp; ti orbis solis quieuerit, non
+            ta<lb ed="#V" n="83" break="no"/>men primom mobile motum pensauit suum, quo
+            <lb ed="#V" n="84"/>generationes fiunt. Responsio tamen haec homo
+            <lb ed="#V" n="85"/>est conueniens, nam tunc sequeretur motum
+            so<lb ed="#V" n="86" break="no"/>laris orbis proportionem aspectumque
+            amisis<lb ed="#V" n="87" break="no"/>se, quem habet ad alios orbes Quare
+            conuenien<lb ed="#V" n="88" break="no"/>tius est dicere omnes tunc orbes pausam fecisse,
+            <lb ed="#V" n="89"/>sed tamen Deus qua uirtute id fecit, subseque
+            <lb ed="#V" n="90"/>ter curauit rerum generationes seruare, uicem
+            <lb ed="#V" n="91"/>supplendo coelorum.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e726">
+            Ad primum igitur
+            ar<lb ed="#V" n="92" break="no"/>gumentum in capite propositum respondetur,
+            <lb ed="#V" n="93"/>Coelorum finem alterum esse proximum, qui
+            <lb ed="#V" n="94"/>est motus, alterum uero superiorem, qui est
+            ho<lb ed="#V" n="95" break="no"/>mo iuxta illud Deute. 4 Ne forte oculis
+            eleua<lb ed="#V" n="96" break="no"/>tis ad caelum uideas solem &amp; lunam, &amp; omnia
+            <lb ed="#V" n="97"/>astra caeli, &amp; errore deceptus adores ea quae
+            fe<lb ed="#V" n="98" break="no"/>cit dominus Deus tuus in ministerisi gentibus,
+            <lb ed="#V" n="99"/>quae sub «oelo sunt. Iudicium ergo ex superiore
+            <lb ed="#V" n="100"/>fine sumendum est. Quam orbem cum
+            quiescen<lb ed="#V" n="101" break="no"/>tes orbet seruiant Deo, &amp; beatorum gloriae, non
+            <lb ed="#V" n="102"/>erunt frustra, quamuis careant motu. Er codem
+            <lb ed="#V" n="103"/>modo respondetur ad aliud, qui motus caeli non
+            <lb ed="#V" n="104"/>est de perfectione eius essentiali, sed quatenus
+            <lb ed="#V" n="105"/>causa est intluendi m haec inferiora. Imo
+            ue<lb ed="#V" n="106" break="no"/>ro simpliciter requies praestantior est motu,
+            <lb ed="#V" n="107"/>quia similior est Deo. Ob idque quiescens
+            (oe<lb ed="#V" n="108" break="no"/>lum, quicquid philosophi dixerint, digniorem
+            <lb ed="#V" n="109"/>sacum habebit, glortam referens beatorum.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e768">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod quamuis secundum
+            <lb ed="#V" n="111"/>naturam particularem solis indifferens ei sit
+            <lb ed="#V" n="112"/>punctum quodcunque caelestis circuli, tamen
+            <lb ed="#V" n="113"/>secundum illum finem, qui est hominis gloria,
+            <lb ed="#V" n="114"/>prop er quam quiescit, aptus est in nobiliss
+            i<lb ed="#V" n="115" break="no"/>mo puncto quiescere, illud autem secundum
+            <lb ed="#V" n="116"/>Aristot, est Oriens, &amp; luna quiescet in
+            opposi<lb ed="#V" n="117" break="no"/>to puncto occidentis. Non quidem in linea
+            ecli<lb ed="#V" n="118" break="no"/>ptica, ut eclipsim patiatur, sed ut sit lumine
+            ple<lb ed="#V" n="119" break="no"/>na. In illo enim aspectu luminaria illa creata
+            <lb ed="#V" n="120"/>esse censentur. Sic ait Isidorus super illud Isaie
+            <lb ed="#V" n="121"/>60. Non occidet ultra soltuus. Ait quippe, quod
+            <lb ed="#V" n="122"/>post diem iudicii sol recipiet mercedem
+            labo<lb ed="#V" n="123" break="no"/>ris sui, &amp; non ueniet ad occasum. Nomen
+            au<lb ed="#V" n="124" break="no"/>tem illud laboris caelorum, quo utitur etiam
+            <lb ed="#V" n="125"/>Ambrosius su paliud ad Rom. 8 Omnis
+            creatu<lb ed="#V" n="126" break="no"/>ra ingemescit, non accipitur proprie, quoniam
+            <lb ed="#V" n="127"/>caeli, ut in corruptibiles sunt, ita nullam
+            pos<lb ed="#V" n="128" break="no"/>sunt lassitudinem pati, sed intelligitur per m
+            <pb ed="#V" n="230-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>taphoram, ut quod Paulus ait, ingemiscere,
+            <lb ed="#V" n="2"/>quia cum motus coeli ordinatione diuina
+            rese<lb ed="#V" n="3" break="no"/>runtur ad complendum electorum numerum,
+            <lb ed="#V" n="4"/>censentur illud desiderare, ac perinde per simi
+            <lb ed="#V" n="5"/>Iitudinem fatigari, e xpectantes mundi
+            innoua<lb ed="#V" n="6" break="no"/>tionem.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e830">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Alia uero obiectio, quod tunc plaga
+            occi<lb ed="#V" n="8" break="no"/>dentalis erit sub perpetuis tenebris, negatur,
+            <lb ed="#V" n="9"/>quoniam luna quae tunc lucebit, ut sol, in illo
+            <lb ed="#V" n="10"/>erit aspectu. Praeterea beati, quorum statui
+            lu<lb ed="#V" n="11" break="no"/>minaria vunc seruient, cum sint fulgore glo.
+            <lb ed="#V" n="12"/>1ix rutilantes, nequa emendicato illo
+            lumi<lb ed="#V" n="13" break="no"/>ne indigentes, aspectu illius uarietatis
+            oble<lb ed="#V" n="14" break="no"/>Rabuntur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3qgfn-Dd1e853">
+          <head xml:id="ddsliv-b3qgfn-Hd1e855">Articulus 3</head>
+          <head xml:id="ddsliv-b3qgfn-Hd1e857" type="question-title">Utrum astris corporibusque caelestibus lux in illa innovatione sit augenda</head>
+          <p xml:id="ddsliv-b3qgfn-d1e860">
+            <lb ed="#V" n="15"/>ARTICVLVS III.
+            <lb ed="#V" n="16"/>Vtrum astris corporibusq e caelestibus lux
+            <lb ed="#V" n="17"/>in illa innouatione sit augenda.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e869">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="initial"/> Vaeritur de altera caelorum qua
+            <lb ed="#V" n="19"/>litante quae est lux. Et arguitur
+            <lb ed="#V" n="20"/>a parte negatiua. Orbes illi
+            <lb ed="#V" n="21"/>natura sua nullius sunt
+            muta<lb ed="#V" n="22" break="no"/>tionis capaces, neque
+            purga<lb ed="#V" n="23" break="no"/>torius ignis ad illos usque
+            <lb ed="#V" n="24"/>pertinget, ut aliquam inde
+            ua<lb ed="#V" n="25" break="no"/>leant mendicare lucem, ergo non augebitur
+            eo<lb ed="#V" n="26" break="no"/>rum lax.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e892">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Quemadmodum motus
+            <lb ed="#V" n="28"/>caeli, ita &amp; lux in obsequium nostrum propter
+            <lb ed="#V" n="29"/>generationes condita est, non enim solum
+            mo<lb ed="#V" n="30" break="no"/>tu, sed etiam luce caelum ad easdem generatio
+            <lb ed="#V" n="31"/>nes concuriit, ergo qua ratione cessabit
+            mo<lb ed="#V" n="32" break="no"/>tus, cessatura est lux. Quod si dicas seruituram
+            <lb ed="#V" n="33"/>tunc ad gloriam beatorum, in contrarium est
+            <lb ed="#V" n="34"/>quod ipsi nulla egebunt tali luce, iuxta illud
+            <lb ed="#V" n="35"/>Isa. 9 Non erit tbi amplius sol ad lucendum per
+            <lb ed="#V" n="36"/>diem, neque splendor lunae illuminabit te. Et
+            <lb ed="#V" n="37"/>Apocaly. 21. scriptum est. Quod ciuitas illa
+            <lb ed="#V" n="38"/>beatorum non egebit sole neque luna, ut
+            lu<lb ed="#V" n="39" break="no"/>ceant in ea.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e925">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud Isaiae 30. Erit lux
+            lu<lb ed="#V" n="41" break="no"/>nae sicut lux solis, &amp; lux solis septempliciter.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e933">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem Rabbi Moyses negatiue
+            re<lb ed="#V" n="43" break="no"/>spondet, haud enim Ebi persuadere potuit
+            sa<lb ed="#V" n="44" break="no"/>pientis simum Deum tantam orbis machinam
+            <lb ed="#V" n="45"/>innouaturum, caelorumque splendorem auctum
+            <lb ed="#V" n="46"/>ire propter unam exiguam creaturam, qualis
+            <lb ed="#V" n="47"/>est homo. Negat tamen Hebraeus ille mundum
+            <lb ed="#V" n="48"/>factum propter hominem, non intelligens
+            ip<lb ed="#V" n="49" break="no"/>sum, qui ad imaginem Der efformatus est, &amp;
+            <lb ed="#V" n="50"/>ipsius diuinae gloriae capacem, ea dignitatis
+            ex<lb ed="#V" n="51" break="no"/>cellentia pollere, ut mundus propter ipsum
+            <lb ed="#V" n="52"/>fuerit conditus, &amp; ideo testimonium illud
+            I<lb ed="#V" n="53" break="no"/>saiae &amp; similia, quae de mundi inouatione
+            lo<lb ed="#V" n="54" break="no"/>quuntur, per metaphoram exponit, sed nulla
+            <lb ed="#V" n="55"/>est in hac parte authoritate dignus.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e967">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur ergo ad quaestionem
+            breuissi<lb ed="#V" n="57" break="no"/>ma conclusione. Astra corporaque caelestia
+            cre<lb ed="#V" n="58" break="no"/>mento lucis in illa innouatione
+            decorabun<lb ed="#V" n="59" break="no"/>tur. Probatio. Innouatio mundi eo refertur,
+            <lb ed="#V" n="60"/>ut illic gloriam repraelentent, &amp; cognitionem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="61"/>qua beati Deum uidentes fruentur, mundus
+            au<lb ed="#V" n="62" break="no"/>tem propter deaeorem speciei, quae luce
+            resplen<lb ed="#V" n="63" break="no"/>det, inaccessam illam Dei gloriam prae se
+            fe<lb ed="#V" n="64" break="no"/>runt, iuxta illud Sapientiae 11. A
+            magnitudi<lb ed="#V" n="65" break="no"/>ne speciei, &amp; creaturae cognoscibiliter poterit
+            <lb ed="#V" n="66"/>creator horum uideri, ergo congruentis simum
+            <lb ed="#V" n="67"/>est, ut completo beatorum numero lux
+            caele<lb ed="#V" n="68" break="no"/>stium orbium augeatur, luce nanque species
+            <lb ed="#V" n="69"/>decorque mundi refulget iuxta illud
+            Ecclesia<lb ed="#V" n="70" break="no"/>stici 4j. Species caeli gloria stellatum mundum
+            <lb ed="#V" n="71"/>illuminans in excelsis dominus.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1007">
+            <lb ed="#V" n="72"/><milestone ed="#V" unit="p" rend="indent"/> Dubium autem crementum illud lucis unde
+            <lb ed="#V" n="73"/>corporibus caelestibus sit prouenturum, nam
+            <lb ed="#V" n="74"/>purgatorius ignis neque illuc pertinget, neque
+            <lb ed="#V" n="75"/>tani lucidus erit, ut caelorum lumen augere
+            ua<lb ed="#V" n="76" break="no"/>leret. Nonnulli, quorum est Ricardus distinct.
+            <lb ed="#V" n="77"/>praesenti, atbitrati sunt augmentum illud
+            lu<lb ed="#V" n="78" break="no"/>cis caelorum ex radiatione multitudinis
+            cor<lb ed="#V" n="79" break="no"/>porum beatorum effluxum iri, neque uero
+            pro<lb ed="#V" n="80" break="no"/>babilitate carent. Quamuis tunc sequeretur, quod
+            <lb ed="#V" n="81"/>nunc etiam per radiationem corporis Christi
+            <lb ed="#V" n="82"/>influxum aliquem lucis recipiant, quod non
+            <lb ed="#V" n="83"/>habet tantum probabilitatis, sed responderi
+            <lb ed="#V" n="84"/>posset quod unum corpus, quantumuis
+            luci<lb ed="#V" n="85" break="no"/>dum, non potest tantum effundere lumen,
+            se<lb ed="#V" n="86" break="no"/>cus ubi in numera fuerit multitudo. Vel
+            dicen<lb ed="#V" n="87" break="no"/>dum, quod augebitur diuina uirtute, quae
+            reli<lb ed="#V" n="88" break="no"/>quae partes orbis innouabuncur, quod
+            signifi<lb ed="#V" n="89" break="no"/>cant illa prophetit a uerba, Lux lunae, sicut lux
+            <lb ed="#V" n="90"/>solis, &amp; lux solis septempliciter.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1052">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Sensus autem uerborum non est cunctis
+            om<lb ed="#V" n="92" break="no"/>nino peruiusgsunt enim, qui autumant ob
+            deli<lb ed="#V" n="93" break="no"/>ctum Adae solem &amp; lunam plurimum sux
+            lu<lb ed="#V" n="94" break="no"/>cis amisisse, imo glossa eiusdem loci ait, quod
+            <lb ed="#V" n="95"/>cum omnia facta sint propter hominem, in
+            <lb ed="#V" n="96"/>eius lapsu peiorata fuere, solque &amp; luna in suo
+            <lb ed="#V" n="97"/>lumine minorata. Atque eadem ratione in
+            <lb ed="#V" n="98"/>mundi consummatione debet eis lumen
+            resti<lb ed="#V" n="99" break="no"/>tui, quare illud septempliciter solaris lucis
+            <lb ed="#V" n="100"/>dictum putant, quia restituetur ei lux qua
+            se<lb ed="#V" n="101" break="no"/>ptem illis diebus ante hominis casum
+            promi<lb ed="#V" n="102" break="no"/>cauit.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1082">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> At uero minime credendum est quippiam
+            <lb ed="#V" n="104"/>reale luminis illis luminaribus fuisse a
+            dem<lb ed="#V" n="105" break="no"/>ptum, quoniam per naturam id fieri
+            nequiue<lb ed="#V" n="106" break="no"/>rat, quod autem Deus propter peccatum Adae
+            <lb ed="#V" n="107"/>illorum lumen extenuaret, non est credibile,
+            <lb ed="#V" n="108"/>ut toto mundi decursu praeter suam essent
+            na<lb ed="#V" n="109" break="no"/>turam quodammodo truncata.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1102">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Adde quod lumen hoc, quo nunc lucent, est
+            <lb ed="#V" n="111"/>totum, quod suae naturae conuenit, alioqui
+            a<lb ed="#V" n="112" break="no"/>stra non essent idonea &amp; sufficientia ad
+            conser<lb ed="#V" n="113" break="no"/>uandum humanum genus. Quod si hoc est
+            na<lb ed="#V" n="114" break="no"/>turale, non habuissent in statu naturae integrae
+            <lb ed="#V" n="115"/>aliud uehementius. Nam alias illud fuisset su
+            <lb ed="#V" n="116"/>pranaturale, essetque nimium excellentihs,
+            <lb ed="#V" n="117"/>quam ut homines illud ferre possent, neque ad
+            <lb ed="#V" n="118"/>aeris temperamentum esset idoneum. Imo
+            se<lb ed="#V" n="119" break="no"/>queretur, quod luna tunc, ut ait Propleta,
+            tan<lb ed="#V" n="120" break="no"/>tum luceret sicut modo sol, atque adeo
+            quan<lb ed="#V" n="121" break="no"/>do esset in oppositione solis in nullo
+            hemis<lb ed="#V" n="122" break="no"/>pherio fieret nox, contra illud Genes. 1.
+            lumi<lb ed="#V" n="123" break="no"/>nare maius, ut praeesset diei, &amp; luminare
+            mi<lb ed="#V" n="124" break="no"/>nus, ut praeesset nocti. Igitur nullo modo ill
+            <pb ed="#V" n="230-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fuerunt propter peccatum minoris lucis. Sed
+            <lb ed="#V" n="2"/>in gratiam illius glossae, intelligendum est
+            re<lb ed="#V" n="3" break="no"/>spectu humani usus, quia in clementia aeris
+            <lb ed="#V" n="4"/>quae propter frigus uel aestus accidunt, sunt
+            <lb ed="#V" n="5"/>nobis in poenam peccati, quae antea fuisset
+            na<lb ed="#V" n="6" break="no"/>turalis. Quemadmodum terra maledicta fuit
+            <lb ed="#V" n="7"/>in opere suo, ut spinas, &amp; tribulos
+            gemina<lb ed="#V" n="8" break="no"/>ret. Non quod eosdem antea non
+            germinas<lb ed="#V" n="9" break="no"/>set, quia sunt naturales, sed quia non essent
+            <lb ed="#V" n="10"/>in poenam peccati hominibus molesti. Fit ergo
+            <lb ed="#V" n="11"/>ex his consequens, quod augmentum lucis,
+            <lb ed="#V" n="12"/>quod habituri sunt coeli in die iudicii, non erit
+            <lb ed="#V" n="13"/>restitutio illius, quod perdiderunt, sed
+            orna<lb ed="#V" n="14" break="no"/>mentum illius innouationis.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1173">
+            Quocirca non
+            <lb ed="#V" n="15"/>consequitur, quod si nihil propter peccatum
+            <lb ed="#V" n="16"/>astra illa perdiderunt, nihil sit eis accessurum
+            <lb ed="#V" n="17"/>propter gloriam. Vnde fit illud, quod
+            Pro<lb ed="#V" n="18" break="no"/>pheta ait, septempliciter, non habere aliud
+            my<lb ed="#V" n="19" break="no"/>sterium, quam quod ingens eis luminis
+            acces<lb ed="#V" n="20" break="no"/>sio fiet, quoniam septenarius numerus
+            perfe<lb ed="#V" n="21" break="no"/>ctionem denotat. Et forte in illa septenaria
+            <lb ed="#V" n="22"/>proportione super lunam fiet illud
+            cremen<lb ed="#V" n="23" break="no"/>tum. Etenim si tunc luna erit sicut sol,
+            ni<lb ed="#V" n="24" break="no"/>hil mirum si in illa proportione lumen solis
+            <lb ed="#V" n="25"/>excrescat.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1199">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Hinc consequitur, quod lumen lunae non
+            e<lb ed="#V" n="27" break="no"/>rit tunc aliud quam quod ueluti modo, a sole
+            <lb ed="#V" n="28"/>recipiet, quamlibet ipsa per se fiet amplioris
+            <lb ed="#V" n="29"/>Luminis capax.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1211">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur iam respon lum est, quod
+            <lb ed="#V" n="31"/>illud lucis incrementum non fiet actione
+            pur<lb ed="#V" n="32" break="no"/>gatorii ignis, sed uirtute Dei, nam quamuis cae
+            <lb ed="#V" n="33"/>Iestes orbes non sint per naturam mut abiles,
+            <lb ed="#V" n="34"/>sunt tamen omnipotentiae Dei obedientes,
+            e<lb ed="#V" n="35" break="no"/>iusque supernaturales effectus capaces. Neque
+            <lb ed="#V" n="36"/>illa erit proprie mutatio, quia non machina
+            <lb ed="#V" n="37"/>bitur eorum correctionem, sed potius erit
+            eo<lb ed="#V" n="38" break="no"/>rum perfecto, sicuti beatorum gloria.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1234">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod motus
+            sua<lb ed="#V" n="40" break="no"/>pte natura non pertinet ad rei perfectionem,
+            <lb ed="#V" n="41"/>cum sit actus imperfecti, quamuis esse causam
+            <lb ed="#V" n="42"/>generationum, perfectionem dicat, lux autem
+            <lb ed="#V" n="43"/>secundum naturam suam dicit perfectionem,
+            <lb ed="#V" n="44"/>&amp; ideo cessante generationis necessitate,
+            cesia<lb ed="#V" n="45" break="no"/>bit simpliciter motus, non tamen lux, quauis
+            <lb ed="#V" n="46"/>fuerit gent rationis causa, nam licet desinat
+            es<lb ed="#V" n="47" break="no"/>se causa, permanebit tamen quatenus est
+            caelo<lb ed="#V" n="48" break="no"/>rum perfectio.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1259">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Ad id autem quod obiicitur, quod tunc
+            <lb ed="#V" n="50"/>beati non indigebunt lumine aut solis aut
+            lu<lb ed="#V" n="51" break="no"/>nae. Respondetur, bifariam aliquid posse in
+            <lb ed="#V" n="52"/>usum hominum uenire. Vno modo ob
+            neces<lb ed="#V" n="53" break="no"/>sitatem, &amp; isto modo beati nulla utentur
+            crea<lb ed="#V" n="54" break="no"/>tura, quia Deus erit eis sufficientis simus, nam
+            <lb ed="#V" n="55"/>sicut ait poimae ad Corinth. 3. Paulus, erit
+            om<lb ed="#V" n="56" break="no"/>nia in omnibus. Sed alio modo creatura
+            po<lb ed="#V" n="57" break="no"/>test uenire in usum hominis propter eius
+            ho<lb ed="#V" n="58" break="no"/>norem &amp; accidentariam pet fedtionem, &amp; isto
+            <lb ed="#V" n="59"/>modo tunc seruient caeli homnibus, nam et si
+            <lb ed="#V" n="60"/>essentiale eorum gaudium futurum sit,
+            essen<lb ed="#V" n="61" break="no"/>tiam Dei uidere, oblectabuntur tamen in
+            con<lb ed="#V" n="62" break="no"/>templatione operum eius tanta pulchritudine
+            <lb ed="#V" n="63"/>refulgent ium. Siue in essentia diuina opera
+            il<lb ed="#V" n="64" break="no"/>la contemplentur, siue in proprio genere,
+            quan<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>do quidem a caelo empyreo poterunt omnes
+            <lb ed="#V" n="66"/>orbes prospectare. Imo forsan corporalibus
+            <lb ed="#V" n="67"/>oculis, saltem uirtute diuina. Et quando illos
+            <lb ed="#V" n="68"/>uisu corporeo non cernerent, ipsi tamen illa
+            <lb ed="#V" n="69"/>pulchritudine canerent gloriam Dei qua suam
+            <lb ed="#V" n="70"/>curiam beat.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3qgfn-Dd1e1312">
+          <head xml:id="ddsliv-b3qgfn-Hd1e1314">Articulus 4</head>
+          <head xml:id="ddsliv-b3qgfn-Hd1e1316" type="question-title">Utrum elementa per aliquod claritatis augmentum sint innovanda</head>
+          <p xml:id="ddsliv-b3qgfn-d1e1319">
+            <lb ed="#V" n="71"/>ARTICVLVS IIII.
+            <lb ed="#V" n="72"/>Vtrum elementa per aliquod claritatis
+            aug<lb ed="#V" n="73" break="no"/>mentum sint innouanda.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1328">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="initial"/> EST coelorum
+            consideratio<lb ed="#V" n="75" break="no"/>nem subsequitur de elementis
+            <lb ed="#V" n="76"/>etiam explorare an sint per
+            ali<lb ed="#V" n="77" break="no"/>quam claritatem innouanda.
+            <lb ed="#V" n="78"/>Et arguitur a parte
+            negatiua<lb ed="#V" n="79" break="no"/>Sicut claritas est caelorum
+            pro<lb ed="#V" n="80" break="no"/>pria, ita &amp; caliduni, frigidum,
+            <lb ed="#V" n="81"/>humidum, &amp; sic cum sunt elementorum
+            quasi<lb ed="#V" n="82" break="no"/>tates, ergo sicut caeli per claritatis, ita esemen
+            <lb ed="#V" n="83"/>ta per istarum qualitatum augmentum sunt
+            <lb ed="#V" n="84"/>innouanda.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1355">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Rarum &amp; den sum sunt qualitates
+            <lb ed="#V" n="86"/>elementorum propriae, quae ideo in ipsis
+            per<lb ed="#V" n="87" break="no"/>manebunt, claritas uero aeris, quia non habet
+            <lb ed="#V" n="88"/>opacitatem, non est apta ad recipiendum clare
+            <lb ed="#V" n="89"/>tatem per modum relucentis corporis, neque
+            <lb ed="#V" n="90"/>uero densitas terrae, propter nimiam etus
+            im<lb ed="#V" n="91" break="no"/>puritatem intror sum claritatem admittit.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1375">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si elementa aliqua erunt claritate
+            <lb ed="#V" n="93"/>donanda, eadem ratione deberent &amp; plantae
+            at<lb ed="#V" n="94" break="no"/>que alia mista innouata, &amp; claritate omata
+            <lb ed="#V" n="95"/>permanere, tum quod ad o. natum eorundem
+            <lb ed="#V" n="96"/>elementorum attinent, tum quod sicut
+            elemen<lb ed="#V" n="97" break="no"/>ta, ita &amp; mista propter hominem facta sunt,
+            <lb ed="#V" n="98"/>cui etiam seruiunt, quare par illis, ut
+            elemen<lb ed="#V" n="99" break="no"/>tis debetur, honoris gratia, innouatio, atque
+            <lb ed="#V" n="100"/>adeo si mista non innouabuntur, fit ut neque
+            <lb ed="#V" n="101"/>elementa sint innouanda.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1400">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Elementa si permansura sunt,
+            super<lb ed="#V" n="103" break="no"/>uacanea tunc uidebuntur, nisi aliqua
+            rationa<lb ed="#V" n="104" break="no"/>lis creatura illis, ceu domicilio utatur, nulla
+            <lb ed="#V" n="105"/>autem rationalis creatura in illis habitabit, nam
+            <lb ed="#V" n="106"/>beatis coeli sufficient. Nis cum quibusdam
+            opi<lb ed="#V" n="107" break="no"/>nemur, pueros qui absque baptismo
+            decesse<lb ed="#V" n="108" break="no"/>runt, de limbo esse tunc educendos, qui super
+            <lb ed="#V" n="109"/>faciem terrae spacientur, caelorum aspectu
+            frue<lb ed="#V" n="110" break="no"/>tes. Haec autem opinio non est rationi
+            consen<lb ed="#V" n="111" break="no"/>tanea, ergo elementa non permanebunt,
+            clari<lb ed="#V" n="112" break="no"/>tate illustrata.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1427">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud saepe citatum
+            Apo<lb ed="#V" n="114" break="no"/>calyp. 21. Vidi caelum nouum &amp; terram
+            no<lb ed="#V" n="115" break="no"/>uam &amp;c.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1437">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem duabus conclusionibus
+            re<lb ed="#V" n="117" break="no"/>spondetur. Prima. Elementa per
+            receptationem<lb ed="#V" n="118" break="no"/>ampliorie claritatis innouabuntur. Probatur.
+            <lb ed="#V" n="119"/>Cum corporalis creatura propter spiritualem
+            <lb ed="#V" n="120"/>fit condita, per illamque adeo gubernetur,
+            o<lb ed="#V" n="121" break="no"/>portet ut perinde atque spirit datis
+            dispona<lb ed="#V" n="122" break="no"/>tur, fit ergo consequens, ut sicut ordo se
+            ha<lb ed="#V" n="123" break="no"/>bet spirituum terrenorum ad cae lestes, ita se
+            <lb ed="#V" n="124"/>habeat &amp; corporum terrestrium ad caelestia
+            <pb ed="#V" n="231-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>In illa autem ultima rerum innouatione
+            spiri<lb ed="#V" n="2" break="no"/>tus terrenorum hominum ad honorem &amp;
+            di<lb ed="#V" n="3" break="no"/>gnitatem angelorum promouebuntur, quia
+            <lb ed="#V" n="4"/>ut Matth. 2z. legitur homines erunt sicut
+            an<lb ed="#V" n="5" break="no"/>gel! Dei quatenus, humanus spir tus cum
+            an<lb ed="#V" n="6" break="no"/>gelicis conuenit, nenmpe in intellectu &amp;
+            uolun<lb ed="#V" n="7" break="no"/>tate, ergo simili modo substantia corporea
+            nem<lb ed="#V" n="8" break="no"/>pe eleneuta in eo quod cum caelestibus
+            con<lb ed="#V" n="9" break="no"/>uentunt, ad caelorum exemplum
+            innouabun<lb ed="#V" n="10" break="no"/>tupillud aute, vt. 2 de anima, ait Philosophus,
+            <lb ed="#V" n="11"/>est natura lucis &amp; diaphani, ergo eiusmodi
+            <lb ed="#V" n="12"/>¿orpora ampliore caritate donabuntur. At
+            <lb ed="#V" n="13"/>quia non omnia eandem habent lucis
+            capaci<lb ed="#V" n="14" break="no"/>tatem, quoniam non sunt aeque diaphana, illa
+            <lb ed="#V" n="15"/>eorum claritas non erit in omnibus xqualis,
+            <lb ed="#V" n="16"/>sed suis cuiusque gradibus distinct. Nempe,
+            <lb ed="#V" n="17"/>ut terra secundum exteram superficiem sit
+            <lb ed="#V" n="18"/>ut fertur peruia sicut uitrum, aqua etiam in
+            <lb ed="#V" n="19"/>partibus interioribus, uelut ciystallus, aer
+            tan<lb ed="#V" n="20" break="no"/>quam nunc est caelum, &amp; ignis qualis est
+            mo<lb ed="#V" n="21" break="no"/>do luna.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1510">
+            Quocirca crementum illum lucis
+            ele<lb ed="#V" n="22" break="no"/>mentocum nihil aufert de proportione
+            uni<lb ed="#V" n="23" break="no"/>uersi, nam sicut modo in luce &amp; qualitatibus,
+            <lb ed="#V" n="24"/>quas continent, proportionem habent, eandem
+            <lb ed="#V" n="25"/>seruabunt, propterea quod singula in suo
+            gratia<lb ed="#V" n="26" break="no"/>du &amp; ordine respectu alterius augmentum
+            su<lb ed="#V" n="27" break="no"/>Scipient. Haec non sunt sacris oraculis tam
+            ex<lb ed="#V" n="28" break="no"/>ade secundum has differentias constituta,
+            ni<lb ed="#V" n="29" break="no"/>hilominus sancti interpretes optimis
+            coniectu<lb ed="#V" n="30" break="no"/>ris illa colligunt. Ex illo Esaiae. 66. Ecce ego
+            creo<lb ed="#V" n="31" break="no"/>nouos coelos &amp; nouam terram. Et ex
+            Apocca<lb ed="#V" n="32" break="no"/>lvp. Vidi coelum nouum, &amp; terram nouam.
+            <lb ed="#V" n="33"/>Et ex diuo Petro, Nouos coelos &amp; nouam
+            ter<lb ed="#V" n="34" break="no"/>ram, &amp; promissa ipsius expectamus, nomine
+            <lb ed="#V" n="35"/>enim terrae illa quae sub coelo sunt elementa
+            com<lb ed="#V" n="36" break="no"/>prehenduntur.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1545">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Accedunt &amp; testimoniis rationes. Nam cum
+            <lb ed="#V" n="38"/>elementa in hac mortali vita sua obsequia
+            ho<lb ed="#V" n="39" break="no"/>minibus exhibuerint, a qua seruitute ut a
+            Ro<lb ed="#V" n="40" break="no"/>ma. 8. ait Paulus in illa reuelatione filiorum
+            <lb ed="#V" n="41"/>Dei liherabuntur, congruens est, ut aliquo prae
+            <lb ed="#V" n="42"/>nuo donentur, quo illam referant
+            glorificato<lb ed="#V" n="43" break="no"/>rum corporum claritatem, nempe ut
+            ampllo<lb ed="#V" n="44" break="no"/>re splendote fulgeant.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1567">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Ad haectandem cum humana corpora ex
+            <lb ed="#V" n="46"/>dlementis constent, sit ut patres quae in
+            eledto<lb ed="#V" n="47" break="no"/>rum corporibus latitant, cumulat a luce
+            inno<lb ed="#V" n="48" break="no"/>uentur, ergo cum eadem fit ratio totius &amp;
+            par<lb ed="#V" n="49" break="no"/>uum, tota ipsa elementa simili modo
+            innoua<lb ed="#V" n="50" break="no"/>buntur.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1584">
+            Secunda conclusio. Mista non
+            in<lb ed="#V" n="51" break="no"/>nouabuntur, sed prorsas interibunt. Hanc
+            con<lb ed="#V" n="52" break="no"/>dlusionem quaest. Praecedenti praemisimus
+            in<lb ed="#V" n="53" break="no"/>ter loquendum de purgatione, nunc tamen
+            <lb ed="#V" n="54"/>iterum comprobatur. Mundus ut propter
+            ho<lb ed="#V" n="55" break="no"/>minem plasmatus est, ita &amp; propter ipsum,
+            at<lb ed="#V" n="56" break="no"/>que adeo instar ipsius est innouandus.
+            Inno<lb ed="#V" n="57" break="no"/>uatio autem hominis ea erit, vt de statu
+            corru<lb ed="#V" n="58" break="no"/>ptionis in incorruptionem, perpetuamque
+            <lb ed="#V" n="59"/>quietem vranscendat, iuxta illud. 1. ad
+            Corin<lb ed="#V" n="60" break="no"/>thios. 15. Oportet corruptibile hoc induere in
+            <lb ed="#V" n="61"/>corruptionem, ergo illa quoque erit innouatio
+            <lb ed="#V" n="62"/>mundi, vt omni abiecta corruptione, illa
+            dun<lb ed="#V" n="63" break="no"/>taxit, quae ordinem habent ad in
+            corruptio<lb ed="#V" n="64" break="no"/>nem, incorrupta maneant, haec autem sunt
+            cae<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>li, quae suapte natura sunt incorruptibiles, &amp;
+            <lb ed="#V" n="66"/>perpetui, tam secundum partes, quam secundum
+            <lb ed="#V" n="67"/>totum, mox elementa, quae licet secundum
+            par<lb ed="#V" n="68" break="no"/>tem corrumpantur, sunt tamen secundum
+            to<lb ed="#V" n="69" break="no"/>tum incorruptibilia, deinde homines, qui
+            quan<lb ed="#V" n="70" break="no"/>uis sint generabiles, &amp; cotruptibiles, hoc tamen
+            <lb ed="#V" n="71"/>habent secundum materialem partem, nam
+            <lb ed="#V" n="72"/>anima incorrupta manet, quae tandem, cum
+            <lb ed="#V" n="73"/>corpus propter ipsam conditum fuerit, ipsum
+            <lb ed="#V" n="74"/>resumet in corruptibile. Reliquae uero
+            brutae<lb ed="#V" n="75" break="no"/>animantes ac subinde plantae &amp; inferiora
+            mi<lb ed="#V" n="76" break="no"/>sta, ut metalla &amp; lapides, &amp; id genus reliqua,
+            <lb ed="#V" n="77"/>nihil in se continent in corruptibile, sed simpli
+            <lb ed="#V" n="78"/>cit er sunt corruptibilia, tam ex parte formae,
+            <lb ed="#V" n="79"/>quam ex parte materiae Quapropter cum
+            nul<lb ed="#V" n="80" break="no"/>Ium habeant ad incorruptionem ordinem, sunt
+            <lb ed="#V" n="81"/>prorsus absumenda.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1655">
+            Item si animalia &amp;
+            plan<lb ed="#V" n="82" break="no"/>tae deberent permanere, cum par lit omnium
+            <lb ed="#V" n="83"/>ratio, deberent &amp; illa quae corrupta sunt
+            resur<lb ed="#V" n="84" break="no"/>gere, quod est concessum absurdum. Nam cum
+            <lb ed="#V" n="85"/>anima bruti dum moritur, in nihilum abeat,
+            <lb ed="#V" n="86"/>non posset animal illud resurgere nisi eius
+            ani<lb ed="#V" n="87" break="no"/>ma crearetur.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1671">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Quod si dicas, illa saltem quae in illa die
+            re<lb ed="#V" n="89" break="no"/>perieutur uita, fore permantura, hoc nulli
+            ra<lb ed="#V" n="90" break="no"/>tiont congruit, nam igne conflagrationis
+            om<lb ed="#V" n="91" break="no"/>nia exurentur, ut Druus ait Petrum.. Item quia
+            <lb ed="#V" n="92"/>cum tunc coelorum motuz cessare debeat,
+            pro<lb ed="#V" n="93" break="no"/>tinus illa interirent, neque alia procrearentur.
+            <lb ed="#V" n="94"/>Ad haec tandem cum plantae, &amp; animalia, ut
+            <lb ed="#V" n="95"/>Genet. 1. legitur, in subsidium uitae animalis
+            ho<lb ed="#V" n="96" break="no"/>minum producta fuerint, cessante illo fine,
+            om<lb ed="#V" n="97" break="no"/>nia disperibunt.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1696">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum re
+            ponde<lb ed="#V" n="99" break="no"/>tur, quod cum mundus sit propter hominem
+            <lb ed="#V" n="100"/>innouandus, debet illa innouatio eiusdem
+            ho<lb ed="#V" n="101" break="no"/>minis gloriae accommodari, scilicet, vt sensu
+            <lb ed="#V" n="102"/>etiam in corporibus indicia diuinitatis
+            perci<lb ed="#V" n="103" break="no"/>piat. Omnium autem sensum praestantis simus
+            <lb ed="#V" n="104"/>est visus, cuius obiectum est lux, ob idque luce
+            <lb ed="#V" n="105"/>elementa innouabuntur, qualitates vero primo
+            <lb ed="#V" n="106"/>quae sunt actiuae &amp; passiuae non seruiunt nisi
+            <lb ed="#V" n="107"/>generationibus, &amp; fomento &amp; recreationi sen
+            <lb ed="#V" n="108"/>ius tractus. Generationes autem nunc
+            tessabunt<lb ed="#V" n="109" break="no"/>sensusque tractus non habebit vsum circa
+            ele<lb ed="#V" n="110" break="no"/>menta, &amp; quamuis haberet, qualitates ille essent
+            <lb ed="#V" n="111"/>moleste, quare ille cassabunt.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1730">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Quod si redargnas. Multiplicatio lucis etiam
+            <lb ed="#V" n="113"/>est caloris causa, ergo elementa erunt
+            intempe<lb ed="#V" n="114" break="no"/>rate calida Respondetur, quod lux illa non erit
+            <lb ed="#V" n="115"/>caloris genitrix, sicut feruentes radum solis, sed
+            <lb ed="#V" n="116"/>sicut lux caelestium corporum, que ipsa non
+            al<lb ed="#V" n="117" break="no"/>tera.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1748">
+            Ad secundum respondetur, quod aer non
+            siet<lb ed="#V" n="118" break="no"/>clarus quasi radios emittens, sed sicut illumina
+            <lb ed="#V" n="119"/>tum diaphanum. Terre vero uirtute diuina
+            <lb ed="#V" n="120"/>fiet in superficie lucis capax. In inferno tamen
+            <lb ed="#V" n="121"/>nulla erit lucis innouatio, quamuis fiat ignis
+            <lb ed="#V" n="122"/>multiplicatio, per accessionem ignis
+            conflagra<lb ed="#V" n="123" break="no"/>cionis, ille quippe non erit lucidus, led
+            tenebro<lb ed="#V" n="124" break="no"/>sus, ut sit dannatis tenebre exteriores, quae hoc
+            <lb ed="#V" n="125"/>habent nomen respectu culparum, quae sunt in
+            <lb ed="#V" n="126"/>anima interiores tenebrae.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1770">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium vero respondetur. Quod mixta
+            <lb ed="#V" n="128"/>non pertinent ad elementorum ornatum, nisi
+            <pb ed="#V" n="231-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quatenus actiuae &amp; passiuae elementorum
+            qua<lb ed="#V" n="2" break="no"/>litates ad particulares actiones conti
+            ahuncur<lb ed="#V" n="3" break="no"/>mixtis, quibus ideo actionibus cessantibus,
+            <lb ed="#V" n="4"/>mixta non sunt amplius elementis
+            ornamen<lb ed="#V" n="5" break="no"/>to. Et ad aliud membrum respondetur, quod
+            <lb ed="#V" n="6"/>neque elementa neque mixta innouationem me
+            <lb ed="#V" n="7"/>rentur, sed hominis meritum est ut
+            innouen<lb ed="#V" n="8" break="no"/>tur. At quia mixta non sunt innouationis
+            capa<lb ed="#V" n="9" break="no"/>cia, non cadunt sub eodem merito.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1802">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguitur rursus. Ad perfectionem
+            uni<lb ed="#V" n="11" break="no"/>uersi percmnent etiam mixta, &amp; uniuersum de
+            <lb ed="#V" n="12"/>bet manere perfectum, ergo &amp; mixta debent
+            <lb ed="#V" n="13"/>perdurare. Secundo. Animalia, &amp; plantae
+            no<lb ed="#V" n="14" break="no"/>biliores formas habent, quam elementa, cum
+            <lb ed="#V" n="15"/>sint uiuentia, ergo fortior ratio persuadet,
+            <lb ed="#V" n="16"/>ut sint permansura. Iam uero &amp; mizta
+            om<lb ed="#V" n="17" break="no"/>nia habent naturalem perpetuitatis
+            appeti<lb ed="#V" n="18" break="no"/>tum, qui per generationes impletur, naturalis
+            <lb ed="#V" n="19"/>autem appetitus non debet frustrati, ergo per
+            <lb ed="#V" n="20"/>manebunt.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1829">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum respondetur. Quod perfectio
+            <lb ed="#V" n="22"/>uniuersi, sicuti &amp; hominis, alia est quandiu
+            <lb ed="#V" n="23"/>hoc seculum durat, atque alia secundum
+            sta<lb ed="#V" n="24" break="no"/>tum gloriae. Ad perfectionem ergo uniuersi
+            se<lb ed="#V" n="25" break="no"/>cundum hunc statum pertinent mixta, non
+            ta<lb ed="#V" n="26" break="no"/>men secundum illum futurum.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1846">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum re pondetur, quod &amp; si
+            for<lb ed="#V" n="28" break="no"/>mae uiuentium mixtorum sint illa ratione
+            per<lb ed="#V" n="29" break="no"/>fectiores, quam elementorum, nihilominus ab
+            <lb ed="#V" n="30"/>illis in hoc deficiunt, quod nihil habent in se
+            <lb ed="#V" n="31"/>perpetuitatis.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1860">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod
+            ap<lb ed="#V" n="33" break="no"/>petitus perpetuitatis mistorum determinatus
+            <lb ed="#V" n="34"/>est &amp; taxatus secundum caelorum motum,
+            <lb ed="#V" n="35"/>quo fiunt generationes. Illo ergo cessante mo
+            <lb ed="#V" n="36"/>eu non fruitraour mixtorum appetitus, licet
+            <lb ed="#V" n="37"/>intereant.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1878">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Ad quirtum principale argumentum
+            non<lb ed="#V" n="39" break="no"/>nulli respondent, post diem iudicit pueros qui
+            <lb ed="#V" n="40"/>funt in limbo, solo originali maculatos
+            edu<lb ed="#V" n="41" break="no"/>cendos in fine mundi in superficiem terrae, qui
+            <lb ed="#V" n="42"/>ideo elementorum amoenitate frueutur. Imo
+            <lb ed="#V" n="43"/>arbitrantur, fore scientiis naturalibus
+            insigni<lb ed="#V" n="44" break="no"/>ter illustrandos. At uerour lib. 1. de natur. &amp;
+            <lb ed="#V" n="45"/>grat. capit. 14. dicebamus, impuimis nulla
+            ra<lb ed="#V" n="46" break="no"/>tio uidetur suadere, quod sint tunc resamptis
+            cor<lb ed="#V" n="47" break="no"/>poribus scientiis naturalibus imbuendi, quas
+            <lb ed="#V" n="48"/>nunc ignorant. Enimuero cum in hac uita
+            nul<lb ed="#V" n="49" break="no"/>lam acquisiuerint scientiam, neque suis
+            meri<lb ed="#V" n="50" break="no"/>tis debeatur, ut eiusmodi disciplinis diuinitus
+            <lb ed="#V" n="51"/>infundantur, non solum uanum, sed
+            temera<lb ed="#V" n="52" break="no"/>rium est asserere quod tunc scientiis pollere de
+            <lb ed="#V" n="53"/>beanr, aloqui &amp; nunc illi potirentur, quod non
+            <lb ed="#V" n="54"/>est opihabile.
+          </p>
+          <p xml:id="ddsliv-b3qgfn-d1e1918">
+            Neque uero ulla apparet causa
+            <lb ed="#V" n="55"/>afsirmandi, quod sint tunc a limho in lucem
+            <lb ed="#V" n="56"/>prodituri. Quod enim nunc sint in limibo, at.
+            <lb ed="#V" n="57"/>que odeo in tenebris, receptissima, ut supra
+            <lb ed="#V" n="58"/>explicuimus, est patrum omntum sententia, &amp;
+            <lb ed="#V" n="59"/>pie cipue Aug. in libro de baptismo
+            paruulo<lb ed="#V" n="60" break="no"/>rum. Et refertur de consec. distin. 4. cano. Nulla
+            <lb ed="#V" n="61"/>praeter. Si ergo nunc sunt in tenebris, quae nam
+            <lb ed="#V" n="62"/>ratio fingi potest, ut inde post eruantur in
+            lu<lb ed="#V" n="63" break="no"/>cem, quandoquidem uere sint det inimici, quia
+            <lb ed="#V" n="64"/>in Adam peccauerunt, atque adeo in perpetuum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ad illud ergastulum sint perinde condemnati,
+            <lb ed="#V" n="66"/>atque illi qui sunt in inferno, licet poenas
+            sen<lb ed="#V" n="67" break="no"/>fus non patiantur, Quare Ioannes Papa in suo
+            <lb ed="#V" n="68"/>decreto, Ad lumina jo. quaest. 1. statum illorum
+            <lb ed="#V" n="69"/>perpetuam mortem appellat. Adde quod cum
+            <lb ed="#V" n="70"/>coeli immoti sunt permansuri, in nullum
+            uiuen<lb ed="#V" n="71" break="no"/>tium usum permancbunt, praeterquam in
+            testi<lb ed="#V" n="72" break="no"/>mouium gloriae beatorum. Quare Augustinus
+            hy<lb ed="#V" n="73" break="no"/>pognosticom. 5. nullum tertium post finem
+            mun<lb ed="#V" n="74" break="no"/>di ponit locum, sed duo, scilicet, uitae perennis
+            <lb ed="#V" n="75"/>supra caelum, &amp; mortis aeternae sub terra, nen
+            <lb ed="#V" n="76"/>pe internum, &amp; paruulorum limbum.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

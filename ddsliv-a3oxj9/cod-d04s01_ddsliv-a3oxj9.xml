@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 20, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 20, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="363-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3oxj9"><!-- l4d20prae -->
+        <head xml:id="ddsliv-a3oxj9-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3oxj9-d1e103">
+          <lb ed="#V" n="83"/>DE CLAVIBVS
+          <lb ed="#V" n="84"/>ecclesiae.
+          <lb ed="#V" n="85"/>DISTINCTIO XX.
+        </p>
+        <p xml:id="ddsliv-a3oxj9-d1e112">
+          <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="initial"/> Est sermonem de
+          sacra<lb ed="#V" n="87" break="no"/>mento poenitentiae qua
+          <lb ed="#V" n="88"/>ratione ad poenitentes
+          <lb ed="#V" n="89"/>attinet, subsequitur
+          me<lb ed="#V" n="90" break="no"/>ditatio clauium
+          eccle<lb ed="#V" n="91" break="no"/>siae, quibus eius
+          mini<lb ed="#V" n="92" break="no"/>stri in eodem sacramento caeterisque
+          di<lb ed="#V" n="93" break="no"/>spensandis, atque in ecelesiast ita
+          republi<lb ed="#V" n="94" break="no"/>ca administranda funguntur. Sunt enim!
+          <lb ed="#V" n="95"/>claues, vt habet glost. super Matthaeum
+          <lb ed="#V" n="96"/>capit. 18. discernendi scientia, &amp; potentia
+          <lb ed="#V" n="97"/>iudicandi, qua ecclesiasticus iudex
+          di<lb ed="#V" n="98" break="no"/>gnos recipere, &amp; indignos debet
+          exclude<lb ed="#V" n="99" break="no"/>re a regno. Hanc enim diuinam
+          faculta<lb ed="#V" n="100" break="no"/>tem prouidentis fimus seruator noster
+          ec<lb ed="#V" n="101" break="no"/>clesiae suae prospiciens tum Petro
+          Mat<lb ed="#V" n="102" break="no"/>thae. 16. tum etiam toti Apostolorum
+          sa<lb ed="#V" n="103" break="no"/>cro collegio Matthae. 18. pollicitus est.
+          <lb ed="#V" n="104"/>Quinuero &amp; hoc loco fortasse
+          iurisdi<lb ed="#V" n="105" break="no"/>ctionem in extero foro contulit. Deinde
+          <lb ed="#V" n="106"/>in coena sacerdotibus institutis post
+          re<lb ed="#V" n="107" break="no"/>surrectionem demum insufflato spiritu
+          <lb ed="#V" n="108"/>sancto potestatem remittendi, retinendi
+          <lb ed="#V" n="109"/>que peccata donauit, quod absoluere est,
+          <lb ed="#V" n="110"/>&amp; ligare. Enimuero cum ante eius
+          passio<lb ed="#V" n="111" break="no"/>nem, qua regnum caelorum hominibus aper
+          <lb ed="#V" n="112"/>tum est, obseratum semper fuerit, nemo, aut
+          <lb ed="#V" n="113"/>in statu naturalis iuris aut sub lege
+          scri<lb ed="#V" n="114" break="no"/>pta hoc caelesti munere potitus est, sed est
+          <lb ed="#V" n="115"/>donum quod humanum genus redemptori de
+          <lb ed="#V" n="116"/>bet. Vnde Paulus Hebrae. 9. hoc discrimen
+          <pb ed="#V" n="363-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>inter summum sacerdotem veteris legis
+          <lb ed="#V" n="2"/>&amp; Christum pontificem nostrum
+          consti<lb ed="#V" n="3" break="no"/>tuit, quod ille solum per sanguinem hircorum
+          <lb ed="#V" n="4"/>&amp; taurorum introibat in sancta
+          sancto<lb ed="#V" n="5" break="no"/>rum ad caeremoniales sordes
+          emundan<lb ed="#V" n="6" break="no"/>das: Christus autem Pontifex futurorum
+          <lb ed="#V" n="7"/>bonorum in sanguine proprio introiuit
+          <lb ed="#V" n="8"/>in sancta, vt aeterna redemptione
+          inueu<lb ed="#V" n="9" break="no"/>ta, coelestem nobis aditum aperiret.
+        </p>
+        <p xml:id="ddsliv-a3oxj9-d1e207">
+          <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Atqui diuina haec potestas non in
+          om<lb ed="#V" n="11" break="no"/>nibus promiscue Christianis existit, vt
+          <lb ed="#V" n="12"/>haeretici docent, arbitrari omnes
+          Chri<lb ed="#V" n="13" break="no"/>stianos esse sacerdotes, perperamque
+          <lb ed="#V" n="14"/>illud Petri allegantes. Vos autem genus
+          <lb ed="#V" n="15"/>electum, regale sacerdotium. Quin
+          ve<lb ed="#V" n="16" break="no"/>ro, vt Apostolus ad Ephes. ait,
+          sapientis<lb ed="#V" n="17" break="no"/>simus architectus noster quosdam
+          qui<lb ed="#V" n="18" break="no"/>dem dedit Apostolos, quosdam autem
+          <lb ed="#V" n="19"/>dedit prophetas, alios vero euangelistas,
+          <lb ed="#V" n="20"/>alios autem pastores &amp; doctores ad
+          con<lb ed="#V" n="21" break="no"/>summationem sanctorum in opus
+          mi<lb ed="#V" n="22" break="no"/>nisterij, in aedificationem corporis
+          Chri<lb ed="#V" n="23" break="no"/>sti. Quare &amp; sacerdotes esse voluit,
+          qui<lb ed="#V" n="24" break="no"/>bus sacramentorum dispensationem
+          con<lb ed="#V" n="25" break="no"/>cederet. Vnde Ambrosius Hoc, inquit, ius
+          <lb ed="#V" n="26"/>(T ilicet ligandi &amp; soluendi) solis
+          permis<lb ed="#V" n="27" break="no"/>sum est sacerdotibus. Tametsi eo vti
+          ne<lb ed="#V" n="28" break="no"/>queant, nisi in eos, qui per
+          iurisdictio<lb ed="#V" n="29" break="no"/>e nem sibi sunt subditi, iuxta cap. Omnis
+          <lb ed="#V" n="30"/>vtriusque sexus. vbi cauetur, ne vllus
+          sa<lb ed="#V" n="31" break="no"/>cerdos alienum paroecianum sine
+          licen<lb ed="#V" n="32" break="no"/>tia sui curati soluere vel ligare
+          praesu<lb ed="#V" n="33" break="no"/>mat. In hoc enim Christus dominus Petrum
+          <lb ed="#V" n="34"/>vniuersalem ceclesie pastorem constituit
+          <lb ed="#V" n="35"/>dicens ci, Pasce agnos meos, vt inde
+          tan<lb ed="#V" n="36" break="no"/>quam a Christi vicario ac subinde
+          eccle<lb ed="#V" n="37" break="no"/>siae capite omnis iurisdictio deriuata in
+          <lb ed="#V" n="38"/>alios praelatos &amp; ordinarios sacerdotes
+          <lb ed="#V" n="39"/>descenderet. Quapropter qui ab ecclesia
+          <lb ed="#V" n="40"/>prae cisi iurisdictione priuantur, vsu etiam
+          <lb ed="#V" n="41"/>clauium suspenduntur.
+        </p>
+        <p xml:id="ddsliv-a3oxj9-d1e280">
+          <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Virtus autem in primis
+          sacerdotali<lb ed="#V" n="43" break="no"/>clauis est poenitentem a peccatorum
+          cul<lb ed="#V" n="44" break="no"/>pis non solum absolutum ostendere, ut
+          <lb ed="#V" n="45"/>alibi retro diximus, sed vere diuino
+          nu<lb ed="#V" n="46" break="no"/>tu absoluere, &amp; verbum euangelicum,
+          <lb ed="#V" n="47"/>Quodcunque folueris sonat, vt per
+          for<lb ed="#V" n="48" break="no"/>mam ipsam absolutionis exprimitur,
+          <lb ed="#V" n="49"/>Vnde autor libri de vera &amp; falsa
+          poeni<lb ed="#V" n="50" break="no"/>tent. Non solum, inquit, dixit Christus,
+          <lb ed="#V" n="51"/>quos putatis ligare, &amp; soluere, sed quos
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="52"/>exercetis opus iustitiae &amp; misericordiae.
+          <lb ed="#V" n="53"/>Deinde, vt eadem diuina virtute
+          sacer<lb ed="#V" n="54" break="no"/>dos valet poenam peccati relaxare, quia
+          <lb ed="#V" n="55"/>plus est culpam quam poenam
+          remitte<lb ed="#V" n="56" break="no"/>re. Sic tanquam legitimus iudex, &amp;
+          poe<lb ed="#V" n="57" break="no"/>nitentem ad aliquam exoluendam
+          tem<lb ed="#V" n="58" break="no"/>poralem poenam ligare. Est demum &amp;
+          <lb ed="#V" n="59"/>alia clauium potestas loluendi &amp;
+          ligan<lb ed="#V" n="60" break="no"/>di in foro exteriori, quae characterem
+          <lb ed="#V" n="61"/>sacerdotalem non exigit, cuius vsus est
+          <lb ed="#V" n="62"/>in praelatis, &amp; per indulgentiarum
+          lar<lb ed="#V" n="63" break="no"/>gitionem peccatorum poenas
+          condona<lb ed="#V" n="64" break="no"/>re, &amp; excommunicationis ligamine a
+          <lb ed="#V" n="65"/>Christiano consortio reos excludere, v
+          <lb ed="#V" n="66"/>in subsequentibus compertum fiet,
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

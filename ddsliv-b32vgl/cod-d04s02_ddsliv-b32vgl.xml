@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 42, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 42, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="151-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b32vgl"><!-- l4d42prae -->
+        <head xml:id="ddsliv-b32vgl-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b32vgl-d1e103">
+          <lb ed="#V" n="105"/>DE COGNATIONE
+          <lb ed="#V" n="106"/>spirituali, &amp; de legali, &amp; de
+          <lb ed="#V" n="107"/>secundis nuptiis
+          <lb ed="#V" n="108"/>DISTINCTIO XXXXII.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e114">
+          <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="initial"/> Vo demum tractatum
+          coniu<lb ed="#V" n="110" break="no"/>galis huius
+          sacramen<lb ed="#V" n="111" break="no"/>ti sua periodo
+          concluda<lb ed="#V" n="112" break="no"/>mus, quemadmodum per
+          <lb ed="#V" n="113"/>sanguinis lineam
+          consan<lb ed="#V" n="114" break="no"/>guinitas, &amp; per
+          coniuga<lb ed="#V" n="115" break="no"/>lem nexum mariti &amp; uxoris affinitas
+          <lb ed="#V" n="116"/>carnalis contrahitur, ita &amp; ex
+          sacramen<lb ed="#V" n="117" break="no"/>to baptismi &amp; confirmationts
+          spirnua<lb ed="#V" n="118" break="no"/>lis cognatio pullulat. Est quippe
+          spi<lb ed="#V" n="119" break="no"/>ritualis propinquitas quaedam
+          peisona<pb ed="#V" n="151-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>rum ex collatione sacramenti uel tentio
+          <lb ed="#V" n="2"/>ne statuto ecclesiae proueniens.
+          Enimue<lb ed="#V" n="3" break="no"/>ro sicut per carnalem copulam anima
+          in<lb ed="#V" n="4" break="no"/>funditur, ita &amp; per collationem baptismi
+          <lb ed="#V" n="5"/>confertur gratia, quae anima
+          spiritua<lb ed="#V" n="6" break="no"/>lis est. Quare tunc homo quasi in
+          ute<lb ed="#V" n="7" break="no"/>ro ecclesiae concipitur &amp; gignitur, iuxta
+          <lb ed="#V" n="8"/>uerbum Domini. Nisi quis renatus
+          fue<lb ed="#V" n="9" break="no"/>rit ex aqua &amp; spiritu sancto, non potest
+          <lb ed="#V" n="10"/>introire in regnum Dei.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e165">
+          At uero
+          que<lb ed="#V" n="11" break="no"/>madmodum baptismus sacramentum est
+          <lb ed="#V" n="12"/>fidei, ita &amp; in confirmatione robur
+          adii<lb ed="#V" n="13" break="no"/>citur gratiae, ad eandem fidem
+          publici<lb ed="#V" n="14" break="no"/>tus propugnandam, quae idcirco iam
+          uelu<lb ed="#V" n="15" break="no"/>ti quaedam est publica ex utero
+          natiui<lb ed="#V" n="16" break="no"/>tas, quod cum caeteris non competat
+          sacra<lb ed="#V" n="17" break="no"/>mentis, fit ut per nullum aliud
+          cogna<lb ed="#V" n="18" break="no"/>tio contrahatur. Quod enim
+          Symma<lb ed="#V" n="19" break="no"/>chus ait. Omnes, quos in praesentia
+          susci<lb ed="#V" n="20" break="no"/>pimus, ita nostri sunt spirituales filii,
+          <lb ed="#V" n="21"/>ut &amp; ipsi, quos uel nobis suscipientibus
+          <lb ed="#V" n="22"/>uel sub trinae mersionis uocabulo
+          mergem<lb ed="#V" n="23" break="no"/>tibus unde baptismatis regenerauit, aliam
+          <lb ed="#V" n="24"/>spiritua iis uinculi rationem insinuat, sci
+          <lb ed="#V" n="25"/>Licet, quod cum absolutionis gratia
+          quae<lb ed="#V" n="26" break="no"/>dam sit cum deo reconciliatio, quodam
+          <lb ed="#V" n="27"/>modo poenitentes funt spirituales
+          sacer<lb ed="#V" n="28" break="no"/>dotis filii. At cum non sit regeneratio,
+          <lb ed="#V" n="29"/>non habet propriam cognationis
+          spiritua<lb ed="#V" n="30" break="no"/>lis uim, quae matrimonia uetet.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e211">
+          <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Effectus autem huius cognationis est
+          <lb ed="#V" n="32"/>si precesserit, matrimonium subsequens
+          <lb ed="#V" n="33"/>non solum impedire, uerum &amp; dirimere
+          <lb ed="#V" n="34"/>si uero nuptias iam contractas subsequa
+          <lb ed="#V" n="35"/>tur, illas nequaquam dirimit, ueruntamen
+          <lb ed="#V" n="36"/>sit usum coniug alem interdicit, nt ille, qui
+          <lb ed="#V" n="37"/>in culpa fuerit, iure petendi debitum expo
+          <lb ed="#V" n="38"/>lietur, tametsi innocenti redere
+          tenca<lb ed="#V" n="39" break="no"/>tur, ut si uir uxoris filium baptizauerit,
+          <lb ed="#V" n="40"/>aut ad baptismum uel confirmationem
+          te<lb ed="#V" n="41" break="no"/>nuerit, ut. 30. q. 1. &amp; sua titu. de cognatio
+          <lb ed="#V" n="42"/>ne spirituali. &amp; li. e. multis est canonibus
+          <lb ed="#V" n="43"/>sancitum. Quapropter qui de industria
+          <lb ed="#V" n="44"/>filium uxoris suae baptizauit, graui
+          peni<lb ed="#V" n="45" break="no"/>tentia punitur, ut synodus Maguntinen
+          <lb ed="#V" n="46"/>sis can pe eo. definiuit. Per catechismum
+          <lb ed="#V" n="47"/>uero talis cognatio matrimonium
+          diti<lb ed="#V" n="48" break="no"/>mens non contrahitur, tametsi inde
+          emer<lb ed="#V" n="49" break="no"/>gere Bonifacio uisum fuerit eod. tit. lib.
+          <lb ed="#V" n="50"/>6. quae contrahendum matrimonium
+          im<lb ed="#V" n="51" break="no"/>pediat.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e261">
+          <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Huius autem cognationis tres sunt
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>non tam gradus quam species, scilicet,
+          pa<lb ed="#V" n="54" break="no"/>ternitas, compaternitas s ut patrum
+          uo<lb ed="#V" n="55" break="no"/>cibus uti liceat ] &amp; fraternitas.
+          Patemi<lb ed="#V" n="56" break="no"/>tas quippe inter baptizant em intercedit
+          <lb ed="#V" n="57"/>eademque inter susceptorem &amp;
+          baptiza<lb ed="#V" n="58" break="no"/>tu. Compaternitas uero inter baptizantem &amp;
+          <lb ed="#V" n="59"/>similiter inter susceptore &amp; parentes
+          ba<lb ed="#V" n="60" break="no"/>ptizati. Ad de quod eandem cognationem tam
+          ba<lb ed="#V" n="61" break="no"/>ptizans quam suscipiens in suas coniuges
+          <lb ed="#V" n="62"/>transmittit, ut sint pariter &amp; baptizatis
+          <lb ed="#V" n="63"/>matres, &amp; eius parentum commatres,
+          <lb ed="#V" n="64"/>similiterque ab uxoribus trantfertur in
+          <lb ed="#V" n="65"/>uiros. Fraternitas uero inter filios
+          ba<lb ed="#V" n="66" break="no"/>ptizantis &amp; inter filios susceptoris cum
+          <lb ed="#V" n="67"/>ipso duntaxat baptizato, non autem ad
+          <lb ed="#V" n="68"/>fratres eiusdem baptizati protenditur.
+          <lb ed="#V" n="69"/>Haec. 30. quaestio. 1. &amp; 2. &amp; extra de
+          co<lb ed="#V" n="70" break="no"/>gnatione spirituali, &amp; li. 6. definita sunt.
+          <lb ed="#V" n="71"/>At uero huiusmodi spiritualis cognatio
+          <lb ed="#V" n="72"/>nequaquam nisi intereos contrahitur, qui
+          <lb ed="#V" n="73"/>sacramento fidei baptizati sunt, qua re
+          <lb ed="#V" n="74"/>neq non baptizatus, licet baptizet illam
+          <lb ed="#V" n="75"/>contrahit, neq cum non baptizato ab eo,
+          <lb ed="#V" n="76"/>qui eius filium sacro fonte aut tinxerit,
+          <lb ed="#V" n="77"/>aut leuarit, contrahitur.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e323">
+          <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Tertia demum cognatio est legalis,
+          <lb ed="#V" n="79"/>nempe, quae lege per adoprionem
+          introdu<lb ed="#V" n="80" break="no"/>cta est. Haec enim Ipraesertim si perfesta sit,
+          <lb ed="#V" n="81"/>quam abrogationem appellant per quam filius
+          <lb ed="#V" n="82"/>qui adoptatur, in potestatem
+          adoptantis<lb ed="#V" n="83" break="no"/>transmittitur] matrimontum non solum
+          impe<lb ed="#V" n="84" break="no"/>dit, uerum etiam dissoluit, idque inter tres
+          <lb ed="#V" n="85"/>personarum sortes. Pater enim ille qui
+          fi<lb ed="#V" n="86" break="no"/>liam adoptat non solum cum ipsa, uerum cum
+          <lb ed="#V" n="87"/>eius descendentibus usque ad quartum gratia
+          <lb ed="#V" n="88"/>dum huiusmod: contrahit cognationis
+          <lb ed="#V" n="89"/>uinculum. Deinde inter adoptatum filium &amp;
+          <lb ed="#V" n="90"/>uxorem adoptantis, quae illi uelut
+          no<lb ed="#V" n="91" break="no"/>uerca fit, parique ratione inter adoptantem
+          <lb ed="#V" n="92"/>&amp; adoptati uxorem, quae ceu nutus eius
+          <lb ed="#V" n="93"/>habetur, atque haec impedimenta per
+          pe<lb ed="#V" n="94" break="no"/>tua sunt ut more &amp; usu ecclesiae solenne
+          <lb ed="#V" n="95"/>est, de quibus instit de nuptiis. S. ergo &amp;
+          <lb ed="#V" n="96"/>I. adoptiuis. ff. de ritu nuptiarum.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e368">
+          <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Tertio denique &amp; inter filium a dopta
+          <lb ed="#V" n="98"/>tum &amp; naturales adoptantis proles. idem
+          <lb ed="#V" n="99"/>impedimentum intercedit non tamen
+          <lb ed="#V" n="100"/>perpetuum, sed quandiu naturales hlii
+          <lb ed="#V" n="101"/>sub paterna potestate extiterint, uy ait
+          <lb ed="#V" n="102"/>Nicol. Papa. 3. quaest. 3. &amp; ea. unic. de
+          co<lb ed="#V" n="103" break="no"/>gna. legali.
+        </p>
+        <p xml:id="ddsliv-b32vgl-d1e387">
+          <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Sermo igitur de secundis nupt. tractat
+          <pb ed="#V" n="152-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>nuptiarum claudat. Nouatus quippe, Me
+          <lb ed="#V" n="2"/>tanus, Cataphrigae &amp; Tertullianus
+          secun<lb ed="#V" n="3" break="no"/>das conati sunt extirpare nuptias, sed
+          ta<lb ed="#V" n="4" break="no"/>men contra Apostolicam ueritatem Mu
+          <lb ed="#V" n="5"/>Iier enimsut ad Rom. 7. ait Paulus ]
+          uiuen<lb ed="#V" n="6" break="no"/>te uiro ligata est legi. St autem mortuus
+          <lb ed="#V" n="7"/>fuerit uir siluta est lege. Quare. 1.
+          Co<lb ed="#V" n="8" break="no"/>rint luio. admonet uiduas, que abstinere
+          <lb ed="#V" n="9"/>non possunt ut in domino nubant.
+          Nu<lb ed="#V" n="10" break="no"/>bere autem in domino non nisi rem
+          ho<lb ed="#V" n="11" break="no"/>nestam designa. Vnde ad Pammachium
+          <lb ed="#V" n="12"/>Hiero. Non damno inquit bigamos
+          <lb ed="#V" n="13"/>imo nec trigamos, &amp; si dici potest
+          octo<lb ed="#V" n="14" break="no"/>gamos. Idemque August. de bono
+          uidui<lb ed="#V" n="15" break="no"/>tatis. Et lib. 2 contra aduersarium legis,
+          <lb ed="#V" n="16"/>&amp; super epistolam ad Cor. Haec septem
+          <lb ed="#V" n="17"/>ecclesiae sacramentis.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 43, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 43, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="158-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b37s7q"><!-- l4d43prae -->
+        <head xml:id="ddsliv-b37s7q-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b37s7q-d1e103">
+          <lb ed="#V" n="28"/>DE
+          RESVRRE<lb ed="#V" n="29" break="no"/>ctione carnis.
+          <lb ed="#V" n="30"/>DISTINCTIO. XXXXIII.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e112">
+          <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="initial"/> Acramentorum
+          medita<lb ed="#V" n="32" break="no"/>tio iam expedita, in
+          alte<lb ed="#V" n="33" break="no"/>ram nos supremam
+          mit<lb ed="#V" n="34" break="no"/>tit de carnis
+          resurrectio<lb ed="#V" n="35" break="no"/>ne, ad quam eorundem
+          sa<lb ed="#V" n="36" break="no"/>cramentorum munere
+          <lb ed="#V" n="37"/>preparamur. Cum enim summus opifex
+          <lb ed="#V" n="38"/>noster, non tantum nobis anima ad eius
+          <lb ed="#V" n="39"/>imaginem immortal i, cui eius
+          sempiter<lb ed="#V" n="40" break="no"/>nam foelicitatem impertiret, donauerit,
+          <lb ed="#V" n="41"/>uerum &amp; corpus, cuius membra in eius
+          <lb ed="#V" n="42"/>obsequium exhiberemus, adiunxerit, com
+          <lb ed="#V" n="43"/>gruentis fimum eius benignitati fuit, ut
+          <lb ed="#V" n="44"/>eadem nobis restitueret corpora, in
+          qui<lb ed="#V" n="45" break="no"/>bus ante cuius tribunal sisteremus, ut
+          re<lb ed="#V" n="46" break="no"/>ferret unusquisque quemadmodum ait
+          <lb ed="#V" n="47"/>Apostolus, propria corporis prout
+          ges<lb ed="#V" n="48" break="no"/>fit. Adde, quod cum Protoplastum
+          homi<lb ed="#V" n="49" break="no"/>nem eatenus propter originalem iustitiam
+          <lb ed="#V" n="50"/>immortalem condiderit, ut potuisset non
+          <lb ed="#V" n="51"/>mori ad Christi iustitiam spectabat, ut
+          <lb ed="#V" n="52"/>quod beneficium per Adam perdid imus
+          <lb ed="#V" n="53"/>per ipsum in altero seculo
+          cumulatius<cb ed="#V" n="b"/><lb ed="#V" n="54" break="no"/>recuperaremus. Vnde Apostolus Christus
+          <lb ed="#V" n="55"/>Linquitlsurrexit a mortuis primitiae
+          dor<lb ed="#V" n="56" break="no"/>mientium, quoniam quidem per
+          homi<lb ed="#V" n="57" break="no"/>nem mors, &amp; per hominem resurrectio
+          <lb ed="#V" n="58"/>mortuorum. Et sicut in Adam omnes
+          <lb ed="#V" n="59"/>moriuntur, ita &amp; in Christo omnes
+          uiui<lb ed="#V" n="60" break="no"/>ficabuntur. Et ad Thessal. Nolumus uos
+          <lb ed="#V" n="61"/>ignorare fratres de dormientibus, sicut
+          <lb ed="#V" n="62"/>&amp; caeteri qui spem non habent. Si etiam
+          <lb ed="#V" n="63"/>credimus quod lesus mortuus est &amp;
+          resur<lb ed="#V" n="64" break="no"/>rexit, ita &amp; Deus, eos qui dormierunt, per
+          <lb ed="#V" n="65"/>Iesum adducet cum eo.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e193">
+          <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Est ergo nostrae resurrectionis author,
+          <lb ed="#V" n="67"/>Deus quidem, sed &amp; per eius uirtutem
+          <lb ed="#V" n="68"/>Christus dominus, cui datum est iudicium
+          <lb ed="#V" n="69"/>facere. Eius itaque resurrectione, quia
+          ca<lb ed="#V" n="70" break="no"/>put nostrum est, nostrae perinde existit
+          <lb ed="#V" n="71"/>exemplar, cuius instar debemus utique,
+          <lb ed="#V" n="72"/>reuiuiscere, iuxta uerbum Pauli ad Phi
+          <lb ed="#V" n="73"/>lippen. 3. Saluatorem expectamus
+          domi<lb ed="#V" n="74" break="no"/>num nostrum lesum Christum, qui
+          resor<lb ed="#V" n="75" break="no"/>mabit corpus humilitatis, nostrae
+          con<lb ed="#V" n="76" break="no"/>figuratum corpori claritatis suae. Descen
+          <lb ed="#V" n="77"/>det autem Dominus de coelo, ut ad
+          Thes<lb ed="#V" n="78" break="no"/>sal. ait Apostolus in iussu &amp; in uoce
+          Archan<lb ed="#V" n="79" break="no"/>geli &amp; in tuba Dei. quinuero Christus
+          ip<lb ed="#V" n="80" break="no"/>se Matt. 24. Mittet, inquit, Angelos suos
+          <lb ed="#V" n="81"/>cum tuba &amp; uoce magna. At quamuis haec
+          <lb ed="#V" n="82"/>nostra resurrectio non sit utique
+          natura<lb ed="#V" n="83" break="no"/>Iis, sed super naturam diuinitus celebran
+          <lb ed="#V" n="84"/>da, nihilominus natura nobis, nec
+          pau<lb ed="#V" n="85" break="no"/>ca exhibuit, nec uero obscura eius
+          docu<lb ed="#V" n="86" break="no"/>ment a, quae Gregorius 24. moralium,
+          at<lb ed="#V" n="87" break="no"/>que alii sancti patres adnotarunt, lux
+          e<lb ed="#V" n="88" break="no"/>nim quotidie quasi, moriendo oculis
+          <lb ed="#V" n="89"/>subtrahitur, &amp; rursus quasi resurgendo
+          <lb ed="#V" n="90"/>reuocatur, &amp; arbust a uiriditatem
+          amit<lb ed="#V" n="91" break="no"/>tunt, &amp; rursus quasi resurgendo
+          reparan<lb ed="#V" n="92" break="no"/>tur, &amp; semina putrescendo moriuntur, &amp;
+          <lb ed="#V" n="93"/>rursum germinando resurgunt. Quo
+          al<lb ed="#V" n="94" break="no"/>Iudens Apostolus. Corpus, inquit, nostrum
+          <lb ed="#V" n="95"/>seminatur in corruptione, surgit in
+          incor<lb ed="#V" n="96" break="no"/>ruptione &amp;c.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e264">
+          <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Fuit autem congruentissimum
+          maxi<lb ed="#V" n="98" break="no"/>me tum naturali rerum ordini, tum &amp;
+          <lb ed="#V" n="99"/>nostrae ipsi resurrectioni, qua in uitam
+          <lb ed="#V" n="100"/>sempiternam instaurandi sumus, ut in
+          su<lb ed="#V" n="101" break="no"/>prema mundi die hoc celebraretur
+          my<lb ed="#V" n="102" break="no"/>sterium, quando cum coelorum orbibus
+          <lb ed="#V" n="103"/>generationis series ac perinde lubrica
+          <lb ed="#V" n="104"/>haec &amp; caduca uita cessabit, alteraque
+          sem<lb ed="#V" n="105" break="no"/>piterna sola permanebit, Vnde Iob, Scio
+          <pb ed="#V" n="158-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>quod Redemptor meus uiuit, &amp; in
+          nouis<lb ed="#V" n="2" break="no"/>simo die de terra surrecturus sum. Matt.
+          <lb ed="#V" n="3"/>15. Messis inquit Christus, hoc est,
+          ope<lb ed="#V" n="4" break="no"/>rum fructus &amp; merces consummatio
+          se<lb ed="#V" n="5" break="no"/>culi est. Fuit praeterea &amp; nobis operae
+          pre<lb ed="#V" n="6" break="no"/>tium, ut diem illam Christus suam
+          celas<lb ed="#V" n="7" break="no"/>set familiam, ut in prima secunda &amp;
+          ter<lb ed="#V" n="8" break="no"/>tia uigilia, hoc est, quocunque
+          momen<lb ed="#V" n="9" break="no"/>to diem illum instar furis timeremus, ac
+          <lb ed="#V" n="10"/>perinde attentis animis expectaremus,
+          <lb ed="#V" n="11"/>atque hic est sensus uerbi Domini. De
+          <lb ed="#V" n="12"/>die illa &amp; hora nemo scit, neque
+          Ange<lb ed="#V" n="13" break="no"/>li coelorum nec filius hominis, sed solus
+          <lb ed="#V" n="14"/>pater, id est, nescit ut ulli pandat.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e323">
+          <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Vnde Apostolis id sciscitantibus,
+          re<lb ed="#V" n="16" break="no"/>spondit. Non est uestrum nosse tempora
+          <lb ed="#V" n="17"/>uel momenta, quae pater posuit in sua
+          po<lb ed="#V" n="18" break="no"/>testate. In momento ergo &amp; ictu oculi ut
+          <lb ed="#V" n="19"/>Pau. mortui resurgent apparenre aurora
+          <lb ed="#V" n="20"/>quae nouis simam mundi noctem
+          totum<lb ed="#V" n="21" break="no"/>que subinde tempus claudet.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e342">
+          <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum de illis quos dies illa
+          uiuen<lb ed="#V" n="23" break="no"/>tes reperiet sciscitari inter Patres
+          asso<lb ed="#V" n="24" break="no"/>let, utrum morti occumbent, ut quasi per
+          <lb ed="#V" n="25"/>raptum protinus excitentur. Ansam
+          ue<lb ed="#V" n="26" break="no"/>ro dubitandi obtulit uaria illius loci
+          le<lb ed="#V" n="27" break="no"/>ctio. Omnes quidem resurgemus, sed non
+          <lb ed="#V" n="28"/>omne immutabitur.
+        </p>
+        <p xml:id="ddsliv-b37s7q-d1e361">
+          <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Quem quidem locum, ut ad Minerium,
+          <lb ed="#V" n="30"/>Alexand. Hieronymus, plerique
+          graeco<lb ed="#V" n="31" break="no"/>rum conuersim legunt, scilicet, Non
+          om<lb ed="#V" n="32" break="no"/>nes resurgemuss seu non omnes
+          dormie<lb ed="#V" n="33" break="no"/>mus Jsed omnes immutabimur. At ut ro,
+          <lb ed="#V" n="34"/>ut illi sancti Patres authores, sunt nostra
+          <lb ed="#V" n="35"/>translatio tum sacris oraculis &amp;
+          ratio<lb ed="#V" n="36" break="no"/>nibus gratius arridet, tum &amp; ecclesiae plus
+          <lb ed="#V" n="37"/>placet. Quare uniuersos ueriss
+          imilli<lb ed="#V" n="38" break="no"/>mum est morte casuros, ut generalem
+          <lb ed="#V" n="39"/>mortis sententiam, qua uniuersi filii Ade
+          <lb ed="#V" n="40"/>ob eius praeuaricationem complicati
+          su<lb ed="#V" n="41" break="no"/>mus, omnes persoluant, iuxta uerbum
+          <lb ed="#V" n="42"/>Pauli ad Hebraeos 9. Statutum est
+          homi<lb ed="#V" n="43" break="no"/>nibus semel mori. Quocirca. 1 ad Thess.
+          <lb ed="#V" n="44"/>a. ubi ait, Moitui qui in Christo sunt
+          re<lb ed="#V" n="45" break="no"/>primi. Deinde nos qui uiuimus rapiemur
+          <lb ed="#V" n="46"/>obuiam Christo in aera, non negat ui
+          <lb ed="#V" n="47"/>uos passuros mortem, sed affrmat non
+          <lb ed="#V" n="48"/>prius uiuos rapiendos Christo obuiam,
+          <lb ed="#V" n="49"/>quam uniuersi resurgant.
+          <lb ed="#V" n="50"/>Quinuero quando alia de causa mors
+          <lb ed="#V" n="51"/>illos non eriperet, profecto ignis, qui
+          iu<lb ed="#V" n="52" break="no"/>dicem est antecessurus, eos quos uiuos
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>occupauerit, non solum absumet, uerum
+          <lb ed="#V" n="54"/>in cineres &amp; pulueres prorsus resoluet
+          <lb ed="#V" n="55"/>ut in uniuersum illa expleatur generalis
+          <lb ed="#V" n="56"/>sententia terra es &amp; in terram ibis.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

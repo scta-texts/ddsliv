@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 2, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 2, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="51-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a231e4"><!-- l4d2prae -->
+        <head xml:id="ddsliv-a231e4-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a231e4-d1e103">
+          <lb ed="#V" n="31"/>DE CIRCVNCISIONE,
+          <lb ed="#V" n="32"/>&amp; baptismo Ioannis.
+          <lb ed="#V" n="33"/>DISTINCTIO SECVNDA.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e112">
+          <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="initial"/> Raemissis in prologo, quae
+          <lb ed="#V" n="35"/>de sacramentis in genere
+          <lb ed="#V" n="36"/>praenotanda occurrebant,
+          <lb ed="#V" n="37"/>ordo nos docendi
+          com<lb ed="#V" n="38" break="no"/>monere videbatur,
+          tra<lb ed="#V" n="39" break="no"/>ctatum illico Christiani
+          <lb ed="#V" n="40"/>baptismatis exordiri. At quoniam duae
+          an<lb ed="#V" n="41" break="no"/>tiquitus caeremoniae: nempe circuncisio,
+          <lb ed="#V" n="42"/>&amp; Ioannis baptizatio illustris huius
+          no<lb ed="#V" n="43" break="no"/>stri sacramenti praeambulae antecesserunt,
+          <lb ed="#V" n="44"/>decet, vt hac prius secunda dist. legentium
+          <lb ed="#V" n="45"/>oculis proponantur. Vt enim circuncisio
+          <lb ed="#V" n="46"/>praeparatorium sacramentum nostri
+          ba<lb ed="#V" n="47" break="no"/>ptismi extitit, ita &amp; Ioannis baptisma
+          sa<lb ed="#V" n="48" break="no"/>cramentalis quaedam fuit eiusdem dispositio.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e148">
+          <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> In priori ergo parte distinctionis
+          hu<lb ed="#V" n="50" break="no"/>ius quatuor de circuncisione nosse
+          opor<lb ed="#V" n="51" break="no"/>tet. Fuit enim, si definitionem cupis,
+          sa<lb ed="#V" n="52" break="no"/>cramentum applicandae fidei in
+          remis<lb ed="#V" n="53" break="no"/>sionem originalis. Seu incisio praeputij
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="54"/>tanquam signaculum, vt ait Paul iustitiae:
+          <lb ed="#V" n="55"/>fidei fuitque;, vt libro. 4. Orthodoxe fidei
+          <lb ed="#V" n="56"/>Damascenus ait, signum distinguens Israel
+          <lb ed="#V" n="57"/>a reliquo orbe.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e173">
+          <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Instituendae autem circuncisionis
+          cau<lb ed="#V" n="59" break="no"/>sa multiplex refertur. Prima nanque
+          prin<lb ed="#V" n="60" break="no"/>cepique fuit: vt ex Hugone lib. 1. de saaera.
+          <lb ed="#V" n="61"/>parte. 11. colligitur, quod crescente ex vna
+          <lb ed="#V" n="62"/>parte scelerum colluuie, ex altera vero
+          <lb ed="#V" n="63"/>Christo iam aduentante, charactere illo
+          <lb ed="#V" n="64"/>membri generationis oportuit tum
+          origi<lb ed="#V" n="65" break="no"/>nis labem, quae radix omnium melorum
+          <lb ed="#V" n="66"/>fuit, tum etiam fidem generandi ex illis
+          <lb ed="#V" n="67"/>patribus Christi, qui vnica fuit nostrae
+          sa<lb ed="#V" n="68" break="no"/>lutis causa, apertius significari.
+          Quapro<lb ed="#V" n="69" break="no"/>pter congruentissime in patriarcha illo
+          <lb ed="#V" n="70"/>Abraham ( vt Genes. 17. legitur ) pacto
+          <lb ed="#V" n="71"/>praeceptoque; Dei sacramentum illud fuit
+          <lb ed="#V" n="72"/>institutum. Tunc enim &amp; flagitia
+          arden<lb ed="#V" n="73" break="no"/>tius flagrabant, &amp; fides Christi ex eius
+          <lb ed="#V" n="74"/>semine venturi in patre illo quam
+          fir<lb ed="#V" n="75" break="no"/>missime viguit. Propter quod ait ad
+          <lb ed="#V" n="76"/>Roma. Paul. Credidit Abraham Deo, &amp;
+          <lb ed="#V" n="77"/>reputatum est illi ad iustitiam, ac proinde
+          <lb ed="#V" n="78"/>illi duntaxat eiusque; semini huiusmodi
+          sa<lb ed="#V" n="79" break="no"/>cramenti praeceptum iniunctum est.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e225">
+          <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Sed &amp; eius ritus congruentissimi
+          fue<lb ed="#V" n="81" break="no"/>runt. Primum, vt tantum in
+          masculino<lb ed="#V" n="82" break="no"/>sexu, illoque fieret membro per quod &amp;
+          <lb ed="#V" n="83"/>originis lues deriuatur, &amp; Christi
+          gene<lb ed="#V" n="84" break="no"/>ratio ex illo semine denotabatur futura.
+          <lb ed="#V" n="85"/>Atque octaua die, vt circuncisionem
+          spiri<lb ed="#V" n="86" break="no"/>tualem, quae fit in anima per gratiam
+          Chri<lb ed="#V" n="87" break="no"/>sti, &amp; omnimodam spoliationem
+          morta<lb ed="#V" n="88" break="no"/>lis carnis, quae in resurrectione
+          perficien<lb ed="#V" n="89" break="no"/>da est, praesignaret. Vtraque enim
+          spiritua<lb ed="#V" n="90" break="no"/>lis, scilicet, &amp; gloriosa circuncisio, octaua
+          <lb ed="#V" n="91"/>die fit. Nam cum lex vetus, vt lib. C.
+          con<lb ed="#V" n="92" break="no"/>tra Faustum autor est August. nomine
+          <lb ed="#V" n="93"/>sabbati, quae septima dies est designetur,
+          <lb ed="#V" n="94"/>lex gratiae per dominicam significatur.
+          <lb ed="#V" n="95"/>Qua ideo Christus relurrexit, tum
+          gratia<lb ed="#V" n="96" break="no"/>tiam nobis impertitus, tum &amp; resur
+          re<lb ed="#V" n="97" break="no"/>ctionis pollicitus gloriam.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e268">
+          <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> At quamuis sub circuncisionis
+          signa<lb ed="#V" n="99" break="no"/>culo gratia ad remissionem originalis
+          cul<lb ed="#V" n="100" break="no"/>paeinfunderetur: non tamen eam
+          circun<lb ed="#V" n="101" break="no"/>cisio, vt noster baptismus, sed fides illo
+          sa<lb ed="#V" n="102" break="no"/>cramento applicata praestabat. Nam Paulus.
+          <lb ed="#V" n="103"/>ad Galat. 4. indiscriminatim cuncta illius
+          <lb ed="#V" n="104"/>temporis sacramenta infirma egenaque ele
+          <pb ed="#V" n="52-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>menta denset, quasi nihil gratiae ad
+          salu<lb ed="#V" n="2" break="no"/>tem conferentia. Eademque; adeo sola fides
+          <lb ed="#V" n="3"/>ante circuncisionem in lege naturae
+          con<lb ed="#V" n="4" break="no"/>tra eandem originis maculam vnicum
+          re<lb ed="#V" n="5" break="no"/>medium erat, iuzta verbum Greg. 4. libr.
+          <lb ed="#V" n="6"/>Moralium. Quod apud nos valet aqua
+          <lb ed="#V" n="7"/>baptismi, hec egit apud veteres, vel pro
+          <lb ed="#V" n="8"/>paruulis sola fides, vel pro maioribus
+          <lb ed="#V" n="9"/>virtus sacrificij, vel pro his, qui ex
+          <lb ed="#V" n="10"/>Abrahae stirpe prodierunt, mysterium
+          <lb ed="#V" n="11"/>circuncisionis.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e315">
+          <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> In altera distinctionis parte duo itidem
+          <lb ed="#V" n="13"/>de baptismo Ioannis sunt contemplanda.
+          <lb ed="#V" n="14"/>Fuit quippe decentissimum, vt ritus ille
+          <lb ed="#V" n="15"/>ante Christi baptisma Deo inspirante im
+          <lb ed="#V" n="16"/>peranteque institueretur, iuxta illud loa. 1.
+          <lb ed="#V" n="17"/>Qui mitit me baptizare in aqua ille
+          mi<lb ed="#V" n="18" break="no"/>hi dixit, &amp;c. Nempe, yt illic tactu suae
+          <lb ed="#V" n="19"/>mundissimae carnis ( vt ait Beda)
+          Chri<lb ed="#V" n="20" break="no"/>stus aquas ad suum baptismum
+          conse<lb ed="#V" n="21" break="no"/>crarct, ac perinde populo innotesceret,
+          <lb ed="#V" n="22"/>tanquam ille qui futurus erat in spiritu
+          <lb ed="#V" n="23"/>sancto baptizatus. Sed &amp; ludaici quoque
+          <lb ed="#V" n="24"/>illius populi causa eundem ritum
+          insti<lb ed="#V" n="25" break="no"/>tui decuit, vt lotionis illius affuctudine
+          <lb ed="#V" n="26"/>ad enangelicum baptisma assiceretur, &amp;
+          <lb ed="#V" n="27"/>poenitentia, quam illic Ioannes
+          praedica<lb ed="#V" n="28" break="no"/>bat, ad eundem idonee suscipiendum
+          prae<lb ed="#V" n="29" break="no"/>pararetur. Vnde redemptor ipse Matt. 21.
+          <lb ed="#V" n="30"/>Baptismus, inquit, Ioannis vnde erat e
+          <lb ed="#V" n="31"/>coelo, an ex hominibus? quasi dicat,
+          <lb ed="#V" n="32"/>e coelo.
+        </p>
+        <p xml:id="ddsliv-a231e4-d1e364">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen baptismus ille gratiam
+          <lb ed="#V" n="34"/>iustificantem nemini contulit, testante id
+          <lb ed="#V" n="35"/>ipso Baptista Matth. 3. Ego enim inquit,
+          <lb ed="#V" n="36"/>baptizo vos in aqua in poenitentiam, qui
+          <lb ed="#V" n="37"/>autem post me venturus est, fortior me
+          <lb ed="#V" n="38"/>est, cuius non sum dignus calciamenta
+          <lb ed="#V" n="39"/>portare, ipse vos baptizabit spiritu
+          san<lb ed="#V" n="40" break="no"/>cto &amp; igne. Imo vero nec sacramentum
+          <lb ed="#V" n="41"/>fuit proprie, sed sacramentale quoddam
+          <lb ed="#V" n="42"/>nostri baptismi. Ex quo fit consequens,
+          <lb ed="#V" n="43"/>vt qui in Ioannis baptismate (vt Act. 19.
+          <lb ed="#V" n="44"/>legitur ) essent baptizati, iterum Christi
+          <lb ed="#V" n="45"/>baptismo tenerentur intingi.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

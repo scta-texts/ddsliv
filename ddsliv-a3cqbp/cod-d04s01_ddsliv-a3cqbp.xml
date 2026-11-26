@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 17, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 17, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="295-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3cqbp"><!-- l4d17prae -->
+        <head xml:id="ddsliv-a3cqbp-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3cqbp-d1e103">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="64"/>DE PARTIBVS
+          <lb ed="#V" n="65"/>poenitentiae in generali, deque
+          <lb ed="#V" n="66"/>earum prima, quae est
+          <lb ed="#V" n="67"/>Contritio.
+          <lb ed="#V" n="68"/>DISTINCTIO XVII.
+        </p>
+        <p xml:id="ddsliv-a3cqbp-d1e119">
+          <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="initial"/> Vuoniam sacramento huic,
+          <lb ed="#V" n="70"/>de quo agimus,
+          poeniten<lb ed="#V" n="71" break="no"/>tiae inter reliqua
+          sacra<lb ed="#V" n="72" break="no"/>menta singulare est, vt
+          <lb ed="#V" n="73"/>poenitentis actus sint
+          e<lb ed="#V" n="74" break="no"/>ius materia fit vt non
+          so<lb ed="#V" n="75" break="no"/>lum quemadmodum in reliquis
+          mate<lb ed="#V" n="76" break="no"/>ria &amp; forma in eo dignoscantur, verum
+          <lb ed="#V" n="77"/>&amp; tres cius integrales partes
+          distinguan<lb ed="#V" n="78" break="no"/>tur, quae sunt contritio, confessio, &amp;
+          satis<lb ed="#V" n="79" break="no"/>factio. Id quod patres Florentini
+          cony<lb ed="#V" n="80" break="no"/>cilii suo decreto confirmarunt. Nempe s
+          <lb ed="#V" n="81"/>vt sicut peccatum corde, ore, &amp; opere per
+          <lb ed="#V" n="82"/>petratur, per easdem actiones clauibus
+          ec<lb ed="#V" n="83" break="no"/>clesiae ad eius remissionem subdatur. De
+          <lb ed="#V" n="84"/>illa nanque poenitentia mortalium
+          loqui<lb ed="#V" n="85" break="no"/>mur, quae post baptismum committitur,
+          <lb ed="#V" n="86"/>quae est reformatio vitae: nam alia est
+          an<lb ed="#V" n="87" break="no"/>te baptismum ad regenerationem
+          perti<lb ed="#V" n="88" break="no"/>nens, atque alia venialium ad vitae
+          perfe<lb ed="#V" n="89" break="no"/>ctionem, quae non est per tam exactas
+          <lb ed="#V" n="90"/>partes necessaria.
+        </p>
+        <p xml:id="ddsliv-a3cqbp-d1e170">
+          <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Est ergo contritio dolor de peccatis al
+          <lb ed="#V" n="92"/>sumptus cum proposito confitendi, &amp;
+          sa<lb ed="#V" n="93" break="no"/>tisfaciendi, quae quidem per se id exigit,
+          <lb ed="#V" n="94"/>vt de singulis sit mortalibus culpis
+          singu<lb ed="#V" n="95" break="no"/>laris: nam vt ait Hieronymus.
+          Diuerso<lb ed="#V" n="96" break="no"/>rum membrorum diuersas esse decet
+          me<lb ed="#V" n="97" break="no"/>dicinas: etenim vt quod oculum sanat,
+          <lb ed="#V" n="98"/>non sanat calcaneum, sic &amp; diuersis vitiis
+          <lb ed="#V" n="99"/>diuersa sunt accommodanda remedia,
+          at<lb ed="#V" n="100" break="no"/>que adeo contrarijs contraria.
+          Nihilo<lb ed="#V" n="101" break="no"/>minus clementissimus Deus, salutis
+          no<lb ed="#V" n="102" break="no"/>strae sitibundus, temporum moras non
+          <lb ed="#V" n="103"/>expectat, sed cum primum peccator ad
+          <lb ed="#V" n="104"/>mentem rediens generali suorum
+          crimi<lb ed="#V" n="105" break="no"/>num detestatione in ipsum conuertitur,
+          <lb ed="#V" n="106"/>proponens opportuno tempore singula
+          <lb ed="#V" n="107"/>recolere, &amp; quoad potest detestari, suis
+          <lb ed="#V" n="108"/>ipsum visceribus amplectitur: iuxta
+          il<lb ed="#V" n="109" break="no"/>lud Ezech. 33. Impietas impij non
+          noce<lb ed="#V" n="110" break="no"/>bit ei in quacunque die, id est, in
+          quocun<lb ed="#V" n="111" break="no"/>que momento conuersus fuerit ab
+          ini<lb ed="#V" n="112" break="no"/>quitate sua.
+        </p>
+        <p xml:id="ddsliv-a3cqbp-d1e221">
+          <pb ed="#V" n="295-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Debet autem contritio dolor esse
+          om<lb ed="#V" n="2" break="no"/>nium maximus appretiatiue, qui de
+          re<lb ed="#V" n="3" break="no"/>bus cunctis creatis haberi potest:
+          videli<lb ed="#V" n="4" break="no"/>cet, vt sic homo a vitijs abstinere
+          propo<lb ed="#V" n="5" break="no"/>nat, vt pro nulla re mundi delictum vllum
+          <lb ed="#V" n="6"/>admittat: hoc enim est Deum ex toto
+          cor<lb ed="#V" n="7" break="no"/>de, vt est in euangelio, diligere, &amp; vt est
+          <lb ed="#V" n="8"/>apud Iohelem, conuerti in Deum in
+          to<lb ed="#V" n="9" break="no"/>to corde nostro. Nimirum, vt nulla
+          co<lb ed="#V" n="10" break="no"/>gitatio amori Dei contraria, in corde ad
+          <lb ed="#V" n="11"/>mittatur: qui enim diligit patre, aut
+          ma<lb ed="#V" n="12" break="no"/>trem plusquam me, ait Dominus, non
+          <lb ed="#V" n="13"/>est me dignus.
+          <lb ed="#V" n="14"/>Ex quo fit, contritionem sic ab
+          attri<lb ed="#V" n="15" break="no"/>tione differre, vt contritio sit dolor de
+          <lb ed="#V" n="16"/>peccato, quatenus est Dei offensa, eademque
+          <lb ed="#V" n="17"/>speciali Dei fauore elicita ad remissionem
+          <lb ed="#V" n="18"/>sufficiens: quia nemo, inquit Christus,
+          <lb ed="#V" n="19"/>potest venire ad me, nisi pater, qui misit
+          <lb ed="#V" n="20"/>me traxerit eum. Attritio vero est dolor
+          <lb ed="#V" n="21"/>peccati propter supplicia inferni, vel
+          pro<lb ed="#V" n="22" break="no"/>pter alia temporalia detrimenta. Quare,
+          <lb ed="#V" n="23"/>vt viribus naturae gigni potest, sic ad
+          re<lb ed="#V" n="24" break="no"/>missionem non sufficit. Neque actus ille,
+          <lb ed="#V" n="25"/>qui est attritio, fieri potest per se
+          contri<lb ed="#V" n="26" break="no"/>tio: tametsi accedente sacramenti gratia
+          <lb ed="#V" n="27"/>contritio dicatur extrinsece. Quod
+          au<lb ed="#V" n="28" break="no"/>tem de contritione praeceptum sit
+          diui<lb ed="#V" n="29" break="no"/>num, ostendunt verba Christi Matth. a.
+          <lb ed="#V" n="30"/>Poenitentiam agite.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

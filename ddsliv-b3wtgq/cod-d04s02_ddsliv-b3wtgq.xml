@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 50, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 50, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="275-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3wtgq"><!-- l4d50prae -->
+        <head xml:id="ddsliv-b3wtgq-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3wtgq-d1e103">
+          <lb ed="#V" n="27"/>DE STATV, ET POENIS
+          <lb ed="#V" n="28"/>damnatorum.
+          <lb ed="#V" n="29"/>DISTINC. L.
+        </p>
+        <p xml:id="ddsliv-b3wtgq-d1e112">
+          <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="initial"/> OELICISSIMAE
+          <lb ed="#V" n="31"/>beatorum gloriae miserri
+          <lb ed="#V" n="32"/>l mam damnatorum
+          cala<lb ed="#V" n="33" break="no"/>mitatem tandem oppona
+          <lb ed="#V" n="34"/>mus oportet quos
+          infen<lb ed="#V" n="35" break="no"/>nus locus manet, &amp;
+          gehen<lb ed="#V" n="36" break="no"/>nae perpetua flamma, &amp; exteriores
+          te<lb ed="#V" n="37" break="no"/>nebre Etenim neque tignis ille purus est,
+          <lb ed="#V" n="38"/>led stagnum, inquit, Ioan. ignis
+          ardentis<lb ed="#V" n="39" break="no"/>sulphure. Et in psal. Ignis sulphur,
+          spiri<lb ed="#V" n="40" break="no"/>tus pro cellarum pars calicis eorum. Quare
+          <lb ed="#V" n="41"/>&amp; sine luce ardet, &amp; quasi uentorum
+          im<lb ed="#V" n="42" break="no"/>petu fremens miseros concremare non
+          ces<lb ed="#V" n="43" break="no"/>sat. Quod si, ut est apud Iob, ab aquis
+          <lb ed="#V" n="44"/>niuium transibunt ad calorem nimium
+          tran<lb ed="#V" n="45" break="no"/>situs tamen ille omni e refrigerio destitutus!.
+        </p>
+        <p xml:id="ddsliv-b3wtgq-d1e150">
+          <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Tam aiae ergo illic quam corpora per
+          <lb ed="#V" n="47"/>petuos sentient cruciatus, is enim sensus
+          <lb ed="#V" n="48"/>est illius uerbi Domini. Ite in ignem
+          ae<lb ed="#V" n="49" break="no"/>ternum, ne pe, unde nulla est futura
+          rede<lb ed="#V" n="50" break="no"/>ptio. Fuerunt enim Origenianistae, ut
+          re<lb ed="#V" n="51" break="no"/>fert August. de hac haeresi condemnat
+          <lb ed="#V" n="52"/>qui arbitrabantur finem quandoque genus
+          <lb ed="#V" n="53"/>illud suppliciorum habiturum. Prima autem
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="54"/>calamitatum in illo ergastulo illa
+          cenfe<lb ed="#V" n="55" break="no"/>tur, quod a regno caelesti sint in perpetuum
+          <lb ed="#V" n="56"/>relegati, diuinoque priuati conspectu,
+          <lb ed="#V" n="57"/>quam damni poenam appellant. Vnde Augustinus.
+          <lb ed="#V" n="58"/>quales illae sint exteriores tene bre
+          futu<lb ed="#V" n="59" break="no"/>rae, super sextum psalmum sic enarrat. Ira
+          <lb ed="#V" n="60"/>Dei in iudicio erit, &amp; hic est in caecitate
+          <lb ed="#V" n="61"/>mentis, cum dantur mali in
+          repro<lb ed="#V" n="62" break="no"/>bum sensum. Ibi exteriores tenebrae erunt
+          <lb ed="#V" n="63"/>quia tunc peccatores penitus erut extra
+          <lb ed="#V" n="64"/>Deum. Quid est om penitus erunt extra
+          <lb ed="#V" n="65"/>Deum, nisi esse in in summa caecitate? si
+          <lb ed="#V" n="66"/>quidem inhabitat Deus luaeem
+          inacces<lb ed="#V" n="67" break="no"/>sibilem. Hae autem tenebrae hic iam
+          in<lb ed="#V" n="68" break="no"/>cipiunt in peccante, cum ab interiori Dei
+          lu<lb ed="#V" n="69" break="no"/>ce secluditur, sed non penitus dum in hac
+          <lb ed="#V" n="70"/>uita est. Haec ille. Itaque in hac uita etiam
+          <lb ed="#V" n="71"/>peccatores exter a hac luce corporea
+          fru<lb ed="#V" n="72" break="no"/>untur, sed im illo erg astulo, quo cum
+          corpo<lb ed="#V" n="73" break="no"/>ribus damnati detrudendi sunt, non
+          so<lb ed="#V" n="74" break="no"/>lum interioribus animae tenebris
+          delicto<lb ed="#V" n="75" break="no"/>rum, uerum &amp; exterioribus corporum ca
+          <lb ed="#V" n="76"/>ligabunt. secunda nihilo minor
+          anima<lb ed="#V" n="77" break="no"/>rum poena est perpetuum eorum odium,
+          <lb ed="#V" n="78"/>quo in diumam bonitatem continenter
+          exur<lb ed="#V" n="79" break="no"/>gut, nam superbia eorum quae te oderunt, ait
+          <lb ed="#V" n="80"/>Psalmista, ascendit semper. Peius enim est
+          <lb ed="#V" n="81"/>dei honitatem odisse quam lucem non cernere.
+          <lb ed="#V" n="82"/>Hoc enim poena est, illud uero
+          culpa<lb ed="#V" n="83" break="no"/>Quinuis odium illud non sit tam nouum
+          pec<lb ed="#V" n="84" break="no"/>catum, hoc est meritum noui supplicii, quam
+          <lb ed="#V" n="85"/>supplicium mali meriti, quid in hoc
+          secu<lb ed="#V" n="86" break="no"/>lo perpetrarunt, nam ut in Enchir. ait Augustinus.
+          <lb ed="#V" n="87"/>neq beatis uoluntas, neque dannatis
+          facul<lb ed="#V" n="88" break="no"/>tas poterit ulla esse peccandi, uel ulla
+          con<lb ed="#V" n="89" break="no"/>ditio moriendi. Itaque ut
+          confirmatissi<lb ed="#V" n="90" break="no"/>mus ille beatorum amor non est meritum
+          <lb ed="#V" n="91"/>noui praemii, ita neque obstinatissimum
+          il<lb ed="#V" n="92" break="no"/>lud, pessimumque in damnatis odium dei,
+          <lb ed="#V" n="93"/>demeritum est noui supplicii, quia
+          utri<lb ed="#V" n="94" break="no"/>que extra uiam sunt, statumque bene, aut
+          <lb ed="#V" n="95"/>male merendi.
+        </p>
+        <p xml:id="ddsliv-b3wtgq-d1e264">
+          <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> Tertia subinde miserorum poena est
+          <lb ed="#V" n="97"/>sensus, nempe igneus cruciatus, quem etiam
+          <lb ed="#V" n="98"/>aunae antea quam sua resumant corpora
+          pa<lb ed="#V" n="99" break="no"/>tiuntur. Etenim quamuis lib. de ci. Dei 20.
+          <lb ed="#V" n="100"/>Aug cuiusmodi ille ignis fuerit, sub
+          iudi<lb ed="#V" n="101" break="no"/>ce reliquerit, postmodum tamen corporeum
+          <lb ed="#V" n="102"/>esse agnouit, eodemq. nihilominus spiritus
+          <lb ed="#V" n="103"/>cruciari. Cur enim inquit, non dicamus,
+          quam<lb ed="#V" n="104" break="no"/>uis miris, tamen ueris modis, eti? m
+          spi<lb ed="#V" n="105" break="no"/>ritus incorporeos posse poena
+          corpo<pb ed="#V" n="275-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>talis ignis afssig?? Hactenus ille.
+          Patiun<lb ed="#V" n="2" break="no"/>tur ergo nunc ettam animae inextinguibilem
+          <lb ed="#V" n="3"/>igne &amp; uerme uiuacissimum, iuxta illud
+          <lb ed="#V" n="4"/>Marc. 9. Bonum est tibi claudum introire in
+          <lb ed="#V" n="5"/>uitam eternam, quam duos pedes habentem
+          <lb ed="#V" n="6"/>ire in gelennam ignis in extinguibilis, ubi
+          <lb ed="#V" n="7"/>uermis eorum non moritur, &amp; ignis non
+          ex<lb ed="#V" n="8" break="no"/>tinguitur. Et in ecclesiastico,
+          uindi<lb ed="#V" n="9" break="no"/>cta impii ignis &amp; uermis. Viuax ergo
+          i<lb ed="#V" n="10" break="no"/>gnis exurgens, stimulansq, conscientiae
+          <lb ed="#V" n="11"/>remorsus peccatorum putredine genitus
+          <lb ed="#V" n="12"/>ceu uermis affligit. His adhibet fletus &amp;
+          <lb ed="#V" n="13"/>stridor dentium, ille ob praesentem, cruciatum, hic
+          <lb ed="#V" n="14"/>uero ob futurorum metum.
+        </p>
+        <p xml:id="ddsliv-b3wtgq-d1e323">
+          <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum in postrema carnis
+          resurte<lb ed="#V" n="16" break="no"/>ctione calamitosi illi corporibus indue
+          <lb ed="#V" n="17"/>tur, quae sint sua grauitate ponderosa,
+          <lb ed="#V" n="18"/>sic tamen in malum suum incoruptibi.
+          <lb ed="#V" n="19"/>lia, ut tamen sint perennibus tormentis
+          <lb ed="#V" n="20"/>passibilia. Vnde in Apoc. In diebus
+          il<lb ed="#V" n="21" break="no"/>lis quaerent homines mortem, &amp; non in
+          <lb ed="#V" n="22"/>uenient eam, &amp; desiderabunt mori, &amp;
+          <lb ed="#V" n="23"/>fugiet mors ab illis. Dolores ergo
+          mor<lb ed="#V" n="24" break="no"/>tis sine spe moriendi sentient.
+          Infoe<lb ed="#V" n="25" break="no"/>lix sors &amp; horrore plena, uita mortis
+          <lb ed="#V" n="26"/>imago, ubi nec passionis consolatio
+          ul<lb ed="#V" n="27" break="no"/>Ia, nec liberationis spes reliqua, mors
+          <lb ed="#V" n="28"/>quae miseros, nequere permittit uiuere,
+          <lb ed="#V" n="29"/>neque ab illa uitae umbra unquam
+          eripe<lb ed="#V" n="30" break="no"/>re ualet. Vtinam ergo nobis Deus illam
+          <lb ed="#V" n="31"/>caueat perpetuam mortem, &amp; donec suam
+          <lb ed="#V" n="32"/>uitam aeternam.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 33, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 33, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="85-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2hg47"><!-- l4d33prae -->
+        <head xml:id="ddsliv-b2hg47-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2hg47-d1e103">
+          <lb ed="#V" n="41"/>DE POLIGAMIA
+          <lb ed="#V" n="42"/>&amp; repudio.
+          <lb ed="#V" n="43"/>DISTINCTIO. XXXIII.
+        </p>
+        <p xml:id="ddsliv-b2hg47-d1e112">
+          <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="initial"/> T quoniam de mutua fide
+          <lb ed="#V" n="45"/>loquimur, quae in uicario
+          <lb ed="#V" n="46"/>reddendo debito
+          coniu<lb ed="#V" n="47" break="no"/>ges sibi inuicem debent,
+          <lb ed="#V" n="48"/>operaepretium est de
+          poly<lb ed="#V" n="49" break="no"/>gamia sermonem
+          inter<lb ed="#V" n="50" break="no"/>serere, que apud antiquos patres in
+          mo<lb ed="#V" n="51" break="no"/>re fuisse legitur, an fuerit licita, deque
+          li<lb ed="#V" n="52" break="no"/>bello repudii, quod matrimonii
+          perpe<lb ed="#V" n="53" break="no"/>tuitate obstare uidetur. Procul dubio
+          ta<lb ed="#V" n="54" break="no"/>men numerositas illa uxorum licita
+          fuis<lb ed="#V" n="55" break="no"/>se creditur, neque alio quam honesto
+          fi<cb ed="#V" n="b"/><lb ed="#V" n="56" break="no"/>ne introducta. Fuerat quidem
+          primaenti<lb ed="#V" n="57" break="no"/>syncerumque matrimonii soedus non
+          ni<lb ed="#V" n="58" break="no"/>si in coniunctione unius cum una
+          institu<lb ed="#V" n="59" break="no"/>tum, unam quippe uxorem de una Adae
+          <lb ed="#V" n="60"/>co sta, non duas de duabus, Deus cond
+          i<lb ed="#V" n="61" break="no"/>dit, quae esset ei socia. Cuius ideo
+          diui<lb ed="#V" n="62" break="no"/>no spiritu plenus ait. Propter hoc
+          relin<lb ed="#V" n="63" break="no"/>quet nomen patrem &amp; matrem, &amp;
+          adhae<lb ed="#V" n="64" break="no"/>rebit uxori suae. Et erunt duo in carne
+          <lb ed="#V" n="65"/>una. Id quod ad pacificum tranquillum
+          <lb ed="#V" n="66"/>que conuictum domus maxime congruit.
+          <lb ed="#V" n="67"/>Quapropter Lamech, qui ante diluuium
+          <lb ed="#V" n="68"/>duas tegitur sibi adsciuisse uxores, non
+          <lb ed="#V" n="69"/>tam iure quam libidine allectus id
+          secis<lb ed="#V" n="70" break="no"/>se censetur. Attamen cum Dominus ex
+          <lb ed="#V" n="71"/>uastissima gentilitatem unum Abraham
+          <lb ed="#V" n="72"/>segregauerit, cuius soboles, perexiguus
+          <lb ed="#V" n="73"/>populus, unum uerum Deum coleret,
+          <lb ed="#V" n="74"/>ratione optima per internum spiritum
+          <lb ed="#V" n="75"/>patres illos docuit polygamiam eis ad
+          <lb ed="#V" n="76"/>propagandum eundem populum &amp;
+          cul<lb ed="#V" n="77" break="no"/>tum licere. Tametsi Abraham ad Agar
+          <lb ed="#V" n="78"/>uxor ancillam altiori mysterio fuerit in
+          <lb ed="#V" n="79"/>gressus, quod Paul. ad Galat.
+          enarra<lb ed="#V" n="80" break="no"/>uit.
+        </p>
+        <p xml:id="ddsliv-b2hg47-d1e197">
+          Quocirca de Iacob August. lib. 16.
+          <lb ed="#V" n="81"/>de ciuita. Dei. Ob id, inquit, plures
+          ac<lb ed="#V" n="82" break="no"/>cepit uxores, quoniam eo tempore
+          mul<lb ed="#V" n="83" break="no"/>tiplicandae posteritatis causa plures
+          u<lb ed="#V" n="84" break="no"/>xores accipere, lex nulla prohibebat.
+          <lb ed="#V" n="85"/>Et contra Faustum qui negabat unquam
+          <lb ed="#V" n="86"/>polygamiam licuisse, ac proinde aiebat
+          <lb ed="#V" n="87"/>Iacob quatuor habuisse scorta, libr. 22.
+          <lb ed="#V" n="88"/>Obiiciuntur, inquit, Iacob pro
+          ingen<lb ed="#V" n="89" break="no"/>ti crimine quatuor uxores. At quando
+          <lb ed="#V" n="90"/>mos erat, crimen non erat. Et nunc
+          pro<lb ed="#V" n="91" break="no"/>pterea crimen est, quia mos non est. Alia
+          <lb ed="#V" n="92"/>enim sunt peccata contra naturam, alia
+          <lb ed="#V" n="93"/>contra mores, alia contra praecepta.
+          <lb ed="#V" n="94"/>Si naturam consulas, non lasciuiendi,
+          <lb ed="#V" n="95"/>seh gignendi causa illis mulieribus
+          ute<lb ed="#V" n="96" break="no"/>batur. Si morem, illo tempore atque
+          <lb ed="#V" n="97"/>in illis terris hoc factitabatur. Si
+          praece<lb ed="#V" n="98" break="no"/>ptum, nulla lege prohibeatur. Nunc
+          <lb ed="#V" n="99"/>uero cur crimen est, si quis hoc faciat,
+          <lb ed="#V" n="100"/>nisi quia &amp; moribus &amp; legibus hoc non
+          <lb ed="#V" n="101"/>licet. Et libr. De bono coniugali. Tunc
+          <lb ed="#V" n="102"/>patres plures uxores inculpabiliter
+          duce<lb ed="#V" n="103" break="no"/>bant. Sicut enim sapiens &amp; iustus qui
+          <lb ed="#V" n="104"/>iam concupiscit dissolui &amp; esse cum
+          Chri<lb ed="#V" n="105" break="no"/>sto, &amp; hoc optimo magis delectatur,
+          <lb ed="#V" n="106"/>non iam hic uiuendi cupiditate, sec
+          <pb ed="#V" n="85-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>consulendi officio sumit alimentum, ut
+          <lb ed="#V" n="2"/>maneat in carne, quod necessarium est
+          <lb ed="#V" n="3"/>propter alios, sic misceris foeminis iure
+          <lb ed="#V" n="4"/>nuptiarum tunc officiosum fuit sanctis
+          <lb ed="#V" n="5"/>uiris, non libidinosum. Et infra. Sicut
+          <lb ed="#V" n="6"/>non est impar meritum patientiae in Petro,
+          <lb ed="#V" n="7"/>qui passus non est, &amp; Ioanne, qui passus
+          <lb ed="#V" n="8"/>non est, sic non est impar meritum
+          conti<lb ed="#V" n="9" break="no"/>nentiae in Ioanne, qui nullas expertus est
+          <lb ed="#V" n="10"/>nuptias, &amp; in Abraham, qui filios genuit.
+          <lb ed="#V" n="11"/>Nam illius coelibatus &amp; istius connubium
+          <lb ed="#V" n="12"/>pro temporum distributione Christo mi
+          <lb ed="#V" n="13"/>litauerunt, sed continentiam Ioannes
+          <lb ed="#V" n="14"/>in opere, Abraham in solo habebat
+          ha<lb ed="#V" n="15" break="no"/>bitu. Melior est autem castitas
+          coeli<lb ed="#V" n="16" break="no"/>bum, quam nuptiarum, quarum unam
+          <lb ed="#V" n="17"/>Abraham habebat in usu, ambas in
+          ha<lb ed="#V" n="18" break="no"/>bitu.
+        </p>
+        <p xml:id="ddsliv-b2hg47-d1e299">
+          <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen quamquam unum uirum
+          <lb ed="#V" n="20"/>pluribus uxoribus commisceris non sic
+          <lb ed="#V" n="21"/>natura uetet, quin bona causa fieri Deus
+          <lb ed="#V" n="22"/>permiserit, tamen candem foeminam
+          <lb ed="#V" n="23"/>pluribus nubere uiris usque adeo
+          abhor<lb ed="#V" n="24" break="no"/>ret, ut nulla de causa fuerit unquam
+          li<lb ed="#V" n="25" break="no"/>citum. Vnde Augustinus eod. lib. de bono
+          <lb ed="#V" n="26"/>coniuga. Occulta, inquit, lege naturae
+          <lb ed="#V" n="27"/>emant singularitatem quae principantur,
+          <lb ed="#V" n="28"/>subiecta uero non solum singularia
+          sin<lb ed="#V" n="29" break="no"/>gulis, sed si ratio naturalis uel socialis
+          <lb ed="#V" n="30"/>admittit, etiam plura uni non sine
+          de<lb ed="#V" n="31" break="no"/>core subduntur. Neque enim si habet
+          <lb ed="#V" n="32"/>unus seruus plures domino, quomodo
+          <lb ed="#V" n="33"/>plures serui unum dominum. Ita
+          duo<lb ed="#V" n="34" break="no"/>bus seu pluribus maritis uiuis nullam
+          le<lb ed="#V" n="35" break="no"/>gimus seruisse sanctarum, plures autem
+          <lb ed="#V" n="36"/>soeminas uni uiri legimus coniunctas cum
+          <lb ed="#V" n="37"/>gentis illius societas sinebat, &amp; temporis
+          <lb ed="#V" n="38"/>ratio suadebat. Neque enim contra
+          na<lb ed="#V" n="39" break="no"/>turam nuptiarum est. Plures enim
+          foemi<lb ed="#V" n="40" break="no"/>nae ab uno uiro foetari possunt, una uero
+          <lb ed="#V" n="41"/>a pluribus non potest. Haec est
+          principio<lb ed="#V" n="42" break="no"/>rum uis, ut plures foeminae uni uiro sint,
+          <lb ed="#V" n="43"/>sicut multae animae uni Deo recte
+          subdun<lb ed="#V" n="44" break="no"/>tur. Ideoque non est uerus Deus
+          anima<lb ed="#V" n="45" break="no"/>rum nisi unus, una uero anima per
+          mul<lb ed="#V" n="46" break="no"/>tos falsos deos potest foecundari.
+        </p>
+        <p xml:id="ddsliv-b2hg47-d1e364">
+          <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Vbi autem, ut ait Paul, uenit
+          pleni<lb ed="#V" n="48" break="no"/>tudo temporis, quo Christi gratia est p
+          <lb ed="#V" n="49"/>uniuersum orbem effusa reducta est lex
+          <lb ed="#V" n="50"/>nuptiarum ad priorem honestioremque
+          <lb ed="#V" n="51"/>institutionem, ut aliud nullum probetur
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="52"/>coniugium, quam unius cum una. Habet
+          <lb ed="#V" n="53"/>enim iam inde sacramenti ratione, quod
+          <lb ed="#V" n="54"/>de latere Christi emanauit, atque adeo
+          <lb ed="#V" n="55"/>oportet,, ut' significationem indiuiduae
+          <lb ed="#V" n="56"/>desponsationis eius cum ecclesia
+          inte<lb ed="#V" n="57" break="no"/>gram seruet. Quapropter super hoc nul
+          <lb ed="#V" n="58"/>Ia ecclesiae dispensatio locum habet, ut
+          <lb ed="#V" n="59"/>sub titu. de sponsa duorum, decretum
+          <lb ed="#V" n="60"/>est. Nam, nt Innocen. in quodam.
+          ca<lb ed="#V" n="61" break="no"/>de diuortiis arguit, si dimissa uxore
+          forni<lb ed="#V" n="62" break="no"/>cationis gratia non licet dimittenti
+          ei<lb ed="#V" n="63" break="no"/>tra moechiae crimen Put Christus
+          admo<lb ed="#V" n="64" break="no"/>nuit laliam ducere longe quidem id minus
+          <lb ed="#V" n="65"/>alia retentas sas erit.
+        </p>
+        <p xml:id="ddsliv-b2hg47-d1e411">
+          <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Quod autem ad libellum repudii
+          atti<lb ed="#V" n="67" break="no"/>net. Ad duritiam, inquit Iudaeis
+          Chri<lb ed="#V" n="68" break="no"/>stus, cordis uestri permisit uobis
+          Moy<lb ed="#V" n="69" break="no"/>ses dimittere uxores uestras, ad legem
+          ni<lb ed="#V" n="70" break="no"/>mirum alludens, quae in Deuterono. de
+          <lb ed="#V" n="71"/>hac re scripta erat. Eam autem legem
+          <lb ed="#V" n="72"/>licet non desinit qui sic interpretentur,
+          <lb ed="#V" n="73"/>ut facultas illic fuerit concessa licite
+          re<lb ed="#V" n="74" break="no"/>diendi uxores, tamen &amp; redemptoris uel
+          <lb ed="#V" n="75"/>bis &amp; rationi ex natura matrimonii pro
+          <lb ed="#V" n="76"/>fectae longe est magis consentaneum,
+          le<lb ed="#V" n="77" break="no"/>gem illam nulli fecisse facultatem rei
+          mi<lb ed="#V" n="78" break="no"/>nus bonae, sed licentiam indulsisse rei
+          mi<lb ed="#V" n="79" break="no"/>nus malae, nempe, ut impune id fieri
+          sine<lb ed="#V" n="80" break="no"/>retur ad cauendum uxoricidium, sicut
+          <lb ed="#V" n="81"/>nunc per meretricium cauetur adulterit
+          <lb ed="#V" n="82"/>Adeo enim est perpetuitas matrimonio suae
+          <lb ed="#V" n="83"/>pte natura innata, ut nisi religionis gratia
+          <lb ed="#V" n="84"/>tia nunquam fuerit dissolubile. Sed ne
+          dut<lb ed="#V" n="85" break="no"/>ties cordis eorum peiora machinaretur
+          <lb ed="#V" n="86"/>minus incommodum uiris illis indultu
+          <lb ed="#V" n="87"/>est Faeminis uero, quibus nefandissimum
+          <lb ed="#V" n="88"/>crimen esset uirorum necem intentare
+          <lb ed="#V" n="89"/>nequaquam permissum fuit illos
+          repu<lb ed="#V" n="90" break="no"/>diare. Id quod &amp; aliud indicium est
+          uiri<lb ed="#V" n="91" break="no"/>non tanquam licitum fuisse permissum
+          <lb ed="#V" n="92"/>Vnde lib. contra caustum. 19. Augusti.
+          <lb ed="#V" n="93"/>Non, inquit, ait lex. Qui uoluerit
+          dimit<lb ed="#V" n="94" break="no"/>tat uxorem, sed quia jnolebat dimitti
+          <lb ed="#V" n="95"/>uxorem a uiro hanc interposuit moram.
+          <lb ed="#V" n="96"/>ut indissidium animus praeceps,
+          libel<lb ed="#V" n="97" break="no"/>li conscriptione refractus absisteret, &amp;
+          <lb ed="#V" n="98"/>quid mali esset uxorem dimittere
+          co<lb ed="#V" n="99" break="no"/>gitaret. Et ideo ad scribas,
+          huiusmo<lb ed="#V" n="100" break="no"/>di dissidii dissuasores lex mittere
+          uo<lb ed="#V" n="101" break="no"/>luit eum, quem iussit libellum repudi
+          <lb ed="#V" n="102"/>dare. Neque enim nisi ab ipsis Scri
+          <pb ed="#V" n="86-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>bis libel lus scribim poterat. Haec ille. Lex
+          <lb ed="#V" n="2"/>autem euangelica synceritatis
+          matri<lb ed="#V" n="3" break="no"/>monii custos nullum repedium. sed solum
+          <lb ed="#V" n="4"/>quo ad torum diuortium, idque
+          dunta<lb ed="#V" n="5" break="no"/>xat tornicationis causa permittit.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

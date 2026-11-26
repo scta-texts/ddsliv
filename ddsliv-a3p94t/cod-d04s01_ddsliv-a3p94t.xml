@@ -1,0 +1,2402 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 20, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 20, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="363-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3p94t"><!-- l4d20q1 -->
+        <head xml:id="ddsliv-a3p94t-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-a3p94t-Hd1e103" type="question-title">De clavium assertione</head>
+        <p xml:id="ddsliv-a3p94t-d1e106">
+          <lb ed="#V" n="67"/>DE CLAVIVM
+          <lb ed="#V" n="68"/>assertione.
+          <lb ed="#V" n="69"/>Distinctionis vigesimae,
+          <lb ed="#V" n="70"/>Questio prima.
+        </p>
+        <p xml:id="ddsliv-a3p94t-d1e117">
+          <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="initial"/> Ertium membrum
+          dispu<lb ed="#V" n="72" break="no"/>tationis de poenitentia
+          <lb ed="#V" n="73"/>in superioribus
+          propo<lb ed="#V" n="74" break="no"/>situm fuit de clauibus,
+          <lb ed="#V" n="75"/>deque earum duabus
+          fun<lb ed="#V" n="76" break="no"/>ctionibus, quae sunt
+          in<lb ed="#V" n="77" break="no"/>dulgentiarum largitio,
+          <lb ed="#V" n="78"/>&amp; excommunicatio, quod
+          <lb ed="#V" n="79"/>ideo tribus. distinctionibus
+          <lb ed="#V" n="80"/>absoluetur. Quarum haec prima duas continet
+          <lb ed="#V" n="81"/>quaestiones. Prima est de clauium assertione &amp;
+          <lb ed="#V" n="82"/>subiecto. Et secunda, de earum virtute, &amp;
+          effe<lb ed="#V" n="83" break="no"/>cu. Atqui prima haec quinque articulis
+          conclu<lb ed="#V" n="84" break="no"/>ditur. Primus est, vtrum claues sint in ecclesia.
+          <lb ed="#V" n="85"/>Secundus, quo loco euangelu sint institutae.
+          Ter<lb ed="#V" n="86" break="no"/>tius de earum subiecto. Et quartus, de
+          ecclesia<lb ed="#V" n="87" break="no"/>stica iurisdidtione. Ac demum quintus, de tarun
+          <lb ed="#V" n="88"/>dem clauium legitimo vsu.
+        </p>
+        <div xml:id="ddsliv-a3p94t-Dd1e160">
+          <head xml:id="ddsliv-a3p94t-Hd1e162">Articulus 1</head>
+          <head xml:id="ddsliv-a3p94t-Hd1e164" type="question-title">Utrum claves sint in ecclesia</head>
+          <p xml:id="ddsliv-a3p94t-d1e167">
+            <lb ed="#V" n="89"/>ARTICVLVS. I.
+            <lb ed="#V" n="90"/>Vtrum claues sint in ecclesia.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e174">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="initial"/> Rimum ergo hinc exordium lumen
+            <lb ed="#V" n="92"/>dum est, vt explotemus an sint ela
+            <lb ed="#V" n="93"/>uel in ecclesia: nam a parte
+            ne<lb ed="#V" n="94" break="no"/>gatiua est hoc primum
+            argumen<lb ed="#V" n="95" break="no"/>tum. Claues potiflimum neceffariae
+            <lb ed="#V" n="96"/>sunt ad ingressum domus, cuius ostium
+            occlu<lb ed="#V" n="97" break="no"/>sum est: sed Apoc. scilicet ait Io. Vidi, &amp; ecce in caelo
+            <lb ed="#V" n="98"/>ostium apertum: ergo ad eius ingre ssum nullis
+            <lb ed="#V" n="99"/>opus est clauibus. Secundum, quia nullum est aliud
+            <lb ed="#V" n="100"/>ostium coeli, quam Christus: ait enim ipse loan. 10. Ego
+            <lb ed="#V" n="101"/>sum ostium: quinimo &amp; ipse est qui suum ostium
+            <lb ed="#V" n="102"/>aperit dum gratiam confert, &amp; claudit dum
+            ne<lb ed="#V" n="103" break="no"/>gat, iuxta illud Apocalyp. 3. Haec dicit sanctus
+            <lb ed="#V" n="104"/>&amp; verus, qui habet clauem Dauid, qui aperit, &amp;
+            <pb ed="#V" n="364-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>nemo claudit, claudit, &amp; nemo aperit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e214">
+            <lb ed="#V" n="2"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. claues in ordinis
+            sacerdota<lb ed="#V" n="3" break="no"/>lis collatione conferuntur: scientia autem
+            iu<lb ed="#V" n="4" break="no"/>dicandi de peccatis, &amp; eorum meritis illic non
+            <lb ed="#V" n="5"/>infunditar, sed per liter atum studium, &amp;
+            disci<lb ed="#V" n="6" break="no"/>plinam acquiritur: sunt enim complures
+            sacer<lb ed="#V" n="7" break="no"/>dotum ignari &amp; rudles: ergo nulla est clauis
+            <lb ed="#V" n="8"/>scientiae. In contrarium autem: est illud
+            Mat<lb ed="#V" n="9" break="no"/>thae. 16 Tibi da bo claues regni caelorum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e236">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Materia haec in ecclesia grauissima est:
+            stu<lb ed="#V" n="11" break="no"/>pro enim est illis, qui ad notitiam veritatis non
+            <lb ed="#V" n="12"/>peruenerunt, quod Christus ecclesiae tantam
+            <lb ed="#V" n="13"/>potestatem remittendi peccata, quae in Deum
+            <lb ed="#V" n="14"/>ipsum committuntur, reliquerit, vt clauium
+            <lb ed="#V" n="15"/>tit nomine digna, nimirum quibus iudicio suo
+            <lb ed="#V" n="16"/>valeat caelum, quod redemptor ipse nobis
+            mer<lb ed="#V" n="17" break="no"/>catus est, tum obserare, tum subinde resetare.
+            <lb ed="#V" n="18"/>Quod idco non solum gentibus, sed haereticis,
+            <lb ed="#V" n="19"/>qui ex nobis exierunt, incredibile censetur. Est
+            <lb ed="#V" n="20"/>tamen materia haec in superioribus adeo mem
+            <lb ed="#V" n="21"/>bratimque attacta, &amp; decerpta, vt sit pro magna
+            <lb ed="#V" n="22"/>parte discussa. Sed necesse est cuncta in
+            ordi<lb ed="#V" n="23" break="no"/>ne redigere. Igitur vt a nomine exordiamur
+            <lb ed="#V" n="24"/>adnotandum, nomen hoc non secundum
+            pro<lb ed="#V" n="25" break="no"/>e prietatem, sed secundum metaphoram ab eccle
+            <lb ed="#V" n="26"/>e sia vsurpari. Enimuero quia clauis munus est
+            <lb ed="#V" n="27"/>obstacu um auferre, quo impeditur ingressus
+            <lb ed="#V" n="28"/>&amp; rursus idem obstaculum obiicere, ne idem
+            <lb ed="#V" n="29"/>ingressus pateat: &amp; impedimentum ingredien
+            <lb ed="#V" n="30"/>di caelum sit peccatum, faculas illa spiritualis
+            <lb ed="#V" n="31"/>&amp; ecclesiastica ex Christi commissione
+            tollen<lb ed="#V" n="32" break="no"/>di peccata, &amp; obligandi fideles sub reatu
+            pec<lb ed="#V" n="33" break="no"/>cati, excludendique homines per
+            excommuni<lb ed="#V" n="34" break="no"/>cationem ab ecclesia, designatur nomine
+            cla<lb ed="#V" n="35" break="no"/>uium. Omnis ergo spiritualis potestas
+            eccle<lb ed="#V" n="36" break="no"/>siae dicitur generalis nomine potestas clauis,
+            <lb ed="#V" n="37"/>ad differentiam potestatis ciuilis, quae non est
+            <lb ed="#V" n="38"/>spiritualis. Enimuero quamuis principes. vt5.
+            <lb ed="#V" n="39"/>Ethic. ait Philosophus, per suas leges &amp;
+            guber<lb ed="#V" n="40" break="no"/>nationem ciues bonos faciant &amp; virtutibus im
+            <lb ed="#V" n="41"/>buant, quibus aditus regni caelorum aperitur,
+            <lb ed="#V" n="42"/>nihilominus quia non habent potestatem
+            im<lb ed="#V" n="43" break="no"/>mediate tollendi peccata, aut pellendi
+            homi<lb ed="#V" n="44" break="no"/>nes ab ecclesia, potestas sua non est spiritualis,
+            <lb ed="#V" n="45"/>sed naturalis, &amp; temporalis: potestas vero
+            ec<lb ed="#V" n="46" break="no"/>clesia est supernaturalis a Christo concessa ad
+            <lb ed="#V" n="47"/>perpetuitatem attinens regni caelorum.
+            <lb ed="#V" n="48"/>Veruntamen potestas haec spiritualis duplex
+            <lb ed="#V" n="49"/>est, quaedam scilicet ordinis ad characterem
+            sa<lb ed="#V" n="50" break="no"/>cerdotalem attinens, quae est potestas
+            admi<lb ed="#V" n="51" break="no"/>nistrandi sacramenta, per quae gratia
+            conser<lb ed="#V" n="52" break="no"/>tur in remistonem peccatorum. Sed alia est
+            po<lb ed="#V" n="53" break="no"/>testas iuriidictionis, quae ad hanc ordinatur, vt
+            <lb ed="#V" n="54"/>leges condere ecclesiasticas dispensare in votis,
+            <lb ed="#V" n="55"/>indulgentias conferre, ex communicare, ab
+            ex<lb ed="#V" n="56" break="no"/>communicatione absoluere, quinuero &amp; sacram
+            <lb ed="#V" n="57"/>scripturam exponere, iuxta illud Lucae. 11 Vae
+            <lb ed="#V" n="58"/>vobis legis peritis, qui tulistis clauem scientir.
+            <lb ed="#V" n="59"/>Vnde de Christo ait Ioan. Apocaly. cap. 5.
+            di<lb ed="#V" n="60" break="no"/>gnum fuisse aperire librum, &amp; soluere septem
+            <lb ed="#V" n="61"/>lgna cula eius.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e352">
+            Quocirca Hierony. lib. 6. super
+            <lb ed="#V" n="62"/>Esaiam cap. 14. exponens illud, Quaecunque
+            sol<lb ed="#V" n="63" break="no"/>ueritis super terram erunt soluta &amp; in caelo, ait
+            <lb ed="#V" n="64"/>soluunt eos Apostoli sermone Dei, &amp;
+            testimo<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>niis scripturarum, &amp; exhortatione virtutum.
+            <lb ed="#V" n="66"/>Ob idque &amp; praedicare quodammodo ad
+            cla<lb ed="#V" n="67" break="no"/>ues attinet. Atqui hac ratione iuxta triplicem
+            <lb ed="#V" n="68"/>significatum regni caelorum aiunt quidam
+            tri<lb ed="#V" n="69" break="no"/>plex esse munus clauium. Appellatione
+            nan<lb ed="#V" n="70" break="no"/>que regni caelorum nonnunquam intelligutur
+            <lb ed="#V" n="71"/>scriptura sacra, quemadmodum Origenes &amp;
+            <lb ed="#V" n="72"/>Hierony. illud exponunt Matth. 21. Auferetur
+            <lb ed="#V" n="73"/>a vobis regnum Dei, &amp; dabitur genti facienti
+            <lb ed="#V" n="74"/>iustitiam. Et quandoque intelligitur ecclesia
+            mi<lb ed="#V" n="75" break="no"/>litans, ve illic. Simile est regnum caelorum
+            gratia<lb ed="#V" n="76" break="no"/>no sinapis: nam hic seminetur &amp; crescit vsque
+            <lb ed="#V" n="77"/>ad fructum gloriae. Sed potissimum accipitur
+            <lb ed="#V" n="78"/>pro aeterna caelesti soelicitate, vt Matth 5.
+            Bea<lb ed="#V" n="79" break="no"/>ti pauperes spiritu: quoniam ipsorum est
+            re<lb ed="#V" n="80" break="no"/>gnum caelorum. Igitur per
+            intrepretationem<lb ed="#V" n="81" break="no"/>leripturae aperitur regnum caelorum primo
+            mo<lb ed="#V" n="82" break="no"/>do. Et per excommunicationem excluditur
+            ho<lb ed="#V" n="83" break="no"/>mo secundo modo a regno caelorum: hoc est ab
+            <lb ed="#V" n="84"/>ecclesia. Et per absolutionem a peccatis
+            intro<lb ed="#V" n="85" break="no"/>ducitur in regnum caelorum tertio modo. At
+            <lb ed="#V" n="86"/>vero licet haec distinctio nonnihil lucis
+            adfe<lb ed="#V" n="87" break="no"/>rat, attamen Christus dum claues regni
+            caelo<lb ed="#V" n="88" break="no"/>rum nominauit, non intellexit nisi regnum
+            c<lb ed="#V" n="89" break="no"/>leste: nam ad illud hae omnes functiones
+            refe<lb ed="#V" n="90" break="no"/>runtur. Verum est tamen, quod in istis aperire &amp;
+            <lb ed="#V" n="91"/>claudere regnum caelorum potest accidere aut
+            <lb ed="#V" n="92"/>ex vi clauium, aut autoritate priuata. Dum enim
+            <lb ed="#V" n="93"/>concilium explicat articulum aliquem fidei,
+            <lb ed="#V" n="94"/>virtute clauium aperit sensum sacrae scripturae.
+            <lb ed="#V" n="95"/>Dum tamen doctor illam interpretatur, non
+            <lb ed="#V" n="96"/>vtitur claue, led priuata scientia: quia non est
+            <lb ed="#V" n="97"/>iudex. Pari modo dum sacerdos sacramenta ad
+            <lb ed="#V" n="98"/>ministrat, virtute clauium hoc facit, sed dum
+            <lb ed="#V" n="99"/>laicus baptizat, non vtitur claue que in ipso sit
+            <lb ed="#V" n="100"/>cum characterem non habeat, sed est ob
+            neces<lb ed="#V" n="101" break="no"/>sitatem sacramenti substitutus. Functiones
+            er<lb ed="#V" n="102" break="no"/>go illae condendi leges, excommuni candi, &amp;c.
+            <lb ed="#V" n="103"/>non indigent charactere nihilominus iurisdidio
+            <lb ed="#V" n="104"/>illa generaliter nomine clauium intelligitur,
+            <lb ed="#V" n="105"/>quas Christus dedit Petro. Attamen per
+            anto<lb ed="#V" n="106" break="no"/>nomasiam nomine clauium intelligimus
+            pote<lb ed="#V" n="107" break="no"/>statem ordinis ad remittendum peccata. Atque
+            <lb ed="#V" n="108"/>haec nominantur claues sacramentales. Igitur
+            <lb ed="#V" n="109"/>definitionem clauium, quae quodammodo
+            om<lb ed="#V" n="110" break="no"/>nia comprehendit: bene colligit glossa super
+            <lb ed="#V" n="111"/>illud Matt. 18. Quodcunque solueritis, &amp;c. quae
+            <lb ed="#V" n="112"/>ait. Claues sunt discernendi scientia, &amp;
+            poten<lb ed="#V" n="113" break="no"/>tia iudicandi: idest, ligandi &amp; soluendi: qua
+            ec<lb ed="#V" n="114" break="no"/>clesiasticus iudex dignos recipere, &amp; indignos
+            <lb ed="#V" n="115"/>debet excludere a regno. Hanc ergo clauium
+            <lb ed="#V" n="116"/>caeleslem potestatem haereuci de medio
+            eccle<lb ed="#V" n="117" break="no"/>siae sublatam contendunt. Puit enim haeresis
+            <lb ed="#V" n="118"/>primum Nouatianorum seu Catharorum, ac
+            <lb ed="#V" n="119"/>deinde Vvitcleff vt est videre apud I homam
+            <lb ed="#V" n="120"/>Vvalden. 2. tomo sacramen, cap. 144. &amp;
+            duo<lb ed="#V" n="121" break="no"/>bus sequentibus. Aiunt enim quod claues non
+            <lb ed="#V" n="122"/>sunt potestates spirituales datae spiritualiter
+            sa<lb ed="#V" n="123" break="no"/>cerdotibus ad tollendum peccata hominus,
+            <lb ed="#V" n="124"/>quia hoc est agno proprium de quo ait loan.
+            <lb ed="#V" n="125"/>Ecce apnus Der, ecce qui tollit peccata mundi.
+            <lb ed="#V" n="126"/>Sed cleues Petro &amp; ecclesiae concessae non sunt
+            <lb ed="#V" n="127"/>nisi potestares scientiae iudicandi de viatonbus
+            <lb ed="#V" n="128"/>conformiter ad voluntatem diuinam secundum
+            <pb ed="#V" n="364-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>iudicium legis Dei, atque adeo praedicandi, &amp;
+            <lb ed="#V" n="2"/>exempla virtutem tribuendi fidelium, vnde
+            <lb ed="#V" n="3"/>obserentur a viis inferni, &amp; aperiatur eis aditus
+            <lb ed="#V" n="4"/>paradifi. Quae quidem potestates non in solis
+            <lb ed="#V" n="5"/>sacerdoubus, sed etiam in laicis doctis, &amp;
+            pro<lb ed="#V" n="6" break="no"/>bis existunt. Verba sunt illius haeretici.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e518">
+            Vnde
+            il<lb ed="#V" n="7" break="no"/>lud, Quodcunque solueris super terram, &amp;c. vt
+            su<lb ed="#V" n="8" break="no"/>pra diximus, sic glossabat. Nihil soluere
+            pote<lb ed="#V" n="9" break="no"/>ris nisi quod in caelo sit prius solutum. Hanc
+            <lb ed="#V" n="10"/>Lutherus haeresim totis venis ebibit, hanc foueam
+            <lb ed="#V" n="11"/>Germanis effodit, vbi totam eorum religionem
+            <lb ed="#V" n="12"/>consepeliuit. Quare excommunicandi
+            pote<lb ed="#V" n="13" break="no"/>statem negauit vt infra videbimus, &amp; totam
+            ec<lb ed="#V" n="14" break="no"/>clesiae hierarchiam, deturbauit.
+            Nihilomi<lb ed="#V" n="15" break="no"/>nus ad quaestionem tribus conclusionibus
+            re<lb ed="#V" n="16" break="no"/>spondetur. Prima. Claues spirituales
+            remitten<lb ed="#V" n="17" break="no"/>di peccata in solo Deo sunt, trino, &amp; vno,
+            tan<lb ed="#V" n="18" break="no"/>quam per eius primaeuam natiuamque authoritatem,
+            <lb ed="#V" n="19"/>in Christo autem quatenus homo est, existunt
+            <lb ed="#V" n="20"/>tanquam per potestatem excellentiae: sed in
+            om<lb ed="#V" n="21" break="no"/>nibus sacerdotibus, tanquam in eius ministris,
+            <lb ed="#V" n="22"/>qui eius sacramenta ministrant, quae de eius
+            la<lb ed="#V" n="23" break="no"/>tere pendentis in cruce promanarunt.
+            Enimue<lb ed="#V" n="24" break="no"/>ro vt nullum malum, peccatum est, nisi quia
+            con<lb ed="#V" n="25" break="no"/>tra Deum, iuxta illud Psalmi, Tibi soli:
+            pecca<lb ed="#V" n="26" break="no"/>ui: ita &amp; solus ipse est, cui naturaliter conuenit
+            <lb ed="#V" n="27"/>peccata dimittere, iuxta illud Esaiae. 43. Ego
+            <lb ed="#V" n="28"/>sum ipse, qui de leo iniquitates tuas propter me.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e568">
+            <lb ed="#V" n="29"/>Vnde Luc. 5. Q uis potest dimittere peccata
+            ni<lb ed="#V" n="30" break="no"/>si solus Deus? Quam Christus sententiam con
+            <lb ed="#V" n="31"/>firmans, vt se Deum illa ratione ostenderet
+            sub<lb ed="#V" n="32" break="no"/>dit. Vt autem sciatis, quia filius hominis habet
+            <lb ed="#V" n="33"/>potestatem in terra dimittendi peccata, ait Para
+            <lb ed="#V" n="34"/>Iytico, Tibi dico, surge, cui per potestatam
+            excel<lb ed="#V" n="35" break="no"/>lentiae absque sacramento peccata remisi, in
+            cu<lb ed="#V" n="36" break="no"/>ius testimonium surgere eum iussit. Atque hanc
+            ex<lb ed="#V" n="37" break="no"/>cellentiae virtutum designauit loannes dicens:
+            Ec<lb ed="#V" n="38" break="no"/>ce agnus Dei, ecce qui tollit peccata mundi. At
+            <lb ed="#V" n="39"/>vero non subinde negauit, quin ad tollenda
+            <lb ed="#V" n="40"/>peccata sacramentorum instrumento vtatur,
+            <lb ed="#V" n="41"/>quae per suos ministros applicantur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e599">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Vsque adeo ergo, nulla est blasphemia hanc
+            <lb ed="#V" n="43"/>clauium potestatem in ecclesiae ministris
+            agno<lb ed="#V" n="44" break="no"/>scere, vt hoc ipsum in gloriam ipsius Christi,
+            <lb ed="#V" n="45"/>&amp; amplislimam eius potestatem referatur,
+            <lb ed="#V" n="46"/>Nam dum haeretici sciscitantur, quid causae
+            <lb ed="#V" n="47"/>esse posset, vt Christus hanc potestatem
+            re<lb ed="#V" n="48" break="no"/>linqueret, obuia est nostra responsio, quod ante
+            <lb ed="#V" n="49"/>quam Deus esset homo non decebat hanc
+            po<lb ed="#V" n="50" break="no"/>testatem in hominibus esse, sed vt cum ipso
+            so<lb ed="#V" n="51" break="no"/>lo de sua salute tractarent. Postquam vero
+            ho<lb ed="#V" n="52" break="no"/>mo factus nos sanguine suo lauit, decentistimum
+            <lb ed="#V" n="53"/>fuit, vt humano generi deinceps per homines
+            <lb ed="#V" n="54"/>consuleret, vt scilicet humanos habemus
+            iu<lb ed="#V" n="55" break="no"/>dices eius authoritate pollentes, ad quos
+            no<lb ed="#V" n="56" break="no"/>stras deferremus peccatorum causas, nosque tum
+            <lb ed="#V" n="57"/>docerent, tum iudicarent, atque adeo
+            absol<lb ed="#V" n="58" break="no"/>uerent, vel ligarent, vt eorum iudicio, &amp;
+            corri<lb ed="#V" n="59" break="no"/>geremur, &amp; fiduciam salutis per eius
+            sacramen<lb ed="#V" n="60" break="no"/>ta haberemus, ac Deum hac ratione coleremus.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e644">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> At vero, quia haeretici nullam rationem
+            ad<lb ed="#V" n="62" break="no"/>mittunt, sed omnia volunt in euangelio
+            fun<lb ed="#V" n="63" break="no"/>dari, satis illi esse deberet locus ille solennis
+            Mat<lb ed="#V" n="64" break="no"/>thae. 16. ad Petrum, Tibi dabo claues regni
+            cae<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>lorum, qui si praecedentis verba, &amp; subsequentia
+            <lb ed="#V" n="66"/>perpendantur, de potestate remittendi peccata
+            <lb ed="#V" n="67"/>planistime intelligitur. Rem enim Christus
+            sa<lb ed="#V" n="68" break="no"/>pientissime deduxit ex illa confessione Petri ad
+            <lb ed="#V" n="69"/>Christum, Tu es filius Dei viui: hoc est non
+            <lb ed="#V" n="70"/>adoptiuus, sed naturalis, quales homines per
+            <lb ed="#V" n="71"/>actum vitae progignunt. Quae quidem confessio
+            pri<lb ed="#V" n="72" break="no"/>mum est fundamentum fidei, cui peccatorum
+            remis<lb ed="#V" n="73" break="no"/>sio nititur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e678">
+            Et ideo ab illa fundamentali petra
+            <lb ed="#V" n="74"/>Petro nomen indicit, super quo, vel super cuius
+            <lb ed="#V" n="75"/>confessione fundanda esset ecclesia, cuius
+            per<lb ed="#V" n="76" break="no"/>inde ipse futurus esset caput, vices Christi
+            ge<lb ed="#V" n="77" break="no"/>rens. Et quia capiti, &amp; principi reipublicae in si
+            <lb ed="#V" n="78"/>gnum supremae iurisdictionis claues regni
+            tra<lb ed="#V" n="79" break="no"/>dantur, in figuram huius subiunxit, Tibi dabo
+            <lb ed="#V" n="80"/>claues regni caelorum. Claues scilicet, quas ego
+            <lb ed="#V" n="81"/>inquantum, Deus vna cum patre, (&amp; spiritu
+            <lb ed="#V" n="82"/>sancto, per naturalem virtutem habeo, &amp;
+            tan<lb ed="#V" n="83" break="no"/>quam homo per excellentiam, easdem tibi
+            tan<lb ed="#V" n="84" break="no"/>quam meo vicario dabo. Vt quemadmodum
+            <lb ed="#V" n="85"/>quicquid ego super terram solutum est in caelo,
+            <lb ed="#V" n="86"/>quicquid ligo, ligatum est: sic quiquid tu sol
+            <lb ed="#V" n="87"/>ueris, aut ligaueris super tertam, solutum erit,
+            <lb ed="#V" n="88"/>aut ligatum in caelo. Cum ergo nulla sera
+            cae<lb ed="#V" n="89" break="no"/>lum claudatur nisi solo peccato, planissimum
+            <lb ed="#V" n="90"/>est potestate illic remittendi peccata esse
+            pro<lb ed="#V" n="91" break="no"/>missam. Nam tantum Petro munus iudicandi
+            <lb ed="#V" n="92"/>ecclesiam, secundum diuinas regulas
+            pollicere<lb ed="#V" n="93" break="no"/>tur, nihil noui ei promitteretur, namrus ipsum
+            <lb ed="#V" n="94"/>naturae vniuersos iudices, &amp; doctores non solum
+            <lb ed="#V" n="95"/>ecclesiasticos, verum &amp; ciuiles admonet, vt
+            <lb ed="#V" n="96"/>nihil prorsus doceant, nullamque sententiam
+            <lb ed="#V" n="97"/>proferunt, aut legem ferunt, nisi quatenus
+            in<lb ed="#V" n="98" break="no"/>tellexerint id esse diuinae voluntati, &amp; regulae
+            <lb ed="#V" n="99"/>conforme. Christus autem aliqu d egregium,
+            <lb ed="#V" n="100"/>&amp; supranaturale, quod de caelo ipse detulerat.
+            <lb ed="#V" n="101"/>significauit Pero largiri. Ad de quod licet per
+            prae<lb ed="#V" n="102" break="no"/>dicationes, &amp; iudicia, humana mediate, &amp;
+            re<lb ed="#V" n="103" break="no"/>mote aperiatur regnum caelorum, quatenus
+            il<lb ed="#V" n="104" break="no"/>la ratione virtutes instituantur, quibus
+            caele<lb ed="#V" n="105" break="no"/>stis via communiter, nihilominus immediate
+            <lb ed="#V" n="106"/>non aperitur regnum, nisi per absolutionem
+            <lb ed="#V" n="107"/>peccatorum, nec clauditur nisi clauium iudicio
+            <lb ed="#V" n="108"/>quo retinentur. Hanc ergo potestatem illic
+            <lb ed="#V" n="109"/>designauit. Accedit &amp; in hanc veritatem
+            allu<lb ed="#V" n="110" break="no"/>sio ad illam Christi praedicationem.
+            Poeniten<lb ed="#V" n="111" break="no"/>tiam agite, appropinquauit regnum caelorum.
+            <lb ed="#V" n="112"/>Vt enim per poenitentiam diuina virtute
+            sufful<lb ed="#V" n="113" break="no"/>tam regnum caelorum aperitur: ita &amp; Petro pro
+            <lb ed="#V" n="114"/>misse sunt claues poenitentes absoluendi. At
+            <lb ed="#V" n="115"/>qui quanquam verba non habeant nisi promis
+            <lb ed="#V" n="116"/>si onis formam, tamen vel illic eadem collata
+            <lb ed="#V" n="117"/>est potestas, velomni proculdubio certissimum
+            <lb ed="#V" n="118"/>est postea eandem tradidisse. Deus enim fidelis est,
+            <lb ed="#V" n="119"/>&amp; seipsum in promistis negare non potest
+            Tra<lb ed="#V" n="120" break="no"/>didit vero eam loan. vlt. vbi Christus
+            interroga<lb ed="#V" n="121" break="no"/>to Petro, an se plus alijs diligeret,
+            responden<lb ed="#V" n="122" break="no"/>tique eum diligere ait, Pasce oues meas.
+            Secun<lb ed="#V" n="123" break="no"/>dus locus apertistmus est ille loan. 20. Data
+            <lb ed="#V" n="124"/>est mihi omnis potestas in caelo &amp; in terra:
+            nem<lb ed="#V" n="125" break="no"/>pe, remittendi peccata. »icut misit me viuens
+            pa<lb ed="#V" n="126" break="no"/>ter, &amp; ego mitto vos: scilicet, ad eandem
+            functio<lb ed="#V" n="127" break="no"/>nem fundandi meam fidem dispertiendique in orbem
+            <lb ed="#V" n="128"/>virtutem passionis meae. Accipite spiritum san
+            <pb ed="#V" n="365-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ctum ( quo remittuntur peccata, ) vt
+            quemad<lb ed="#V" n="2" break="no"/>modum quorum ego remitto peccata, remissa
+            <lb ed="#V" n="3"/>sunt, &amp; quorum, retinco, retenta: ita &amp;
+            quo<lb ed="#V" n="4" break="no"/>rum vos nomine meo remiseritis, retenta sint.
+            <lb ed="#V" n="5"/>Vbi Chrys. ait, omnem potestatem, quam Christus
+            <lb ed="#V" n="6"/>habebat remittendi peccata, tra lidisse
+            aposto<lb ed="#V" n="7" break="no"/>lis. At quoniam confeslonis materia, &amp; haec
+            <lb ed="#V" n="8"/>adeo funt germanae, vt vix altera absque altera
+            <lb ed="#V" n="9"/>tractari queat, dist 18. q. 1. arti. hunc locum, &amp;
+            <lb ed="#V" n="10"/>alios ad hoc pertinentes, quam pro nostra
+            fa<lb ed="#V" n="11" break="no"/>cultate potuimus locuplete, tractauimus. Non
+            <lb ed="#V" n="12"/>I ergo opus est iterum nauseam mouere. Adiecimus
+            <lb ed="#V" n="13"/>&amp; sanctorum patrum authoritates, quarum plerasque
+            <lb ed="#V" n="14"/>dist. 1. de poenitentia. Gratia. congessit, vt cari.
+            <lb ed="#V" n="15"/>Agite, qui est Augustini, &amp; can. Multiplex: qui
+            <lb ed="#V" n="16"/>est Leonis, atque alios id genus patrum. Sed
+            <lb ed="#V" n="17"/>ad propositum peculiariter illa peracuta est
+            re<lb ed="#V" n="18" break="no"/>dargutio Ambros. aduersus haereticos negantes
+            <lb ed="#V" n="19"/>posse hominum ministerio peccata dimitti. Cur
+            <lb ed="#V" n="20"/>enim, inquit, baptizati, si per hominem peccata
+            <lb ed="#V" n="21"/>dimitti non licet? Lutherani sacramentum
+            sal<lb ed="#V" n="22" break="no"/>tam baptismi non negant. Illic ergo necesse
+            ha<lb ed="#V" n="23" break="no"/>bent dicere, quod hominis ministeriom fit
+            peccato<lb ed="#V" n="24" break="no"/>rum remissio, cur ergo non per sacramentorum
+            <lb ed="#V" n="25"/>poenitentia? Hac enim de causa in concilio
+            <lb ed="#V" n="26"/>Constan. definitum est sacerdotes habere
+            pote<lb ed="#V" n="27" break="no"/>statem remittendi peccata, quia sunt
+            sacramen<lb ed="#V" n="28" break="no"/>torum adm inistratores. Accedit in
+            confirma<lb ed="#V" n="29" break="no"/>tionem clauium illud Apostoli. 1. Corint. 5.
+            quen<lb ed="#V" n="30" break="no"/>admodum &amp; incestuosum quendam excommuni
+            <lb ed="#V" n="31"/>cauerit, &amp; postmodum ab ex communicatione
+            <lb ed="#V" n="32"/>absoluerit. Iuuare se torsan possent haeretici
+            te<lb ed="#V" n="33" break="no"/>stimonio illo citato Hierony. super Esai, quasi
+            <lb ed="#V" n="34"/>potestas clauium non sit aliud, quam sermone
+            <lb ed="#V" n="35"/>domini; &amp; testimonijs scripturarum, &amp;
+            exhor<lb ed="#V" n="36" break="no"/>tatione virtutum homines a peccatis
+            retrahe<lb ed="#V" n="37" break="no"/>re, At vero Hicrony. illud genus soluendi
+            affir<lb ed="#V" n="38" break="no"/>mans, non negat aliud remittendi peccuta.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e886">
+            Se<lb ed="#V" n="39" break="no"/>cunda conclusio. Non vna tantum, sed duae sunt
+            <lb ed="#V" n="40"/>eiusmodi claues scilicet potestas, &amp; scientiae.
+            Proba<lb ed="#V" n="41" break="no"/>tur primo authoritate euangelica, vbi claues
+            <lb ed="#V" n="42"/>sub numcio plurali explicantur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e897">
+            Neque vero
+            <lb ed="#V" n="43"/>vna clauis referenda est ad soluendum, &amp;
+            alte<lb ed="#V" n="44" break="no"/>ra ad ligandum, sed ad vtrumque requiritur
+            vtra<lb ed="#V" n="45" break="no"/>que. Quapropter cum dicitur claues, non
+            desi<lb ed="#V" n="46" break="no"/>gnatur distinctio potestatis ordinis, &amp;
+            potesta<lb ed="#V" n="47" break="no"/>tis iurisdictionis, sed authoritas cognoscendi
+            <lb ed="#V" n="48"/>I causam, si authoritas ferendi sententiam.
+            Pro<lb ed="#V" n="49" break="no"/>batur Potestas clauium est iudiciaria, dist. 18.
+            <lb ed="#V" n="50"/>q. 1. ar. 1. late ostendimus, claues enim Dsus
+            <lb ed="#V" n="51"/>apostolis. &amp; eorum successoribus: ribuere
+            re<lb ed="#V" n="52" break="no"/>gni caelorum non fuit aliud, quam iudices eos
+            <lb ed="#V" n="53"/>constituere in condonandis, &amp; retinendis
+            pec<lb ed="#V" n="54" break="no"/>catis. Ad hoc autem duo sunt necessaria:
+            nem<lb ed="#V" n="55" break="no"/>pe. potestas ad simpliciter agendum; &amp; habitus
+            <lb ed="#V" n="56"/>ad bene agendum, sicut voluntas est potestas
+            <lb ed="#V" n="57"/>volendi, &amp; habitus iustitiae, qualitas ad recte
+            vo<lb ed="#V" n="58" break="no"/>lendum. Simile. n modo in sacerdote ad
+            remit<lb ed="#V" n="59" break="no"/>tendum peccata requiritur potestas indulgendi,
+            <lb ed="#V" n="60"/>sed quia vsum idoneum illius potestatis
+            habe<lb ed="#V" n="61" break="no"/>re nequit, nisi per iudicium de dignitate
+            poeni<lb ed="#V" n="62" break="no"/>tentis, an scilicet sit idoneus qui absoluatur, an
+            <lb ed="#V" n="63"/>vero dignus qui sepellatur, ad vtrumque
+            reqai<lb ed="#V" n="64" break="no"/>ritur facultas. Illa ergo facultas, &amp; potestas, quam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>habet cogendi poenitentem, vt sua ei peccata
+            <lb ed="#V" n="66"/>referat, vt eius statum, &amp; conditionem
+            cogno<lb ed="#V" n="67" break="no"/>scat, est clauis scientiae: &amp; illa, &amp; per quam
+            poeni<lb ed="#V" n="68" break="no"/>tentem, vel absoluit, vel ad aliquam poenitentiam
+            <lb ed="#V" n="69"/>obligat, vel prorsus repellit, dicitur clauis
+            po<lb ed="#V" n="70" break="no"/>testatis. Et per hoc soluitur argumentum, quod
+            <lb ed="#V" n="71"/>quispiam posset obiicere. Impedimentum regni
+            <lb ed="#V" n="72"/>caelorum, non est nisi vnius generis: puta,
+            pec<lb ed="#V" n="73" break="no"/>catum, ergo vna sufficit clauis. Negatur enim
+            con<lb ed="#V" n="74" break="no"/>sequentia, siquidem ad idem opus duae possunt esse
+            <lb ed="#V" n="75"/>facultates, quarum vna ordinatur &amp; disponit ad
+            <lb ed="#V" n="76"/>alteram: nam &amp; habens clauem aperiendi seram, nisi
+            ar<lb ed="#V" n="77" break="no"/>tem habeat, nihil facit. Quapropter vsus clauis
+            <lb ed="#V" n="78"/>scientiae antecedere debet vsum clauis ptantis:
+            <lb ed="#V" n="79"/>quoniam nisi cognita causa nequit iuste
+            senten<lb ed="#V" n="80" break="no"/>tia ferri. Sicuti in naturalibus, nisi prius agens,
+            <lb ed="#V" n="81"/>passum disponat, &amp; praeparet, formam non
+            indu<lb ed="#V" n="82" break="no"/>cit:
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e988">
+            Et confirmatur hoc exemplo extetni fori,
+            iu<lb ed="#V" n="83" break="no"/>dex enim prius exercet ptantem scientiae copendo
+            te<lb ed="#V" n="84" break="no"/>stes, &amp; accusatorem, &amp; reum veritatem propalare, &amp;
+            <lb ed="#V" n="85"/>deinde cogit parere sententiae. Argumentum
+            <lb ed="#V" n="86"/>tamen ex hac similitudine emergit: arguitur enim
+            <lb ed="#V" n="87"/>quod eiusmodi claues non potius regni coelorum,
+            <lb ed="#V" n="88"/>quam inferni dici debeant, nam quenadmodum iudex,
+            <lb ed="#V" n="89"/>&amp; reum in carcerem in rudit, &amp; liberatum
+            edu<lb ed="#V" n="90" break="no"/>cit, ita, &amp; sacerdos dum peccata retinet reum
+            in<lb ed="#V" n="91" break="no"/>cludit in internum, &amp; dum absoluit, inde
+            edu<lb ed="#V" n="92" break="no"/>cit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1012">
+            Respondetur, quod licet cui caelum per
+            re<lb ed="#V" n="93" break="no"/>tentionem peccati el auditur, infernus
+            aperia<lb ed="#V" n="94" break="no"/>tur, vt intret. &amp; dum alicui per absolutionem
+            <lb ed="#V" n="95"/>caelum aperitur, infernus claudatur ne intret,
+            <lb ed="#V" n="96"/>tamen a digniori fit denominatio: nam finis
+            <lb ed="#V" n="97"/>humanae vitae est ingressus caeli, descensus enim ad
+            <lb ed="#V" n="98"/>infernum est per accidens: quia est exclusio a re
+            <lb ed="#V" n="99"/>gno. Vnde si similitudo refertur ad iudicem
+            se<lb ed="#V" n="100" break="no"/>cularem, in hoc debet collocari, quod finis po
+            <lb ed="#V" n="101"/>titsimum iudicis sit aperire carcerem, vt
+            ho<lb ed="#V" n="102" break="no"/>mo in libertatem exeat.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1036">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Arguitur ergo rursus, quod inter claues
+            ec<lb ed="#V" n="104" break="no"/>clesiae nulla debet esse potestas ligandi ad
+            cul<lb ed="#V" n="105" break="no"/>pam, aut illam retinendi, quia sacramenta in
+            <lb ed="#V" n="106"/>bonum hominum, &amp; ad conserendam cis
+            pra<lb ed="#V" n="107" break="no"/>tiam tunc institota, praesertim cum ecclesia pro
+            <lb ed="#V" n="108"/>peccatoribus oret.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1054">
+            Respondetur: quod sicut Deus
+            <lb ed="#V" n="109"/>non obdurat, vt ait Agust. impertiendo
+            mali<lb ed="#V" n="110" break="no"/>tiam, sed non conferendo gratiam: ita &amp;
+            sacer<lb ed="#V" n="111" break="no"/>dos non dicitur peccatum retinere inducendo
+            <lb ed="#V" n="112"/>poenitentem in ipsum, sed non absoluendo,
+            <lb ed="#V" n="113"/>quem indignum iudicat, in quo Deum
+            imita<lb ed="#V" n="114" break="no"/>tur. Quod si hic quispiam interroget, quae
+            <lb ed="#V" n="115"/>nam res sit ista clauium potestas. Scotus. dist.
+            <lb ed="#V" n="116"/>19. att. 3. in hoc singulariter respondet, quod
+            <lb ed="#V" n="117"/>non est character sacerdotalis: nam character
+            <lb ed="#V" n="118"/>ille non est nisi potestas conficiendi corpus, &amp;
+            <lb ed="#V" n="119"/>sanguinem Christi verumeclauis autem est
+            po<lb ed="#V" n="120" break="no"/>testas ligandi, &amp; soluendi. Imo sic, inquit,
+            <lb ed="#V" n="121"/>character a clauium potestate differt, ut ille
+            <lb ed="#V" n="122"/>esle possit sine ista. Quinuero, ita re vera fuit:
+            <lb ed="#V" n="123"/>nam in coena Domini apostoli characterem
+            sa<lb ed="#V" n="124" break="no"/>cerdotalem receperunt, &amp; postmodum Ioan.
+            <lb ed="#V" n="125"/>20. virtutem clauium, Quorum remiseritis &amp;c.
+            <lb ed="#V" n="126"/>Atque eundem ordinem episcopus cum
+            sacer<lb ed="#V" n="127" break="no"/>dores in itiat seruare videtur: nam prius
+            tradi<lb ed="#V" n="128" break="no"/>to calice &amp; hostia imprimit characterem
+            con<pb ed="#V" n="365-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>secrandi, &amp; postea superpositis eis manibus,
+            <lb ed="#V" n="2"/>ait, Accipite spiritum sanctum, Quorum
+            remi<lb ed="#V" n="3" break="no"/>sentis &amp;c. Et subdit, quod sicut sunt duae claues,
+            <lb ed="#V" n="4"/>forsan sunt duo characteres: imo necesse
+            ha<lb ed="#V" n="5" break="no"/>bet dicere esse tres: nempe character
+            consecran<lb ed="#V" n="6" break="no"/>di, &amp; duae claues, vel saltem, inquit, character
+            <lb ed="#V" n="7"/>sacerdotalis est dispositio ad illas claues, quae
+            <lb ed="#V" n="8"/>non sunt characteres.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1119">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Ali nominales negantes, characterem
+            di<lb ed="#V" n="10" break="no"/>stingui ab anima, aiunt, hanc potestatem non
+            <lb ed="#V" n="11"/>esse, nisi essentiam ipsam animae, quae
+            faculta<lb ed="#V" n="12" break="no"/>tem habet ligandi, &amp; soluendi. Quinuero
+            Mar<lb ed="#V" n="13" break="no"/>silius. q. 22. sic arguit. Quod potestas clauium
+            <lb ed="#V" n="14"/>sit in ecclesia elt fides catholica, de charactere
+            <lb ed="#V" n="15"/>autem non est nisi opinio: ergo character non
+            <lb ed="#V" n="16"/>est illa potestas.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1140">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Nihilominus subiungitur hic tertia
+            conclu<lb ed="#V" n="18" break="no"/>sio. Potestas haec clauium, de qua in
+            praesentia<lb ed="#V" n="19" break="no"/>rum loquimur, quɇ est remittendi, &amp;
+            retinen<lb ed="#V" n="20" break="no"/>di peccata, non est aliud, quam sacerdotalis
+            <lb ed="#V" n="21"/>character. Probatur, quia vt distin I. q. a.
+            la<lb ed="#V" n="22" break="no"/>te monstrauimus, character nil aliud, quam
+            fa<lb ed="#V" n="23" break="no"/>cultas ad suscipiendum, vel conferendum
+            ali<lb ed="#V" n="24" break="no"/>quod sacramentum: vt character baptismi ad
+            <lb ed="#V" n="25"/>suscipienda alia sacramenta, &amp; character
+            ordi<lb ed="#V" n="26" break="no"/>nis potestas illa conficiendi, &amp; conferendi. Ad
+            <lb ed="#V" n="27"/>hoc enim solum munus ordinatur sacerdos,
+            at<lb ed="#V" n="28" break="no"/>que hanc ob causam sacramentum ordinis ab
+            <lb ed="#V" n="29"/>omnibus asseritur characterem imprimere,
+            <lb ed="#V" n="30"/>quae sit potestas supra corpus Christi verum
+            <lb ed="#V" n="31"/>&amp; mysticum. Et cum sacerdos peccata
+            remitte<lb ed="#V" n="32" break="no"/>re aut retinere non possit, nisi per
+            applicatio<lb ed="#V" n="33" break="no"/>nem sacramenti, fit vt idem character, qui est
+            <lb ed="#V" n="34"/>potestas administrandi sacramentum, sit haec
+            <lb ed="#V" n="35"/>potestas clauium. Nam alia potestas
+            iutisdi<lb ed="#V" n="36" break="no"/>ctionis, quia non immediate versatur in
+            reti<lb ed="#V" n="37" break="no"/>nendis, aut remittendis peccatis
+            sacramentali<lb ed="#V" n="38" break="no"/>ter, non indiget charactere.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1191">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Neque vero de hoc pugnaciter dimicandam
+            <lb ed="#V" n="40"/>est, sit ne character res aliqua distincta ab
+            ani<lb ed="#V" n="41" break="no"/>ma, eodem enim citato loco probabilius
+            exi<lb ed="#V" n="42" break="no"/>stimauimus, non esse rem distinctam:
+            nihilomi<lb ed="#V" n="43" break="no"/>nus admonuimus, non esse negandas
+            proposi<lb ed="#V" n="44" break="no"/>tiones illas in sensu formali, character
+            impri<lb ed="#V" n="45" break="no"/>mitur in anima, &amp; est indelebilis, &amp; est facultas
+            <lb ed="#V" n="46"/>faciendi aliquid aut patiendi: ita, vt dicat
+            ani<lb ed="#V" n="47" break="no"/>mae potentiam su pranaturalem. Nam etsi nomen
+            <lb ed="#V" n="48"/>characteris non sit adeo antiquum, res tamen
+            <lb ed="#V" n="49"/>ipsa est de fide: nempe, quod per sacramentum
+            ba<lb ed="#V" n="50" break="no"/>ptismi traditur facultas alia sacramenta
+            susci<lb ed="#V" n="51" break="no"/>piendi, &amp; pet sacramentum ordinis ea conferendi.
+            <lb ed="#V" n="52"/>1. Ad argumentum ergo Scoti, quantum ad id
+            <lb ed="#V" n="53"/>quod de Christo adfert, qui prius visus est
+            cha<lb ed="#V" n="54" break="no"/>racterem sacerdotalem apostolis contulisse, &amp;
+            <lb ed="#V" n="55"/>postmodum potestatem clauium, art. proximo
+            <lb ed="#V" n="56"/>respondebimus: nam cum haberet potestatem ex
+            <lb ed="#V" n="57"/>cellentiz, potuit diuisum illas facultates
+            dona<lb ed="#V" n="58" break="no"/>re. Sed quantum ad id, quod subiunxit de
+            epi<lb ed="#V" n="59" break="no"/>scopo ordinante sacerdotes, respondetur, simul
+            <lb ed="#V" n="60"/>dum imprimitur character conferri potestatem
+            <lb ed="#V" n="61"/>clauium, sed quia non potest omnia simul
+            dice<lb ed="#V" n="62" break="no"/>re, postmodum prolatone verborum, Accipite
+            <lb ed="#V" n="63"/>spiritum sanctum, &amp; manuum impositione,
+            de<lb ed="#V" n="64" break="no"/>clarat facultatem characteris prius impressi.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1251">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit, vt vnus idemque character per
+            di<lb ed="#V" n="66" break="no"/>uersos respectus ad diuersa officia dicatur
+            plu<lb ed="#V" n="67" break="no"/>res potestates: nempe, consiciendi eucharistiam,
+            <lb ed="#V" n="68"/>cognoscendique delida, ac perinde loluendi, &amp;
+            li<lb ed="#V" n="69" break="no"/>gandi: sicut ide ignis calefacit, rarefacit, &amp; exit
+            <lb ed="#V" n="70"/>cat. Scotus quidem, &amp; Marsil. q. 12. dicunt, quod
+            <lb ed="#V" n="71"/>cum non sit nisi vna potestas ligandi, &amp;
+            soluen<lb ed="#V" n="72" break="no"/>di, non est nisi vna clauis, sed dicuntur plures,
+            <lb ed="#V" n="73"/>quia Christus sic eas nominauit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1276">
+            At vero
+            post<lb ed="#V" n="74" break="no"/>quam Christus nominauit, cur negentur esse
+            plu<lb ed="#V" n="75" break="no"/>res? Igitur quamuis potestas ligandi, &amp;
+            soluen<lb ed="#V" n="76" break="no"/>di significantius dicatur clauis, quia potestas
+            co<lb ed="#V" n="77" break="no"/>gnoscendi peccaum non est, nisi dispositio &amp;
+            <lb ed="#V" n="78"/>pparatio ad illam: nihilominus, quia obiecta sunt
+            <lb ed="#V" n="79"/>diuersa, &amp; actus diuersi dux sunt claues. I.
+            scien<lb ed="#V" n="80" break="no"/>tiae ad cognoscendum, &amp; potentiae ad soluendum,
+            <lb ed="#V" n="81"/>&amp; ligandum. Vnum hic tamen argumentum
+            soluen<lb ed="#V" n="82" break="no"/>dum superest. Arguitur enim sic. Ad hunc vsum
+            <lb ed="#V" n="83"/>absoluendi, aut ligandi sacramentaliter non
+            suf<lb ed="#V" n="84" break="no"/>ficit, vt supra dictum est, potestas ordinis, sed re
+            <lb ed="#V" n="85"/>quintur iurisdictio: quia nemo potest, nisi suum
+            <lb ed="#V" n="86"/>subditum absoluere: ergo solus character non
+            <lb ed="#V" n="87"/>est potestas soluendi, &amp; ligandi. Et confirmatue
+            <lb ed="#V" n="88"/>hoc, quia in definitione clauium dictum est, quod
+            <lb ed="#V" n="89"/>sit ptans qua ecclesiasticus iudex dignos recipit:
+            <lb ed="#V" n="90"/>iudex autem nemo est nisi per iurisdictionem.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1316">
+            <lb ed="#V" n="91"/>Respondetur, quod potestas clauium non dicit, nisi
+            <lb ed="#V" n="92"/>meram potentiam, iurisdictio autem non est
+            pro<lb ed="#V" n="93" break="no"/>prie potentia, sed applicatio materiae ad apens,
+            <lb ed="#V" n="94"/>vt sequatur actio. Ignis nanque si in vacuo
+            exi<lb ed="#V" n="95" break="no"/>steret, potentiam quidem haberet calefaciendi,
+            <lb ed="#V" n="96"/>non tamen calefaceret, quia non esset ei admo
+            <lb ed="#V" n="97"/>ta materia: sic dum sacer dott confertur
+            sacerdo<lb ed="#V" n="98" break="no"/>tium curatum, non datur ei potestas clauium, quam
+            <lb ed="#V" n="99"/>iam per characterem habebat, sed applicatur
+            <lb ed="#V" n="100"/>ci populus, in quem illam exerceat, &amp;
+            applica<lb ed="#V" n="101" break="no"/>tione illa facta, ille est proprie iudex.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1342">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur arg. respondetur, quod ostium
+            <lb ed="#V" n="103"/>caeli de se apertum est: quare in statu naturae
+            inte<lb ed="#V" n="104" break="no"/>grae nulla opus habebat claue. Fuit autem per
+            <lb ed="#V" n="105"/>peccatum Adae occlosum toti humano generi:
+            <lb ed="#V" n="106"/>quia reddidit totum suum genus indignum
+            in<lb ed="#V" n="107" break="no"/>gressu. Illud autem impedimentum tolli non potuit,
+            <lb ed="#V" n="108"/>nisi per Christi passionem, postam ideo Ioannes
+            vi<lb ed="#V" n="109" break="no"/>dit illud apertum, &amp; patere omnibus. Sed quia etiam
+            <lb ed="#V" n="110"/>post baptismum applicata passione homines
+            re<lb ed="#V" n="111" break="no"/>labuntur, necessaria fuit clauis ad tollendum
+            sin<lb ed="#V" n="112" break="no"/>gulorum peccata.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1369">
+            Ad secundum respondetur, 9?
+            <lb ed="#V" n="113"/>Christus est ostium coeli, quatenus nemo nisi
+            <lb ed="#V" n="114"/>per eius fidem illuc intrare potest, sed
+            nihilomi<lb ed="#V" n="115" break="no"/>nus post susceptam eius fidem, contrahit homo
+            pec<lb ed="#V" n="116" break="no"/>catum, quod impedit eundem ingressum, quod
+            <lb ed="#V" n="117"/>quidem claue tollendum est. Quod autem ipse
+            <lb ed="#V" n="118"/>sit qui aperit, &amp; nemo claudit, &amp; claudit, &amp;
+            ne<lb ed="#V" n="119" break="no"/>mo aperit, ad literam, inquit, S. Tho. refertur ad
+            <lb ed="#V" n="120"/>limbum, quod illuc descendens aperuit, vt vinctos
+            <lb ed="#V" n="121"/>educeret, &amp; clausit, vt nemo illuc amplius
+            de<lb ed="#V" n="122" break="no"/>scenderet. Sed potest, &amp; ad sigillatum librum, qui
+            <lb ed="#V" n="123"/>est sacra scriptura referri: nam quem sensum
+            <lb ed="#V" n="124"/>fidei ecclesia virtute spiritus sancti aperuerit,
+            <lb ed="#V" n="125"/>nemo potest claudere, hoc est negare, &amp; quem
+            <lb ed="#V" n="126"/>ceu haereticum clauserit, nemo potest aperire, ne
+            <lb ed="#V" n="127"/>pe, affirmare. Imo, &amp; ad remistiones
+            sacramen<lb ed="#V" n="128" break="no"/>tales referri potest, quippe quae virtute eius
+            <pb ed="#V" n="366-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>funt: nam cui ipse caelum aperuerit, nemo
+            po<lb ed="#V" n="2" break="no"/>test claudere, iuxta verbum Pau. ad Rom. 8. Si
+            <lb ed="#V" n="3"/>Deus pronobis, quis contra nos? Propter
+            ter<lb ed="#V" n="4" break="no"/>tium argum. Magister sent. dist. 19. lapsus est
+            <lb ed="#V" n="5"/>in quandam inopinabilem opinionem dicens
+            <lb ed="#V" n="6"/>quod alteram istarum clauium, scilicet scientiae,
+            <lb ed="#V" n="7"/>non omnes habent sacerdotes, vnde dolendum,
+            <lb ed="#V" n="8"/>inquit, &amp; gemendum est. Indocti eniminquit, neque
+            <lb ed="#V" n="9"/>hanc clauem habent antequam ordinentur, nec eam
+            <lb ed="#V" n="10"/>ordinatione recipiunt, sed qui antea scientia
+            pol<lb ed="#V" n="11" break="no"/>lebant, licet tunc illa scientia non esse clauis, fit
+            <lb ed="#V" n="12"/>tamen in ordine eis clauis. Et hanc opinionem
+            <lb ed="#V" n="13"/>amplexus est glossator Decreti can. De
+            qui<lb ed="#V" n="14" break="no"/>bus. d. 20. In hoc tamen non tenetur Magister
+            <lb ed="#V" n="15"/>quia non consonat euangelio: cum enim claues
+            <lb ed="#V" n="16"/>numero plurali Christus promiserit, &amp; clauis
+            <lb ed="#V" n="17"/>potestatis sine claue scientiae idonce nequeat
+            <lb ed="#V" n="18"/>exerceri, nefas est dicere, non conferri ambas
+            sa<lb ed="#V" n="19" break="no"/>cerdoti dum ordinatur. Clauis ergo scientiae non
+            <lb ed="#V" n="20"/>est habitus ille congnoscitiuus infusus, vel acquam
+            <lb ed="#V" n="21"/>situs, quem Philosophi appellant scientiam, sed
+            <lb ed="#V" n="22"/>accipitur nomen iuridice. vt sit potestas
+            cogen<lb ed="#V" n="23" break="no"/>di poenitentem ad confitenda sua peccata, &amp; ad
+            <lb ed="#V" n="24"/>vere respondendum, cum de illis illum
+            sacer<lb ed="#V" n="25" break="no"/>dos interrogat, licet omni scientia theologiae,
+            <lb ed="#V" n="26"/>&amp; iurium careat. Praeter enim licet omnibus
+            <lb ed="#V" n="27"/>sit literis destitutus qua facultate potest de
+            cau<lb ed="#V" n="28" break="no"/>sis iudicare, potest teltes, &amp; reum cogere, vt
+            ve<lb ed="#V" n="29" break="no"/>ritatem propalent. Et haec in sacerdote dicitur
+            <lb ed="#V" n="30"/>clauis scientiae. Veruntamen hoc ingenue
+            <lb ed="#V" n="31"/>cum D. Thom. confitendum, quod qui ordines
+            <lb ed="#V" n="32"/>absque vlla scientiae cognitione suscipiunt, gratia
+            <lb ed="#V" n="33"/>uiter peccant, neque solum ipsi, sed episcopi ad
+            <lb ed="#V" n="34"/>id muneris illos admittentes, &amp; praeter illud
+            <lb ed="#V" n="35"/>peccatum sic suscipiendi ordines, multa etiam
+            <lb ed="#V" n="36"/>in eorum vsu accumulant. Et hoc est
+            dolen<lb ed="#V" n="37" break="no"/>dum, &amp; lugendum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3p94t-Dd1e1493">
+          <head xml:id="ddsliv-a3p94t-Hd1e1495">Articulus 2</head>
+          <head xml:id="ddsliv-a3p94t-Hd1e1497" type="question-title">Utrum clavium potestatem Christus apostolis contulerit</head>
+          <p xml:id="ddsliv-a3p94t-d1e1500">
+            <lb ed="#V" n="38"/>ARTICVLVS. II.
+            <lb ed="#V" n="39"/>Vtrum clauium potestatem Christus apostolis
+            centu<lb ed="#V" n="40" break="no"/>lerit. I0. 20. Accipite Spiritum
+            san<lb ed="#V" n="41" break="no"/>ctum, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1511">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="initial"/> Vanuis constantissimum fit,
+            <lb ed="#V" n="43"/>hanc potestatem Christum
+            <lb ed="#V" n="44"/>ecclesiae tradidisse, non
+            ta<lb ed="#V" n="45" break="no"/>men tam certum est quo
+            lo<lb ed="#V" n="46" break="no"/>co eam tradiderit. Arguitur
+            <lb ed="#V" n="47"/>ergo, quod non tradiderit eam
+            <lb ed="#V" n="48"/>Ioan-20. post resutrectiont.
+            <lb ed="#V" n="49"/>Nam huiutmodi potestas apoltolico
+            muner<lb ed="#V" n="50" break="no"/>anne va est, sunt enim apostoli ecclesiae
+            princi<lb ed="#V" n="51" break="no"/>pes, quibus ideo claues regni competunt:
+            apo<lb ed="#V" n="52" break="no"/>stolos autem Christus, vt Marci. 3. legitur in
+            <lb ed="#V" n="53"/>monte creauit: ergo illic claues tanquam
+            prin<lb ed="#V" n="54" break="no"/>cipibus ecclesiae contulit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1543">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Potestas clauium character, vt
+            di<lb ed="#V" n="56" break="no"/>ximus, est sacerdotalis: sed in coena instituti sunt
+            <lb ed="#V" n="57"/>apostoli: ergo ill c potestatem acceperunt.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1554">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium tamen est forma verborum
+            <lb ed="#V" n="59"/>Ioan. 20. virtus enim remittendi peccata in
+            di<lb ed="#V" n="60" break="no"/>uinis spiritui sancto per attributionem
+            adscri<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>bitur cui adtribuitur bonitas: verba ergo illa,
+            <lb ed="#V" n="62"/>Accipite spiritum sanctum, Quorum remisceri
+            <lb ed="#V" n="63"/>tis &amp; c. perinde sonant ac si dixisset Christus,
+            <lb ed="#V" n="64"/>Accipite potestatem remittendi per spiritum
+            <lb ed="#V" n="65"/>sanctum peccata.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1576">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> De hac re controuersatur inter doctores,
+            Ar<lb ed="#V" n="67" break="no"/>machanus enim libr. 11. de quaest. Arme. cap.
+            <lb ed="#V" n="68"/>14. &amp; 15. opinatur, quod Christus omnem
+            ecclesia<lb ed="#V" n="69" break="no"/>sticam potestatem, scilicet consecrandi, &amp;
+            reli<lb ed="#V" n="70" break="no"/>qua sacramenta administrandi, &amp; ligandi, &amp;
+            <lb ed="#V" n="71"/>loluendi apostolis simul contulit in monte, dum,
+            <lb ed="#V" n="72"/>vt Marci. 3. legitur, eos instituit apostolos. Et
+            <lb ed="#V" n="73"/>ratio est, quam iam fecimus, quia omnes istae
+            <lb ed="#V" n="74"/>sunt apostolicae funct iones, sine quibus idcirco
+            <lb ed="#V" n="75"/>fieri nequiuerant apostoli. Alia adhibet
+            argu<lb ed="#V" n="76" break="no"/>menta, quae infra absoluemus.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1603">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Cardinalis vero Turrecrema. lib. 2. sum.
+            ec<lb ed="#V" n="78" break="no"/>clesia. c. 77. constituit de hac re sex
+            propositio<lb ed="#V" n="79" break="no"/>nes. Prima. Haec potestas clauium non fuit data
+            <lb ed="#V" n="80"/>petro Matt. 16. quia illa tantum fuit promissio.
+            <lb ed="#V" n="81"/>In quam sententiam adducit Chrys. &amp; Hiero.
+            <lb ed="#V" n="82"/>Secunda illic fuit facta promissio plenaria
+            cla<lb ed="#V" n="83" break="no"/>uium scilicet potestatis ordinis, &amp; iurisdictionis.
+            Ter<lb ed="#V" n="84" break="no"/>tia. Matth. 18. Nulla fuit data apostolis
+            pote<lb ed="#V" n="85" break="no"/>stas, sed solum designata iurisdictio in foro
+            ex<lb ed="#V" n="86" break="no"/>teriori. Quarta. Potestas clauis ordinis scilicet
+            ab<lb ed="#V" n="87" break="no"/>soluendi, &amp; ligandi in foro poenitentiae, fuit
+            col<lb ed="#V" n="88" break="no"/>lata petro, &amp; apostolis Io. 20. Accipite spiritum
+            <lb ed="#V" n="89"/>sanctum &amp;c. Quinta. Potestas iurisdictionis
+            ple<lb ed="#V" n="90" break="no"/>na in vtroque foro data fuit petro Ioan, vlt
+            il<lb ed="#V" n="91" break="no"/>lic, pasce oues meas. Sexta Per petrum deriuata
+            <lb ed="#V" n="92"/>est iurisdictio ad alios apostolos, &amp; deinde ad
+            <lb ed="#V" n="93"/>episcopos &amp;c.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1643">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> His autem praemissis ad quaestionem
+            respon<lb ed="#V" n="95" break="no"/>detur quatuor conclusionibus. Prima. Quamuis
+            <lb ed="#V" n="96"/>nullus esset alius locus in toto euangelio, quam
+            <lb ed="#V" n="97"/>vel ille Matth. 16. Tibi dabo &amp;c. vel illa verba
+            <lb ed="#V" n="98"/>Christi lo. 20. Accipite spiritum sanctum &amp;c.
+            sa<lb ed="#V" n="99" break="no"/>tis esset ad asserendam conclusionem, tanquam
+            <lb ed="#V" n="100"/>catholicam, quod Chrilius ecclesiae tradiderit
+            cla<lb ed="#V" n="101" break="no"/>ues: nam cum Deus mentiri non potuerit:
+            fi<lb ed="#V" n="102" break="no"/>des catholica em id, quod pmisit contulisse. Promisit
+            <lb ed="#V" n="103"/>autem illic, vt bene ait Turrecremata, plenissimam,
+            <lb ed="#V" n="104"/>ptantem tum ordinis, tum subinde vtriusque
+            iurisdi<lb ed="#V" n="105" break="no"/>ctionis scilicet tam in foro paenitentiae, quam in foro
+            <lb ed="#V" n="106"/>exteriori: nam in his consistit ecclestae
+            constru<lb ed="#V" n="107" break="no"/>cio &amp; fabrica, quam supra petram sux
+            conses<lb ed="#V" n="108" break="no"/>sionis Christus pollicitus est Q uinuero
+            fortas<lb ed="#V" n="109" break="no"/>se non fuit sola pollicitatio, sed aliqua illic
+            col<lb ed="#V" n="110" break="no"/>latio, saltem iurisdictionis, data, licet hoc non
+            <lb ed="#V" n="111"/>constet. Quod autem ait in tertia propositione
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1686">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Matt. 18. Non esse promissam apostolis, nisi
+            <lb ed="#V" n="113"/>iuris dictionem exteriorem propterea, quod illic
+            <lb ed="#V" n="114"/>fiebat mentio de correptione fraterna: porro,
+            <lb ed="#V" n="115"/>salua eius authorisate non apparet verum. Nam
+            <lb ed="#V" n="116"/>cum eadem verba, quae pet ro dixerat,
+            Quodcun<lb ed="#V" n="117" break="no"/>que solueris reperita dixerit cunctis, eandem
+            ple<lb ed="#V" n="118" break="no"/>nariam autoritatem eisdem dandam insinuauit.
+            <lb ed="#V" n="119"/>Etenim, quod de cor reptione fraterna fieret sermo
+            <lb ed="#V" n="120"/>non est argumentuni, quod de restricta iurisdictione
+            <lb ed="#V" n="121"/>in foro exteriori, fieret mentio. Sed probauit
+            po<lb ed="#V" n="122" break="no"/>testatem corripiendi fratrem illis dandam, aut
+            <lb ed="#V" n="123"/>illic dari: quia amplissimam haberent, vel
+            ha<lb ed="#V" n="124" break="no"/>bituri essent, vt quaecunque soluerent in vtroque;
+            <pb ed="#V" n="366-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>foro, essent soluta, &amp; quae ligassent, ligata.
+            <lb ed="#V" n="2"/>Rursus cum Ioan-2 o. dixerit, Quorum
+            remi<lb ed="#V" n="3" break="no"/>seritis &amp;c. constantissimum est, vel tunc illum
+            <lb ed="#V" n="4"/>facultatem contulisse, vel si antea contulerat,
+            <lb ed="#V" n="5"/>tunc insufflasse spiritum sanctum ad idoneum
+            <lb ed="#V" n="6"/>eius usum. Hinc fit, explorationem loci vbi
+            cla<lb ed="#V" n="7" break="no"/>ues contulit, non esse necessariam, nec
+            admo<lb ed="#V" n="8" break="no"/>dum vtilem: nam eius vtilitas non esset nisi
+            <lb ed="#V" n="9"/>ed constabiliendum potestatem clauium: si
+            er<lb ed="#V" n="10" break="no"/>go ex his locis constat eam esse, parum refert
+            <lb ed="#V" n="11"/>scire vbi eam Christus facultatem donauerit.
+            <lb ed="#V" n="12"/>Nihilominus cum triplex sit ista potestas:
+            nem<lb ed="#V" n="13" break="no"/>pe, sacerdotalis character ad consecrandum, &amp;
+            <lb ed="#V" n="14"/>potestas in foro interiori, &amp; iurisdictio
+            plena<lb ed="#V" n="15" break="no"/>ria quae illis est annexa, in tribus diuersis
+            lo<lb ed="#V" n="16" break="no"/>cis sunt istae apostolis traditae, quod sit contra
+            <lb ed="#V" n="17"/>Armachanum aslertum. Sit ergo secunda
+            con<lb ed="#V" n="18" break="no"/>clusio. Quod Apostoli ordinati fuerint
+            sacerdo<lb ed="#V" n="19" break="no"/>tes, vbi fuerunt ad apostolatum assumpti, vt
+            <lb ed="#V" n="20"/>vult Armachanus: quamuis ratio in neutram
+            <lb ed="#V" n="21"/>partem cogat, longe tamen minus
+            probabilita<lb ed="#V" n="22" break="no"/>tis habet, quam quod fuerint ordinati in coena.
+            <lb ed="#V" n="23"/>Primum, quia eo solo excepto, doctores omnes
+            <lb ed="#V" n="24"/>tenent ordinatos esse in coena dum Christus
+            sa<lb ed="#V" n="25" break="no"/>cramentum eucharistiae instituit. Et ratio est,
+            <lb ed="#V" n="26"/>quia prius debuit sacramentum institui, quam
+            <lb ed="#V" n="27"/>eius minister.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1781">
+            Praeterea (quae mea elt
+            coniectu<lb ed="#V" n="28" break="no"/>ra) mysterium sacrosancti eucharistiae
+            sacramen<lb ed="#V" n="29" break="no"/>ti nunquam apostolis fuit auditum, quousque
+            <lb ed="#V" n="30"/>Christus in coena tradidit eis suum corpus, &amp;
+            <lb ed="#V" n="31"/>sanguinem in cibum, &amp; potum. Tametsi antea
+            <lb ed="#V" n="32"/>Ioann 6. de eodem mysterio comedendi carnem
+            <lb ed="#V" n="33"/>suam, &amp; bibendi sanguinem disseruerat, non
+            ta<lb ed="#V" n="34" break="no"/>men modum manducandi patefecerat,
+            quous<lb ed="#V" n="35" break="no"/>que re ipsa eos docuit. Dicere autem
+            sacerdo<lb ed="#V" n="36" break="no"/>tes fuisse prius institutos, quam mysterium
+            con<lb ed="#V" n="37" break="no"/>secrandi intelligerent, ratio non sinit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1806">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio-Quod illic in coena
+            colla<lb ed="#V" n="39" break="no"/>ta eis fuerit potestas clauium in foro
+            poeniten<lb ed="#V" n="40" break="no"/>tie, probabilitate non caret: attamen multo
+            <lb ed="#V" n="41"/>est probabilius, illam fuisse collatam Ioan-20.
+            <lb ed="#V" n="42"/>Prior pars probatur: nam cum illic fuerit
+            apo<lb ed="#V" n="43" break="no"/>stolis impressus sacerdotalis, character quem
+            <lb ed="#V" n="44"/>diximus esse modo potestatem clauium,
+            conie<lb ed="#V" n="45" break="no"/>ctura fuit, vt quemadmodum nunc dum
+            sacer<lb ed="#V" n="46" break="no"/>dotes ordinantur in impressione characteris
+            il<lb ed="#V" n="47" break="no"/>lam potestatem suscipiunt, ita &amp; tunc
+            suscepe<lb ed="#V" n="48" break="no"/>rint apostoli. Sed tamen tunc dicendum est quod
+            <lb ed="#V" n="49"/>acceperunt illam potestatem alligatam, ne vti
+            <lb ed="#V" n="50"/>illa possent, quousque post resurrectionem
+            spiri<lb ed="#V" n="51" break="no"/>tum sanctum ad id muneris susciperent. Et idco
+            <lb ed="#V" n="52"/>Ioann. 10. Datus est eis spiritus sanctus, atque
+            <lb ed="#V" n="53"/>adeo facultas eadem potestate vtendi. Et re
+            ve<lb ed="#V" n="54" break="no"/>ra parui refert, sic vel aliter dicantur.
+            Nihilo<lb ed="#V" n="55" break="no"/>minus verba ipsa, Accipite, &amp;, Quorum
+            remise<lb ed="#V" n="56" break="no"/>ritis, vehementiorem ingenerant opinionem,
+            <lb ed="#V" n="57"/>quod illic fuerit eadem potestas collata.
+            Praeter<lb ed="#V" n="58" break="no"/>quam, quod omnium doctorum autoritas huic
+            sen<lb ed="#V" n="59" break="no"/>tentiae suffragatur, ut Turrecremata, &amp; Caie.
+            su<lb ed="#V" n="60" break="no"/>per eundem locum euangelij &amp; 8. Thom. in 4.
+            <lb ed="#V" n="61"/>dist. 24. q. 2. art. 3. vbi ait, quod Christus dedit
+            apo<lb ed="#V" n="62" break="no"/>stolis sacerdotalem potestatem quantum ad
+            a<lb ed="#V" n="63" break="no"/>ctum principalem in coena, quando dixit,
+            Ac<lb ed="#V" n="64" break="no"/>cipite &amp; manducate &amp;c. subdens, Hoc facite in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>meam commemorationem. Q uinuero, &amp; sacer
+            <lb ed="#V" n="66"/>Hieronym. ad Hedibiam. q. 9. candem asserit
+            <lb ed="#V" n="67"/>veritatem, vbi ait, quod licet ab initio quo
+            apo<lb ed="#V" n="68" break="no"/>stoli ad apostolatum assumpti sunt, spiritum
+            <lb ed="#V" n="69"/>sanctom receperint, tamen post resurrectionem
+            <lb ed="#V" n="70"/>eundem receperunt ad hunc finem, vt
+            pecca<lb ed="#V" n="71" break="no"/>ta dimitterent. Idem ait super cundem locum
+            <lb ed="#V" n="72"/>Ioan. Et similiter Chrysost. atque Ambros. lib.
+            <lb ed="#V" n="73"/>nde poenitentia. Dicendum ergo, quod in coena
+            <lb ed="#V" n="74"/>tanquam in radice: id est, in charactere
+            rece<lb ed="#V" n="75" break="no"/>perunt potestatem clauium, sed postea extensa
+            <lb ed="#V" n="76"/>fuit potestas eiusdem characteris ad hanc
+            fun<lb ed="#V" n="77" break="no"/>ctionem, veluti dum episcopus ordinatur non
+            <lb ed="#V" n="78"/>suscipit characterem nouum, sed extensionem
+            <lb ed="#V" n="79"/>characteris sacerdotalis ad confirmandum, &amp;
+            <lb ed="#V" n="80"/>ordinandum. Et fic opinio Armachani
+            deseribi<lb ed="#V" n="81" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1907">
+            Quarta conclusio. Id quod ait
+            Turrecre<lb ed="#V" n="82" break="no"/>mata Petrum loan. vlt. plenissimam potestatem
+            <lb ed="#V" n="83"/>in vtroque foro recepisse, verissimum est: quod
+            <lb ed="#V" n="84"/>vero subdit alios apostolos eandem per ipsum
+            <lb ed="#V" n="85"/>suscepisse, veritatem non consonat. Nam
+            apo<lb ed="#V" n="86" break="no"/>stoli omnes cum omnibus apostolicis
+            functio<lb ed="#V" n="87" break="no"/>nibus in Christo sunt immediate instituti. Hoc
+            <lb ed="#V" n="88"/>enim Paulus consulto probare contendit ad
+            <lb ed="#V" n="89"/>Galat. 1. &amp; 2. Nam pseudo apostoli hoc illi ca
+            <lb ed="#V" n="90"/>lumniabantur, quod cum non esset creatus
+            im<lb ed="#V" n="91" break="no"/>mediate a Christo, non esset vere apostolus. Et
+            <lb ed="#V" n="92"/>ideo concedens ipse neminem posse esse
+            aposto<lb ed="#V" n="93" break="no"/>lum, nisi a Christo institutum, probat se fuisse
+            <lb ed="#V" n="94"/>ab ipso immediate in apostolatum assumptum,
+            <lb ed="#V" n="95"/>Quare ait Paulus apostolus non ab hominibus
+            <lb ed="#V" n="96"/>neque per hominem, sed per Iesum Christum,
+            <lb ed="#V" n="97"/>Ac subinde monstrare contendit, quod caeteri
+            <lb ed="#V" n="98"/>non eum euangelicam praedicationem
+            docue<lb ed="#V" n="99" break="no"/>tint, sed quod per reuelationem Iesu Christi
+            <lb ed="#V" n="100"/>spiritum propheticum suscepit. Atque eadem
+            <lb ed="#V" n="101"/>ratione vacante loco Iudae apostoli non
+            substi<lb ed="#V" n="102" break="no"/>tuerunt alium, sed sortem diuinitus
+            expostula<lb ed="#V" n="103" break="no"/>runt ut Christus eum eligeret, cui spiritum
+            pro<lb ed="#V" n="104" break="no"/>pheticum inspiraret, &amp; apostolicam
+            autoritatem<lb ed="#V" n="105" break="no"/>pethiberet. Igitur cum vtraque plenissima iuris
+            <lb ed="#V" n="106"/>dictio de essentia sit Apostolici muneris,
+            vtran<lb ed="#V" n="107" break="no"/>que a Christo omnes immediate susceperunt,
+            <lb ed="#V" n="108"/>atque adeo vnusquisque erat per Christum
+            epi<lb ed="#V" n="109" break="no"/>scopus vniuersi orbis, quem ideo inter se
+            par<lb ed="#V" n="110" break="no"/>titi sunt, vt vnusquisque ad suam plagam
+            di<lb ed="#V" n="111" break="no"/>uerteret.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e1975">
+            Vnde illos simul ordinauit dicens, Ac
+            <lb ed="#V" n="112"/>cipite, doc est corpus meum &amp;c. Hoc in mei
+            <lb ed="#V" n="113"/>memoriam facietis. Et omnibus simul
+            de<lb ed="#V" n="114" break="no"/>dit potestatem remittendi peccata. Accipite
+            spi<lb ed="#V" n="115" break="no"/>ritum sanctum, Quorum remiseritis peccata
+            <lb ed="#V" n="116"/>&amp;c. Atque omnibus plenissimam dedit
+            iurisdi<lb ed="#V" n="117" break="no"/>ctionem Matt. 18. Quaecunque solueritis super
+            <lb ed="#V" n="118"/>terram Xc. Q sto fit vt in munere apostolico
+            <lb ed="#V" n="119"/>omnes fuerint aequales Petro. Nisi quod Petrus
+            <lb ed="#V" n="120"/>tanquam ecclesiae caput erat eorum praeses, vt
+            <lb ed="#V" n="121"/>concilium conuocaret, vt Actu. 15. legitur, &amp;
+            <lb ed="#V" n="122"/>alia obiret praesidentis officia. Quapropter
+            tan<lb ed="#V" n="123" break="no"/>quam qui perpetuo erat futurus caput, tandem
+            <lb ed="#V" n="124"/>Ioan-vltim. suscepit eandem plenitudinem non
+            <lb ed="#V" n="125"/>solum tanquam apostolus, sed tanquam
+            Chri<lb ed="#V" n="126" break="no"/>sti vicarius, cuius authoritas permansura erat
+            <lb ed="#V" n="127"/>in eis, qui suam sedem occuparent. Hoc anim
+            <lb ed="#V" n="128"/>Petrus habuit singulare tanquam caput, quod
+            cae<pb ed="#V" n="367-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>teris data est potestas tantum personalis, non
+            ta<lb ed="#V" n="2" break="no"/>men successura in alios, nisi per authoritatem
+            <lb ed="#V" n="3"/>Petri.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2023">
+            Nam etsi episcopi sueceslores apostolorum
+            <lb ed="#V" n="4"/>dicantur, vt can. Quorum vices dist. 68. illam
+            <lb ed="#V" n="5"/>tamen auroritatem non suscipiunt, nisi per
+            Ro<lb ed="#V" n="6" break="no"/>manum pontificem petri successorem. Sed vnus
+            <lb ed="#V" n="7"/>hic tamen scrupulus superesse videtur, quod etsi
+            <lb ed="#V" n="8"/>constet hanc clauium potestatem Christum
+            apo<lb ed="#V" n="9" break="no"/>stolis conaeestisse, non tamen sub nde constat
+            <lb ed="#V" n="10"/>eam concestisse tanquam perpetuo in ecclesia
+            <lb ed="#V" n="11"/>permansuram. De hoc autem statim art.
+            proxi<lb ed="#V" n="12" break="no"/>mo. Igitur, vt argumentis Armachani
+            sats<lb ed="#V" n="13" break="no"/>faciamus, ad primum, quod nos fecimus,
+            respon<lb ed="#V" n="14" break="no"/>detur, quod Christus per potestatem excellentiae
+            <lb ed="#V" n="15"/>potuit apostolis apostolica munera suceessu
+            tem<lb ed="#V" n="16" break="no"/>porum impertiri, &amp; ideo non sust necesse, vt eo
+            <lb ed="#V" n="17"/>tempore, quo eos ad apostolatum assumpsit,
+            cun<lb ed="#V" n="18" break="no"/>cta eis traderet.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2058">
+            Vnde Marc. 3. non legitur, nisi
+            <lb ed="#V" n="19"/>quod fecerit, vt effent duodecim cum illo, vt
+            <lb ed="#V" n="20"/>mitteret cos praedicare, &amp; dedit illis potestatem
+            <lb ed="#V" n="21"/>curandi infirmitates, &amp; da monia eliciendi,
+            <lb ed="#V" n="22"/>quod erat ad confirmandam fidem necestar um,
+            <lb ed="#V" n="23"/>etiam ante passionem. At quia vsum
+            consecran<lb ed="#V" n="24" break="no"/>di, &amp; absoluendi habituri non erant, nisi post
+            <lb ed="#V" n="25"/>passionem, illuc vsque distulit eas facultates eis
+            <lb ed="#V" n="26"/>adiicere. Quapropter licet ante passionem iam
+            <lb ed="#V" n="27"/>essent destinati apostoli, &amp; instituti,
+            nthilo<lb ed="#V" n="28" break="no"/>minus eorum potestas, &amp; facultas non fuit om
+            <lb ed="#V" n="29"/>nmo completa, sed manca quousque Christus
+            <lb ed="#V" n="30"/>surrexit, mo vsque ad pentecosten, quando
+            <lb ed="#V" n="31"/>susceperunt spiritum sanctum, &amp; linguarum
+            <lb ed="#V" n="32"/>dona. Et per hoc respondetur ad secundum.
+            <lb ed="#V" n="33"/>nempe, quod diuersas potestates eiusdem
+            cha<lb ed="#V" n="34" break="no"/>racteris in diuersis temporibus eis contulit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2095">
+            <lb ed="#V" n="35"/>Et ideo licet impresserit eis characterem lin
+            <lb ed="#V" n="36"/>coena, postmodum tamen extendit eiusdem
+            <lb ed="#V" n="37"/>potestatem ad remittenda peccata. Episcopus
+            <lb ed="#V" n="38"/>autem, quia habet suam potestatem
+            sacramen<lb ed="#V" n="39" break="no"/>tis alligatam, non potest eam diuidere, sed vbi
+            <lb ed="#V" n="40"/>imprimit characterem, illic confert potestatem
+            <lb ed="#V" n="41"/>clauium. Aliter tamen Armachanus arguit
+            <lb ed="#V" n="42"/>quod sit hic tertium argum. Apostoli vt Matt.
+            <lb ed="#V" n="43"/>4. lepitur, baptizabant, idque ex officio tanquam
+            <lb ed="#V" n="44"/>apostoli, atque oleo curabant infirmos eo
+            mo<lb ed="#V" n="45" break="no"/>re, quo iacobus. cap. 5 docet sacramentum
+            ex<lb ed="#V" n="46" break="no"/>tremae vnctionis administrari, ergo
+            sacramen<lb ed="#V" n="47" break="no"/>ta conferebant, atque adeo ante coenam erant
+            <lb ed="#V" n="48"/>sacerdotes. Ad hoc autem respondetur, quod licet
+            <lb ed="#V" n="49"/>apostoli ante dominicam coenam baptizarent,
+            <lb ed="#V" n="50"/>non tamen subinde dicere cogimur, quod
+            bapti<lb ed="#V" n="51" break="no"/>zauerint ex officio tanquam sacerdotes, sed ius
+            <lb ed="#V" n="52"/>su Christi. praesertim cum id modo laicis liceat.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2138">
+            <lb ed="#V" n="53"/>Quod autem oleo infirmos curarent, non per
+            <lb ed="#V" n="54"/>unebat ad sacramentum extremae vnctionis,
+            <lb ed="#V" n="55"/>sane cum illud non conferatur, nisi post
+            sacra<lb ed="#V" n="56" break="no"/>mentum poenitentiae &amp; eucharistae, quae
+            qui<lb ed="#V" n="57" break="no"/>dem sacramenta certum est apostolos ante
+            pas<lb ed="#V" n="58" break="no"/>fionem non administrasse. Illa ergo non erat
+            <lb ed="#V" n="59"/>nisi simplex curatio per donum sanitat scilicet
+            <lb ed="#V" n="60"/>Quarto arguitur. Si Christus in coena
+            apo<lb ed="#V" n="61" break="no"/>stolos ordinauit, subsequitur, quod duo eis
+            con<lb ed="#V" n="62" break="no"/>tulit sacramenta ordinis ad conficiendum
+            cor<lb ed="#V" n="63" break="no"/>pus, &amp; sanguinem, &amp; sic plura sunt quam septem
+            <lb ed="#V" n="64"/>sacramenta: nam successiue dixit, Accipite &amp;
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>comedite, &amp; postea, Accipite, &amp; bibite,
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2171">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Sed respondetur, quod Christus non illo
+            ver<lb ed="#V" n="67" break="no"/>bo praeciso ordinauit apostolos, Accipite, &amp;
+            co<lb ed="#V" n="68" break="no"/>medite, vel illo, Accipite, &amp; bibite, tunc enim
+            <lb ed="#V" n="69"/>solum eis porrexit eucharistiae sacramentum,
+            <lb ed="#V" n="70"/>sed illo, Hoc facite in meam
+            commemoratio<lb ed="#V" n="71" break="no"/>nem. Quod licet dictum sit inter porrect ioue
+            <lb ed="#V" n="72"/>corporis, &amp; sanguinis, tamen ad vtrumque
+            refer<lb ed="#V" n="73" break="no"/>tur: quare non sunt duo sacramenta, sed vnum.
+            <lb ed="#V" n="74"/>Imo quamuis seorsum daret illas facultates ad
+            <lb ed="#V" n="75"/>diuersas materias, essent partiales facientes vnam
+            <lb ed="#V" n="76"/>potestatem, sicut sacramentum est vnum ex
+            dua<lb ed="#V" n="77" break="no"/>bus speciebus constans.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2201">
+            Quinto arguit vae
+            <lb ed="#V" n="78"/>lentius, quod potestas clauium soluendi, &amp;
+            li<lb ed="#V" n="79" break="no"/>gandi non fuerit collata illis loan. 20. sed ante
+            <lb ed="#V" n="80"/>resurrectionem, nam alias, inquit, sequeretur quod
+            <lb ed="#V" n="81"/>nec ludas fuerit verem apostolus, sane cum
+            po<lb ed="#V" n="82" break="no"/>testas clauium sit praecipuum de essentia
+            apo<lb ed="#V" n="83" break="no"/>stoli, neque D. Thom. candem susceperit
+            potesta<lb ed="#V" n="84" break="no"/>tem: nam Iudas iam laqueo se enecauerat, nec
+            <lb ed="#V" n="85"/>Thomas intererat dum Christus apostolis dixit,
+            <lb ed="#V" n="86"/>Accipite spiritum sanctum &amp;c. Et tamen de lu
+            <lb ed="#V" n="87"/>da ait Petrus Actu. 3. quod connumeratus erat
+            <lb ed="#V" n="88"/>eis (. s. apostolis) &amp; sortitus esset sortem
+            ministe<lb ed="#V" n="89" break="no"/>rij apostoli.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2230">
+            Respondetur autem, quod vt
+            Iu<lb ed="#V" n="90" break="no"/>das sortitus diceretur sortem ministerij
+            aposto<lb ed="#V" n="91" break="no"/>li, satis erat fuisse iam connumeratum
+            aposto<lb ed="#V" n="92" break="no"/>lis, functumque officio praedicandi, &amp;
+            sanandi<lb ed="#V" n="93" break="no"/>infirmos, characteremque sacerdotalem
+            susce<lb ed="#V" n="94" break="no"/>pisse qui radix erat potestatis clauium, tametsi
+            <lb ed="#V" n="95"/>sua culpa non fuerit eadem potestate donatus.
+            <lb ed="#V" n="96"/>De Thoma autem respondetur, quod apostolis
+            tan<lb ed="#V" n="97" break="no"/>quam communi collegio data est illa potestas,
+            <lb ed="#V" n="98"/>quam ideo etiam absens Thomas tanquam
+            mem<lb ed="#V" n="99" break="no"/>brum eiusdem collegij suscepit. Quin vero illic
+            <lb ed="#V" n="100"/>omnes posteri sacerdotes eandem su ceperunt
+            <lb ed="#V" n="101"/>potestatem, alioqui negandum esset
+            presby<lb ed="#V" n="102" break="no"/>teros, qui modo sunt; illam habere. Si
+            er<lb ed="#V" n="103" break="no"/>go nondum nati illam tunc in apastolis
+            susce<lb ed="#V" n="104" break="no"/>perunt, nil mirum si absens Thomas eam
+            su<lb ed="#V" n="105" break="no"/>sceperit. Alii possent dicere, quod post dies
+            <lb ed="#V" n="106"/>octo, quando intulit digitum in latus Christi
+            <lb ed="#V" n="107"/>candem suscepit potestatem. Sed
+            congruen<lb ed="#V" n="108" break="no"/>tior est prior solutio.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3p94t-Dd1e2275">
+          <head xml:id="ddsliv-a3p94t-Hd1e2277">Articulus 3</head>
+          <head xml:id="ddsliv-a3p94t-Hd1e2279" type="question-title">Utrum claves in solis sacerdotibus evangelicis existant</head>
+          <p xml:id="ddsliv-a3p94t-d1e2282">
+            <lb ed="#V" n="109"/>ARTICTLV S. III.
+            <lb ed="#V" n="110"/>Vtrum claues in solis sacerdotibus
+            cuangeli<lb ed="#V" n="111" break="no"/>cis existamt.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2291">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="initial"/> Est haec quaeritur de clauium
+            <lb ed="#V" n="113"/>subiecto vtrum sint in solis
+            <lb ed="#V" n="114"/>sacerdotibus euangelicis.
+            <lb ed="#V" n="115"/>Et arguitur a parte
+            negati<lb ed="#V" n="116" break="no"/>ua. Deus nunquam
+            buma<lb ed="#V" n="117" break="no"/>num genus subfidio
+            desti<lb ed="#V" n="118" break="no"/>tuit, quo possent homines
+            <lb ed="#V" n="119"/>regnum coelorum ingredi: hoc autem est
+            mu<lb ed="#V" n="120" break="no"/>nus clauium aperire regnum coelorum: ergo
+            <lb ed="#V" n="121"/>haec potestas fuit in lege naturae. Secundo.
+            <lb ed="#V" n="122"/>sacerdotes veteris legis fuerunt vere
+            sacerdo<lb ed="#V" n="123" break="no"/>tes diuinitus instituti, vt in Exodo, &amp;
+            Leuiti<lb ed="#V" n="124" break="no"/>co legitur: sed clauium potestas est sacerdoti
+            <lb ed="#V" n="125"/>annexa: ergo in veteri lege fuerunt claues.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2325">
+            <pb ed="#V" n="367-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Quamuis Christus clauium
+            potesta<lb ed="#V" n="2" break="no"/>tem apostolis tradiderit, non tamen constat
+            <lb ed="#V" n="3"/>cam tradidisse, tanquam perpetuo
+            permansu<lb ed="#V" n="4" break="no"/>ram: non ergo residet in ecclesia.
+            Quarto<lb ed="#V" n="5" break="no"/>Omnes Christianos Christus. vt1. Petr 2.
+            legi<lb ed="#V" n="6" break="no"/>tur, fecit regale sacerdotium: ergo omnes
+            Chri<lb ed="#V" n="7" break="no"/>stiani pari iure clauium babent autoritatem.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2349">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium autem est verbum illud
+            Am<lb ed="#V" n="9" break="no"/>bros-quod in textu citauimus, Hoc ius (scilicet
+            <lb ed="#V" n="10"/>ligandi, &amp; soluen di) solis concessum est
+            sacerdo<lb ed="#V" n="11" break="no"/>tibus. Quaestio haec solennis cit, non quod inter
+            <lb ed="#V" n="12"/>catholicos sit dubia, sed quod tum haeretici de illa
+            <lb ed="#V" n="13"/>peruerse sentiunt, tum &amp; orthodoxis intellectu
+            <lb ed="#V" n="14"/>est necessaria. Lutherus enim, qui fuit eius. 10.
+            <lb ed="#V" n="15"/>articulus a Leone condemnatus, in illo pestise
+            <lb ed="#V" n="16"/>ro lib. de abroganda missa priuata, contendit
+            <lb ed="#V" n="17"/>omnes Christianos esse sacerdotes, allegans
+            il<lb ed="#V" n="18" break="no"/>lud citatum Petri, quod sunt omnes genus
+            ele<lb ed="#V" n="19" break="no"/>ctum, regale sacerdotium. &amp; Apocal. 5. Pecisti
+            <lb ed="#V" n="20"/>nos Deo nostro regnum, &amp; sacerdotes. Et c.
+            <lb ed="#V" n="21"/>20. sederunt sacerdotes &amp; Christi eius. &amp;c. Qua
+            <lb ed="#V" n="22"/>se ait, quod sacerdotes rasi, &amp; vncti hoc sibi per
+            <lb ed="#V" n="23"/>iniuriam assumunt, &amp; arrogant priuilegium.
+            <lb ed="#V" n="24"/>Et ideo ait in praefato ar. Tantum quilibet
+            Chri<lb ed="#V" n="25" break="no"/>stianus facit quantum Papa, &amp; episcopus, etiam
+            <lb ed="#V" n="26"/>si mulier, aut puer sit. Eiusdem haeresis autor
+            <lb ed="#V" n="27"/>prius fuerat Vuitcleff, vt Thomas Vvalden.
+            re<lb ed="#V" n="28" break="no"/>fert tomo 2. de sacram. c. 7. &amp; 28. &amp;141.
+            Prae<lb ed="#V" n="29" break="no"/>ter hanc haeresim alius error temporibus
+            no<lb ed="#V" n="30" break="no"/>stris nunquam antea auditus de bac
+            ecclesiasti<lb ed="#V" n="31" break="no"/>ca'potestate exortus fuit Angliae sub Henrico
+            <lb ed="#V" n="32"/>octauo, qui animo repudiandi vxorem
+            Catha<lb ed="#V" n="33" break="no"/>rinam litem cum Romano pontifice
+            contesta<lb ed="#V" n="34" break="no"/>tus est, vnde occasionem nactus contendere
+            ce<lb ed="#V" n="35" break="no"/>pit ecclesiaslicarum clauium potestatem penes
+            <lb ed="#V" n="36"/>regem esse, &amp; ita se regem in temporalibus, &amp;
+            <lb ed="#V" n="37"/>spiritualibus praedicauit: episcopos, &amp;
+            sacer<lb ed="#V" n="38" break="no"/>dotes creans. Quem errorem, vt ab Anglia
+            <lb ed="#V" n="39"/>propulsarent, multae martyrum centuriae,
+            sele<lb ed="#V" n="40" break="no"/>gladiis, ignibus, atque alijs truculentis
+            mortibus<lb ed="#V" n="41" break="no"/>obiecerunt. Hanc vero procellam tandem
+            di<lb ed="#V" n="42" break="no"/>uina clementia per Philippum secundum
+            ca<lb ed="#V" n="43" break="no"/>tholicum Hispaniarum regem, qui Mariam
+            Chri<lb ed="#V" n="44" break="no"/>stianistimam eiusdem Henrici filiam duxit,
+            se<lb ed="#V" n="45" break="no"/>datam curauit. Igitur ad quaestionis huius
+            le<lb ed="#V" n="46" break="no"/>gitimam decisionem, meminisse prius oportet,
+            <lb ed="#V" n="47"/>multiplicis potestatis hactenus ex plicatae. Est
+            <lb ed="#V" n="48"/>enim! &amp; potestas sacerdotalis characteris, &amp; du
+            <lb ed="#V" n="49"/>ples iurisdictio tam in foro interiori ad
+            ligan<lb ed="#V" n="50" break="no"/>dum, &amp; soluendum per sacramentum
+            poeniten<lb ed="#V" n="51" break="no"/>tiae, quam in foro exteriori ad soluendam, vel
+            <lb ed="#V" n="52"/>ligandum per indulgentias, vel
+            excommunica<lb ed="#V" n="53" break="no"/>tionem, ac demum ad gubernandam ecclesiam.
+            <lb ed="#V" n="54"/>Secundo supponendum huiusmodi potestates
+            <lb ed="#V" n="55"/>esse supranaturales, vt patet ex earum fine, qui
+            <lb ed="#V" n="56"/>est ingressus regni caelorum. Nam potestas
+            rei<lb ed="#V" n="57" break="no"/>publicae ciuilis, naturalis est, vtpote ad finem
+            <lb ed="#V" n="58"/>naturalem: nempe, ad pacem, &amp;
+            tranquillita<lb ed="#V" n="59" break="no"/>tem reipublicae relata: licet finis hic,
+            proxi<lb ed="#V" n="60" break="no"/>mus ad illum supremum per Dei
+            prouiden<lb ed="#V" n="61" break="no"/>tiam referatur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2470">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> His suppositis ad quaestionem quatuor
+            con<lb ed="#V" n="63" break="no"/>clu sionibus respondetur. Prima. Ante orbem,
+            <lb ed="#V" n="64"/>redemptum nulla spiritualis fuit, aut in lege
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>naturae, aut sub lege scripta clauium potestas
+            <lb ed="#V" n="66"/>gratiae effectrix. probatur, quia clauis regni i
+            <lb ed="#V" n="67"/>caelorum est, qua ipsum aperitur: sed ante
+            Chri<lb ed="#V" n="68" break="no"/>stum natum cunctis hominibus obseratum fuit,
+            <lb ed="#V" n="69"/>nam &amp; iustissimi quique ad limbum
+            descende<lb ed="#V" n="70" break="no"/>bant, sperantes beatam spem, &amp; aduentum
+            re<lb ed="#V" n="71" break="no"/>gni Christi: ergo tunc nulla erat potestas
+            cla<lb ed="#V" n="72" break="no"/>uium. Secundo, quia vt distin. 1. monstrauimus,
+            <lb ed="#V" n="73"/>in lege naturae nulla erant proprie
+            sacramen<lb ed="#V" n="74" break="no"/>ta, &amp; in lege scripta licet essent sacramenta gratia
+            <lb ed="#V" n="75"/>tiam signifi cantia per Ch istum conferendam,
+            <lb ed="#V" n="76"/>tamen aullam per se conserebant, sed omnes
+            <lb ed="#V" n="77"/>in sola fide venturi salui fiebant: potissima
+            ve<lb ed="#V" n="78" break="no"/>ro clauium virtus in applicatione
+            sacramento<lb ed="#V" n="79" break="no"/>rum consistit: ergo tunc nulla erat potestas
+            cla<lb ed="#V" n="80" break="no"/>uium. Quare, &amp; distinct. 2. &amp; distinct.. 8.
+            col<lb ed="#V" n="81" break="no"/>legimus, nullam fuisse sacramentalem
+            confessio<lb ed="#V" n="82" break="no"/>nem in lege Mosayca.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2521">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Atque hoc ipsum est, quod Baptista Christi
+            <lb ed="#V" n="84"/>praenuncius, ac deinceps Dominus ipse nos
+            do<lb ed="#V" n="85" break="no"/>cuerunt, dum euangelicam praedicationem
+            in<lb ed="#V" n="86" break="no"/>de auspicati sunt, vt homines poenitentiam
+            a<lb ed="#V" n="87" break="no"/>gerent: quia appropinquauerat regnum
+            caelo<lb ed="#V" n="88" break="no"/>rum, vbi Christus insinuauit in sacramento
+            po<lb ed="#V" n="89" break="no"/>tissimum poenitentiae claues eiusdem regni se
+            <lb ed="#V" n="90"/>collocaturum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2542">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Christus fuit, qui
+            pri<lb ed="#V" n="92" break="no"/>mus habuit claues regni coelorum. Conc
+            lu<lb ed="#V" n="93" break="no"/>sio est S. Thomae dist i9. quast. 1. art. 1. vbi ait,
+            <lb ed="#V" n="94"/>quod virtus aliqua esse potest in aliquo, aut
+            tan<lb ed="#V" n="95" break="no"/>quam in per se agente, quod est perfectus
+            mo<lb ed="#V" n="96" break="no"/>dus: virtus autem aperiendi regnum caelorum
+            <lb ed="#V" n="97"/>fuit in Christo tanquam in per se agente: nam
+            <lb ed="#V" n="98"/>quatenus Deus id per propriam autoritatem
+            <lb ed="#V" n="99"/>suae passionis, vbi tollens peccata nostra, totius
+            <lb ed="#V" n="100"/>que adeo mundi, qui eius redemptionem
+            expe<lb ed="#V" n="101" break="no"/>dauerit, cunctis regnum aperuit, iuxta verbum
+            <lb ed="#V" n="102"/>eius ad latronem in cruce. Hodie mecum eris
+            <lb ed="#V" n="103"/>in paradiso: &amp; ideo absque charactere ordinis
+            <lb ed="#V" n="104"/>habuit clauam excellentiae, vt regnum etiam
+            <lb ed="#V" n="105"/>absque sacramento posset aperine: sacerdotes
+            <lb ed="#V" n="106"/>vero, qui sunt ceu eius instrumentales ministri
+            <lb ed="#V" n="107"/>non nisi per sacramenta: iuxta illud Apocaly.
+            <lb ed="#V" n="108"/>3. vbi asseritur habuisse clauem Dauid, quod
+            <lb ed="#V" n="109"/>intelligitur quantum ad reseranda mysteria
+            <lb ed="#V" n="110"/>scripturae sacrae, cuius spiritu exponitur, &amp;
+            quan<lb ed="#V" n="111" break="no"/>tum ad ingressum regni caelorum, cuius
+            virtu<lb ed="#V" n="112" break="no"/>te illuc ingreditur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2593">
+            Tertia conclusio. Chri¬,
+            <lb ed="#V" n="113"/>stus hanc ecclesiae tradidit potestatem non
+            so<lb ed="#V" n="114" break="no"/>lum, vt in eis temporaliter duraret, quibus eam
+            <lb ed="#V" n="115"/>contulit, sed vt perpetuo esset in ecclesia
+            permam<lb ed="#V" n="116" break="no"/>sura. Quod enim eam ecclesiae donauerit, in
+            su<lb ed="#V" n="117" break="no"/>perioribus probatum est: sed quod eam
+            perpe<lb ed="#V" n="118" break="no"/>tuo donauerit, haeretici forsan inficiari possent
+            <lb ed="#V" n="119"/>dicentes, in euangelio nullam haberi
+            mentio<lb ed="#V" n="120" break="no"/>nem perpetuae successionis: nam solis
+            apostolo<lb ed="#V" n="121" break="no"/>rum personis dictum est, Tibi dabo &amp;c. &amp;,
+            Quo<lb ed="#V" n="122" break="no"/>rum remiseritis, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2617">
+            Item: quia aliis
+            facultati<lb ed="#V" n="123" break="no"/>bus apostolos insigniuit, quae in ecclesia non per
+            <lb ed="#V" n="124"/>sistunt, vt dono linguarum &amp; sanitatum, &amp;
+            spi<lb ed="#V" n="125" break="no"/>ritu prophetico ad condendam scripturam
+            sa<lb ed="#V" n="126" break="no"/>cram. Et ideo contra huiusmodi
+            cauillatio<lb ed="#V" n="127" break="no"/>nes probatur conclusio. Christus sundauit
+            ec<lb ed="#V" n="128" break="no"/>clesiam vsque ad consummationem seculi
+            du<pb ed="#V" n="368-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>raturam: nempe, super suam fidem &amp; leges,
+            si<lb ed="#V" n="2" break="no"/>ne quibus nemini salus patere potest, atque adeo
+            <lb ed="#V" n="3"/>fecit eam vnum ouile, quod nisi qui
+            intraue<lb ed="#V" n="4" break="no"/>rint, salui esse nequeunt. Vnde Matth. 24.
+            Prae<lb ed="#V" n="5" break="no"/>dicabitur hoc euanpelium regni in vniuerso
+            <lb ed="#V" n="6"/>orbe in testimonium omnibus gentibus, &amp; tunc
+            <lb ed="#V" n="7"/>veniet consummatio. Et Matthae. 28. Ecce ego
+            <lb ed="#V" n="8"/>vobiscum sum omnibus diebus vsque ad
+            con<lb ed="#V" n="9" break="no"/>summationem seculi: sed potestates clauium
+            <lb ed="#V" n="10"/>sunt collatae in bonum commune totius
+            eccle<lb ed="#V" n="11" break="no"/>siae: ergo non solum apostolis, sed in illis suis
+            <lb ed="#V" n="12"/>etiam posteris sunt traditae. Quare non opus
+            <lb ed="#V" n="13"/>fuit Christo succestionum meminisse, sed
+            ipsa<lb ed="#V" n="14" break="no"/>met traditio clauium perpetuitatem
+            designa<lb ed="#V" n="15" break="no"/>bat. Nam etsi solis apostolis dixerit, Ite,
+            bapti<lb ed="#V" n="16" break="no"/>zate, &amp;c. res ipsa ostendit baptismum perpetuo
+            <lb ed="#V" n="17"/>in ecclesia durare. Alias vero dipnitates, quae
+            <lb ed="#V" n="18"/>peculiariter ad apostolicam functionem
+            perti<lb ed="#V" n="19" break="no"/>nebant, non necessario oportuit in ecclesia
+            per<lb ed="#V" n="20" break="no"/>I durare. Vnde Paulus ad Ephes. 4 distinguens
+            ec<lb ed="#V" n="21" break="no"/>clesiae membra ait, Ipse quidem dedit quosdam
+            <lb ed="#V" n="22"/>apostolos, quoidam autem prophetas, alios
+            ve<lb ed="#V" n="23" break="no"/>ro euangelistas, alios autem pastores &amp;
+            docto<lb ed="#V" n="24" break="no"/>res ad consummationem sanctorum in opus
+            mi<lb ed="#V" n="25" break="no"/>nisterii, in aedificationem corporis Christi
+            do<lb ed="#V" n="26" break="no"/>nec occurramus omnes in vnitatem fidei scilicet in
+            <lb ed="#V" n="27"/>die iudicii. Quocirca &amp; apostoli ipsi
+            successo<lb ed="#V" n="28" break="no"/>res sibi crearunt, vt iamiam dicturi sumus.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2696">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio, qua ad quaestionem
+            respon<lb ed="#V" n="30" break="no"/>detur. Potestas clauium sacramentalis in solis
+            <lb ed="#V" n="31"/>euangelicis sacerdotibus existit. Vbi
+            adnotan<lb ed="#V" n="32" break="no"/>dum, quod Christum claues contulisse intelligi
+            po<lb ed="#V" n="33" break="no"/>test, aut toti ecclesiasticae reipublicae in
+            commu<lb ed="#V" n="34" break="no"/>ni sicut potestas gubernandi sese, aut elipendi
+            <lb ed="#V" n="35"/>regem est in toto reipublicae corpore aut
+            per<lb ed="#V" n="36" break="no"/>sonis. At quicquid sit de iurisdictione, de qua
+            <lb ed="#V" n="37"/>statim dicturi sumus, potestas tamen clauium
+            <lb ed="#V" n="38"/>absoluendi &amp; ligandi in foro poenitentiae
+            mani<lb ed="#V" n="39" break="no"/>festum est, non posse in corpore simul ecclesiae
+            <lb ed="#V" n="40"/>consistere: quia est personalis potestas, quam
+            <lb ed="#V" n="41"/>sacerdos dum sacro ordine initiatur, suscipit,
+            <lb ed="#V" n="42"/>quam diximus esse characterem: corpus enim
+            <lb ed="#V" n="43"/>ecclesiae non suscipit in communi ordines, sed
+            <lb ed="#V" n="44"/>personae. Conclusio haec apud catholicos
+            pro<lb ed="#V" n="45" break="no"/>batione non indiget, sed aduersus haereticos vn i
+            <lb ed="#V" n="46"/>co nititur fundamento, quod ipsi subuerterc
+            <lb ed="#V" n="47"/>contendunt. Superius enim dist. 12. quaest. 1. art.
+            <lb ed="#V" n="48"/>1. haereticorum catenam, &amp; potissimum
+            Luthe<lb ed="#V" n="49" break="no"/>ri depinximus. Enimuero quia in sacramentis
+            <lb ed="#V" n="50"/>nullam vim gratiae conferendi, aut mysterium
+            <lb ed="#V" n="51"/>vllum supernaturale agnoscunt, sed docent
+            vni<lb ed="#V" n="52" break="no"/>cuique propriam fidem ad salutem sufficere,
+            <lb ed="#V" n="53"/>nihil mirum si neque ad executionem horum
+            <lb ed="#V" n="54"/>mysteriorum selectum aliquem ministrum
+            con<lb ed="#V" n="55" break="no"/>ficeantur. Quapropter non eo faciunt Christia
+            <lb ed="#V" n="56"/>nos omnes sacerdotes quo Christianam
+            digni<lb ed="#V" n="57" break="no"/>tatem extollant, sed quo sacramenta pessundent,
+            <lb ed="#V" n="58"/>in quibus posita est Christiana religio. Illis
+            er<lb ed="#V" n="59" break="no"/>go: qui sacramenta nostra virtutem censent
+            ha<lb ed="#V" n="60" break="no"/>bere iustisicandi, &amp; in sacramento eucharistiae
+            <lb ed="#V" n="61"/>corpus Christi esse verum, facillimum est
+            sub<lb ed="#V" n="62" break="no"/>inde persuadere ministros esse diuinitus ad id
+            <lb ed="#V" n="63"/>delegatos, &amp; per sanctam vnctionem institutos:
+            <lb ed="#V" n="64"/>vt in ordinis susceptione gratia perfundantur,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>qua fiant sacramentis gratiae
+            administrandis<lb ed="#V" n="66" break="no"/>idonei.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2784">
+            Vnde Paulus 1. Corint. 4. re vera non de
+            <lb ed="#V" n="67"/>cunctis promiscue Christianis, sed singulariter
+            <lb ed="#V" n="68"/>de ipsis apostolis ac sacerdotibus aiebat. Sic
+            <lb ed="#V" n="69"/>nos existimet homo vt ministros Christi, &amp;
+            di<lb ed="#V" n="70" break="no"/>spensatores mysteriorum Dei: nam &amp;
+            pulcher<lb ed="#V" n="71" break="no"/>rimus mundi ordo, in quo elementa alia aliis
+            <lb ed="#V" n="72"/>subsunt, &amp; lupracaelestes hierarchir, &amp; ciuiles
+            <lb ed="#V" n="73"/>omnes respublicae nil aliud clamant, quamo
+            <lb ed="#V" n="74"/>ad singula officia publica suiasint
+            destinandi<lb ed="#V" n="75" break="no"/>peculiares minipri: quanto ergo decentius
+            ec<lb ed="#V" n="76" break="no"/>clesiastica hierarchia id postulat, quam regius
+            <lb ed="#V" n="77"/>Psaltes reginam appellat ad dextram sapientiae
+            <lb ed="#V" n="78"/>sedentem in vestitu deaurato
+            circumamictam<lb ed="#V" n="79" break="no"/>varietate. Ad literam videtur Apostolus. 1.
+            Co<lb ed="#V" n="80" break="no"/>rinth. 12. similem popularem querimoniam
+            re<lb ed="#V" n="81" break="no"/>primere. Conquerebantur enim illi
+            neochri<lb ed="#V" n="82" break="no"/>stiani, quod non omnes in sacerdotio, aut in alio
+            <lb ed="#V" n="83"/>eminentiori loco essent, putantes ob id non
+            es<lb ed="#V" n="84" break="no"/>se perfecte Christianos. Quibus Paulus
+            propo<lb ed="#V" n="85" break="no"/>sita membrorum similitudine ait, in corpore
+            <lb ed="#V" n="86"/>ecclesiae alios esse oculos, alios manus, alios
+            pe<lb ed="#V" n="87" break="no"/>des: nam diuersa sunt gratiarum dona scilicet vt ait
+            <lb ed="#V" n="88"/>ad Ephes. a. Alii sunt apostoli, alii pastores, &amp;
+            <lb ed="#V" n="89"/>doctores &amp;c. si ergo, inquit, dixerit pes, Quoniam
+            <lb ed="#V" n="90"/>non sum manus, non sum de corpore, non idco
+            <lb ed="#V" n="91"/>non est de corpore? Et si dixerit auris, quoniam
+            <lb ed="#V" n="92"/>non sum oculus, non sum de corpore, non ideo
+            <lb ed="#V" n="93"/>non est de corpore. Si totum corpus oculus,
+            <lb ed="#V" n="94"/>vbi auditus? Si totum auditus, vbi odoratus?
+            <lb ed="#V" n="95"/>Lutherus autem nesciuit aliter litem
+            dirime<lb ed="#V" n="96" break="no"/>re, quam faciendo omnes oculos: vt faciendo
+            <lb ed="#V" n="97"/>populum oculatissimum Argum, illa ratione
+            <lb ed="#V" n="98"/>omnes exoculauit. Si enim omnes sunt
+            episco<lb ed="#V" n="99" break="no"/>pi, vbi fubditi? &amp; si omnes sacerdotes
+            paro<lb ed="#V" n="100" break="no"/>chiales, vbi parochiani?
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2860">
+            At vero quid opus est
+            <lb ed="#V" n="101"/>cum istis litigare, cum manifellum sit apostolos
+            <lb ed="#V" n="102"/>ipsos alios creasse episcopos, &amp; sacerdotes sibi
+            <lb ed="#V" n="103"/>successuros? Nam Paulus vt legitur Actu. 20. vo.
+            <lb ed="#V" n="104"/>cauit ad se presbyteros Asix, quibus ait, Vos
+            po<lb ed="#V" n="105" break="no"/>suit spiritus sanctus episcopos regere ecclesiam.
+            <lb ed="#V" n="106"/>Et I. ad Timoth-3. docet, qualem oporteat esse
+            <lb ed="#V" n="107"/>episcopum. Et cap. 3 admonet, ne cito cuipiam
+            <lb ed="#V" n="108"/>manus imponat, vbi docet eum ordinasse in
+            epi<lb ed="#V" n="109" break="no"/>scopum, qui subinde ordinabat pres bytero*. &amp;
+            <lb ed="#V" n="110"/>ad Titum. 1. admonet ipsum, vt per ciuitates
+            <lb ed="#V" n="111"/>constituat presbyteros, sicut ipse disposuit, ei
+            <lb ed="#V" n="112"/>quem episcopum etiam ordinauerat. At
+            quo<lb ed="#V" n="113" break="no"/>niam de re hac loco citato d. 13. q. 1. plura
+            di<lb ed="#V" n="114" break="no"/>ximus, satis de hac quarta conclusione.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2893">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur ergo Luthero, quod licet Petr.
+            <lb ed="#V" n="116"/>&amp; loan-in Apocaly. dicant, quod Christus non fi¬1
+            <lb ed="#V" n="117"/>mul sacerdotes fecerit &amp; reges, non tamen
+            affir<lb ed="#V" n="118" break="no"/>mabit Lutherus omnes Christianos esse reges.
+            <lb ed="#V" n="119"/>Pari ergo modo licet omnes Christiati en
+            ge<lb ed="#V" n="120" break="no"/>nerali ratione dicantur sacerdotes, quod se &amp; sua
+            <lb ed="#V" n="121"/>Deo in sacrificium offerunt, nihilominus per
+            an<lb ed="#V" n="122" break="no"/>tonomasiam illi dicuntur sacerdotes, qui ad
+            sa<lb ed="#V" n="123" break="no"/>cramenta administranda consecrati sunt.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2916">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Dubitatio autem ex tio fit reliqua minime
+            <lb ed="#V" n="125"/>dissimulanda vbinam, scilicet, in euangdio haec
+            <lb ed="#V" n="126"/>potestas data sit cunctis sacerdotibus. Nam so
+            <lb ed="#V" n="127"/>Ii apostoli fuerunt a Christo ordmnati
+            aposto<lb ed="#V" n="128" break="no"/>li, solique illi acceperunt spiritum sanctum in
+            <pb ed="#V" n="368-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>remissionem peccatum. Et quamuis supra
+            mon<lb ed="#V" n="2" break="no"/>stratum sit, illam potestatem suscepisle,
+            tan<lb ed="#V" n="3" break="no"/>quam perpetuo in ecclesia duraturam, posset
+            <lb ed="#V" n="4"/>nihilominus cauillator quispiam dicere, solum
+            <lb ed="#V" n="5"/>de iure diuino manere in episcopis, qui
+            dicun<lb ed="#V" n="6" break="no"/>tur apostolorum successores, vt est in can.
+            Quo<lb ed="#V" n="7" break="no"/>rum vices. distinct. 68. atque adeo inferre, quod
+            <lb ed="#V" n="8"/>potestas sacerdotalis non etc, nisi de iure
+            po<lb ed="#V" n="9" break="no"/>sitiuo: quia scilicet, ecclesia sanxit, vt
+            sacerdo<lb ed="#V" n="10" break="no"/>tes ordinarentur in auxilium episcoporum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e2956">
+            Re<lb ed="#V" n="11" break="no"/>spondetur tamen, quod sacerdotium est de iure
+            di<lb ed="#V" n="12" break="no"/>uino, &amp; quantum ad potestatem consecrandi, &amp;
+            <lb ed="#V" n="13"/>quantum ad vim clauium absoluendi in foro pe
+            <lb ed="#V" n="14"/>nitentiae. De priori enim membro ambigere
+            <lb ed="#V" n="15"/>nemo potest: nam cum character &amp; ordo
+            sa<lb ed="#V" n="16" break="no"/>cerdotalis sit de essent a conficiendi
+            euchari<lb ed="#V" n="17" break="no"/>stiam: &amp; ecclesia non habeat autoritatem
+            mu<lb ed="#V" n="18" break="no"/>tandi ea, quae sunt de essentia sacramenti, non
+            <lb ed="#V" n="19"/>est dubium, quin de iure diuino sit illa
+            potesta<lb ed="#V" n="20" break="no"/>in omnibus sacerdotibus. Nam si solis aposto
+            <lb ed="#V" n="21"/>tis eam Christus tribuisset, non auderet
+            eccle<lb ed="#V" n="22" break="no"/>sia, nisi solis episcopis eorum successori
+            tribue<lb ed="#V" n="23" break="no"/>re. Quare cum praeter apostolos septuaginta
+            <lb ed="#V" n="24"/>duos discipulos elegerit, vbi auxiliares
+            presbv<lb ed="#V" n="25" break="no"/>teri episcoporum intelliguntur, fit vt dum apo
+            <lb ed="#V" n="26"/>i stolos sacris ordinibus initiauit, illic
+            designaue<lb ed="#V" n="27" break="no"/>rit ordinandos presbyteros. De alia vero
+            po<lb ed="#V" n="28" break="no"/>testate ligandi, &amp; soluendi res non est ita certa,
+            <lb ed="#V" n="29"/>vsus tamen ecclesiae, rerum diuinarum
+            certis<lb ed="#V" n="30" break="no"/>simus interpres, docet etiam eandem quoque
+            <lb ed="#V" n="31"/>iure diuino esse sacerdotio annexam: porro
+            <lb ed="#V" n="32"/>cum inter ordinandum post facultatem
+            con<lb ed="#V" n="33" break="no"/>secrandi ait, Accipite spiritum sanctum,
+            Quo<lb ed="#V" n="34" break="no"/>rum remiseritis &amp;c. vbi profertur quod eodem
+            lo<lb ed="#V" n="35" break="no"/>co Ioan. 20. data sit illa potestas cunctis
+            sacer<lb ed="#V" n="36" break="no"/>dotibus. Id quod Ambros. lib. 1. de
+            poeniten<lb ed="#V" n="37" break="no"/>tia ait, solum permissum esse sacerdotibus. Et
+            <lb ed="#V" n="38"/>lib. 2. Concessit hoc, inquit, Christus
+            aposto<lb ed="#V" n="39" break="no"/>lis, &amp; de apostolis ad sacerdotum officia
+            trans<lb ed="#V" n="40" break="no"/>missum est. Et ratio quoque suffragatur: nam si
+            <lb ed="#V" n="41"/>connexio haec potestatum non esset de iure
+            di<lb ed="#V" n="42" break="no"/>uino ecclesia posset facere, vt sacerdotali
+            cha<lb ed="#V" n="43" break="no"/>racteri non esset annexa potestas clauium, quod
+            <lb ed="#V" n="44"/>certe efficere nequit. Consentaneum enim est,
+            <lb ed="#V" n="45"/>vt dum Christus potestatem presbyteris
+            tra<lb ed="#V" n="46" break="no"/>diderit super corpus suum verum, simul &amp; que
+            <lb ed="#V" n="47"/>illi annexa est, tradiderit super corpus
+            mysti<lb ed="#V" n="48" break="no"/>cum, vt digne idem verum corpus possent
+            ple<lb ed="#V" n="49" break="no"/>bi dispensare. Accedit demum, quod cum
+            confes<lb ed="#V" n="50" break="no"/>sionem audientiae tanti populi, quantum est
+            <lb ed="#V" n="51"/>Christianus, soli episcopi non sufficerent, non
+            <lb ed="#V" n="52"/>satis Christus ecclesiae suae consuluisset, nisi
+            pre<lb ed="#V" n="53" break="no"/>sbyteris, qua ratione sacerdotes sunt, candem
+            <lb ed="#V" n="54"/>facultatem relinqueret. Quare vbi illam
+            apo<lb ed="#V" n="55" break="no"/>stolis dedit, tribuit &amp; presbyteris, nisi quod
+            iuris<lb ed="#V" n="56" break="no"/>dictionem distributionem commisit Ferro, quae
+            <lb ed="#V" n="57"/>uon est de intrinseca ratione sacramenti, sed
+            <lb ed="#V" n="58"/>de necessitate applicationis materiae. Ex his
+            <lb ed="#V" n="59"/>sequitur discrimen inter sacerdotes legis
+            natu<lb ed="#V" n="60" break="no"/>rae, &amp; scriptae, ac nostros: omnes enim erant
+            <lb ed="#V" n="61"/>vere sacerdotes sacrificia in Dei cultum
+            ofserem<lb ed="#V" n="62" break="no"/>tes, atque adeo nonnullam habentes
+            spiritua<lb ed="#V" n="63" break="no"/>lem potellatem Bifariam enim potestas dicitur
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3074">
+            <lb ed="#V" n="64"/>itualis. Vno modo ratione finis, atque altero
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ratione effectus. Ratione finis dieltur, quia
+            or<lb ed="#V" n="66" break="no"/>dinatur ad veram religionem. Et ratione
+            effe<lb ed="#V" n="67" break="no"/>ctus, quia instrumenta lis est, causa gratiae.
+            At<lb ed="#V" n="68" break="no"/>qui. d. 1. q. a. ostensum est quemadmodum in
+            le<lb ed="#V" n="69" break="no"/>ge naturae respublica ipsa ciuilis instituere
+            po<lb ed="#V" n="70" break="no"/>terat vera sacrificia, quibus verum Deum
+            co<lb ed="#V" n="71" break="no"/>lerent, atque adeo sicut reges, &amp; magistratus
+            <lb ed="#V" n="72"/>creare poterat, ita &amp; sacerdotes qui diuino eul
+            <lb ed="#V" n="73"/>tui manciparentur.? Imo &amp; rex ipse illos
+            pote<lb ed="#V" n="74" break="no"/>rat instituere: quia nullam habeant
+            superna<lb ed="#V" n="75" break="no"/>turalem potestatem. Et tales legitur Gene. 17.
+            <lb ed="#V" n="76"/>fuisse in Aegypto sacerdotes, &amp; fuerunt inter
+            xo<lb ed="#V" n="77" break="no"/>manos, &amp; in aliis gentibus. Quinuero poterant
+            <lb ed="#V" n="78"/>iure haereditario primogeniture succedere.
+            Qua<lb ed="#V" n="79" break="no"/>re Melchisedech iussu bei ferunt Iudaei ( quia
+            <lb ed="#V" n="80"/>primogenitus erat Noe: nempe, Sem) fuisse
+            <lb ed="#V" n="81"/>sacerdotem. Et iacob, fertur, ius hoc a fratre
+            <lb ed="#V" n="82"/>suo Esau fuisse mercatum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3120">
+            At vero sacerdotes
+            <lb ed="#V" n="83"/>legis Moysi quamuis non haberent potestatem
+            <lb ed="#V" n="84"/>spuritualem quantum ad effectum: scilicet,
+            con<lb ed="#V" n="85" break="no"/>ferendi gratiam, nihilominus, quia eorum
+            sa<lb ed="#V" n="86" break="no"/>crificia, vnctiones &amp; vestes mystica erant &amp;
+            fi<lb ed="#V" n="87" break="no"/>gura rerum super naturalium legis cuangelice,
+            <lb ed="#V" n="88"/>non poterant a republica creari, sed a Deo per
+            <lb ed="#V" n="89"/>ministerium Moysi. Et ideo Deus instituit Aaron
+            <lb ed="#V" n="90"/>summum pontificem, vt habetur Exod. 28. &amp;
+            <lb ed="#V" n="91"/>selegit tribum Leui, in qua perpetuo essent
+            sacer<lb ed="#V" n="92" break="no"/>dotes &amp; ministri templi. Nullam tamen
+            habe<lb ed="#V" n="93" break="no"/>bant spiritualem potestatem, quantum ad
+            effe<lb ed="#V" n="94" break="no"/>ctum conferendi gratiam, atque adeo, nec
+            con<lb ed="#V" n="95" break="no"/>cedendi indulgentias, nec excommunicandi,
+            <lb ed="#V" n="96"/>aut priuandi beneficiis ecclesiasticis, quia haec
+            <lb ed="#V" n="97"/>omnia sunt spiritualia quoad effectum. In lege
+            <lb ed="#V" n="98"/>autem euangelica, quia sacerdotes potestatem
+            <lb ed="#V" n="99"/>habent spiritualem conferendi gratiam, a
+            Chri<lb ed="#V" n="100" break="no"/>sto ipso autore gratiae &amp; redemptore creati sunt.
+            <lb ed="#V" n="101"/>Quod autem diximus in lege naturae, &amp;
+            scrip<lb ed="#V" n="102" break="no"/>ta fuisse vere sacerdotes, intelligitur ante
+            pro<lb ed="#V" n="103" break="no"/>mulgationem euangelii, quando poterat esse
+            <lb ed="#V" n="104"/>verus vnius pei cultus. Iam enim nullibi sunt
+            <lb ed="#V" n="105"/>veri sacerdotes, nisi in euangelica. Nisi forsan
+            <lb ed="#V" n="106"/>aliquae sunt gentes, vbi lex euangelica
+            inuinei<lb ed="#V" n="107" break="no"/>biliter ignoratur, quae sint ab omni idololatr ie
+            <lb ed="#V" n="108"/>genere mundae &amp; vnum Deum colant. Quod
+            <lb ed="#V" n="109"/>de tota vna republica non est credibile: nam
+            <lb ed="#V" n="110"/>si legem naturae seruassent, aliquo beus
+            supra<lb ed="#V" n="111" break="no"/>naturali lumine irradiasset, vt veritatem
+            inqui<lb ed="#V" n="112" break="no"/>rerent. In Iudaeis vero manifestum est nullum
+            <lb ed="#V" n="113"/>vigere iam verum sacerdotium: quippe quod
+            <lb ed="#V" n="114"/>in euangelicum iam translatum est, iuxta illud
+            <lb ed="#V" n="115"/>Paul. Heb. 7. Translato sacerdotio, necesse est,
+            <lb ed="#V" n="116"/>vt iugis translatio fiat. Vt enim sacrificia
+            om<lb ed="#V" n="117" break="no"/>ma illa per vnicum sacrificium Christi abolita
+            <lb ed="#V" n="118"/>sunt, ita &amp; sacerdotium. Per haec ergo, quae
+            <lb ed="#V" n="119"/>dicta sunt, argumenta facta soluta restant. Ad
+            <lb ed="#V" n="120"/>primum enim respondetur, quod sub lege
+            na<lb ed="#V" n="121" break="no"/>turae hominum genus non erat remedio
+            desti<lb ed="#V" n="122" break="no"/>tutum: nam vt dist. 1. monstratum est, illucebat
+            <lb ed="#V" n="123"/>etiam tunc subobscurus quidam in eis fidei
+            ra<lb ed="#V" n="124" break="no"/>dius, quo legem naturalem seruantes per
+            diui<lb ed="#V" n="125" break="no"/>num auxilium conuerti poterant. Atqui
+            Chri<lb ed="#V" n="126" break="no"/>sto nondum passo sacramenta non
+            confere<lb ed="#V" n="127" break="no"/>bant gratiam, fit vt nec fuerit in sacerdotibus
+            <lb ed="#V" n="128"/>illis potestas clauium. Atque idem
+            responde<pb ed="#V" n="369-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tur ad secundum de sacerdotibus veteris legis.
+            <lb ed="#V" n="2"/>Tametsi ratione praedicta a Deo essent creati.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3229">
+            <lb ed="#V" n="3"/>Ad tertium autem iam responsum est, vbi
+            dixi<lb ed="#V" n="4" break="no"/>mus potestatem clauium esse ecclesiae traditam
+            <lb ed="#V" n="5"/>in perpetuum permansuram. Et ad quartum:
+            <lb ed="#V" n="6"/>vbi declarauimus quemadmodum Christiani
+            <lb ed="#V" n="7"/>omnes dicantur sacerdotes.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3p94t-Dd1e3243">
+          <head xml:id="ddsliv-a3p94t-Hd1e3245">Articulus 4</head>
+          <head xml:id="ddsliv-a3p94t-Hd1e3247" type="question-title">Utrum potestas iurisdictionis in utroque foro fuerit sic collata ecclesiae ut in toto corpore immediate resideat an vero in praelatis eius</head>
+          <p xml:id="ddsliv-a3p94t-d1e3250">
+            <lb ed="#V" n="8"/>ARTLCVLVS. IIII.
+            <lb ed="#V" n="9"/>Utrum potestas iurisdictionis m vtroque soro
+            <lb ed="#V" n="10"/>fuerit si collata ecclesiae ut in toto compore,
+            <lb ed="#V" n="11"/>mmmediate resideat an vere
+            <lb ed="#V" n="12"/>in pralatis eius.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3263">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="initial"/> Vanuis de potestate clauium
+            sa<lb ed="#V" n="14" break="no"/>cerdotali satis dictum sit, tamen
+            <lb ed="#V" n="15"/>de iurisdictione in vtroque foro
+            <lb ed="#V" n="16"/>dubium restat. Et ideo arguitur,
+            <lb ed="#V" n="17"/>quod eam Christus toti corpori
+            <lb ed="#V" n="18"/>ecclesiae immediate tradiderit, vt inde
+            deriua<lb ed="#V" n="19" break="no"/>retur ad praelatos. Potestas ciuilis gubernandi
+            <lb ed="#V" n="20"/>sese est in toto corpore reipublicae, quae potest
+            <lb ed="#V" n="21"/>regem eligere, vel se per alios magistratus
+            gu<lb ed="#V" n="22" break="no"/>bernare: atque hanc potestatem Deus iure
+            na<lb ed="#V" n="23" break="no"/>turae cuique reipublicc dedit: ergo simili
+            ra<lb ed="#V" n="24" break="no"/>tionc Christus vniuersae reipublicae
+            Christia<lb ed="#V" n="25" break="no"/>norum eandem contulit potestatem, &amp; non
+            <lb ed="#V" n="26"/>personis singulis.
+            <lb ed="#V" n="27"/>secundo arguitur. Concilium vniuersale
+            di<lb ed="#V" n="28" break="no"/>citur vniuersalem ecclesiam repraesentare:
+            er<lb ed="#V" n="29" break="no"/>go suam autoricatem non habet a Papa, sed a
+            <lb ed="#V" n="30"/>se, quasi illic assistant omnes Senatores, &amp;
+            Pro<lb ed="#V" n="31" break="no"/>curatores ecclesiae, per quam autoritatem
+            pos<lb ed="#V" n="32" break="no"/>sunt de legibus, &amp; magistratibus ecclesiae
+            dispo<lb ed="#V" n="33" break="no"/>nere, cui alludit verbum illud Christi ad
+            Pe<lb ed="#V" n="34" break="no"/>trum Matth. 18. Si te non audierit, dic ecclesiae,
+            <lb ed="#V" n="35"/>qua ratione videntur antistites appellari
+            praela<lb ed="#V" n="36" break="no"/>ti ecclesiae iuxta verbum lacobi, Infirmatur quis
+            <lb ed="#V" n="37"/>in vobis, inducat presbyteros ecclesiae: ergo
+            <lb ed="#V" n="38"/>Christus iurisdictionem hanc toti ecclesiae
+            im<lb ed="#V" n="39" break="no"/>mediate reliquit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3325">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, quia sacer cardinalium senatus
+            pa<lb ed="#V" n="41" break="no"/>pam creat, ergo nomine, &amp; autoritate
+            eccle<lb ed="#V" n="42" break="no"/>liae illud facit, si ergo autoritas creandi papam,
+            <lb ed="#V" n="43"/>qui est summum caput ecclesiae, est in tota
+            <lb ed="#V" n="44"/>ecclesia, penes ipsam est tota ecclesiastica
+            po<lb ed="#V" n="45" break="no"/>testas, &amp; iurisdictio, &amp; ab ipsa denuatur in
+            <lb ed="#V" n="46"/>personas.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3345">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod Christus nullibi
+            le<lb ed="#V" n="48" break="no"/>gitur toti ecclesiae congregationi vllam
+            contu<lb ed="#V" n="49" break="no"/>lisse potestatem, sed personis. Nihil hic
+            dice<lb ed="#V" n="50" break="no"/>re molimur de illa molesta lite, vtrum
+            conci<lb ed="#V" n="51" break="no"/>lium sit supra papam, quae causa est, vt nunquam
+            <lb ed="#V" n="52"/>concilia eo candore foeliciter celebrentur, quo
+            <lb ed="#V" n="53"/>antiquitus. Sed quia rerum consequentia hoc
+            <lb ed="#V" n="54"/>exposeit, ne clauium tractatus mutilus
+            ma<lb ed="#V" n="55" break="no"/>neat, quicquid sit de illa quaestione, pro nostra
+            <lb ed="#V" n="56"/>tenuitate subiectum proximum ecclesiasticae
+            <lb ed="#V" n="57"/>potestatis, &amp; iurisdictionis explorare
+            adorna<lb ed="#V" n="58" break="no"/>mus. Enimuero Gerson in tract. potestatis
+            ec<lb ed="#V" n="59" break="no"/>clesiasticae, quem imitatur Almain in suo libro
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="60"/>de comparatione papae, &amp; concilii cap. 6. atque
+            <lb ed="#V" n="61"/>ali fautores illius opinionis, quod concilium
+            <lb ed="#V" n="62"/>est supra papam, arbitrati suam opinionem ex
+            <lb ed="#V" n="63"/>hoc fundamento pendere, aiunt, potestatem
+            ec<lb ed="#V" n="64" break="no"/>clesi asticam iurisdictionis in vtroque foro
+            resi<lb ed="#V" n="65" break="no"/>dere in tota vniuersita e ecclesiae, hoc est, in
+            <lb ed="#V" n="66"/>toto corpore, quod aiunt categorematice
+            in<lb ed="#V" n="67" break="no"/>stur reipublicae ciuilis. Iure entm naturae
+            pote<lb ed="#V" n="68" break="no"/>stas regendi rempublicam in to'a ipsa est, &amp;
+            <lb ed="#V" n="69"/>in nullo seorsum membro, nisi ab ipsa eligaur,
+            <lb ed="#V" n="70"/>vt est videre in antiquo regimine Romanorum,
+            <lb ed="#V" n="71"/>&amp; nunc apud Venetos. Nisi quod illae, quae
+            repe<lb ed="#V" n="72" break="no"/>gubernantur, ipsum elegerunt, in quem suam
+            <lb ed="#V" n="73"/>transtulerunt autoritatem, quae iure haered
+            ta<lb ed="#V" n="74" break="no"/>rio perpetuo succederet in suam sobolem,
+            iu<lb ed="#V" n="75" break="no"/>xta tenorem. I. Quod principi placuit. ff de
+            con<lb ed="#V" n="76" break="no"/>stitu. princip. Sic ergo aiunt existere potestate
+            <lb ed="#V" n="77"/>in corpore ecclesiae immediate propter
+            ratio<lb ed="#V" n="78" break="no"/>nes, quas fecimus, &amp; alias eiusdem vigoris.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3420">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium tamen ad quaestionem tribus
+            <lb ed="#V" n="80"/>conclusionibus respondetur. Prima. Potestas
+            iu<lb ed="#V" n="81" break="no"/>risdictionis 'ecclesiasticae non residet in toto
+            <lb ed="#V" n="82"/>corpore immediate, sed in praelatis. Conclusio
+            <lb ed="#V" n="83"/>est Cardinalis a Turrecremata. 2. lib. sum.
+            ec<lb ed="#V" n="84" break="no"/>cles. C. 71. &amp; Caiet. in opusculo de
+            comparatio<lb ed="#V" n="85" break="no"/>ne papae, &amp; concilii. Et notandum est primo
+            <lb ed="#V" n="86"/>discrimen, illi enim dicunt, quod Christus
+            tra<lb ed="#V" n="87" break="no"/>didit hanc potestatem communitati ecclesiae,
+            <lb ed="#V" n="88"/>vt ipsa crearet praelatos, sicut Romani quibus
+            <lb ed="#V" n="89"/>regerentur. Nos autem dicimus e conuerso, quod
+            <lb ed="#V" n="90"/>Christus tanquam unicus rex regni coelorum,
+            <lb ed="#V" n="91"/>&amp; ecclesiae caput instituit petrum, &amp; apostolos.
+            <lb ed="#V" n="92"/>atque alios praelatos, per quos ipse gubernaret
+            <lb ed="#V" n="93"/>ecclesiam. Ad cuius probationem hoc
+            suppo<lb ed="#V" n="94" break="no"/>nendum est, quod ipsi etiam admittunt: nempe,
+            <lb ed="#V" n="95"/>hanc potestatem non conuenire ecclesiae iure
+            <lb ed="#V" n="96"/>naturali, aut humano, sed solo diuino per
+            Chri<lb ed="#V" n="97" break="no"/>stum: nam psalm. 2. ait ipse. Ego autem
+            consti<lb ed="#V" n="98" break="no"/>tutus sum rex ab eo super Sion montem
+            san<lb ed="#V" n="99" break="no"/>ctum eius, id est, vnicus rex super vniuersalem
+            <lb ed="#V" n="100"/>ecclesiam. Et psal. 109. Iurauit Dominus, &amp; non
+            <lb ed="#V" n="101"/>poenitebit eum, Tu es sacerdos in aeternum
+            se<lb ed="#V" n="102" break="no"/>cundum ordinem Melchisedech.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3476">
+            Vnde pau. ad
+            <lb ed="#V" n="103"/>Heb. 7. probat Chrittum vnicum esse
+            sacerdo<lb ed="#V" n="104" break="no"/>tem ecclesiae, a quo omne sacerdotium, &amp;
+            sacri<lb ed="#V" n="105" break="no"/>ficium deriuatur. Et ideo ait, quod alii sacerdotes
+            <lb ed="#V" n="106"/>sine iuteiurando facti sunt, Christus autem cum
+            <lb ed="#V" n="107"/>iureiurando: quia in aeternum erat
+            permansu<lb ed="#V" n="108" break="no"/>rus. Idemque cap. 8. &amp; 9. prosequitur
+            osten<lb ed="#V" n="109" break="no"/>dens Christum esse vnicum Pontificem
+            futuro<lb ed="#V" n="110" break="no"/>rum bonorum: hoc est, per cuius sacrificium,
+            <lb ed="#V" n="111"/>&amp; sacramenta obuentura nobis sunt
+            supercoe<lb ed="#V" n="112" break="no"/>lestia bona. Atque adeo psalmo 44. Propterea
+            <lb ed="#V" n="113"/>vnxit te Deus tuus oleo laetitiae prae
+            consorti<lb ed="#V" n="114" break="no"/>bus seu prae participibus tuis, vbi denotatur
+            <lb ed="#V" n="115"/>omnes sacerdotes, &amp; ecclesiae antistites de eius
+            <lb ed="#V" n="116"/>sacerdotio participare, secundum illud
+            Aposto<lb ed="#V" n="117" break="no"/>li ad Coloss 2. qui elt caput omnis principatus,
+            <lb ed="#V" n="118"/>&amp; potestatis, quae est in
+            ecclesia<lb ed="#V" n="119" break="no"/>Hoc ergo supposito sic arguitur. Ecclesia non
+            <lb ed="#V" n="120"/>habet potestatem iurisdictionis, nisi a solo
+            <lb ed="#V" n="121"/>Christo: Christus autem nullibi legitur cam
+            <lb ed="#V" n="122"/>tradidisse corpori ecclesiae, sed personis, &amp; prae
+            <lb ed="#V" n="123"/>tatis. ergo in ipsis est immediate. Probatur
+            mi<pb ed="#V" n="369-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>aer, quia singulariter Petro dictum est. Tibi
+            <lb ed="#V" n="2"/>dabo claues regni caelorum, Quodcunque
+            sol<lb ed="#V" n="3" break="no"/>ueris, &amp;c. Et Ioan. vlt. propter singularem
+            amo<lb ed="#V" n="4" break="no"/>rem, quo eum Petrus diligebat, atque adeo ob
+            <lb ed="#V" n="5"/>singularem dignitatem et singulariter dixit,
+            <lb ed="#V" n="6"/>Pasce oues meas, vbi caput eum ecclesiae
+            con<lb ed="#V" n="7" break="no"/>stituit. Quare &amp; illi pollicitus est dicens, Ego
+            <lb ed="#V" n="8"/>orabo pro te, vt non deficiat fides tua:
+            nem<lb ed="#V" n="9" break="no"/>pe, quia super eius fidem praedixerat, se
+            extru<lb ed="#V" n="10" break="no"/>cturum ecclesiam. Et ad apostolos
+            singulari<lb ed="#V" n="11" break="no"/>ter ait, Quaecunque solueritis super terram, &amp;c.
+            <lb ed="#V" n="12"/>&amp;, Quorum remiseritis, &amp;c. ergo omnem
+            iuris<lb ed="#V" n="13" break="no"/>dictionem eis tribuit, atque eius successoribus,
+            <lb ed="#V" n="14"/>iuxta verbum citatum Paul. Ipse dedit
+            aposto<lb ed="#V" n="15" break="no"/>los quosdam alios prophetas, &amp;c. in opus
+            mi<lb ed="#V" n="16" break="no"/>nisterii: hoc est, vt essent eius ministri.
+            Qua<lb ed="#V" n="17" break="no"/>re Paul. 1. Corinth. 4 non dixit cos fuisse
+            mi<lb ed="#V" n="18" break="no"/>nistros ecclesiae, sed Christi.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3565">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Secundo, id maxime confirmatur ex illo
+            <lb ed="#V" n="20"/>Ioann. 15. Non vos me clegistis, sed ego
+            ele<lb ed="#V" n="21" break="no"/>gi vos, &amp; posui vos vt eatis, &amp; fructum
+            af<lb ed="#V" n="22" break="no"/>feratis, &amp;c. quasi dicat, non sicut res
+            publi<lb ed="#V" n="23" break="no"/>ca ciuilis suum eligit regem, vos me elegistis,
+            <lb ed="#V" n="24"/>sed ego, qui ex me habeo regiam
+            sacerdota<lb ed="#V" n="25" break="no"/>lemque potestatem, elegi vos, vt meam
+            cola<lb ed="#V" n="26" break="no"/>tis ecclesiam, &amp; fructu germinare faciatis.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3586">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Atque hoc inde confirmatur, quod legitur
+            <lb ed="#V" n="28"/>Marci. 3. ipse ad se lngulariter duodecim
+            vo<lb ed="#V" n="29" break="no"/>cauit, quos fecit, vt essent apostoli, quibus
+            <lb ed="#V" n="30"/>ait loann, 20. Data est mihi potestas in
+            cae<lb ed="#V" n="31" break="no"/>lo &amp; in terra: sicut misit me viuens pater, &amp;
+            <lb ed="#V" n="32"/>ego mitto vos, Accipite spiritum sanctum, &amp;c.
+            <lb ed="#V" n="33"/>Certe nescio quid clarius. Perinde est, acsi
+            di<lb ed="#V" n="34" break="no"/>xisset, sicut ego a nulla republica potestatem
+            <lb ed="#V" n="35"/>habeo, sed caelitus mihi data est: ita neque
+            <lb ed="#V" n="36"/>mei ministri ab ecclesia debent potestatem
+            ali<lb ed="#V" n="37" break="no"/>quam recipere, sed a me ipso. Et ideo quae
+            <lb ed="#V" n="38"/>data est mihi potestas ego eam do vobis,
+            Ac<lb ed="#V" n="39" break="no"/>cipite spiritum sanctum: accipere autem
+            spiri<lb ed="#V" n="40" break="no"/>tum sanctum non est totius corporis ecclesiae,
+            <lb ed="#V" n="41"/>sed personale beneficium. Enimuero quia
+            spi<lb ed="#V" n="42" break="no"/>ritus sanctus est in personis, ideo est in
+            eccle<lb ed="#V" n="43" break="no"/>sia, &amp; non econuerso. Quare in Pentecoste
+            <lb ed="#V" n="44"/>apostoli tanquam singulares personae, &amp; Dei
+            <lb ed="#V" n="45"/>ministri acceperunt ab ipso, &amp; non ab
+            eccle<lb ed="#V" n="46" break="no"/>sia spiritum sanctum. Atque hinc sumitur
+            <lb ed="#V" n="47"/>quartum argumentum. Sacerdotes ecclesiae
+            <lb ed="#V" n="48"/>instituuntur per sacramentum ordinis, quo
+            <lb ed="#V" n="49"/>confertur gratia, gratiam autem ecclesia non
+            <lb ed="#V" n="50"/>confert: sed Christus per virtutem
+            sacramen<lb ed="#V" n="51" break="no"/>torum, atque adeo non ecclesia, sed Christus,
+            <lb ed="#V" n="52"/>qui est author gratiae, per suos proprios
+            mini<lb ed="#V" n="53" break="no"/>stros instituit sacerdotes, atque imprimit
+            cha<lb ed="#V" n="54" break="no"/>racterem, qui est consecrandi tacultas &amp; clauium
+            <lb ed="#V" n="55"/>potestas: ergo eadem ratione qua gratia, &amp; vt
+            <lb ed="#V" n="56"/>artic. praecedenti diximus, character non est
+            <lb ed="#V" n="57"/>in tota ecclesia, sed in personis, quibus
+            Chri<lb ed="#V" n="58" break="no"/>stus &amp; gratiam confert, &amp; characterem
+            impri<lb ed="#V" n="59" break="no"/>mit, colligitur vt iurisdictionem, que ad eandem
+            <lb ed="#V" n="60"/>clauium functionem est necessaria, non toti
+            ec<lb ed="#V" n="61" break="no"/>clesir, sed cerus personis tribuerit. Profecto
+            <lb ed="#V" n="62"/>est magnum argumeatum, quod si character
+            <lb ed="#V" n="63"/>conscerandi corpus verum, (quod manifestum
+            <lb ed="#V" n="64"/>et) noa sit in toto corpore ecclesiae, led in per
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sonis: ita &amp; iurisdictio non sit nisi in
+            perso<lb ed="#V" n="66" break="no"/>nis, quandoquidem corpus mysticum super
+            ve<lb ed="#V" n="67" break="no"/>rum est fundatum. Vt autem res apertius
+            pa<lb ed="#V" n="68" break="no"/>teat: arguitur sic quinto. Christus non solum
+            <lb ed="#V" n="69"/>in terris agens, sed &amp; nunc de caelo ecclesiam
+            <lb ed="#V" n="70"/>suam gubernat, quam ipse fundauit, iuxta
+            il<lb ed="#V" n="71" break="no"/>lud, Ecce ego vobiscum sum vsque ad
+            consum<lb ed="#V" n="72" break="no"/>mationem seculi: dum autem vitam in terris
+            <lb ed="#V" n="73"/>degebat, praelati non habebant authoritat em
+            <lb ed="#V" n="74"/>ab ecclesia, sed ab ipso tanquam ab aut hore eius
+            <lb ed="#V" n="75"/>&amp; fundatore. Quare Paulus vt dictum est ad
+            Ga<lb ed="#V" n="76" break="no"/>lat. 1. ait non fuille ab hominibus nec per
+            ho<lb ed="#V" n="77" break="no"/>mines apostolum, sed a Chritto.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3702">
+            Quocirca in
+            <lb ed="#V" n="78"/>apostolorum praefatione non dicuntur vicarii
+            <lb ed="#V" n="79"/>ecclesiae, sed ipsius Christi. Q uos operis tui
+            <lb ed="#V" n="80"/>(hoc est, functionis lux) eidem (scilicet
+            eccle<lb ed="#V" n="81" break="no"/>six) contulisti prresse pastores: ergo sicut
+            illi<lb ed="#V" n="82" break="no"/>co post ascensum in caelum per suos ipse
+            apne<lb ed="#V" n="83" break="no"/>stolos, &amp; per quos illic constituebant
+            episco<lb ed="#V" n="84" break="no"/>pos, regebat ecclesiam, ad quod munus
+            obeun<lb ed="#V" n="85" break="no"/>dum misit eis spiritum sanctum, pari nunc
+            for<lb ed="#V" n="86" break="no"/>ma per apostolorum succeslores episcopos, &amp;
+            <lb ed="#V" n="87"/>per discipulorum succeslores presbyteros, quos
+            <lb ed="#V" n="88"/>ipse elegit, ecclesiam gubernat: non ergo
+            pote<lb ed="#V" n="89" break="no"/>stas iurisdictionis descendit ab ecclesia
+            imme<lb ed="#V" n="90" break="no"/>diate, sed a Christo. Atque hie perspiciendum
+            <lb ed="#V" n="91"/>est discrimen inter republicam ciuilem, &amp;
+            ec<lb ed="#V" n="92" break="no"/>clesiae: quod in republica ciuili nullus fuit a
+            prin<lb ed="#V" n="93" break="no"/>cipio rex, cui competeret dominium, sed
+            respu<lb ed="#V" n="94" break="no"/>blica creauit suum regem, quae poterat per
+            a<lb ed="#V" n="95" break="no"/>lios a se creatos magistratus administrari.
+            Ec<lb ed="#V" n="96" break="no"/>clesiae vero Christus per se fuit rex a patre con
+            <lb ed="#V" n="97"/>stitutut, ut in psalm, citato ait Dauid. Quare
+            si<lb ed="#V" n="98" break="no"/>cut in familia domestica non residet
+            auchoritas<lb ed="#V" n="99" break="no"/>gubernandi domum, sed in patrefamilias, &amp; aliis
+            <lb ed="#V" n="100"/>oeconomis, &amp; ministris, quos ipse voluerit
+            eli<lb ed="#V" n="101" break="no"/>gere: ita &amp; Christus regit suam familiam, cui
+            <lb ed="#V" n="102"/>non dedit iurisdictionem sed ministris quos
+            ip<lb ed="#V" n="103" break="no"/>se elegit tanquam eius prasidentes. Accedit sexto,
+            <lb ed="#V" n="104"/>vt ait Turrecremata, quod si Christus potestatem
+            <lb ed="#V" n="105"/>ecclesiasticam ecclesiae contulisset, consequens
+            <lb ed="#V" n="106"/>fieret illam residere in tota congrepatione. s
+            <lb ed="#V" n="107"/>in lacis opificibus in muliercuhs, &amp; pueris, &amp;
+            <lb ed="#V" n="108"/>quod concilium vice omnium congregaretur, lieut
+            sena<lb ed="#V" n="109" break="no"/>tores nomine totius ciuitatis aut regni, &amp;
+            cardi<lb ed="#V" n="110" break="no"/>nales per potestate omnium eligerent Papam,
+            <lb ed="#V" n="111"/>quod certe multis nominibus est ablurdem,
+            <lb ed="#V" n="112"/>Primum, quia cum in republica sint multi
+            in<lb ed="#V" n="113" break="no"/>habiles ad exercenda ecclesiastica officia,
+            mulie<lb ed="#V" n="114" break="no"/>res enim non possunt esse presbiterae, sicut in
+            ci<lb ed="#V" n="115" break="no"/>uili republica possunt esse reginae, &amp; pueri
+            re<lb ed="#V" n="116" break="no"/>ges, in decor um esset toti ecclesiae illam
+            tommit<lb ed="#V" n="117" break="no"/>tere facultatem eligendi prae latos. Secundo, quia
+            <lb ed="#V" n="118"/>cum sit impossibile totum orbem, si totus
+            Chri<lb ed="#V" n="119" break="no"/>stianus esset, conuocare ad eligendum Papam,
+            <lb ed="#V" n="120"/>vana esset illa tam diffusa potestas. Tertio, quia
+            <lb ed="#V" n="121"/>tunc sequeretur, quod si papa &amp; episcopi
+            ali<lb ed="#V" n="122" break="no"/>quas leges ecclesialticas conderent, &amp; totus
+            po<lb ed="#V" n="123" break="no"/>pulus reclamaret, cum tanto excessu sit maior
+            <lb ed="#V" n="124"/>pars ceclesiae, llandum esset iudicio populi,
+            <lb ed="#V" n="125"/>quod praelati non habent iurisdictionem ab
+            <lb ed="#V" n="126"/>ecclesia, sed a Christo sunt populo Christiano
+            <lb ed="#V" n="127"/>praefecti. Scprimo &amp; poliremo avpuitur
+            ar<lb ed="#V" n="128" break="no"/>gumento Caictani. Si potestas ceclesiastica
+            <pb ed="#V" n="370-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>immediate esset in ecclesia, sequeretur, quod
+            <lb ed="#V" n="2"/>si tots ecclesiae, congregatio lancire vellet, vt
+            <lb ed="#V" n="3"/>ecclesia non gubernaretur per vnum
+            pontifi<lb ed="#V" n="4" break="no"/>cem, sed per duos, aut plures, vt dum
+            Ro<lb ed="#V" n="5" break="no"/>mana respublica per consules gubernabatur,
+            <lb ed="#V" n="6"/>&amp; nunc gubernantur Venetiae, id posset
+            face<lb ed="#V" n="7" break="no"/>re, quod esse haereticum, fautores ipsi
+            contta<lb ed="#V" n="8" break="no"/>riae opinionis concedunt.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3838">
+            Quocirca profecto
+            <lb ed="#V" n="9"/>non benc sibi consistant: nam si illa ratione
+            <lb ed="#V" n="10"/>concilium asserant supra Papam, vt
+            autho<lb ed="#V" n="11" break="no"/>ritas in tota ecclesia resideat, a qua pendet
+            <lb ed="#V" n="12"/>papa, consequens fit, vt ecclesia non
+            sittinsti<lb ed="#V" n="13" break="no"/>tuta instar repni, vt sit vna persona
+            supre<lb ed="#V" n="14" break="no"/>mum caput, sed ad modum antiquae Romae,
+            <lb ed="#V" n="15"/>&amp; illius reipublicae, quam. 5. Ethicor. Aristo.
+            <lb ed="#V" n="16"/>ait per optimatum potentiam tegi: quod
+            pro<lb ed="#V" n="17" break="no"/>fecto nemo Christianorum dicere audebit,
+            <lb ed="#V" n="18"/>nisi sit haereticus. Ex his ergo plane
+            colli<lb ed="#V" n="19" break="no"/>gitur appendix secunda conclusio.
+            Summam<lb ed="#V" n="20" break="no"/>ecclesiasticae potestatis primum contulit
+            Chri<lb ed="#V" n="21" break="no"/>stus Petro, tanquam eius vicario &amp; ecclesiae
+            <lb ed="#V" n="22"/>capiti, quod ipse constituit, a quo eiusque
+            suc<lb ed="#V" n="23" break="no"/>cessoribus in eadem sede, eadem iurisdictio
+            <lb ed="#V" n="24"/>in totam ecclesiasticam hierarchiam
+            deriua<lb ed="#V" n="25" break="no"/>tur. Quia vt patet Matth. 16. ei tanquam
+            ec<lb ed="#V" n="26" break="no"/>chsiae fundamento, quod sibi Christus
+            substi<lb ed="#V" n="27" break="no"/>tuit, plenariam pollicitus est clauium
+            potesta<lb ed="#V" n="28" break="no"/>tem, quam Ioan. vltim. contulit, dum ter
+            pu<lb ed="#V" n="29" break="no"/>blice, &amp; iuridice interrogans an se plus
+            omni<lb ed="#V" n="30" break="no"/>bus diligeret, quasi rogaret, an omnium esset
+            <lb ed="#V" n="31"/>dignissimus, qui omnium esset caput, dixit,
+            <lb ed="#V" n="32"/>Pasce agnos meos. Hanc vero conclusionem
+            <lb ed="#V" n="33"/>non intendimus hic multis comprobare, esset
+            <lb ed="#V" n="34"/>enim magnam rerum sy loam commouere, sed
+            <lb ed="#V" n="35"/>cam in hanc coasequentiam adiecimus, quod.
+            <lb ed="#V" n="36"/>ecclesiastica potestas non in tota ecclesiae
+            com<lb ed="#V" n="37" break="no"/>munitate, sed in personis resider. Dum
+            au<lb ed="#V" n="38" break="no"/>tem dicimus, a petro deriuari omnem
+            eccle<lb ed="#V" n="39" break="no"/>siasticam potestatem, non intelligimus in
+            re<lb ed="#V" n="40" break="no"/>liquos apostolos, iam enim supra articul. 2.
+            <lb ed="#V" n="41"/>adstruximus apostolos immediate a Christo
+            <lb ed="#V" n="42"/>omnem iurisdictionem accepisse gubernandi
+            <lb ed="#V" n="43"/>orbem. Sed tamen nullum praeter Petrum
+            <lb ed="#V" n="44"/>reliquit successorem, vt per suam
+            authorita<lb ed="#V" n="45" break="no"/>tem, &amp; episcopi omnes &amp; clerus ab vna sede
+            <lb ed="#V" n="46"/>Petri illam recipiunt.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3923">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Caue tamen ne subinde hinc elicias
+            episco<lb ed="#V" n="48" break="no"/>t pos &amp; presbyteros esse de iure positiuo: sunt
+            <lb ed="#V" n="49"/>i enim, vt paulo ante diximus, de iure diuino.
+            <lb ed="#V" n="50"/>Quare papa facere nequit, vt nulli sint
+            episco<lb ed="#V" n="51" break="no"/>pi in ecclesia, aut sacerdotes. Sed tamen
+            dici<lb ed="#V" n="52" break="no"/>tur iurifdictio a papa deriuari: quia per ipsum
+            <lb ed="#V" n="53"/>episcopi singuli, suis dioecesibus mancipantur,
+            <lb ed="#V" n="54"/>&amp; presbyteri suis paroecis.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e3944">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> At dum de subiecto iurisdictionis loquimur,
+            <lb ed="#V" n="56"/>quam dicimus absque sacerdotali charactere
+            <lb ed="#V" n="57"/>reperiri dubitatio se insinuat, vtrum omnibus
+            <lb ed="#V" n="58"/>possit Christian s conuenire. Et quidem de
+            vi<lb ed="#V" n="59" break="no"/>ris pro constanti relinquitur, quippe cum
+            epi<lb ed="#V" n="60" break="no"/>scopus antequam ordinetur, iuris dictionem
+            ha<lb ed="#V" n="61" break="no"/>beat indulgentias conferendi, &amp; excommuni.
+            <lb ed="#V" n="62"/>candi, atque adeo sub censura
+            excommunica<lb ed="#V" n="63" break="no"/>tionis leges &amp; praecepta ferendi. Certum
+            quo<lb ed="#V" n="64" break="no"/>que est viros omnes, nisi aliqua sint
+            ecclesiasti<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ca lege prohibiti, ad sacerdotium, &amp;
+            episcopa<lb ed="#V" n="66" break="no"/>tum assumi posse.
+            <lb ed="#V" n="67"/>Sed de toemineo sexu quaestio nos
+            interpel<lb ed="#V" n="68" break="no"/>lat, vtrum fit capax spiritualis potestatis
+            etcle<lb ed="#V" n="69" break="no"/>fiasticae. Nam vtrinque nos admonet raulust
+            <lb ed="#V" n="70"/>dum ex vna parte ad Galat. 3. ait, quod in
+            <lb ed="#V" n="71"/>Christo Iesu non est ludaeus nec Graecus, non
+            <lb ed="#V" n="72"/>est seruus nec liber, non est masculus nec
+            toe<lb ed="#V" n="73" break="no"/>mina. Ex altera vero. 1. Corinth. 14. ait
+            Mulie<lb ed="#V" n="74" break="no"/>res in ceclesia taceant, non enim permittitur
+            <lb ed="#V" n="75"/>eis loqui, sed subditas esse: si quid autem volunt
+            <lb ed="#V" n="76"/>discere, domi viros suos interrogent: turpe enim
+            <lb ed="#V" n="77"/>est mulieri loqui in ecclesia. Et nequis
+            arbitre<lb ed="#V" n="78" break="no"/>tur, suum, non Dei, praeceptum esse, subdit.
+            Si<lb ed="#V" n="79" break="no"/>quis videtur propheta esse aut spiritualis,
+            co<lb ed="#V" n="80" break="no"/>gnoscat quae scribo, quoniam Domini suae
+            <lb ed="#V" n="81"/>mandata. De hac quaestione omnes consentiunt,
+            <lb ed="#V" n="82"/>mulierem non posse potestatem ordinis suscipe
+            <lb ed="#V" n="83"/>re, vt ait Sanctus Thomas d. 25. q. 2. Id quod ibidem inter
+            <lb ed="#V" n="84"/>agendum de ordine examinandum est: quia illa
+            <lb ed="#V" n="85"/>cit potestas immediate aperiendi regnum
+            cae<lb ed="#V" n="86" break="no"/>lorum. Sed de iurisdictione subdit ibidem in so
+            <lb ed="#V" n="87"/>luione. narg. quod Abbatissaeae non habent
+            lurisdi<lb ed="#V" n="88" break="no"/>dionem ordinariam, sed quasi commissarium
+            <lb ed="#V" n="89"/>propter periculum eohabitationis virorum, &amp;
+            <lb ed="#V" n="90"/>mulierum. Et dist. 9. q. 1. artic. 1. quaestiunc. 3. ad
+            <lb ed="#V" n="91"/>quartum ait quod cum mulier secundum
+            Apo<lb ed="#V" n="92" break="no"/>stolum sit in statu subied ionis, non potest
+            habe<lb ed="#V" n="93" break="no"/>re aliquam iurisdictionem spiritualem, quia
+            <lb ed="#V" n="94"/>et am secundum philoso. 8. Ethicor. Corruptio
+            <lb ed="#V" n="95"/>vrbanitatis est, quando ad mulierem peruenit
+            <lb ed="#V" n="96"/>dominium. Vnde mulier neque habet clauem
+            <lb ed="#V" n="97"/>ordinis, nec clauem iurisdictionis, sed mulieri,
+            <lb ed="#V" n="98"/>inquit, committitur aliquis vsus clauium, sicut
+            <lb ed="#V" n="99"/>habere correptionem in subditas mulieres
+            pto<lb ed="#V" n="100" break="no"/>pter periculum, quod imminere posset. Sub
+            <lb ed="#V" n="101"/>hoc ergo moderamlne constituitur tertia
+            con<lb ed="#V" n="102" break="no"/>clusio. Mulier non potest in dignitate constitui
+            <lb ed="#V" n="103"/>cui sit spiritualis iurisdictio annexa. Hoc enim
+            <lb ed="#V" n="104"/>videtur paul. loco citato commonere. Et
+            praete<lb ed="#V" n="105" break="no"/>rea. 1. ad Timot. 2. vbi ait, Mulier in filentio di
+            <lb ed="#V" n="106"/>scat cum omni subiectione: docere autem
+            mu<lb ed="#V" n="107" break="no"/>lierem non permitto, nec dominari in virum,
+            <lb ed="#V" n="108"/>sed esse in silentio. Quanuie hic non fiat mentio
+            <lb ed="#V" n="109"/>ecclesiae, nec iurisdictionis simpliciter, sed in
+            <lb ed="#V" n="110"/>virum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4070">
+            Et confirmatur conclusio ratione: quia
+            <lb ed="#V" n="111"/>potestas iurisdictionis licet non sit immediate
+            <lb ed="#V" n="112"/>potestas clauium: hoc est, remittendi peccatam,
+            <lb ed="#V" n="113"/>ordinatur tamen ad illam, imo ex illa ortum
+            <lb ed="#V" n="114"/>habet: atque adeo sicut mulier non potest
+            ha<lb ed="#V" n="115" break="no"/>bere potestatem urdinis, fit vt nec ei compruat
+            <lb ed="#V" n="116"/>habere iurisdictionem spiritualem. Serundo,
+            <lb ed="#V" n="117"/>quia potestas iurisdictionis pertinet ad
+            digoi<lb ed="#V" n="118" break="no"/>tatem sponsi ecclesiae, qualis suit Christus: cum
+            <lb ed="#V" n="119"/>ergo sexus foemineus fit natura sua virili
+            sub<lb ed="#V" n="120" break="no"/>ditus, iuxta illud Genes. 3. sub viri potestate
+            <lb ed="#V" n="121"/>oris, mulierem non decet praeeminentia illa, vt
+            <lb ed="#V" n="122"/>vim habebat coactiuam spiritualem. Tertio,
+            <lb ed="#V" n="123"/>quia iurisdictionis vsus requirit scientiam:
+            mu<lb ed="#V" n="124" break="no"/>lierem autem non condecet literis vacare, vt
+            theolo<lb ed="#V" n="125" break="no"/>giam vel iura discat: quare neque decorum est, neqy
+            <lb ed="#V" n="126"/>vero totum in dignitate illas constituere, cui
+            nu<lb ed="#V" n="127" break="no"/>risdictio spiritualium annexa sit, vnde animarum
+            <lb ed="#V" n="128"/>salus pendc.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4112">
+            Quartum argumentum
+            prosc<pb ed="#V" n="370-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>so magoi ponderls est, quod neque Christus
+            <lb ed="#V" n="2"/>neque subinde ecclesia talem dignitatem mulieri
+            <lb ed="#V" n="3"/>commisit, vt optime Innocent. 3. cap. Noua.
+            <lb ed="#V" n="4"/>de poenit. &amp; remissio. adnotauit, vbi, ait, noua,
+            <lb ed="#V" n="5"/>&amp; inaudita esse, quod abbatissae moniales
+            be<lb ed="#V" n="6" break="no"/>nedicant, aut confestiones audiant, aut
+            prae<lb ed="#V" n="7" break="no"/>dicent: cum beatislima virgo Maria dignior
+            <lb ed="#V" n="8"/>&amp; excellentior fuerit apostolis vniuersis: cui
+            <lb ed="#V" n="9"/>tamen dominus claues repni caelorum non
+            com<lb ed="#V" n="10" break="no"/>misit: quo vtique exemplo quantunuis in
+            ec<lb ed="#V" n="11" break="no"/>cletia mulieres praecesserint sanctitate
+            ptaecla<lb ed="#V" n="12" break="no"/>ristmae, nunquam illis fuit potestas clauium
+            <lb ed="#V" n="13"/>commissa. Vnde Ambrosius in lib. quaestionum
+            <lb ed="#V" n="14"/>noui &amp; vet, testa. &amp; refertur cano. Mulierem.
+            <lb ed="#V" n="15"/>3j. quest. 5. ait, quod mulierem constat
+            nul<lb ed="#V" n="16" break="no"/>lam habere authoritatem, neque iudicare
+            pos<lb ed="#V" n="17" break="no"/>se. Et cap. Dilecta. de maior. &amp; obed. cauetur,
+            <lb ed="#V" n="18"/>quod excommunicare non valet. Atqui in
+            <lb ed="#V" n="19"/>eadem sententia sunt cum D. Thoma
+            Theo<lb ed="#V" n="20" break="no"/>logi. vt Durand. dist. 19. quaest. 1. &amp; Paludan.
+            <lb ed="#V" n="21"/>cad. dist. quaest. 2. &amp; Syluest. verb. Abbatista.
+            <lb ed="#V" n="22"/>paragr. 1. Atqui. dis. 32. can. Mulieres, qui est
+            con<lb ed="#V" n="23" break="no"/>cilii Laodicensis, fit mentio mulierum, quas
+            Grae<lb ed="#V" n="24" break="no"/>ci presbyteras vocant: id est matronas viduas,
+            <lb ed="#V" n="25"/>quibus forsan aliqua iurisdictio spiritualis con
+            <lb ed="#V" n="26"/>mittebatut: quas concilium inhibet, tanquam
+            <lb ed="#V" n="27"/>ordinatas in ecclesia constitui.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4175">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Maius est prophetae
+            do<lb ed="#V" n="29" break="no"/>num, quam spiritualis iurisdictionis: sed ut. 4.
+            <lb ed="#V" n="30"/>Regum legitur, multae fuerunt mulieres
+            pro<lb ed="#V" n="31" break="no"/>phetissae.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4188">
+            Respondetur, quod prophetia neque
+            <lb ed="#V" n="32"/>est sacramentum, neque ad rem sacramentalem
+            sol<lb ed="#V" n="33" break="no"/>uendi, &amp; ligandi attinens: vt spiritualis
+            iurisdi<lb ed="#V" n="34" break="no"/>ctio. Hinc fit, quod Abbatissae, x aliae matres
+            <lb ed="#V" n="35"/>sanctimonialibus praefectae ratione officii
+            pote<lb ed="#V" n="36" break="no"/>statem non habent ponendi praecepta
+            spiri<lb ed="#V" n="37" break="no"/>tualia, sicut religiosorum praelati, sed tantum
+            <lb ed="#V" n="38"/>ciuilia, sicut matres familias. Discrimen autem
+            <lb ed="#V" n="39"/>hoc est huiusmodi. Principes seculares
+            pos<lb ed="#V" n="40" break="no"/>sunt praecepta ponere, quae obligent quidem
+            <lb ed="#V" n="41"/>sub reatu mortali, sed quia non sunt
+            spiritua<lb ed="#V" n="42" break="no"/>lium iudices, non est eorum facultas
+            decerne<lb ed="#V" n="43" break="no"/>re, vt suum praeceptum obliget sub reatu
+            mor<lb ed="#V" n="44" break="no"/>tali, aut veniali, sed tantum constituere opus
+            <lb ed="#V" n="45"/>in genere virtutis, cuius transgressio ex
+            natu<lb ed="#V" n="46" break="no"/>ra, &amp; quantitate, &amp; qualitate rei pensari
+            de<lb ed="#V" n="47" break="no"/>bet, sit ne mortalis, an venialis. Papa vero &amp;
+            <lb ed="#V" n="48"/>ecclesiastici praelati eo ipso, quod aliquid
+            prae<lb ed="#V" n="49" break="no"/>cipiunt sub sententia exconmmunicationis,
+            ni<lb ed="#V" n="50" break="no"/>si praeceptum contineat manifestum errorem,
+            <lb ed="#V" n="51"/>obligat quidem sub reatu mortali, &amp; tale est
+            <lb ed="#V" n="52"/>praeceptum praelati in ordine nostro, si
+            pona<lb ed="#V" n="53" break="no"/>tur in scriptis, licet non habeat adiunctam
+            cen<lb ed="#V" n="54" break="no"/>suram excommunicationis. Matrona ergo co,
+            <lb ed="#V" n="55"/>quod praeficitur monialibus, potestatem habet
+            <lb ed="#V" n="56"/>ponendi praecepta primi generis, sicut mater
+            <lb ed="#V" n="57"/>familias cui subditae tenentur obedire:
+            nem<lb ed="#V" n="58" break="no"/>pe, ne literas scribant, aut recipiant, aut cum
+            vi<lb ed="#V" n="59" break="no"/>ris loquantur, aut ad hortos exeant. Sed tamen
+            <lb ed="#V" n="60"/>ista praecepta ex natura rei aestimari debent sub
+            <lb ed="#V" n="61"/>quo reatu obligent, mortaline, an veniali.
+            Tan<lb ed="#V" n="62" break="no"/>tum enim ad custodiam domus coferre possent,
+            <lb ed="#V" n="63"/>vt eorum transgressio esset mortalis, &amp; tam
+            pa<lb ed="#V" n="64" break="no"/>rum, vt esset venialis. Similia enim praecepta
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>posset mater familias ponere suis filiis, licet in
+            <lb ed="#V" n="66"/>monaste rio vrgentior sit causa, &amp; mapis
+            obli<lb ed="#V" n="67" break="no"/>gent illa praecepta.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4271">
+            At uero ponere praeceptum
+            <lb ed="#V" n="68"/>more religiosorum, vt eo ipso, quod in
+            scri<lb ed="#V" n="69" break="no"/>ptis detur, intelligatur obligare ad mortale,
+            re<lb ed="#V" n="70" break="no"/>vera nequeunt ex facultate officii annexa. Nec
+            <lb ed="#V" n="71"/>de hoc vllo modo dubitandum est: quia earum
+            <lb ed="#V" n="72"/>praesectura non est sicut religiosorum: alioqui
+            <lb ed="#V" n="73"/>possent excommunicare, quod nullus
+            conce<lb ed="#V" n="74" break="no"/>dit, quia excommunicatio est priuatio
+            bono<lb ed="#V" n="75" break="no"/>rum spiritualium.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4291">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Quod si quis arguat, ratione voti moniales
+            <lb ed="#V" n="77"/>teneri praelatae parere etiam si spirituale
+            prae<lb ed="#V" n="78" break="no"/>ceptum ponat: nam si quis vouit alicui secula
+            <lb ed="#V" n="79"/>ri obedientiam obedire tenetur: maxime si
+            <lb ed="#V" n="80"/>Deo votum faciat obediendi homini.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4305">
+            Respon<lb ed="#V" n="81" break="no"/>detur, quod dum quis vouet obedientem esse
+            <lb ed="#V" n="82"/>alteri, non intelligitur, nisi prout moris est ob
+            <lb ed="#V" n="83"/>temperare, vel laicum laico, vel religiosum
+            re<lb ed="#V" n="84" break="no"/>ligioso. Ob id enim, quod quis voueat
+            obedi<lb ed="#V" n="85" break="no"/>re amico sua seculari, non propterea ille porett
+            <lb ed="#V" n="86"/>ponere ei spirituale praeceptum, vt episcopus.
+            <lb ed="#V" n="87"/>Pari ergo modo moniales vouent obedire prae
+            <lb ed="#V" n="88"/>latae secundum potestatem, quam ipsae habent
+            <lb ed="#V" n="89"/>praecipiendi.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4327">
+            Et confirmatur hoc, quia non
+            <lb ed="#V" n="90"/>sunt moniales in hac parte melioris
+            conditio<lb ed="#V" n="91" break="no"/>nis, quam religiosorum conuersi, quibus
+            ta<lb ed="#V" n="92" break="no"/>men nunquam spiritualium cura demandatur.
+            <lb ed="#V" n="93"/>Reliquit enim D. Franciscus inter sua statuta
+            <lb ed="#V" n="94"/>vt conuersi absque sacris ordinibus fieri
+            pos<lb ed="#V" n="95" break="no"/>sent Guardiani, qui ideo curam animarum
+            ha<lb ed="#V" n="96" break="no"/>bebant, &amp; subinde ceu episcopi electi non
+            or<lb ed="#V" n="97" break="no"/>dinati confessarios creare poterant, &amp; casus re
+            <lb ed="#V" n="98"/>seruare, a quibus nisi de sua licentia nemo
+            sub<lb ed="#V" n="99" break="no"/>ditorum valeret absolui: spiritualiaque
+            praece<lb ed="#V" n="100" break="no"/>pta ponere eademque sub censura
+            excommu<lb ed="#V" n="101" break="no"/>nicationis. At quamuis hoc autoritate Papae
+            <lb ed="#V" n="102"/>fieri poterat, tamen quia sapientes iudicatum
+            <lb ed="#V" n="103"/>est minime concedere, vt qui non haberent
+            po<lb ed="#V" n="104" break="no"/>testatem ad consecrandum corpus Christi
+            ue<lb ed="#V" n="105" break="no"/>rum, illam haberent ipiritualem curam erga
+            my<lb ed="#V" n="106" break="no"/>sticum, mos ille abolitus est.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4366">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Possunt idem eiusmodi praepositae si
+            ha<lb ed="#V" n="108" break="no"/>bent iurisdictionem in aliquos vassallos, eis
+            <lb ed="#V" n="109"/>praecipere sicut seculares, sicuti possunt
+            mulie<lb ed="#V" n="110" break="no"/>res esse reginae, quae est gubernatio
+            tempora<lb ed="#V" n="111" break="no"/>lis, non obstante verbo Aristotelis supra
+            cita<lb ed="#V" n="112" break="no"/>to, quod videtur esse corruptio reipublicae.
+            <lb ed="#V" n="113"/>Maxime si succedant iure haereditario, nam vt
+            <lb ed="#V" n="114"/>Iudic. 4. legitur, Debora iudicauit populum
+            <lb ed="#V" n="115"/>Israel. Posiunt itidem, vt ait Pahormit. iuxta
+            <lb ed="#V" n="116"/>glo. in-d cap. Delicta. praesentare ad beneficia,
+            <lb ed="#V" n="117"/>imo habet ibidem glossa, quod potest
+            Abba<lb ed="#V" n="118" break="no"/>tissa conferre ecclelias, &amp; beneficia sibi
+            sabdi<lb ed="#V" n="119" break="no"/>ta, atque idem Syluest. loco citato cum suo
+            Pa<lb ed="#V" n="120" break="no"/>norm. Tametsi de hoc non sim adeo certus, an
+            <lb ed="#V" n="121"/>habeant rat ionc officii, vel ex Papae commissio
+            <lb ed="#V" n="122"/>ne. Haec aute dicta sint quatenus iurisdictio
+            <lb ed="#V" n="123"/>ratione officii competit mulieribus. Quod
+            <lb ed="#V" n="124"/>quidem, vt verum dicam, non video esse
+            pla<lb ed="#V" n="125" break="no"/>ne de iure diuino: nam Paulus non prohibet
+            <lb ed="#V" n="126"/>mulieres nisi docere in ecclesia, quas iubet sub
+            <lb ed="#V" n="127"/>dicas esse viris.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4416">
+            Neque vero quod subdit, haec
+            <lb ed="#V" n="128"/>esse mandata diuina, sic intelligit esse de iure
+            <pb ed="#V" n="371-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>duino, vt non cadat dispensatio in illa. Scd
+            <lb ed="#V" n="2"/>haec omnia sunt de iure canonico, quod
+            eccle<lb ed="#V" n="3" break="no"/>sia tanquam verbis Pauli consent aneum statuit.
+            <lb ed="#V" n="4"/>Quapropter praedictam conclusionem sub illa
+            <lb ed="#V" n="5"/>limitatrone, ratione officii, constituimus: nam
+            <lb ed="#V" n="6"/>ex commissione non video cur non possint hanc
+            <lb ed="#V" n="7"/>habere potestatem constiruendi huiusmodi
+            prae<lb ed="#V" n="8" break="no"/>ce pra spiritualia. Non, inquam, video cur
+            Pro<lb ed="#V" n="9" break="no"/>uincialis vbi ei visum fuerit ad honorem domus,
+            <lb ed="#V" n="10"/>&amp; monialium expedire, non possit Priorissix, &amp;
+            <lb ed="#V" n="11"/>Abbatistis committere, vt possint huiusmodi
+            <lb ed="#V" n="12"/>praecepta spiritualia in graui necessitate
+            pone<lb ed="#V" n="13" break="no"/>re, citra tamen excommunicationis censuram:
+            <lb ed="#V" n="14"/>nam haec facultas nunquam mulieribus
+            com<lb ed="#V" n="15" break="no"/>missa est, nec eis committere decet. Tametsi
+            Pa<lb ed="#V" n="16" break="no"/>lud. loco citato, quia hoc est ius positiuum,
+            cen<lb ed="#V" n="17" break="no"/>seat eam quoque posse eis committi, cum com
+            <lb ed="#V" n="18"/>mittatur mere laico, vt dist. 22. videbimus.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4464">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Ad authoritatem ergo in contrarium allatam
+            <lb ed="#V" n="20"/>rauli ad Galat. 3. re pondetur, illud, quod in
+            <lb ed="#V" n="21"/>Christo Iesu non est ludaeus, nec Graecus,
+            ma<lb ed="#V" n="22" break="no"/>sculus, nec foemina, intelligi, quantum ad
+            susce<lb ed="#V" n="23" break="no"/>ptionem fidei, ad quam, cum vniuersos
+            morta<lb ed="#V" n="24" break="no"/>les obliget, absque vllo diserimine, omnis
+            ani<lb ed="#V" n="25" break="no"/>ma rationalis admittenda est.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4483">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum iam
+            respon<lb ed="#V" n="27" break="no"/>sum est, non esse simile de potestate ciuili, quae
+            <lb ed="#V" n="28"/>naturalis est, &amp; de ecclesiastica supra naturali,
+            <lb ed="#V" n="29"/>quam Christus tanquam per se ex illis per
+            <lb ed="#V" n="30"/>suos proprios ministros gubernat.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4497">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum de concilio, Cardinales
+            Turre<lb ed="#V" n="32" break="no"/>cremata, &amp; Caietanus locis citatis respondent e
+            <lb ed="#V" n="33"/>regione omnino ad Gersonem, &amp; alios. Qui
+            e<lb ed="#V" n="34" break="no"/>aim a parte concilij pugnant, dicunt papam a
+            <lb ed="#V" n="35"/>concilio recipere authoritatem. Cardinales
+            ve<lb ed="#V" n="36" break="no"/>ro supra citati dicunt e conuerso, quod
+            conci<lb ed="#V" n="37" break="no"/>lium recipit illam a Papa. Sed certe vtrumque
+            <lb ed="#V" n="38"/>(vt sub correctione ecclesiae, &amp; peritiorum
+            di<lb ed="#V" n="39" break="no"/>xerim) falsum apparet. Prior enim opinio
+            sa<lb ed="#V" n="40" break="no"/>tis est impugnata. Sed ne posterior censeatut
+            <lb ed="#V" n="41"/>vera: quoniam episcopi &amp; qui legitimae sunt
+            <lb ed="#V" n="42"/>personae concilii legitime congrepati
+            praesiden<lb ed="#V" n="43" break="no"/>te papa, aut eius legatis, eo iplo, quod sunt
+            epi<lb ed="#V" n="44" break="no"/>scopi per se habent, dum publica
+            autoritate<lb ed="#V" n="45" break="no"/>congregantur, authoritatem eccle siz, dicuti se
+            <lb ed="#V" n="46"/>natores in senatu. Quare nalla alia indigent
+            <lb ed="#V" n="47"/>rapae authoritate, nisi quod ipse sit praeses
+            tan<lb ed="#V" n="48" break="no"/>quam caput. Non quod ipsi episcopi sint
+            tan<lb ed="#V" n="49" break="no"/>quam procuratores totius ecclesiae recipientes
+            <lb ed="#V" n="50"/>autoritatem a toto populo, sed per
+            autorita<lb ed="#V" n="51" break="no"/>tem episcopalem, quam a Christo susceperunt,
+            <lb ed="#V" n="52"/>dum publico nomine congregantur habent
+            <lb ed="#V" n="53"/>authoritatem, quibus spiritus sanctus, vt
+            erra<lb ed="#V" n="54" break="no"/>re nequeant, assistit.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4553">
+            Quocirca quod
+            conci<lb ed="#V" n="55" break="no"/>lium dicitur vniuersalem ecclesiam
+            repraesen<lb ed="#V" n="56" break="no"/>tans, in antiquis conciliis non legitur, sed est
+            <lb ed="#V" n="57"/>nouum. Et ideo, vt verum sit, non debet accipi
+            <lb ed="#V" n="58"/>in eo sensu, quasi illic totus christianus
+            popu<lb ed="#V" n="59" break="no"/>lus per suos procuratores, &amp; legatos sit
+            congre<lb ed="#V" n="60" break="no"/>gatus, nam populus non habet talem
+            auto<lb ed="#V" n="61" break="no"/>ritatem coeundi in concilio per se, vel per
+            a<lb ed="#V" n="62" break="no"/>lios. Imo licet omnis populus reclamaret,
+            <lb ed="#V" n="63"/>posent episcopi cum Papa facere concilium.
+            <lb ed="#V" n="64"/>Sed quod ipsi soli per potestatem diuinam,
+            re<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>praesentant totam ecclesiam, vt possint
+            Chri<lb ed="#V" n="66" break="no"/>itianum populum cogere, vt sibi auscultent, &amp;
+            <lb ed="#V" n="67"/>parcant. Non ergo aliter concilium habet
+            <lb ed="#V" n="68"/>authoritatem a summo pontifice, quam quod
+            <lb ed="#V" n="69"/>episcopi creantut ab ipso. Et econtrario, si
+            ali<lb ed="#V" n="70" break="no"/>qua ratione concilium est supra Papam, non
+            <lb ed="#V" n="71"/>eit, quod ipse a concilio vllam recpiat
+            autori<lb ed="#V" n="72" break="no"/>tatem, sed quia omne membrum, etiam caput,
+            <lb ed="#V" n="73"/>est pars totius, &amp; ideo tenetur sare decreto, &amp;
+            <lb ed="#V" n="74"/>sententiae totius.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4600">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium eodem pacto respondetur, quod;
+            <lb ed="#V" n="76"/>licet cardinalium collegium eligat Papam,
+            ta<lb ed="#V" n="77" break="no"/>men cardinales non elieunt nomine totius
+            ec<lb ed="#V" n="78" break="no"/>clesiae, quasi totus populus habeat
+            authorita<lb ed="#V" n="79" break="no"/>tem eligendi Papam: sed quod et si electio ad
+            <lb ed="#V" n="80"/>omnes episcopos spectaret, tamen quia non
+            <lb ed="#V" n="81"/>possunt sine magno dispendio, &amp; multo
+            tempo<lb ed="#V" n="82" break="no"/>re conuenire, electio cardinalibus est com
+            mis<lb ed="#V" n="83" break="no"/>sa. Attamen Papa ab illo dum eligitur, nullam
+            <lb ed="#V" n="84"/>potestatem acquirit, sed a Christo, quia institui
+            <lb ed="#V" n="85"/>tur successor Petri.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3p94t-Dd1e4628">
+          <head xml:id="ddsliv-a3p94t-Hd1e4630">Articulus 5</head>
+          <head xml:id="ddsliv-a3p94t-Hd1e4632" type="question-title">Utrum quilibet sacerdos possit uti clave in quemlibet</head>
+          <p xml:id="ddsliv-a3p94t-d1e4635">
+            <lb ed="#V" n="86"/>ARTICVLVS. V.
+            <lb ed="#V" n="87"/>Uuuae quilibet sacerdos peffit
+            vei<lb ed="#V" n="88" break="no"/>clauo m quemlibet.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4644">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="initial"/> Andem quaeritur de vsu
+            cla<lb ed="#V" n="90" break="no"/>uium, &amp; arguitur, quod
+            porsit<lb ed="#V" n="91" break="no"/>vnusquilibet sacerdotum in
+            <lb ed="#V" n="92"/>quemlibet sua vti claue.
+            Sa<lb ed="#V" n="93" break="no"/>cerdotes a Christo
+            suscepe<lb ed="#V" n="94" break="no"/>runt authoritatem illo
+            ver<lb ed="#V" n="95" break="no"/>bo loan. 20. Quorum
+            re<lb ed="#V" n="96" break="no"/>miseritis &amp;c. vbi nulla est
+            <lb ed="#V" n="97"/>facta restrictio: ergo potest sacerdos vnum
+            quen<lb ed="#V" n="98" break="no"/>que; absoluere. Secundo arguitur. Si non
+            pos<lb ed="#V" n="99" break="no"/>set vnusquisque sacerdos omnes absoluere, hoc
+            <lb ed="#V" n="100"/>esset ex defectu iurisdictionis: sed maior est
+            defe<lb ed="#V" n="101" break="no"/>cus gratiae: quam iurisdictionis: quia vbi
+            Chri<lb ed="#V" n="102" break="no"/>stus dedit apostolis potestatem absoluendi
+            insut<lb ed="#V" n="103" break="no"/>flauit in eos spiritum sanctum: &amp; tamen mali
+            sacer<lb ed="#V" n="104" break="no"/>dotes posiunt absoluere: nam alias nemo
+            subdi<lb ed="#V" n="105" break="no"/>torum esset certus, an fuerit absolutus, cum
+            ne<lb ed="#V" n="106" break="no"/>mini constet suum sacerdotem esse in pratia:
+            <lb ed="#V" n="107"/>ergo &amp; sine iurisdicione an solutio erit valida.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4689">
+            <lb ed="#V" n="108"/>In contrarium est cap. Omnis vtriusque sexus.
+            <lb ed="#V" n="109"/>vbi prohibetur ne vllus sacerdos alienum
+            pa<lb ed="#V" n="110" break="no"/>rochianum, nisi de licentia sui sacerdotis
+            absol<lb ed="#V" n="111" break="no"/>uat. De isto vsu clauium, quoniam dist. 1. q. 5.
+            <lb ed="#V" n="112"/>multa, inter tracandum de ministris
+            sacramen<lb ed="#V" n="113" break="no"/>torum diximus, pauciora hic dicenda
+            super<lb ed="#V" n="114" break="no"/>sunt. Ad quaestionem ergo duabus
+            conclusioni<lb ed="#V" n="115" break="no"/>bus respondetur. Prima. Nullus sacerdos
+            abs<lb ed="#V" n="116" break="no"/>que potestate iurisdictionis potest vti claue
+            or<lb ed="#V" n="117" break="no"/>dinis absoluendo, aut ligando, Hanc
+            conclusio<lb ed="#V" n="118" break="no"/>nem art. 1. tetigimus, vbi dicebamus
+            characte<lb ed="#V" n="119" break="no"/>rem esse meram potentiam, quae agere non
+            po<lb ed="#V" n="120" break="no"/>test, nisi passum ei applicetur, vt agat:
+            subiici<lb ed="#V" n="121" break="no"/>tur autem per iurisdictionem sacerdoti
+            mate<lb ed="#V" n="122" break="no"/>ria, per quam ei subditi addicuntur. Si autem
+            <lb ed="#V" n="123"/>aliorum rationem desideres, haec est egregia,
+            <lb ed="#V" n="124"/>officium pastoris est ad salutem gregis oculate
+            <lb ed="#V" n="125"/>attendere: supremus autem ecclesiae pallor non
+            sus<pb ed="#V" n="371-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ficit toti ecclesiae prospicere, nisi singulis
+            dioe<lb ed="#V" n="2" break="no"/>cesibus episcopos praeficiat, neque episcopus
+            to<lb ed="#V" n="3" break="no"/>ti diaecefi, nisi parochiis parochiales
+            sacerdo<lb ed="#V" n="4" break="no"/>tes praeponat: cum ergo summa gregis notitia,
+            <lb ed="#V" n="5"/>&amp; iudicium per [confeftionem sacramentalem
+            <lb ed="#V" n="6"/>sumatur, in hoc sacramento praecipue decet, vt
+            <lb ed="#V" n="7"/>non sit liberum cuicunque ad quemcunque
+            sacer<lb ed="#V" n="8" break="no"/>dotem diseurrere, sed sit quisque suo proprio
+            al<lb ed="#V" n="9" break="no"/>ligatus, vt non nisi illi, vel de eius licentia
+            con<lb ed="#V" n="10" break="no"/>fiteatur: hoc autem ligamen fit per
+            iurisdictio<lb ed="#V" n="11" break="no"/>nem: ergo absque illa nemo sacerdotum potest
+            <lb ed="#V" n="12"/>quenquam absoluere. Multo ergo
+            congruen<lb ed="#V" n="13" break="no"/>tius in hoc foro necessaria est iurisdictiom, quam
+            <lb ed="#V" n="14"/>in exteriori, vbi tamen nullus sine
+            iurisdictio<lb ed="#V" n="15" break="no"/>ne potest quenquam iudicare. Quare licet
+            sa<lb ed="#V" n="16" break="no"/>cerdos non subditum absoluerit, nulla est
+            abso<lb ed="#V" n="17" break="no"/>lutio, nisi in articulo mortis.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4771">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Vtrum autem hoc fit de iure diuino, quod
+            <lb ed="#V" n="19"/>Armachanus libro. 11. negat, supra distinc. 18.
+            <lb ed="#V" n="20"/>quaestion. 4. articu. 2. discuslimus, concludentes
+            <lb ed="#V" n="21"/>hoc esse de iure diuino: cum Christus has
+            iu<lb ed="#V" n="22" break="no"/>risdictiones institnerit, contra quod ideo ius
+            <lb ed="#V" n="23"/>nulla consuetudine prescribitur. ca. Si
+            episco<lb ed="#V" n="24" break="no"/>pus. de poenitent. &amp; remiss. libr. 6. Cuncta illic,
+            <lb ed="#V" n="25"/>quae ad confessionem proprio sacerdoti
+            facien<lb ed="#V" n="26" break="no"/>dam attinent, elucidata sunt. Eadem ratione
+            <lb ed="#V" n="27"/>non potest sacerdos a casibus reseruatis aliquem
+            <lb ed="#V" n="28"/>absoluere, quia in hoc poenitens non est eius
+            <lb ed="#V" n="29"/>subditus. Et pari iure, nec potest
+            excommu<lb ed="#V" n="30" break="no"/>nicatum absoluere: quia priuatus est
+            sacra<lb ed="#V" n="31" break="no"/>mentis. Caeterum in omnes alios subditos
+            po<lb ed="#V" n="32" break="no"/>test claue sua vti. Et est stmilitudo in claue
+            ma<lb ed="#V" n="33" break="no"/>teriali, quae non potest aperire, nisi propriam
+            <lb ed="#V" n="34"/>seram: &amp; in causis naturalibus, quarum nulla
+            <lb ed="#V" n="35"/>potest agere, nisi in subiectam sibi materiam.
+            <lb ed="#V" n="36"/>Ignis non potest caelum inflammate, neque
+            ca<lb ed="#V" n="37" break="no"/>lot naturalis hominis ferrum digerere, quod
+            po<lb ed="#V" n="38" break="no"/>test calor struthionis. Quod si argumentum in
+            <lb ed="#V" n="39"/>contrarium sacerdotum veteris legis afferatur,
+            <lb ed="#V" n="40"/>vbi nulla erat iurisdictionis distinctio, nullum
+            <lb ed="#V" n="41"/>est, tum quod totus ille populus non habebat
+            <lb ed="#V" n="42"/>nisi vnicum templum instar vnius parochiae,
+            <lb ed="#V" n="43"/>tum praesertim, quod sacerdotes non habebant
+            <lb ed="#V" n="44"/>potestatem spiritualem soluendi, vel ligandi,
+            <lb ed="#V" n="45"/>vel excommunicandi.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4835">
+            <lb ed="#V" n="46"/>Secunda conclusio. Quanquam minister sit
+            <lb ed="#V" n="47"/>in peccato mortali, nihilominus iurisdictionem
+            <lb ed="#V" n="48"/>retinet, vt absoluere possit, nisi fuerit
+            schisma<lb ed="#V" n="49" break="no"/>ticus, vel haereticus, vel sus pensus, vel
+            degrada<lb ed="#V" n="50" break="no"/>tus, aut excommunicatus nominatim, vel
+            pro<lb ed="#V" n="51" break="no"/>pter manifestam clerici percussionem. Hanc
+            <lb ed="#V" n="52"/>conclusionem distin. 1. citata. articul. 5. &amp; 6.
+            la<lb ed="#V" n="53" break="no"/>tissime contra haereticos, &amp; contra
+            Armacha<lb ed="#V" n="54" break="no"/>num confirmauimus. Cum enim ministri non
+            <lb ed="#V" n="55"/>sint, per sacramentum proprij autores gratiae,
+            <lb ed="#V" n="56"/>sed Christus, eorum malitia non obstat
+            quomi<lb ed="#V" n="57" break="no"/>aus sacramentum fit validum. Quare bonitas
+            <lb ed="#V" n="58"/>morum ministri non est de essentia
+            sacramen<lb ed="#V" n="59" break="no"/>ti, iuxta sententiam Augustini
+            interpretantis<lb ed="#V" n="60" break="no"/>veibum Ioanais Matthae. 3. Ipse ( scilicet Chri
+            <lb ed="#V" n="61"/>ftus) est, qui baptizat. Quapropter licet
+            mi<lb ed="#V" n="62" break="no"/>nister gratia careat, virtute Christi per
+            sacra<lb ed="#V" n="63" break="no"/>mentum confertur.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4877">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> As vero quoniam iurisdidio, vt didum est,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>authoritate ecclesiae tribuitur ei, qui
+            episcopa<lb ed="#V" n="66" break="no"/>li ecclesiae, aut parochiae praeficitur, potest eadem
+            <lb ed="#V" n="67"/>ecclesia vsum eiusdem iurisdictionis ei
+            suspen<lb ed="#V" n="68" break="no"/>dere, vt facit in schismaticis haereticis, &amp;c.
+            <lb ed="#V" n="69"/>Quare licet attentent sacramentum
+            poeniten<lb ed="#V" n="70" break="no"/>tiae administrare, non valet sacramentum, nec
+            <lb ed="#V" n="71"/>absolutio tenet. Quod si arguas. Si attentent
+            <lb ed="#V" n="72"/>sacramentum eucharistiae conficere,
+            sacramen<lb ed="#V" n="73" break="no"/>tum tenet: ergo si absoluant: nam dicere ad
+            <lb ed="#V" n="74"/>hoc requiri iurisdictionem, non tamen illud,
+            <lb ed="#V" n="75"/>videtur principii petitio. Negatur tamen
+            con<lb ed="#V" n="76" break="no"/>sequentia, nec est petitio principii: quoniam
+            <lb ed="#V" n="77"/>in omni sacramento requiritur materia, &amp;
+            for<lb ed="#V" n="78" break="no"/>ma: &amp; in sacramento eucharistiae materia est
+            <lb ed="#V" n="79"/>duntaxat panis, &amp; vinum: quare nulla
+            iurisdi<lb ed="#V" n="80" break="no"/>ctio ad consecrandum requiritur. Materia
+            ve<lb ed="#V" n="81" break="no"/>ro poenitentiae est ipse poenitens, &amp; vbi suspendi
+            <lb ed="#V" n="82"/>tur iurisdictionis vsus, siue per suspensionem
+            sa<lb ed="#V" n="83" break="no"/>cerdotis, siue per excommunicationem
+            subdi<lb ed="#V" n="84" break="no"/>ti, subtrahitur materia necessaria sacramenti.
+            <lb ed="#V" n="85"/>Quare in sacramento poenitentiae vsus
+            iuris<lb ed="#V" n="86" break="no"/>dictionis est de essentia, non tamen in
+            sacra<lb ed="#V" n="87" break="no"/>mento eucharistiae, aut in caeteris.
+            Quapro<lb ed="#V" n="88" break="no"/>pter si quit sacerdotem non subditum
+            bapti<lb ed="#V" n="89" break="no"/>zet, quamuis si extra extremam necessitatem id
+            <lb ed="#V" n="90"/>faciat, peccet, nihilominus quia materia
+            legiti<lb ed="#V" n="91" break="no"/>ma est aqua, sacramentum tenet. Neque ob
+            <lb ed="#V" n="92"/>id solum quod characterem imprimit: nam
+            <lb ed="#V" n="93"/>etiam si extremam vnctionem administraret,
+            <lb ed="#V" n="94"/>esset valida, idque; quamuis esset suspensus, licet
+            <lb ed="#V" n="95"/>tunc grauius peccaret. Idem est si episcopus
+            <lb ed="#V" n="96"/>alienum subditum confirmaret, aut etiam
+            <lb ed="#V" n="97"/>ordinaret etiam si esset suspensus: quia in jis
+            <lb ed="#V" n="98"/>sacramentis materia, &amp; forma concurrunt.
+            <lb ed="#V" n="99"/>Neque consistunt in actu iudiciario, vbi
+            co<lb ed="#V" n="100" break="no"/>gnoscenda est causa, &amp; ferenda sententia: hac
+            <lb ed="#V" n="101"/>enim de causa in sacramento poenitentiae
+            v<lb ed="#V" n="102" break="no"/>sus iurisdictionis est de essentia. De his
+            au<lb ed="#V" n="103" break="no"/>tem quia in superioribus sunt elucidata,
+            sa<lb ed="#V" n="104" break="no"/>tis in praesentiarum.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4972">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igieur argumentum respon¬!
+            <lb ed="#V" n="106"/>detur, quod etsi in susceptione ordiaum
+            o<lb ed="#V" n="107" break="no"/>mnes susc piant potestatem ordinis, quae est
+            <lb ed="#V" n="108"/>potestas absoluendi, iuxta citatum verbum,
+            <lb ed="#V" n="109"/>Quorum remiseritis Reest nihilominus
+            ne<lb ed="#V" n="110" break="no"/>cessaria applicatio materiae quae fit per
+            iu<lb ed="#V" n="111" break="no"/>risdictionem, quae promissa est
+            singulari<lb ed="#V" n="112" break="no"/>ter Petro Matthz. 16. vt ab ipso in
+            om<lb ed="#V" n="113" break="no"/>nes descenderet.
+          </p>
+          <p xml:id="ddsliv-a3p94t-d1e4995">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur concesso, quod
+            <lb ed="#V" n="115"/>defectu iurisdictionis non potest quilibet
+            sa<lb ed="#V" n="116" break="no"/>cerdos quemlibet absoluere, sed negatur
+            con<lb ed="#V" n="117" break="no"/>sequentia dum infertur, tantum
+            impedimen<lb ed="#V" n="118" break="no"/>tum esse defectum gratiae. Nam etsi peius
+            <lb ed="#V" n="119"/>fit sacerdoti gratia, quam iurisdictione
+            ca<lb ed="#V" n="120" break="no"/>rere tamen administrationi sacramenti
+            iuris<lb ed="#V" n="121" break="no"/>dictio est necessaria potius, quam gratia ob
+            <lb ed="#V" n="122"/>rationem praedictam.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

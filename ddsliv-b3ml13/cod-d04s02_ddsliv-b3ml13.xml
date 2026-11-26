@@ -1,0 +1,1427 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 47, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 47, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="213-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3ml13"><!-- l4d47q1 -->
+        <head xml:id="ddsliv-b3ml13-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b3ml13-Hd1e103" type="question-title">De iudicantibus et iudicandis</head>
+        <p xml:id="ddsliv-b3ml13-d1e106">
+          <lb ed="#V" n="32"/>DE IVDICANTIBV
+          <lb ed="#V" n="33"/>&amp; iudicandis.
+          <lb ed="#V" n="34"/>DISTINCTIO. 47.
+          <lb ed="#V" n="35"/>QVAESTIO. I.
+        </p>
+        <div xml:id="ddsliv-b3ml13-Dd1e117">
+          <head xml:id="ddsliv-b3ml13-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b3ml13-Hd1e121" type="question-title">Utrum iudicium finale sit futurum</head>
+          <p xml:id="ddsliv-b3ml13-d1e124">
+            <lb ed="#V" n="36"/>ARTICVLVS I.
+            <lb ed="#V" n="37"/>Vtrum iudicium finale sit futurum.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e131">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="initial"/> Ostquam superiori
+            distinctio<lb ed="#V" n="39" break="no"/>ne eorum, quɇ iudicium
+            an<lb ed="#V" n="40" break="no"/>tecedent, tractatum absolui
+            <lb ed="#V" n="41"/>mus, subsequitur, ut in hac
+            <lb ed="#V" n="42"/>quadragesima septima de
+            iu<lb ed="#V" n="43" break="no"/>dicio ipso dicamus. Cuius
+            <lb ed="#V" n="44"/>duae erunt quaestiones, prior
+            <lb ed="#V" n="45"/>de iudicantibus, &amp; iudicandis, ac posterior de
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="46"/>eiusdem iudicii &amp; forma &amp; modo.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e156">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Quaeritur ergo primo tanquam omnium
+            fun<lb ed="#V" n="48" break="no"/>damentum, utrum generale iudicium sit
+            futu<lb ed="#V" n="49" break="no"/>rum. Et arguitur a parte negatiua. Legitur
+            <lb ed="#V" n="50"/>enim Naum. 1. Non consurget duplex
+            tribula<lb ed="#V" n="51" break="no"/>tio. Et secundum septuaginta interpretes. Non
+            <lb ed="#V" n="52"/>iudicabit dominus ait in idipsum.
+            Vnusquisq<lb ed="#V" n="53" break="no"/>autem in suo obitu iudicatur, &amp;
+            secundumsme<lb ed="#V" n="54" break="no"/>rita retributionem suscipit. Dixit quippe
+            do<lb ed="#V" n="55" break="no"/>minus latroni. Hodie mecum eris in paradiso.
+            <lb ed="#V" n="56"/>Et de epulone, ut una habet lectio. Mortuus est
+            <lb ed="#V" n="57"/>diues &amp; sepultus est in infernum, ergo nihil
+            a<lb ed="#V" n="58" break="no"/>lio generali iudicio opus est. Praesertim cum
+            <lb ed="#V" n="59"/>iudicium debeat sententiam antecedere, quae
+            ta<lb ed="#V" n="60" break="no"/>men in particularibus iudiciis ad singulos pro
+            <lb ed="#V" n="61"/>fertur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e193">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur: Si necessarium esset
+            gene<lb ed="#V" n="63" break="no"/>rale iudicium, id maxime propter corpora quae
+            <lb ed="#V" n="64"/>tunc resurgent, ad corpora uero non pertinet
+            <lb ed="#V" n="65"/>meritum &amp; demeritum, quia non sunt nisi
+            ani<lb ed="#V" n="66" break="no"/>marum instrumenta, ergo cum iudicium futurum
+            <lb ed="#V" n="67"/>sit, ut pro meritorum ratione praemia, aut
+            super<lb ed="#V" n="68" break="no"/>plicia reddantur, non est usque ad' corporum
+            <lb ed="#V" n="69"/>resurrectionem dilatandum. Quod per illud
+            Ioan<lb ed="#V" n="70" break="no"/>nis. 12. Nunc iudicium est mundi, confirmatur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e216">
+            <lb ed="#V" n="71"/>In contrarium autem est, illud Ioannis eodem
+            <lb ed="#V" n="72"/>capite. Sermo quem locutus sum, ille
+            iudica<lb ed="#V" n="73" break="no"/>bit eum in nouissimo die.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e225">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Nomen iudicii uno modo usurpatur pro
+            in<lb ed="#V" n="75" break="no"/>tellectus assensu uel dissensu, quo
+            enuntiatio<lb ed="#V" n="76" break="no"/>nem cognoscimus esse veram, uel falsam, atque
+            <lb ed="#V" n="77"/>hoc modo imprae sentiarum non accipitur. Sed
+            <lb ed="#V" n="78"/>altero, vt est actus iustitiae, quemadmodum,
+            se<lb ed="#V" n="79" break="no"/>cunda secundae quaestione, 60. ait Diuus
+            Tho<lb ed="#V" n="80" break="no"/>mas. Est enim recta definitio iusti, quae
+            per<lb ed="#V" n="81" break="no"/>pensis rei causis colligitur. Vnde Philosophus
+            <lb ed="#V" n="82"/>quinto Ethicorum. Homines, inquit, ad
+            iudi<lb ed="#V" n="83" break="no"/>cem sicuti ad quandam animatam iustitiam
+            <lb ed="#V" n="84"/>confugiunt. Et ideo quaestio praesens est de
+            iu<lb ed="#V" n="85" break="no"/>dicio, quo Deus de meritis nostris iudicat, seu
+            <lb ed="#V" n="86"/>bonis, seu malis, ut unicuique secundum
+            ope<lb ed="#V" n="87" break="no"/>ra sua retribuat. Et quidem Philaster in) suo
+            <lb ed="#V" n="88"/>haereticorum catalogo quosdam refert
+            Barba<lb ed="#V" n="89" break="no"/>ronos, atc. alios Floranos, qui iudicium ullum
+            <lb ed="#V" n="90"/>fore negabant. At uero August. in lib. de
+            hae<lb ed="#V" n="91" break="no"/>resibus, ubi illorum meminit haereticorum, hunc
+            <lb ed="#V" n="92"/>errorem non commemorauit. Quicunque tamen
+            <lb ed="#V" n="93"/>illo fuerint commaculati, indigni sunt, quorum
+            <lb ed="#V" n="94"/>mentio fiat, adeo est eiuscemodi haeresis
+            absur<lb ed="#V" n="95" break="no"/>da. Praesertim si &amp; particularia singulorum
+            iu<lb ed="#V" n="96" break="no"/>dicia negabant. Cum enim diuinis legibus
+            sub<lb ed="#V" n="97" break="no"/>diti simus, quis tam mentis inops esse potest,
+            <lb ed="#V" n="98"/>qui neget, eidem nos Deo rationem nostrorum
+            <lb ed="#V" n="99"/>morum exhibituros.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e285">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Sed quaestio praesens' non est nisi de
+            genera<lb ed="#V" n="101" break="no"/>Ii iudicio, quod post cuiusque singulare
+            expe<lb ed="#V" n="102" break="no"/>ctamus. Hac ergo catholica conclusione,
+            <lb ed="#V" n="103"/>quam negare hereticum esset, respondetur. In
+            <lb ed="#V" n="104"/>seculi consummatione uenturus est Christus,
+            <lb ed="#V" n="105"/>qui generali iudicio iudicaturus est niuos &amp;
+            <lb ed="#V" n="106"/>mortuos. Hunc etenim inter alios articulum
+            <lb ed="#V" n="107"/>in symbolo confitemur. Et est assertio
+            Chri<lb ed="#V" n="108" break="no"/>sti loco citato apud Ioannem. Ille judicabie
+            <lb ed="#V" n="109"/>eum in nouissimo die. Et Ioan. 3. Non misit
+            <pb ed="#V" n="213-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Deus filium suum in mundum, tu iudicet mundum,
+            <lb ed="#V" n="2"/>sed ut saluetur mundus per ipsum. Vbi duos
+            <lb ed="#V" n="3"/>subnotauit suos aduentus. Primum, scilicet,
+            <lb ed="#V" n="4"/>ad saluandum per misericordiam mundum,
+            <lb ed="#V" n="5"/>&amp; secundum ad iudicandum ipsum rigore
+            iu<lb ed="#V" n="6" break="no"/>ititiae.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e328">
+            Et ideo subdit. Hoc est autem iudicium,
+            <lb ed="#V" n="7"/>quia lux venit in mundum, &amp; dilexerunt
+            ho<lb ed="#V" n="8" break="no"/>mines magis tenebras, quam lucem. Quasi
+            il<lb ed="#V" n="9" break="no"/>Ia sit tutura materia iudicii, quemadmodum
+            <lb ed="#V" n="10"/>homines fidem susceperint &amp; voluerit. Et
+            <lb ed="#V" n="11"/>Ioannes quinto. Procedent, qui bona
+            fece<lb ed="#V" n="12" break="no"/>rint, in resurrectionem uitae, qui uero mala
+            <lb ed="#V" n="13"/>egerunt in resurrectionem iudicii. Et Isaiae
+            tet<lb ed="#V" n="14" break="no"/>tio. Dominus ad iudicandum ueniet cum
+            se<lb ed="#V" n="15" break="no"/>nioribus populi sui. Et. 1. ad Corinth. 4.
+            Apo<lb ed="#V" n="16" break="no"/>stolus. Nolite ante tempus iudicare,
+            quoad<lb ed="#V" n="17" break="no"/>usque ueniat dominus, qui illuminabit
+            abscon<lb ed="#V" n="18" break="no"/>dita tenebrarum, &amp; manisestabit consilia
+            cor<lb ed="#V" n="19" break="no"/>dium, &amp; tunc laus erit unicuique a Deo. Et. 2.
+            <lb ed="#V" n="20"/>ad Corinthios quinto. Omnes nos
+            manifesta<lb ed="#V" n="21" break="no"/>ri oportet ante tribunal Christi, ut referat
+            <lb ed="#V" n="22"/>vnusquisque propria corporis prout gessit,
+            si<lb ed="#V" n="23" break="no"/>ue bonum siue malum.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e367">
+            Vnde Augustinus. 20.
+            <lb ed="#V" n="24"/>de ciuitate Dei, capit. quinto. Euidentissime,
+            <lb ed="#V" n="25"/>inquit, testimonia sacra diem iudicii
+            praedi<lb ed="#V" n="26" break="no"/>cant esse venturum. Vt illud apud Matthaeum
+            <lb ed="#V" n="27"/>capi. 11. Vae tibi Chorozaim. Dico uobis
+            Ty<lb ed="#V" n="28" break="no"/>ro &amp; Synodi remissius erit in dei iudicii quam
+            <lb ed="#V" n="29"/>uobis. Et rursus ad Capharnaum. Dico uobis,
+            <lb ed="#V" n="30"/>quia terrae Sodomorum remissius erit in die
+            <lb ed="#V" n="31"/>iudicii, quam uobis. Et Matthaei 12. Viri
+            Ni<lb ed="#V" n="32" break="no"/>niuitae surgent in iudicio cum generatione
+            i<lb ed="#V" n="33" break="no"/>sta, &amp; condemnabunt eam, quia
+            poeniten<lb ed="#V" n="34" break="no"/>tiam egerunt in praedicatione Ionae, &amp; ecce
+            <lb ed="#V" n="35"/>plus quam Ionas hic. Et regina Austri
+            sur<lb ed="#V" n="36" break="no"/>gent in iudicio cum generatione ista, &amp;
+            condem<lb ed="#V" n="37" break="no"/>uabit eam, quia uenit a finibus terrae audire
+            sa<lb ed="#V" n="38" break="no"/>pientiam Salomonis, &amp; ecce plus quam
+            Sa<lb ed="#V" n="39" break="no"/>lomon hic. Et Matthaei. 13. in zizaniorum
+            pa<lb ed="#V" n="40" break="no"/>rabola, ait, quod in consummatione seculi mit
+            <lb ed="#V" n="41"/>tel filius hominis angelos suos, &amp; colligent
+            <lb ed="#V" n="42"/>de regno suo omnia scandala, &amp; eos, qui
+            fa<lb ed="#V" n="43" break="no"/>ciunt iniquitatem, &amp; mittent eos in caminum
+            <lb ed="#V" n="44"/>ignis, ibi erit fletus &amp; stridor dentium. Tunc
+            <lb ed="#V" n="45"/>iusti fulgebunt sicut sol in regno patris
+            eo<lb ed="#V" n="46" break="no"/>rum. Qui habet aures audiendi audiat. Hic,
+            <lb ed="#V" n="47"/>ut ait Augustinus, iudicium, uel diem iudi.
+            <lb ed="#V" n="48"/>cit non nominauit, sed uel multo eum clarius
+            <lb ed="#V" n="49"/>ipsis rebus expressit, &amp; in fiue seculi futurum
+            <lb ed="#V" n="50"/>esse praedixit. Et Matthaei. 19. discipulis ait.
+            <lb ed="#V" n="51"/>Amen dico uobis, quod uos qui secuti estis
+            <lb ed="#V" n="52"/>me, in regeneratione, cum sederit filius hominis
+            <lb ed="#V" n="53"/>in sede maiestatis suae, sedebitis, &amp; uos super
+            <lb ed="#V" n="54"/>sedes duodecim, iudicantes duodecim tribus
+            <lb ed="#V" n="55"/>Israel. Est ergo conclusio, sacris
+            eisdemque<lb ed="#V" n="56" break="no"/>manifestis oraculis constabilita. Vnde idem
+            <lb ed="#V" n="57"/>Augustinus eodem libro capit. 30, recensitis
+            <lb ed="#V" n="58"/>id genus diuinis oraculis, sic cuncludit.
+            Nul<lb ed="#V" n="59" break="no"/>Ius igitur, uel negat uel dubitat per Iesum
+            <lb ed="#V" n="60"/>Christum tale quale istis sacris literis
+            praenun<lb ed="#V" n="61" break="no"/>ciatur, futurum esse nouissimum iudicium,
+            ni<lb ed="#V" n="62" break="no"/>si qui eisdem literis incredula animosit ate seu
+            <lb ed="#V" n="63"/>cecitato non credit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e457">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Neque uero ratione desunt optimae,
+            qui<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>bus conclusio congruenter demonstratur.
+            <lb ed="#V" n="66"/>Enimuero homo bifariam aestimari potest,
+            <lb ed="#V" n="67"/>uno modo, ut singularis persona, atque
+            alte<lb ed="#V" n="68" break="no"/>ro, ut pars Christianae Reipublicae. Rursus &amp;
+            <lb ed="#V" n="69"/>quatenus est singularis persona considerari
+            po<lb ed="#V" n="70" break="no"/>test aut in se praecise, aut in effectibus suarum
+            <lb ed="#V" n="71"/>actionum, qui quotidie inserpunt, &amp; ad alias
+            <lb ed="#V" n="72"/>ac subinde alias personas profunduntur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e481">
+            <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Ex his ergo quatuor colliguntur rationes.
+            <lb ed="#V" n="74"/>Prima, finis rei suo debet congruere
+            princi<lb ed="#V" n="75" break="no"/>pio, in hac autem mundi machina
+            considera<lb ed="#V" n="76" break="no"/>tur, tum uninerialis eius creatio, tum &amp;
+            u<lb ed="#V" n="77" break="no"/>nuiuscuiusque hominis generatio, singulari
+            au<lb ed="#V" n="78" break="no"/>tem; cuiusque generationi respondet
+            peculia<lb ed="#V" n="79" break="no"/>re uniuscuiusque iudicium, dum moritur,
+            er<lb ed="#V" n="80" break="no"/>go congruens est, ut praeter haec
+            particulari<lb ed="#V" n="81" break="no"/>iudicia fiat in seculi consummatione unum
+            ge<lb ed="#V" n="82" break="no"/>nerale, quo de toto humano genere iudice.
+            <lb ed="#V" n="83"/>tur, cui &amp; angeli, qui nostri fuerunt custodes
+            <lb ed="#V" n="84"/>ceu nostri patroni compareant, &amp; daemones,
+            <lb ed="#V" n="85"/>qui fuerunt nostri hostes, ut criminatores
+            as<lb ed="#V" n="86" break="no"/>sistant.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e515">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Secunda ratio est Sancti Thomae tertia par.
+            <lb ed="#V" n="88"/>te, quaestione quinquagesima nona. articulo
+            <lb ed="#V" n="89"/>quinto. Quamuis homo secundum suam
+            per<lb ed="#V" n="90" break="no"/>sonam per animae separationem moriatur.
+            <lb ed="#V" n="91"/>permanet tamen eo rebus futurss pluribus
+            mo<lb ed="#V" n="92" break="no"/>dis dependens. Vno modo in filiis, secundum
+            <lb ed="#V" n="93"/>illud Ecclesiastici trigesimo. Mortuus est
+            pa<lb ed="#V" n="94" break="no"/>ter eius, &amp; quasi non est mortuus, similem enim
+            <lb ed="#V" n="95"/>reliquit sibi post se. Et similiter persistit in sua
+            <lb ed="#V" n="96"/>familia &amp; in suis subditis, quos debuit
+            inte<lb ed="#V" n="97" break="no"/>gris moribus instituere. Secundo modo, etiam
+            <lb ed="#V" n="98"/>permanet in suis effectibus seu bouis seu
+            ma<lb ed="#V" n="99" break="no"/>lis. Perseuerant enim &amp; martyrnm
+            aliorum<lb ed="#V" n="100" break="no"/>que sanctorum exempla, &amp; sapientium
+            doctri<lb ed="#V" n="101" break="no"/>na, quibus homines in dies proficiunt &amp;
+            pro<lb ed="#V" n="102" break="no"/>mouent,
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e553">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Rursus haereti orum dogmata quotidie
+            ger<lb ed="#V" n="104" break="no"/>minant, ut modo Lutheranorum, quorum pestem
+            <lb ed="#V" n="105"/>utinam Deus nostris seculis restinguat. Item
+            <lb ed="#V" n="106"/>manent in suis effectibus quae in rebus istis ca
+            <lb ed="#V" n="107"/>ducis &amp; lubricis defixerunt, amplificando res
+            <lb ed="#V" n="108"/>suas luaque perpetuando nomina. Tertio, &amp;
+            <lb ed="#V" n="109"/>quantum ad corpora, quae t'el honorifice
+            tuerunt<lb ed="#V" n="110" break="no"/>sepulta, uel nulla sepultura donata. In summa
+            <lb ed="#V" n="111"/>permanet in hominum memoria. Cum ergo
+            <lb ed="#V" n="112"/>uniuscuiusque iudicium ex his omnibus
+            pen<lb ed="#V" n="113" break="no"/>deat, quae quamuis Deus antequam fiant
+            noue<lb ed="#V" n="114" break="no"/>rit, honinibus tamen ante finem mundi
+            mnnote<lb ed="#V" n="115" break="no"/>scere satis nequeunt, quam maxime congruens
+            <lb ed="#V" n="116"/>est, ut tunc Deus mortalium uniuersitatem,
+            eo<lb ed="#V" n="117" break="no"/>dem tribunali iudicet, ut qualis unusquisque
+            fue<lb ed="#V" n="118" break="no"/>rit, non solum per eius actus, led per omnes
+            <lb ed="#V" n="119"/>subsequentes effectus &amp; per tructus quos in
+            <lb ed="#V" n="120"/>alias personas protulit, aut per damna quae
+            il<lb ed="#V" n="121" break="no"/>lis intulit, uniuersis palam niat.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e598">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Tertia ratio inde sumitur, quod legitimum
+            <lb ed="#V" n="123"/>operum pretium, ex intentione quae intus iu
+            <lb ed="#V" n="124"/>corde latet aestimatur, ex quo, ut ait
+            Chiistus<lb ed="#V" n="125" break="no"/>exeunt cogitationes, siue bonae, siue malae.
+            <lb ed="#V" n="126"/>Quo fit, ut quam plurimum subsit fallaciae in
+            <lb ed="#V" n="127"/>iudicandis hominibus de extrema facie &amp;
+            o<lb ed="#V" n="128" break="no"/>peribus. Sunt enim plurimi, qui lupinum
+            pectu<pb ed="#V" n="214-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ouina pelle contegunt, &amp; vice versa multi
+            pe<lb ed="#V" n="2" break="no"/>ctoris sanstimoniam externe dis simulant. Est
+            <lb ed="#V" n="3"/>ergo rei maxime consentaneum, vt in genera li
+            <lb ed="#V" n="4"/>hominum angelorumque conuentu, abdita
+            cor<lb ed="#V" n="5" break="no"/>dium propalentur, vt legitimum personarum
+            <lb ed="#V" n="6"/>iudicium notum fiat vniuersis, atque adeo
+            hy<lb ed="#V" n="7" break="no"/>pocritae summo confundantur opprobrio, &amp;
+            <lb ed="#V" n="8"/>Dei filii publicis honoribus honestentur.
+            Vn<lb ed="#V" n="9" break="no"/>de Paulus. 1. ad Corinthios. 4. Nolite, inquit,
+            an<lb ed="#V" n="10" break="no"/>te tempus iudicare, quousque veniat dominus,
+            <lb ed="#V" n="11"/>qui &amp; il luminabit abscondita tenebrarum, &amp;
+            <lb ed="#V" n="12"/>manifestabit consilia cordium, &amp; tunc laus erit
+            <lb ed="#V" n="13"/>unicuique a Deo.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e647">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Quarta demum ratio sumitur ex
+            similitu<lb ed="#V" n="15" break="no"/>dine sementis &amp; mes sis. Tempus enim
+            praesen<lb ed="#V" n="16" break="no"/>tis seculi tempus sementis est, vbi grana cum
+            <lb ed="#V" n="17"/>paleis mixta concrescunt, &amp; zizania cum
+            triti<lb ed="#V" n="18" break="no"/>co. Conuenit enim, vt ait super psalmum. 54.
+            <lb ed="#V" n="19"/>Augustinus, probos in hoc seculo cum
+            repro<lb ed="#V" n="20" break="no"/>bis commixtim viuere, vt mali consiliis exem
+            <lb ed="#V" n="21"/>plisque bonorum in viam redeant, &amp; boni
+            per<lb ed="#V" n="22" break="no"/>uer sa miquorum opera caueant. Est ergo
+            ope<lb ed="#V" n="23" break="no"/>rae pretium, vt dominus messis, quemadmodum
+            <lb ed="#V" n="24"/>ait Baptista Matthaei. 2. ventilabro suo, hoc est,
+            <lb ed="#V" n="25"/>discret ionis iudicio, permundet aream suam,
+            <lb ed="#V" n="26"/>triticumque in horreum suum congreget, &amp;
+            pa<lb ed="#V" n="27" break="no"/>leas igne comburat inex tinguibili.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e682">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="29" break="no"/>tur, quod deus non iudicat bis in idipsum,
+            con<lb ed="#V" n="30" break="no"/>tra sensum prophetae, hoc est, pro eodem
+            de<lb ed="#V" n="31" break="no"/>licto non congeminat poenas. Attamen
+            secun<lb ed="#V" n="32" break="no"/>dum rationes diuersas iudicia duplare, scilicet
+            <lb ed="#V" n="33"/>vt qui occulte tanquam singularis persona
+            iu<lb ed="#V" n="34" break="no"/>dicatus fuit, publicitus, quali pars Reipublicae
+            <lb ed="#V" n="35"/>iterum iudicetur, &amp; praemium aut supplicium
+            <lb ed="#V" n="36"/>quod secundum animam suscepit, suscipiat
+            e<lb ed="#V" n="37" break="no"/>tiim in corpores, n hil iniustitiae prae se fert, sol
+            <lb ed="#V" n="38"/>plurimum sapientiae lumen. Et ideo ad
+            postre<lb ed="#V" n="39" break="no"/>mam argumenti particulam respondetur, non
+            <lb ed="#V" n="40"/>quemadmodum illi, quorum errorem,
+            distin<lb ed="#V" n="41" break="no"/>cione. a s. refutauimus, quod animae ante diem
+            <lb ed="#V" n="42"/>iudicii, nec donentur praemiis nec suppliciis ple
+            <lb ed="#V" n="43"/>ctantur, monstratum enim illic reliquimus,
+            <lb ed="#V" n="44"/>quam hoc sit falsum. Sed respondetur primo,
+            <lb ed="#V" n="45"/>quod licet sententia in iudicio particulari
+            prae<lb ed="#V" n="46" break="no"/>cedat generale in parte, nihilominus per
+            iu<lb ed="#V" n="47" break="no"/>dicium post modum generale non solum con.
+            <lb ed="#V" n="48"/>firmatui, verum ampliatur. Vt deinceps boni
+            <lb ed="#V" n="49"/>aliis accidentariis praemiis fruantur, tum in
+            cor<lb ed="#V" n="50" break="no"/>poribus, tum sanctorum auctiori confortior.
+            <lb ed="#V" n="51"/>Et pariter damnati truculentius cruciabuntur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e738">
+            <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod corpus, non
+            <lb ed="#V" n="53"/>est, vt instrumentum animae separatum, sed
+            con<lb ed="#V" n="54" break="no"/>iunctum, tanquam pars suppositi, &amp; ideo sicut
+            <lb ed="#V" n="55"/>fuit particeps laboris &amp; voluptatis, debet esse
+            <lb ed="#V" n="56"/>&amp; praemii &amp; suplicii. Atque adeo licet anima,
+            <lb ed="#V" n="57"/>quae per se subsistit, in ipso statim exitu a
+            cor<lb ed="#V" n="58" break="no"/>pus tamen, qui a manet mutabilit ati obnoxium, in
+            <lb ed="#V" n="59"/>fine mundi est illam recepturum.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e759">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Verbum, autem illud Christi Ioannis. 12.
+            <lb ed="#V" n="61"/>Nunc iudicium est mundi, non accipiuntur in
+            <lb ed="#V" n="62"/>eo, quem nunc tractamus, sensu, sed vt
+            tra<lb ed="#V" n="63" break="no"/>ctatu. 52. super Ioannem ait Augustinus,
+            lo<lb ed="#V" n="64" break="no"/>quebatur de iudicio quod fecit dum per suam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>passionem, de diabolica tyrannide liberauit
+            ge<lb ed="#V" n="66" break="no"/>nus humanum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3ml13-Dd1e781">
+          <head xml:id="ddsliv-b3ml13-Hd1e783">Articulus 2</head>
+          <head xml:id="ddsliv-b3ml13-Hd1e785" type="question-title">Utrum Christo sint alii assessuri iudices</head>
+          <p xml:id="ddsliv-b3ml13-d1e788">
+            <lb ed="#V" n="67"/>ARTICVLVS. II.
+            <lb ed="#V" n="68"/>Vtrum Christo sint alij assessuri iudices.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e795">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="initial"/> Onfitemur iudicium futurum,
+            <lb ed="#V" n="70"/>exploremus ergo de iudicibus
+            <lb ed="#V" n="71"/>vtrum alii sint assesiuri
+            Chri<lb ed="#V" n="72" break="no"/>sto Et arguitur a parte
+            nega<lb ed="#V" n="73" break="no"/>tiua, ex illo Ioannis quinto.
+            <lb ed="#V" n="74"/>Pater non iudicat quenquam,
+            <lb ed="#V" n="75"/>sed omne iudicium dedit
+            fi<lb ed="#V" n="76" break="no"/>lio, vt omnes honorificent filium sicut
+            ho<lb ed="#V" n="77" break="no"/>norificant patrem. Igitur cum honore illo
+            fi<lb ed="#V" n="78" break="no"/>lii nulla fit creatura digna, sit vt nullus si cum
+            <lb ed="#V" n="79"/>eo futurus iudex.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e822">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Quicunque sessurus est
+            <lb ed="#V" n="81"/>de re aliqua iudex, debet potestate in id quod
+            <lb ed="#V" n="82"/>iudicat fungi, illa autem de quibus ineundem
+            <lb ed="#V" n="83"/>est iudicium illud sunt merita demeritaque
+            hu<lb ed="#V" n="84" break="no"/>mana, quae soli diuinae subsunt autoritati &amp;
+            co<lb ed="#V" n="85" break="no"/>gnitioni, ergo nullus alius erit iudex.
+            Praeser<lb ed="#V" n="86" break="no"/>tim[ si quod quaestione sequenti probabilius
+            cen<lb ed="#V" n="87" break="no"/>sebitur lforma illa iudicii tantum, in mente sit
+            <lb ed="#V" n="88"/>perficienda, consequi videtur, quod solus Christus
+            <lb ed="#V" n="89"/>cui patula sunt hominum corda, debeat totum
+            <lb ed="#V" n="90"/>iudicium absoluere.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e850">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud Matthaei
+            decimono<lb ed="#V" n="92" break="no"/>no, quod Christus est Apostolis pollicitus. In
+            <lb ed="#V" n="93"/>regeneratione, cum sederit filius hominis in se
+            <lb ed="#V" n="94"/>de maiestatis suae, sedebit, &amp; vos iudicantes
+            <lb ed="#V" n="95"/>duodecim tribus Israel. Cui illud consonat,
+            I<lb ed="#V" n="96" break="no"/>saie. 3. Dominus ad iudicandum veniet cum
+            <lb ed="#V" n="97"/>senioribus populi sui.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e869">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem tribus conclusionibus
+            re<lb ed="#V" n="99" break="no"/>spondetur. Prima, Christus etiam quatenus
+            <lb ed="#V" n="100"/>homo, &amp; inquantum redemptor humani
+            gene<lb ed="#V" n="101" break="no"/>ris constitutus est a Deo iudex uiuorum, &amp;
+            <lb ed="#V" n="102"/>mortuorum. Verba sunt Petri Apostoli,
+            Acti<lb ed="#V" n="103" break="no"/>uum. 10. Neque conclusionem hic praefigimus
+            <lb ed="#V" n="104"/>ceu ex profecto locuplet ius ampliandam,
+            per<lb ed="#V" n="105" break="no"/>tinet enim ad tractatum de vita Christi.
+            Qua<lb ed="#V" n="106" break="no"/>re de iudiciaria eius potestate disseruit diuus
+            <lb ed="#V" n="107"/>Thomas tertia parte quaestione. 59. Sed eam
+            <lb ed="#V" n="108"/>tanquam reliquarum caput, praeponimus. Vbi
+            <lb ed="#V" n="109"/>notandum, quod si loquamur de Christo
+            qua<lb ed="#V" n="110" break="no"/>tenus Deus est, &amp; de iudicio diuino
+            uniuersa<lb ed="#V" n="111" break="no"/>rum rerum, non dixisset Christus. Pater non
+            iu<lb ed="#V" n="112" break="no"/>dicat quenquam. Quia per proprietatem, idem
+            <lb ed="#V" n="113"/>est iudicium omnium trium personarum, licet
+            <lb ed="#V" n="114"/>per atributionem quodammodo competat
+            fi<lb ed="#V" n="115" break="no"/>lio iudicare. Nam etsi ad iudicium requiratur
+            <lb ed="#V" n="116"/>potestas, quae attribuitur patri, &amp; rectitudo,
+            <lb ed="#V" n="117"/>attribuitur spiritui sancto, tamen quantum ad
+            <lb ed="#V" n="118"/>formam, qua formatur iudicium, requiritur
+            sa<lb ed="#V" n="119" break="no"/>pientia. iuxta illud Ecclesiastici. 30. Iudex
+            fa<lb ed="#V" n="120" break="no"/>piens iudicabit populum suum sapientia uero
+            <lb ed="#V" n="121"/>attribuitur filio Christus autem non
+            loqueba<lb ed="#V" n="122" break="no"/>tur, nec nos loquimur de illo iudicio, sed de
+            <lb ed="#V" n="123"/>generali, quod facturus est in forma humana.
+            <pb ed="#V" n="214-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>De hoc ergo asseruit, quod pater non
+            iudica<lb ed="#V" n="2" break="no"/>bat quemquam, sed hanc potestatem dedit filio
+            <lb ed="#V" n="3"/>quia filius hominis est.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e940">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Quamuis Chrysostomus arbitratus Christo
+            <lb ed="#V" n="5"/>hanc iudicis facultatem, non quatenus
+            homi<lb ed="#V" n="6" break="no"/>ni, led quatenus Deo per generationem aeternam
+            <lb ed="#V" n="7"/>esse communicatam sic legit, sed interiecto
+            pun<lb ed="#V" n="8" break="no"/>cto. Omne iudicium dedit filio. Vt alia oratio
+            <lb ed="#V" n="9"/>sit. Quia filius hominis est, nolite mirari hoc.
+            <lb ed="#V" n="10"/>At vero profecto lectio haec non tam textui
+            <lb ed="#V" n="11"/>consonat, quam alia Augustini, quae est
+            commu<lb ed="#V" n="12" break="no"/>nis. Alioqui non negasset patrem illo modo
+            iu<lb ed="#V" n="13" break="no"/>dicare, quo iudicat filius. Est ergo sensus, quod
+            <lb ed="#V" n="14"/>in iudicio generali pater non iudicabit, sed
+            fi<lb ed="#V" n="15" break="no"/>lio hoc dedit, quatenus homo est, tametsi
+            pri<lb ed="#V" n="16" break="no"/>maeua iudicandi author in parte ipso resideat.
+            <lb ed="#V" n="17"/>Et ratio est, quia iudicium illud futurum est in
+            <lb ed="#V" n="18"/>forma visibili, vt etiam damnati, qui
+            diuinita<lb ed="#V" n="19" break="no"/>tem conspicere nequeunt, videant nihilominus
+            <lb ed="#V" n="20"/>ipsum iudicem. Vnde cum pater non sit homo,
+            <lb ed="#V" n="21"/>quia neque humanitatem assumpsit, non
+            iudica<lb ed="#V" n="22" break="no"/>bit. Ait enim Augustinus in libro de verbis
+            <lb ed="#V" n="23"/>Domini. Rectum erat, vc iudicandi viderent
+            iu<lb ed="#V" n="24" break="no"/>dicem, tam boni quam mali. Et ideo formam
+            <lb ed="#V" n="25"/>serui iudex ostendit malis, bonis vero, etiam
+            <lb ed="#V" n="26"/>formam Dei.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e993">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Altius tamen razio huius contemplanda est.
+            <lb ed="#V" n="28"/>Bo enim, quod Christus dominus nostram sibi
+            <lb ed="#V" n="29"/>vnitatem uniuit, ratione illius meffabilis
+            vnio<lb ed="#V" n="30" break="no"/>nis, competit ei esse regem regni coelorum,
+            iux<lb ed="#V" n="31" break="no"/>ta illud Lucae primo. Dabit ei dominus Deus,
+            <lb ed="#V" n="32"/>sedem Dauid patris eius, &amp; regnabit in domo
+            <lb ed="#V" n="33"/>Iacob in a ternum. Hunc ergo tunc titulum
+            ab<lb ed="#V" n="34" break="no"/>sque mecitis ratione diuini suppositi obtinuit.
+            <lb ed="#V" n="35"/>Sed praeterea &amp; quatenus suo nos pretioso
+            san<lb ed="#V" n="36" break="no"/>guine redemit, ius suis meritis acquisiuit, ut
+            <lb ed="#V" n="37"/>esset caput nostrum, ac subinde iudex. Nempe,
+            <lb ed="#V" n="38"/>ut qui pro Dei iustitia pugnauit &amp; vicit, &amp;
+            in<lb ed="#V" n="39" break="no"/>iuste iudicatus est, secundum Dei iustitiam
+            iu<lb ed="#V" n="40" break="no"/>dex esset. Vnde Iob trigesimo sexto. Causa tua
+            <lb ed="#V" n="41"/>quasi mmoui iudicat a est, iudicium
+            causamque<lb ed="#V" n="42" break="no"/>recipies. Et Augustinus in libro de uerbis
+            Do<lb ed="#V" n="43" break="no"/>mini. Sedebit iudex, qui stetit sub iudice,
+            damna<lb ed="#V" n="44" break="no"/>bit uero reos, qui falso sactus est reus. Et
+            su<lb ed="#V" n="45" break="no"/>per autorit atem quam tractamus, Ioannis
+            quin<lb ed="#V" n="46" break="no"/>to. Potestatem dicit ei iudicium facere, quia
+            <lb ed="#V" n="47"/>filius hominis est, ait. Non quidem propter
+            <lb ed="#V" n="48"/>conditionem naturae, alioqui omnes
+            homi<lb ed="#V" n="49" break="no"/>nes eundem haberent potestatem, sed propter
+            <lb ed="#V" n="50"/>gratiam capitis, quam Christus in humana
+            ac<lb ed="#V" n="51" break="no"/>cepit natura.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1051">
+            <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Alii etiam cum Christo
+            <lb ed="#V" n="53"/>iudicabunt. Vbi adnotandum est, iudicare, mul
+            <lb ed="#V" n="54"/>tifariam contingere. Vno modo, quis dicitur
+            <lb ed="#V" n="55"/>iudicare tanquam causa &amp; obiectum, cuius
+            com<lb ed="#V" n="56" break="no"/>paratione iudicium alterius accipitur, Qui enim
+            <lb ed="#V" n="57"/>iustorum opera intuetur, iudicat quam sint
+            im<lb ed="#V" n="58" break="no"/>pii culpandi. Atque hoc pacto Matthaei. 12. ait
+            <lb ed="#V" n="59"/>Christus. Viri Niniuitae surgent in iudicio cum
+            <lb ed="#V" n="60"/>generatione ista, &amp; condemnabunt eam, quia
+            <lb ed="#V" n="61"/>poenitentiam egerunt in praedicatione Ionae, &amp;
+            <lb ed="#V" n="62"/>ecce plusquam Ionas hic. Pluris enim illi Ionae
+            com<lb ed="#V" n="63" break="no"/>minationem aestimarunt, quam Iudaei
+            discipli<lb ed="#V" n="64" break="no"/>nam Christi. Et similiter Reginam Austri plus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>mouit Salomonis fama, quam illos praesentia
+            <lb ed="#V" n="66"/>Christi. Sed isto modo non solum sancti uerum
+            <lb ed="#V" n="67"/>&amp; nequam homines iudicabunt. Iuxta illud
+            <lb ed="#V" n="68"/>Matth. 11. Vae tibi Corozain, quia si in Tyro &amp;
+            <lb ed="#V" n="69"/>synodo factr essent uirtutes, quae factae sunt
+            <lb ed="#V" n="70"/>in uobis, olim in cilicio &amp; cinere poenitentiam
+            <lb ed="#V" n="71"/>egissent. Et ideo per comparationem erunt il
+            <lb ed="#V" n="72"/>Ii reprobi causa conuemnandi Iudaeos
+            obstina<lb ed="#V" n="73" break="no"/>tiores illis.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1104">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Secundo modo dicitur quis iudicare
+            consen<lb ed="#V" n="75" break="no"/>tit, quasi ei sententia placeat. Atque hoc pacto
+            <lb ed="#V" n="76"/>iusti omnes ac soli quodammodo iudicabunt,
+            <lb ed="#V" n="77"/>Christi sententiam approbantes. Iuxta illud
+            Sa<lb ed="#V" n="78" break="no"/>pien. 3. udicabunt sancti nationes. Sed illud non
+            <lb ed="#V" n="79"/>dum est proprie iudicare, quasi per actionem &amp;
+            <lb ed="#V" n="80"/>facultatem quae illis competat. Quare
+            conclu<lb ed="#V" n="81" break="no"/>sio nostra alium asserit iudicandi modum, quo
+            <lb ed="#V" n="82"/>Christus non iustis uniuersis, sed peculiariter,
+            <lb ed="#V" n="83"/>Apostolis qui relinquentes omnia secuti sunt
+            <lb ed="#V" n="84"/>eum, pollicitus est. De quibus legitur, Isaiae. ca.
+            <lb ed="#V" n="85"/>3. Dominus ad iudicandum ueniet cum seniori
+            <lb ed="#V" n="86"/>bus populi sui. Et prouerb. 31. ait Salomon de
+            <lb ed="#V" n="87"/>ecclesiae sponso. Nobilis in portis uir eius,
+            quan<lb ed="#V" n="88" break="no"/>do sederit cum senatoribus tertae. Et Iob. 36.
+            <lb ed="#V" n="89"/>Non saluat impios, &amp; pauperibus iudicium
+            tri<lb ed="#V" n="90" break="no"/>buit. Et Apo calypsis. 3. Qui uicerit, dabo tibi le
+            <lb ed="#V" n="91"/>dere mecum in throno meo sicut &amp; ego uici
+            <lb ed="#V" n="92"/>&amp; sedi cum patre meo in Throno eius. Quamuis
+            <lb ed="#V" n="93"/>hoc ad uniuersos iustos referri uideatur, qui
+            <lb ed="#V" n="94"/>sedebunt in Throno cum Christo, non in
+            Thro<lb ed="#V" n="95" break="no"/>no iudicandi, sed regnandi.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1156">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> Hanc vero Apostolicam iudicandi actionem,
+            <lb ed="#V" n="97"/>Magister sententiarum non putat ante posset
+            <lb ed="#V" n="98"/>scire, quam uideatur, nisi per reuelationem. Ni.
+            <lb ed="#V" n="99"/>hilominus sunt, qui non aliter interpretentur,
+            <lb ed="#V" n="100"/>quam quod iudicabunt per honorabilem
+            con<lb ed="#V" n="101" break="no"/>fessionem prope Christum, ueluti assessores
+            iu<lb ed="#V" n="102" break="no"/>dicare dicuntur, quia superiores caeteris
+            apparebunt<lb ed="#V" n="103" break="no"/>iiudicio occurrentes Christo obuiam in aera. At
+            <lb ed="#V" n="104"/>profecto hoc non sufficit, vt proprie dicant ur
+            <lb ed="#V" n="105"/>iudicare. Nam magnates as sidentes Regi dum
+            <lb ed="#V" n="106"/>iudicat, si nihil aliud, vel in causae cognitione,
+            <lb ed="#V" n="107"/>vel in sententiae prolatione operentur,
+            neuti<lb ed="#V" n="108" break="no"/>quam appellantur iudices.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1188">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Et ideo Ricardus de sancto Victore
+            pluscu<lb ed="#V" n="110" break="no"/>lum eis tribuit dicens, quod viri eximiae sancti
+            <lb ed="#V" n="111"/>tatis, qui diuinae contemplationi assistunt, ea
+            <lb ed="#V" n="112"/>quae in libro Sapientiae quotidie legitur,
+            velu<lb ed="#V" n="113" break="no"/>ti in cor dium voluminibus transcribunt. Vnde
+            <lb ed="#V" n="114"/>subdit Quid vero sunt iudicantium corda
+            diuini<lb ed="#V" n="115" break="no"/>tus in omnem veritatem edocta, nisi quaedam
+            <lb ed="#V" n="116"/>canonum decreta. Itaque iudicare non sit
+            ni<lb ed="#V" n="117" break="no"/>si in corde tanquam in libris habere lcriptam
+            <lb ed="#V" n="118"/>Dei sapientiam.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1213">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Haec autem speculatio egregia est, non tamen
+            <lb ed="#V" n="120"/>satis vim munusqne iudicandi exprimit. Er
+            <lb ed="#V" n="121"/>ideo, vt impraesentiarum ait Diuus Thomas
+            di<lb ed="#V" n="122" break="no"/>cendum tamen, quod cum iudicare proprie sit
+            <lb ed="#V" n="123"/>sententiam in alium ferre, hoc bifariam cont in
+            <lb ed="#V" n="124"/>git. Vno modo per propriam authoritatem, &amp;
+            <lb ed="#V" n="125"/>haec est propria Christr functio, qui ex meritis
+            <lb ed="#V" n="126"/>iudicandum mente sent entia colliget. Sed
+            alte<lb ed="#V" n="127" break="no"/>ro modos contingit sententiam proferre,
+            au<lb ed="#V" n="128" break="no"/>thoritate illius, qui id unus ministro
+            commit<pb ed="#V" n="215-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tit. Et hoc modo iudicabunt Apsstoli &amp;
+            apo<lb ed="#V" n="2" break="no"/>stolici uirt, sententiam, scilicet, Chriiti
+            au<lb ed="#V" n="3" break="no"/>thontate latam in notitiamindicandorum di.
+            <lb ed="#V" n="4"/>fereudo. Quod est quasi illam pronunciare,
+            <lb ed="#V" n="5"/>hoc est, eos docere quid cuique iustina Dei
+            <lb ed="#V" n="6"/>pro suis meritis rerribuat. Atque hoc ufe.
+            <lb ed="#V" n="7"/>rius videtur idem Ricardus bis uerbis explica
+            <lb ed="#V" n="8"/>re. ludices co am iudicandis decretorum
+            luo<lb ed="#V" n="9" break="no"/>rum libros ape ire, est ad cordium suorum
+            in<lb ed="#V" n="10" break="no"/>spectionem inferiorum quorumlibet uisum ad
+            <lb ed="#V" n="11"/>nuttere, sen tumque suam in his quae ad iudicium
+            <lb ed="#V" n="12"/>pertinent reuelare. Debet euim Ila esse
+            locu<lb ed="#V" n="13" break="no"/>tio, aut uocalis aut mentalis, ut quaeitione
+            se<lb ed="#V" n="14" break="no"/>quenti reuelare.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1271">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Honorisicum hoc
+            iudican<lb ed="#V" n="16" break="no"/>di mu us non quibuslibet sanctis ob
+            quae<lb ed="#V" n="17" break="no"/>cunque merita, sed solis Apostobs cor
+            umque<lb ed="#V" n="18" break="no"/>sequacibus propter perfectum paupertatis ita
+            <lb ed="#V" n="19"/>tum concedendum est. Duplex nanque est
+            <lb ed="#V" n="20"/>consideranda paupertas. Vna quidem
+            com<lb ed="#V" n="21" break="no"/>munis, quae Iaepe solet esse coacta, &amp; illa non
+            <lb ed="#V" n="22"/>nominatur itatus paupereatis, quamuis si aequo
+            <lb ed="#V" n="23"/>animo per Det gi aliam toleretur, suo non
+            ca<lb ed="#V" n="24" break="no"/>reat egreg o merito. Sec alta est paupertas, de
+            <lb ed="#V" n="25"/>qua impr ae tentiarum loquimur, uidelicet dum
+            <lb ed="#V" n="26"/>quis cuncta quae habet, ve Chuistum
+            sequa<lb ed="#V" n="27" break="no"/>tur, relinquit, &amp; trino uoto religionem pro
+            <lb ed="#V" n="28"/>htetur, frmitas enim uoti status dicitur
+            Pro<lb ed="#V" n="29" break="no"/>batur ergo conclusio ex uerbis Christi, eodem
+            <lb ed="#V" n="30"/>Euangelico loco, voi praemissa hiitoria illius
+            <lb ed="#V" n="31"/>adolescentis, cui suscitanti quid ageret, ut
+            ui<lb ed="#V" n="32" break="no"/>tam aeternam possideret, attirmantique
+            sub<lb ed="#V" n="33" break="no"/>inde scruasse mandata, respondit dominus,
+            <lb ed="#V" n="34"/>ut si uellet pertectus esse, cuncta quɇ
+            habe<lb ed="#V" n="35" break="no"/>ret relinqueret, &amp; sequeretur ipsum,
+            miran<lb ed="#V" n="36" break="no"/>tibut que discipulis quisnam posset saluus
+            <lb ed="#V" n="37"/>se, percontatus est Petrus. Ecce nos
+            reliqui<lb ed="#V" n="38" break="no"/>mus omnia, &amp; sequuti sumus te, quid ergo
+            <lb ed="#V" n="39"/>erit nobis. Cui dom nus. Amen dico vobis.
+            <lb ed="#V" n="40"/>Quia supremum erat quod pollicebatur
+            prae<lb ed="#V" n="41" break="no"/>num, credituque subinde difncile, ut
+            affir<lb ed="#V" n="42" break="no"/>matius illud astereret, ait. Amen dico uobis, quod
+            <lb ed="#V" n="43"/>uos, qui sequuti estis me, in regeneratione cum
+            <lb ed="#V" n="44"/>sederit alius hominis in tede maiestatis suae, se
+            <lb ed="#V" n="45"/>debitis &amp; uos super sed duodecin Id eit, non
+            <lb ed="#V" n="46"/>ttabitis inter illos, qui iudicandi sent, sed assi
+            <lb ed="#V" n="47"/>debitis tuxta sedem ma estatis meae. Non
+            pro<lb ed="#V" n="48" break="no"/>miscue in vno communi sedili, sed singuli in
+            <lb ed="#V" n="49"/>fcdibus singulis, quod ad maiorem honoris
+            cu<lb ed="#V" n="50" break="no"/>mulum accedit. Nec tamen sedebitis
+            hono<lb ed="#V" n="51" break="no"/>nis gratia, vt prope me sitis, sed quod mea ego
+            <lb ed="#V" n="52"/>authout ate facturus sum, id uos tanquam mei
+            <lb ed="#V" n="53"/>ministis tacietis, iudicabitis, inquam,
+            duode<lb ed="#V" n="54" break="no"/>cim tribus Iirael, id est, totam
+            iudicandotum<lb ed="#V" n="55" break="no"/>vniuersitatem. Quanquam, quia ex illo
+            popu<lb ed="#V" n="56" break="no"/>lo erant astump. i, cui Christus peculiariter
+            <lb ed="#V" n="57"/>fuerat promstus, illum solum populum
+            no<lb ed="#V" n="58" break="no"/>minauit. Et quo rem explicatius doceret,
+            sub<lb ed="#V" n="59" break="no"/>iunxit. Omnis qui reliquerit domum, aut
+            fra<lb ed="#V" n="60" break="no"/>tres, aut sorores, aut agros, &amp; c. propter nomen
+            <lb ed="#V" n="61"/>meum, centuplum accipiet &amp; uitam ae
+            ernam<lb ed="#V" n="62" break="no"/>possidebit. Quasi dicat, propter singularia
+            me<lb ed="#V" n="63" break="no"/>rita peculiaria recipiet unusquisque praemia.
+            <lb ed="#V" n="64"/>sed propter omnimodam omnium bonorum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>- obiectionem, ut liber le homo torum obsequio
+            <lb ed="#V" n="66"/>meo tradat iudex erit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1389">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Et re uera huic altissimo paupertatis statui
+            <lb ed="#V" n="68"/>accomodatissima est iudicandi facultas.
+            Pri<lb ed="#V" n="69" break="no"/>mo propter congruitatem. Nam qui de rebus
+            <lb ed="#V" n="70"/>quibus libet iudicaturus, sedet, ab eorum
+            pror<lb ed="#V" n="71" break="no"/>sus affectu debet esse purus, qua utique
+            ratio<lb ed="#V" n="72" break="no"/>ne Philosophus? &amp; j. de anuna, ait quod
+            ui<lb ed="#V" n="73" break="no"/>sus debet esse omni colore nudus, alias
+            nequi<lb ed="#V" n="74" break="no"/>ret colores omnes percipere, ueluti lingua
+            a<lb ed="#V" n="75" break="no"/>maro humore infecta, gustare sapores, nequit.
+            <lb ed="#V" n="76"/>Eadem ratione intellectus probatur esse
+            incor<lb ed="#V" n="77" break="no"/>poreus, quia omnia cognoscit corpora.
+            Iudi<lb ed="#V" n="78" break="no"/>ces ergo, qui Republicae oculi sunt &amp; lumina
+            <lb ed="#V" n="79"/>rerum omnium affectione debent esse nudi &amp;
+            <lb ed="#V" n="80"/>purissimi. Hac ergo congruentissima ratio
+            <lb ed="#V" n="81"/>ne statui paupertatis, quo omnia prorsus
+            ab<lb ed="#V" n="82" break="no"/>uciuntur, iudicandi de omnibus potestas
+            accom<lb ed="#V" n="83" break="no"/>modatur. Vnde quia spiritualis homo per
+            cor<lb ed="#V" n="84" break="no"/>poralium spolationem fit, ait. 1. ad Corinthos
+            <lb ed="#V" n="85"/>2. Apostolus, quod spiritualis iudicat omnia,
+            <lb ed="#V" n="86"/>&amp; ipse a nemine iudicatur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1436">
+            Quocirca, ut
+            infi<lb ed="#V" n="87" break="no"/>deles, quia sunt manitestarn Reipublicae
+            ho<lb ed="#V" n="88" break="no"/>stes non iudicabuntur iudicio discussionis, sed
+            <lb ed="#V" n="89"/>condemnationis, quia qui non credidit iam
+            iu<lb ed="#V" n="90" break="no"/>dicatus est, ita per alterum extremum, quia
+            iu<lb ed="#V" n="91" break="no"/>dicium de operibus misericordiae explicandun
+            <lb ed="#V" n="92"/>est, Esuriui &amp; dedistis mihi manducare, xc.
+            il<lb ed="#V" n="93" break="no"/>li qui per erogationem omnium bonorum sta
+            <lb ed="#V" n="94"/>cum paupertaris est gerun, quia manifestum est
+            <lb ed="#V" n="95"/>uno religionis actu, &amp; uoto cuncta
+            misericor<lb ed="#V" n="96" break="no"/>diae opera exoluisse, non iudicabuntur, sed
+            <lb ed="#V" n="97"/>alios iudicabunt, qui partem dederunt, &amp;
+            par<lb ed="#V" n="98" break="no"/>tem retinuerunt, atque eos praecipue, qui nihil
+            <lb ed="#V" n="99"/>dederunt.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1468">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> secundo, id etiam conuenit ratione meriti.
+            <lb ed="#V" n="101"/>Abiectio enim &amp; contemptus mundi
+            excelsae<lb ed="#V" n="102" break="no"/>humi i atis officium &amp; indicium est, praemium
+            <lb ed="#V" n="103"/>autem humlitatis est exaltano, iuxta illud.
+            <lb ed="#V" n="104"/>Qui se humiliat exaltabitur Cum ergo, qui
+            sta<lb ed="#V" n="105" break="no"/>tum paupertatis profitentur, ab omnibus
+            super<lb ed="#V" n="106" break="no"/>peditentur, de spectique cunctis habeantur,
+            aequis<lb ed="#V" n="107" break="no"/>sima sapientia diuina est, vt super omnes
+            exal<lb ed="#V" n="108" break="no"/>tentur. Nulla uero est exaltatio maior, quam
+            <lb ed="#V" n="109"/>alios iudicare.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1493">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, &amp; potestas haec paupertati, tanquam
+            <lb ed="#V" n="111"/>proprio ipsius praparamento congruit. Ob
+            <lb ed="#V" n="112"/>id enim, ut paulo ante dicebamus, conuenit
+            san<lb ed="#V" n="113" break="no"/>eorum quibu spiam iudicare, quod per
+            contem<lb ed="#V" n="114" break="no"/>plationem cor habent diumnam ueritatem
+            edo<lb ed="#V" n="115" break="no"/>ctum, quam aliis ualeant
+            enunciare<lb ed="#V" n="116" break="no"/>Prima autem omnium dispositio ad statum
+            <lb ed="#V" n="117"/>perfectionis, ac perinde contemplatiouis est
+            <lb ed="#V" n="118"/>paupertas, quae ideo in capite beatitudinum
+            <lb ed="#V" n="119"/>a Christo est collocata, ob idque pauperibus
+            <lb ed="#V" n="120"/>iudicare congrui. Vnde in uerbis illis
+            Chri<lb ed="#V" n="121" break="no"/>sti, Beati pauperes spiritu, quomam psorum
+            <lb ed="#V" n="122"/>est regnum coelorum, hec mihi inspicere
+            ui<lb ed="#V" n="123" break="no"/>deor. Promittitur, inquam, pauperibus
+            re<lb ed="#V" n="124" break="no"/>gnum caelorum, non ea tantum generali
+            ra<lb ed="#V" n="125" break="no"/>tione, qua iustis omnibus propositum est, sed
+            <lb ed="#V" n="126"/>singulari, qua regnum est ciuium causas
+            iudi<lb ed="#V" n="127" break="no"/>care ac definire. Et ideo post consiliorum
+            nar<lb ed="#V" n="128" break="no"/>rationem conclusit Christus dicens. Qui
+            sol<pb ed="#V" n="215-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>venerit vnum de mandatis istis miminis,
+            mini<lb ed="#V" n="2" break="no"/>mus uocabitur in regno coelorum, qui autem
+            <lb ed="#V" n="3"/>fecerit, magnus uocabitur. Consilia nanque
+            <lb ed="#V" n="4"/>&amp;siquantum ad necessitatem sint minima,
+            ta<lb ed="#V" n="5" break="no"/>men mandatis adiecta sunt maxima. Et ideo,
+            <lb ed="#V" n="6"/>qui mandata absque illis seruauerit, erit quidem
+            <lb ed="#V" n="7"/>in regno coelorum, sed tamen ratione status
+            <lb ed="#V" n="8"/>erit ex minoribus, nisi aliunde crementum
+            fe<lb ed="#V" n="9" break="no"/>cerit charitatis. Qui uero consilia mandatis
+            <lb ed="#V" n="10"/>adiecerint, erunt magni, nempe, proceres &amp;
+            <lb ed="#V" n="11"/>magnates apud Deum, atque adeo
+            assessores<lb ed="#V" n="12" break="no"/>iudices. In hoc ergo iudicantium ordine
+            pro<lb ed="#V" n="13" break="no"/>fessione pauperes utriusque sexus includuntur
+            <lb ed="#V" n="14"/>in quo sacratissima uirgo principatum
+            obtine<lb ed="#V" n="15" break="no"/>bit. Omnes, inquam, etiam si in sanctorum
+            ca<lb ed="#V" n="16" break="no"/>nonem non fuerint per ecclesiam adscripti,
+            dum<lb ed="#V" n="17" break="no"/>modo instituta sux religionis legitime
+            seruaue<lb ed="#V" n="18" break="no"/>rint, uel si pro humana fragilitate lapsi fuerint
+            <lb ed="#V" n="19"/>per diuinam clementiam tructus egerint
+            poeni<lb ed="#V" n="20" break="no"/>tentiae, &amp; tandem in sua professione uitam
+            ab<lb ed="#V" n="21" break="no"/>soluant.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1585">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Ex his colligitur Angelos non esse futuros
+            <lb ed="#V" n="23"/>assessores iudices Christi. Sicut enim pater quia
+            <lb ed="#V" n="24"/>inuisibilis est, non iudicabit, sed filius in
+            hu<lb ed="#V" n="25" break="no"/>mana natura, ut ab omnibus tam malis, quam
+            <lb ed="#V" n="26"/>bonis conspiciatur, ita neque inuisibiles
+            Ange<lb ed="#V" n="27" break="no"/>li. Debent enim iudices omnes in eadem
+            appa<lb ed="#V" n="28" break="no"/>rere natura, atque adeo homines esse quamuis ui
+            <lb ed="#V" n="29"/>dicabunt, ut caeteri iusti, sententiam approbando.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1606">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Praeterea quia angeli non sunt a terrenorum
+            <lb ed="#V" n="31"/>affectu liberi &amp; puri suapte sponte per
+            meri<lb ed="#V" n="32" break="no"/>tum, sed suapte natura absque ullo merito.
+            <lb ed="#V" n="33"/>Quapropter nullum inconueniens est licet
+            il<lb ed="#V" n="34" break="no"/>lo priuentur honoris titulo, uno donantur
+            A<lb ed="#V" n="35" break="no"/>postolici homines, sicut &amp; aurenlis quibus
+            uir<lb ed="#V" n="36" break="no"/>gines donantur, propter spontaneam
+            uirgini<lb ed="#V" n="37" break="no"/>tatem, &amp; martyres propter uictoriam
+            marty<lb ed="#V" n="38" break="no"/>rii. Item quia illic mero ministrorum officio
+            <lb ed="#V" n="39"/>fungeritur, quos ut habetur Matthaei. 13. mit.
+            <lb ed="#V" n="40"/>tet filius hominis ad colligenda scandala. Item
+            <lb ed="#V" n="41"/>apparebunt tanquam testes, ut ait glossa su.
+            <lb ed="#V" n="42"/>per illud Matthaei. 25. Cum uenerit filius
+            ho<lb ed="#V" n="43" break="no"/>minis in maiestate sua, &amp; omnes angeli cum eo.
+            <lb ed="#V" n="44"/>Ministrorum autem &amp; testium non est iudicare.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1642">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="46" break="no"/>tur, illum honorem iudicandi propria
+            autori<lb ed="#V" n="47" break="no"/>tate neminem esse consecuturum praeter
+            Chri<lb ed="#V" n="48" break="no"/>stum, cui conuenit propter eminentiam
+            capi<lb ed="#V" n="49" break="no"/>tis Et per hoc itidem respondetur ad secundum,
+            <lb ed="#V" n="50"/>scilicet, quod soli Christo subsunt nostra
+            me<lb ed="#V" n="51" break="no"/>rita &amp; demerita tanquam rettibutori. Sed aliis
+            <lb ed="#V" n="52"/>iudicibus per eius reuelationem innotescent.
+            <lb ed="#V" n="53"/>Et quamuis iudicium sit mente citra uocem
+            tram<lb ed="#V" n="54" break="no"/>sigendum, nihil obstat quominus quibusdam
+            <lb ed="#V" n="55"/>specialiter sanctis illa fiat sententiae reuelatio,
+            <lb ed="#V" n="56"/>que non fiat omnibus.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1672">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ac uero contra tertiam conclusionem super
+            <lb ed="#V" n="58"/>sunt nonnulla dubiola dissoluenda. Arguitur
+            <lb ed="#V" n="59"/>ergo, quod non omnes professione pauperes
+            <lb ed="#V" n="60"/>iudicaturi die illa sint, quoniam Christus
+            duo<lb ed="#V" n="61" break="no"/>decim praecise apostolis duodecim
+            spopondit<lb ed="#V" n="62" break="no"/>iudiciales sedes. Sed &amp; quod non eis
+            dunta<lb ed="#V" n="63" break="no"/>xat eadem potestas congruat, arguiturs ecun
+            <lb ed="#V" n="64"/>do. Qui dignitate &amp; merito inferior est, non de
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>bet superiorem iudicare, sunt autem
+            complu<lb ed="#V" n="66" break="no"/>res, qui quamuis paupertatem professi non
+            fue<lb ed="#V" n="67" break="no"/>rint, cumulatoria tamen habent apud Deum
+            <lb ed="#V" n="68"/>per eius gratiam merita, praesertim candidat i
+            <lb ed="#V" n="69"/>martyres, qui licet bona externa non
+            abiece<lb ed="#V" n="70" break="no"/>rint, propriam tamen uitam quae diuitiis
+            cun<lb ed="#V" n="71" break="no"/>ctis pretiosior est, Deo sacrisicarunt, in quo &amp;
+            <lb ed="#V" n="72"/>Christum ipsum imitati sunt, qui ob id quod
+            <lb ed="#V" n="73"/>iniuste iudicatus est, iudex esse meruit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1716">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Et tandem arguitur. Qui uerbis &amp; doctrina
+            <lb ed="#V" n="75"/>exhortatur caeteros ius habet contemptores
+            ver<lb ed="#V" n="76" break="no"/>bi iudicandi, iuxta illud Ioannis. 5. est qui
+            accu<lb ed="#V" n="77" break="no"/>sat uos Moyses in que uos speratis, nempe, quia
+            <lb ed="#V" n="78"/>eius documentis[vt ait glossa Jnon creditis, &amp;
+            <lb ed="#V" n="79"/>iuxta illud iam cit atum Ioannis. 12. Sermo quem
+            <lb ed="#V" n="80"/>locutus sum, ille iudicabit eum in nouiss imo
+            <lb ed="#V" n="81"/>die, ergo citra paupertatis prosess ionem erunt
+            <lb ed="#V" n="82"/>sancti iudices.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1739">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum respondet August. 20. de ciuita.
+            <lb ed="#V" n="84"/>Dei capit. 5. his uerbis. Ne quoniam super
+            duo<lb ed="#V" n="85" break="no"/>decim sedes sessuros esse ait, solos duodecim
+            <lb ed="#V" n="86"/>homines cum illo iudicaturos putare debemus.
+            <lb ed="#V" n="87"/>Alioqui quoniam in locum sudɇ traditoris
+            apo<lb ed="#V" n="88" break="no"/>stolum Matthiam legimus ordinatum, &amp;
+            Pau<lb ed="#V" n="89" break="no"/>lum, qui plus aliis laborauit postmodum
+            apo<lb ed="#V" n="90" break="no"/>stolatum donatum, vbi ad iud candum sedeant
+            <lb ed="#V" n="91"/>non habebunt. Vnde duodenario numero
+            signi<lb ed="#V" n="92" break="no"/>ficata est uniuer la iudicantium multitudo,
+            pro<lb ed="#V" n="93" break="no"/>pterea, quod duodecim apostolis loquebatur, in
+            <lb ed="#V" n="94"/>quorum persona hoc omnibus eorum
+            sectato<lb ed="#V" n="95" break="no"/>ribus promittebat.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1771">
+            Ad secundum respondetur,
+            <lb ed="#V" n="96"/>quod qui meritis superiores fuerint, perfectius
+            <lb ed="#V" n="97"/>praemium essentiale, quod in Dei uisione
+            cousi<lb ed="#V" n="98" break="no"/>itit, obtinebunt, nihil tamen obstat quominus
+            <lb ed="#V" n="99"/>vltronei pauperes illo accidentario fungantur
+            <lb ed="#V" n="100"/>honore iudicandi etiam supertores
+            authorita<lb ed="#V" n="101" break="no"/>ta sibi a supremo iudice indulta.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1787">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Ad id autem quod de martyribus obiectum
+            <lb ed="#V" n="103"/>est, non desunt, qui arbitrentur, vt Abulensis
+            <lb ed="#V" n="104"/>super Matthae. capitu. 15. quaestibus 324. quod
+            <lb ed="#V" n="105"/>vniuersi sancti, qui in catalogum &amp; sanctorum
+            <lb ed="#V" n="106"/>canonem ecclesiae authoritate relati sunt sint
+            <lb ed="#V" n="107"/>cum apostolis iudicaturi, eo quod ecclesiae
+            te<lb ed="#V" n="108" break="no"/>stimonio iam iudicari sunt. Veruntamen hoc,
+            <lb ed="#V" n="109"/>quamuis probabilit ate non careat, tamen
+            euan<lb ed="#V" n="110" break="no"/>gelio non satis consonat, quo Christus non
+            ni<lb ed="#V" n="111" break="no"/>si illis, qui reliquerunt omnia, hanc dignitatem
+            <lb ed="#V" n="112"/>pollicitus est. Nisi dicas etiam martyres simul
+            <lb ed="#V" n="113"/>cum uita reliquisse omnia. Nihilominus
+            opi<lb ed="#V" n="114" break="no"/>nio communis, quam sustinet hic Sanctus
+            Tho<lb ed="#V" n="115" break="no"/>mas est, quod non iudicabunt nisi pauperes. Et
+            <lb ed="#V" n="116"/>ideo respondetur, quod martyrio non usque
+            <lb ed="#V" n="117"/>adeo rationes supra factae coaptantur, ut sint
+            <lb ed="#V" n="118"/>iudices. Quamuis ob feruorum charitatis
+            prae<lb ed="#V" n="119" break="no"/>mium essentiale cumulatius assequantur, &amp;
+            <lb ed="#V" n="120"/>aureolas, quibus alii non donantur. Qui autem
+            <lb ed="#V" n="121"/>secundum al am opintonem dixerunt fore
+            iudi<lb ed="#V" n="122" break="no"/>ces, cum probabilit ate etiam loquentur. De
+            <lb ed="#V" n="123"/>Christo uero diuersa est ratio. Primo quia
+            tan<lb ed="#V" n="124" break="no"/>quam capiti conuenit ei iudicare. Secundo
+            <lb ed="#V" n="125"/>quia heroice statum paupertatis seruauit. Et
+            <lb ed="#V" n="126"/>tertio quia non solum iniuste iudicatus est, sed
+            <lb ed="#V" n="127"/>per eminentiss imam humilitatem humiliauit
+            <lb ed="#V" n="128"/>semetipsum usque ad crucem, &amp; in actu
+            humi<pb ed="#V" n="216-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>litatis professores paupertas similius eum mi
+            <lb ed="#V" n="2"/>tentur. Virgines vero per solenne votum
+            sta<lb ed="#V" n="3" break="no"/>tum etiam paupertas, vt dictum est,
+            profiten<lb ed="#V" n="4" break="no"/>tur. Sed rogas, nunquid ex sanctis patribus
+            an<lb ed="#V" n="5" break="no"/>tique legis aliqui iudicabunt argues namque
+            <lb ed="#V" n="6"/>inde a parte negatiua, quod tunc non vigebat
+            <lb ed="#V" n="7"/>uo. um solenne paupertatis. Nihilominus
+            affir<lb ed="#V" n="8" break="no"/>matiua probabilior est, multi enim tunc sic
+            ui<lb ed="#V" n="9" break="no"/>tam instituebant, ut omnia prorsus
+            abiicientes<lb ed="#V" n="10" break="no"/>solitariam uitam monachali similem! ducerent
+            <lb ed="#V" n="11"/>ut Essenorum collegium, qui, ut refert Iosephus
+            <lb ed="#V" n="12"/>eremum colebant, in quo fuit Ioanne Baptista
+            <lb ed="#V" n="13"/>&amp; prophetae, atque alii, de quibus ait Heb.
+            Pau<lb ed="#V" n="14" break="no"/>lus, quod erant insolitudinibus errantes in
+            <lb ed="#V" n="15"/>montibus, &amp; in cauernis terrae melotis indut i
+            <lb ed="#V" n="16"/>&amp; pellibus caprinis, egentes angustiati, afflicti,
+            <lb ed="#V" n="17"/>quibus dignus non erat mundus.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1888">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur, quod qui aliis aut
+            <lb ed="#V" n="19"/>leges ponunt aut exhortatione aut consilio
+            au<lb ed="#V" n="20" break="no"/>xilio sunt, iudicabunt illos per modum causae
+            <lb ed="#V" n="21"/>scilicet, ostendendo in iudicio quemadmodum
+            <lb ed="#V" n="22"/>eos iuuerint, neque quicquam profecerint.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3ml13-Dd1e1904">
+          <head xml:id="ddsliv-b3ml13-Hd1e1906">Articulus 3</head>
+          <head xml:id="ddsliv-b3ml13-Hd1e1908" type="question-title">Utrum mortales universi debeant in iudicio comparere ut iudicentur</head>
+          <p xml:id="ddsliv-b3ml13-d1e1911">
+            <lb ed="#V" n="23"/>ARTICVLVS III.
+            <lb ed="#V" n="24"/>Vtrum mortales uniuersis debeant in
+            iudi<lb ed="#V" n="25" break="no"/>cio comparere, ut iudicentur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1920">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="initial"/> Ertio quaeritur de iudicandis
+            <lb ed="#V" n="27"/>utrum tota mortalis
+            uniuersi<lb ed="#V" n="28" break="no"/>tas debeat ante tribunal
+            chri<lb ed="#V" n="29" break="no"/>sti sisti. Et arguitur a parte
+            ne<lb ed="#V" n="30" break="no"/>gatiua. Tota uniuersitas
+            diui<lb ed="#V" n="31" break="no"/>ditur in duo, scilicet, in
+            infide<lb ed="#V" n="32" break="no"/>les, qui non crediderunt, &amp;
+            <lb ed="#V" n="33"/>in eos qui crediderunt, sed ut Ioannis. 3.
+            <lb ed="#V" n="34"/>ait Dominus, qui credit in eum non
+            iudi<lb ed="#V" n="35" break="no"/>catur, qui autem non credit, iam
+            iudica<lb ed="#V" n="36" break="no"/>tus estt, fergo nulli iudicabuntur. Atque adeo
+            <lb ed="#V" n="37"/>neque opus habent illic comparere. Quod si
+            <lb ed="#V" n="38"/>prius membrum de fide uius intelligatur,
+            sal<lb ed="#V" n="39" break="no"/>tem consequitur nullos iustorum esse
+            tudican<lb ed="#V" n="40" break="no"/>dus. Idque praeterea inde confirmatur, quod cum
+            <lb ed="#V" n="41"/>sint certi de sua beatitudine, &amp; quoi certum
+            <lb ed="#V" n="42"/>est in iudicium non reuocetur, non uidentur
+            <lb ed="#V" n="43"/>iudicandi.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1963">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Legitur in psalmo primo.
+            <lb ed="#V" n="45"/>Non resurgent impii in iudicio, sed omnes ini
+            <lb ed="#V" n="46"/>qui qui Deum aut fide aut moribus non sunt
+            <lb ed="#V" n="47"/>confes si, impii censentur, ergo nulli mali
+            iudica<lb ed="#V" n="48" break="no"/>buntur, atque adeo neque comparebunt. Et
+            pre<lb ed="#V" n="49" break="no"/>sertim arguitur de pueris ante vsum rationis
+            <lb ed="#V" n="50"/>defunctis, qui cum nulla propria merita aut de
+            <lb ed="#V" n="51"/>merita habuerint, nihil habere uidentur de que
+            <lb ed="#V" n="52"/>iudicari possunt.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e1987">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Si homines tam beati, quam
+            <lb ed="#V" n="54"/>damnati resurgent in iudicio, ut iudicentur,
+            ea<lb ed="#V" n="55" break="no"/>dem ratione consequitur angelos tam bonos
+            <lb ed="#V" n="56"/>quam malos forte iudicandos, angeli uero non
+            <lb ed="#V" n="57"/>iudicabuntur, quia boni non habent quid plus
+            <lb ed="#V" n="58"/>recipiant, &amp; de malorum principe, ait dominus
+            <lb ed="#V" n="59"/>Ioannis. 16. Princeps huius mundi iam
+            iudica<cb ed="#V" n="b"/><lb ed="#V" n="60" break="no"/>tus est, ergo neque homines iudicabuntur. In
+            <lb ed="#V" n="61"/>contrarium autem est illud 2. ad Cor. quod. Omnes
+            <lb ed="#V" n="62"/>nos manifestari oportet ante tribunal Christi
+            <lb ed="#V" n="63"/>ut referat unusquisque propria corporis quae
+            <lb ed="#V" n="64"/>gessit, seu bona seu mala.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2018">
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem quatuor conclusionibus
+            re<lb ed="#V" n="66" break="no"/>spondetur, Prima. Vniuer so mortales nemine
+            <lb ed="#V" n="67"/>excepto comparere liabent in iudicio, hoc enim
+            <lb ed="#V" n="68"/>affirmauit Christus Matthaei. 25. Et
+            congrega<lb ed="#V" n="69" break="no"/>buntur ante eum omnes gentes. Idque ipsum re
+            <lb ed="#V" n="70"/>sonat uerbum Pauli. ad Romanos. 14. Omnes
+            <lb ed="#V" n="71"/>stabimus ante tribunal Christi, scriptum est
+            e<lb ed="#V" n="72" break="no"/>nim[scilicet Isaiae. 45.] Viuo ego dicit
+            Domi<lb ed="#V" n="73" break="no"/>nus quoniam mihi flectetur omne genu, &amp;
+            om<lb ed="#V" n="74" break="no"/>nis lingua confitebitur Deo.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2043">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Et ratio conclusionis est, quod Christus fuit
+            <lb ed="#V" n="76"/>uniuersalis omnium redemptor, eo quod
+            quan<lb ed="#V" n="77" break="no"/>tum ad sufficientiam uniuerso humano
+            gene<lb ed="#V" n="78" break="no"/>ri pretio sui sanguinis mercatus est gratiam &amp;
+            <lb ed="#V" n="79"/>gloriam apud patrem licet redemptio illa non
+            <lb ed="#V" n="80"/>fuerit in omnibus efficaciam sortita, propter
+            <lb ed="#V" n="81"/>obicem humanae uoluntatis. Et ideo quia se
+            vs<lb ed="#V" n="82" break="no"/>que ad ignominiam crucis humiliauit, datum
+            <lb ed="#V" n="83"/>est illi nomen vt ait Paulus ad Philippenses 2.
+            <lb ed="#V" n="84"/>quod est super omne nomen vt in nomine
+            Ie<lb ed="#V" n="85" break="no"/>su, omne genu flectatut, caelestium, terrestrium,
+            <lb ed="#V" n="86"/>&amp; infernorum. Atque haec fuit uisio Ioannis
+            A<lb ed="#V" n="87" break="no"/>pocaly. 19. vbi ait, quod agnus habebat in
+            ve<lb ed="#V" n="88" break="no"/>itimento &amp; in temore scriptum, Rex regnum,
+            <lb ed="#V" n="89"/>&amp; dominus dominantium. Ob idque totum
+            hu<lb ed="#V" n="90" break="no"/>manum genus comparebit, vt ex altationem
+            il<lb ed="#V" n="91" break="no"/>lam redemptoris secundum humanitatem
+            aspi<lb ed="#V" n="92" break="no"/>ciant alit in gaudium, atque alii in confusione.
+            <lb ed="#V" n="93"/>Imo &amp; angeli, quorum etiam dominium
+            acqui<lb ed="#V" n="94" break="no"/>siuit. tanquam ministri. ut illico dicemus.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2090">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen quatenus ad iudicium res
+            atti<lb ed="#V" n="96" break="no"/>net, distinguendum est duplex. Est enim aliud
+            <lb ed="#V" n="97"/>discussionis, quo scilicet merita &amp; demerita, vt
+            <lb ed="#V" n="98"/>vnicunque iusta fiat retributio, ae stimantur.
+            Al<lb ed="#V" n="99" break="no"/>terum uero est iudicium seu approbationis, seu
+            <lb ed="#V" n="100"/>condemnationis, nempe, sententia qua vel
+            prae<lb ed="#V" n="101" break="no"/>mium confertur ad gaudium, vel infligitur super
+            <lb ed="#V" n="102"/>plicium ad confusionem.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2111">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Subiicitur ergo secunda conclusio. Vniuersi
+            <lb ed="#V" n="104"/>homines, absque vlla exceptione iudicabuntur
+            <lb ed="#V" n="105"/>approbationis iudicio, aut reprobationis, per
+            <lb ed="#V" n="106"/>sententiam quae Christo tanquam proprio
+            iudi<lb ed="#V" n="107" break="no"/>ci competit. Venite benedicti patris mei percipi
+            <lb ed="#V" n="108"/>te regnum, aut. Ite maledicti in ignem aeternum.
+            <lb ed="#V" n="109"/>Atque hanc ob rem iudicium illud dicetur, erit
+            <lb ed="#V" n="110"/>quae uniuersale &amp; generale. Quoniam quotquot
+            <lb ed="#V" n="111"/>ab orbe conditio homines salui facti sunt,
+            <lb ed="#V" n="112"/>non nisi per eius fidem &amp; gratiam seruati sunt
+            <lb ed="#V" n="113"/>iuxta illud Actuum quarto. Non est aliud
+            no<lb ed="#V" n="114" break="no"/>men datum sub coelo in quo oporteat nos
+            sal<lb ed="#V" n="115" break="no"/>uos fieri. Vnde Paulus ad Romanos; Quem prae
+            <lb ed="#V" n="116"/>posuit Deus propit iatorem per fidem in
+            sangui<lb ed="#V" n="117" break="no"/>ne ipsius ad ostensionem iust tiae suae, propter
+            <lb ed="#V" n="118"/>remissionem praecedentium delictorum
+            susci<lb ed="#V" n="119" break="no"/>tatione Dei, &amp;c. Itaque tam praecedenti ipsum
+            <lb ed="#V" n="120"/>quam subsequentes, per erus uiuam fidem
+            ser<lb ed="#V" n="121" break="no"/>uati sunt. Quocirca &amp; qui illam neglexerunt,
+            <lb ed="#V" n="122"/>in eundem ipsum fuerunt iniurii, atque adeo
+            iu<lb ed="#V" n="123" break="no"/>dex, ut ait Petrus, factus est uiuorum &amp;
+            mor<pb ed="#V" n="216-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>morum. Quare &amp; qui ante vsum rationis in
+            <lb ed="#V" n="2"/>baptismo gratiam suscipiunt, &amp; per eum
+            ad<lb ed="#V" n="3" break="no"/>mittuntur ad regnum, &amp; qui sine illa
+            moriun<lb ed="#V" n="4" break="no"/>tur, qui in Adam peccauerunt, per eum
+            exclu<lb ed="#V" n="5" break="no"/>duntur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2173">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Iudicio discussionis neque
+            <lb ed="#V" n="7"/>vniuersi iusti, neque omnes iniqui
+            iudicabun<lb ed="#V" n="8" break="no"/>tur. Discussio enim locum non habet nisi vbi
+            <lb ed="#V" n="9"/>quaedam est meritorum cum demeritis
+            commi<lb ed="#V" n="10" break="no"/>xtio. Vnde illi qui, quemadmodum. 1. ad Corin
+            <lb ed="#V" n="11"/>chios. 3. ait Paulus, super fundamentum fidei
+            <lb ed="#V" n="12"/>edificant aurum, &amp; argentum, &amp; lapides pretio
+            <lb ed="#V" n="13"/>sos, nempe, qui mundo &amp; omnibus eius
+            pom<lb ed="#V" n="14" break="no"/>pis &amp; rebus abrenunciantes, crucem suam
+            tule<lb ed="#V" n="15" break="no"/>runt, &amp; se prorsus addixerunt Christo, quia no
+            <lb ed="#V" n="16"/>cabilem non habent malitiae partem, ratione
+            <lb ed="#V" n="17"/>status quales sint ostendunt, non indigent
+            di<lb ed="#V" n="18" break="no"/>scussione iudicari, sed approbatione, vt
+            quen<lb ed="#V" n="19" break="no"/>admodum articulo praecedenti diximus,
+            a<lb ed="#V" n="20" break="no"/>lios iudicent. Illi vero, qui super idem fidei
+            fun<lb ed="#V" n="21" break="no"/>damentum lignum, foenum, &amp; stipulam extruunt,
+            <lb ed="#V" n="22"/>videlicet, qui teneris negotiis non prorsus ex
+            <lb ed="#V" n="23"/>cricantur, sed nihilominus sic res seculares
+            tra<lb ed="#V" n="24" break="no"/>ctant, vt earum cupiditas vel a Dei gratia non
+            <lb ed="#V" n="25"/>denett, vel sunt, in ea tandem, ab hac luce
+            de<lb ed="#V" n="26" break="no"/>cedere, illi quidem discus sione meritorum
+            prae<lb ed="#V" n="27" break="no"/>missa, suo praemio donabuntur. Itaque istis
+            <lb ed="#V" n="28"/>utrumque iudicium, icilicet, discussionis &amp;
+            ap<lb ed="#V" n="29" break="no"/>probationis exercebitur quia licet
+            commix<lb ed="#V" n="30" break="no"/>tiouem habuerint bonorum, ac malorum
+            ope<lb ed="#V" n="31" break="no"/>cum, eleemosynis tamen peccata sua expiarunt,
+            <lb ed="#V" n="32"/>iuxta illud Esuriui, &amp; dedistis mihi
+            mandu<lb ed="#V" n="33" break="no"/>care, &amp;c. Vel per ignem expurgati sunt. Haud
+            <lb ed="#V" n="34"/>tamen huiusmodi discus sionem sic intelligas,
+            <lb ed="#V" n="35"/>vt tunc sit culpas cum meritis simul
+            habitu<lb ed="#V" n="36" break="no"/>ri permixtas, nam iam tunc omnmo erunt per
+            <lb ed="#V" n="37"/>purgati, sed discut ietur quemadme dum
+            poeui<lb ed="#V" n="38" break="no"/>tentiam egerint, &amp; de Deo fuerint benemeriti.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2249">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Similis ergo modo &amp; de reprobis dicendum
+            <lb ed="#V" n="40"/>iudicio, siquidem condemnationis vni uersitam
+            <lb ed="#V" n="41"/>infideles quam fideles iudicabuntur. Diseussio
+            <lb ed="#V" n="42"/>nis vero non item omnes, sed tantum fideles.
+            <lb ed="#V" n="43"/>Etenim cum nullum opus nisi supra fidem ex
+            <lb ed="#V" n="44"/>tructum rationem, habeat bont meriti apud
+            <lb ed="#V" n="45"/>Deum, illi quibus fides Christi, vel explicita
+            <lb ed="#V" n="46"/>vel saltem implicita non illuxit, nullum prae.
+            <lb ed="#V" n="47"/>stit erunt bonum opus, sed omnia sua opera uel
+            <lb ed="#V" n="48"/>mala fuerunt vel nullus precii apud Deum, Ona.
+            <lb ed="#V" n="49"/>re absque vlla discussione inter bonum &amp;
+            ma<lb ed="#V" n="50" break="no"/>Ium, tanquam mantfestarti Reipublicae hostes,
+            <lb ed="#V" n="51"/>expellentur in tenebras exteriores. Fideles
+            au<lb ed="#V" n="52" break="no"/>tem absque charitate defuncti, quia
+            fundamen<lb ed="#V" n="53" break="no"/>tum fidei suo vitae instituto iecerunt, qui
+            sal<lb ed="#V" n="54" break="no"/>tem actus laudabilis quodammodo est, &amp; ad
+            <lb ed="#V" n="55"/>meritum ratione sua ordinatas, tametsi absque
+            <lb ed="#V" n="56"/>chartate non sit meritorius, iudicabuntut
+            iu<lb ed="#V" n="57" break="no"/>dicio discusfionis, non quod eorum opera li
+            <lb ed="#V" n="58"/>qua fecerunt bona, referatur, ut praemientur,
+            <lb ed="#V" n="59"/>quia per finale peccatum mortua fuerunt, sed
+            <lb ed="#V" n="60"/>reddetur eis condemnationis ratio. Quia
+            esuri<lb ed="#V" n="61" break="no"/>ui &amp; non dedistis mihi manducare &amp;c. Ille
+            e<lb ed="#V" n="62" break="no"/>nim mos obtinuit in republica, vt exteri
+            ho<lb ed="#V" n="63" break="no"/>stes inaudita causa damnentur, ciues autem non
+            <lb ed="#V" n="64"/>nisi aud ita discussa. Egregia ergo est Gregorii
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>diuino, 26. libro mora. cap itu. 24. vbi ait,
+            dua<lb ed="#V" n="66" break="no"/>tore tunc partes, scuicet, electorum &amp;
+            reprobo<lb ed="#V" n="67" break="no"/>rum, se l &amp; binos ordines eisdem singulis
+            con<lb ed="#V" n="68" break="no"/>tineri, ita vt quatuor resultent membi a. Alit nam
+            <lb ed="#V" n="69"/>que iudicantur &amp; pereunt, vt mali Chuistraui.
+            <lb ed="#V" n="70"/>Alii non iud canturs nimirum discussione ] &amp;
+            <lb ed="#V" n="71"/>pereuns, ve infideles. Alii iudicantur &amp; regnant
+            <lb ed="#V" n="72"/>ve bont Christiani, qui apostolicam vitam non
+            <lb ed="#V" n="73"/>duxerunt. Sed alit non iudicantur &amp; regnant,
+            <lb ed="#V" n="74"/>vt viri apostolici.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2333">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Angeli neque boni neque
+            <lb ed="#V" n="76"/>male sententia Christi iudicabuntut, quantum
+            <lb ed="#V" n="77"/>ad praemium vel supplicium essentiale, scilicet,
+            <lb ed="#V" n="78"/>neque iudicio discussionis, neque
+            approbatio<lb ed="#V" n="79" break="no"/>nis, aut reprobationis. Ad cuius intellectum
+            <lb ed="#V" n="80"/>adnotandum, quod Christus non fuit
+            angelo<lb ed="#V" n="81" break="no"/>rum redemptor, &amp; ideo Lucifer cum sua
+            cater<lb ed="#V" n="82" break="no"/>ua nulla expectita redemptione, quia nou erant
+            <lb ed="#V" n="83"/>poenitentiae ac perinde nec redemptionis
+            capa<lb ed="#V" n="84" break="no"/>ces, in infernum detrusus fuit. Et hoc est, qu
+            <lb ed="#V" n="85"/>ait ad Hebrae. 2. Apostolus. Nunquam angelo
+            <lb ed="#V" n="86"/>apprehendit, sed semen Abrahae. Confessio est
+            <lb ed="#V" n="87"/>eiusdem Christi, Lucae. 19. Venit filius hominis
+            <lb ed="#V" n="88"/>quaerere &amp; saluum facere quod perierat,
+            nem<lb ed="#V" n="89" break="no"/>pe, humanum genus, quod alibi appellat oue,
+            <lb ed="#V" n="90"/>quam relictis nonaginta nouem in caelo quae si
+            <lb ed="#V" n="91"/>tum venit ad terras. Quare in symbolo
+            confire<lb ed="#V" n="92" break="no"/>mur. Qui propter nos homines &amp; propter
+            no<lb ed="#V" n="93" break="no"/>stram salutem descendit de coelis.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2378">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Quam ob rem, ut D uus Thomas docet,
+            siho<lb ed="#V" n="95" break="no"/>mo uon peccasie Christus carnem non assum.
+            <lb ed="#V" n="96"/>psi sset. Ait quiupe Apostolus. 1. ad Timoth. 1.
+            <lb ed="#V" n="97"/>Venit in hunc mundum peccatores saluos
+            fa<lb ed="#V" n="98" break="no"/>cere. Vbi August. Nulla causa veniendi fuit
+            curi<lb ed="#V" n="99" break="no"/>sto domino, nisi peccatores saluus facere, Tot.
+            <lb ed="#V" n="100"/>le morbos, tolle vulnera, &amp; nulla est medicinae
+            <lb ed="#V" n="101"/>causa. Quocirca illud ad Colost. 1.
+            Pacifican<lb ed="#V" n="102" break="no"/>per sangumnem crucis eius siue que in terris
+            si<lb ed="#V" n="103" break="no"/>ue juae in caelis sunt, non intelligitur quasi
+            an<lb ed="#V" n="104" break="no"/>gelos redemerit, sed quod pacem inter homines
+            <lb ed="#V" n="105"/>&amp; angelos composuerit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2408">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Hinc ergo fit, ad Christum inquantum homo
+            <lb ed="#V" n="107"/>est &amp; redemptor, non spectare, angelorum
+            me<lb ed="#V" n="108" break="no"/>rita discutere, aut praemium essentiale, aut
+            super<lb ed="#V" n="109" break="no"/>plicium eis rependere, sed inquantum Deus. Ab
+            <lb ed="#V" n="110"/>initio enim antequam homo conderetur, &amp;
+            bo<lb ed="#V" n="111" break="no"/>ni angeli donati sunt gloria, &amp; mali suppliciis
+            <lb ed="#V" n="112"/>addictt. Ea propter daemonibus non dicitur.
+            <lb ed="#V" n="113"/>Ite in ignem aeternum, sed hominibus, ite in igtem
+            <lb ed="#V" n="114"/>aeternum, qui ab initio mundi paratus est di abo
+            <lb ed="#V" n="115"/>lo &amp; angelis eius. Et pariter electis hominibus,
+            <lb ed="#V" n="116"/>Venite benedicti percipite regnum, quod
+            scili<lb ed="#V" n="117" break="no"/>cet, angelt ab initio possident. Vnde fit angelos
+            <lb ed="#V" n="118"/>illic potissimum in ministerium comparitu.
+            <lb ed="#V" n="119"/>ros. Hoc enim ministerium debetur
+            Chri<lb ed="#V" n="120" break="no"/>sto etiam inquantum homini &amp; redemptori. 4e
+            <lb ed="#V" n="121"/>quisiuit nanque uirtute vnionis humanitatis
+            <lb ed="#V" n="122"/>ad verbum, eatenus angelorum dominium, vt
+            <lb ed="#V" n="123"/>illos quemadmodum ad Hebrae. ait Paulus,
+            <lb ed="#V" n="124"/>mittat ia ministertum hominum propter cos
+            <lb ed="#V" n="125"/>qui haere ditatem capient salutis. Et propterea
+            <lb ed="#V" n="126"/>ait ipse datam ei potestatem in caelo &amp;
+            inter<lb ed="#V" n="127" break="no"/>ra. Comparebunt ergo tunc angeli, ut scilicet
+            <lb ed="#V" n="128"/>boni, administrent ei, vt dictum est, in
+            praepar<pb ed="#V" n="217-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tione iudicii &amp; in patrocinium, iustorum,
+            ma<lb ed="#V" n="2" break="no"/>li uero ut accusatores &amp; executores aduersus
+            <lb ed="#V" n="3"/>iniquos.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2470">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Nihilominus &amp; quantum ad accidentariun
+            <lb ed="#V" n="5"/>praemium, aut supplicium iudicabuntur au
+            <lb ed="#V" n="6"/>thorit ate Christi, non quidem pro meritis
+            <lb ed="#V" n="7"/>propriis, aut demeritis, sed quo alienorum
+            <lb ed="#V" n="8"/>causa fuerint. Boni scilicet, custodiendo
+            pro<lb ed="#V" n="9" break="no"/>tegendoqus nos, &amp; mali nobis infestando.
+            <lb ed="#V" n="10"/>Quare &amp; boni amplius tunc gaudebunt de
+            sa<lb ed="#V" n="11" break="no"/>lute eorum, quibus causa promerendi tuerunt.
+            <lb ed="#V" n="12"/>Ac perinde mali multiplicat a iniquorum
+            rui<lb ed="#V" n="13" break="no"/>na acrius torquebuntur.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2495">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Colligi ur ergo ex his omnibus iudicium
+            il<lb ed="#V" n="15" break="no"/>lud generale tam ex parte iudicantium quam
+            <lb ed="#V" n="16"/>iudicandorum ad homines duntaxat directe
+            <lb ed="#V" n="17"/>pertinere, consequutiue tamen ad angelos
+            tan<lb ed="#V" n="18" break="no"/>quam administros.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2510">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Facile ergo ex his argumentorum solutio
+            <lb ed="#V" n="20"/>colligitur. Quod enim ait Christus, qui credit
+            <lb ed="#V" n="21"/>in eum non iudicatur, intelligitur de hide
+            ui<lb ed="#V" n="22" break="no"/>ua, &amp; de iudicio condemnatiom. Nam cum
+            <lb ed="#V" n="23"/>praemiatio effectus sit misericordiae, &amp;
+            puni<lb ed="#V" n="24" break="no"/>tio effectus iustitiae, saepe nomen iudicu pro
+            <lb ed="#V" n="25"/>condemnat ione usurpatur. Est ergo tensus,
+            <lb ed="#V" n="26"/>quod qui fide uiua credit non condemnatur.
+            <lb ed="#V" n="27"/>Nihilominus multi eorum, licet non omnes
+            <lb ed="#V" n="28"/>iudicabuntur iudicio discustionis. Illa tamen
+            <lb ed="#V" n="29"/>discu ssio non minuet certitudinem ipsorum,
+            <lb ed="#V" n="30"/>quippe qui iam beatitudine tuto truam ur, quam
+            <lb ed="#V" n="31"/>citra summam certitudinem habere non
+            pol<lb ed="#V" n="32" break="no"/>sent. Quapropter neque ullo metu
+            concutien<lb ed="#V" n="33" break="no"/>tur, sed intrepide st abunt.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2546">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Quod si obiicias uerbum Gregorii super
+            il<lb ed="#V" n="35" break="no"/>Iud lob. 4. Cum sublatus tuerit tremebunt
+            an<lb ed="#V" n="36" break="no"/>geli, dicetis. Consideremus quomodo tunc ini
+            <lb ed="#V" n="37"/>quorum conscientia concuri ur, quado etiam
+            iusto<lb ed="#V" n="38" break="no"/>rum uita urbatur. Respondetur Gregorium
+            lo<lb ed="#V" n="39" break="no"/>qui de iustis i hac uita, qui consideratione illius
+            <lb ed="#V" n="40"/>diei uehementistime turbantur.; Vnde colliget
+            <lb ed="#V" n="41"/>quanta erit tunc damnatorum concussio.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2567">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur. Quod si
+            resurge<lb ed="#V" n="43" break="no"/>re intelligatur ad iudicandum, uel ad su scipen
+            <lb ed="#V" n="44"/>dum praemium, nulli impii resurgent, quamuis
+            <lb ed="#V" n="45"/>impiorum nomen ad omnes iniustos
+            extenda<lb ed="#V" n="46" break="no"/>tur. Si autem, ut iudicentur, &amp; nomine
+            impio<lb ed="#V" n="47" break="no"/>rum intelligantur infideles, non resurgent, ut
+            <lb ed="#V" n="48"/>iudicentur iudicio discussionis.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2586">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Redarguet quis forsan. Ego remissius
+            age<lb ed="#V" n="50" break="no"/>tur cum infidelibus quam cum fidelibus, nam
+            <lb ed="#V" n="51"/>infideles secundum hanc rationem &amp;
+            conces<lb ed="#V" n="52" break="no"/>sionem diui Gregori loco citato, libro. 26.
+            su<lb ed="#V" n="53" break="no"/>per Iob, In fideles non audient iudicis uocem,
+            <lb ed="#V" n="54"/>neque eius increpatione, sed iniqui fideles, uox
+            <lb ed="#V" n="55"/>autem iudicis, acque increpatio per quam
+            terri<lb ed="#V" n="56" break="no"/>bilis erit, ergo tertibilius erit iudu ium
+            aduer<lb ed="#V" n="57" break="no"/>sus fideles quam adversus intideles Nega urconse
+            <lb ed="#V" n="58"/>que ntia Nam etsi fideles increpatione
+            terrean<lb ed="#V" n="59" break="no"/>tut, nonnihil tamen increpatio illa
+            remissioris<lb ed="#V" n="60" break="no"/>rigoris habet quam neg lectus infidelium. Tum
+            <lb ed="#V" n="61"/>9 Christus non dedignabitur eos alioqui &amp;
+            <lb ed="#V" n="62"/>eorum demerita discutere, in quibus saltem fide
+            <lb ed="#V" n="63"/>sibi quodamodo placentem inueniet. Cum in
+            <lb ed="#V" n="64"/>fideles eo usque despectui sit habiturus, ut
+            ratio<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>nem ab illis non exigat, praeterquam quod &amp;
+            sen<lb ed="#V" n="66" break="no"/>tentiam dannatonis in eos crudelius est
+            prolatu<lb ed="#V" n="67" break="no"/>rus. Similiter respondetur de pueris ante usum
+            <lb ed="#V" n="68"/>rationis defunctis, quod non iudicibuntur discu ssionis
+            <lb ed="#V" n="69"/>iudicio, sed uel approbationis uel condennationis.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2636">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique iam responsum, est ubi
+            ratio<lb ed="#V" n="71" break="no"/>nem perhibuimus cur angeli non iudicentur. At
+            <lb ed="#V" n="72"/>uero illud quis forte obiiciat. 1. ad Corithos
+            <lb ed="#V" n="73"/>«. &amp; illud Marc. 1. ubi daemon a Christo
+            depul<lb ed="#V" n="74" break="no"/>sus exclamasse legitur. Venisti ante tempus
+            per<lb ed="#V" n="75" break="no"/>dere nos, ubi gloisa ait, quod daemones
+            inter<lb ed="#V" n="76" break="no"/>ra dominum cernentes, se continuo ja dicandos
+            <lb ed="#V" n="77"/>credebant. Et. 2. Pet. 2 Deus angelis peccantibus
+            <lb ed="#V" n="78"/>non pepercit, sed rudetibus in infernum detractos
+            <lb ed="#V" n="79"/>in Tartarum tradit cruciandos i iudicium reseruari
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2661">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur ad primum, Paulum illic loqui de
+            <lb ed="#V" n="81"/>iudicio per respectum &amp; comparationem, quoniam
+            <lb ed="#V" n="82"/>quidam homines, ut Apostoli, &amp; alii quibusdam
+            <lb ed="#V" n="83"/>angelis superiores erunt in gloria.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2674">
+            Ad secundum
+            <lb ed="#V" n="84"/>uero respondetur, quod quantum ad essentiale super
+            <lb ed="#V" n="85"/>plicium daemones non mittentur, ut dictu est,
+            <lb ed="#V" n="86"/>tunc in infernum, quoniam de caello illuc fuerunt
+            <lb ed="#V" n="87"/>praecipitati, sed quantum ad accidentale
+            tor<lb ed="#V" n="88" break="no"/>ment um mittentur cum uniuersa damnatorum
+            <lb ed="#V" n="89"/>turba cum maiori iguominia, &amp; sic mit tentur.
+            <lb ed="#V" n="90"/>ut non amplius illis liceat ad seducendo debet
+            <lb ed="#V" n="91"/>landosque homines, aut ad negottum aliud
+            in<lb ed="#V" n="92" break="no"/>de exire. Et eodem pacto intelligitur uerbum,
+            <lb ed="#V" n="93"/>quod est apud Petrum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3ml13-Dd1e2699">
+          <head xml:id="ddsliv-b3ml13-Hd1e2701">Articulus 4</head>
+          <head xml:id="ddsliv-b3ml13-Hd1e2703" type="question-title">Utrum iudicium in valle Iosaphat sit futurum</head>
+          <p xml:id="ddsliv-b3ml13-d1e2706">
+            <lb ed="#V" n="94"/>ARTICVLVS IIII.
+            <lb ed="#V" n="95"/>Vtrum iudicium in ualle Iosaphat sit
+            <lb ed="#V" n="96"/>futurum.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2715">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="initial"/> Vdicandorum considerat ioni an
+            <lb ed="#V" n="98"/>nexum est quaerere, quo loco ille
+            <lb ed="#V" n="99"/>celeb andus sit
+            celeberrimus<lb ed="#V" n="100" break="no"/>conuentus. Nam de tempore
+            <lb ed="#V" n="101"/>&amp; hora, quae est altera rei
+            cir<lb ed="#V" n="102" break="no"/>cunstantia, dist. 43. dictum est.
+            <lb ed="#V" n="103"/>Vtrum in ualle Iosaphat. Et
+            <lb ed="#V" n="104"/>arguitur a parte negatiua. Iuducandorum
+            uniuer<lb ed="#V" n="105" break="no"/>sitas longe auctior erit &amp; copiosior quam uallis
+            <lb ed="#V" n="106"/>una possit tantam multitudinem capere,
+            prae<lb ed="#V" n="107" break="no"/>cipue danna torum quorum corpora non habebunt
+            <lb ed="#V" n="108"/>subtilitatis dotem qua te ualeant penetrare, neque
+            <lb ed="#V" n="109"/>dote agulitacis, ut eleuetur in aera, sed omnes
+            <lb ed="#V" n="110"/>stabunt in terra, non ergo illic erit iudicium.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2749">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Videtur ibi Christus iuste
+            iudica<lb ed="#V" n="112" break="no"/>turus, ubi iniuste iudicatus est, sed in praetorio
+            <lb ed="#V" n="113"/>Pil ati fuit morti adiudicatus, &amp; i Caluariae
+            lo<lb ed="#V" n="114" break="no"/>co eidem passioni addictus, ergo illic iudicabit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2762">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, illud Iohel. 3
+            Congrega<lb ed="#V" n="116" break="no"/>bo omnes gentes, &amp; deducam eos in ualle
+            Io<lb ed="#V" n="117" break="no"/>saphar, &amp; d isccptabo ibi cum eis.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2772">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Cum de loco non sit in Euangelio expressum
+            <lb ed="#V" n="119"/>test unoniom, solis est coniecturis agendum.
+            Vn<lb ed="#V" n="120" break="no"/>de Maeister senten. dist sequenti referens
+            quan<lb ed="#V" n="121" break="no"/>dam glossam in locum cit atum lohelis quae ait,
+            <lb ed="#V" n="122"/>pueriliter eundem locum a quibusdam sic int el
+            <lb ed="#V" n="123"/>ligi, quod in ualle Io saphat sit celebrandum
+            iudi<lb ed="#V" n="124" break="no"/>cium, cum tamen dominus non in terra, sed in
+            <lb ed="#V" n="125"/>aeris spatio ad iudicandum sedebit, opinatus etc
+            <pb ed="#V" n="217-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>eum illa glossa locum Prophetae non esse intel
+            <lb ed="#V" n="2"/>Iigendum in sensu literali de illa ualle, sed
+            secun<lb ed="#V" n="3" break="no"/>dum nominis etymologiam. Iosaphat quippe,
+            in<lb ed="#V" n="4" break="no"/>terpretatur domus iudicit. Et ideo tantum sonat
+            <lb ed="#V" n="5"/>Deducam eos in ualle Iosaphat, acsi dixisset,
+            <lb ed="#V" n="6"/>in domum iudicii, quicunque ille tueris locus.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2810">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Hac tamen non obstante opinione, tanquam
+            <lb ed="#V" n="8"/>longe propabilior, statuitur conclusio, quod
+            <lb ed="#V" n="9"/>iudicium celebrandum sit in ualle illa Iosaphat,
+            <lb ed="#V" n="10"/>quae iacet ad pedem montis Oliueti uersus
+            ur<lb ed="#V" n="11" break="no"/>bem. Et primo quod illa opinio quam Magister
+            <lb ed="#V" n="12"/>refert sit magis friuola quam haec nostra quae
+            <lb ed="#V" n="13"/>a cunctis suscipitur, patet ex ratione sua. Ex eo
+            <lb ed="#V" n="14"/>enim quod Christus fessurus sit in aera,
+            colli<lb ed="#V" n="15" break="no"/>git non fore in ualle illa, haec autem collectio in
+            <lb ed="#V" n="16"/>firmissima est. Nam etsi Christus sit
+            apparitu<lb ed="#V" n="17" break="no"/>rus in aere, damnati uero stabut in terra,
+            quip<lb ed="#V" n="18" break="no"/>pe quorum corpora grauia erunt, ut modo.
+            Se<lb ed="#V" n="19" break="no"/>cundo quamuis concederetur omnes eleuandos
+            <lb ed="#V" n="20"/>in aera, nihilominus super aliquo terrae loco
+            <lb ed="#V" n="21"/>eleuabuntur, quare dicentur esse in ualle, sicut
+            <lb ed="#V" n="22"/>aues dicuntur per uallem uolare.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2848">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Probatur ergo conclusio ex loco citato
+            Pro<lb ed="#V" n="24" break="no"/>phetae, nam quando locus, quicunque scripturae
+            <lb ed="#V" n="25"/>in sensu literali sustineri, ualet non est ad
+            me<lb ed="#V" n="26" break="no"/>taphoram, uel etymologia distrahendus.
+            Pro<lb ed="#V" n="27" break="no"/>pheta uero loquebatur illic quasi futuram
+            histo<lb ed="#V" n="28" break="no"/>riam praenuncians, quare uidetur non usurpas
+            <lb ed="#V" n="29"/>se nomen generaliter secundum commune
+            signi<lb ed="#V" n="30" break="no"/>ficatum quo significat domum iudicii, sed singu
+            <lb ed="#V" n="31"/>Iariter pro illo loco Alioqui non fuisset opus
+            <lb ed="#V" n="32"/>Latine transcribere, In ualle Iosaphat, sed in
+            do<lb ed="#V" n="33" break="no"/>mo iudicii. Et certe uerborum ipse contextus.
+            <lb ed="#V" n="34"/>Congregabo eos &amp; deducam in uallem,
+            admo<lb ed="#V" n="35" break="no"/>net singularem locum designari.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2880">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Mox &amp; ratio haec id uidetur suadere.
+            Chri<lb ed="#V" n="37" break="no"/>stus de monte Olueti ascendit in torma
+            glorio<lb ed="#V" n="38" break="no"/>sa, &amp; maiest ate, quo ascendente angeli admiram.
+            <lb ed="#V" n="39"/>tibus Calilaeis dixerunt. Hic Iesus qui
+            assum<lb ed="#V" n="40" break="no"/>ptus est a uobis in caelum, sic ueniet
+            quemadmo<lb ed="#V" n="41" break="no"/>dum uidistis eum eunte in caelum. Si ergo in illa
+            <lb ed="#V" n="42"/>torma uenturus est, coniectura fit magna, quod in
+            <lb ed="#V" n="43"/>eundem sit quoque locum descensurus.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2901">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Et re uera, quod i illa Hierosolymitana
+            prouin<lb ed="#V" n="45" break="no"/>cia sit uenturus, nemo cum aliquo
+            probabili<lb ed="#V" n="46" break="no"/>tatis colore negare potest. Nam cum illam
+            ter<lb ed="#V" n="47" break="no"/>ram Deus uenturo Messiae destinauerit, &amp; ad
+            <lb ed="#V" n="48"/>illum populum fuerit peculiariter promissus,
+            <lb ed="#V" n="49"/>ibidemque adeo natus fidem suam &amp; legem
+            pro<lb ed="#V" n="50" break="no"/>mulgauerit, cunctaque ecclesiae mysteria perege.
+            <lb ed="#V" n="51"/>rit, ac demum illic passus, inde fuerit caelum
+            <lb ed="#V" n="52"/>eleuatus, quam maxime fit probabile, il luc
+            fo<lb ed="#V" n="53" break="no"/>re ad iudicandum remigraturum. Quod si in
+            ea<lb ed="#V" n="54" break="no"/>dem regione est iudicaturus, ubi congruentius,
+            <lb ed="#V" n="55"/>quam ad muros Hierusalem, ubi fuerat templum,
+            <lb ed="#V" n="56"/>atque adeo iuxta locum unde ascendit? Inde
+            <lb ed="#V" n="57"/>enim, uc ait Apostolus, ascendens,
+            captiuam<lb ed="#V" n="58" break="no"/>duxit captiuitatem, illic ergo reuersus est, ut
+            <lb ed="#V" n="59"/>reliqua captiuorum partem inde sursum ducat.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2940">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Sed ais, mons Oliueti &amp; uallis Iosaphat, non
+            <lb ed="#V" n="61"/>sunt idem'locus. Respondetur, quod cum
+            ual<lb ed="#V" n="62" break="no"/>Iis ad pedes monticuli exrendatur, coniicitur
+            <lb ed="#V" n="63"/>quod Christus in latere, uel in cacumine
+            mon<lb ed="#V" n="64" break="no"/>tis in aere sedebit, unde a cunctis electis
+            con<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>spici possit, qui itidem circa ipsum in fere
+            su<lb ed="#V" n="66" break="no"/>blimes erunt, &amp; in ualle subtus erunt danna
+            <lb ed="#V" n="67"/>ti interra.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2962">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="69" break="no"/>tur, quod quantum ad electos nulla est
+            diffi<lb ed="#V" n="70" break="no"/>cultas, cum enim per dotem agilitatis sunt in
+            <lb ed="#V" n="71"/>aerem, subleuandi, poterunt alii aliis sublimius
+            <lb ed="#V" n="72"/>eleuari. Qua utique ratione in paruo spatio
+            re<lb ed="#V" n="73" break="no"/>spectu terrae possunt omnes aerem replentes
+            <lb ed="#V" n="74"/>existere. Damnatos uero non est necesse
+            om<lb ed="#V" n="75" break="no"/>nes intra uallis spatium intercludi, sed erit ual
+            <lb ed="#V" n="76"/>lis plena, &amp; circumiacentia loca quanta illis
+            <lb ed="#V" n="77"/>capiendis sufficiant. Nam et si humanitatem
+            <lb ed="#V" n="78"/>Christi uisuri sint omnes, tantus tamen erit
+            <lb ed="#V" n="79"/>splendor supernaturalis Christi, ut a quam
+            ma<lb ed="#V" n="80" break="no"/>xima distantia uideri possit.
+          </p>
+          <p xml:id="ddsliv-b3ml13-d1e2994">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respouderur, quod Christus
+            <lb ed="#V" n="82"/>passus est in forma pasumbili, &amp; humili,
+            uentu<lb ed="#V" n="83" break="no"/>rus tamen est cum maiestate &amp; gloriae
+            splen<lb ed="#V" n="84" break="no"/>dore, &amp; ideo non destendet in locum quo
+            pas<lb ed="#V" n="85" break="no"/>sus est &amp; condemnatus, sed ad illum, unde
+            glo<lb ed="#V" n="86" break="no"/>riosus ascendit.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

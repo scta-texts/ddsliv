@@ -1,0 +1,1375 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 27, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 27, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="48-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b20obf"><!-- l4d27q2 -->
+        <head xml:id="ddsliv-b20obf-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b20obf-Hd1e103" type="question-title">De sponsalibus</head>
+        <p xml:id="ddsliv-b20obf-d1e106">
+          <lb ed="#V" n="94"/>DE SPONSALIBVS.
+          <lb ed="#V" n="95"/>QYAESTIO. II.
+        </p>
+        <div xml:id="ddsliv-b20obf-Dd1e113">
+          <head xml:id="ddsliv-b20obf-Hd1e115">Articulus 1</head>
+          <head xml:id="ddsliv-b20obf-Hd1e117" type="question-title">Utrum sponsalia convenienter dicantur futurarum nuptiarum promissio</head>
+          <p xml:id="ddsliv-b20obf-d1e120">
+            <lb ed="#V" n="96"/>ARTICVLVS. L
+            <lb ed="#V" n="97"/>Vtrum sponsalia conuenienter dicantur
+            futu<lb ed="#V" n="98" break="no"/>rarum nuptiarum promissio.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e129">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="initial"/> Quoniam definitum est
+            consen<lb ed="#V" n="100" break="no"/>sum, matrimonio necessarium
+            <lb ed="#V" n="101"/>esse de praesenti, ut opposita
+            <lb ed="#V" n="102"/>iuxta se posita clarius
+            innote<lb ed="#V" n="103" break="no"/>scant, quaeritur de
+            sponsalibu<lb ed="#V" n="104" break="no"/>quem nam habeant effectum.
+            <lb ed="#V" n="105"/>Et arguitur prius de nomine,
+            <lb ed="#V" n="106"/>quod sponsalia non sint futurarum nuptiarum
+            <lb ed="#V" n="107"/>promissio, ut ait Nicolaus Papa can. Nostrates.
+            <lb ed="#V" n="108"/>j0. q:5. Sponsus namque, ut nomen sonat, ab
+            <lb ed="#V" n="109"/>sponsalibus dicitur, ait uero Isidorus lib. 9.
+            etr<lb ed="#V" n="110" break="no"/>mologiarum. cap. ult. quod sponsus non dicitur
+            <lb ed="#V" n="111"/>promittit, sed quia sponsores dat ergo
+            sponsa<lb ed="#V" n="112" break="no"/>lia non sunt idem uod promissio.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e163">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si sponsalia essent promissio,
+            se<lb ed="#V" n="114" break="no"/>queretur, quod in foro ecclesiae compellendi
+            es<lb ed="#V" n="115" break="no"/>sent sponsi ad matrimonium, nam promissio,
+            <lb ed="#V" n="116"/>obligationem parit, &amp; tamen ecclesia
+            sponso<lb ed="#V" n="117" break="no"/>non compellit, ut patet c. Praeterea. de sponsal.
+            <lb ed="#V" n="118"/>ergo spons. non sunt promissio.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e181">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Nullus dicitur sponsus nisi a
+            spon<pb ed="#V" n="49-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>salibus, uocatur autem sponsus non solum
+            <lb ed="#V" n="2"/>quiscontraxit per uerba de futuro, sed etiam
+            <lb ed="#V" n="3"/>qui contraxit per uerba de praesenti, ubi realis
+            <lb ed="#V" n="4"/>interuenit datio &amp; acceptio, ergo sponsalia
+            <lb ed="#V" n="5"/>non sunt promissio.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e200">
+            In contrarium est
+            au<lb ed="#V" n="6" break="no"/>thoritas iaris, ut allegata Nicolai. &amp; l.
+            sponsa<lb ed="#V" n="7" break="no"/>lia. ff. eo. tit. ubi habetur, qui sponsalia sunt
+            men<lb ed="#V" n="8" break="no"/>tio &amp; repromis sio futurarum nuptiarum.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e209">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Sponsalia, ut nomen ipsum sonat, ab
+            (pon<lb ed="#V" n="10" break="no"/>dendo dicuntur, spondere autem est sponte
+            <lb ed="#V" n="11"/>promittere, quod ideo nomen connubio,
+            <lb ed="#V" n="12"/>quod liberrimum esse debet, digne coaptatut.
+            <lb ed="#V" n="13"/>Quapropter Vlpianus eod. tit. I. 2. sponsalia,
+            <lb ed="#V" n="14"/>iaquit, dicta sunt ab spondendo, nam moris
+            <lb ed="#V" n="15"/>fuit ueteriaus stipulari &amp; spondere sibi
+            uxo<lb ed="#V" n="16" break="no"/>res futuras. Vnde, ut Elorentinus subdit,
+            spon<lb ed="#V" n="17" break="no"/>si sponsaeque appellatio nata est. Hunc autem
+            <lb ed="#V" n="18"/>tuum Gellius lib. 4-c. 4. ex Seruio Sulpicio lib.
+            <lb ed="#V" n="19"/>de dotibus refert. Nam qui uxorem ducturus
+            <lb ed="#V" n="20"/>erat, a parente uel tutore puellae stipulabacur,
+            <lb ed="#V" n="21"/>hoc est, postulabat eam fibi in uxorem
+            pro<lb ed="#V" n="22" break="no"/>mitti, spondebacque adeo illam le dudturi,
+            spon<lb ed="#V" n="23" break="no"/>sdresque promistz fidei dabat &amp; fideiussores,
+            <lb ed="#V" n="24"/>forte de seruanda dote, quia tunc lex illa &amp; com
+            <lb ed="#V" n="25"/>suctudo uigebat, que postmodum reuocata
+            <lb ed="#V" n="26"/>est in Codice, Ne fideiuslores dotium dentur.
+            <lb ed="#V" n="27"/>ne scilicet uir uxori fideiussorem dotis
+            exhi<lb ed="#V" n="28" break="no"/>beat, licet uxor pro dote, quam marito
+            promit<lb ed="#V" n="29" break="no"/>tit, tale fideiustorem dare permittatur, ut l. Cum
+            <lb ed="#V" n="30"/>dotis. ff. de iure dotium.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e260">
+            Quod si pater illan pro
+            <lb ed="#V" n="31"/>mittebit, contractus illi utrinque, mutui sponsalia
+            <lb ed="#V" n="32"/>dicebant. Atque adeo qui puellam spondebat
+            di<lb ed="#V" n="33" break="no"/>cebatur sponsor, ut pater. Puella uero, quae
+            p<lb ed="#V" n="34" break="no"/>mittebatur &amp; spondebatur, dicebatur
+            sponsa<lb ed="#V" n="35" break="no"/>Vnde apud Terentium, Aliam pater ei
+            despon<lb ed="#V" n="36" break="no"/>derat gnatam Chremetis. Sponsus uero non ea
+            <lb ed="#V" n="37"/>ratione dicitur, quia promissus, sed quia ei fit pro
+            <lb ed="#V" n="38"/>missio, uel quia, ut ait Ilidor. sponsotes dat, ut
+            <lb ed="#V" n="39"/>sponsus idem sit, quod sponsoribus stipatus. At
+            <lb ed="#V" n="40"/>uero non solum pater dicitur spondere filiam,
+            <lb ed="#V" n="41"/>sed &amp; ipsa se etiam spondet, &amp; inuenis eam dicitur
+            <lb ed="#V" n="42"/>despondere sibi. Est aut considerate
+            animad<lb ed="#V" n="43" break="no"/>uertendum, ut ait impraesentiarum S. Tho. arti. 1.
+            <lb ed="#V" n="44"/>solut. lad c. 9 cum duo in matrimonio
+            consi<lb ed="#V" n="45" break="no"/>derencur scilicet coniunctio matrimonialis, &amp; usuz
+            <lb ed="#V" n="46"/>ipse, dupliciter dicuntur sponti. Vno modo
+            ratio<lb ed="#V" n="47" break="no"/>ne futuri coniugii, quia scilicet tantum sponsalia com
+            <lb ed="#V" n="48"/>traxerunt. Et isti sunt simpliciter sponsi, quia
+            <lb ed="#V" n="49"/>non sant uere coniuges, coniuges enim suat
+            ue<lb ed="#V" n="50" break="no"/>re coniugati per coniugium de praesenti.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e306">
+            Quare
+            <lb ed="#V" n="51"/>in rigore sponsi &amp; coniuges opponuntur. Sed
+            <lb ed="#V" n="52"/>aliter dicuntur sponsi, ipsi etiam coniuges uer
+            uer<lb ed="#V" n="53" break="no"/>ba de praesenti ante copulam. Sponsi scilicet
+            re<lb ed="#V" n="54" break="no"/>spectu futurae copulae, quam sibi inuicem
+            implici<lb ed="#V" n="55" break="no"/>te spoponderunt. Quopacto beata uirgo fuit
+            <lb ed="#V" n="56"/>uere coniux Ioseph. Quod quidem aduotatu
+            <lb ed="#V" n="57"/>est necessarium ad intellectum plurimorum
+            cano<lb ed="#V" n="58" break="no"/>aum, qui noie sponsi &amp; sponsae diuersimode
+            <lb ed="#V" n="59"/>utuntur. Tres ergo dignoscendi sunt gradus
+            <lb ed="#V" n="60"/>imprae sentiarum. Primus, cum sponsalia tantum
+            <lb ed="#V" n="61"/>de futuro fuerint contracta, quod non sufficit,
+            <lb ed="#V" n="62"/>ut dicant coniuges. De qua desponsatione
+            loqui<lb ed="#V" n="63" break="no"/>tur can. Si quis sponsam. 27. q. 2. ubi habetur,
+            <lb ed="#V" n="64"/>quod si quis sponsam fili sui oppresserit, filius aliam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>accipiat. Quod non liceret si fuisset s ponsa de
+            <lb ed="#V" n="66"/>praesenti Et can Quidam despontauit. ibidem, ubi
+            <lb ed="#V" n="67"/>illa, quam quidam tibi desponsauerat, oppresta
+            <lb ed="#V" n="68"/>a fratte sponsi, non prohibetur quin possit
+            alte<lb ed="#V" n="69" break="no"/>ri uiro nubere. Secundus gradus est, quando
+            in<lb ed="#V" n="70" break="no"/>terueniunt consensus per uerba de praesenti, &amp;
+            <lb ed="#V" n="71"/>illi dicuntur sponsi respectu futurae copulae, &amp;
+            <lb ed="#V" n="72"/>nihilominus ueri coniuges. Et sic accipitur de
+            <lb ed="#V" n="73"/>sponsacto ab Isi doro &amp; Augu. can Coniuges,
+            <lb ed="#V" n="74"/>&amp; can. Coniux 27. q. 2. ubi hibetur, quod coniux
+            <lb ed="#V" n="75"/>uerius appellatur a prima desponsationis tide,
+            <lb ed="#V" n="76"/>quamuis ignoreeur concubitus. Et can. Qui
+            de<lb ed="#V" n="77" break="no"/>sponsatamn. quo, ait Greg. Qui desponfata
+            puel<lb ed="#V" n="78" break="no"/>lam proximi sui acceperit in coniugium,
+            anathe<lb ed="#V" n="79" break="no"/>ma sit. Vbi subditur moris esse diuinae legis
+            <lb ed="#V" n="80"/>spousas (scilicet per uerba de praesenti]
+            appel<lb ed="#V" n="81" break="no"/>lare contuges, ut in Euangelio, Noli timere
+            ac<lb ed="#V" n="82" break="no"/>cipere Mariam coniugem tuam. Ec Deutero. 21.
+            <lb ed="#V" n="83"/>Si quis desponsatam hominis puellam
+            oppresse<lb ed="#V" n="84" break="no"/>rit moriatur, quia uxore proximi sui uiolauit.
+            <lb ed="#V" n="85"/>Tertius gradus est, dum res uxoria per
+            copu<lb ed="#V" n="86" break="no"/>lam consummatur. Quod quidem matrimonium, ut
+            <lb ed="#V" n="87"/>diximus, non potest, nisi amborum consensu quo
+            <lb ed="#V" n="88"/>ad torum dissolui. Et tunc maxime mulier
+            dici<lb ed="#V" n="89" break="no"/>tur uxor. Qua ratione Origenes can.
+            Inuenta<lb ed="#V" n="90" break="no"/>27. q. 2. noluit admittere, ut beata Maria
+            dice<lb ed="#V" n="91" break="no"/>retur uxor Ioseph.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e400">
+            Vnde uerbum Gratiani
+            can<lb ed="#V" n="92" break="no"/>Decreto. ubi intulit, inter sponsum &amp; sponsam
+            <lb ed="#V" n="93"/>coniugium non esse, quia sponsa sine consensu
+            spon<lb ed="#V" n="94" break="no"/>si potest intrare religione, couiux uero non nisi
+            <lb ed="#V" n="95"/>de consensu coniugis, non est uerum, nisi sit
+            ser<lb ed="#V" n="96" break="no"/>mo de sponsis pen uerba de tucuro. Nam inter
+            <lb ed="#V" n="97"/>sponsos per uerba de praesenti est uerum
+            coniu<lb ed="#V" n="98" break="no"/>gium, &amp; tamen uterque ante copulam sine
+            alte<lb ed="#V" n="99" break="no"/>rius consensu potest religionem intrare. Quare
+            uer<lb ed="#V" n="100" break="no"/>bum illic Gregori, Decreta legalia
+            desponsa<lb ed="#V" n="101" break="no"/>tam si conuerti uoluerit nullo consueuerunt
+            <lb ed="#V" n="102"/>damno mulctare, etiam de desponsata per
+            uer<lb ed="#V" n="103" break="no"/>ba de praesenti, licet iam tunc dicatur coniux,
+            <lb ed="#V" n="104"/>intelligitur, Antea tamen quam fuerit
+            matri<lb ed="#V" n="105" break="no"/>monitm consummatum.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e434">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> His ergo praemissis ad quaestionem tribus,
+            con<lb ed="#V" n="107" break="no"/>clusionibus respondetur. Prima.
+            Spensali<lb ed="#V" n="108" break="no"/>sunt mutuae promissiones uiri &amp; foeminz de
+            <lb ed="#V" n="109"/>contrahendo matrimonio. Probatur per
+            cty<lb ed="#V" n="110" break="no"/>mologiam iam ex positam. Quapropter ueluti
+            ma<lb ed="#V" n="111" break="no"/>trimonium non perficitur nisi per mutuum
+            <lb ed="#V" n="112"/>utriusque consensum, ita neque iponsalia uim
+            <lb ed="#V" n="113"/>obtineut, nisi per mu uam utriusque partis
+            pro<lb ed="#V" n="114" break="no"/>missionem. Nam consensus, qui de praesenti
+            sa<lb ed="#V" n="115" break="no"/>ciunt matrimontum, de futuro faciunt
+            sponsa<lb ed="#V" n="116" break="no"/>lia. Quocirca si ipsa tantum polliceatur uiro
+            <lb ed="#V" n="117"/>se nupturam, aut si uir duntaxat polliceatur
+            Ma<lb ed="#V" n="118" break="no"/>riam ducere, quousque ambae inuicem
+            promissio<lb ed="#V" n="119" break="no"/>nes coeant, non sunt sponsalia.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e468">
+            In contrarium
+            <lb ed="#V" n="120"/>tamen arguitur. Simplex promissio, quando iusta est &amp;
+            <lb ed="#V" n="121"/>honeita, uim obrmnet obligandi, ergo dum
+            iu<lb ed="#V" n="122" break="no"/>uenis polliceeur Mariam ducere, &amp; ipsa
+            pro<lb ed="#V" n="123" break="no"/>missum acceptat, iam ille tenetur seruare
+            pro<lb ed="#V" n="124" break="no"/>missum, etiam ti non ipsa statim se illi
+            spon<lb ed="#V" n="125" break="no"/>deat, led tempus deliberandi accipiat, ex quo
+            <lb ed="#V" n="126"/>subsequi uidet sponsalia non esse mutuam pro
+            <lb ed="#V" n="127"/>missions. Ad hoc respondetur concesso
+            antece<lb ed="#V" n="128" break="no"/>denti, negando banc ultimam consequentian.
+            <pb ed="#V" n="49-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Conceditur, inquam, illam promissione esse
+            obli<lb ed="#V" n="2" break="no"/>gatoram, non quidem in ut sponsaliorn quousque
+            <lb ed="#V" n="3"/>reciproca promssio alterius partis accedat,
+            <lb ed="#V" n="4"/>sed in ui simplicis promissionis. Quare non est
+            <lb ed="#V" n="5"/>illa obligatio tanti ualoris, quanti sunt
+            sponsa<lb ed="#V" n="6" break="no"/>lia. Nam si altera pars diu deliberationem
+            prola<lb ed="#V" n="7" break="no"/>tet, censetur alterius promissionem contennere.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e510">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Sponsalia neutiquam
+            suffi<lb ed="#V" n="9" break="no"/>ciunt ad mact imonium cuntrahendum, nisi nouus
+            <lb ed="#V" n="10"/>contensus de praesenti accedat u l formalis, uel
+            <lb ed="#V" n="11"/>uirtualis per consummationem copulae affectu
+            <lb ed="#V" n="12"/>maritalis. Probatur, quin matrimonium est uera
+            <lb ed="#V" n="13"/>&amp; realis traditio, qua se sibi mutuo coniuges de
+            <lb ed="#V" n="14"/>dunt, promissio aut non est traditio, aliud em
+            <lb ed="#V" n="15"/>est nuptias polliceri atque aliud nubere.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e531">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Quod si contra arguas. S'cut praesens se
+            ha<lb ed="#V" n="17" break="no"/>bet ad praesens, ita futurum ad futurum, ergo
+            si<lb ed="#V" n="18" break="no"/>cut consensus de praesenti facit matrimomum
+            <lb ed="#V" n="19"/>de praesenti, ita consensus de futuro facit de
+            fu<lb ed="#V" n="20" break="no"/>turo.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e545">
+            Respondetur, argumentum amphibologia
+            <lb ed="#V" n="21"/>laborare. Si em antecedens in hoc sensu
+            usurpe<lb ed="#V" n="22" break="no"/>tur scilicet quod sicut consensus de praesenti facit tunc
+            <lb ed="#V" n="23"/>teporis matrimonin, ita consensus de faturo
+            fa<lb ed="#V" n="24" break="no"/>cit illud in tempore futuro, negatur quidem, quia
+            <lb ed="#V" n="25"/>consensus de futuro non est realis traditio, sed
+            <lb ed="#V" n="26"/>promissio Si autemn sumatur in hoc sensu, quod
+            si<lb ed="#V" n="27" break="no"/>cut con sensus de praesenti facit matrimonium in
+            <lb ed="#V" n="28"/>praesenti, ita &amp; consensus de futuro parit
+            obli<lb ed="#V" n="29" break="no"/>gationem contrahendi i! lud in tut urum,
+            concedi<lb ed="#V" n="30" break="no"/>tur, sed nihil contra conclusionem. Et est sic
+            intel<lb ed="#V" n="31" break="no"/>ligenda conclusio haec, quod licet consensus inter
+            <lb ed="#V" n="32"/>ni sint de praesenti, si tamea illos non sibi
+            in<lb ed="#V" n="33" break="no"/>uicem per uerba de pi aesenti explicent, sed
+            tan<lb ed="#V" n="34" break="no"/>tum per uerha promistoria de futuro, non fit
+            <lb ed="#V" n="35"/>matrimonium. Quod si scisciteris, Quis nam
+            er<lb ed="#V" n="36" break="no"/>go effectus est sponsaliorum?
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e582">
+            Respondetur, esse
+            <lb ed="#V" n="37"/>obligationem, quae inde nascitur ad contra hem
+            <lb ed="#V" n="38"/>dum postea, nisi legitima intercesserit causa di
+            <lb ed="#V" n="39"/>rimendi, ut artic. ult. patebit. Hinc sequitur
+            <lb ed="#V" n="40"/>quod sponsalia non sunt de essentia matrimonii,
+            <lb ed="#V" n="41"/>quia absque illis praecedentibus potest illico
+            <lb ed="#V" n="42"/>matrimonium contrahi per uerba de
+            praesenti<lb ed="#V" n="43" break="no"/>sunt tamen non prorsus impertinentia, imo
+            sae<lb ed="#V" n="44" break="no"/>pe conducentia, praesertim cum sub conditione
+            <lb ed="#V" n="45"/>nunc, quia non possunt conditiones dotium uel
+            <lb ed="#V" n="46"/>aliarum rerum ita facile conuenire, eo quod iste
+            <lb ed="#V" n="47"/>cotradus est omnium ciuilit grauis lmmus, ut po
+            <lb ed="#V" n="48"/>re, quo homo de tota uila disponit. Et rant
+            o<lb ed="#V" n="49" break="no"/>Iim maxime in more, quando banna erant in usu,
+            <lb ed="#V" n="50"/>quae quidem post sponsalia fiebant ad
+            exploran<lb ed="#V" n="51" break="no"/>dum si qua essent matrimonii impedimenta. Iam
+            <lb ed="#V" n="52"/>uero non sunt in tata celebritate. Et
+            quemad<lb ed="#V" n="53" break="no"/>modum matrimonia, sic &amp; Iponsalia, imo
+            for<lb ed="#V" n="54" break="no"/>tiori ratione possunt inter absentes per
+            procu<lb ed="#V" n="55" break="no"/>ratores uel literas fieri. I. ulti. ff. eo. tit. imo &amp;
+            <lb ed="#V" n="56"/>inter solos parentes iuuenum tractari, &amp;
+            conclu<lb ed="#V" n="57" break="no"/>di, ut arrtic. proximo uidebimus. Est tamen
+            <lb ed="#V" n="58"/>cica hanc conclusione oculatis sime
+            discernen<lb ed="#V" n="59" break="no"/>dum inter uerborum uim, utrum nudam habeant
+            <lb ed="#V" n="60"/>significationem de futuro, an uero uirtutem
+            prae<lb ed="#V" n="61" break="no"/>sentis. Si enim dicant, Accipiam te, manifestum
+            <lb ed="#V" n="62"/>est uerbum futuri. Sed si dicant, Habebo te in
+            <lb ed="#V" n="63"/>meam, &amp; te in meum, aut Tenebo te, uel
+            repu<lb ed="#V" n="64" break="no"/>sabu te pro mea, &amp; tractabo te sicut meam,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>aut quid simile, uerbum ambiguum est. Nam
+            sace<lb ed="#V" n="66" break="no"/>re sensum potest, ex nunc, &amp; sic aequipollet
+            uer<lb ed="#V" n="67" break="no"/>bo de praesenti, quoniam quod uir habeat
+            soemi<lb ed="#V" n="68" break="no"/>nam pro sua, fieri legitime nequit, nisi
+            consen<lb ed="#V" n="69" break="no"/>sus antecedat, quare si ex nunc uel posthac
+            ha<lb ed="#V" n="70" break="no"/>biturus est eam pro sua, signum est iam nunc
+            con<lb ed="#V" n="71" break="no"/>sentire de praesenti. Et idem erit si dicant, Eris
+            <lb ed="#V" n="72"/>posthac, seu ex nunc meus, &amp; eris mea. Secus
+            <lb ed="#V" n="73"/>si dicat, Esto mea uxor, aut meus urr, quoniam
+            <lb ed="#V" n="74"/>hoc futurum est mperatiui, quasi rogantis aut
+            <lb ed="#V" n="75"/>petentis consensum. Et ideo non denotat
+            in<lb ed="#V" n="76" break="no"/>choationem ex illo articulo, ut cum testaror
+            <lb ed="#V" n="77"/>ait, Haeres meus esto, non intelligit nisi post
+            <lb ed="#V" n="78"/>suam mortem. Radem fere amphibolog ia
+            la<lb ed="#V" n="79" break="no"/>tet sub uerbo, uolo, ut si quis dicat, Volo te et
+            <lb ed="#V" n="80"/>se uxorem meam, &amp; ipsa, uolo te esse uirum
+            <lb ed="#V" n="81"/>meum. Sunt enim qui negant satis esse ad
+            ma<lb ed="#V" n="82" break="no"/>trimonium contrahendum. Attamen quia
+            uo<lb ed="#V" n="83" break="no"/>lo, aequiuocum est, si idem ualeat quod consen
+            <lb ed="#V" n="84"/>rio, &amp; uolantatem, id est, assensum praebeo,
+            ma<lb ed="#V" n="85" break="no"/>trimonium est, secus si idem sit quod cupio
+            <lb ed="#V" n="86"/>uel desidero. Si autem dicant, volo tecum
+            con<lb ed="#V" n="87" break="no"/>trahere, &amp; ille respondeat, Ego tecum, non
+            sa<lb ed="#V" n="88" break="no"/>tis est ad matrimonium, quia uelle
+            contrahe<lb ed="#V" n="89" break="no"/>re, non est contrahere.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e703">
+            Quocirca in eiusmodi
+            <lb ed="#V" n="90"/>uerborum nubilo utendum est regula Hilarii
+            <lb ed="#V" n="91"/>in cap. Intelligentia, de uerbor. signific. ubi ait,
+            <lb ed="#V" n="92"/>Intelligentia dictorum ex causis est
+            assumen<lb ed="#V" n="93" break="no"/>da dicendi, quia non sermoni res, sed rei est
+            ser<lb ed="#V" n="94" break="no"/>mo subiectus. Est enim pensanda in primis
+            ma<lb ed="#V" n="95" break="no"/>teria subiecta, utrum scilicet tunc de
+            sponsali<lb ed="#V" n="96" break="no"/>bus, an uero de matrimonio de praesenti
+            ape<lb ed="#V" n="97" break="no"/>retur. Et secundum hoc interpretanda sunt
+            uer<lb ed="#V" n="98" break="no"/>ba.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e725">
+            Praeterea, ut Alexan. tertius cap. Ex literis.
+            <lb ed="#V" n="99"/>in 1. de sponsalib. admonet, inspiciendum est
+            <lb ed="#V" n="100"/>iudici in similibus oubiis si matrimonium
+            contra<lb ed="#V" n="101" break="no"/>curi ad id sint idonei scientia &amp; aetate. Quo
+            co<lb ed="#V" n="102" break="no"/>gnito si alter non intellexit quod alter
+            propo<lb ed="#V" n="103" break="no"/>suit, ad communem uerbi intelligentiam
+            re<lb ed="#V" n="104" break="no"/>curratur, &amp; cogatur uterque uerba prolata
+            <lb ed="#V" n="105"/>in eo sensu retinere, quem solent recte
+            mtelli<lb ed="#V" n="106" break="no"/>gentibus generare. Haec ibi. Et est caeteris
+            pa<lb ed="#V" n="107" break="no"/>ribus sententia in fauorem illius ferenda, qui
+            <lb ed="#V" n="108"/>simpliciter loquebatur, contra alterum, qui
+            frau<lb ed="#V" n="109" break="no"/>dem nectere uidebatur, in foro quidem
+            exte<lb ed="#V" n="110" break="no"/>riori, nam in foro conscientiae, ubi nullus
+            interfue<lb ed="#V" n="111" break="no"/>rit consensus de praetenti, nullum existit
+            mrimo<lb ed="#V" n="112" break="no"/>nium.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e758">
+            Tertia conclusio. Sponsalia fieri possunt
+            <lb ed="#V" n="113"/>aut absolute aut sub conditione. Absolute quidem
+            <lb ed="#V" n="114"/>quatuor modis, ut ait impraesentiarn s. Tho. f.
+            <lb ed="#V" n="115"/>aut nuda promissione, ut accipiam te in meum,
+            <lb ed="#V" n="116"/>aut meam, aut Promitto te accipere.
+            Secun<lb ed="#V" n="117" break="no"/>do per anuli subarrhationem, ut cano. Si quis
+            <lb ed="#V" n="118"/>uxorem, ait Gregorius. &amp; Cano. Si quis
+            despon<lb ed="#V" n="119" break="no"/>sauerit, Iulianus pada. 27. quaestione. 2.
+            quan<lb ed="#V" n="120" break="no"/>quam illic non fiat mentio de sponsalibus de
+            <lb ed="#V" n="121"/>futuro, sed de uero coniugio de praesenti, nam
+            <lb ed="#V" n="122"/>subditur, quod illam fic anulo
+            subarrhatam<lb ed="#V" n="123" break="no"/>defuncto sponso, etiam ante carnalem
+            copu<lb ed="#V" n="124" break="no"/>lam, nemo de consanguineis ob publicam
+            ho<lb ed="#V" n="125" break="no"/>nestatem possit accipere in uxorem, &amp; tamen
+            <lb ed="#V" n="126"/>si solum essent sponsalia de futuro, ut infra
+            di<lb ed="#V" n="127" break="no"/>stinctione. 41. dicemus liceret. Tertio per
+            ar<lb ed="#V" n="128" break="no"/>rharum dationem, ut capitu. fina. de despon
+            <pb ed="#V" n="50-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>impuber. Haec autem anuli insigne, &amp;
+            arrharum<lb ed="#V" n="2" break="no"/>donatio, si nulla praecesserint uerba, non sunt
+            <lb ed="#V" n="3"/>sufficientia desponsationis documenta, sed
+            so<lb ed="#V" n="4" break="no"/>lum ex praesumptione: quia possunt alia d
+            cau<lb ed="#V" n="5" break="no"/>sa conterri: nam &amp; in emptione &amp; uenditione
+            so<lb ed="#V" n="6" break="no"/>let intercedere arrha, &amp; propter turpes amores
+            <lb ed="#V" n="7"/>donari anulus. Quare si uerba de praesenti
+            pcesse<lb ed="#V" n="8" break="no"/>runt, tunc confirmatio ueri matrimonii: si autem
+            <lb ed="#V" n="9"/>de futuro, sunt sponsaliorum insignia. Quarto
+            <lb ed="#V" n="10"/>contrahuntur sponsalia sub forma iuramenti.
+            <lb ed="#V" n="11"/>Quibus &amp; quintus adhibetur modus, quando
+            <lb ed="#V" n="12"/>impuberes ante legitimam aetatem contrahunt
+            <lb ed="#V" n="13"/>per uerba de praesenti, quae quidem ob defectum
+            <lb ed="#V" n="14"/>etatis non aestimatur nisi sponsalia.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e830">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> De conditionibus autem appositis superse.
+            <lb ed="#V" n="16"/>dendum modo usque ad distinct. 29. questio. 2.
+            <lb ed="#V" n="17"/>quia possunt apponi tam uerbis le futuro, quam
+            <lb ed="#V" n="18"/>uerbis de praesenti: &amp; ideo illic de utrisque
+            co<lb ed="#V" n="19" break="no"/>piosius habendus est ser. no.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e844">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Per haec argumenta proposita soluta restant.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e850">
+            <lb ed="#V" n="21"/>Ad primum enim negatur, quod sponsus
+            dica<lb ed="#V" n="22" break="no"/>tur ab sponsalibus: scilicet, a promissionibus,
+            <lb ed="#V" n="23"/>quia promissus est, ut sponsa, sed ab sponsorum
+            <lb ed="#V" n="24"/>hoc est, fideiussorum datione, quibus
+            confirman<lb ed="#V" n="25" break="no"/>tur sponsalia, quae sunt promissio.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e864">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, qui etsi sponsalia
+            <lb ed="#V" n="27"/>promi sionem includant, ac subinde
+            obliga<lb ed="#V" n="28" break="no"/>tionem, nihilominus in foro exteriori non
+            com<lb ed="#V" n="29" break="no"/>pelluntur sponsi contra suam uoluntate
+            con<lb ed="#V" n="30" break="no"/>trahere propter damna, quae afferre solent
+            spon<lb ed="#V" n="31" break="no"/>salia coacta, ut capit. citato. praeterea. decernit
+            <lb ed="#V" n="32"/>Innocentius. Vtrum uero dum sponsalia iure
+            <lb ed="#V" n="33"/>iurando confirmantur, sint ab ead. ecclesia
+            spon<lb ed="#V" n="34" break="no"/>si ad matrimoniuni cogendi, illico articulo. 3.
+            <lb ed="#V" n="35"/>uidebimus. Tertium etiam solutum est, ubi
+            <lb ed="#V" n="36"/>declarauimus nomen sponsi etiam coniugi
+            com<lb ed="#V" n="37" break="no"/>petere ante copulam.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b20obf-Dd1e895">
+          <head xml:id="ddsliv-b20obf-Hd1e897">Articulus 2</head>
+          <head xml:id="ddsliv-b20obf-Hd1e899" type="question-title">Utrum septennium tempus sit contrahendis sponsalibus necessarium</head>
+          <p xml:id="ddsliv-b20obf-d1e902">
+            <lb ed="#V" n="38"/>ARTICVLVS II.
+            <lb ed="#V" n="39"/>Vtrum septennium tempus sit
+            contrahendi<lb ed="#V" n="40" break="no"/>sponsalibus necessarium.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e911">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="initial"/> E tempore &amp; atate ad
+            matrimo<lb ed="#V" n="42" break="no"/>nium contrahendum
+            requisi<lb ed="#V" n="43" break="no"/>ta dist. 35. artic. 5. dicturi
+            su<lb ed="#V" n="44" break="no"/>mus, de tempore autem
+            spon<lb ed="#V" n="45" break="no"/>saliorum legutimo arguitur,
+            <lb ed="#V" n="46"/>quod non sit septennium.
+            Co<lb ed="#V" n="47" break="no"/>tractus, qui per alios fieri
+            po<lb ed="#V" n="48" break="no"/>test, non requirit in eis, ad quos pertinet, di.
+            <lb ed="#V" n="49"/>scretionis usum: sed sponsalia fieri per
+            paren<lb ed="#V" n="50" break="no"/>tes possunt utroque impuberum ignorante.
+            <lb ed="#V" n="51"/>ca. 1. de desponsa. impube. ergo in illis non
+            re<lb ed="#V" n="52" break="no"/>quiritur rationis usus. Secudo. Sponsalia ad
+            <lb ed="#V" n="53"/>matrimonium ordinantur: sed ad matrimonium
+            <lb ed="#V" n="54"/>contrahendum non idem utique praescribitur
+            <lb ed="#V" n="55"/>tempus, ut loco citato uidebimus, imo minus
+            <lb ed="#V" n="56"/>puellz, quam puero: ergo idem deberet in
+            spon<lb ed="#V" n="57" break="no"/>salibus obseruari. Tertio. Si qui prope
+            aeta<lb ed="#V" n="58" break="no"/>tem legitimam pubertatis paulo ante
+            matri<lb ed="#V" n="59" break="no"/>moniam contrahant, pro ualido habetur: ergo
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="60"/>pari iure si paulo ante leptennium sponsalis
+            <lb ed="#V" n="61"/>fiant), ualebunt.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e962">
+            In contrarium est decretum
+            <lb ed="#V" n="62"/>cap. Liceras, ca. Acces sit ca. Ad dissoluendum,
+            <lb ed="#V" n="63"/>extra. de desponsa. impuber. &amp; capitu. Vnico,
+            <lb ed="#V" n="64"/>eod. titu. lib. 6. Quaestio facillima est, ad quam
+            <lb ed="#V" n="65"/>unica conclusione relponde-ur. Sponsalia ante
+            <lb ed="#V" n="66"/>quam ambo illorum, ad quos attinent,
+            septen<lb ed="#V" n="67" break="no"/>nium impleant, non sunt ualida. Conclusio
+            prae<lb ed="#V" n="68" break="no"/>ter citat a iura probatur ratione: quontam usque
+            <lb ed="#V" n="69"/>ad illum temporis articulum protendit
+            infan<lb ed="#V" n="70" break="no"/>tiae periodus, qua, ut nomen sonat, homo
+            <lb ed="#V" n="71"/>ea, quae rationis sunt, fari nequit: &amp; tamen cum
+            <lb ed="#V" n="72"/>spousalia, ut dictum est, quaedam sint futuro.
+            <lb ed="#V" n="73"/>rum promissio, exigunt in promittente
+            iudi<lb ed="#V" n="74" break="no"/>cium aliquod &amp; prudentiam tuturorum, alio
+            <lb ed="#V" n="75"/>qui eorum promissio non esset prorsus libera.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e996">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Ad cuius maiorem intellectum,
+            adnotan<lb ed="#V" n="77" break="no"/>di sunt tres gradus cognitionis humanae, quos
+            <lb ed="#V" n="78"/>Philosophus. 1. Ethico. digaouit. Primus enim
+            <lb ed="#V" n="79"/>est, quando homo neque suopte ingenio, neque
+            <lb ed="#V" n="80"/>aliorum adminiculo intelligere quidpiam
+            po<lb ed="#V" n="81" break="no"/>test ad prudentiam pertinens, quod quidem
+            <lb ed="#V" n="82"/>est tempus aetatis prima: nempe, infantie, quae
+            <lb ed="#V" n="83"/>primo seprennio durat. Qua de re tunc non
+            <lb ed="#V" n="84"/>est homo idoneus alicui celebrando
+            contra<lb ed="#V" n="85" break="no"/>ctui, quia nikil deliberare potest, sed eius co.
+            <lb ed="#V" n="86"/>gnitio pene nihilo a cognitione brutorum dit
+            <lb ed="#V" n="87"/>fert Secundus gradus est, quando homo licet
+            <lb ed="#V" n="88"/>non suopte Marte, tamen aliorum subsidio
+            in<lb ed="#V" n="89" break="no"/>telligere quidpiam ualet, quod nonnullam
+            ha<lb ed="#V" n="90" break="no"/>beat prudent ae imaginem. Et hoc est tempus
+            <lb ed="#V" n="91"/>secundae aetatis, nempe, pueritiae, quae per
+            se<lb ed="#V" n="92" break="no"/>cundum septennium currit. Quo ideo
+            tempo<lb ed="#V" n="93" break="no"/>re: nempe, septem annorum, scholis puer ad di
+            <lb ed="#V" n="94"/>scendum mancipatur: atque adeo tunc aliquod
+            <lb ed="#V" n="95"/>polliceri potest in futurum, de quo licet tunc
+            <lb ed="#V" n="96"/>obligationem adferat, potest tamen deinceps
+            <lb ed="#V" n="97"/>maturius deliberans, mentem mutare. Sed
+            ter<lb ed="#V" n="98" break="no"/>tius gradus succedit a fine secundi septennii,
+            <lb ed="#V" n="99"/>usque ad annum uigesimumquintum, quo tertia
+            <lb ed="#V" n="100"/>aetas adolescentiae procedit. Tunc enim iam
+            ho<lb ed="#V" n="101" break="no"/>mo: scilicet, anno aetatis quartodecimo, etiam
+            <lb ed="#V" n="102"/>per seipsum potest ea deliberare, quae ad
+            pru<lb ed="#V" n="103" break="no"/>dentiam spectant. Quare tunc disponere de
+            <lb ed="#V" n="104"/>propria persona potett, &amp; statum eligere siue
+            <lb ed="#V" n="105"/>coniugalem, siue monachalem. Quamuis de
+            bo<lb ed="#V" n="106" break="no"/>nis suis, ne prodige dilapidec, disponere iure
+            <lb ed="#V" n="107"/>non permittatur usque ad uigesimumqu'ntum
+            <lb ed="#V" n="108"/>annum, quo incipit iuuentus.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1071">
+            Ad primum
+            igi<lb ed="#V" n="109" break="no"/>tur argumentum conceditur posse parentes au
+            <lb ed="#V" n="110"/>tequam nati septennium attingant, sponsalia
+            <lb ed="#V" n="111"/>pro illis contrahere: hoc enim est ius
+            pater<lb ed="#V" n="112" break="no"/>num: eo quod infantes tunc quasi in utero
+            ratio<lb ed="#V" n="113" break="no"/>nis paterno gestantur. Et in hoc sensu
+            intelli<lb ed="#V" n="114" break="no"/>genda est. I. In sponsalibus. la. 2. H. eod. titu.
+            sci<lb ed="#V" n="115" break="no"/>Iicet. In sponsalibus contrahendis aetas
+            contra<lb ed="#V" n="116" break="no"/>hentium definita non est, ut in matrimoniis.
+            <lb ed="#V" n="117"/>Intelligitur, inquam, dum parentes pro filiis
+            <lb ed="#V" n="118"/>contrahant, cum ipsi consentire debeant, ut
+            il<lb ed="#V" n="119" break="no"/>lic habetur in. l. Sponsalia. 2. septennium
+            de<lb ed="#V" n="120" break="no"/>bent complesse.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1100">
+            Imo uero dum parentes pro
+            <lb ed="#V" n="121"/>filiis contrahunt, spon salia illa dependentia sunt
+            <lb ed="#V" n="122"/>ex consensu filiorum postquam usum
+            habue<lb ed="#V" n="123" break="no"/>rint rationis, ut cap. citato. de desponsatio. im
+            <pb ed="#V" n="50-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>puber. habetur. Quod uero illic subiungitur,
+            <lb ed="#V" n="2"/>nempe. Postquam filius peruenerit ad
+            legiti<lb ed="#V" n="3" break="no"/>mam aetatem omnino debet hoc adimplere,
+            <lb ed="#V" n="4"/>intelligitur, quod debet de honestate, non tamen
+            <lb ed="#V" n="5"/>de necessitate, ut bene ait glossa. Itaque si
+            ad<lb ed="#V" n="6" break="no"/>ueniente usu rationis reclamauerint,
+            sponsa<lb ed="#V" n="7" break="no"/>Iia nulla sunt. Si uero tunc scientes tacuerint,
+            <lb ed="#V" n="8"/>filentium erit consensus interpres. Quapropter
+            <lb ed="#V" n="9"/>parentes Rebeccae, ut legitur Gen. 24. puellae uo
+            <lb ed="#V" n="10"/>Iuntatem requisierunt. Atque eam ob rem
+            pa<lb ed="#V" n="11" break="no"/>rentes ante liberorum septennium districtius
+            <lb ed="#V" n="12"/>a Nicolao Papa inhibentur, capitu. Vbi non est,
+            <lb ed="#V" n="13"/>eod. titu. ne ante legitimam filiorum aetatem
+            <lb ed="#V" n="14"/>eos coniungant, nisi forsitan aliqua
+            urgentis<lb ed="#V" n="15" break="no"/>sima necessitate interueniente, ut pote pro
+            bo<lb ed="#V" n="16" break="no"/>no publicae pacis talis coniunctio toleretur.
+            <lb ed="#V" n="17"/>Quare nisi inter principes aut magnates non
+            <lb ed="#V" n="18"/>debent fieri: nam ut habetur cap. Literas,
+            De<lb ed="#V" n="19" break="no"/>sponsationes in cunabulis nullae sunt, atque
+            <lb ed="#V" n="20"/>adeo illae, quae fiunt ante septenniummneque
+            ul<lb ed="#V" n="21" break="no"/>la inde affinitas contrahitur.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1159">
+            Respondetur
+            er<lb ed="#V" n="22" break="no"/>go ad argumentum, septennium requiri uel ad
+            <lb ed="#V" n="23"/>contrahendum sponsalia, uel ad illa
+            confirman<lb ed="#V" n="24" break="no"/>dum. Quod si arguas, ante illam aetatem
+            ho<lb ed="#V" n="25" break="no"/>minem posse peccare mortaliter: nam ut. 4.
+            Dia<lb ed="#V" n="26" break="no"/>logorum capitu. 1. refert Gregorius, quidam
+            <lb ed="#V" n="27"/>puer quinque annorum propter peccatum
+            bla<lb ed="#V" n="28" break="no"/>sphemiae a diabolo extinctus est: quem ideo
+            <lb ed="#V" n="29"/>paterna negligentia gehennae nutriuit.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1179">
+            Respon<lb ed="#V" n="30" break="no"/>detur, casum illum esse singularem &amp; praeter
+            le<lb ed="#V" n="31" break="no"/>gem, ut tanta esset rationis acceleratio, quae ad
+            <lb ed="#V" n="32"/>peccatum mortale sufficeret. Non enim est
+            ne<lb ed="#V" n="33" break="no"/>gandum quin quacunque aetate liber sit
+            con<lb ed="#V" n="34" break="no"/>sensus in peccatum, contrahatur macula. Sed
+            <lb ed="#V" n="35"/>tamen canones attendunt ad id, quod plurimum
+            <lb ed="#V" n="36"/>uia ordinaria contingit, qua quidem uia ante
+            <lb ed="#V" n="37"/>septennium non assolet ratio lucere. Et
+            pa<lb ed="#V" n="38" break="no"/>riter ad id respondetur, si quis arguat, tunc
+            de<lb ed="#V" n="39" break="no"/>bere esse ualida sponsalia, ex quo alicui
+            pos<lb ed="#V" n="40" break="no"/>iunt futurae nuptiae placere, ut in praeallegato
+            <lb ed="#V" n="41"/>cap. Literas, habetur: sed ante septennium puel
+            <lb ed="#V" n="42"/>tis nonnunq solent placere nuptiae.
+            Responde<lb ed="#V" n="43" break="no"/>eur, inquam, ciusmodi immaturam
+            complacen<lb ed="#V" n="44" break="no"/>tiam non tam ex rationis ordine, quam ex
+            na<lb ed="#V" n="45" break="no"/>turae libidine tunc exurgere, quam ideo cano.
+            <lb ed="#V" n="46"/>nes nihil ducunt.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1218">
+            Ad secundum principale
+            re<lb ed="#V" n="47" break="no"/>spondetur, quod in contractu matrimonii non
+            <lb ed="#V" n="48"/>tantum usus rationis ex petitur, uerum &amp;
+            ge<lb ed="#V" n="49" break="no"/>nerandi potestas. Puer aut ante finem secundi
+            <lb ed="#V" n="50"/>septennii non est generandi potes: puella autem
+            <lb ed="#V" n="51"/>in duodecimo potest concipere, ut. 11. de anima
+            <lb ed="#V" n="52"/>lious author est Philosophus. Praeterquamque
+            <lb ed="#V" n="53"/>in uiro, cui domus administratio incumbit,
+            ma<lb ed="#V" n="54" break="no"/>ior est necessaria prudentia. Ad sponsalia uero
+            <lb ed="#V" n="55"/>duntaxat exposcitur rationis usura, quae
+            utri<lb ed="#V" n="56" break="no"/>que sexui in primo septennio aduenit.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1243">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium uero resoondetur, quod ut in
+            matri<lb ed="#V" n="58" break="no"/>monio, ita &amp; in sponsalibus parum pro nihilo
+            <lb ed="#V" n="59"/>reputatur: nam ut. 2. Physico. author est
+            Phi<lb ed="#V" n="60" break="no"/>losophus. Quod parum distat a re, nihil
+            dista<lb ed="#V" n="61" break="no"/>re uidetur. Et ideo si paulo ante finem primi
+            <lb ed="#V" n="62"/>septennii fiant sponsalia, solida reputantur.
+            <lb ed="#V" n="63"/>Tametsi Panor. capit. Iuuenis. de sponsalib.
+            ni<lb ed="#V" n="64" break="no"/>mius iuris obseruator nihil de rigore
+            canonn<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>remittendum censeat: ita ut si hebdomada, uel
+            <lb ed="#V" n="66"/>forte dies defuerit, non sint ualida. Attamen Ar
+            <lb ed="#V" n="67"/>chia. &amp; Archiepiscopus Florentinus, &amp;
+            Sylue<lb ed="#V" n="68" break="no"/>ster uerb. Sponsalia. S. 2. &amp; communis opinto
+            <lb ed="#V" n="69"/>Sanct. Thom. sequuntur &amp; merito, quia
+            mora<lb ed="#V" n="70" break="no"/>liter quod parum distat a re, nihil distare
+            uide<lb ed="#V" n="71" break="no"/>tur. Et ideo hebdomada non tollit, quin
+            cen<lb ed="#V" n="72" break="no"/>seatur septennium impletum, imo nec
+            maiu<lb ed="#V" n="73" break="no"/>sculum tempus. Quod si perconteris,
+            quan<lb ed="#V" n="74" break="no"/>tum fit illud parum. S. Thom. solu. ad. 7. ait, a
+            <lb ed="#V" n="75"/>quibusdam taxari tempus sex mensium:
+            pu<lb ed="#V" n="76" break="no"/>ta, in septimo anno dimidiato. I. Non tantum.
+            <lb ed="#V" n="77"/>de excusat. tutorum. ff. Sed melius est, inquit,
+            <lb ed="#V" n="78"/>ut determinetur secundum contrahentium
+            con<lb ed="#V" n="79" break="no"/>ditionem paululo plus minus ve, quia in
+            qui<lb ed="#V" n="80" break="no"/>busdam celerius maturescit rationis usus,
+            <lb ed="#V" n="81"/>quam in aliis.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b20obf-Dd1e1304">
+          <head xml:id="ddsliv-b20obf-Hd1e1306">Articulus 3</head>
+          <head xml:id="ddsliv-b20obf-Hd1e1308" type="question-title">Utrum sponsalia iureiurando per verba de futuro confirmata vim habeant matrimonii</head>
+          <p xml:id="ddsliv-b20obf-d1e1311">
+            <lb ed="#V" n="82"/>ARTICVLVS. III.
+            <lb ed="#V" n="83"/>Vtrum sponsalia iureiurando per uerba de
+            <lb ed="#V" n="84"/>futuro confirmata uim habeant
+            matri<lb ed="#V" n="85" break="no"/>monii.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1322">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="initial"/> Rticulum praesentem &amp;
+            subse<lb ed="#V" n="87" break="no"/>quentem doctores propter
+            or<lb ed="#V" n="88" break="no"/>dinem Magistri sentent. in pro
+            <lb ed="#V" n="89"/>xima dist. futura tractant. At
+            <lb ed="#V" n="90"/>cum ad sponsaliorum
+            quali<lb ed="#V" n="91" break="no"/>tatem attineant, hanc sibi
+            se<lb ed="#V" n="92" break="no"/>dem proprie uendicant.
+            Argui<lb ed="#V" n="93" break="no"/>tur ergo, quod si sponsalia de suturo iuramento
+            <lb ed="#V" n="94"/>firmentur, uim habeant matrimonii de
+            praesen<lb ed="#V" n="95" break="no"/>ti. Nemo se potest contra diuinum ius ad rem
+            <lb ed="#V" n="96"/>aliquam obligare: iuramentum autem
+            imple<lb ed="#V" n="97" break="no"/>re est iuris diuini, iuxta illud Matt. 5. Reddes
+            <lb ed="#V" n="98"/>altis simo iuramenta tua: ergo nulla subsequens
+            <lb ed="#V" n="99"/>obligatio potett hominem a praeterito
+            iura<lb ed="#V" n="100" break="no"/>mento absoluere, atque adeo qui post einsmo
+            <lb ed="#V" n="101"/>di iuramentum se subdit secundis nuptiis,
+            te<lb ed="#V" n="102" break="no"/>netur nihilominus iuramentum seruare
+            contra<lb ed="#V" n="103" break="no"/>hendo cum priori: quod non esset uerum, nisi
+            <lb ed="#V" n="104"/>illud matrimonium uim habuisset matrimonii
+            <lb ed="#V" n="105"/>de praesenti. Secundo. Omnis controuersiae
+            <lb ed="#V" n="106"/>finis iuramentum est, ut ad Hebr. 6. ait Paul':
+            <lb ed="#V" n="107"/>ergo saltem in foro exteriori, ubi constat de
+            <lb ed="#V" n="108"/>iuramento, in eam potius partem
+            propenden<lb ed="#V" n="109" break="no"/>dum est, quam in alteram, ubi non nisi
+            huma<lb ed="#V" n="110" break="no"/>nus consensus simpliciter interuenit: ergo
+            spon<lb ed="#V" n="111" break="no"/>salia de futuro cum iuramento uerbis
+            praeua<lb ed="#V" n="112" break="no"/>Ient simplicibus de praesenti.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1384">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est decretum Alexandri. ita.
+            <lb ed="#V" n="114"/>De illis. de sponsalib. Facillima est quaestio,
+            <lb ed="#V" n="115"/>&amp; idcirco unica conclusione contenta, quae
+            o<lb ed="#V" n="116" break="no"/>mnium est tam Iuriscontultorum, quam
+            theo<lb ed="#V" n="117" break="no"/>logorum confessio. Sponfalia de futuro, quo
+            <lb ed="#V" n="118"/>cunque fuerint iureiurando asserta, uim non
+            ha<lb ed="#V" n="119" break="no"/>bent contrahendi matrimonii. Et ratio est
+            pla<lb ed="#V" n="120" break="no"/>na, quoniam iuratio, ut loco citato ait Paulus
+            <lb ed="#V" n="121"/>non est nisi dictorum confirmatio, quod ideo
+            <lb ed="#V" n="122"/>eorum significationem non mutat: igitur si
+            uer<lb ed="#V" n="123" break="no"/>bis de futuro apponatur, solum confirmat
+            pro<pb ed="#V" n="51-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>missionem, promtttere autem matrimoniun
+            <lb ed="#V" n="2"/>non est illud facere, qui ergo promittit, licet
+            <lb ed="#V" n="3"/>id iurauerit, nondum fecit. Vnde Hugo in
+            <lb ed="#V" n="4"/>summs sentent. trada. 7. capitu. 7 cuius
+            ratio<lb ed="#V" n="5" break="no"/>nes Magister senten. adduxit, cum non fiant,
+            <lb ed="#V" n="6"/>inquit, coniuges nisi ilti, qui se ex con sensu
+            <lb ed="#V" n="7"/>ad praesens recipiunt, quomodo coniuges
+            ap<lb ed="#V" n="8" break="no"/>pellari possunt qui nondum fecerunt, sen in
+            <lb ed="#V" n="9"/>futuro se facturos iurando promiserunt?
+            De<lb ed="#V" n="10" break="no"/>inde si ex ui iurament i ad futurum pert inentis
+            <lb ed="#V" n="11"/>mox coniuges efficiuntur, cur iurant se id
+            po<lb ed="#V" n="12" break="no"/>stea facturos? Repugnantia enim est iurare
+            <lb ed="#V" n="13"/>se facturos id, quod efnciunt, &amp; iterabile non
+            <lb ed="#V" n="14"/>est.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1445">
+            Item, qui iurat se qatrimonium
+            factu<lb ed="#V" n="15" break="no"/>rum, iurat consensum le post adhibiturum de
+            <lb ed="#V" n="16"/>praesenti, in quo essentia matrimonii
+            consi<lb ed="#V" n="17" break="no"/>stit, ergo ipso iuramento denotatur uerba
+            il<lb ed="#V" n="18" break="no"/>la iurata futuri non sufficere. Dene ergo Papa
+            <lb ed="#V" n="19"/>in praeallegato capi. De illis. ait, quod qui
+            spon<lb ed="#V" n="20" break="no"/>salia de futuro iuramento confirmarunt, si ad
+            <lb ed="#V" n="21"/>alias se nuptias transtulerunt, illae sint ualidae,
+            <lb ed="#V" n="22"/>recepta tamen de periurio poenitentia, si per
+            <lb ed="#V" n="23"/>eum, qui iurauit, sieterit quominus
+            matrimo<lb ed="#V" n="24" break="no"/>nium consummaretur. Idemque habetur in
+            <lb ed="#V" n="25"/>capit. Si inter. eod. titul. Quod si quis
+            obii<lb ed="#V" n="26" break="no"/>ciat uerba ciuilis legis, quae canon. Si quis
+            di<lb ed="#V" n="27" break="no"/>sinis. jo. quaettione. 5. referuntur. Si quis
+            di<lb ed="#V" n="28" break="no"/>umnis tactis scripturis iureuit muliert legitime
+            <lb ed="#V" n="29"/>cam uxorem habicurum, uel in oratorio tale
+            <lb ed="#V" n="30"/>iuramentum dederit, sit illa legicuma uxor.
+            <lb ed="#V" n="31"/>Respondet Glossa, &amp; foro citato Hugo, illud
+            <lb ed="#V" n="32"/>iuramentum cecidisse super uerba de prae
+            en<lb ed="#V" n="33" break="no"/>ti, quibus praecedentibus se fidem tori &amp; alia
+            <lb ed="#V" n="34"/>coniugui iura seruare pollicebantur. Iam enim
+            <lb ed="#V" n="35"/>supra diximus, quod hoc uerbum, Habebo te
+            <lb ed="#V" n="36"/>in uxorem, respectum praesentis temporis
+            inclu<lb ed="#V" n="37" break="no"/>dit, scilicet, ex nunc.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1497">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Quod si roges, utrum saltem propter
+            iura<lb ed="#V" n="39" break="no"/>mentum sponsalibus de futuro adiectum sint
+            <lb ed="#V" n="40"/>sponsi ab ecclesia ad matrimonium cogendi.
+            <lb ed="#V" n="41"/>Respondepur primum, certum esse multo
+            ma<lb ed="#V" n="42" break="no"/>iorem uim in consciantia obligandi habere
+            iu<lb ed="#V" n="43" break="no"/>rata sponsalia quam simplicia. Vnde licet
+            pro<lb ed="#V" n="44" break="no"/>pter simplicia non copantur sponsi ab
+            eccle<lb ed="#V" n="45" break="no"/>sia, ut articul. 1. dicebamus, tamen si
+            iura<lb ed="#V" n="46" break="no"/>mento confirmentur, propter eius
+            reueren<lb ed="#V" n="47" break="no"/>tiam uidentur cogendu. Et ita censet
+            Alexan<lb ed="#V" n="48" break="no"/>der. J. capitul. Ex literis Syluani, de
+            sponsa<lb ed="#V" n="49" break="no"/>lib. ait quippe, quod puella, quae iurauit se
+            <lb ed="#V" n="50"/>alteri nupturam, si resiluerit, monenda sit,
+            <lb ed="#V" n="51"/>quod si monitis non acquieuerit,
+            compella<lb ed="#V" n="52" break="no"/>tur. Sed tamen Lucius tertius, qui
+            proxi<lb ed="#V" n="53" break="no"/>mus illi post sedit, capitul. Requisiuit, eod.
+            <lb ed="#V" n="54"/>titul. non ait nisi, quod monenda sit potius
+            <lb ed="#V" n="55"/>quam cogenda. Et subdit rationem Innocen.
+            <lb ed="#V" n="56"/>tit in cap.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1542">
+            Praeterea. eo quod coactiones
+            diffi<lb ed="#V" n="57" break="no"/>ciles soleant exitus frequenter habere. Quae
+            <lb ed="#V" n="58"/>quidem contraria decreca negotium
+            glossato<lb ed="#V" n="59" break="no"/>tibus facessunt, ut concilientur. Attamen, ut
+            <lb ed="#V" n="60"/>taepe diximus, sententiae Pontificum,
+            qui<lb ed="#V" n="61" break="no"/>bus ad interrogata respondent, non semper
+            <lb ed="#V" n="62"/>uim habent articulorum fidei, sed saepe
+            pro<lb ed="#V" n="63" break="no"/>feruntur secundum opinioneiu probabilem
+            <lb ed="#V" n="64"/>ipsorum Pentificum. Quapropter nuhil eorum.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>authoritati derogat, si alius Pontifex nonnu
+            <lb ed="#V" n="66"/>quam emendatius loquatur. Id quod Cut cum
+            <lb ed="#V" n="67"/>omni obedientia ecclesiae debita loquamur ]
+            <lb ed="#V" n="68"/>uisus est facere Latius q. Cui potius ideo
+            au<lb ed="#V" n="69" break="no"/>scultandum est. Nisi hoc forsan modo cos
+            uo<lb ed="#V" n="70" break="no"/>lueris conciliare, quod Lucius loquicui
+            secun<lb ed="#V" n="71" break="no"/>dum ea incommoda, quɇ plurimum
+            contin<lb ed="#V" n="72" break="no"/>gunt. Et ideo secundum legem ordinariam
+            <lb ed="#V" n="73"/>non sit sponsus, qui iurauit, cogendus, sed
+            o<lb ed="#V" n="74" break="no"/>mnino admonendus, &amp; sux reliuquendus
+            con<lb ed="#V" n="75" break="no"/>scientiae coram Deo. Praesertim cum in
+            eius<lb ed="#V" n="76" break="no"/>modiiuramenta cadat dispensatio, &amp;
+            saepis<lb ed="#V" n="77" break="no"/>sime inter cedat iusta dispensandi causa
+            Quan<lb ed="#V" n="78" break="no"/>do uero spontus, qui iurauit, censetur nullam
+            <lb ed="#V" n="79"/>habere causam a iuramento resiliendi, neque
+            <lb ed="#V" n="80"/>ulla timentur ex coactione incommoda, imo
+            <lb ed="#V" n="81"/>sperantur commoda, maxime fi in bonum
+            <lb ed="#V" n="82"/>commune cedat, tunc iuxta sententiam Alex an
+            <lb ed="#V" n="83"/>dri cogendi suut, id tamen quam rarissime.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1605">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            respoude<lb ed="#V" n="85" break="no"/>tur quod implers licitum iuramentum iure
+            <lb ed="#V" n="86"/>diuino constringimur, non tamen illud, quod
+            <lb ed="#V" n="87"/>uel dum fit illicitum erat, uel postea illicitum
+            <lb ed="#V" n="88"/>seruatu sit aut impossibile igitur
+            quemadmo<lb ed="#V" n="89" break="no"/>dum si maritata mulier iurasset alicui suo
+            su<lb ed="#V" n="90" break="no"/>perstite marito nubere; iutamentum non
+            es<lb ed="#V" n="91" break="no"/>set implendum, quia illicitum, ita licet soluta
+            <lb ed="#V" n="92"/>licite iuret se soluto nupturam, tamen si ante
+            <lb ed="#V" n="93"/>quam iurament um impleat, alteri nubat,
+            im<lb ed="#V" n="94" break="no"/>possibilitace se, nuoluit, ne possit prius
+            iura<lb ed="#V" n="95" break="no"/>mentum implere, quia iam facta est aliena.
+            Ta<lb ed="#V" n="96" break="no"/>met si qui turata sponsalia fregit, grauius
+            pecca<lb ed="#V" n="97" break="no"/>tum committat, quam si non tuissent iurata.
+            <lb ed="#V" n="98"/>Imo uero si iuramentum illud inter personas
+            <lb ed="#V" n="99"/>legitimas interces sit, quamuis postmodum
+            cau<lb ed="#V" n="100" break="no"/>sa occurrat dissoluendi sponsalia, non sunt
+            si<lb ed="#V" n="101" break="no"/>ne dispensatione iuramenti dissoluenda. Secus
+            <lb ed="#V" n="102"/>si personae erant consanguineae, uel alio
+            impe<lb ed="#V" n="103" break="no"/>dimento irretitae, tunc enim sponsalia nullius
+            <lb ed="#V" n="104"/>erant uigor is.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1654">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod neque in
+            <lb ed="#V" n="106"/>foro exteriori illud iudicandum est
+            matrimo<lb ed="#V" n="107" break="no"/>nium, quia nec de illo potest cobtestari lis,
+            <lb ed="#V" n="108"/>sed de illo duntaxat, quia sponsalia iurauit, ut
+            <lb ed="#V" n="109"/>promissum seruet.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b20obf-Dd1e1669">
+          <head xml:id="ddsliv-b20obf-Hd1e1671">Articulus 4</head>
+          <head xml:id="ddsliv-b20obf-Hd1e1673" type="question-title">Utrum carnalis copula post sponsalia de futuro matrimonium perficiat</head>
+          <p xml:id="ddsliv-b20obf-d1e1676">
+            <lb ed="#V" n="110"/>ARTICVLVS. IIII
+            <lb ed="#V" n="111"/>Vtrum carnalis copula post sponsalia de futu
+            <lb ed="#V" n="112"/>curo matrimonium perficiat.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1685">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="initial"/> Lia sponsaliorum qualitas est, quando
+            car<lb ed="#V" n="114" break="no"/>nalis copula subsequitur, &amp; ideo
+            quaeri<lb ed="#V" n="115" break="no"/>tur, utrum illa tunc copula habenda sic
+            <lb ed="#V" n="116"/>pro con sensu, ut matrimonium perficiatur.
+            <lb ed="#V" n="117"/>Et arguitur a parte affirmatiua. Plus est facto
+            <lb ed="#V" n="118"/>quam uerbis consentire, sed qui cum spon sa congredi
+            <lb ed="#V" n="119"/>tur, facto consentit ad perficiendum quod
+            ince<lb ed="#V" n="120" break="no"/>ptum erat, ergo illa copula suffcit.
+            <lb ed="#V" n="121"/>secundo. Non solum consensus formalis, sed inter
+            <lb ed="#V" n="122"/>ptariuus sufficit, nulla aut uidet expssior inter
+            <lb ed="#V" n="123"/>ptatio consensus, quam illa copulae consummatio, ergo
+            <pb ed="#V" n="51-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>sufficit. Tert ib. Omnis consensus in
+            fornica<lb ed="#V" n="2" break="no"/>cionem peccatum est, sponsa uero de futuro
+            <lb ed="#V" n="3"/>consentienr sponso in concubitum non peccat,
+            er<lb ed="#V" n="4" break="no"/>go tunc non fomnicatur, atque adeo rei
+            uxo<lb ed="#V" n="5" break="no"/>riae oper am mpendit.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1728">
+            In contrarium est
+            de<lb ed="#V" n="6" break="no"/>cretum Nicolai cap. Sufficiat. 27. quaest. 2. ubi
+            <lb ed="#V" n="7"/>ait, quod solus consensus [ scilicet, de
+            praesen<lb ed="#V" n="8" break="no"/>*i] si defuerit, caetera etiam cum ipso coitu
+            ce<lb ed="#V" n="9" break="no"/>lebrata frustrantur. Et idem habetur capi. Tua
+            <lb ed="#V" n="10"/>nos. de sponsalib.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1742">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Ad banc quaestionem respondentes docto.
+            <lb ed="#V" n="12"/>res, licet uariare uidaantur, nam Ricardus &amp;
+            <lb ed="#V" n="13"/>nonnulli alii dist. 28. adstruere uidentur
+            suffi<lb ed="#V" n="14" break="no"/>cere huiusmodi copulam, quod alii uidetur
+            ne<lb ed="#V" n="15" break="no"/>gare, distinctio tamen S. Thontrem tuto
+            conci<lb ed="#V" n="16" break="no"/>liat. Possumus enim de matrimonio loqui uel
+            <lb ed="#V" n="17"/>in foro conscientiae, uel in fo o exteriori
+            eccle<lb ed="#V" n="18" break="no"/>siae, ubi ex praesumptione sepaenumero
+            iudicaen<lb ed="#V" n="19" break="no"/>Ttibus ergo conclusionibus respondetur,
+            <lb ed="#V" n="20"/>Prima sundamentalis est. Copula per se
+            nu<lb ed="#V" n="21" break="no"/>de considerata, quantuncunque sponsalia de
+            <lb ed="#V" n="22"/>suturo praecesserint, non est in foro conscientiae
+            <lb ed="#V" n="23"/>sufficiens causs matrimonti colligandi.
+            Pro<lb ed="#V" n="24" break="no"/>batur, quia ut supra dictum est, nisi consensus
+            <lb ed="#V" n="25"/>de praesenti acceslerit, nunquam est
+            matrimo<lb ed="#V" n="26" break="no"/>aium, ergo ubi ille consensus interne defuerit,
+            <lb ed="#V" n="27"/>quantuncunque accesserit copula, non fiet
+            ma<lb ed="#V" n="28" break="no"/>trimonium. Arg. hoc est quod citata decreta
+            <lb ed="#V" n="29"/>definiunt.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1787">
+            Et confirmatur hoc liquido, quoniam
+            <lb ed="#V" n="30"/>copula illa, cum sit quid externum, uim nequit
+            <lb ed="#V" n="31"/>habere maiorem, quam si essent uerba de
+            praesen<lb ed="#V" n="32" break="no"/>ti, sed haec, ut supia dictum est, si internus
+            eonsen<lb ed="#V" n="33" break="no"/>sus detuerit, non sufficiunt, multo ergo minus
+            <lb ed="#V" n="34"/>sola copula. Hinc sequitur, quod si dum
+            spon<lb ed="#V" n="35" break="no"/>si coeunt nihil de praecedentibus uerbis
+            cogi<lb ed="#V" n="36" break="no"/>tant, nullum sit matrimonium, quia nullus tunc
+            <lb ed="#V" n="37"/>interuenit consensus, &amp; multo minus si uel in
+            <lb ed="#V" n="38"/>tus alter dissentiat, uel aliquo iudicio alteri
+            <lb ed="#V" n="39"/>ostendat, non accedere ut coniugem, ut si alter
+            <lb ed="#V" n="40"/>lorum sit conditionis longe superioris
+            nobili<lb ed="#V" n="41" break="no"/>tate uel dignitate aliqua. Vel si dum unus ait
+            <lb ed="#V" n="42"/>se accederet ut coniugem, alter non prsus
+            ad<lb ed="#V" n="43" break="no"/>nuat, sed significet, illud in posterum
+            differen<lb ed="#V" n="44" break="no"/>dum. Sed si quaeratur expressus de praesenti
+            <lb ed="#V" n="45"/>consensus cum copula, Accipio te in meam,
+            <lb ed="#V" n="46"/>uel similis, respondeat secunda conclusio. Satis
+            <lb ed="#V" n="47"/>est in conscientia si ambo affectu materiali se in
+            <lb ed="#V" n="48"/>uicem per copulam amplexari consentiant in
+            <lb ed="#V" n="49"/>tendentes perficere quod per sponsalia
+            ince<lb ed="#V" n="50" break="no"/>ptum fuerat. Tunc enim ille est inteepretatiuus
+            <lb ed="#V" n="51"/>consensus de praesenti propter uerba de futuro
+            <lb ed="#V" n="52"/>quae praecesserunt, ca. Is qui fidem. de sponsal.
+            <lb ed="#V" n="53"/>Si ambo, inquam, nam si alter duntaxat
+            con<lb ed="#V" n="54" break="no"/>sentias altero oppositum insinuante, nullum
+            <lb ed="#V" n="55"/>est in conscientia matrimonium.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1846">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Quantum ad iudicium
+            ec<lb ed="#V" n="57" break="no"/>clesiae res attinet, ubi post sponsalia de futuro
+            <lb ed="#V" n="58"/>copula interuenisse comprobatur,
+            matrimo<lb ed="#V" n="59" break="no"/>nium censetur, coguntnrque adeo eiusmodi sic
+            <lb ed="#V" n="60"/>copuliti ut coniuges cohabitare, quare licet
+            <lb ed="#V" n="61"/>alter uel ambo ad alia se uota transferant,
+            com<lb ed="#V" n="62" break="no"/>pelluntur ad primum redire, quod
+            presum<lb ed="#V" n="63" break="no"/>ptum fuit matrimonium, nec secundum
+            cen<lb ed="#V" n="64" break="no"/>letur matrimonium. Verba sunt Gregorii
+            no<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ni ca. Is qui fidem. de sponsalib. ubi id
+            decer<lb ed="#V" n="66" break="no"/>nit. &amp; cap. De illis, &amp; per tuis, de conditio,
+            ap<lb ed="#V" n="67" break="no"/>polit. Neque est contra hoc exceptio ulla
+            ad<lb ed="#V" n="68" break="no"/>mittenda. Et ratio est, quia ecclesia non
+            po<lb ed="#V" n="69" break="no"/>test de occultis, nisi per extera indicia
+            ludica<lb ed="#V" n="70" break="no"/>re, &amp; nullum potest habere efsicacius, quam
+            <lb ed="#V" n="71"/>ciusmodi copulam. Intellige autem non
+            ad<lb ed="#V" n="72" break="no"/>mitti exceptionem illius, qui signa dissensus
+            <lb ed="#V" n="73"/>non ostenderat, nam si alter allegat se
+            recla<lb ed="#V" n="74" break="no"/>masse, &amp; est paratus probare, audiendus est.
+            <lb ed="#V" n="75"/>Rursus intelligendum etiam dum copula con
+            <lb ed="#V" n="76"/>summatur. Nam oscula &amp; tactus, imo uero
+            <lb ed="#V" n="77"/>nec conatus ad consummandum sufficit, nisi
+            re<lb ed="#V" n="78" break="no"/>uera consummetur, ut capi. fina. de sponsa.
+            de<lb ed="#V" n="79" break="no"/>cernitur. Quin etiam Innocen. super eodem
+            <lb ed="#V" n="80"/>capitn. &amp; Panorm. tenent, quod licet uir
+            puel<lb ed="#V" n="81" break="no"/>lam omnino deflorauerit, li tamen non
+            lemi<lb ed="#V" n="82" break="no"/>nauerit non sufficit ut iudicetur matrimonium
+            <lb ed="#V" n="83"/>post sponsalia de futuro. Et ratio eorum est,
+            <lb ed="#V" n="84"/>quod cum ecclesia in tali casu ex
+            praesumptio<lb ed="#V" n="85" break="no"/>ne procedat, deuiando a communibus regulis
+            <lb ed="#V" n="86"/>iuris, non debet ad iudicare, nisi absoluta
+            fue<lb ed="#V" n="87" break="no"/>rit consummatio. Et Syluester uerb.
+            Matri<lb ed="#V" n="88" break="no"/>monium. 2. S. 16. ait, hanc opinionem esse
+            com<lb ed="#V" n="89" break="no"/>munem. Et consonat super tori sententiae
+            no<lb ed="#V" n="90" break="no"/>strae quaest. 1. artic. 4. ubi diximus ante
+            uirilem<lb ed="#V" n="91" break="no"/>seminat ionem in uase legitimo matrimonium
+            <lb ed="#V" n="92"/>non consummari. Requiritur praeterea ut
+            con<lb ed="#V" n="93" break="no"/>summatio copulae sequatur spe saliorum
+            fi<lb ed="#V" n="94" break="no"/>dem, nam sponsalia post copulam eontracta
+            <lb ed="#V" n="95"/>non faciunt matrimonium. capit. Veniens. 2.
+            <lb ed="#V" n="96"/>de sponsalibus.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1940">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Dubia tamen hic sunt alia parua tria.
+            Pri<lb ed="#V" n="98" break="no"/>mum, utrum si habeant intus huiusmodi
+            con<lb ed="#V" n="99" break="no"/>sensus perficiendi matrimonium, non tamen
+            <lb ed="#V" n="100"/>aliis uerbis aut nutibus explicent de prae
+            sen<lb ed="#V" n="101" break="no"/>ti, quam sola illa corporum commixtione
+            suffi<lb ed="#V" n="102" break="no"/>ciat ad matrimonium in conscientia.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1957">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Apparet enim non sufficere ob id, quod
+            su<lb ed="#V" n="104" break="no"/>pra dictum est, consensus internos de praesenti p
+            <lb ed="#V" n="105"/>sola uerba de futuro explicitus non sufficere.
+            <lb ed="#V" n="106"/>Nihilominus respondetur, copulam carnalem ma
+            <lb ed="#V" n="107"/>rit ali affectu adiunctam uerbis de tuturo
+            prae<lb ed="#V" n="108" break="no"/>cedentibus sufficientem esse nutum ad
+            expri<lb ed="#V" n="109" break="no"/>mendum consensum de praesenti, si adsit.
+            Qua<lb ed="#V" n="110" break="no"/>re si ambo confiteantur tales consensus
+            ha<lb ed="#V" n="111" break="no"/>buisse, illud matrimonium est ualidum.
+            Quan<lb ed="#V" n="112" break="no"/>uis multo sip tutius tales consensus de praesenti
+            <lb ed="#V" n="113"/>tunc exprimere.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e1984">
+            Secundum dubium est
+            cir<lb ed="#V" n="114" break="no"/>ca tertiam conclusionem, utrum dum
+            spon<lb ed="#V" n="115" break="no"/>si pet uerba de futuro carnaliter
+            commiscen<lb ed="#V" n="116" break="no"/>tur sine consensu legitimo, nec maritali
+            affe<lb ed="#V" n="117" break="no"/>cu, si uterque uel alter per legitimum
+            consen<lb ed="#V" n="118" break="no"/>sum de praesenti transeat ad secundas nuptias,
+            <lb ed="#V" n="119"/>cogendi sint ut reuocato secundo
+            matrimo<lb ed="#V" n="120" break="no"/>nio perficiant illud praecedens. Hostiensis
+            nan<lb ed="#V" n="121" break="no"/>que, ut Panormitanus cap. Is qui, eum citat,
+            <lb ed="#V" n="122"/>licet Syluester. uerb. Matrimonium. 2. S. 15.
+            im<lb ed="#V" n="123" break="no"/>positionem censeat, opinatur secundum
+            esse<lb ed="#V" n="124" break="no"/>dirimendum; &amp; conciliandum primum. In
+            <lb ed="#V" n="125"/>cuius opinionem incidit propter uerba cap.
+            ci<lb ed="#V" n="126" break="no"/>tati. Is qui fidem. ubi habetur, qui contra
+            prae<lb ed="#V" n="127" break="no"/>sumptionem prioris matrimonii illud, quod
+            <lb ed="#V" n="128"/>de facto est postmodum subsecutum, non est
+            <pb ed="#V" n="52-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>uerum. Inde ergo colligit, quod licet illud
+            poste<lb ed="#V" n="2" break="no"/>rius non irritetur ratione prioris, quod re
+            ue<lb ed="#V" n="3" break="no"/>ra nullum fuit: tamen quod ecclesia potuit illud
+            <lb ed="#V" n="4"/>cassare, sicut illud, quod inter consanguineos
+            <lb ed="#V" n="5"/>contrahitur. Itaque suspicatur, eos, qui post
+            <lb ed="#V" n="6"/>uerba de futuro carnaliter commiscentur,
+            inha<lb ed="#V" n="7" break="no"/>biles ad alia matrimonia reddi. Est tamen
+            opi<lb ed="#V" n="8" break="no"/>nio, ut bene ait Syluest, contra communem
+            opi<lb ed="#V" n="9" break="no"/>nionem Theologorum, &amp; Iuriscon sultorum.
+            <lb ed="#V" n="10"/>Ecclesia nanque in praedicto capit. non iudicat
+            <lb ed="#V" n="11"/>nisi tantum ex praesumptione. Quapropter
+            co<lb ed="#V" n="12" break="no"/>dem modo, quo pra tumit prius fuitle ualidum,
+            <lb ed="#V" n="13"/>praesumit posterius esse nullum in foco suo.
+            <lb ed="#V" n="14"/>Nihilominus si in foro D. i primum non fuit
+            <lb ed="#V" n="15"/>ualidum, non uult quod secundum in conscientia
+            <lb ed="#V" n="16"/>sit dirimendum. Imo neque illud ecclesia
+            decer<lb ed="#V" n="17" break="no"/>nere potuit, postquam personae illae, quae
+            pri<lb ed="#V" n="18" break="no"/>mum matrimonium uere non contraxerant, li
+            <lb ed="#V" n="19"/>berx sunt ad contrahendum alterum. Quare in
+            <lb ed="#V" n="20"/>conscientia illud secundum est uerum.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2068">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Tertium dubium est, si quis spousalia
+            con<lb ed="#V" n="22" break="no"/>traxit per uerba de futuro cum aliqua, cum
+            <lb ed="#V" n="23"/>qua copulam non consummauit, &amp; postmodum
+            <lb ed="#V" n="24"/>cum altera itidem per uerba de futuro, cum qua
+            <lb ed="#V" n="25"/>tamen per copulam se commiscuit, non tamen
+            <lb ed="#V" n="26"/>maritali affectu, sed fallaciter, utrum debeat
+            ci<lb ed="#V" n="27" break="no"/>tius cogi contrahere cum secunda quam cum
+            <lb ed="#V" n="28"/>primo? Partem enim affirmatiuam tenet
+            Ma<lb ed="#V" n="29" break="no"/>ioris praesenti distin. quaest. 5. quam putat esse
+            <lb ed="#V" n="30"/>decisionem cap. 1. de sponsa duorum. Cui &amp;
+            ra<lb ed="#V" n="31" break="no"/>tio suffragari uidetur: nam postquam
+            secun<lb ed="#V" n="32" break="no"/>dae maius intulit damnum: potius ci debet
+            ser<lb ed="#V" n="33" break="no"/>uare fidem. At uero contraria pars in
+            conscien<lb ed="#V" n="34" break="no"/>tia magis est ueritatis amica: nam quum ante
+            <lb ed="#V" n="35"/>ille priori soemine fidem impignorauerit, ei
+            po<lb ed="#V" n="36" break="no"/>tius seruare debet, ut habetur capitu. Sicut. de
+            <lb ed="#V" n="37"/>sponsalibus Quin etiam quamuis prima sponialia
+            <lb ed="#V" n="38"/>non tuerint iurata, &amp; secunda fuerint, itandum
+            <lb ed="#V" n="39"/>est prioribus, &amp; indicenda poenitentia pro
+            iu<lb ed="#V" n="40" break="no"/>ramento: quia iniuria, quae illata est secundae,
+            <lb ed="#V" n="41"/>non aufert suum ius priori. Neque in capi. illo
+            <lb ed="#V" n="42"/>citato, de sponsaduorum, quippiam est, quod
+            <lb ed="#V" n="43"/>huic ueritati refragetur. Loquimur in
+            conscien<lb ed="#V" n="44" break="no"/>tis, ubi res occulte agitur: nam in foro
+            exterio<lb ed="#V" n="45" break="no"/>ri si concubitus ille legitime fuerit probatus,
+            <lb ed="#V" n="46"/>ex praesumptione iudicabitur fuisse tunc
+            matri<lb ed="#V" n="47" break="no"/>monium consummatum.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2130">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Postrema denique dubitatio est, an sponsalia
+            <lb ed="#V" n="49"/>de futuro alia uia, quam per carnalem copulam,
+            si<lb ed="#V" n="50" break="no"/>ne expresso consensu de praesenti censeantur in
+            <lb ed="#V" n="51"/>matrimonium transire. Respondetur autem, quod
+            <lb ed="#V" n="52"/>in foro conscientiae, ut dictum est, nunquam
+            eiusmo<lb ed="#V" n="53" break="no"/>di uim habent, in foro autem exteriori quantum
+            <lb ed="#V" n="54"/>ad iudicium ecclesiae, quando uerba de praesenti
+            an<lb ed="#V" n="55" break="no"/>te pubertatem legitimam matrimonii
+            praecesse<lb ed="#V" n="56" break="no"/>runt, quae uim tunc duntaxat habent
+            sponsa<lb ed="#V" n="57" break="no"/>liorum, dum tamen uerba inter sponsos ipsos
+            <lb ed="#V" n="58"/>post septennium intercesserint: tunc aiunt
+            non<lb ed="#V" n="59" break="no"/>nulli doctores, quos Syluest. codem loco
+            ma<lb ed="#V" n="60" break="no"/>trimonium. 2. S. 16. refert, quod si post legitimam
+            <lb ed="#V" n="61"/>aetatem se se osculis &amp; amplexibus etiam citra
+            <lb ed="#V" n="62"/>copulam tractent: tunc praesumitur
+            matrimo<lb ed="#V" n="63" break="no"/>5 nium. At uero ca. unicum, quod citant, de
+            de<lb ed="#V" n="64" break="no"/>sponsa. impub. libr. 6. id non plane conuincit:
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quippe ubi nihil aliud habetur, quin &amp; dust
+            <lb ed="#V" n="66"/>modi sponsalia per carnis copulam uel alique
+            <lb ed="#V" n="67"/>modum alium cum eiusdem perieuctantia uo.
+            <lb ed="#V" n="68"/>Iuntatis post pubertatem consummantur in
+            ma<lb ed="#V" n="69" break="no"/>trimonium. Glossa tamen super uerb. modum
+            <lb ed="#V" n="70"/>alium, ait quod si simul cohabitauerint, tic
+            ma<lb ed="#V" n="71" break="no"/>trimonium. Veruntamen non est tuns profedto
+            <lb ed="#V" n="72"/>tanta praesumptio iuris, quanta si interces
+            sisu<lb ed="#V" n="73" break="no"/>set copula, &amp; ideo citra illam non sunt
+            copen<lb ed="#V" n="74" break="no"/>di.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2194">
+            Ad primum igitur argumentum rundetur,
+            <lb ed="#V" n="75"/>quod etsi qui per copulam commiscentur
+            fau<lb ed="#V" n="76" break="no"/>cto consentiant in carnalem copulam: non en
+            <lb ed="#V" n="77"/>eadem ratione uere consentiunt in
+            matrimo<lb ed="#V" n="78" break="no"/>nium, sed secundum prae sumptiontm &amp;
+            inter<lb ed="#V" n="79" break="no"/>pretationem iuris, nisi aff-ctus connubialis
+            ac<lb ed="#V" n="80" break="no"/>cedat. Et per hoc respondetur ad secundum,
+            <lb ed="#V" n="81"/>quod licet eadem commistio sit interpretatio
+            <lb ed="#V" n="82"/>in foro exteriori matrimoniimon tamen
+            ueri<lb ed="#V" n="83" break="no"/>tatem mutat, si consensus desit.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2216">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod si
+            puel<lb ed="#V" n="85" break="no"/>la consentiat rem cum sponso hasere, credens
+            <lb ed="#V" n="86"/>bona fide illi in animo esse matrimoniun com
+            <lb ed="#V" n="87"/>summare, quia non prae sentiscie contraria
+            sie<lb ed="#V" n="88" break="no"/>gna non peccat. Nihilominus si uiri animus non
+            <lb ed="#V" n="89"/>erat affectu coniugali accedere, nihil fit: &amp; ideo
+            <lb ed="#V" n="90"/>si transmigret ad secundas nuptias, solum
+            te<lb ed="#V" n="91" break="no"/>netur uiolatae puellae satisfacere, ut supra
+            ex<lb ed="#V" n="92" break="no"/>positum est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b20obf-Dd1e2240">
+          <head xml:id="ddsliv-b20obf-Hd1e2242">Articulus 5</head>
+          <head xml:id="ddsliv-b20obf-Hd1e2244" type="question-title">Utrum sponsalia legitime valeant aliquibus modis dirimi</head>
+          <p xml:id="ddsliv-b20obf-d1e2247">
+            <lb ed="#V" n="93"/>ARTICVLVS V.
+            <lb ed="#V" n="94"/>Vtrum sponsalia legitime ualeat aliqeibus
+            <lb ed="#V" n="95"/>modis dirimi.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2256">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="initial"/> Andem de dissolutione
+            spons<lb ed="#V" n="97" break="no"/>liorum disputandum superest:
+            <lb ed="#V" n="98"/>&amp; ideo arguitur, quod non possint
+            <lb ed="#V" n="99"/>per ingressum religionis
+            diri<lb ed="#V" n="100" break="no"/>mi. Quia quod unt pmissum em
+            <lb ed="#V" n="101"/>Tut pecunia ] non potest alteri
+            <lb ed="#V" n="102"/>erogari: sed per sponsalia
+            uter<lb ed="#V" n="103" break="no"/>que se alteri pollicetur: ergo illa pollicitatio
+            <lb ed="#V" n="104"/>non potest per religtonem quassari. Et eadem
+            ratio<lb ed="#V" n="105" break="no"/>ne arguitur, quod nec dirimantur, per hoc quid
+            <lb ed="#V" n="106"/>alter sponsorum in longinquam religionem per
+            <lb ed="#V" n="107"/>egre proficiscatur, neque per aliam quancunque
+            <lb ed="#V" n="108"/>uiam.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2288">
+            In contrarium tamen est ecclesiae usus,
+            <lb ed="#V" n="109"/>&amp; praeterea ratio: nam cum non habeant, ut
+            di<lb ed="#V" n="110" break="no"/>ctum est, uim matrimonii, fit quod si uterque
+            <lb ed="#V" n="111"/>uel alter ad aliud matrimonium
+            commigtaue<lb ed="#V" n="112" break="no"/>rit, priora sponsalia dirimantur.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2300">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Hic primum supponendus est
+            sponsaliorum<lb ed="#V" n="114" break="no"/>supradictus effectus: nascitur enim ex illis
+            o<lb ed="#V" n="115" break="no"/>bligat io ad contrahendum matrimonium, uel
+            <lb ed="#V" n="116"/>tempore praefixo, si praefinitum est, uel
+            adue<lb ed="#V" n="117" break="no"/>niente decente opportunitate, ut sponsi non
+            <lb ed="#V" n="118"/>sint in mora. Hic autem effectus oriri
+            intelligi<lb ed="#V" n="119" break="no"/>tur, quando ipsi post septennium sibi se
+            inui<lb ed="#V" n="120" break="no"/>cem spoponderunt, uel si parentes ante illam
+            <lb ed="#V" n="121"/>aetatem sponsalia pro illis pasciscerentur, e
+            <lb ed="#V" n="122"/>sponsi ipsi completo eodem septennio uel con
+            <lb ed="#V" n="123"/>sensetunt, uel scientes tacuerunt: alioqui mull
+            <pb ed="#V" n="52-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>pullulat obligatio. Hoc tamen non obstante
+            <lb ed="#V" n="2"/>statuitur conclusio. Sponsalia quamplurimis
+            <lb ed="#V" n="3"/>modis legitime dirimuntur. Primus modus est
+            <lb ed="#V" n="4"/>sponsalibus cum matrimonio non confumma
+            <lb ed="#V" n="5"/>to communis: scilicet, pro ingressum religionis.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2343">
+            <lb ed="#V" n="6"/>Imo uero, ut Syluest. uer. Sponfaliz. S. 10. ait,
+            <lb ed="#V" n="7"/>non est tunc expectanda professio, ut in
+            matri<lb ed="#V" n="8" break="no"/>monio: sed quum primunr unus sponsorum
+            ha<lb ed="#V" n="9" break="no"/>bitum induit, alter potest ad alia uota
+            euola<lb ed="#V" n="10" break="no"/>remnam quamuis ca. Veniens. extra qui monachi
+            <lb ed="#V" n="11"/>uel uoue. quod citat, id clare non definiat, ratio
+            <lb ed="#V" n="12"/>tamen uidetur id persuadere, eo quod per sponsalia
+            <lb ed="#V" n="13"/>non fit matrimonium perfectum, quod quidem
+            <lb ed="#V" n="14"/>usque ad professionem, ut dictum est, non
+            diri<lb ed="#V" n="15" break="no"/>mitur. Quam ob rem qui habitum induit, eo ipso
+            <lb ed="#V" n="16"/>insinuat quod sponsaliorum fidei nolit stare, sed
+            pro<lb ed="#V" n="17" break="no"/>positum reuocauerit. Nec py eiu sinodi
+            sponsa<lb ed="#V" n="18" break="no"/>liorum dissolutione incurritur arrhas
+            amitten<lb ed="#V" n="19" break="no"/>di poena. l. Deo nobis. C. de episco. &amp; cleric.
+            <lb ed="#V" n="20"/>Dubium hic tamen nobis offert ca. Commissum.
+            <lb ed="#V" n="21"/>de sponsalib, ubi habetur, quod si quis sponsalia
+            iu<lb ed="#V" n="22" break="no"/>rauit, &amp; postea ad frugem melioris status
+            su<lb ed="#V" n="23" break="no"/>spirat, tutius ei est iuramento seruato
+            contra<lb ed="#V" n="24" break="no"/>here: &amp; tunc demum ad religionem migrare.
+            <lb ed="#V" n="25"/>Id quod subinde Scot. dist. 30. quaest. 2.
+            struan<lb ed="#V" n="26" break="no"/>dum arbitratur.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2391">
+            At uero profedo ca. illud, ut
+            <lb ed="#V" n="27"/>Syluest. &amp; dist-28. Palud. quaest. 1. censent,
+            po<lb ed="#V" n="28" break="no"/>tius glossandum est, ut glostator illud
+            inter<lb ed="#V" n="29" break="no"/>pretatur, quam ut in superficie sonare uidetur,
+            <lb ed="#V" n="30"/>sit obseruandum. Enimuero cum religio sit
+            ex<lb ed="#V" n="31" break="no"/>celsior status quam matrimonium, non dubium,
+            <lb ed="#V" n="32"/>quin sicut in sponsalibus iure ipso intelligitur
+            <lb ed="#V" n="33"/>exceptio, nisi alter spousorum ad religionem
+            <lb ed="#V" n="34"/>uoluerit migrare, eadenr ipsa subintelligatur
+            <lb ed="#V" n="35"/>in iuramento, quo sponsalia confirmant: quia
+            <lb ed="#V" n="36"/>iurare nemo id debet, nec praesumitur, quod est
+            <lb ed="#V" n="37"/>contra consilium en angelicum. Quapropter hoc
+            <lb ed="#V" n="38"/>iuramento non obstante potest uterque ad
+            re<lb ed="#V" n="39" break="no"/>ligionem ascendere: neque est consulendum, ut
+            <lb ed="#V" n="40"/>prius contrahat matrimonium. Essent quippe
+            ua<lb ed="#V" n="41" break="no"/>num illud illo animo costrahere, ut statim an
+            <lb ed="#V" n="42"/>i &amp; copulam dissolueretur.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2428">
+            Imo uero
+            juramen<lb ed="#V" n="43" break="no"/>i eumptunc non impleretur eo proposito, quo fa
+            <lb ed="#V" n="44"/>1 ctum fuerat, neque in eo sensu, quo alter ipsum
+            <lb ed="#V" n="45"/>susceperat: nam sponCliorum iuramentum co
+            <lb ed="#V" n="46"/>animo fieri solet &amp; debet, ut matrimonium com
+            <lb ed="#V" n="47"/>fummetut. Adde quod puellae manenti in
+            secu<lb ed="#V" n="48" break="no"/>lo non nihil iniuriae irrogaretur, si qui non
+            ha<lb ed="#V" n="49" break="no"/>bebat propositum consummandi matrimonium:
+            <lb ed="#V" n="50"/>consensum de pra senti ab illa extorqueret, quam
+            <lb ed="#V" n="51"/>protinus erat relicturus. Textus ergo illa sit
+            <lb ed="#V" n="52"/>gloisa contentus, quod intelligatur, tuttus esse
+            <lb ed="#V" n="53"/>seruare iut amentum, &amp; postea intrare
+            religio<lb ed="#V" n="54" break="no"/>nem Non quidem re uera tutius, sed secundum
+            <lb ed="#V" n="55"/>uulgi opinionem, me ille ce seatur de facto
+            con<lb ed="#V" n="56" break="no"/>tra iuramentu uenire.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2461">
+            Atqui quod de
+            ingres<lb ed="#V" n="57" break="no"/>su religionis dictum est, id ipsum de
+            susceptio<lb ed="#V" n="58" break="no"/>ne sacrorum ordinum intelligendum, propter
+            <lb ed="#V" n="59"/>uotum castitatis annexum: per quod utique hcet
+            <lb ed="#V" n="60"/>non matrimonium, tamen sponsalia legitime
+            <lb ed="#V" n="61"/>dirimuntur. Vtrum ucro per uotum simplex
+            <lb ed="#V" n="62"/>castitatis dirimantur, disput ari assolet.
+            Atta<lb ed="#V" n="63" break="no"/>men is dubium cuocari non debet,
+            quomi<lb ed="#V" n="64" break="no"/>nus tale uotum sit licitum, atque adeo
+            spon<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>salia dirimens quum sit melloris frugis,
+            qu<lb ed="#V" n="66" break="no"/>ideo exceptio semper in sponsalibus
+            implica<lb ed="#V" n="67" break="no"/>tur. Innocen. tamen &amp; Holtien- ut Syluest. uer.
+            <lb ed="#V" n="68"/>Sponsatia. S. 7. refert, autumant, illum fic
+            uo<lb ed="#V" n="69" break="no"/>uentem cogendum, uel religionem profiteri, uel
+            <lb ed="#V" n="70"/>matrimonium conficere. Rationem autem
+            hu<lb ed="#V" n="71" break="no"/>ius non uideomam quum sponsalia non faciant
+            <lb ed="#V" n="72"/>matrimonium, liberum utrique est uotum
+            sim<lb ed="#V" n="73" break="no"/>plex castitatis extra religione seruare: secus de
+            <lb ed="#V" n="74"/>matrimonio rato.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2504">
+            Quare alter spousorum qui
+            <lb ed="#V" n="75"/>non uouit liber tunc manet, ut ad alia queat
+            <lb ed="#V" n="76"/>uota commigrare. Reliqui casus sunt
+            spon<lb ed="#V" n="77" break="no"/>salibus peculiares. Secundus ergo est, dim alter
+            <lb ed="#V" n="78"/>ad secunda connubia se trans fert per uerba de
+            <lb ed="#V" n="79"/>praesenti, aut de futuro cum carnali copula, at
+            <lb ed="#V" n="80"/>ca. Si inter uirum. de sponsali. &amp; cap. De illis. ubi
+            <lb ed="#V" n="81"/>habetur, quod etiam si sponsalia fuerint
+            iuramen<lb ed="#V" n="82" break="no"/>to confirmata, dirimantur per consensum de
+            <lb ed="#V" n="83"/>praesenti cum altera. Vnde in cap. 1. de sponsa
+            <lb ed="#V" n="84"/>duorum &amp; cap. fina. 27. q. 1. distinguitur inter
+            <lb ed="#V" n="85"/>fidem pact ionis &amp; fidem consensus: fides nanque
+            <lb ed="#V" n="86"/>sponsaliorum uel simpliciter, uel sub aliqua
+            con<lb ed="#V" n="87" break="no"/>ditione, dicitur fides pactionis, quae quidem
+            dis<lb ed="#V" n="88" break="no"/>soluitur per consensum de praeseni cum
+            alte<lb ed="#V" n="89" break="no"/>ra subsecutum. Fides uero consensus est,
+            quan<lb ed="#V" n="90" break="no"/>do interuenit consensus de praesenti, &amp; fit
+            indis<lb ed="#V" n="91" break="no"/>folubile matrimonium. Ratio huiusmodi
+            disso<lb ed="#V" n="92" break="no"/>lutionis iponsaliorum est, quod cu non taciat
+            ma<lb ed="#V" n="93" break="no"/>trimonium, integrum est sponsis ad alias
+            nu<lb ed="#V" n="94" break="no"/>ptias se conferre: licet mortaliter delinquant,
+            <lb ed="#V" n="95"/>si sine causa id faciant.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2553">
+            Quare in bis duobus
+            <lb ed="#V" n="96"/>casibus, ut ait D. Thom. ipso iure sponsalia
+            di<lb ed="#V" n="97" break="no"/>rimuntur: in reliquis uero debent, inquit,
+            diri<lb ed="#V" n="98" break="no"/>mi iudicio ecclesiae. Tametsi hoc secundum egoe
+            <lb ed="#V" n="99"/>non plane iutelligam. Tertius nanque accedit
+            <lb ed="#V" n="100"/>etiam casus, quo ipso iure dirimuntur
+            sponsa<lb ed="#V" n="101" break="no"/>lia: nempe, quando celebrantur ante annos
+            nubi<lb ed="#V" n="102" break="no"/>les pubertatis: scilicet, duodecimum foeminae, &amp;
+            <lb ed="#V" n="103"/>quartumdecimum uiri. Tunc enim si ille, qui
+            mi<lb ed="#V" n="104" break="no"/>nor aetate consenserat, annos pubertatis
+            ingres<lb ed="#V" n="105" break="no"/>fus illico distentiat: sponsalia ipso iure dirimum
+            <lb ed="#V" n="106"/>tur, ut habetur ca. de illis. 1. &amp; ca. Nobis de
+            de<lb ed="#V" n="107" break="no"/>sponsa. impub. quamuis nulla alia causa
+            inter<lb ed="#V" n="108" break="no"/>ueniat, quam mera uolantas, ut ait Pan.
+            Quar<lb ed="#V" n="109" break="no"/>tus casus est, communis amborum consensus, dis
+            <lb ed="#V" n="110"/>sociare se sua sponte uolentium, ut cap.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2588">
+            Praeter<lb ed="#V" n="111" break="no"/>ea. 1. de sponsal. Neque ualida est, inquit,
+            San<lb ed="#V" n="112" break="no"/>dus Thom. quorundam opinio hunc casum
+            <lb ed="#V" n="113"/>non recipient ium', dicentiunque adeo potius
+            ec<lb ed="#V" n="114" break="no"/>clesiam hoc sustinere, ne peius eueniat, quam
+            <lb ed="#V" n="115"/>quod sit de iure. Hic enim cauillus uerbis
+            de<lb ed="#V" n="116" break="no"/>cretalis aduersus est, ubi habetur, quod qui se
+            ad<lb ed="#V" n="117" break="no"/>muicem admittere noluerint, boc possit in
+            pa<lb ed="#V" n="118" break="no"/>tientia tolerari, ne forte inde deterius
+            contin<lb ed="#V" n="119" break="no"/>gat: ut talem scilicet quis ducat, quam odio
+            <lb ed="#V" n="120"/>habet. Quibus uerbis ecclesia decernit, quod
+            <lb ed="#V" n="121"/>possunt sibi utrinque relaxare fidem, instar
+            co<lb ed="#V" n="122" break="no"/>rum, qui societatem interpositione fidei
+            con<lb ed="#V" n="123" break="no"/>trahunt, &amp; postea eandem sibi remittunt.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2619">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Quintus casus huic proximus est, quando
+            <lb ed="#V" n="125"/>unus sponsorum renuit matrimonium cum
+            <lb ed="#V" n="126"/>altero contrahere: tunc enim cum fides fuerit
+            <lb ed="#V" n="127"/>mutuo dats, alter manet liber. Et si terminus
+            <lb ed="#V" n="128"/>matrimonio contrahendo fuerat praefixus, ec
+            <pb ed="#V" n="53-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>transacto ille, per quem non stet erat, solutus
+            <lb ed="#V" n="2"/>fit promissionis uinculo, ut habetur. ca. Sicut
+            <lb ed="#V" n="3"/>ex literis, de sponsalib. Quod si scisciteris,
+            <lb ed="#V" n="4"/>tur postquam sponsalia conscientiam ligant,
+            <lb ed="#V" n="5"/>non compelluntur sponsi ab ecclesia, promissae
+            <lb ed="#V" n="6"/>fidei stare. Praesertim ille, qui tenuit altero
+            an<lb ed="#V" n="7" break="no"/>nuente, quandoquidem in reliquis ciuilibus
+            con<lb ed="#V" n="8" break="no"/>tractibus compellatur a iudice contrahentes
+            <lb ed="#V" n="9"/>pacta seruare. Respondet Pontifex, cap.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2657">
+            Prae<lb ed="#V" n="10" break="no"/>terea, citato, id salubriter fieri, quia bono
+            con<lb ed="#V" n="11" break="no"/>sulitur matrimonit, quod utique nisi summa cum
+            <lb ed="#V" n="12"/>lbertate conci lietur, perpetuam nequit
+            firmi<lb ed="#V" n="13" break="no"/>tatem habere. Et ideo non est par ratio de hoc
+            <lb ed="#V" n="14"/>&amp; de reliquis contractibus. Sextus casus est.
+            <lb ed="#V" n="15"/>quando sponsalia cum conditione fiunt. Tunc
+            <lb ed="#V" n="16"/>enim si ille, cui incumbit, conditionem non
+            ser<lb ed="#V" n="17" break="no"/>det, ut si puella non loluat promissam dotem,
+            <lb ed="#V" n="18"/>sponsalia nullius sunt uigoris, ut ca. de illis, de
+            <lb ed="#V" n="19"/>conditio. appos. Et idem est de omnibus
+            condi<lb ed="#V" n="20" break="no"/>tionibus iudicium, si modo possibiles sint &amp;
+            ho<lb ed="#V" n="21" break="no"/>neste, ut distin. 29. dicturi sumus. Septimo
+            di<lb ed="#V" n="22" break="no"/>rimuntur propter crimen, nempe, propter
+            for<lb ed="#V" n="23" break="no"/>nicationem, quae quidem licet matrimonium non
+            <lb ed="#V" n="24"/>nisi quo ad torum dirimere ualeat sponsalia
+            ta<lb ed="#V" n="25" break="no"/>men prorsus dissoluit, etiam si fuerint
+            iureiuran<lb ed="#V" n="26" break="no"/>do const abilita, uidelicet, si fornicatio sponsalia
+            <lb ed="#V" n="27"/>subsequatur, secus si anteceslerit, ut habetur. c.
+            <lb ed="#V" n="28"/>Quemadmodum, de iureiurando. Et intelligitur
+            <lb ed="#V" n="29"/>in potestate innocentis esse sponsalia
+            dissol<lb ed="#V" n="30" break="no"/>uere, nam reus, si innocens consentit resilire non
+            <lb ed="#V" n="31"/>potest, quippe cui proprium peccatum non de
+            <lb ed="#V" n="32"/>bet patrocinari. Neque refert puellam per uim
+            <lb ed="#V" n="33"/>aut sponte tuisse tornicatam. Quinuero si ante
+            <lb ed="#V" n="34"/>sponsalia credebatur uirgo, &amp; postea ante
+            con<lb ed="#V" n="35" break="no"/>sensum de praesenti inuenta est corrupta,
+            po<lb ed="#V" n="36" break="no"/>test sponsus a promisso recedere. Adde quod
+            <lb ed="#V" n="37"/>etiam spiritualis fornicatio, nt dum alter
+            spon<lb ed="#V" n="38" break="no"/>sorum in haeresim labitur, aut in apostasiam,
+            <lb ed="#V" n="39"/>dirimit sponsalia. Octauo dirimuntur per
+            su<lb ed="#V" n="40" break="no"/>peruenientem aftinitatem, ut si alter cum
+            alte<lb ed="#V" n="41" break="no"/>rius consanguine se cainaliter commiscuerit.
+            <lb ed="#V" n="42"/>27. quaest. 2. Si quis sponsam, &amp; cap. Ex literis.
+            <lb ed="#V" n="43"/>de eo qui cogno. consang. uxor. aut si alterius
+            <lb ed="#V" n="44"/>filium de fonte leuauerit, uel propter aliud
+            <lb ed="#V" n="45"/>quodcunque iuris impedimentum, aut
+            scan<lb ed="#V" n="46" break="no"/>dalum, quod matrimonio contrahendo ad
+            <lb ed="#V" n="47"/>uersetur, fuxta tenorem capit. Cum in tua. de
+            <lb ed="#V" n="48"/>sponsalibus. Nono quando alter lepram
+            <lb ed="#V" n="49"/>uel paralysin incurrit, uisu ue aut naso orba
+            <lb ed="#V" n="50"/>tur, aut aliquam foeditatem contrahit, capit.
+            <lb ed="#V" n="51"/>Literas, de coniug. lepros. Rationem subdit San.
+            <lb ed="#V" n="52"/>Thom. quod si cum sibi ipsi sponsi displicitent,
+            <lb ed="#V" n="53"/>coniugari compellerentur, non posset res bonum
+            <lb ed="#V" n="54"/>exitum habere. Secus si id genus morbi
+            sponsa<lb ed="#V" n="55" break="no"/>libus antecesserit, &amp; fuerit praenotus.
+            Deci<lb ed="#V" n="56" break="no"/>mo, quando alter in longinquam regionem
+            com<lb ed="#V" n="57" break="no"/>migrauit, iure enim ciuili diffinitur biennium
+            <lb ed="#V" n="58"/>quod debet sponsa sponsum expectare, ut. C.
+            <lb ed="#V" n="59"/>de sponsalib l. 2.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2768">
+            Sed tamen iure Ponti ficio nul
+            <lb ed="#V" n="60"/>Ium praescribitur expectandi necessarium
+            tem<lb ed="#V" n="61" break="no"/>pus, &amp; ideo ille, per quem non stetit, quominus
+            <lb ed="#V" n="62"/>matrimonium perficeretur, illico potest ad alias
+            <lb ed="#V" n="63"/>cuolare nuptias, quia alter per sunm discessum
+            <lb ed="#V" n="64"/>ad remotas gentes censetur suo renuntiare iu
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ri, nisi de alterius licentia tuerit profectus,
+            ca<lb ed="#V" n="66" break="no"/>De illis, de sponsalib. Vndecimo, si causa gratia
+            <lb ed="#V" n="67"/>uin inimicitiarum inter sponsos intercesserit, aut
+            <lb ed="#V" n="68"/>atrox saeutia sponsi uel sponsae antea
+            inopina<lb ed="#V" n="69" break="no"/>ta, postmodum comperta fuerit, ut ca. Dilectus de
+            <lb ed="#V" n="70"/>sponsa. In summa, plures causas potest
+            experien<lb ed="#V" n="71" break="no"/>tia docere, ob quas, saltem iudicio ecclesiae,
+            pos<lb ed="#V" n="72" break="no"/>sunt sponsalia dirimi.
+          </p>
+          <p xml:id="ddsliv-b20obf-d1e2801">
+            <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc responsum ad capitale
+            argumen<lb ed="#V" n="74" break="no"/>tum restat. Per sponsalia namque neuter
+            tradi<lb ed="#V" n="75" break="no"/>tur in possessionem alterius, sed promittitur, &amp;
+            <lb ed="#V" n="76"/>quum matrimonium sit res, ubi tantam
+            opor<lb ed="#V" n="77" break="no"/>tet cireum spectionem adhiberi, ratio fert, ut tot
+            <lb ed="#V" n="78"/>de causis eiusmodi pollicatio quafsetur.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

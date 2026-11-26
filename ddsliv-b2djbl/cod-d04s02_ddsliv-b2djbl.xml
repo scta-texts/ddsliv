@@ -1,0 +1,1447 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 31, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 31, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="76-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2djbl"><!-- l4d31q1 -->
+        <head xml:id="ddsliv-b2djbl-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b2djbl-Hd1e103" type="question-title">De bonis matrimonium excusantibus</head>
+        <p xml:id="ddsliv-b2djbl-d1e106">
+          <lb ed="#V" n="64"/>DE BONIS MATRIMO.
+          <lb ed="#V" n="65"/>excusantibus.
+          <lb ed="#V" n="66"/>DISTINCTIO XXXI.
+          <lb ed="#V" n="67"/>QVAESTIO I.
+        </p>
+        <div xml:id="ddsliv-b2djbl-Dd1e117">
+          <head xml:id="ddsliv-b2djbl-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b2djbl-Hd1e121" type="question-title">Utrum matrimonium debeat per aliqua bona excusari</head>
+          <p xml:id="ddsliv-b2djbl-d1e124">
+            <lb ed="#V" n="68"/>A RTICVLVS I.
+            <lb ed="#V" n="69"/>Vtrum matrimonium debeat per aliqua
+            bo<lb ed="#V" n="70" break="no"/>na excusari.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e133">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="initial"/> Xpeditum est primum
+            mem<lb ed="#V" n="72" break="no"/>brum eorum trium, quae de
+            <lb ed="#V" n="73"/>matrimonio disputanda
+            pro<lb ed="#V" n="74" break="no"/>poluimus, scilicet de causis,
+            <lb ed="#V" n="75"/>quibus matrimonium contra
+            <lb ed="#V" n="76"/>hitur. Subsequitur ergo in
+            <lb ed="#V" n="77"/>his tribus proximis distinctio
+            <lb ed="#V" n="78"/>nibus secundum, de eius, postquam
+            contra<lb ed="#V" n="79" break="no"/>cum est, concomitantibus bonis &amp; legitimo
+            <lb ed="#V" n="80"/>usu. Arguitur igitur quod matrimonium
+            nul<lb ed="#V" n="81" break="no"/>lis indigeat bonis, quibus excusetur. Illud
+            <lb ed="#V" n="82"/>enim, quod genere suo honestum est, nullo
+            in<lb ed="#V" n="83" break="no"/>diget alio bono, quo excusetur, amicitia autem
+            <lb ed="#V" n="84"/>quae est inter uirum &amp; uxorem, ut 8. Ethico.
+            <lb ed="#V" n="85"/>autor est Philosophus, est naturalis, quae in se
+            <lb ed="#V" n="86"/>honestum includit &amp; utile &amp; delectabile, ergo
+            <lb ed="#V" n="87"/>non indiget excusari.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e173">
+            Et confirmatur. Tam
+            na<lb ed="#V" n="88" break="no"/>turale est homini suam conseruare speciem per
+            <lb ed="#V" n="89"/>propagationem, quam proprium indiuiduum
+            <lb ed="#V" n="90"/>per nutritionem, quinimo quanto species
+            prae<lb ed="#V" n="91" break="no"/>stantius bonum est quam indiuiduum, tanto eius
+            <lb ed="#V" n="92"/>conseruat io uidetur magis naturalis: sed al
+            men<lb ed="#V" n="93" break="no"/>ta sumere non indiget aliqua excusatione: ergo
+            <lb ed="#V" n="94"/>nec generatio, quae fit per matrimonium.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e192">
+            Se<lb ed="#V" n="95" break="no"/>cundo arguitur ex fine. Matrimonium non
+            indi<lb ed="#V" n="96" break="no"/>get excusari, quatenus est in officium: nam tunc
+            <lb ed="#V" n="97"/>deberet etiam excusari in statu innocentiae, quod
+            <lb ed="#V" n="98"/>est falsum: quoniam, ut ait Augustinus tunc fuissent
+            <lb ed="#V" n="99"/>nuptiae honorabiles &amp; totus immaculatus:
+            <lb ed="#V" n="100"/>quatenus uero est in remedium, non est magis
+            <lb ed="#V" n="101"/>excusabile, quam caetera sacramenta, quae
+            pari<lb ed="#V" n="102" break="no"/>ter sunt contra peccata instituta, quae tamen
+            <lb ed="#V" n="103"/>excusari non egent. Tertio. Virtutes sotficlunt
+            <lb ed="#V" n="104"/>dirigere, atque adeo excusare omnia ppera, que
+            <pb ed="#V" n="77-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>honeste fieri, possunt, matrimonium aute contra
+            <lb ed="#V" n="2"/>hi potest honeste, ergo non aliis indiget bonis,
+            <lb ed="#V" n="3"/>ut honestetur, quam uirtutibus.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e227">
+            In contrarium
+            <lb ed="#V" n="4"/>est, quod omne bonum propter indulgentiam
+            per<lb ed="#V" n="5" break="no"/>missum indiget excusari, usum autem
+            matrimo<lb ed="#V" n="6" break="no"/>nii Paul. 1. Cor. 7. secundum indulgentiam
+            conce<lb ed="#V" n="7" break="no"/>dit hominibus, ergo indiget excusari. Idioma
+            <lb ed="#V" n="8"/>istud &amp; negotium excusandi ma rimonium
+            intro<lb ed="#V" n="9" break="no"/>ductum in scholas fuit ad cauendam uetustam
+            <lb ed="#V" n="10"/>eorum haeresis, qui nuptias negabant esse
+            lici<lb ed="#V" n="11" break="no"/>tas, de quibus Pau. 1. Tim. 4. meminit, ad eorum
+            <lb ed="#V" n="12"/>enim retundedum errore haec excusantia
+            bo<lb ed="#V" n="13" break="no"/>na comm morat Augu. li. 9. super Genes. c. 7. Et
+            <lb ed="#V" n="14"/>ideo ad quaestionem unica conclusione
+            responde<lb ed="#V" n="15" break="no"/>tur. Matrimonium indipet per aliqua bona
+            excu<lb ed="#V" n="16" break="no"/>sari. Verunt amen conclusionem hanc non eodem
+            <lb ed="#V" n="17"/>modo dodores probant. Durand, nanque dist.
+            <lb ed="#V" n="18"/>praesenti proba- hoc pacto. Supponit primo,
+            <lb ed="#V" n="19"/>&amp; quidem probe cum Sancto Thoma dis- praesenti. q. 2.
+            <lb ed="#V" n="20"/>bifariam actum excusari. Vno modo ex parte
+            fa<lb ed="#V" n="21" break="no"/>cientis, quo utique, modo id etiam quod per se est
+            <lb ed="#V" n="22"/>malum, potest per ignorantiam excusari, ut dum
+            <lb ed="#V" n="23"/>quis rem furatur alienam putas esse suam, de quo
+            <lb ed="#V" n="24"/>excu sationis modo sermo impresent iarum non
+            <lb ed="#V" n="25"/>habetur. Alio modo excusatur secundum se, &amp;
+            <lb ed="#V" n="26"/>de ista excusatione loquimur in praesentia. I.
+            <lb ed="#V" n="27"/>quantum ad excusationem operis, qua per se
+            indi<lb ed="#V" n="28" break="no"/>get, ut sit bonum. Hoc supposito arguit sic. Actus
+            <lb ed="#V" n="29"/>intrinsece malus, cum fieri non possit bene,
+            ne<lb ed="#V" n="30" break="no"/>quit excusari, excusatio enim nulla est, nisi actum
+            <lb ed="#V" n="31"/>bonum reddat. Quare turtum per nullum bonum
+            <lb ed="#V" n="32"/>excusari potest, licet qui furatur, posait per
+            <lb ed="#V" n="33"/>ignorantiam a culpa eximi. Itim neque actus
+            in<lb ed="#V" n="34" break="no"/>trinsece bonus excusatione opus habet, quia a
+            <lb ed="#V" n="35"/>se suam habes bonitatem. Restat ergo, ut solus a
+            <lb ed="#V" n="36"/>cus indifferens, qui bene &amp; male fieri potest,
+            in<lb ed="#V" n="37" break="no"/>digeat excusutione, ut sit bonus. Veluti ambula
+            <lb ed="#V" n="38"/>re, &amp; loqui, quod si fiat bono fine, est bonum, sin
+            <lb ed="#V" n="39"/>prauo, prauum, si uero nullo, erit otiosum. Ad
+            <lb ed="#V" n="40"/>huc ergo modum purat Durand. matrimonium
+            ex<lb ed="#V" n="41" break="no"/>cusari, quia actus, mquit, carnalis ex genere suo
+            <lb ed="#V" n="42"/>indiflerent est.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e314">
+            At uero roncinatio haec, non est
+            <lb ed="#V" n="43"/>satis solida, nam si sola actus indifferentia in
+            <lb ed="#V" n="44"/>causa esset, ut excusari indige: er, tuncsut Palud.
+            <lb ed="#V" n="45"/>bene colligit ] omnis actus indifferens similiter
+            <lb ed="#V" n="46"/>esset excusanduns, quod patribus non est in
+            mo<lb ed="#V" n="47" break="no"/>re. Quin uero comedere &amp; bibere, quae sunt
+            ope<lb ed="#V" n="48" break="no"/>ra indifferentia, deberent excusari, nam si
+            respon<lb ed="#V" n="49" break="no"/>deris non esse pare rationem, eo quod in esu &amp; potu
+            <lb ed="#V" n="50"/>non tam absorbeatur rationis usus quam in re ue
+            <lb ed="#V" n="51"/>uenerea, iam concedis non solam indifferentiam actus
+            <lb ed="#V" n="52"/>ex cusatione indigere. Aliter tame mihi uideor
+            <lb ed="#V" n="53"/>hanc opinione falsitatis euidenter redarguere.
+            <lb ed="#V" n="54"/>Cum enim Augustinus &amp; Doctores matrimonin excusa
+            <lb ed="#V" n="55"/>re satagunt, non intelligunt solum actum
+            genera<lb ed="#V" n="56" break="no"/>tionis excusare quatenus adhonestum, &amp;
+            inhone<lb ed="#V" n="57" break="no"/>stum, nempe, ad coniugalem, &amp; fornicariom,
+            indif<lb ed="#V" n="58" break="no"/>ferens est, nam tunc per hoc quod contraheretur ad
+            <lb ed="#V" n="59"/>honestatem coniugii, satis excusaretur,
+            quemad<lb ed="#V" n="60" break="no"/>modum comedere per hoc quod fit gratia alendae ui
+            <lb ed="#V" n="61"/>12, sed matrimonium ipsumn, atq. eius ususfut
+            no<lb ed="#V" n="62" break="no"/>stra asserit conclusio Jquae in sua ratione
+            boni<lb ed="#V" n="63" break="no"/>tatem &amp; honestatem includunt, sunt quae Aug.
+            <lb ed="#V" n="64"/>&amp; Doctores per tria illa bona excusare
+            conten<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>dunt. Non ergo quia matrimonium est actus in
+            <lb ed="#V" n="66"/>differens, indiget excusari. Imo quamuis de se
+            <lb ed="#V" n="67"/>sit bono, ut filtorum educatio. Ratio itaque
+            con<lb ed="#V" n="68" break="no"/>clusionis propositae est haec. Omne opus siue
+            <lb ed="#V" n="69"/>indifferens, siue de se bonum, quod pre se fert
+            <lb ed="#V" n="70"/>speciem mali, siue culpae, siue poenae, aut alius
+            <lb ed="#V" n="71"/>cuiusque detrimenti, indiget excusari, eo quod elu
+            s<lb ed="#V" n="72" break="no"/>modi detrimenta non sunt absque aliis
+            conducen<lb ed="#V" n="73" break="no"/>tibus bonis, &amp; commodis eligenda. Exemplum
+            <lb ed="#V" n="74"/>quodammodo apparet in somno, quod cum
+            <lb ed="#V" n="75"/>hoc afferat detrimentum, quod aufert rationis u sum
+            <lb ed="#V" n="76"/>quamuis per se sit boaum, excusatur per alia
+            com<lb ed="#V" n="77" break="no"/>moda. s quia per ipsum quiescit, refocillaturque
+            <lb ed="#V" n="78"/>natura ad alia honesta officia obeunda. Tametsi
+            <lb ed="#V" n="79"/>alii dicant, quod cum sit naturae quies, non indiget
+            <lb ed="#V" n="80"/>alia excusatione, sed exempla ponimus, non ita
+            <lb ed="#V" n="81"/>sint. Ad rem ergo, ut accedamns, matrimonium
+            <lb ed="#V" n="82"/>molestiarum plurimum, tribulationumq. &amp;
+            grauis<lb ed="#V" n="83" break="no"/>sima onera secum importat quare, nisi per
+            ali<lb ed="#V" n="84" break="no"/>bona fieret istorum compensatio, neutiquam
+            <lb ed="#V" n="85"/>esset eligibile bonum, ergo necessarium est aliqua
+            <lb ed="#V" n="86"/>bona ei assignare, per quae excusetur. Haec
+            ea<lb ed="#V" n="87" break="no"/>dem ueritas colligitur ex Paulo. 1. ad
+            Corin<lb ed="#V" n="88" break="no"/>7. ubi ait omnes pcupuere, ueluti ipse erat,
+            uin<lb ed="#V" n="89" break="no"/>culo matrimonii asset solutos, quasi id
+            praestan<lb ed="#V" n="90" break="no"/>tius sit &amp; optatius, attamen secundum
+            indulgen<lb ed="#V" n="91" break="no"/>tiam permittit, ut ad cauendam iniquam
+            Vene<lb ed="#V" n="92" break="no"/>rem, unusquisque suam uxorem habeat. Et infra. Si
+            <lb ed="#V" n="93"/>acceperis uxorem, non peccasti, &amp; si nupserit
+            <lb ed="#V" n="94"/>uirgo, non peccauit, tribulat ionem tamen carnis
+            <lb ed="#V" n="95"/>habebunt huiusmodi. Ego autem uobis parco.
+            <lb ed="#V" n="96"/>Quo loco Ambrosii multas commemorat
+            ma<lb ed="#V" n="97" break="no"/>liorum uxorumque molestias, quales sunt
+            ge<lb ed="#V" n="98" break="no"/>mitus uem trie, nutrimeta filiorum, &amp;c Quas itidem
+            <lb ed="#V" n="99"/>Hieto. lib. 6 contra Iouinianum recenset In
+            pri<lb ed="#V" n="100" break="no"/>mis, n matrimonium affert uinculum indisto lubi
+            <lb ed="#V" n="101"/>le, quod est genus quodammodo seruuutis, ut
+            te<lb ed="#V" n="102" break="no"/>neantur alterutrum debita reddere, neq possit
+            <lb ed="#V" n="103"/>coniux pro suo arbitrio ab altero secedere. Et
+            <lb ed="#V" n="104"/>postmodum per uxorium usum, concitantur carnis
+            <lb ed="#V" n="105"/>prurigines, adeo, ut quemadmodum ait Aristoteles
+            ra<lb ed="#V" n="106" break="no"/>tionis usus tunc absorbeatur. Qua utique
+            consue<lb ed="#V" n="107" break="no"/>tudine homo ab aliis dignioribus studiis
+            prae<lb ed="#V" n="108" break="no"/>peditur. Nam ut ibidem ait Paulus Qui sine
+            uxo<lb ed="#V" n="109" break="no"/>re est, solicitus est quae domini sunt, quomodo
+            <lb ed="#V" n="110"/>placeat deo Qui aute cum uxore est, solicitus
+            <lb ed="#V" n="111"/>est quae sunt mundi, quno placeat uxori, &amp;
+            diui<lb ed="#V" n="112" break="no"/>sus est. Mox uxor tenetur sub uiri esse
+            potesta<lb ed="#V" n="113" break="no"/>te, cum pudore concipit, cum molestia uterum
+            <lb ed="#V" n="114"/>gestat, cum dolore parit. Sed &amp; onera in toleram
+            <lb ed="#V" n="115"/>dis &amp; mariti, &amp; uxoris peruersis moribus, in
+            <lb ed="#V" n="116"/>alenda domo, in educandis liberis, in augenda
+            <lb ed="#V" n="117"/>re domestica, quae perferre opus est, satis
+            com<lb ed="#V" n="118" break="no"/>monstrant, quam debeat matrimonium
+            excusa<lb ed="#V" n="119" break="no"/>ri, ut cius bonitas, &amp; honestas appareat.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e485">
+            <lb ed="#V" n="120"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc soluuntur alia argumenti
+            commu<lb ed="#V" n="121" break="no"/>nia, quae extant apud Scotum. Matrimonium,
+            <lb ed="#V" n="122"/>inquit, primorum pareneum in statu naturae
+            inte<lb ed="#V" n="123" break="no"/>grae excusari non iudiguit, nec uero
+            matrimo<lb ed="#V" n="124" break="no"/>nium Mariae &amp; Ioseph, ergo matrimonium
+            ex<lb ed="#V" n="125" break="no"/>cusari non eget, Negatur inquam, consequentia
+            <lb ed="#V" n="126"/>quomam hoc fuit peculiare illis matrimoniis. In
+            <lb ed="#V" n="127"/>statu enim naturae integrae nullae potuissent
+            <lb ed="#V" n="128"/>esse molestiae, quippe quae ex peccato
+            origi<pb ed="#V" n="77-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>aili succreureunt. Neque uero sanctissimum
+            com<lb ed="#V" n="2" break="no"/>mercium Mariae &amp; Ioseph aerunnas habuit siue
+            <lb ed="#V" n="3"/>in concipiendo siue in patiendo aut in alienda
+            do<lb ed="#V" n="4" break="no"/>mo, sed labores, quos parentes pertu lerunt, in
+            <lb ed="#V" n="5"/>seruando puero Deo ab Herodis tyrannide,
+            ob<lb ed="#V" n="6" break="no"/>sequium tuit Deo exhibitum, meritis plenum.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e523">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Primum autem argumentum suprafactum
+            isto<lb ed="#V" n="8" break="no"/>rum declarationem inuestigat, quod est hoc,
+            <lb ed="#V" n="9"/>Matrimonium de se bonum est &amp; honestum,
+            er<lb ed="#V" n="10" break="no"/>go nullis indiget excusantibus bonis.
+            Distin<lb ed="#V" n="11" break="no"/>guitur quippe consequens, si enim intelligatur
+            <lb ed="#V" n="12"/>de bonis extrinsecis, &amp; alienis, conceditur
+            conse<lb ed="#V" n="13" break="no"/>quentia, si uero de intrinsecis, &amp; ei connaturali
+            <lb ed="#V" n="14"/>ous, negatur. Bona enim illud excusantia, saltem
+            <lb ed="#V" n="15"/>quantum ad eius intentionem, ut articulo
+            sequen<lb ed="#V" n="16" break="no"/>ti declarabimus, de intrinseca eius ratione
+            exi<lb ed="#V" n="17" break="no"/>stunt, scilicet, fides, proles, &amp; sacramentum. At
+            <lb ed="#V" n="18"/>dicuntur isto modo illud excusare, quod cum
+            uin<lb ed="#V" n="19" break="no"/>culum, &amp; finis matrimonii, quanquam sit bonus
+            <lb ed="#V" n="20"/>&amp; honestus, annexam habeat malorum molestiam,
+            <lb ed="#V" n="21"/>nisi secum illa bona afferret, non esset per se,
+            <lb ed="#V" n="22"/>bonum, non autem aliunde opus habet
+            excusa<lb ed="#V" n="23" break="no"/>tionem mendicare.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e563">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Ad confirmationem respondetur, quod quicquid
+            <lb ed="#V" n="25"/>sit de hoc dubio, quod distin. sequen.
+            attinge<lb ed="#V" n="26" break="no"/>mus, an tam naturale existat, speciem quam
+            in<lb ed="#V" n="27" break="no"/>diuiduum conseruare, eius tamen, &amp; potus non
+            <lb ed="#V" n="28"/>tam uehementem affert delectationem, quae
+            ratio<lb ed="#V" n="29" break="no"/>nem absorbeat quam generandi officium, eo quod
+            <lb ed="#V" n="30"/>per uim generatiuam originale traducitur, atque
+            <lb ed="#V" n="31"/>adeo est magis infecta quam nutritiua. Praeter
+            <lb ed="#V" n="32"/>quam. quod ad sumptionem cibi no opus fuit, ut
+            <lb ed="#V" n="33"/>tantam tamque allectinam delectationem natura
+            <lb ed="#V" n="34"/>prouidere, quia solus sensus famis sufficit ad
+            <lb ed="#V" n="35"/>cibum capessendum, sed ad excitandum
+            appe<lb ed="#V" n="36" break="no"/>titum ad conseruandam specie, urgentiori opus
+            <lb ed="#V" n="37"/>fuit delectatione, quia defectus specie non tam
+            <lb ed="#V" n="38"/>instigat indiuiduum, quam proprius ipsius
+            indiai<lb ed="#V" n="39" break="no"/>dui. Maxime cum nonnunquam fiat cum
+            detri<lb ed="#V" n="40" break="no"/>mento indiuidui, cui per nutritionem
+            subueni<lb ed="#V" n="41" break="no"/>tur, &amp; ideo nutritio non indiget bonis
+            excusan<lb ed="#V" n="42" break="no"/>tibus, quemadmodum &amp; matrimonium.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e609">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod matrimonium
+            <lb ed="#V" n="44"/>indiget excusari utraque ratione, scilicet, &amp;
+            qua<lb ed="#V" n="45" break="no"/>tenus in officium, &amp; quatenus in remedium
+            in<lb ed="#V" n="46" break="no"/>stitutum est, quia licet utrunque, rationem
+            uti<lb ed="#V" n="47" break="no"/>lis includat, affert nihilominus molestias
+            su<lb ed="#V" n="48" break="no"/>pra explicatas.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e626">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod
+            of<lb ed="#V" n="50" break="no"/>ficium aliquod honestatur dupliciter, uno
+            mo<lb ed="#V" n="51" break="no"/>do tanquam ex principio elicitiur, &amp; sic
+            exor<lb ed="#V" n="52" break="no"/>natur per alias uirtutes ad illud concurrentes.
+            <lb ed="#V" n="53"/>Alio modo honestatur quasi ex principio
+            sor<lb ed="#V" n="54" break="no"/>mali, quemadmodum circunstantiɇ actum
+            de<lb ed="#V" n="55" break="no"/>corant, &amp; isto pacto excusatur matrimonium
+            <lb ed="#V" n="56"/>per supra dicta bona.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b2djbl-Dd1e648">
+          <head xml:id="ddsliv-b2djbl-Hd1e650">Articulus 2</head>
+          <head xml:id="ddsliv-b2djbl-Hd1e652" type="question-title">Utrum tria sint tantum matrimonium excusantia bona</head>
+          <p xml:id="ddsliv-b2djbl-d1e655">
+            <lb ed="#V" n="57"/>ARTICVLVS II.
+            <lb ed="#V" n="58"/>Vtrum tria sint tantum matrimonium
+            <lb ed="#V" n="59"/>excusantia
+            bon
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e664">
+            <cb ed="#V" n="b"/><lb ed="#V" n="60"/>Stenso quemadmodum
+            matri<lb ed="#V" n="61" break="no"/>monium debet per aliqua
+            bo<lb ed="#V" n="62" break="no"/>na excusari, quaerit de elusmo
+            <lb ed="#V" n="63"/>di bonis. Et arguitur, quod non
+            <lb ed="#V" n="64"/>sint tamen tria. Primo sic. Qua
+            <lb ed="#V" n="65"/>ratione ponitur fides,
+            adden<lb ed="#V" n="66" break="no"/>da esset charitas, ut pote
+            <lb ed="#V" n="67"/>per quam perficitur significatio
+            coniunctio<lb ed="#V" n="68" break="no"/>nis Christi &amp; ecclesiae quae est de ratione
+            ma<lb ed="#V" n="69" break="no"/>trimonii.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e689">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Finis matrimonii non solum est p
+            <lb ed="#V" n="71"/>les, sed consortium etiam &amp; societas, uti. 6.
+            Ethi<lb ed="#V" n="72" break="no"/>co. author est Philosophus in aliis operibus ui
+            <lb ed="#V" n="73"/>te, ergo qua ratione ponitur proles, deberet
+            ad<lb ed="#V" n="74" break="no"/>hiberi &amp; communto in aliis officuis.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e704">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. In matrimonio inquantum
+            signifi<lb ed="#V" n="76" break="no"/>cat coniunctionem Christi &amp; ecclesiae, ut
+            requi<lb ed="#V" n="77" break="no"/>ritur esse indiuisibile, ita &amp; unitas ut sit unz
+            <lb ed="#V" n="78"/>unius, ergo sicut inter bona ponitur
+            sacramen<lb ed="#V" n="79" break="no"/>tum, quod significat indissolubile bonum, ita
+            <lb ed="#V" n="80"/>deberet poni unitas.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e721">
+            In contrarium autem
+            ar<lb ed="#V" n="81" break="no"/>guitur quod superfluat numerus, quoniam unum
+            <lb ed="#V" n="82"/>quodlibet illorum bonorum sat esset ad
+            hone<lb ed="#V" n="83" break="no"/>standum matrimonium. Imo uidetur
+            facra<lb ed="#V" n="84" break="no"/>mentum non debere inter illa numerari, nam
+            <lb ed="#V" n="85"/>bonum, matrimonium excusans, debet esse
+            qua<lb ed="#V" n="86" break="no"/>litas eius, qualitas autem differt a substantia,
+            er<lb ed="#V" n="87" break="no"/>go cum sacramentum nomine substantiam
+            ip<lb ed="#V" n="88" break="no"/>sam non debet inter eius bona cen seri.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e741">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestione [ quae facillima est ] quatuor
+            <lb ed="#V" n="90"/>conclusionibus respondetur. Prima. Tria sunt
+            <lb ed="#V" n="91"/>tantum bona excusantia matrimonium, seilitet,
+            fi<lb ed="#V" n="92" break="no"/>des, proles, &amp; matrimonium. Doctrina est
+            Au<lb ed="#V" n="93" break="no"/>guit. 9. super Genes. ad literam cap. 7. &amp; libro
+            <lb ed="#V" n="94"/>de bono, coniugali. &amp; lib. de nuptiis &amp;
+            concu<lb ed="#V" n="95" break="no"/>piscen. ca. 11. de quibus bonis Hugo. lib. 2. de
+            <lb ed="#V" n="96"/>sacrame. part. 11. cap. 7. &amp; sequentibus legan
+            <lb ed="#V" n="97"/>ter edisserit. Est denique conclusio in
+            theolo<lb ed="#V" n="98" break="no"/>gorum scholis receptissima, &amp; refertur a
+            Gratia<lb ed="#V" n="99" break="no"/>tiano. 27. q s. ca. Omne. Tametsi Gandulphus
+            <lb ed="#V" n="100"/>quidam in Glossa ibidem citatus, dicat non esse
+            <lb ed="#V" n="101"/>nisi duo propter argumentum a nobis factum.
+            <lb ed="#V" n="102"/>Quoniam sacramentum non est bonum excusans,
+            <lb ed="#V" n="103"/>sed ipsa substantia matrimonii, cui paulo post
+            <lb ed="#V" n="104"/>respondebimus. Ad conclusionis ergo mtellectum
+            <lb ed="#V" n="105"/>notandum quod inter bona matrimonii quaedam
+            <lb ed="#V" n="106"/>sunt de intrinseca intentione ipsius, alia uero
+            <lb ed="#V" n="107"/>ei accidentarie adhaerentia. Vt sunt
+            amicitia<lb ed="#V" n="108" break="no"/>rum reconciliatio, atque alia quam multa commoda
+            <lb ed="#V" n="109"/>quae non comprehenduntur numero, quorum
+            <lb ed="#V" n="110"/>ideo imprae sentiarum non initur sermo, sed illorum
+            <lb ed="#V" n="111"/>prioris generis, quorum sufficientia hoc pacto
+            <lb ed="#V" n="112"/>monstratur. Matrimonium bifarianfut dictum esty
+            <lb ed="#V" n="113"/>consideratur, nempe, tanquam officium &amp; tanquam
+            <lb ed="#V" n="114"/>sacramentum. Et quidem tanquam ofncium duo
+            po<lb ed="#V" n="115" break="no"/>stulat, ut sit bonum honestum. Vnum, scilicet, ex
+            <lb ed="#V" n="116"/>parte agentis, quod est recta intentio finis, &amp;y
+            <lb ed="#V" n="117"/>ex hac parte primum bonum excusans est pro
+            <lb ed="#V" n="118"/>les, cuius procreandae gratia institutum est.
+            Al<lb ed="#V" n="119" break="no"/>terum uero ex parte ipsius actus quatenus est
+            <lb ed="#V" n="120"/>uirtus, quae quidem ex genere suo debet circa
+            <lb ed="#V" n="121"/>debitam materiam uersari, qua utique ratione
+            po<lb ed="#V" n="122" break="no"/>nitur fides per quam maritus ad suam
+            propri<lb ed="#V" n="123" break="no"/>sccedit coniugem, &amp; uxor ad suum proprium,
+            <pb ed="#V" n="78-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>hoc enim honestat generationis actum, iusta
+            <lb ed="#V" n="2"/>aliarum generationum, quibus unicuique
+            egen<lb ed="#V" n="3" break="no"/>ti propria subditur materia. Quod si arguas,
+            fi<lb ed="#V" n="4" break="no"/>nem matrimonii non solum esse prolem,
+            quan<lb ed="#V" n="5" break="no"/>doquidem sit etiam institutum in remedium.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e836">
+            Re<lb ed="#V" n="6" break="no"/>spondetur finem directum &amp; proprium non
+            es<lb ed="#V" n="7" break="no"/>se nisi prole, sed alter est illi annexus, quare non
+            <lb ed="#V" n="8"/>fuit necessarius, qui exprimeretur, quatenus
+            ue<lb ed="#V" n="9" break="no"/>ro matrimonium est sacramentum, ponitur ter
+            <lb ed="#V" n="10"/>cium bonum ea utique ratione, qua
+            sacramen<lb ed="#V" n="11" break="no"/>tum nominat significationem, quae annexa est
+            <lb ed="#V" n="12"/>substantiae matrimonii.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e854">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Et per haec respondetur ad argumentum
+            ulti<lb ed="#V" n="14" break="no"/>mo loco propositum. Respondetur, inquam,
+            du<lb ed="#V" n="15" break="no"/>pliciter. Primo, quod sacramentum, ut ponetur
+            <lb ed="#V" n="16"/>inter bona matrimonii non accipit pro
+            subitan<lb ed="#V" n="17" break="no"/>tia matrimonii, sed pro inseparabilitate, quae est
+            <lb ed="#V" n="18"/>eius conditio Et haec est solutio Magistr.
+            Secun<lb ed="#V" n="19" break="no"/>do, quod matrimonium una ratione
+            considera<lb ed="#V" n="20" break="no"/>tur quatenus est matrimonium, nempe, ciuilis
+            <lb ed="#V" n="21"/>contractus ex inclinatione nature, atque altera
+            <lb ed="#V" n="22"/>quatenus est sacramentum, quod quidem sonat
+            <lb ed="#V" n="23"/>significationem unionis Christi &amp; ecclesiae. Et
+            <lb ed="#V" n="24"/>quia significatio est conditio adiacens
+            contra<lb ed="#V" n="25" break="no"/>ctui &amp; matrimonium non excusatur quatenus
+            <lb ed="#V" n="26"/>sacramentum, sed quatenus uinculum ex
+            con<lb ed="#V" n="27" break="no"/>tractu resultans, consequitur, ut sacramentum
+            <lb ed="#V" n="28"/>ponatur inter bona exculantia, tanquam suae
+            <lb ed="#V" n="29"/>conditio fubstantiz. Aliter etiam
+            deprehen<lb ed="#V" n="30" break="no"/>di haec sufficientia potest, ut ait Ricardus distin.
+            <lb ed="#V" n="31"/>praesenti. Est em in matrimonio &amp; uinculum, &amp;
+            <lb ed="#V" n="32"/>usus, &amp; fructus. Vinculum honestat rationem
+            <lb ed="#V" n="33"/>per sacramentum, &amp; usus per fidem, &amp; fructus
+            <lb ed="#V" n="34"/>per prolem. Imo &amp; tertio modo arguitur iuxta
+            <lb ed="#V" n="35"/>diuisionem illam philosophi. 8. Ethi. C. 2. qua bonum
+            <lb ed="#V" n="36"/>diuiditur in utile, delectabile &amp; honestum.
+            Vtili<lb ed="#V" n="37" break="no"/>tas enim matrimonii e proles, &amp; delectatio eius
+            <lb ed="#V" n="38"/>consistit in fide tori, sed honestas decoratur per
+            <lb ed="#V" n="39"/>rationem sacramenti.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e916">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Non omnia haec bona in
+            <lb ed="#V" n="41"/>re sunt de essentia matrimonii, sed sola ratio
+            <lb ed="#V" n="42"/>sacramenti, reliqua uero satis, est si seruentur in
+            <lb ed="#V" n="43"/>intentione, &amp; natura matrimonii. Veritas est
+            <lb ed="#V" n="44"/>haec etiam Augustini locis citatis, &amp; Hugonis,
+            <lb ed="#V" n="45"/>quem magister, cuiusque interpretes
+            sequun<lb ed="#V" n="46" break="no"/>tur. Fides nanque ab adulteris uiolata
+            uin<lb ed="#V" n="47" break="no"/>culem matrimonii non rumpit. Vnde, ut ait
+            Hu<lb ed="#V" n="48" break="no"/>go, fides ita coniugio adhaeret, ut ex ea, si adsit,
+            <lb ed="#V" n="49"/>amplius commendetur, si non adsit, non inde
+            an<lb ed="#V" n="50" break="no"/>nihiletur. Quae enim adultera est, non ideo
+            con<lb ed="#V" n="51" break="no"/>iux non est. Imo si coniux non esset,
+            adulte<lb ed="#V" n="52" break="no"/>ra non foret.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e949">
+            Neque uero steriles quae
+            fru<lb ed="#V" n="53" break="no"/>ctu prolis frustantur, ideo contuges esse
+            de<lb ed="#V" n="54" break="no"/>sinunt. Si ergo proles accedat fructuosum facit
+            <lb ed="#V" n="55"/>sacramentum, sin minus, non ideo sterile,
+            nul<lb ed="#V" n="56" break="no"/>Ium est. Sunt tamen ambo de intentio
+            sacramen<lb ed="#V" n="57" break="no"/>ti, quippe quod generationis causa institutum
+            <lb ed="#V" n="58"/>fuit, ut fideliter alterutrum sibi debitum ad
+            il<lb ed="#V" n="59" break="no"/>Iam finem redderent. Differunt tamen haec duo
+            <lb ed="#V" n="60"/>quod fides non solum ad intentionem
+            matri<lb ed="#V" n="61" break="no"/>monii spectat, uerum &amp; debet in intentione
+            con<lb ed="#V" n="62" break="no"/>trahentium existere, debent, inquam, proponere
+            <lb ed="#V" n="63"/>sibi mutuam fidem seruare, tametsi quamuis me
+            <lb ed="#V" n="64"/>ce proponant adulteros fore, non annihiletur
+            ma<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>trimonium. Proles autem non est necessum, ut
+            <lb ed="#V" n="66"/>expressal, de intentione contrahentium existat,
+            <lb ed="#V" n="67"/>beata quippe uirgo uerum ma rimonium
+            con<lb ed="#V" n="68" break="no"/>traxit, tametsi procreare prolem per
+            concubi<lb ed="#V" n="69" break="no"/>tum nunquam expresse proposuerit, seruauit
+            er<lb ed="#V" n="70" break="no"/>go fide maritu, ut ait Augustinus, in hoc, quod
+            <lb ed="#V" n="71"/>alium non cognouit, prolis autem fructu,
+            diui<lb ed="#V" n="72" break="no"/>na opera, &amp; munere potita fuit. At ratio
+            sacra<lb ed="#V" n="73" break="no"/>menti matrimonio legitime contracto
+            insepara<lb ed="#V" n="74" break="no"/>bilis est, nam ut ait Augustinus. l. 1. de nuptiis.
+            <lb ed="#V" n="75"/>capitu. 2o. usqueadeo manent inter uiuentes
+            se<lb ed="#V" n="76" break="no"/>mel, inita iura nuptiarum, ut potius sint inter
+            <lb ed="#V" n="77"/>se coniuges, etiam separati quoad torum, quam
+            <lb ed="#V" n="78"/>cum aliis, quibus adhae serint. Sicut apostat a
+            ani<lb ed="#V" n="79" break="no"/>ma, et si e coniugio Christi recidens, eidem
+            perdi<lb ed="#V" n="80" break="no"/>derit, sacramentum tamen fidei non amittit, quid
+            <lb ed="#V" n="81"/>lauacro regenerationis accepit. Nota egregiam
+            <lb ed="#V" n="82"/>sacramentorum similitudinem inter indelebilem
+            <lb ed="#V" n="83"/>characterem baptismi, &amp; insolubile
+            matrimo<lb ed="#V" n="84" break="no"/>nii uinculum.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1022">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Tertia ex his colligitur conclusio. Inter haec
+            <lb ed="#V" n="86"/>bona ratio sacramenti culmem obtinet, primum,
+            <lb ed="#V" n="87"/>quia proles, &amp; fides ad officium naturae
+            perti<lb ed="#V" n="88" break="no"/>nent, sacramenti uero ratio ad gratiam, quae pet
+            <lb ed="#V" n="89"/>ipsam confertur, gratia uero praestantius bonum
+            <lb ed="#V" n="90"/>est, quam natura. Deinde quia ratio sacramenti
+            <lb ed="#V" n="91"/>inseparabilius, ut monstratum est, adhaeret
+            ma<lb ed="#V" n="92" break="no"/>trimonio, quam reliqua bona.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1043">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum in capite
+            pro<lb ed="#V" n="94" break="no"/>positum respondetur, quod fides in praesentia
+            <lb ed="#V" n="95"/>non accipitur prout est theologica uirtus, sed
+            <lb ed="#V" n="96"/>prout est pars iustitiae, quae est promissorum
+            fir<lb ed="#V" n="97" break="no"/>mamentum, ut seruentur, qualis utique in
+            con<lb ed="#V" n="98" break="no"/>tractu matrimonii ad eius firmitatem intercedit
+            <lb ed="#V" n="99"/>&amp; ideo non opus fuit hic charitatis meminisse.
+            <lb ed="#V" n="100"/>Haec autem fides duo comprehendit, primum, ut
+            <lb ed="#V" n="101"/>alterutrum sibi ambo debitum reddat, deinde ut
+            <lb ed="#V" n="102"/>neuter extraneo commisceatur.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1068">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod nomine prolis
+            <lb ed="#V" n="104"/>non solum eius generatio intelligitur, sed eius
+            <lb ed="#V" n="105"/>nutritio, &amp; educatio, ad quem finem domesticum
+            <lb ed="#V" n="106"/>uiri &amp; uxoris commercium, &amp; eorum
+            uicariae<lb ed="#V" n="107" break="no"/>operae referuntur, quare uno prolis nomine,
+            to<lb ed="#V" n="108" break="no"/>tus matrimonii finis expressus est.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1085">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod nomine
+            <lb ed="#V" n="110"/>uinculi indissolubilis etiam intelligitur, ut
+            foe<lb ed="#V" n="111" break="no"/>mina non nisi uni uiro nubat, quanquam &amp; hoc
+            <lb ed="#V" n="112"/>ad fidem etiam matrimonii spectet. An uero
+            li<lb ed="#V" n="113" break="no"/>cuerit uiro plures accersere uxores,
+            distinctio<lb ed="#V" n="114" break="no"/>ne. 3j. disputabitur?. Ad argumentum uero in
+            <lb ed="#V" n="115"/>contrarium iam responsum est, quod fides hic
+            <lb ed="#V" n="116"/>non accipitur pro aliqua singulari uirtute, quae
+            <lb ed="#V" n="117"/>per se sola fufsiceret facere honestum actum,
+            <lb ed="#V" n="118"/>sed pro conditione uirtutis, quae est pars, seu
+            <lb ed="#V" n="119"/>fundumentum iustitiae, quae connumeratur aliis
+            <lb ed="#V" n="120"/>bonis matrimonii.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1115">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Tertia uero conclusio plustulum lucis
+            ext<lb ed="#V" n="122" break="no"/>git, contra quam ideo arguitur. In unaquaque
+            <lb ed="#V" n="123"/>re finis est bonorum potissimum, proles ergo
+            <lb ed="#V" n="124"/>quae est finis matrimonii est praestantis simum
+            <lb ed="#V" n="125"/>bonum. Secundo, quia ratio sacramenti est gent
+            <lb ed="#V" n="126"/>rica omnibus conueniens, fides autem, &amp;
+            pro<lb ed="#V" n="127" break="no"/>les contrahunt genus adhanc speciem
+            sacra<lb ed="#V" n="128" break="no"/>menti, differentia autem contrabens, quae
+            ha<pb ed="#V" n="78-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>vet rationem formae, est praestantior genere, quid
+            <lb ed="#V" n="2"/>habet rationem materiae. Tertio, quia ratio
+            la<lb ed="#V" n="3" break="no"/>cramenti in matrimonio non secum uidetur in
+            <lb ed="#V" n="4"/>separabilitatem afferre, tum quia matrimonium
+            <lb ed="#V" n="5"/>ratum non est consummatum dirimitur per
+            <lb ed="#V" n="6"/>ingressum religionis, tum quia sacramentum
+            <lb ed="#V" n="7"/>quod prae se fert perpetuitatem, imprimit
+            cha<lb ed="#V" n="8" break="no"/>racterem, ui tamen per hoc sacramentum non
+            <lb ed="#V" n="9"/>imprimitur.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1159">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Ad horum solutionem animaduertendum,
+            <lb ed="#V" n="11"/>quod in re qualibet principalius unum altero
+            <lb ed="#V" n="12"/>dicitur dupliciter, scilicet, aut quia dignius, aut
+            <lb ed="#V" n="13"/>quia essentialius, quod autem ratio
+            sacramen<lb ed="#V" n="14" break="no"/>ti dignior sit caeteris bonis matrimonii, satis
+            <lb ed="#V" n="15"/>probatum est, quia spectat ad gratiam. De
+            essen<lb ed="#V" n="16" break="no"/>dla uero distinguitur, nam fides, &amp; proles bifariam
+            <lb ed="#V" n="17"/>considerantur, uno quidem modo in re, quo
+            pa<lb ed="#V" n="18" break="no"/>do pertinent ad usum matrimonii, qui non est
+            <lb ed="#V" n="19"/>de eius essentia, quemadmodum est
+            indiuisibi<lb ed="#V" n="20" break="no"/>litas, in qua ratio sacramenti consistit, &amp; hac ra
+            <lb ed="#V" n="21"/>cione essentialior est ratio sacramenti, ut pote si
+            <lb ed="#V" n="22"/>se qua matrimonium nullum est, cum esse
+            pos<lb ed="#V" n="23" break="no"/>sit sine fide &amp; prole. Nam si matrimonium ratum
+            <lb ed="#V" n="24"/>&amp; non consummatum dirimitur pet ingressum
+            <lb ed="#V" n="25"/>religionis, hoc est quia illud non est carnaliter
+            <lb ed="#V" n="26"/>perfectum sed per spiritualem consensum, &amp;
+            reli<lb ed="#V" n="27" break="no"/>gio est quaedam mors spiritualis.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1202">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Alio uero modo possunt fides, &amp; proles
+            con<lb ed="#V" n="29" break="no"/>siderati, non in re, sed in intentione matrimonii
+            <lb ed="#V" n="30"/>&amp; isto modo sunt illi essentiales, quia nisi in com
+            <lb ed="#V" n="31"/>tradu indludantur, saltem si contrariae conditio
+            <lb ed="#V" n="32"/>nes ponerentur, nullus esset, ut si cum illa
+            con<lb ed="#V" n="33" break="no"/>ditione contraherent, ut nunquam sibi
+            teneren<lb ed="#V" n="34" break="no"/>tur debitum reddere, aut sterilitatem
+            procura<lb ed="#V" n="35" break="no"/>tent. Et isto pacto fatemar maxime essentialem
+            <lb ed="#V" n="36"/>esse prolem, mox fidem, deinde sacramentum, sed
+            <lb ed="#V" n="37"/>tamen praestantior est ordo secundum rem, quam
+            <lb ed="#V" n="38"/>Iecundum intentionem.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1229">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum ergo respondetur, quod quamuis
+            <lb ed="#V" n="40"/>proles sit prior in intentione matrimonti, &amp; hac
+            <lb ed="#V" n="41"/>ratione magis essentialis, est tamen posterior in
+            <lb ed="#V" n="42"/>executione, quare in re magis essentialis est
+            ra<lb ed="#V" n="43" break="no"/>tio sacramenti.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1243">
+            Ad secundum respondetur quod
+            <lb ed="#V" n="44"/>etiam ratio sacramenti pertinet ad differentiam
+            <lb ed="#V" n="45"/>contrahentent genus in matrimonio, nam
+            gene<lb ed="#V" n="46" break="no"/>ralis ratio est esse signum rei sactae, &amp; peculia.
+            <lb ed="#V" n="47"/>ris huius est significare unionem Christi. &amp;
+            ec<lb ed="#V" n="48" break="no"/>clesiae. Ad illud autem ad charactere
+            responde<lb ed="#V" n="49" break="no"/>tur, quod character est potestas spiritualis, hic
+            <lb ed="#V" n="50"/>autem non confertur nisi potestas corporalis, &amp;
+            <lb ed="#V" n="51"/>ideo non mprmmitur, conuenit tamen cuni illis
+            <lb ed="#V" n="52"/>quod etiam haec potestas corporalis ratione sui
+            <lb ed="#V" n="53"/>finis perpetuitatem uinculi exigit. Veruntamen
+            <lb ed="#V" n="54"/>aliter in casce horum articulorum aduersus
+            am<lb ed="#V" n="55" break="no"/>borum conclusiones arguitur, quod praedicta
+            <lb ed="#V" n="56"/>bona nequeat matrimonium a culpa satis
+            excu<lb ed="#V" n="57" break="no"/>sare Quicunque enim iacturam &amp; detrimentum
+            <lb ed="#V" n="58"/>maioris bont, propter id, quod minus est, susti.
+            <lb ed="#V" n="59"/>net, ordinem rationis petuertit, contra quam
+            <lb ed="#V" n="60"/>idcirco peccat, sed bonum rationis, quod
+            coniu<lb ed="#V" n="61" break="no"/>gali usu laeditur, praestantius est his bonis, ergo
+            <lb ed="#V" n="62"/>per illa non excusatur.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1287">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> secundo bonum malo adhibitum in genere
+            <lb ed="#V" n="64"/>moris, non facit ex malo bonum, imo uertitur
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>in malum, quia unica praua circunstantia
+            totsi<lb ed="#V" n="66" break="no"/>acum uitiat, actus uero coniugali de se est
+            ma<lb ed="#V" n="67" break="no"/>lus propter rationis perturbationem, alioqui non
+            <lb ed="#V" n="68"/>indigeret excusatione, ergo nulla eum adiuncta
+            <lb ed="#V" n="69"/>bona excusare ualent.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1308">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Tertio haec bona neque efficere possunt,
+            quomi<lb ed="#V" n="71" break="no"/>nus delectatio in illo actu lit immoderata,
+            ne<lb ed="#V" n="72" break="no"/>que eius uerecundiam abstergere, immo detanti
+            <lb ed="#V" n="73"/>autem in malum sonat, &amp; uerecundia non est
+            ni<lb ed="#V" n="74" break="no"/>si de malo, ergo nulla funt bona matrimonium
+            <lb ed="#V" n="75"/>excusantia. Id quod Paul. ipse docere uidetur,
+            <lb ed="#V" n="76"/>ubi ait, secundum indulgentiam coniugale
+            offi<lb ed="#V" n="77" break="no"/>cum permittere.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1330">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Propter haec argumenta, non defuerunt ut
+            <lb ed="#V" n="79"/>dist. praesenti ar. 2. q. 1. ait Bonauentura, qui
+            tens<lb ed="#V" n="80" break="no"/>rent, neutiquam posse actum coniugalem sine
+            <lb ed="#V" n="81"/>peccato, saltem ueniali, contingere, id quod ex
+            <lb ed="#V" n="82"/>Iureconsultis Hugo super capit. Vir cum
+            pro<lb ed="#V" n="83" break="no"/>pria. 33. q-4-opinatus est propter uerbum, quod
+            <lb ed="#V" n="84"/>illic ait Gregorius, quod uir cum propria
+            uxors<lb ed="#V" n="85" break="no"/>dormiens, nisi lotus aqua ecclesiam intrare non
+            <lb ed="#V" n="86"/>debet. Aduersus istos uero statuitur quarta con
+            <lb ed="#V" n="87"/>dusio, Non solum haec bona excusant actum co
+            <lb ed="#V" n="88"/>iugii, ut sit bonus ex parte agentis,
+            quemadmo<lb ed="#V" n="89" break="no"/>dum, ut dictum est, solet per ignorantiam
+            excu<lb ed="#V" n="90" break="no"/>sari, quin etiam efficiunt, ut si genere suo bonus
+            <lb ed="#V" n="91"/>&amp; persaepe meritorius, tantum abest, ut semper
+            <lb ed="#V" n="92"/>sit peccatum. Vnde ad maiorem explicationem
+            <lb ed="#V" n="93"/>superiorum conclusionum, notandum, quod
+            a<lb ed="#V" n="94" break="no"/>aus humanus dupliciter est bonus, uno modo
+            <lb ed="#V" n="95"/>ratione generali uirtutis, quae est ut opus in
+            me<lb ed="#V" n="96" break="no"/>diocritate consistat, atque hoc in matrimonto
+            <lb ed="#V" n="97"/>faciunt fides, &amp; proles, haec enim differentia, ne
+            <lb ed="#V" n="98"/>dictum est, actum generandi rectificat. Per has
+            <lb ed="#V" n="99"/>siquidem qualitates coniugalis concubitus a
+            <lb ed="#V" n="100"/>fornicario distat, atque adeo in specie uirtutis
+            <lb ed="#V" n="101"/>collogatur. Est praeterea redditio debiti actus iu
+            <lb ed="#V" n="102"/>stitix, quem Paulus praecipit dicens, Vir uxori
+            <lb ed="#V" n="103"/>debitum reddat, &amp;c. Vnde manifestaria iuris tim
+            <lb ed="#V" n="104"/>naturalis quam! diuini ignorantia est dicere, ut
+            <lb ed="#V" n="105"/>ait Canonista ille Hugo, omnem actum
+            coniuga<lb ed="#V" n="106" break="no"/>lem esse peccatum. Sed &amp; altero quoque modo
+            <lb ed="#V" n="107"/>acus quispiam est bonus quatenus opus
+            diui<lb ed="#V" n="108" break="no"/>num est, perque diuinam institutionem
+            gratia<lb ed="#V" n="109" break="no"/>tiam ex se conferens, quae quidem ratio actum
+            <lb ed="#V" n="110"/>non solum bonum constituit, uerum etiam
+            <lb ed="#V" n="111"/>sanctum, quod utique in matrimonio sacramen
+            <lb ed="#V" n="112"/>talis ratio operatur, nempe indissolubilis nexus
+            <lb ed="#V" n="113"/>qui coniunctionem Christi &amp; ecclesiae significat.
+            <lb ed="#V" n="114"/>Quin uero, ut loco citato ait uenerabilis Hugo
+            <lb ed="#V" n="115"/>ratio haec caetera bona sanctificat, ut fides
+            matri<lb ed="#V" n="116" break="no"/>monii sit sancta. Haud enim bonum prolis
+            il<lb ed="#V" n="117" break="no"/>lic satis perficitur, quod ad terrenam uitam, &amp;
+            <lb ed="#V" n="118"/>haereditate procreetur, nisi educatio accedat
+            re<lb ed="#V" n="119" break="no"/>ligiosz, qua naturalis hominis filius, tanquam
+            <lb ed="#V" n="120"/>adoptiuus det lnstituatur, ut in uita caelesti
+            he<lb ed="#V" n="121" break="no"/>reditatem possideat aeternam. Vnde Augustinus libr.
+            <lb ed="#V" n="122"/>1. de nuptiis &amp; concupiscentia cap. 4. in usu
+            in<lb ed="#V" n="123" break="no"/>fidelium coniugatorum ueram pudicitiam
+            con<lb ed="#V" n="124" break="no"/>iugalen non agnoscit, non solum quia
+            nul<lb ed="#V" n="125" break="no"/>la uirtus extra charitatem uera uit tus est y
+            <lb ed="#V" n="126"/>uerum quia non u untur coniugio ad finem
+            sa<lb ed="#V" n="127" break="no"/>cramenti yquae est generare regenerandus in
+            <lb ed="#V" n="128"/>Christo Requiritur ergo haec spiritualis inten
+            <pb ed="#V" n="79-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tio in coniugibns, si non formaliter, saltem in
+            <lb ed="#V" n="2"/>habitu &amp; uirtualiter, nempe, ut utantur
+            matri<lb ed="#V" n="3" break="no"/>monio eo nne, quod illud Christus instituit.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1455">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="5" break="no"/>tur, quod detrimentum illud rationis, quod in uxo
+            <lb ed="#V" n="6"/>sis usu homo patitur, non est per modum
+            habi<lb ed="#V" n="7" break="no"/>tus sed adtu transiens, nec tamen est absurdum
+            <lb ed="#V" n="8"/>ut quandoque actus, qui genere suo prae stantior
+            <lb ed="#V" n="9"/>est, tantillam patiatur eclypsim gratia minoris
+            <lb ed="#V" n="10"/>boni, quod est permanentius &amp; ad pertuitatem
+            <lb ed="#V" n="11"/>boni communis necessarium quale est
+            conserua<lb ed="#V" n="12" break="no"/>tio speciei humanae, nam licet quandoque dormi
+            <lb ed="#V" n="13"/>re, &amp; quandoque a contemplatione cessare, ut
+            <lb ed="#V" n="14"/>mos geratur actiuae uitae.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1482">
+            Ad secundum
+            respon<lb ed="#V" n="15" break="no"/>detur, quod malum culpae per auiectionem boni
+            <lb ed="#V" n="16"/>non fit bonum, illud autem malum quod
+            ad<lb ed="#V" n="17" break="no"/>haeret coniugali actui. non est turpae, sed poenae
+            <lb ed="#V" n="18"/>&amp; ideo repensatur per alia bona.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1493">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod
+            im<lb ed="#V" n="20" break="no"/>moderantia passionis, quae culpatur, non
+            atten<lb ed="#V" n="21" break="no"/>ditur ex quantitate, sed ex eo quod a ratione
+            <lb ed="#V" n="22"/>exorbitat. Illa autem quae annexa est actui
+            con<lb ed="#V" n="23" break="no"/>iugali rationis met as non excedit, &amp; ideo non
+            <lb ed="#V" n="24"/>est culpae, sed poenae, quare licet non tollatur,
+            <lb ed="#V" n="25"/>excusatur. Et similiter respondetur de
+            uerecun<lb ed="#V" n="26" break="no"/>dia, quae non solum est de peccato, sed tam de
+            ma<lb ed="#V" n="27" break="no"/>lo poenae, qualis est turpitudo illius actus.
+            An<lb ed="#V" n="28" break="no"/>tea nanque, quam fu sset natura corrupta, motus
+            <lb ed="#V" n="29"/>ille membrorum nec obscoenus fuisset, neque
+            ul<lb ed="#V" n="30" break="no"/>lam ofsenderet uerecundiam. Paulus autem ubi
+            <lb ed="#V" n="31"/>ait, secundum indulgentiam congressus
+            coniu<lb ed="#V" n="32" break="no"/>gales permittere, non insinuat rem minus
+            ma<lb ed="#V" n="33" break="no"/>Iam, sed minus bonam quam castitatem.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1529">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Ad illud autem Gregorii respondetur id
+            <lb ed="#V" n="35"/>non dixisse propter culpam coitus, quasi
+            ali<lb ed="#V" n="36" break="no"/>qua inde excommunicationis, imago, ut
+            Hu<lb ed="#V" n="37" break="no"/>go, &amp; alii arbitrati sunt, or atur, alias non
+            abster<lb ed="#V" n="38" break="no"/>peretur aqua. Sed propter indecentiam, quia usus
+            <lb ed="#V" n="39"/>ille uidetur inhabilem hominem reddere ad
+            <lb ed="#V" n="40"/>spiritualia, qua utique de causa consulit
+            coniu<lb ed="#V" n="41" break="no"/>gibus Paulus, ut orationes causa tantisper ab
+            <lb ed="#V" n="42"/>ftinean. Illa notio, quae ut ait ibidem
+            Grego<lb ed="#V" n="43" break="no"/>rius. Romanis erat olim in more, iam
+            abole<lb ed="#V" n="44" break="no"/>leuit ab usu. Hic aute Gregorianus textus
+            ar<lb ed="#V" n="45" break="no"/>ticu. sequenti amplius examinabitur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b2djbl-Dd1e1561">
+          <head xml:id="ddsliv-b2djbl-Hd1e1563">Articulus 3</head>
+          <head xml:id="ddsliv-b2djbl-Hd1e1565" type="question-title">Utrum absque istis bonis coniugalis usus voluptatis causa sit licitus</head>
+          <p xml:id="ddsliv-b2djbl-d1e1568">
+            <lb ed="#V" n="46"/>ARTICVLVS IIL.
+            <lb ed="#V" n="47"/>Vtrum absque istis bonis coniugalis
+            usu<lb ed="#V" n="48" break="no"/>uoluptatis causa sit licitus.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1577">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="initial"/> Vanuis ostensum tuerit hxc
+            <lb ed="#V" n="50"/>tria bona matrimonit
+            excu<lb ed="#V" n="51" break="no"/>sare, restat tamen explorandum,
+            <lb ed="#V" n="52"/>utrum sint ita necessaria, ut
+            ab<lb ed="#V" n="53" break="no"/>sque eorum aliquo complexus
+            con<lb ed="#V" n="54" break="no"/>iugum sit culpabilis. Sunt aute
+            <lb ed="#V" n="55"/>duo quae nos in
+            hutuscemodi<lb ed="#V" n="56" break="no"/>ambiguit atem couciunt, scilicet, utrum causa
+            uo<lb ed="#V" n="57" break="no"/>luptatis coniugalem usum a culpa excipiat. Et
+            <lb ed="#V" n="58"/>utrum causa uitandae fornicationis, aut alius
+            no<lb ed="#V" n="59" break="no"/>cumenti idem sit licitus. Arguitur ergq quod solius
+            <lb ed="#V" n="60"/>causa uoluptatis, expledeq libidinis, absque- spe
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="61"/>prolis debitum exigere liceat. Cuicunque re sua
+            <lb ed="#V" n="62"/>uti licet, indeque uoluptatem moderarim captare!
+            <lb ed="#V" n="63"/>dumodo a ratione non exorbitet, uterque autem
+            <lb ed="#V" n="64"/>coiugum est alterius, nam uir, ut ait Paulus, sui
+            <lb ed="#V" n="65"/>corporis potestate non habet sed uxor, illa autem
+            <lb ed="#V" n="66"/>uoluptas est licita, postquam est a natura, ergo
+            <lb ed="#V" n="67"/>on corpori non nocet, neque aliqua infert
+            nocu<lb ed="#V" n="68" break="no"/>meta, licita est, &amp; bona. Secundo uoluptate
+            ca<lb ed="#V" n="69" break="no"/>pere non est de se malum, sed de genere
+            bono<lb ed="#V" n="70" break="no"/>ru, ut comedere, &amp; bipere, etiam dum famis
+            necessi<lb ed="#V" n="71" break="no"/>tas, aut altrimenti, illud non exigit, sicut &amp;
+            ue<lb ed="#V" n="72" break="no"/>nari, &amp; ludere, atque alia captare uoluptatis
+            ge<lb ed="#V" n="73" break="no"/>nera, ergo uxore uti licitum est uoluptatis
+            gratia<lb ed="#V" n="74" break="no"/>tia. Tertio quia alioqui maritis, qui steriles
+            <lb ed="#V" n="75"/>sunt, aut senio pgressi, neutiquam debitum petere
+            <lb ed="#V" n="76"/>liceret, quod profecto esset nimium re
+            uxoriam<lb ed="#V" n="77" break="no"/>perstringere, &amp; coarctare.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1646">
+            In contrarium autem
+            <lb ed="#V" n="78"/>est auctoritas August. lib. de bono coniugali. c.
+            <lb ed="#V" n="79"/>6. ubi ait, quod concubitus coiugalis gratia
+            concupi<lb ed="#V" n="80" break="no"/>scentix explendx uenia lem habet culpam.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1656">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Inter soluendum hanc quaestionem, notandum
+            <lb ed="#V" n="82"/>quatur de causis posse concubitn coniugalem
+            <lb ed="#V" n="83"/>contingere, scilicet, aut causa generandi, aut de
+            <lb ed="#V" n="84"/>bitum reddendi, aut solus libidinis explendae,
+            <lb ed="#V" n="85"/>aut fornicationem morbunve, aut aliud
+            incommo<lb ed="#V" n="86" break="no"/>dum uinandi. Et quidem, quod causa generandx
+            <lb ed="#V" n="87"/>prolis, aut reddendi debitum id licitum sit, &amp;
+            <lb ed="#V" n="88"/>iustum, nemo sanae mentis negat, nam in
+            peti<lb ed="#V" n="89" break="no"/>tione debiti causa generandi concurrit primum
+            <lb ed="#V" n="90"/>bonum, matrimonium honestans, quod est
+            pro<lb ed="#V" n="91" break="no"/>les, &amp; in redditione debiti etiam si alter non
+            cau<lb ed="#V" n="92" break="no"/>sa generandi, sed oblectandi se exigat, seruatur
+            <lb ed="#V" n="93"/>secundum bonum, nempe, fides, &amp; iustitia, iuxta
+            <lb ed="#V" n="94"/>uerbum apostoli. Vir uxori debitum reddat.
+            Ne<lb ed="#V" n="95" break="no"/>que ualet consequentia, maritus indebite exigit
+            <lb ed="#V" n="96"/>scilicet, solius oblectationis gratia, ergo uxor
+            <lb ed="#V" n="97"/>non tenetur reddere, quoniam ille utitur re sua.
+            <lb ed="#V" n="98"/>sicuti si quis a me pecuniam suam peteret ad
+            ex<lb ed="#V" n="99" break="no"/>pendendum prodige. Sententia est Augu. libr.
+            <lb ed="#V" n="100"/>de bono coniugali. ca. 4. Neque obstant uerba
+            <lb ed="#V" n="101"/>Pauli Rom. 1. Non solum qui faciunt, sed qui com
+            <lb ed="#V" n="102"/>ssentiunt digni sunt morte, quia reddens non
+            con<lb ed="#V" n="103" break="no"/>sentit petenti, sed soluit quod debet. Quod si
+            <lb ed="#V" n="104"/>rursus arguas. Non licet furioso suum gladium
+            <lb ed="#V" n="105"/>tribuere.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1714">
+            Respondetur, quod secus est quando Dominus
+            <lb ed="#V" n="106"/>rei uult uel sibi uel alteri nocumentum aliquod
+            <lb ed="#V" n="107"/>temporale inferre, tunc enim licet ad tempus rem
+            <lb ed="#V" n="108"/>itlus detinere. Et pariter couiunx posset
+            differ<lb ed="#V" n="109" break="no"/>re debitum, si praescentisceret alteri coniugum
+            peten<lb ed="#V" n="110" break="no"/>ti magnnm periculum salutis impendere, secus
+            <lb ed="#V" n="111"/>de solo nocumento spirituali, nam illod
+            unus<lb ed="#V" n="112" break="no"/>quisque sibi cauere potest. Et ideo plus homo
+            <lb ed="#V" n="113"/>obligatur concurrere nocumentis magnis
+            tem<lb ed="#V" n="114" break="no"/>poralibus proximi, quam spiritualibus, nisi sit
+            <lb ed="#V" n="115"/>praelatus. Vtrum uero petere liceat solum
+            uolu<lb ed="#V" n="116" break="no"/>ptatis captandae gratia, hoc ueritur in quaeitio
+            <lb ed="#V" n="117"/>ne, de qua sunt tres opintones, una in uno
+            ex<lb ed="#V" n="118" break="no"/>tremo, quod sit peccatum mortale, altera in altero
+            <lb ed="#V" n="119"/>quod nulla sit culpa, &amp; tertia en medio, quod sit
+            uenia<lb ed="#V" n="120" break="no"/>lis. Ad quaestione ergo tribus respondebitur
+            con<lb ed="#V" n="121" break="no"/>clusionibus. Quidam enim, ut imprae sentiarum
+            <lb ed="#V" n="122"/>ait Sanctus Thomas q. 2. artic. j. distinguentes aiunt, quod
+            <lb ed="#V" n="123"/>quandocunque ad actum coniugalem libido
+            prin<lb ed="#V" n="124" break="no"/>cipaliter mouet, est mortale delictum, sed quam
+            <pb ed="#V" n="79-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>do monst ex latere, quia principaliter
+            intendi<lb ed="#V" n="2" break="no"/>gur generatio, sed annectitur uoluptas, tunc est
+            <lb ed="#V" n="3"/>ueniale. At quando homo delectationem
+            omni<lb ed="#V" n="4" break="no"/>no respuit, quippe quae sibi displicet, tunc fit
+            <lb ed="#V" n="5"/>ab omni culpa immunis. Quare tres gradus
+            <lb ed="#V" n="6"/>discernunt, scilicet delectationem eligere, &amp; in
+            <lb ed="#V" n="7"/>tendere, quod est mortale, illam acceptare, ad
+            <lb ed="#V" n="8"/>est ueniale, at que illam respuere, quod est
+            per<lb ed="#V" n="9" break="no"/>fectionis. Contra hanc autem opinionem
+            sta<lb ed="#V" n="10" break="no"/>tuuntur duae conclusiones. Prima. Concubitus
+            <lb ed="#V" n="11"/>coniugalis solius uoluptaris gratia, ita ut illa
+            <lb ed="#V" n="12"/>sit electa, &amp; principaliter intenta non est de se
+            <lb ed="#V" n="13"/>peccatum mortale, nisi alia forte adsit
+            morta<lb ed="#V" n="14" break="no"/>lis circunstantia. Probatur, quia ut. 10. Ethico.
+            <lb ed="#V" n="15"/>ca. 8. author est Philosophus, delectatio de se
+            <lb ed="#V" n="16"/>neque bona, neq. mala est, nisi ratione
+            operatio<lb ed="#V" n="17" break="no"/>nis, unde captatur. Itaque delectatio
+            operatio<lb ed="#V" n="18" break="no"/>nis bonae, est bona, operationis uero malae, est
+            <lb ed="#V" n="19"/>mala, concubitus autem coniugalis de se non est
+            <lb ed="#V" n="20"/>operatio mala, ergo neque delectano illi
+            adiun<lb ed="#V" n="21" break="no"/>ca, quare electio huiusmodi delectationis non
+            <lb ed="#V" n="22"/>est ex genere suo mortalis.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1810">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Sed aiunt, saltem electio eiusmodi
+            delectatio<lb ed="#V" n="24" break="no"/>nis est peruersa, quia cum usus coniugalis a
+            na<lb ed="#V" n="25" break="no"/>tura sit institutus propter generatiunem,
+            eli<lb ed="#V" n="26" break="no"/>gere uoluptatem non illo sine, est peruersio
+            si<lb ed="#V" n="27" break="no"/>nis. Haec aut arguitia nihil illis patrocinatur,
+            <lb ed="#V" n="28"/>quia non omnis peruersio finis de se est mortalis
+            <lb ed="#V" n="29"/>nisi quando prorsus ad transgressionem
+            pgre<lb ed="#V" n="30" break="no"/>ditur limitum naturae, ut si quis citra matt imo
+            <lb ed="#V" n="31"/>nium uoluptate illa uteretur. At quia
+            matri<lb ed="#V" n="32" break="no"/>monium de se bonum est, &amp; honestum, quia
+            <lb ed="#V" n="33"/>ad illum finem institutum, atq adeo uoluptas illa
+            <lb ed="#V" n="34"/>honesta, consequi ur, ut &amp; si eligatur absque illo
+            <lb ed="#V" n="35"/>fine, non ideo fiat mortalis. Sed satis esse
+            uenia<lb ed="#V" n="36" break="no"/>le. Id quod axpressa sententia est Augu. Lib. de
+            <lb ed="#V" n="37"/>bono coniugali. c6 scilicet, accedere ad uxore
+            <lb ed="#V" n="38"/>satiandae concupiscentiae causa, uenialis culpa
+            <lb ed="#V" n="39"/>est. Alioqui, si mortalis esset,: unc steriles, &amp; se
+            <lb ed="#V" n="40"/>nes nequirent debitum citra mortalem culpam
+            <lb ed="#V" n="41"/>exigere, quod quidem concessum esset
+            absurdissi<lb ed="#V" n="42" break="no"/>mum.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1857">
+            Secunda conclusio. Accedere ai
+            contu<lb ed="#V" n="43" break="no"/>gem generationis causa, cum delectatione, &amp; uo
+            <lb ed="#V" n="44"/>Ioptate adhaerente, &amp; placente, nullum est
+            pec<lb ed="#V" n="45" break="no"/>catum, nisi nimius excessus uoluptatis
+            procu<lb ed="#V" n="46" break="no"/>retur. Probatur, quia coniugali usus ea ratione
+            <lb ed="#V" n="47"/>&amp; conditione, qua naturae sagacitate
+            instiga<lb ed="#V" n="48" break="no"/>tur, nullum est delictum, natura autem sagaci
+            <lb ed="#V" n="49"/>ter delectationem illi actui propter necessitatem
+            <lb ed="#V" n="50"/>conseruandi speciem adiunxit, ueluti
+            sumpcio<lb ed="#V" n="51" break="no"/>ni cibi, &amp; potus ob necessitatem conseruandi
+            in<lb ed="#V" n="52" break="no"/>diuidui, ergo sicut cibum &amp; potum cum
+            delectatio<lb ed="#V" n="53" break="no"/>ne capere nulla est culpa, ita neque coniugalis
+            <lb ed="#V" n="54"/>coitus. Et certe, qui contrarium dicunt,
+            uideli<lb ed="#V" n="55" break="no"/>cet esse peccatum nisi homo tunc
+            delectatio<lb ed="#V" n="56" break="no"/>nem abhorreat, contendunt homines naturali sen
+            <lb ed="#V" n="57"/>sit priuare, nam uix tunc potest ratio
+            displicen<lb ed="#V" n="58" break="no"/>tiam elicere. In alio extremo, nempe, quod
+            hu<lb ed="#V" n="59" break="no"/>iusmodi concubitus absque ullo generationis
+            p<lb ed="#V" n="60" break="no"/>posito, sit licitus, nemo reperitur antiquorum,
+            <lb ed="#V" n="61"/>sed nuperiimus Ioan. Maioris distin.
+            praesen<lb ed="#V" n="62" break="no"/>ti, conclusione. 7. id astruxit, cui EKius hom. 1.
+            <lb ed="#V" n="63"/>est matrimonio subscripsit. Contra quos
+            sta<lb ed="#V" n="64" break="no"/>tuitur tertia conclusio. Huiusmodi concubitus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>uo luptatis gratia est uenialis culpa. Ad huius
+            <lb ed="#V" n="66"/>assertionem conclusionis sat circunspectis esse de
+            <lb ed="#V" n="67"/>bet autoritas Augustini, qui loco' citato de bo
+            <lb ed="#V" n="68"/>non coniugali, illam affirmat, &amp; ti. 1. de nuptiis
+            <lb ed="#V" n="69"/>&amp; concupiscentia. ca. 4. &amp; in Enchiridio. cap. 78.
+            <lb ed="#V" n="70"/>ait, quod huiusmodi concubitus sunt ex illo
+            pecca<lb ed="#V" n="71" break="no"/>torum genere, quorum ueniam quotidie petimus,
+            <lb ed="#V" n="72"/>dicentes, dimitte nobis debita nostra. Quam
+            <lb ed="#V" n="73"/>sententiam uenerantur Leda. 1. ad Corint. 7. &amp;
+            <lb ed="#V" n="74"/>suadet Gregor. loco citato. ij. quaest. 4. cano.
+            <lb ed="#V" n="75"/>Vir cum propria. Eandemq non solum D. Tho.
+            <lb ed="#V" n="76"/>imprae sentiarum, sed Theologi omnes docent,
+            <lb ed="#V" n="77"/>ut Altisiodorensis, Ricardus, &amp; reliqui, quos ita
+            <lb ed="#V" n="78"/>facile cont ennere, nonihil temeritatis habet,
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1940">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> Neque uero rationes desunt eiusdem
+            senten<lb ed="#V" n="80" break="no"/>tiae confirmatrices. In primi enim Paulus 1. ad Cor.
+            <lb ed="#V" n="81"/>7. non nisi propter incontinent iam, nempe, ad
+            il<lb ed="#V" n="82" break="no"/>lam cauendam permittit, ut unusquisque propriam
+            <lb ed="#V" n="83"/>uxorem habeat, non ergo ad solam explendim
+            <lb ed="#V" n="84"/>uoluptatem.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e1957">
+            Item ratio ipsius Maioris ei
+            po<lb ed="#V" n="85" break="no"/>tius refragatur. Ait quippe, quod sicut licet
+            pul<lb ed="#V" n="86" break="no"/>chrum pomum edere, &amp; alium quamuis sapidum
+            <lb ed="#V" n="87"/>cibum, neque hoc ullam affert culpam, ita
+            uolu<lb ed="#V" n="88" break="no"/>ptate uxoria uti, dummodo in notabile
+            detrimen<lb ed="#V" n="89" break="no"/>tuur corporis min me uergat. Haec, inquam,
+            ra<lb ed="#V" n="90" break="no"/>tio in ipsum re orquetur, nam certe comedere,
+            <lb ed="#V" n="91"/>&amp; bibere, nisi uel nutritionis gratia, uel alio
+            ho<lb ed="#V" n="92" break="no"/>nesto fine fiat, non caret ueniali culpa, nam
+            quan<lb ed="#V" n="93" break="no"/>do maior non contraheretur, esset actus ociosus.
+            <lb ed="#V" n="94"/>Praeterquam quod in esu, &amp; potu, ut supra dictum est,
+            <lb ed="#V" n="95"/>non inest uis tanta ad perturbantiam rationem,
+            <lb ed="#V" n="96"/>quanta in coitu. Cui praeterea accedit, quod etiam
+            <lb ed="#V" n="97"/>seminis effusio de se nocua est corpori, quod
+            <lb ed="#V" n="98"/>in cibo moderato, &amp; potu non reperitur,
+            mut<lb ed="#V" n="99" break="no"/>to ergo minus licita eit uolupras haec, quam illa
+            <lb ed="#V" n="100"/>cibi, nisi in illum finem referatur, ob que
+            insti<lb ed="#V" n="101" break="no"/>tutum est matrimonium Neque admittendus est
+            <lb ed="#V" n="102"/>cauillus dicentis, uoluptar em ipsam per se esse
+            <lb ed="#V" n="103"/>honestam, nam ut citatus Philosophus. 10. E.
+            <lb ed="#V" n="104"/>thico. autor est, uoluptas per se non est bona
+            <lb ed="#V" n="105"/>nisi ratione operationis, cui annectitur. Cum
+            <lb ed="#V" n="106"/>ergo complexus maritalis non sit bonus, nisi in
+            <lb ed="#V" n="107"/>bonum prolis relatus, aut propter fidem
+            red<lb ed="#V" n="108" break="no"/>dendi debiti, aut forte in remedium
+            concupiscen<lb ed="#V" n="109" break="no"/>tiaeshaec enim sunt eum penitus excusantia bo
+            <lb ed="#V" n="110"/>naltit ut uoluptas, nisi his associetur bonis, non
+            <lb ed="#V" n="111"/>sit bona. Deinde arguitat. Cum tria sunt
+            bo<lb ed="#V" n="112" break="no"/>na, scilicet, utile, delectabile, &amp; honestum, solum
+            <lb ed="#V" n="113"/>honestum est, quod facit uirtutem, nam
+            hone<lb ed="#V" n="114" break="no"/>stum idem est, quod honore dignum, qui est
+            <lb ed="#V" n="115"/>praemium uirtutis, quare utile Tut pecuniae
+            ac<lb ed="#V" n="116" break="no"/>quisitio] per se non est bonum, nisi in id quod
+            <lb ed="#V" n="117"/>honestum est referatur, ergo eadem ratione non
+            <lb ed="#V" n="118"/>sat est ad actum uirtutis, ut hat propter dele.
+            <lb ed="#V" n="119"/>ctabile, nisi usque ad honestum pertingat.
+            Actu<lb ed="#V" n="120" break="no"/>autein qui non est uirtus, necesse est, ut sit
+            ma<lb ed="#V" n="121" break="no"/>lus, quia nullus est indiffesens. Rursus
+            argui<lb ed="#V" n="122" break="no"/>tur, si concubitus ob uoluptatem non est malus
+            <lb ed="#V" n="123"/>consequitur ut fit bonus, quia nullus in
+            parti<lb ed="#V" n="124" break="no"/>cularis est indifferens, atque adeo si fiat in gratia
+            <lb ed="#V" n="125"/>tio erit meritorius. Videtur autem non esse com
+            <lb ed="#V" n="126"/>cessu dignum, quod sola captatio uoluptatis absque
+            <lb ed="#V" n="127"/>alio fine, sit Deo accepta ad uitam aeternam
+            <lb ed="#V" n="128"/>Et tandem arguitur. Matrimonium cont raher
+            <pb ed="#V" n="80-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>illo solo fine, ut homo illo actu seipsum obled
+            <lb ed="#V" n="2"/>tur, certe non est laude dignum, ergo simili usus
+            <lb ed="#V" n="3"/>uituperabilis est. Profecto conclusio haec non est
+            <lb ed="#V" n="4"/>quae in dubium reuocanda uideatur.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2069">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Nthilominus aduersus conclusionem primi
+            <lb ed="#V" n="6"/>pugnare uidetur autoritas Hieronymi aduersus
+            <lb ed="#V" n="7"/>Iouinianum, &amp; refertur canone, Origo. 32. quae.
+            <lb ed="#V" n="8"/>4. ubi Xistum Phythagoricum inducit qui
+            aie<lb ed="#V" n="9" break="no"/>bat. Adulter est in suam uxorem ardentior
+            ama<lb ed="#V" n="10" break="no"/>tor. Et infra. Sapiens iudicio debet amare
+            coniu<lb ed="#V" n="11" break="no"/>gem non, affectu, non reguet in eo uolupratis
+            im<lb ed="#V" n="12" break="no"/>petus, neque praeceps feratur ad coitum, nihil
+            <lb ed="#V" n="13"/>est foedius, quam uxorem amare quasi adulteram.
+            <lb ed="#V" n="14"/>Et infra can. Liberorum. In matrimonio, inquit
+            <lb ed="#V" n="15"/>concessa sunt liberorum opera, uoluptates autem,
+            <lb ed="#V" n="16"/>quae de meretricum amplexibus capiuntur, in
+            <lb ed="#V" n="17"/>uxores sunt damnabiles, quibus uerbis
+            concubi<lb ed="#V" n="18" break="no"/>tum solius uoluptatis gratia tanquam
+            meretri<lb ed="#V" n="19" break="no"/>cium affectum, ac perinde ut mortalem
+            damna<lb ed="#V" n="20" break="no"/>re uidetur. Respondent autem D. Thom. quod ubi
+            de<lb ed="#V" n="21" break="no"/>lectatio ultra matrimonii honestatem quaeritur
+            <lb ed="#V" n="22"/>dum scilicet quis in coniuge non attendit, qui
+            con<lb ed="#V" n="23" break="no"/>iux est sed solum quod mulier, idem paratus cum
+            <lb ed="#V" n="24"/>ea facere, quamuis uxor non esset, tunc mortalis
+            <lb ed="#V" n="25"/>culpa contrahitur. Ille enim est ardent ior
+            ama<lb ed="#V" n="26" break="no"/>tor uxoris, quem Hierony. condemnat. Si ueto
+            <lb ed="#V" n="27"/>delectatio infra limites matrimonit contineatur
+            <lb ed="#V" n="28"/>ui telicet, quia in aliam, quae non esset uxor, non.
+            <lb ed="#V" n="29"/>affectaretur, tunc est uentale. Animaduerte tamen
+            <lb ed="#V" n="30"/>ne te istae conditionales fallant, nam si sint
+            tan<lb ed="#V" n="31" break="no"/>tum in re, &amp; non in affectu, nulla sunt peccata.
+            <lb ed="#V" n="32"/>Propterea enim quod si meretrix adesset, iste
+            <lb ed="#V" n="33"/>illam cognosceret, nulla tingitur culpa, sed si
+            ta<lb ed="#V" n="34" break="no"/>lem habeat affectum &amp; actum uoluntatis,
+            cogno<lb ed="#V" n="35" break="no"/>scere illam si adesset.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2140">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Rursus contra secundam pugnare uidetur
+            au<lb ed="#V" n="37" break="no"/>toritas Gregorti supra citata cano. Vir cum pro
+            <lb ed="#V" n="38"/>pris. 3j. quaest. 4. ubi ait, quod uoluntas ipsa
+            ac<lb ed="#V" n="39" break="no"/>cedendi ad coniugem sine culpa nullatenus
+            es<lb ed="#V" n="40" break="no"/>se possit, ubi insinuat illam opinionem superius
+            <lb ed="#V" n="41"/>reprobatam, uidelicet, nunquam posse
+            continge<lb ed="#V" n="42" break="no"/>re coniugalem actum sine culpa, saltem ueniali,
+            <lb ed="#V" n="43"/>quia ipss, inquit, licita admistio coniugis sin, uo
+            <lb ed="#V" n="44"/>Iuptate carnis fieri non potest, atque adeo
+            uo<lb ed="#V" n="45" break="no"/>Iuptatem ipsam adkxrentem I quod timo fini
+            ge<lb ed="#V" n="46" break="no"/>nerandi, quam nos diximus carere culpa,
+            appa<lb ed="#V" n="47" break="no"/>ret ipse culpare. Et probat, quia de legitimo,
+            in<lb ed="#V" n="48" break="no"/>quit, matrimonio conceptus fuerat Dauit, qui
+            <lb ed="#V" n="49"/>tamen dicebat. In iniquitacibus conceptus sum.
+            <lb ed="#V" n="50"/>Respondetur, inquam, quod ipse non
+            condem<lb ed="#V" n="51" break="no"/>nat uoluptatem omnem, sed illam, quae
+            domina<lb ed="#V" n="52" break="no"/>tur, ut paulo inferius subdit. In iniquitat ibus
+            <lb ed="#V" n="53"/>autem Dauid non dicitur conceptus, propterea
+            <lb ed="#V" n="54"/>quod semper parentes inique coeant, sed
+            pro<lb ed="#V" n="55" break="no"/>pter originale, quod puer conceptus contrahit,
+            <lb ed="#V" n="56"/>quod quia causa est multorum actualium,
+            plu<lb ed="#V" n="57" break="no"/>raliter dicitur, iniquitates, ut sit sensus. In
+            ini<lb ed="#V" n="58" break="no"/>quitatum seminario conceptus sum.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2193">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum, quod
+            con<lb ed="#V" n="60" break="no"/>tra tertiam conclusionem obiectum est, negatur
+            <lb ed="#V" n="61"/>cuicunque licitum esse uti re sua, nisi debito
+            or<lb ed="#V" n="62" break="no"/>dine illa utatur. Qui enim bona sua dilapidat,
+            <lb ed="#V" n="63"/>peccat saltem uensaliter. Et pariter qui uxore
+            <lb ed="#V" n="64"/>sua utitur alio fine, quam quo data est sibi in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>adiutorium, scilicet ad generandum, uel ad
+            ser<lb ed="#V" n="66" break="no"/>uandum ei eidem, uel in remedium.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2216">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Et pariter ad secundum respondetur, quid
+            no<lb ed="#V" n="68" break="no"/>luptatem capere in genere neque est de se bonum
+            <lb ed="#V" n="69"/>neque malum, sed indifferens. Fit autem in
+            par<lb ed="#V" n="70" break="no"/>ticulari bonum uel malum ex fine &amp; cit
+            cunstan<lb ed="#V" n="71" break="no"/>tiis, &amp; ideo qui honesto fine caret, est malus
+            a<lb ed="#V" n="72" break="no"/>cus &amp; talis est concubitus solius uoluptatis grae
+            <lb ed="#V" n="73"/>tia.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2235">
+            Ad tertium, quod mouere uulgus potest,
+            re<lb ed="#V" n="74" break="no"/>spondetur, quod apud sapientes non aestimatur
+            <lb ed="#V" n="75"/>absurdum concedere, quod senes &amp; steriles non
+            <lb ed="#V" n="76"/>accedant causa reddendi debitum, quod coniux
+            <lb ed="#V" n="77"/>formaliter, aut interpretatiue petit, aut forsan,
+            <lb ed="#V" n="78"/>ut illico dicemus, ad uitandam fornicationem,
+            <lb ed="#V" n="79"/>sed splum ad obsequendum libidini, illas
+            con<lb ed="#V" n="80" break="no"/>trahant ueniales culpa, quae uti ait Augustinus ut
+            <lb ed="#V" n="81"/>nobis dimittantur, quotidie postulamus.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2255">
+            <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="indent"/> Et idem de praegnantibus est dicendum,
+            qua<lb ed="#V" n="83" break="no"/>rum coniugale otficium Hieron. atque August.
+            <lb ed="#V" n="84"/>condemnant, eo quod concipere nequeant. Nam
+            <lb ed="#V" n="85"/>etsi post quam in utero habent, possint per
+            ali<lb ed="#V" n="86" break="no"/>quod tempus iterato concipere, habet tamen ob
+            <lb ed="#V" n="87"/>scoenitatis quippiam, at non est mortale. Nam
+            <lb ed="#V" n="88"/>licet elephas, alique brutae animantes, &amp; aues
+            <lb ed="#V" n="89"/>plurime, postquam conceperint, coitum ab
+            hor<lb ed="#V" n="90" break="no"/>reant tamen mulier, ut. 4. de genera. animalium
+            <lb ed="#V" n="91"/>ait Philosophus, etiam praegnans illum appetit.
+            <lb ed="#V" n="92"/>Quare non est ei mortale debitum exigere,
+            ne<lb ed="#V" n="93" break="no"/>que uiro ab ea petere, nisi id cum periculo graui
+            <lb ed="#V" n="94"/>di ueutris fiat.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b2djbl-Dd1e2288">
+          <head xml:id="ddsliv-b2djbl-Hd1e2290">Articulus 4</head>
+          <head xml:id="ddsliv-b2djbl-Hd1e2292" type="question-title">Utrum liceat coniugibus ad vitandam fornicationem debitum exigere</head>
+          <p xml:id="ddsliv-b2djbl-d1e2295">
+            <lb ed="#V" n="95"/>ARTICVLVS IIII.
+            <lb ed="#V" n="96"/>Vtrum liceat coniug ibus ad uitandam
+            forni<lb ed="#V" n="97" break="no"/>cationem debitum exigere.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2304">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="initial"/> Aior ambuitas est de
+            concubi<lb ed="#V" n="99" break="no"/>tu ad fornicationem aitandam.
+            <lb ed="#V" n="100"/>Arguitur enim quod sit licitus
+            <lb ed="#V" n="101"/>etiam si intentio prolis non
+            in<lb ed="#V" n="102" break="no"/>tercedat. Primo actus coniuge
+            <lb ed="#V" n="103"/>tis de se non est malus, ergo
+            <lb ed="#V" n="104"/>quocunque bono fine fiat nisi
+            <lb ed="#V" n="105"/>mala adsit circunstantia, erit bonus, sed
+            fornica<lb ed="#V" n="106" break="no"/>tionem cauere est bonus finis, ergo coniuge uti
+            <lb ed="#V" n="107"/>tanquam medio ad illum finem est licitum,
+            ue<lb ed="#V" n="108" break="no"/>luti medicamine uti ad cauendum morbum.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2331">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Secundo &amp; autoritas Pau. 1. Corin. 7. huic
+            sen<lb ed="#V" n="110" break="no"/>tentiae patrocinari uidetur, ubi ait, Propter
+            for<lb ed="#V" n="111" break="no"/>nicationem, unusquisque suam uxorem habeat,
+            <lb ed="#V" n="112"/>&amp; unaquaeque suum uirum, ubi matrimonium
+            <lb ed="#V" n="113"/>praeter prolis generationem, in remedium etiam
+            <lb ed="#V" n="114"/>contra incontinentiam institutum docet, quam
+            <lb ed="#V" n="115"/>ob rem licitus eius usus apparet ob illum fine.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2351">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium autem uidetur esse Augu. libr.
+            <lb ed="#V" n="117"/>de bono coniugali. ca. 6. &amp;. 7. x. 10. quibus
+            iden<lb ed="#V" n="118" break="no"/>tidem repetit concubit um alia quacunque quam
+            <lb ed="#V" n="119"/>procreandi causa, uel seruandi fidem debiti esse
+            <lb ed="#V" n="120"/>uenialem.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2365">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio est, quae profecto sapientis simum
+            <lb ed="#V" n="122"/>quemque ancipitem &amp; perplexum reddere
+            po<lb ed="#V" n="123" break="no"/>test. Pars enim negatiua grauitate, &amp; numero
+            <lb ed="#V" n="124"/>patrum protegitur, nam Augustinus Greg. &amp; Beda
+            lo<pb ed="#V" n="80-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cis supra citatis lta uidentur loqui, &amp; Magist.
+            <lb ed="#V" n="2"/>senten. quos subinde D. Tho. dis. pr ae senti. q. 2.
+            ar<lb ed="#V" n="3" break="no"/>tic. 2. Bonauentura, Ricardus &amp; reliqui fere ita
+            <lb ed="#V" n="4"/>interpretantur, ut neque ad uitandam
+            fornica<lb ed="#V" n="5" break="no"/>tionem concubitus citra uenialem culpam fieri
+            <lb ed="#V" n="6"/>possit. Altisiodorensis uero Magistri sentent.
+            <lb ed="#V" n="7"/>coxuus lib. 4. in materia de matrimonio cap. 4.
+            <lb ed="#V" n="8"/>q. a distinguit dicens, quod cognoscens uxorem
+            <lb ed="#V" n="9"/>causa uitandae incontinentiae non peccat, sed qui
+            <lb ed="#V" n="10"/>illam cognoscit causa libidinis, ut delectetur.
+            <lb ed="#V" n="11"/>Bandem opinionem, scilicet, quod ad uitandim
+            <lb ed="#V" n="12"/>fornicationem concubitus ille sit licitus, uidetur
+            <lb ed="#V" n="13"/>quoque tenere Hugo super Ecclesiasten. in illo
+            <lb ed="#V" n="14"/>uerbo, Tempus amplexandi, &amp;c. ubi ait, quod
+            li<lb ed="#V" n="15" break="no"/>cet concubitus ille ad infirmitatem pertineat,
+            <lb ed="#V" n="16"/>non tamen subinde imputatur ad turpitudinem.
+            <lb ed="#V" n="17"/>Ad quam etiam sententiam uidetur inclinare
+            Sco<lb ed="#V" n="18" break="no"/>tus dist. 26. in fine quaestionis-Eademque
+            opinio<lb ed="#V" n="19" break="no"/>ne tanquam certam sustinuit Durand. distin.
+            prae<lb ed="#V" n="20" break="no"/>senti. q. 4. &amp; Caieta. in summa cap. de usu
+            matri<lb ed="#V" n="21" break="no"/>monu. ubi ait, quod exercendus est uel causa
+            ge<lb ed="#V" n="22" break="no"/>nerandi, uel in remedium concupiscentiae. Et in
+            <lb ed="#V" n="23"/>opusculo eiusdem titult. Et idem ait Syluest. uer.
+            <lb ed="#V" n="24"/>debitum coniugales. 5. 6. in fine, in hoc tamen
+            fal<lb ed="#V" n="25" break="no"/>sus, quod putat illam esse mentem Sancti Thomae
+            Sequi<lb ed="#V" n="26" break="no"/>tur Maioris, atque alii neoterici.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2436">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Respondeamus ergo duabus conclusionibus.
+            <lb ed="#V" n="28"/>Prima. Maritum debitum ad uxore exigere
+            cau<lb ed="#V" n="29" break="no"/>sa uitandae fornicationis iu illa, similiter &amp;
+            ip<lb ed="#V" n="30" break="no"/>sam petere a marito causa uitandi in illo,
+            lici<lb ed="#V" n="31" break="no"/>tum est, &amp; ab omni culpa immune. Sententia est
+            <lb ed="#V" n="32"/>August. lib. de bono coniugali cap. 7. &amp;. 10. ubi
+            <lb ed="#V" n="33"/>ait, quod huius causa debitum reddere licet, ne
+            <lb ed="#V" n="34"/>alter coniugum fornicando damnabilicer
+            pec<lb ed="#V" n="35" break="no"/>cet, exigere tamen non licet. Idem ait epistola ad
+            <lb ed="#V" n="36"/>Ediuiam, quae est. 199. &amp; refertur a Oratian. 13.
+            <lb ed="#V" n="37"/>q. 5. cano. Secundum uerba. Et Beda super. 1.
+            Co<lb ed="#V" n="38" break="no"/>rint. 7. &amp; Magist. senten. &amp; S. Tho. atque omnes
+            <lb ed="#V" n="39"/>sententiarum expositores. Et ratio est, quia
+            hu<lb ed="#V" n="40" break="no"/>iusmodi redditio debiti pertinet ad fidem
+            con<lb ed="#V" n="41" break="no"/>iugii, quare non opus est, ut maritus
+            formali<lb ed="#V" n="42" break="no"/>ter petat, sed satis est si uxor infirmitatem
+            mari<lb ed="#V" n="43" break="no"/>ti nouerit, tunc enim interpretari debet, illum
+            <lb ed="#V" n="44"/>exigere.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2479">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Quamuis alio opinio
+            ne<lb ed="#V" n="46" break="no"/>gauit satis sit probabilis, uidetur tamen haec mi
+            <lb ed="#V" n="47"/>tior, &amp; rationi fortassis matrimonii magis
+            con<lb ed="#V" n="48" break="no"/>sentanea, neque uerbis apostoli dissona, quod
+            <lb ed="#V" n="49"/>quando conius necessarium arbitratus ad
+            uitan<lb ed="#V" n="50" break="no"/>dam in se ipso fornicationem. liceat ei debitum
+            <lb ed="#V" n="51"/>exigere. Quod enim negatiua opinio sit ualde
+            <lb ed="#V" n="52"/>probabilis, patescit ex Augustino cap. 6. de bono
+            <lb ed="#V" n="53"/>coniugali, ubi ait, quod concubitus gratia
+            con<lb ed="#V" n="54" break="no"/>cupiscentiam satiare uideter. Et cap. 7. ait, quod
+            <lb ed="#V" n="55"/>ultra necessitatem prolis exigere debitum
+            ue<lb ed="#V" n="56" break="no"/>nialis culpa est. Idem reperit cap. 10. Per quam
+            <lb ed="#V" n="57"/>negationem omnem alium finem excludit
+            prae<lb ed="#V" n="58" break="no"/>ter prolem, &amp; fidem ad exigendum. Et in libro.
+            <lb ed="#V" n="59"/>de uerbis Apostoli uerbum illud Pauli,
+            secuu<lb ed="#V" n="60" break="no"/>dum indulgentiam, si referatur ad usum
+            coniu<lb ed="#V" n="61" break="no"/>galem, qui fit causa cauendz incontinentiae, ait
+            <lb ed="#V" n="62"/>designare uenialem culpam.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2522">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Nthilominus, quod affirmatiua opinio sit
+            <lb ed="#V" n="64"/>forte probabilior, ostenditur. Atqui praeterea
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>alias, imo prae aliis rationibus, quas Durandus
+            <lb ed="#V" n="66"/>adfert, haec urgentior est, &amp; rei punctum
+            aper<lb ed="#V" n="67" break="no"/>tius pandens. Matrimonium, ut supra uisum, &amp;
+            <lb ed="#V" n="68"/>omnibus est in confesso, ob duplicem finem
+            in<lb ed="#V" n="69" break="no"/>stitutum est, nempe, in officium generandi, qui
+            <lb ed="#V" n="70"/>est primarius, &amp; deinde in remedium
+            concupi<lb ed="#V" n="71" break="no"/>scentiae ipsius, qui matrimonium contrahit, uti
+            <lb ed="#V" n="72"/>autem matrimonio ad suum finem, icet ille non
+            <lb ed="#V" n="73"/>sit principalis, non est eius coniugale
+            transgre<lb ed="#V" n="74" break="no"/>di, ergo quando concubitus est ad id moraliter
+            <lb ed="#V" n="75"/>necessarius, ut scilicet coniux in se aliam
+            pollu<lb ed="#V" n="76" break="no"/>tionem caueat, quam aliter moraliter loquendo
+            <lb ed="#V" n="77"/>cauere non sufficit, licitus est.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2560">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Accedat textus Pauli, si forte huic
+            sententi<lb ed="#V" n="79" break="no"/>faueat. Ait quippe, Nolite fraudare inuicem,
+            <lb ed="#V" n="80"/>nisi forte ex consensu ad tempus, ut
+            uacetis<lb ed="#V" n="81" break="no"/>orationi, &amp; iterum reuertimini in id ipsum, ne
+            <lb ed="#V" n="82"/>tentet uos Satanus propter incontinentiam
+            ue<lb ed="#V" n="83" break="no"/>stram. Hoc autem dico secundum indulgentiam
+            <lb ed="#V" n="84"/>&amp;c. Hoc uerbum, secundum indulgentiam,
+            Au<lb ed="#V" n="85" break="no"/>gust. loco citato, sic exponit, quod non
+            resera<lb ed="#V" n="86" break="no"/>tur ad matrimonium, quasi illud secundum
+            uc<lb ed="#V" n="87" break="no"/>niam concedatur tanquam minus malum, sed
+            <lb ed="#V" n="88"/>ad concubitum, ut si sit ad cauendam
+            incontinen<lb ed="#V" n="89" break="no"/>tiam absque causa procreandi, sit culpa uenialis.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2591">
+            <lb ed="#V" n="90"/>At uero profecto optime quoque potest ind
+            ul<lb ed="#V" n="91" break="no"/>gentia Pauli sic intelligi, ut nullatenus illic
+            de<lb ed="#V" n="92" break="no"/>signet id, quod minus malum est, sed id, quod
+            <lb ed="#V" n="93"/>minus bonum, respectu illius, quod est, non
+            nu<lb ed="#V" n="94" break="no"/>bere, &amp; sic potest etiam referri ad usum
+            matri<lb ed="#V" n="95" break="no"/>monii qui fit causa tornicationis uitandae in
+            ip<lb ed="#V" n="96" break="no"/>so petente. Nam loquebatur de illis, qui abstinent
+            <lb ed="#V" n="97"/>ut uacante orationi, &amp; iterum ad torum redeunt,
+            <lb ed="#V" n="98"/>ait ergo illud indulgere, eo quod melius esset si
+            <lb ed="#V" n="99"/>abstinere semper possent. Sed &amp; illud uerbum
+            <lb ed="#V" n="100"/>paulo antecedens, Propter fornicationem
+            unus<lb ed="#V" n="101" break="no"/>quisque propriam uxorem habeat, &amp;
+            unaquae<lb ed="#V" n="102" break="no"/>que proprium uirum, patrocinari multum
+            uide<lb ed="#V" n="103" break="no"/>tur huic opinioni. Nam docet, licitum esse
+            uxo<lb ed="#V" n="104" break="no"/>rem ducere ab obu iandum in continentiae, &amp;
+            <lb ed="#V" n="105"/>propriam cauendam fornicationem. Si ergo cui
+            <lb ed="#V" n="106"/>que licet propter fornicationem in se uitandum
+            <lb ed="#V" n="107"/>uxorem ducere, nempe, quia uidet se continere
+            <lb ed="#V" n="108"/>non posse, &amp; melius esse nubere quam uri,
+            prose<lb ed="#V" n="109" break="no"/>cto &amp; usus matrimonium ad illum finem erit
+            li<lb ed="#V" n="110" break="no"/>citus, nam si potentia ad aliquem finem est
+            bo<lb ed="#V" n="111" break="no"/>na, certe &amp; usus ad eundem finem bonum erit.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2641">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Reliqua autem argumenta, si cuiuspiam sunt
+            <lb ed="#V" n="113"/>ualoris, huic connituncur. Arguitur enim
+            prae<lb ed="#V" n="114" break="no"/>ter ea Prudentissimus quisque ex ordine
+            chari<lb ed="#V" n="115" break="no"/>tatis accuratius tenetur in se peccatum uitare,
+            <lb ed="#V" n="116"/>quam in proximo, licet autem uiro debitum
+            <lb ed="#V" n="117"/>uxori reddere ad cauendam fornicationem in
+            il<lb ed="#V" n="118" break="no"/>la, ergo petere ad cauendam in se. Hanc uero
+            con<lb ed="#V" n="119" break="no"/>sequentiam negat D. Thom. quoniam
+            unusquis<lb ed="#V" n="120" break="no"/>que potest alia sibi adhibere remedia, &amp; per
+            libe<lb ed="#V" n="121" break="no"/>rum arbitrium omnino renuere fornicationem,
+            <lb ed="#V" n="122"/>coniugi autem nequi alter coniux aliter
+            mede<lb ed="#V" n="123" break="no"/>ri. At uero si argumentum praecedens efficax
+            <lb ed="#V" n="124"/>fuit cum concubitus coniugalis simpliciter sit
+            <lb ed="#V" n="125"/>remedium contra fornicationem, licite ille
+            po<lb ed="#V" n="126" break="no"/>test maritus uti ad uitandum in se, sicut ad
+            ui<lb ed="#V" n="127" break="no"/>tandum in uxore, si sit moraliter necessarium.
+            <lb ed="#V" n="128"/>Hoc autem in genue fatendum ad maiorem com
+            <pb ed="#V" n="81-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>elusionis explicationem, quod non semper tam
+            ne<lb ed="#V" n="2" break="no"/>cessarium est ad uitandum in se, quam ad uitandum in
+            al<lb ed="#V" n="3" break="no"/>tero, nam pluribus in se quisque abundat remediis.
+            <lb ed="#V" n="4"/>Attamen dum adhibitis remediis illis, quae humano
+            <lb ed="#V" n="5"/>modo adhiberi possunt, homo nequit se ab
+            illece<lb ed="#V" n="6" break="no"/>bris carnis eripere, nisi per usum coniugalem, tunc
+            <lb ed="#V" n="7"/>ille reputatur moraliter necessarium medium.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2701">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Vnde distinguendum est hic cum Paludano. q.
+            <lb ed="#V" n="9"/>52. &amp; cum Capreolo, quod quando homo alia uia
+            fugien<lb ed="#V" n="10" break="no"/>do occasiones potest fornicationem propellere, non
+            <lb ed="#V" n="11"/>licet illa sola de causa ad uxorem accedere, quia tunc
+            <lb ed="#V" n="12"/>non tam facit causa uitandae fornicationis, quam
+            potiun<lb ed="#V" n="13" break="no"/>di uoluptate illa, quam ultro eligit, id quid ut arti.
+            <lb ed="#V" n="14"/>proximo diximus, uenialis culpa est. Sed dum
+            mo<lb ed="#V" n="15" break="no"/>raliter loquendo non habet aliam uiam. haec est licita.
+            <lb ed="#V" n="16"/>Et confirmat haec responsio. Nam quandoque marito
+            <lb ed="#V" n="17"/>ad uitandam fornicationem in uxore licet illam
+            co<lb ed="#V" n="18" break="no"/>gnoscere, quamuis nec formaliter petat nec
+            inter<lb ed="#V" n="19" break="no"/>pretatiue quia scilicet est occulte adultera, quae prae
+            <lb ed="#V" n="20"/>amore adulteri exosum habet maritum, eiusque
+            <lb ed="#V" n="21"/>adeo amplexum abhorret, ergo tunc ille non
+            acce<lb ed="#V" n="22" break="no"/>dit causa reddendi debitum, sed ad uitandem
+            fornica<lb ed="#V" n="23" break="no"/>tionem in illa, ergo potest, dum est necessarium, idem
+            <lb ed="#V" n="24"/>sibi remedium usurpare. Cui ergo hec opinio
+            pla<lb ed="#V" n="25" break="no"/>cuerit, potest ad Augustinum respondere, ut ait
+            Du<lb ed="#V" n="26" break="no"/>randus, quod cum dicit, concubitum ad explendam
+            <lb ed="#V" n="27"/>concupiscentiam esse uenialem culpam, intelligit
+            <lb ed="#V" n="28"/>quando ipsa concupiscentia dominatur, ut ait cap.
+            <lb ed="#V" n="29"/>10. &amp; pariter Grego. c. Vir cum propria,
+            cita<lb ed="#V" n="30" break="no"/>to, scilicet, quando coniux alia uia posset
+            concupi<lb ed="#V" n="31" break="no"/>scentiam sedare, nam tunc si haec eligatur, fit ob
+            <lb ed="#V" n="32"/>uoluptatem.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2759">
+            Sed tamen aliae istorum patrum
+            <lb ed="#V" n="33"/>negationes, nempe, quod nunquam coniugibus liceat,
+            <lb ed="#V" n="34"/>nisi procreandi gratia se se cognoscere, uel propter
+            <lb ed="#V" n="35"/>fidem debiti reddendi, urgentius contra nos
+            mi<lb ed="#V" n="36" break="no"/>litant. Nihilominus respondetur, quod isti sancti
+            <lb ed="#V" n="37"/>pudicitiae amantissimi nimium solebant
+            coniuga<lb ed="#V" n="38" break="no"/>lem corum coarctare &amp; perstringere, non
+            attinden<lb ed="#V" n="39" break="no"/>tes ad euentus, qui possent contingere, humano
+            <lb ed="#V" n="40"/>more necessarios ad uitandum fornicationis
+            fla<lb ed="#V" n="41" break="no"/>gitium. Si enim illa opinio usqueadeo necessaria,
+            <lb ed="#V" n="42"/>tunc steriles, senes, &amp; praegnantes nimium essent
+            <lb ed="#V" n="43"/>ab amblexibus cohibiti, nempe, quia non solum
+            <lb ed="#V" n="44"/>ob uoluptatem, imo neque ad cauendam
+            fornicatio<lb ed="#V" n="45" break="no"/>nem possent se amplexari. Quamuis qui illam
+            opi<lb ed="#V" n="46" break="no"/>nionem sustinere uoluerit, respondere potest, non
+            <lb ed="#V" n="47"/>esse mirandum si status coniugalis huiusmodi
+            ha<lb ed="#V" n="48" break="no"/>beat adnexa uenialia pericula. Et propterea
+            Pau<lb ed="#V" n="49" break="no"/>Ius cupiebat, ut omnes essent sicut ipse.
+            Quapro<lb ed="#V" n="50" break="no"/>pter consilium est de his nunquam praedicare, nec
+            <lb ed="#V" n="51"/>cum secularibus tractare, nam si dicas, illud eis
+            li<lb ed="#V" n="52" break="no"/>cere, ipsi licentiam ampliabunt. Sed in sacramento
+            <lb ed="#V" n="53"/>poenitentiae ubi quis confiteatur ad uitandam
+            for<lb ed="#V" n="54" break="no"/>nicationem uxore uti, non graue ei scrupulum
+            <lb ed="#V" n="55"/>obiicias, sed admoneas, ut ceu christianus rei
+            <lb ed="#V" n="56"/>uacet uxoriae. Sunt qui contra conclusionem
+            ar<lb ed="#V" n="57" break="no"/>gutentur. Si ob commodum uitandae
+            fornicatio<lb ed="#V" n="58" break="no"/>nis licitus est ille usus, pari iure licebit ob aliam
+            <lb ed="#V" n="59"/>quancunque utilitatem &amp; lucrum, nempe, accedere
+            <lb ed="#V" n="60"/>ad inescandam uxorem, ut sua bona marito
+            impar<lb ed="#V" n="61" break="no"/>tiatur. Consequentia autem nullius est roboris,
+            <lb ed="#V" n="62"/>quoniam coniugalis usus non est medium ad finem
+            lu<lb ed="#V" n="63" break="no"/>cri relatum, uel ad alios praeter suos proprios.
+            Gra<lb ed="#V" n="64" break="no"/>uius aut dubium est, utrum liceat sanitatis gratia.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>D. enim Thom. neq. hoc admittit. Arguit siquide
+            <lb ed="#V" n="66"/>quarto loco. Id quid genere suo bonum est, non
+            ni<lb ed="#V" n="67" break="no"/>si ex mala intentione uitiatur, usus coniugalis
+            <lb ed="#V" n="68"/>genere suo est bonus, ergo si fiat bono fine,
+            <lb ed="#V" n="69"/>qualis est sanitas corporis, non est culpandus.
+            <lb ed="#V" n="70"/>Et respondet, quod quamuis intentio sanitatis per
+            <lb ed="#V" n="71"/>se fit bona. tamen si per medium propcuraretur, quod
+            <lb ed="#V" n="72"/>non est per se ad illam ordinatum, intentio tunc
+            effi<lb ed="#V" n="73" break="no"/>citur mala. Veluti si quis sacramentum baptismi
+            <lb ed="#V" n="74"/>tantum ad salutem corporalem quaereret. Et
+            intelli<lb ed="#V" n="75" break="no"/>git esse malam uenialiter. Et re uera opinio est
+            <lb ed="#V" n="76"/>per quam probabilis, nam si quis contra obiiciat,
+            e<lb ed="#V" n="77" break="no"/>missionem superflui seminis persaepe suapte
+            na<lb ed="#V" n="78" break="no"/>tura ad sanitatem conferre, de illo namque Verino
+            <lb ed="#V" n="79"/>legitur, Ne se pollueret, maluit ille mori.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2866">
+            Respon<lb ed="#V" n="80" break="no"/>detur, quod quamuis medium illud natura
+            nonnun<lb ed="#V" n="81" break="no"/>quam ad illum finem retulerit, tamen institutio
+            sacramen<lb ed="#V" n="82" break="no"/>ti non est ad illum finem relata, quippe quid non nisi
+            <lb ed="#V" n="83"/>prolis gratia, aut in remedium concupiscentiae
+            in<lb ed="#V" n="84" break="no"/>stitutu est. Tam etsi dum tam praesentaneum esset
+            pe<lb ed="#V" n="85" break="no"/>riculum ingentis morbi, &amp; constaret illud esse
+            me<lb ed="#V" n="86" break="no"/>dium necessarium, forsan nulla esset culpa dignum.
+            <lb ed="#V" n="87"/>Quanquam malim opinioni S. Tho. adhaerere.
+            <lb ed="#V" n="88"/>Has enim ueniales culpas, quae tam facile quotidie
+            <lb ed="#V" n="89"/>&amp; committuntur &amp; diluuntur, non est operae
+            prae<lb ed="#V" n="90" break="no"/>tium tanta cum anxietate perscrutari.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2892">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Primo igitur argumento in capite obiecto,
+            <lb ed="#V" n="92"/>si quae diximus uera sunt, sua concepitur
+            conclu<lb ed="#V" n="93" break="no"/>sio. Ei autem qui contrariam tenuerit opinionem,
+            di<lb ed="#V" n="94" break="no"/>cendum est cum D. Thoma, quod licet cauere in se
+            <lb ed="#V" n="95"/>hominem fornicationem bonus sit finis, tamen per
+            <lb ed="#V" n="96"/>illud medium nunquam est bonus, quia semper
+            ali<lb ed="#V" n="97" break="no"/>qua uoluptatis redundantia interfluit. Et pari
+            <lb ed="#V" n="98"/>modo secundum solutum restat, nam potest locus
+            il<lb ed="#V" n="99" break="no"/>Ie Pauli in utranque opinionem interpretari, ut scilicet
+            <lb ed="#V" n="100"/>a nobis explicatum est. Appendix autem articuli
+            <lb ed="#V" n="101"/>huius est, ut de uitiis, quae usui matrimonii
+            e<lb ed="#V" n="102" break="no"/>uenire assolent, breuis subdatur sermo. Primum
+            <lb ed="#V" n="103"/>enim depudendus abusus illegitimimi uasis
+            con<lb ed="#V" n="104" break="no"/>tra naturam, nefandissimum flagitium est, &amp;
+            <lb ed="#V" n="105"/>grauius quidem inter coniuges propter fidem,
+            <lb ed="#V" n="106"/>quam sibi mutuo debent, quam si inter
+            solu<lb ed="#V" n="107" break="no"/>tos contingeret. Effusio etiam seminis extra
+            <lb ed="#V" n="108"/>uas legitimum est itidem lethale crimen, si sit
+            <lb ed="#V" n="109"/>notabilis, nam distillatio non semper tantae
+            <lb ed="#V" n="110"/>culpae tribuenda est.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2940">
+            Item si dum uir bona fide
+            <lb ed="#V" n="111"/>legitime congredi conatur, festinantius
+            fortas<lb ed="#V" n="112" break="no"/>se extra uas seminat, non est uitio dandum, etiam
+            <lb ed="#V" n="113"/>si metus aliquis eum prius subierit, quia illud
+            fe<lb ed="#V" n="114" break="no"/>stinationi naturae adscribendum est. Vtrum
+            <lb ed="#V" n="115"/>uero intra consuetum uas peccatum possit
+            con<lb ed="#V" n="116" break="no"/>tingere mortale, a multis ambigitur. Nempe
+            <lb ed="#V" n="117"/>dum uir uxori resupinus succumbit, aut
+            prae<lb ed="#V" n="118" break="no"/>postere accedit, sunt enim qui dicant peccatum
+            <lb ed="#V" n="119"/>esse mortale, propterea quod congressus ille non
+            <lb ed="#V" n="120"/>est generationi idoneus.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2964">
+            At uero ut Albertus
+            <lb ed="#V" n="121"/>Magnus, &amp; ex medicis multi aiunt, falsum
+            <lb ed="#V" n="122"/>est illo modo conceptum impediri, eo quod
+            <lb ed="#V" n="123"/>matrix perinde atque stomachus uirtutem
+            <lb ed="#V" n="124"/>habet attractiuam, qua semen exorbet.
+            Qua<lb ed="#V" n="125" break="no"/>propter non debet res in has delictorum
+            augu<lb ed="#V" n="126" break="no"/>stias perstringi, sed crediderim intra legitimum
+            <lb ed="#V" n="127"/>uas nunquam contingere mortale crimen. Quo
+            <lb ed="#V" n="128"/>alludit Caieta. in summa. uerb. Matrimonium.
+            <pb ed="#V" n="81-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Sunt autem illi insueti complexus uenialia
+            pec<lb ed="#V" n="2" break="no"/>cata, eademque obscoena uirisque probis
+            omni<lb ed="#V" n="3" break="no"/>no exhorrenda.
+          </p>
+          <p xml:id="ddsliv-b2djbl-d1e2995">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Qua uero res ad tactus impudicos attinet, si
+            <lb ed="#V" n="5"/>utique fiant cum periculo mollitiei, peccata
+            <lb ed="#V" n="6"/>sunt mortalia. Si uero fiant tanquam
+            necessa<lb ed="#V" n="7" break="no"/>rii ad irritandam Venerem, generationis
+            gra<lb ed="#V" n="8" break="no"/>tia, nullam prae se in coniugibus ferunt culpam
+            <lb ed="#V" n="9"/>Extra hos uero casus peccata sunt uenialia.
+            <lb ed="#V" n="10"/>At uero oscula, licet non alio fine inter
+            coniu<lb ed="#V" n="11" break="no"/>ges fiant, quam ceu amoris indicia, nulla sunt
+            <lb ed="#V" n="12"/>culpa denotanda.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1385 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 15, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 15, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="280-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a36py6"><!-- l4d15q2 -->
+        <head xml:id="ddsliv-a36py6-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a36py6-Hd1e103" type="question-title">De remissione venialium peccatorum</head>
+        <p xml:id="ddsliv-a36py6-d1e106">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="64"/>DE REMISSIONE
+          <lb ed="#V" n="65"/>uenialium peccatorum.
+          <lb ed="#V" n="66"/>Distinctionis decim aequintae,
+          <lb ed="#V" n="67"/>Quaest. secunda.
+        </p>
+        <p xml:id="ddsliv-a36py6-d1e119">
+          <lb ed="#V" n="68"/>Sanct. Tho. 3-part. Quaest. 87.
+        </p>
+        <div xml:id="ddsliv-a36py6-Dd1e124">
+          <head xml:id="ddsliv-a36py6-Hd1e126">Articulus 1</head>
+          <head xml:id="ddsliv-a36py6-Hd1e128" type="question-title">Utrum peccatum veniale possit remitti sine poenitentia</head>
+          <p xml:id="ddsliv-a36py6-d1e131">
+            <lb ed="#V" n="69"/>ARTICVLVS I.
+            <lb ed="#V" n="70"/>Utrum peccatum veniale possit remitti
+            <lb ed="#V" n="71"/>sie poenitentia.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e140">
+            <lb ed="#V" n="72"/><milestone ed="#V" unit="p" rend="initial"/> Ecundus effectus poenitentie
+            <lb ed="#V" n="73"/>est remissio venialium, de
+            <lb ed="#V" n="74"/>quo praesenti. q. disputatur.
+            <lb ed="#V" n="75"/>Et primum vtrum sinc illa
+            <lb ed="#V" n="76"/>possint remitti. Cuius
+            respon<lb ed="#V" n="77" break="no"/>sum D. Tho. per sex
+            conclu<lb ed="#V" n="78" break="no"/>siones distribuit. Prima.
+            <lb ed="#V" n="79"/>Vtrumque; peccatum tam
+            mor<lb ed="#V" n="80" break="no"/>tale scilicet quam veniale est separatio
+            homi<lb ed="#V" n="81" break="no"/>nis a Deo, differenter tamen, nam per peccatum
+            <lb ed="#V" n="82"/>mortale fit perfecte separatio vsque ad
+            auer<lb ed="#V" n="83" break="no"/>sionem: ideo enim dicitur mortale, quia
+            tol<lb ed="#V" n="84" break="no"/>lit principium vitae, quod est gratia, sed per
+            pec<lb ed="#V" n="85" break="no"/>catum veniale fit imperfecte separatio citra
+            <lb ed="#V" n="86"/>auersionem a Deo: quia retardatur mens, ne
+            <lb ed="#V" n="87"/>ita prompte feratur in ipsum, &amp; ideo est
+            quod<lb ed="#V" n="88" break="no"/>dam deuotionis genus. Sicut graue bifariam
+            con<lb ed="#V" n="89" break="no"/>tingit separari a centro, vno modo si tollatur
+            <lb ed="#V" n="90"/>ab eo principium descendendi, quod est
+            graui<lb ed="#V" n="91" break="no"/>tas per hoc, quod conuertitur in ignem. Et
+            alte<lb ed="#V" n="92" break="no"/>ro modo si manente grauitate retardetur in suo
+            <lb ed="#V" n="93"/>motu per aliquod impedimentum. Itaque vnum
+            <lb ed="#V" n="94"/>est simpliciter contra legem, &amp; aliud praeter.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e193">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Vtrumque peccati genus
+            <lb ed="#V" n="96"/>remittitur per poenitentiam: nam cum
+            remis<lb ed="#V" n="97" break="no"/>sio culpae fiat per coniunctionem hominis ad
+            <lb ed="#V" n="98"/>Deum, a quo aliqualiter est separatus, &amp; per
+            <lb ed="#V" n="99"/>vtrumque deordinetur voluntas hominis, &amp;
+            quo<lb ed="#V" n="100" break="no"/>dammodo per immoderatam conuersionem
+            <lb ed="#V" n="101"/>ad bonum creatum separetur ab ipso: fit vt
+            si<lb ed="#V" n="102" break="no"/>cut peccatum mortale remitti non potest quam
+            <lb ed="#V" n="103"/>diu voluntas ei adhaeret: ita neque veniale,
+            <lb ed="#V" n="104"/>quia manente causa manet effectus. Sensus ergo
+            <lb ed="#V" n="105"/>conclusionis est, quod non solum per poenite
+            <lb ed="#V" n="106"/>tiam remittatur veniale, sed quod aliquod
+            pe<lb ed="#V" n="107" break="no"/>nus poenitentiae sit ad eius remissionem
+            neces<lb ed="#V" n="108" break="no"/>sarium, per quod scilicet remoueatur voluntas
+            <lb ed="#V" n="109"/>a bono creato, cui praeter ordinem adhaeret.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e230">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Ad remissionem mortalis
+            <lb ed="#V" n="111"/>perfectior poenitentia exigitur, vt scilicet
+            ho<lb ed="#V" n="112" break="no"/>mo actualiter peccatum mortale commissum
+            <lb ed="#V" n="113"/>detestetur quantum in ipso est: videlicet, vt
+            di<lb ed="#V" n="114" break="no"/>ligentiam adhibeat ad memorandum singula
+            <lb ed="#V" n="115"/>vt singula detestetur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e247">
+            Quarta conclusio
+            bi<lb ed="#V" n="116" break="no"/>membris. Ad remissionem venialium peccato
+            <lb ed="#V" n="117"/>run non requiritur actualis expressa &amp;
+            dili<lb ed="#V" n="118" break="no"/>gens poenitentia, sed tamen nec sufficit
+            habi<lb ed="#V" n="119" break="no"/>tualis displicentia, quae habetur per habitum
+            <lb ed="#V" n="120"/>charitatis vel poenitentiae virtutis. Prima
+            par<pb ed="#V" n="281-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>inde constat, quod cum veniale non fit auersio,
+            <lb ed="#V" n="2"/>non requirit detestationem, quae sit conuersio.
+            <lb ed="#V" n="3"/>Secunda vero inde, quod si habitus sufficeret,
+            aul<lb ed="#V" n="4" break="no"/>lus existens in charitate vllum posset habere
+            <lb ed="#V" n="5"/>peccatum veniale, quod est falsum.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e273">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Quinta conclusio. Requiritur ad
+            remistio<lb ed="#V" n="7" break="no"/>nem venialium displicentia virtutis. Patet, ga
+            <lb ed="#V" n="8"/>cum non sint nisi tria genera displicentiae si non
+            <lb ed="#V" n="9"/>requiritur actualis &amp; expressa, nec sufficit
+            habi<lb ed="#V" n="10" break="no"/>tualis, consequens est, vt requiratur &amp; sufficiat
+            <lb ed="#V" n="11"/>virtualis. Haec autem contingit, dum quis eo
+            af<lb ed="#V" n="12" break="no"/>fectu feretur In Deum &amp; res diuinas, vt
+            quic<lb ed="#V" n="13" break="no"/>quid sibi occurreret, quod eum ab hoc motu
+            <lb ed="#V" n="14"/>retardaret, displiceret ei, &amp; doleret se
+            commi<lb ed="#V" n="15" break="no"/>fisse, etiam si tunc de illo non cogitet.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e298">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Sexta conclusio: Haec virtualis poenitentia
+            <lb ed="#V" n="17"/>non sufficit ad remissionem peccati mortalis,
+            <lb ed="#V" n="18"/>nisi quantum ad peccata oblita post diligentem
+            <lb ed="#V" n="19"/>inquisitionem. Nota hic illud, quod
+            praeceden<lb ed="#V" n="20" break="no"/>ti quaest. artic. 2. notauimus: scilicet quod ad oblito
+            <lb ed="#V" n="21"/>rum remissionem non requiritur formalis
+            poe<lb ed="#V" n="22" break="no"/>nitentia. Quaestio praesens primo supponit
+            ali<lb ed="#V" n="23" break="no"/>qua esse peccata venialia a mortalibus
+            distin<lb ed="#V" n="24" break="no"/>cta. Haec autem disputatio non est praesentis
+            lo<lb ed="#V" n="25" break="no"/>ci. Extat autem apud Sanct. Thom. 1. 2. quaestio.
+            <lb ed="#V" n="26"/>88. &amp; 89. Et quidem veniale peccatum secundum
+            <lb ed="#V" n="27"/>generalem significationem, idem est quod
+            di<lb ed="#V" n="28" break="no"/>gnum venia, qua ratione etiam mortale, quod
+            <lb ed="#V" n="29"/>procedit ex ignorantia, dicitur veniale, &amp;
+            excu<lb ed="#V" n="30" break="no"/>sat a parte, iuxta illud Pauli. 1. ad Timoth. 1.
+            <lb ed="#V" n="31"/>Veniam consecutus sum, quia ignorans feci. Sed
+            <lb ed="#V" n="32"/>in proposito non accipitur, nisi vt distinguitur
+            <lb ed="#V" n="33"/>a mortali: nempe, quod non auertit a Deo. Atque
+            <lb ed="#V" n="34"/>isto pacto Vvitcleff, vt elt videre apud
+            Vvalden<lb ed="#V" n="35" break="no"/>sem tomo 2. de sacrament. ca. 154. &amp;
+            subsequen<lb ed="#V" n="36" break="no"/>ti, negabat vllum esse peccatum veniale. Sed
+            <lb ed="#V" n="37"/>multis euangelicis telis haec haeresis perimitur.
+            <lb ed="#V" n="38"/>Ait enim Christus Matth. 7. Quid vides
+            festu<lb ed="#V" n="39" break="no"/>cam in oculo fratris tui, &amp; trabem in oculo tuo
+            <lb ed="#V" n="40"/>non vides? vbi mortale, quia lumen adimit
+            <lb ed="#V" n="41"/>oculis, trabes appellatur, festuca vero, quae
+            vi<lb ed="#V" n="42" break="no"/>sum remittit, significat veniale.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e360">
+            Vnde in
+            eun<lb ed="#V" n="43" break="no"/>dem locum Hieronymus De ijs inquit,
+            loqui<lb ed="#V" n="44" break="no"/>tur, qui cum ipsi mortali crimine
+            detinerentur<lb ed="#V" n="45" break="no"/>obnoxjj, mi nota peccata fratribus non
+            conce<lb ed="#V" n="46" break="no"/>dunt, culicem colantes, &amp; camelum
+            deglutien<lb ed="#V" n="47" break="no"/>tes. Et Matth. 12. admonemur de quocunque
+            <lb ed="#V" n="48"/>verbo osioso reddituros nos esse rationem:
+            ver<lb ed="#V" n="49" break="no"/>bum autem ociosum quis dicat esse mortalee
+            <lb ed="#V" n="50"/>Et. 1. Ioan. 1. Si dixerimus, quod peccatum non
+            ha<lb ed="#V" n="51" break="no"/>bemus, nos ipsos seducimus. Vbi ad illos euam
+            <lb ed="#V" n="52"/>loquitur, qui sunt virtute &amp; religione
+            progres<lb ed="#V" n="53" break="no"/>si, quibus absurdum esset dicere tam crebro
+            <lb ed="#V" n="54"/>mortalia contingere. Et Iaco. 1.
+            Concupiscen<lb ed="#V" n="55" break="no"/>tia cum conceperit, parit peccatum (concipere
+            <lb ed="#V" n="56"/>est neoligentiam habere ad repellendum,
+            illece<lb ed="#V" n="57" break="no"/>bras) peccatum cum consummatum fuerit
+            ge<lb ed="#V" n="58" break="no"/>nerat mortem: etpo ante peccatum morta e est
+            <lb ed="#V" n="59"/>aliud veniale. Et li ab humanis moribus
+            exem<lb ed="#V" n="60" break="no"/>plum petamus, solent amici saepe praeter
+            amici<lb ed="#V" n="61" break="no"/>tiam minutiora quaedam committere, quae licet
+            <lb ed="#V" n="62"/>amicis displiceant, non tamen proinde sic
+            ami<lb ed="#V" n="63" break="no"/>citiam violant, vt prorsus rollant. Multa
+            Au<lb ed="#V" n="64" break="no"/>gust. lib. de natura &amp; gratia in hanc causam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>confeit, quae, &amp; plura alia, quia non datur hic
+            pro<lb ed="#V" n="66" break="no"/>prius locus consulto ptermittim?. Hoc igitur p.
+            <lb ed="#V" n="67"/>supposito circa primam, &amp; secundam, &amp; quartam
+            con<lb ed="#V" n="68" break="no"/>clusionem nulla est difficultas. Tertiam vero hic
+            <lb ed="#V" n="69"/>discurit Caietanus quo sa intelligatur ad
+            remis<lb ed="#V" n="70" break="no"/>sionem mortalium exigi singulorum detestationem.
+            <lb ed="#V" n="71"/>At quis non esset ineptus locus, vbi hoc examinare
+            <lb ed="#V" n="72"/>tur, congruentius tamen dis. q. 2. quae est de
+            contritio<lb ed="#V" n="73" break="no"/>ne tractatur. Interim ergo hoc saltem necessarium
+            <lb ed="#V" n="74"/>exigit vt deteltatio mortalium sit formalis, &amp;
+            <lb ed="#V" n="75"/>actualis, vt questio. praecedenti. articul.
+            secun<lb ed="#V" n="76" break="no"/>do, expositum est. Neque ad indulgentiam
+            <lb ed="#V" n="77"/>peccati Deus, qui ut legitur Ecclesiast.. 11. su.
+            <lb ed="#V" n="78"/>bito potest honestare pauperem, tps indagandi
+            <lb ed="#V" n="79"/>omnia peccata expectat. Sed in quacunque
+            ho<lb ed="#V" n="80" break="no"/>ra, vt Ezechielis 18. &amp; 33. colligitur, igemuerit
+            <lb ed="#V" n="81"/>peccator, iust ficatur. Alioqui saepe contingeret,
+            <lb ed="#V" n="82"/>vt non posset homo, nisi longistimo tempore
+            <lb ed="#V" n="83"/>ia gratiam Dei redire, quod siti, quam Deus
+            <lb ed="#V" n="84"/>habet de salute hominum, repugnaret. Quod
+            <lb ed="#V" n="85"/>ergo ait Sanctus Thomas est, quod quantum est de per se
+            <lb ed="#V" n="86"/>ex natura poenitentiae, debet homo dum
+            tem<lb ed="#V" n="87" break="no"/>pus suppetit, sed praesertim dum occurrit
+            con<lb ed="#V" n="88" break="no"/>fessionis praeceptum singula peccata mente
+            <lb ed="#V" n="89"/>explorare, etsi tot habere non potest numero
+            <lb ed="#V" n="90"/>detestationes, quot sunt peccata, saltem vnica
+            <lb ed="#V" n="91"/>singularis feratur complexim in omnia ad
+            men<lb ed="#V" n="92" break="no"/>tem demonstrata. Sed de hoc ibidem loco
+            ci<lb ed="#V" n="93" break="no"/>tato latius dicemus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e475">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Disputatio ergo praesens est de quinta
+            con<lb ed="#V" n="95" break="no"/>clusione, quomodo scilicet, virtualis illa
+            di<lb ed="#V" n="96" break="no"/>splicentia venialium intelligatur. In primis
+            <lb ed="#V" n="97"/>enim Durandus distin 16, quaest. 2. hanc
+            theo<lb ed="#V" n="98" break="no"/>logiam D. Thomae non admittit, quod virtualis
+            <lb ed="#V" n="99"/>displicentia sufficiat. Imo ait requiri aliquam
+            <lb ed="#V" n="100"/>displicentiam, &amp; contritionem formalem, &amp;
+            <lb ed="#V" n="101"/>actualem. Et ratio prima est, quia Diuus Tho.
+            <lb ed="#V" n="102"/>etiam fatetur, quod peccatum veniale dicit
+            inordi<lb ed="#V" n="103" break="no"/>natam conuersionem ad bonum
+            commuta<lb ed="#V" n="104" break="no"/>bile: inordinatio autem non rectificatur,
+            <lb ed="#V" n="105"/>nisi per auersionem actualem ab illo bono
+            <lb ed="#V" n="106"/>commutabili, atque per displicentiam
+            actua<lb ed="#V" n="107" break="no"/>lem illius peccati. Secundo quia si non
+            re<lb ed="#V" n="108" break="no"/>quiritur displicentia, vel sufficeret quicunque
+            <lb ed="#V" n="109"/>actus charitatis, uel feruidus, vt ait Diuus
+            <lb ed="#V" n="110"/>Thom. argumento. 3. non autem sufficit
+            qui<lb ed="#V" n="111" break="no"/>cunque actus charitatis: nam nihil expellitur,
+            <lb ed="#V" n="112"/>nisi per suum contrarium: actus vero
+            charita<lb ed="#V" n="113" break="no"/>tis nulli venialium contrarius est: quia non
+            re<lb ed="#V" n="114" break="no"/>pugnat vt homo deum actu diligat, &amp; maneat
+            <lb ed="#V" n="115"/>in proposito venialiter peccandi. Et eadem
+            ra<lb ed="#V" n="116" break="no"/>tione nec sufficit feruor charitatis: quia nec
+            <lb ed="#V" n="117"/>ille contrariatur venialibus, quandoquidem
+            <lb ed="#V" n="118"/>neque repugnat, vt quis feruide Deun diligat,
+            <lb ed="#V" n="119"/>&amp; tamen peccet venialiter. Ioannes enim serui
+            <lb ed="#V" n="120"/>dissime dilegebat, &amp; tamen aiebat, Si dixerimus
+            <lb ed="#V" n="121"/>quod peccatum non habemus, &amp;c. Et in fauorem
+            <lb ed="#V" n="122"/>Duram di addamus nos, quod cum in sacra scriptura,
+            <lb ed="#V" n="123"/>vt late supra monstra um est, nullum praeter
+            pae<lb ed="#V" n="124" break="no"/>nitentiam legatur sufficiens remedium peccati,
+            <lb ed="#V" n="125"/>grauis imo temere videtur loqui, qui venialia
+            <lb ed="#V" n="126"/>excipit, de quibus non requiratur nisi
+            virtua<lb ed="#V" n="127" break="no"/>Iis displicentia. Et accedit authoritas Augustini
+            <lb ed="#V" n="128"/>de vera &amp; falsa poenitentia cap. 8. quem hic citat
+            <pb ed="#V" n="281-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Diuus Thom. Poenitentia, inquit, assidue
+            pec<lb ed="#V" n="2" break="no"/>canti, astidue necessaria est, in multis enim
+            os<lb ed="#V" n="3" break="no"/>fendimus omnes, quae quotidie remittuntur si
+            <lb ed="#V" n="4"/>semper deplorentur, vbi insinuat necessariam
+            <lb ed="#V" n="5"/>esse poenitentiam de venialibus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e571">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Sed nihilominus ijs non obstantibus vera
+            ha<lb ed="#V" n="7" break="no"/>benda est opinio D. Thomae, quam ceu
+            vniuer<lb ed="#V" n="8" break="no"/>salem omnium sententiam doctorum affirmat.
+            <lb ed="#V" n="9"/>Et ideo non fuit anxius eam multis demonstra
+            <lb ed="#V" n="10"/>re. Fundamentum autem opinionis est discrimen
+            <lb ed="#V" n="11"/>inter mortale &amp; veniale. Nam cum mortale
+            <lb ed="#V" n="12"/>per auersionem constituat hominem Dei
+            inimi<lb ed="#V" n="13" break="no"/>cum facit vt nullum eius opus Deo placeat:
+            <lb ed="#V" n="14"/>existens autem in solis venialibus multa facit
+            <lb ed="#V" n="15"/>opera Deo grata. Et ideo quamuis veniale sit
+            <lb ed="#V" n="16"/>inordinata quaedam conuersio ad bonum
+            com<lb ed="#V" n="17" break="no"/>mutabile, quia tamen non est auersio, non
+            exi<lb ed="#V" n="18" break="no"/>git actualem conuersionem, sed illa
+            inordina<lb ed="#V" n="19" break="no"/>tio rectisicaiur per actum charitatis, qui Den
+            <lb ed="#V" n="20"/>est acceptus &amp; gratus. Secundo, ad remissionem
+            <lb ed="#V" n="21"/>venialium propter eorum srequentiam etiam
+            <lb ed="#V" n="22"/>in hominibus perfecti¬, statuta sunt
+            sacramen<lb ed="#V" n="23" break="no"/>talia, vt aqua benedicta, benedictio episcopi, &amp;
+            <lb ed="#V" n="24"/>multa alia. Fortiori ergo ratione sufficiet actus
+            <lb ed="#V" n="25"/>charitatis. Neque auscultatu digna est illa
+            re<lb ed="#V" n="26" break="no"/>sponsio quod sacramentalia illa tulficiunt
+            haben<lb ed="#V" n="27" break="no"/>ti displicentiam venialium: nam tunc profecto
+            <lb ed="#V" n="28"/>sacramentalia non essent necessaria, nam
+            displi<lb ed="#V" n="29" break="no"/>centia per se sufficeret. Et tamen sacramentalia
+            <lb ed="#V" n="30"/>facultate clauium ecclesiae sunt ad id muneris
+            <lb ed="#V" n="31"/>instituta. Tertio, si vera esset opinio: purandi,
+            <lb ed="#V" n="32"/>vix posset constitui differentia inter mortale
+            <lb ed="#V" n="33"/>&amp; veniale quantum ad remissionem: nam si
+            di<lb ed="#V" n="34" break="no"/>cas sufficere detestationem in genere ad
+            remis<lb ed="#V" n="35" break="no"/>sionem venialium, etiam illa sufficit ad
+            remis<lb ed="#V" n="36" break="no"/>fionem mortalium. Quarto, quia peccata
+            venia<lb ed="#V" n="37" break="no"/>lia non sunt de necessitate confessionis: ergo
+            <lb ed="#V" n="38"/>neque de necessitate formalis contritionis, neque
+            <lb ed="#V" n="39"/>est necessaria aliqua eorum inquisitio, licet sit
+            <lb ed="#V" n="40"/>consilium illa scrutari &amp; confiteri. Enimuero
+            <lb ed="#V" n="41"/>si esset vir prouectae sanctitatis, quamuis aliqua
+            <lb ed="#V" n="42"/>peccata venialia committeret, non esset
+            cre<lb ed="#V" n="43" break="no"/>dendum, vt minus veniam eorum ob ineret
+            <lb ed="#V" n="44"/>per egregia opera charitatis, quam per eorum
+            <lb ed="#V" n="45"/>detestationem: nam inter homines, ille cui
+            egre<lb ed="#V" n="46" break="no"/>gie amicus morem gerit, non exigit ab col, vt
+            <lb ed="#V" n="47"/>de minutis culpis detestationem habeat.
+            Po<lb ed="#V" n="48" break="no"/>stremo Aug. in enchiridio c. 7. quem textum
+            <lb ed="#V" n="49"/>Gratianus de poenitentia dist. 3. cano. De
+            quo<lb ed="#V" n="50" break="no"/>tidianis, falso tribuit Chrysostomo, de
+            quoti<lb ed="#V" n="51" break="no"/>dianis, inquit, breuibus leuibusque peccatis,
+            si<lb ed="#V" n="52" break="no"/>ne quibus haecvita non ducitur, quoridiana
+            ora<lb ed="#V" n="53" break="no"/>tio fidelium satisfaciat: scilicet, Pater noster.
+            <lb ed="#V" n="54"/>Ad venialium ergo remissionem non alia
+            de<lb ed="#V" n="55" break="no"/>testatio requiritur. Secundum autem
+            argu<lb ed="#V" n="56" break="no"/>mentum Durandi maiorem adfert difficultatem
+            <lb ed="#V" n="57"/>ad intelligendum, vtrum quicunque actus
+            cha<lb ed="#V" n="58" break="no"/>ritatis, vel quicunque feruor sufficiat omnia
+            ve<lb ed="#V" n="59" break="no"/>nialia, aut aliqua renittere.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e692">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Ad quod scotus dist. 21. quaest. 2. respondet,
+            <lb ed="#V" n="61"/>peccata venialia in hac vita remitti per actam
+            <lb ed="#V" n="62"/>Deo magis acceptum, quam peccatum
+            venia<lb ed="#V" n="63" break="no"/>le ei displicebat, quamuis peccator non
+            rese<lb ed="#V" n="64" break="no"/>sat ipsum ad remissionem venialis, sed ad aliud
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>opus: Deus enim ad eandem remissionem
+            at<lb ed="#V" n="66" break="no"/>ceptabit. Haec autem sententia nimium ampla
+            vi<lb ed="#V" n="67" break="no"/>detur. Quicunque enim actus legitimae
+            charita<lb ed="#V" n="68" break="no"/>tis gratior est Deo! &amp; magis placet, quam
+            quodcun<lb ed="#V" n="69" break="no"/>que veniale displicebat, cum sit actus amici &amp;
+            <lb ed="#V" n="70"/>filij sui. ad suam gloriam acceptus, &amp; veniale non
+            <lb ed="#V" n="71"/>sit prorsus eidem amicitiae aduersus: ergo
+            secun<lb ed="#V" n="72" break="no"/>dum Scotum per quencunque actum charitatis
+            <lb ed="#V" n="73"/>remittentur omnia venialia. Consequens tamen
+            <lb ed="#V" n="74"/>est falsum: quoniam peccatum, non nisi per com
+            <lb ed="#V" n="75"/>tratium tollitur, &amp; actus charitatis non
+            quicu<lb ed="#V" n="76" break="no"/>que, etiam si sit feruidus, veniali contrariaturt
+            <lb ed="#V" n="77"/>quandoquidem vt dictum est, simul se
+            compa<lb ed="#V" n="78" break="no"/>tiuntur. Stat enim hominem habere propositum
+            <lb ed="#V" n="79"/>mentiendi, dicendique verba iocosa, &amp; tamen
+            <lb ed="#V" n="80"/>actu etiam feruido Deum diligere. Sed ais,
+            li<lb ed="#V" n="81" break="no"/>cet tunc non fieret remissio propter obicem,
+            <lb ed="#V" n="82"/>tamen si ille obex non adesset, per actum cha
+            <lb ed="#V" n="83"/>risatis fieret remissio. Contrarium vero probat
+            <lb ed="#V" n="84"/>argumentum: quoniam actus, qui secum
+            compa<lb ed="#V" n="85" break="no"/>tererur peccatum, quamuis complacentia non sit
+            <lb ed="#V" n="86"/>praesens, nihilominus ex se non est contrarius
+            <lb ed="#V" n="87"/>peccato, atque adeo nec est virtualis displicen.
+            <lb ed="#V" n="88"/>tia, quae ipsum delere sufficiebat. Secundo argui
+            <lb ed="#V" n="89"/>turi, quia secundum Scotum quicunque actus
+            <lb ed="#V" n="90"/>meritorius, vt orare, dare eleemosynam, &amp;c. omnia
+            <lb ed="#V" n="91"/>peccata venialia remitteret: quia non est maior
+            <lb ed="#V" n="92"/>ratio de vno quam de alio, saltem, nisi actu illo
+            <lb ed="#V" n="93"/>illud committeretur. Consequens tamen non
+            ap<lb ed="#V" n="94" break="no"/>paret consonum illi dicto Ioannis, oi dixerimus
+            <lb ed="#V" n="95"/>quod peccatum non habemus, &amp;c. Igitua
+            re<lb ed="#V" n="96" break="no"/>sponsio in has propositiones resoluitur. Prima.
+            <lb ed="#V" n="97"/>Nullus actus nec feruor charitatis vllum
+            remit<lb ed="#V" n="98" break="no"/>tit peccatum veniale, quando eius adest
+            compla<lb ed="#V" n="99" break="no"/>centia, aut propositum. Haec certissima est.
+            Se<lb ed="#V" n="100" break="no"/>cunda. Nullus actus, aut feruor charitatis vllum
+            <lb ed="#V" n="101"/>remittit peccatum veniale, etiam absente eius
+            <lb ed="#V" n="102"/>complacentia &amp; proposito, nisi illud, cui est
+            con<lb ed="#V" n="103" break="no"/>trarius quia nihil pellitur, nisi per suum
+            contra<lb ed="#V" n="104" break="no"/>rium. Et illa sola dicitur poenitentia virtualis.
+            <lb ed="#V" n="105"/>Ideo autem est contrarius peccato veniali, quia
+            <lb ed="#V" n="106"/>si illius peccati cogitatio menti occurreret,
+            di<lb ed="#V" n="107" break="no"/>spliceret ei, &amp; doleret se commisisle. Et iste
+            re<lb ed="#V" n="108" break="no"/>putatur feruor charitatis respectu illius
+            pec<lb ed="#V" n="109" break="no"/>cati.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e806">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Eiusmodi conditionales
+            nul<lb ed="#V" n="111" break="no"/>lius sunt meriti, aut demeriti: forsan enim verum
+            <lb ed="#V" n="112"/>est, &amp; Deus scit, quod si mihi offertetur marty.
+            <lb ed="#V" n="113"/>rium, illud subirem: &amp; tamen haec conditio
+            ni<lb ed="#V" n="114" break="no"/>hil mihi apponit meriti apud Deum. Et
+            ecou<lb ed="#V" n="115" break="no"/>uerlo, Si Petro offetretur occasio surripiendi
+            <lb ed="#V" n="116"/>alienum, forsan faceret. &amp; tamen neque hoc illi
+            <lb ed="#V" n="117"/>imputatur ad culpam: ergo regula. D. Thomae
+            <lb ed="#V" n="118"/>vana est.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e829">
+            Respondetur, quod S. Thomas nunquam
+            <lb ed="#V" n="119"/>huiusmodi conditionales cogitauit vllius
+            aesti<lb ed="#V" n="120" break="no"/>mare, sed actum ipsum, &amp; effectum animi, quia
+            <lb ed="#V" n="121"/>per se sufficeret dolere venialem culpam, si
+            of<lb ed="#V" n="122" break="no"/>serretur memoriae, sufficit illam delere, etiam si
+            <lb ed="#V" n="123"/>memoriae non occurrat: quod non sufficit ad
+            re<lb ed="#V" n="124" break="no"/>missionem mortalium, nisi quando adhibita
+            <lb ed="#V" n="125"/>sufficienti diligentia illo tempore, quo illam
+            te<lb ed="#V" n="126" break="no"/>netur adhibere, non possunt memoriae
+            occurre<lb ed="#V" n="127" break="no"/>re. Sufficit tamen ad peccata venialia: quia
+            nun<lb ed="#V" n="128" break="no"/>quam est necessaria diligentia ea commemorandi
+            <pb ed="#V" n="282-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fcet sit vtilis. Et hoc est discrimen inter
+            ve<lb ed="#V" n="2" break="no"/>niale, &amp; mortale. Ex quo sequitur, quod actus
+            <lb ed="#V" n="3"/>charitatis nonnunquam omnia peccata venialia
+            <lb ed="#V" n="4"/>remittere potest: nempe, si sit tam ardens, vt
+            cu<lb ed="#V" n="5" break="no"/>iuscunque tunc memoria haberetur,
+            displicen<lb ed="#V" n="6" break="no"/>tiam pareret. Quandoque vero non remittit,
+            <lb ed="#V" n="7"/>nisi qurdam, &amp; non omnia. Stat enim
+            diligen<lb ed="#V" n="8" break="no"/>tem Deum magis esse affectum ad vnum genus
+            <lb ed="#V" n="9"/>venialis: scilicet, mentiendi iocose, quam ad
+            <lb ed="#V" n="10"/>aliud: scilicet, verbi ociosi. Itaque si huius
+            me<lb ed="#V" n="11" break="no"/>moria adesset, illud displiceret. Si autem
+            ades<lb ed="#V" n="12" break="no"/>set memoria alterius, non displiceret. Sed de
+            <lb ed="#V" n="13"/>hoc iterum articu. 4. Et per hoc respondetur ad
+            <lb ed="#V" n="14"/>autoritatem August. dicentis quod de venialibus
+            <lb ed="#V" n="15"/>quotidie agitur in ecclesia poenitentia. Primum
+            <lb ed="#V" n="16"/>enim hanc appellat poenitentiam. Et secundo fi
+            <lb ed="#V" n="17"/>intelligit de poenitentia formali venialium, non
+            <lb ed="#V" n="18"/>intelligit esse necessariam, lled salubrem &amp;
+            vti<lb ed="#V" n="19" break="no"/>lem, Quare postquam dixit esse quotidianam
+            <lb ed="#V" n="20"/>poenitentia venialium, statim subdit, quod
+            il<lb ed="#V" n="21" break="no"/>la per sacramenta ecclesiae &amp; ordinationes
+            sae<lb ed="#V" n="22" break="no"/>pe fugantur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e905">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Ex ijs infertur solutio aliorum, quae parua
+            <lb ed="#V" n="24"/>sunt dubia, quorum primum est. Vtrum attritio
+            <lb ed="#V" n="25"/>sufficeret ad delendum veniale peccatum. Et
+            ap<lb ed="#V" n="26" break="no"/>paret non sufficere: cum enim non sit dolor de
+            <lb ed="#V" n="27"/>offensa Dei, &amp; venialis culpa sit aliqualis often
+            <lb ed="#V" n="28"/>sa, non est ei contraria. Nihilominus
+            responde<lb ed="#V" n="29" break="no"/>tur, quod attritio ventalium illius, qui est in gratia
+            <lb ed="#V" n="30"/>&amp; charitate, potest sufficere ad deletionem
+            ali<lb ed="#V" n="31" break="no"/>quorum venialium: non quidem ex parte
+            obie<lb ed="#V" n="32" break="no"/>cti?: quia est timor inferni, sed ab extrinseco,
+            <lb ed="#V" n="33"/>quia procedit ex gratia, &amp; imperatur a
+            chari<lb ed="#V" n="34" break="no"/>tate-qua ratione ille actus sufficeret delere
+            ve<lb ed="#V" n="35" break="no"/>niale, si tunc memoriae occurreret.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e937">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Secundo quaeritur, vtrum per alia opera
+            ex<lb ed="#V" n="37" break="no"/>teriora, vt per eleemosynas, per orat ones &amp;
+            ie<lb ed="#V" n="38" break="no"/>iunia remittantur venialia. Nam, vt secundum
+            <lb ed="#V" n="39"/>Scotum dicebamus, vnumquodo, sufficeret.
+            Re<lb ed="#V" n="40" break="no"/>spondetur, quod quantum est ex obiecto exteriori
+            <lb ed="#V" n="41"/>non videtur repugnantiam habere ad
+            pecca<lb ed="#V" n="42" break="no"/>ta venialia, sed tamen quantum ad actum
+            di<lb ed="#V" n="43" break="no"/>lestionis interiorem, ex quo procedunt, possunt
+            <lb ed="#V" n="44"/>sufficere, vt modo dictum est.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e961">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum. 5. Thomae est. Ad
+            ra<lb ed="#V" n="46" break="no"/>tionem veroe poenitentiae pertinet non solum
+            do<lb ed="#V" n="47" break="no"/>lere de praeterito, verum &amp; proponere in
+            futu<lb ed="#V" n="48" break="no"/>rum cauere, vt supra constitutum est: sed ad re
+            <lb ed="#V" n="49"/>missionem peccatorum venialium tale
+            proposi<lb ed="#V" n="50" break="no"/>tum non videtur necessarium, cum certum sit
+            <lb ed="#V" n="51"/>hominem sine huiusmodi venialibus praesentem
+            <lb ed="#V" n="52"/>vitam ducere non posse: ergo venialia sine
+            poe<lb ed="#V" n="53" break="no"/>nitentia remittuntur. Respondetur, quod homo in
+            <lb ed="#V" n="54"/>gratia constitutus potest quidem vitare
+            omni<lb ed="#V" n="55" break="no"/>singula mortalia, sed non omnia &amp; singula
+            ve<lb ed="#V" n="56" break="no"/>nialia, quod. 1. 2. disputatur. Ideo ad remisti onem
+            <lb ed="#V" n="57"/>mortalium requiritur propositum vitandi omnia
+            <lb ed="#V" n="58"/>&amp; singula, sed tamen ad poenitentiam venialium
+            <lb ed="#V" n="59"/>sufficit voluntas abstinendi a singulis: licet non
+            <lb ed="#V" n="60"/>ab omnibus collectiue. Nihilominus debet
+            ha<lb ed="#V" n="61" break="no"/>bere homo propositum se praeparandi ad
+            pec<lb ed="#V" n="62" break="no"/>cata venialia minuenda, alioqui deserens
+            appe<lb ed="#V" n="63" break="no"/>titum proficiendi tollen dique impedimenta
+            spi<lb ed="#V" n="64" break="no"/>ritualis profectus, qualia sunt peccata venialia,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>periculum incurteret deficiendi.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1012">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Hic animaduertendum est, non sat esse
+            Chri<lb ed="#V" n="67" break="no"/>stianis propositum habere religionem colendi
+            <lb ed="#V" n="68"/>in his, quorum transgressio lethalis est: nam si
+            <lb ed="#V" n="69"/>quis contemptu legis, &amp; quasi eam nihili faciens
+            <lb ed="#V" n="70"/>acsi non esset lata absque defectu peccata
+            venia<lb ed="#V" n="71" break="no"/>lia committeret, profecto mortaliter delinqueret.
+            <lb ed="#V" n="72"/>Sed nota, contemptu legis: intelligo enim
+            con<lb ed="#V" n="73" break="no"/>temptu totius, hoc est legis simpliciter, vt
+            Caie<lb ed="#V" n="74" break="no"/>tanus bene (quantum coniicio) adnotauit in
+            sum<lb ed="#V" n="75" break="no"/>ma verb. Contemptus. Nam si quis venialiter
+            pec<lb ed="#V" n="76" break="no"/>cat solum contemnens legem in hac particula
+            <lb ed="#V" n="77"/>ac si non esset lex de mendacio iocoso vitando,
+            <lb ed="#V" n="78"/>non auderem ad peccatum mortale
+            condenna<lb ed="#V" n="79" break="no"/>re, nisi forsan ratione eminentis periculi, dum
+            <lb ed="#V" n="80"/>omnia venialia contemnerentur. Nam, vt ait in
+            <lb ed="#V" n="81"/>regula August. Qui minora contennunt, in
+            ma<lb ed="#V" n="82" break="no"/>iora paulatim defluunt. Imo qui illa ratione
+            con<lb ed="#V" n="83" break="no"/>temptu legis consilia eius abijceret, peccaret
+            <lb ed="#V" n="84"/>mortaliter. Quin ctiam &amp; religiosi monachi, qui
+            <lb ed="#V" n="85"/>suae religionis conptemptu &amp; legem silentij, vel
+            <lb ed="#V" n="86"/>abstinentiae temere &amp; sine fraeno infringerent,
+            <lb ed="#V" n="87"/>quamuis illa per se non obligarent ad culpam,
+            <lb ed="#V" n="88"/>mortaliter peccarent.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1065">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Poenitentia non est sine
+            <lb ed="#V" n="90"/>actuali displicentia peccatorum: sed peccata
+            ve<lb ed="#V" n="91" break="no"/>nialia possunt dimitti sine eorum displicentia,
+            <lb ed="#V" n="92"/>sicut patet in eo, qui dormiens occideretur propter
+            <lb ed="#V" n="93"/>Christum, statim enim in caelum euolaret, quod si
+            ma<lb ed="#V" n="94" break="no"/>neret in venialibus facere non posset: ergo
+            pec<lb ed="#V" n="95" break="no"/>cata venialia remittuntur sine poenitentia.
+            Re<lb ed="#V" n="96" break="no"/>spondet Diuus Thomas, quod passio pro Christo
+            <lb ed="#V" n="97"/>perpessa: quia vt supra dictum est, obtinet vim
+            <lb ed="#V" n="98"/>baptismi, hominem purgat ab omni culpa &amp;
+            <lb ed="#V" n="99"/>veniali, &amp; mortali, nisi actualiter voluntate
+            pec<lb ed="#V" n="100" break="no"/>cato inueniret inhaerentem. Hic S. Thom. docere
+            <lb ed="#V" n="101"/>videtur, quod dormiens occisus pro Christo, si dum
+            <lb ed="#V" n="102"/>ibat dormitum non habebat actualem
+            complacen<lb ed="#V" n="103" break="no"/>tiam aut pro positum peccati, plenissimam
+            ob<lb ed="#V" n="104" break="no"/>tinet omnium veniam tam venialium, quam
+            mor<lb ed="#V" n="105" break="no"/>talium, co quod martvrium habet vim baptismi.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1105">
+            Vn<lb ed="#V" n="106" break="no"/>de sicut supra dist. 5. declarantes cap. Maiores,
+            <lb ed="#V" n="107"/>de baptismo &amp; eius effectu, diximus quod
+            dormien<lb ed="#V" n="108" break="no"/>tes &amp; amentes baptizandi sunt, &amp; tunc obtinent
+            <lb ed="#V" n="109"/>remissionem omnium peccatorum, ita hic
+            vide<lb ed="#V" n="110" break="no"/>tur asserere S. Thom de martyrio: nam
+            innocen<lb ed="#V" n="111" break="no"/>tes ab Herode occisi etiam si essent in
+            circun<lb ed="#V" n="112" break="no"/>cisi, iustificati sunt perinde acsil modo
+            baptizen<lb ed="#V" n="113" break="no"/>tur. Qui autem ve it tenere opinionem hanc,
+            <lb ed="#V" n="114"/>dicere debet necessarium esse, vt tales dum
+            <lb ed="#V" n="115"/>irent dormitum si erant in peccato mortali
+            ca<lb ed="#V" n="116" break="no"/>reret obice illius, ad quod non sufficeret,
+            <lb ed="#V" n="117"/>quod neutraliter se haberent, hoc est, neque
+            <lb ed="#V" n="118"/>haberent complacentiam, neque vllam
+            di<lb ed="#V" n="119" break="no"/>splicentiam peccati: nam vt illic articu.
+            septi<lb ed="#V" n="120" break="no"/>mo, &amp; duodecimo, contra Caietanum
+            dispu<lb ed="#V" n="121" break="no"/>tauimus, aliqua displicentia requiritur, vt
+            sal<lb ed="#V" n="122" break="no"/>tem sit attritio ad tollendum obicem, vt
+            ba<lb ed="#V" n="123" break="no"/>ptismus culpam deleat. Et qui hanc saltem
+            <lb ed="#V" n="124"/>non haberet, arbitror quod neque fi pro
+            <lb ed="#V" n="125"/>Christo occideretur, obtineret.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1151">
+            Et ideo
+            post<lb ed="#V" n="126" break="no"/>quam ille dormiens non habuit effectum
+            po<lb ed="#V" n="127" break="no"/>sitiuum martirii, non est eius martyrio plus
+            <lb ed="#V" n="128"/>tri buendum quam baptismo, cuius vicem
+            <pb ed="#V" n="282-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>gerit. Quanquam hic Caietanus plus ei
+            tri<lb ed="#V" n="2" break="no"/>buit, dicens, quod si dum iret dormitum
+            ha<lb ed="#V" n="3" break="no"/>beret propositum mentiendi iocose, illud
+            <lb ed="#V" n="4"/>etiam veniale peccatum remitteretur ei per
+            <lb ed="#V" n="5"/>martyrium, propter plenistimum eius
+            priui<lb ed="#V" n="6" break="no"/>Iegium, &amp; tamen non remitteretur, si
+            dor<lb ed="#V" n="7" break="no"/>miens baptizaretur: illud tamen priuilegium
+            <lb ed="#V" n="8"/>ego non facile credam. Alij discipuli Sancti Thomae.
+            <lb ed="#V" n="9"/>non tantum tribuunt martyrio dormientis, quam
+            <lb ed="#V" n="10"/>baptismo: imo aiunt, quod dormiens, occisus
+            <lb ed="#V" n="11"/>pro Christo, si esset in peccato mortali
+            quan<lb ed="#V" n="12" break="no"/>quam esset attritus sufficienter ad baptismum,
+            <lb ed="#V" n="13"/>nihilominus per martvrium non obtineret
+            ve<lb ed="#V" n="14" break="no"/>niam. Et ratio eorum est, qua martyrium est
+            <lb ed="#V" n="15"/>actus charitatis, &amp; illa attritio non est actus
+            <lb ed="#V" n="16"/>charitatis, nec deuotio martyrii. Et ideo
+            plos<lb ed="#V" n="17" break="no"/>sant Sanctum Thomam dicentes, intelligere,
+            <lb ed="#V" n="18"/>quod si qui occiditur, est in charitate, per mat
+            <lb ed="#V" n="19"/>tytium remittentur ei peccata venialia Et
+            opi<lb ed="#V" n="20" break="no"/>nio probabilis, sed tamen puto plus sentire
+            San<lb ed="#V" n="21" break="no"/>ctum Thomam postquam martyrium in hoc
+            <lb ed="#V" n="22"/>casu aequiparatur baptismo. Vnde sicut
+            Inno<lb ed="#V" n="23" break="no"/>centibus occisis ab Herode martyrium profuit
+            <lb ed="#V" n="24"/>sine actu charitatis ex priuilegio martyrii: ita
+            <lb ed="#V" n="25"/>forte &amp; dormientibus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1219">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Peccata venia lia
+            opponun<lb ed="#V" n="27" break="no"/>tur feruori charitatis, vt L. 2q 89. dictum est:
+            <lb ed="#V" n="28"/>sed vnum oppositorum tollitur per aliud: ergo
+            <lb ed="#V" n="29"/>per feruorem charitatis absque vlla displ centia
+            <lb ed="#V" n="30"/>Bt remisso venialium. Respondetur, quod
+            fer<lb ed="#V" n="31" break="no"/>uor charitatis includit virtualiter poenitentiam,
+            <lb ed="#V" n="32"/>non quidem omnis feruor respectu omnium
+            <lb ed="#V" n="33"/>venialium, sed eo modo, quo proxime contra
+            <lb ed="#V" n="34"/>ocotum &amp; Durandum expositum est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a36py6-Dd1e1244">
+          <head xml:id="ddsliv-a36py6-Hd1e1246">Articulus 2</head>
+          <head xml:id="ddsliv-a36py6-Hd1e1248" type="question-title">Utrum ad remissionem venialium requiratur gratiae infusio</head>
+          <p xml:id="ddsliv-a36py6-d1e1251">
+            <lb ed="#V" n="35"/>ARTICVLVS. II.
+            <lb ed="#V" n="36"/>Vtrum ad remissonem venialium requiratur
+            <lb ed="#V" n="37"/>gratia infusio.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1260">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="initial"/> Vm remissio peccati
+            iustifi<lb ed="#V" n="39" break="no"/>cationem, quae fit per gratiam
+            <lb ed="#V" n="40"/>significare videatur, congrue
+            <lb ed="#V" n="41"/>quaeritur, vtrum ad
+            remissio<lb ed="#V" n="42" break="no"/>nem etiam venialium
+            requira<lb ed="#V" n="43" break="no"/>tur infusio gratiae. Ad quod
+            <lb ed="#V" n="44"/>respondetur duabus
+            conclu<lb ed="#V" n="45" break="no"/>sionibus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1281">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Prima. Ad remissionem venialium non
+            re<lb ed="#V" n="47" break="no"/>quiritur, vt habitus gratiae infundatur, sed
+            suf<lb ed="#V" n="48" break="no"/>ficit motus eius, &amp; charitatis. Probatur, quia
+            <lb ed="#V" n="49"/>vnumquodque per suum contrarium tollitur:
+            pecca<lb ed="#V" n="50" break="no"/>tum autem veniale non est contrarium habitua
+            <lb ed="#V" n="51"/>Ii gratiae vel charitati, sed tantum retardat, &amp;
+            <lb ed="#V" n="52"/>tepefacit eius actum, licet non contra Deum:
+            <lb ed="#V" n="53"/>ergo ad remissionem non requiritur infusio
+            no<lb ed="#V" n="54" break="no"/>ui habitus, qui prius fuerat infusus. Et
+            confirma<lb ed="#V" n="55" break="no"/>tur. Peccatum veniale in eo, qui est in gratia,
+            <lb ed="#V" n="56"/>nec tollit habitum gratiae nec illum minuit: ergo
+            <lb ed="#V" n="57"/>pari ratione ad hoc, quod idem peccatum
+            remit<lb ed="#V" n="58" break="no"/>tatur, non requiritur nouae gratiae infusio.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1314">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Quandocunque de nouo
+            <lb ed="#V" n="60"/>gratia infunditur, peccata venialia
+            remittun<lb ed="#V" n="61" break="no"/>tur. Probatur: quia in habentibus liberum
+            arbi<cb ed="#V" n="b"/><lb ed="#V" n="62" break="no"/>trium, in quibus solis possunt esse venialia pes
+            <lb ed="#V" n="63"/>caca, non contingit infusio gratiae sine actuali
+            <lb ed="#V" n="64"/>motu liberi arbitrij in Deum &amp; in peccata:
+            ta<lb ed="#V" n="65" break="no"/>lis autem motus charitatis sufficit ad
+            venia<lb ed="#V" n="66" break="no"/>lium peccatorum remissionem.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1336">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Circa primam conclusionem dubiolum est
+            <lb ed="#V" n="68"/>paruum, verum remissio venialium fieri possit
+            <lb ed="#V" n="69"/>non solum absque infusione nouae gratiae, verum
+            <lb ed="#V" n="70"/>x absque illo cius augmento. Paludanus nanque
+            <lb ed="#V" n="71"/>dist. 16. quaest. prima, articulo secundo, ait
+            abs<lb ed="#V" n="72" break="no"/>que vllo augmento gratiae fieri posse: nam
+            pec<lb ed="#V" n="73" break="no"/>catum veniale potest remitti per actum
+            chari<lb ed="#V" n="74" break="no"/>tatis remistiorem, quam sit habitus: &amp;
+            secun<lb ed="#V" n="75" break="no"/>dum Sanct. Thom. 2. 2. quaest. 23. articul. 6. ba.
+            <lb ed="#V" n="76"/>bitus charitatis non augetur per remistiores
+            <lb ed="#V" n="77"/>actus. Et confirmatur, quia si peccatum ventale
+            <lb ed="#V" n="78"/>non diminuit habitum gratiae, vt hic ait Sanct.
+            <lb ed="#V" n="79"/>Thom. fit vt neque eius remissio fiat per actum
+            <lb ed="#V" n="80"/>augentem habitum.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1370">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Nihilominus respondetur, non posse fiert
+            <lb ed="#V" n="82"/>huiusmodi remissionem sine augmento pi atie
+            <lb ed="#V" n="83"/>in genere gratiae. Et ratio est, quia non potest
+            <lb ed="#V" n="84"/>fieri sine actu charitatis: omnis autem
+            huius<lb ed="#V" n="85" break="no"/>modi actus est meritonius: ergo per ipsum
+            acce<lb ed="#V" n="86" break="no"/>ptatur homo ad maiorem gloriam: per gratiam
+            <lb ed="#V" n="87"/>vero formaliter homo acceptatur ad gloriamz
+            <lb ed="#V" n="88"/>ergo fit tum maior acceptatio, atque adeo
+            ma<lb ed="#V" n="89" break="no"/>ior gratia in genere gratiae. Vnde D. Thomas
+            <lb ed="#V" n="90"/>solum ait charitatem non augeri per actus
+            re<lb ed="#V" n="91" break="no"/>missiores. Et ratio est, quoniam charstas est
+            <lb ed="#V" n="92"/>habitus voluntatis operatiuus, ex quo elicitur
+            <lb ed="#V" n="93"/>actus. Et in naturalibus calidum non
+            auge<lb ed="#V" n="94" break="no"/>tur per agens remissius, sed gratia non est
+            ha<lb ed="#V" n="95" break="no"/>bitus potentiae, sed acceptatio ad glotiaui:
+            <lb ed="#V" n="96"/>quare stat non augeri charitatem, &amp; tamen
+            <lb ed="#V" n="97"/>augeri gratiam. Scotus autem, qui tenet
+            <lb ed="#V" n="98"/>charitatem, &amp; gratiam esse idem,
+            consequen<lb ed="#V" n="99" break="no"/>ter ait distinctio. 16 &amp; 21. quod gratia non
+            au<lb ed="#V" n="100" break="no"/>getur per quemlibet actum. Secus in via S.
+            <lb ed="#V" n="101"/>Thomae. Et ideo ad confirmationem
+            respon<lb ed="#V" n="102" break="no"/>detur, quod licet peccatum veniale non
+            mi<lb ed="#V" n="103" break="no"/>nuat habitum gratiae, nihilominus quia
+            remis<lb ed="#V" n="104" break="no"/>sio eius non fit nisi per actum meritorium, tuc
+            <lb ed="#V" n="105"/>augetur in genere gratiae. Quod addiderim,
+            <lb ed="#V" n="106"/>quia torsan qualitas illa, quae est gratia in
+            <lb ed="#V" n="107"/>genere qualitatis, non augebitur per
+            remissio<lb ed="#V" n="108" break="no"/>res actus vsque ad ingressum gloriae: quando
+            <lb ed="#V" n="109"/>tam habitus charitatis, quam gratiae per
+            mo<lb ed="#V" n="110" break="no"/>dum praemij donabuntur aequales meritis &amp;
+            <lb ed="#V" n="111"/>gloriae.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1441">
+            Secunda conclusio pluscu lum
+            habe<lb ed="#V" n="112" break="no"/>re videtur difficultatis. Nam cum per
+            pecca<lb ed="#V" n="113" break="no"/>ta venialia non opponatur obex gratiae,
+            po<lb ed="#V" n="114" break="no"/>teit quis vere dolere de mortalibus manente
+            <lb ed="#V" n="115"/>venialium complacentia: &amp; tunc remittuntur
+            <lb ed="#V" n="116"/>mortalia sine venialibus. Respondetur hoc
+            <lb ed="#V" n="117"/>minime D. Thom. negare: quia per gratiae
+            <lb ed="#V" n="118"/>infusionem non deletur peccatum, cui
+            vo<lb ed="#V" n="119" break="no"/>Iuntas adhaeret. Sed loquitur vbi non
+            opponi<lb ed="#V" n="120" break="no"/>tur obex, &amp; dum regulariter hominem
+            pecca<lb ed="#V" n="121" break="no"/>torum suorum poenitet: nam secundum
+            com<lb ed="#V" n="122" break="no"/>munem vsum dum quis conteritur, omnium
+            <lb ed="#V" n="123"/>poenitet peccatorum nullum excipiens.
+            Qua<lb ed="#V" n="124" break="no"/>re illa poenitentia tunc omnia venjalia ctiam
+            <lb ed="#V" n="125"/>oblita delet, propterea quod non est solum
+            poe<pb ed="#V" n="283-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>nitentia virtualis, sed etiam formalis &amp; actualis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1478">
+            <lb ed="#V" n="2"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum Sanct. Thomae est.
+            <lb ed="#V" n="3"/>Effectus non est sine propria causa: sed propria
+            <lb ed="#V" n="4"/>causa remissionis peccatorum elt gratia, non
+            <lb ed="#V" n="5"/>enim ex meritis propriis peccata remittuntur,
+            <lb ed="#V" n="6"/>iuxta illud ad Ephes. 2. Deus qui diues est in
+            <lb ed="#V" n="7"/>misericordia propter nimiam charitatem suam,
+            <lb ed="#V" n="8"/>qua dilexit nos, cum essemus mortut peccatis,
+            <lb ed="#V" n="9"/>conuiuificauit nos Christo, cuius gratia falui
+            <lb ed="#V" n="10"/>estis: ergo sine gratiae infusione non
+            remittun<lb ed="#V" n="11" break="no"/>tur venialia.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1503">
+            Respondetur concesso
+            antece<lb ed="#V" n="12" break="no"/>denti: scilicet, quod etiam venialium
+            remis<lb ed="#V" n="13" break="no"/>sio est estectus gratiae. Sed negatur
+            consequen<lb ed="#V" n="14" break="no"/>tia, dum infertur requiri infusionem nouae gratia
+            <lb ed="#V" n="15"/>tiae: nam sufficit nouus actus a praeexistente
+            <lb ed="#V" n="16"/>gratia &amp; charitate elicitus.
+            <lb ed="#V" n="17"/>secundo arguitur. Peccata venialia
+            remittun<lb ed="#V" n="18" break="no"/>tur sine poenitentia sed in poenitentia
+            insundi<lb ed="#V" n="19" break="no"/>tur gratia sicut per alia sacramenta nouae
+            le<lb ed="#V" n="20" break="no"/>gist ergo venialia sine infusione gratiae non re
+            <lb ed="#V" n="21"/>mittuntur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1528">
+            Respondetur, praemissas argumenti
+            <lb ed="#V" n="22"/>in aequiuoco laborare. Veniale enim peccatum
+            <lb ed="#V" n="23"/>licet nunquam remittatur sine actu
+            poeniten<lb ed="#V" n="24" break="no"/>tiae explicito, vel implicito, formali, vel
+            virtua<lb ed="#V" n="25" break="no"/>li, vt expositum est, potest tamen remitti sine
+            <lb ed="#V" n="26"/>poenitentae sacramento, quod absolutione
+            sa<lb ed="#V" n="27" break="no"/>cerdotis perficitur. Et ideo non sequitur quod
+            <lb ed="#V" n="28"/>requiratur gratiae infusio: nam licet
+            infunda<lb ed="#V" n="29" break="no"/>tur per quodlibet sacramentum, non tamen
+            <lb ed="#V" n="30"/>per quemlibet actum virtutis.
+            <lb ed="#V" n="31"/>Hic animaduertito modum theologum
+            lo<lb ed="#V" n="32" break="no"/>quendi Diui Thomae: non enim appellat
+            gratia<lb ed="#V" n="33" break="no"/>niae infusionem dum augetur, sed dum primo
+            <lb ed="#V" n="34"/>infunditur: nam tunc homo fit gratus,
+            postmo<lb ed="#V" n="35" break="no"/>dum vero fit gratior. Quapropter cum actus
+            <lb ed="#V" n="36"/>virtutis ex natura sua praesupponat gratiam!
+            <lb ed="#V" n="37"/>nam qui non procedit ex gratia &amp; charitate,
+            <lb ed="#V" n="38"/>non est simpliciter actus virtutis, ait, quod non
+            <lb ed="#V" n="39"/>in quolibet actu virtutis infunditur gratia, sed
+            <lb ed="#V" n="40"/>augetur, nisi in actu poenitentir, quando
+            recipi<lb ed="#V" n="41" break="no"/>tur prima.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1574">
+            At vero quia sacramentum quantum
+            <lb ed="#V" n="42"/>est de se, id est, qua ratione est sacramentum, est
+            <lb ed="#V" n="43"/>causa gratiae: ait quod in quolibet sacramento
+            in<lb ed="#V" n="44" break="no"/>funditut gratia. Accidit enim sacramen: o, vt
+            <lb ed="#V" n="45"/>suscipiens habeat gratiam, alias conserret
+            pri<lb ed="#V" n="46" break="no"/>mam. Quod si arguas, Sacramentum
+            cu<lb ed="#V" n="47" break="no"/>charistiae genere suo praesupponere gratiam,
+            <lb ed="#V" n="48"/>quia est sacramentum viuentium, respondetur
+            <lb ed="#V" n="49"/>quod dicitur infundere gratiam, non solum quia il
+            <lb ed="#V" n="50"/>Iam auget si inueniat, sed quia illud augmentum
+            <lb ed="#V" n="51"/>est nouum genus gratiae: scilicet, ad nouum effe
+            <lb ed="#V" n="52"/>cum, puta ad spiritualem nutritionem. Et sic
+            <lb ed="#V" n="53"/>de caeteris sacramentis sentiendum. Tertio
+            <lb ed="#V" n="54"/>arguitur. Peccatum veniale maculam quandam
+            <lb ed="#V" n="55"/>animae infert: macula autem non aufertur nisi
+            <lb ed="#V" n="56"/>per gratiam, quae est specialis animi decor:
+            ve<lb ed="#V" n="57" break="no"/>nialia ergo non nisi per gratiae infusionem
+            re<lb ed="#V" n="58" break="no"/>mittuntur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1613">
+            Negatur consequentia. Enimuero
+            <lb ed="#V" n="59"/>sicut in corpore contingit esse maculam
+            dupli<lb ed="#V" n="60" break="no"/>citer: vno modo per omnimodam priuationem
+            <lb ed="#V" n="61"/>cius, quoad decorem exigitur, vt coloris, aut
+            <lb ed="#V" n="62"/>debitae membrorum proportionis: &amp; altero per
+            <lb ed="#V" n="63"/>superinductionem alicuius impedientis
+            deco<lb ed="#V" n="64" break="no"/>rem, puta, luti, aut pulueris: ita ctiam animae
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>inducitur macula vno modo per priuationem
+            <lb ed="#V" n="66"/>decoris gratiae per peccatum mortale, altero
+            <lb ed="#V" n="67"/>per inclinationem affectus inordinatam ad
+            <lb ed="#V" n="68"/>aliquod temporale citra expulsionem gratiae,
+            <lb ed="#V" n="69"/>quod fit per peccatum ventale, quae quidem
+            <lb ed="#V" n="70"/>simpliciter non est macula, sed secundum quid,
+            <lb ed="#V" n="71"/>vt ait Sanctus Thom. 1. 2. quaest. 89. artic. 1. Et
+            <lb ed="#V" n="72"/>ideo ad tollendum peccatum mortale
+            necessa<lb ed="#V" n="73" break="no"/>ria est infusio gratiae, sed ad tollendum
+            venta<lb ed="#V" n="74" break="no"/>lia sat est elicere actum ex praecedenti gratia,
+            <lb ed="#V" n="75"/>per quam remoueatur illa inordinata adhae sio
+            <lb ed="#V" n="76"/>ad bonum temporale.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1657">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Nota hie quemadmodum in peccato
+            venia<lb ed="#V" n="78" break="no"/>Ii non est solumn reatus ad poenam, sed quaedam
+            <lb ed="#V" n="79"/>macula contra id, quod ait supra impugnatus
+            <lb ed="#V" n="80"/>scotus ditt. 14. quaest. 1. Atque adeo hoc ita est
+            <lb ed="#V" n="81"/>verum, vt cum peccato mortali loco citato
+            <lb ed="#V" n="82"/>sermonem habens diceret, non aliud esse in
+            pec<lb ed="#V" n="83" break="no"/>cato existere, quam imputari ad poenam, vbi
+            <lb ed="#V" n="84"/>multo euidentior est macula culpae seclusa
+            poe<lb ed="#V" n="85" break="no"/>na, postmodum dist. 21. quaestio. 1. de peccato
+            <lb ed="#V" n="86"/>veniali loquens, vbi minor ratio cogebat,
+            ad<lb ed="#V" n="87" break="no"/>hibet secundam opinionem: videlicet, quod
+            <lb ed="#V" n="88"/>remissio venialis non sit omnino remissio
+            poe<lb ed="#V" n="89" break="no"/>nae, sed remissio culpae per actum charitatis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1689">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Hic ergo soluendum est dubium, an peccata
+            <lb ed="#V" n="91"/>venialia, remittantur in purgatorio quoad
+            cul<lb ed="#V" n="92" break="no"/>pam. Enimuero fm illam opinionem scoti, quod
+            <lb ed="#V" n="93"/>remisso culpae non est nisi remissio poenae,
+            faci<lb ed="#V" n="94" break="no"/>lis est affirmatiua responsio: nam cum peccato
+            <lb ed="#V" n="95"/>veniali non debeatur poena nisi temporalis,
+            so<lb ed="#V" n="96" break="no"/>lutio illius in purgatorio esset solutio poenae.
+            <lb ed="#V" n="97"/>Quinuero eadem ratione infert Scotus posse
+            <lb ed="#V" n="98"/>veniale in inferno remitti. Attamen licet illa
+            <lb ed="#V" n="99"/>sua opinio gratis concederetur, non est par
+            ran<lb ed="#V" n="100" break="no"/>tio, quia cum in inferno illa poena sit inimici
+            <lb ed="#V" n="101"/>Dei, nunquam acceptatur ad perfectam solutio
+            <lb ed="#V" n="102"/>uem, sicut illa, quae est in purgatorio.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1721">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Hoc tamen prae termisso, quia euidenter
+            re<lb ed="#V" n="104" break="no"/>probatum est, remittere poenam esse
+            remitte<lb ed="#V" n="105" break="no"/>re culpam, dubium restat, quod Sententiarius
+            <lb ed="#V" n="106"/>distin. 21. iuxta ordinem Magistri disputat,
+            <lb ed="#V" n="107"/>quomodo possit remitti in purgatorio.
+            Suppo<lb ed="#V" n="108" break="no"/>nimus enim ex supra dictis, quod cum
+            venia<lb ed="#V" n="109" break="no"/>lia non obstent gratiae, potest homo in
+            gratia<lb ed="#V" n="110" break="no"/>tia Dei ab hac vita decedere cum peccatis
+            ve<lb ed="#V" n="111" break="no"/>nialibus. Quamuis, vt D. Thom. eadem distinct.
+            <lb ed="#V" n="112"/>quaest. 1. art. 2. refert, non defuerint qui hoc
+            ne<lb ed="#V" n="113" break="no"/>gauerint dicentes, quod gratia ipsa finalis cul¬i
+            <lb ed="#V" n="114"/>pas purgat veniales, eo quod tunc extinguitur
+            <lb ed="#V" n="115"/>concupiscentia. Quare in hac vita, nempe, in
+            <lb ed="#V" n="116"/>exitu, omnia dimittuntur. Haec autem
+            opi<lb ed="#V" n="117" break="no"/>nio, vt illic ait Sanct. Thom. friuola est, quia
+            <lb ed="#V" n="118"/>venialis culpa, vt dictum est, non remittitur
+            <lb ed="#V" n="119"/>nisi per sacramentum, aut sacramentale
+            ali<lb ed="#V" n="120" break="no"/>quod, aut per actum charitatis. Sunt autem
+            <lb ed="#V" n="121"/>quamplurimi, qui absque istorum aliquo
+            mo<lb ed="#V" n="122" break="no"/>riuntur: nempe, dormientes, aut subito, aut
+            <lb ed="#V" n="123"/>cum complacentia aliquorum venialium.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1771">
+            <lb ed="#V" n="124"/>Item Christos Matthae. 12. dicens peccatum
+            <lb ed="#V" n="125"/>in Spiritum sanctum non remitti in hoc
+            secu<lb ed="#V" n="126" break="no"/>lo nec in suturo, insinuat a contrario sensu
+            ali<lb ed="#V" n="127" break="no"/>qua remitti in futuro. Vnde Gregorius a. libr.
+            <lb ed="#V" n="128"/>dialogorun, ait aliqua leuia peccata in alio
+            se<pb ed="#V" n="283-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>culto dimitti: quod non potest intelligi solum
+            <lb ed="#V" n="2"/>quantum ad poenas: nam illo modo etiam gratia
+            <lb ed="#V" n="3"/>uia mortalia illic expurgantur. Quare eandem
+            <lb ed="#V" n="4"/>sententiam tenet in eadem distinct. Magister.
+            <lb ed="#V" n="5"/>Altero ergo duorum modorum dicendum est:
+            <lb ed="#V" n="6"/>scilicet, vel quod in primo ingressu purgatorij
+            <lb ed="#V" n="7"/>per illum actum elicitum charitatis, qui durat
+            <lb ed="#V" n="8"/>toto tempore purgatorii, remittuntur omnia
+            <lb ed="#V" n="9"/>venialia etiam si in complacentia eorum
+            ho<lb ed="#V" n="10" break="no"/>mo decesserit: quoniam illa tunc charitas
+            ra<lb ed="#V" n="11" break="no"/>tione status, quia firma est, &amp; inuertibilis ad
+            <lb ed="#V" n="12"/>malum, &amp; ab omni concupiscentia libera,
+            vir<lb ed="#V" n="13" break="no"/>tualis est poenitentia omnium venialium. Et
+            <lb ed="#V" n="14"/>hanc solutionem tangit S. Tho. q. 7. de malo,
+            <lb ed="#V" n="15"/>artic. 12. Vel, quod multo verisimilius est
+            dicen<lb ed="#V" n="16" break="no"/>dum, quod per actum charitatis, &amp; patientiae
+            <lb ed="#V" n="17"/>continuatum illo tempore, quo veniale punitur,
+            <lb ed="#V" n="18"/>remittitur culpa: nam est actus neo placens &amp;
+            <lb ed="#V" n="19"/>ad remissionem accommodatissimus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1828">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Et argumentum in contrarium fieri solitum:
+            <lb ed="#V" n="21"/>scilicet, quod in purgatorio nullum potest esse
+            <lb ed="#V" n="22"/>meritum, eo quod illic existentes iam sunt
+            <lb ed="#V" n="23"/>extra viam, ac perinde extra statum merendi,
+            <lb ed="#V" n="24"/>aut demerendi probe respondet S. Thom. loco
+            <lb ed="#V" n="25"/>citato in 4. quod illic nullum esse potest
+            meri<lb ed="#V" n="26" break="no"/>tum augmenti gratiae, aut gloriae: hoc enim est
+            <lb ed="#V" n="27"/>viatoribus proprium. Attamen cum sit inibi
+            <lb ed="#V" n="28"/>actus charitatis, nil obstat quominus sit
+            remis<lb ed="#V" n="29" break="no"/>sorius venialis culpae, per quam neque gratia
+            <lb ed="#V" n="30"/>augetur, neque gloria.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a36py6-Dd1e1856">
+          <head xml:id="ddsliv-a36py6-Hd1e1858">Articulus 3</head>
+          <head xml:id="ddsliv-a36py6-Hd1e1860" type="question-title">Utrum peccata venialia remittantur per aquam benedictam et alia sacramentalia</head>
+          <p xml:id="ddsliv-a36py6-d1e1863">
+            <lb ed="#V" n="31"/>ARTICVLVS. III.
+            <lb ed="#V" n="32"/>Vtrum peccata venialia remittantur per aquam
+            <lb ed="#V" n="33"/>benedictam &amp; alia sacramentalia.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1872">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="initial"/> Irca alias causas, quibus
+            ve<lb ed="#V" n="35" break="no"/>nialia remittuntur,
+            quaeri<lb ed="#V" n="36" break="no"/>tur de sacramentalibus. Et
+            <lb ed="#V" n="37"/>respondet Diuus Thom. per
+            <lb ed="#V" n="38"/>hanc conclusionem. Triplici
+            <lb ed="#V" n="39"/>ratione quidpiam contingit
+            <lb ed="#V" n="40"/>esse causa remissionis
+            ve<lb ed="#V" n="41" break="no"/>nialium peccatorum.
+            Suppo<lb ed="#V" n="42" break="no"/>nitur enim ex supra dictis ad huiusmodi
+            remis<lb ed="#V" n="43" break="no"/>sionem nullius exigi nouae gratiae infusionem,
+            <lb ed="#V" n="44"/>sed sufficere actum ex gratia, procedentem, quo
+            <lb ed="#V" n="45"/>quis feruore aliquo in Deum moueatur, qui
+            <lb ed="#V" n="46"/>sit vel actualis vel virtualis poenitentia. Primo
+            <lb ed="#V" n="47"/>ergo modo remittuntur venialia per gratiae
+            <lb ed="#V" n="48"/>infusionem non opponitur obex, vt supra
+            ex<lb ed="#V" n="49" break="no"/>positum est. Secundo modo per aliqualem
+            <lb ed="#V" n="50"/>motum detestationis peccatorum. Et hoc
+            pa<lb ed="#V" n="51" break="no"/>cto tria ad hoc possunt concurrere, scilicet,
+            con<lb ed="#V" n="52" break="no"/>festio generalis, tunsio pectoris, &amp; oratio
+            domi<lb ed="#V" n="53" break="no"/>nica: nam tunsio illa gestus est poenitentis, &amp;
+            <lb ed="#V" n="54"/>in oratione dominica adhibetur petitio, vt
+            di<lb ed="#V" n="55" break="no"/>mittantur nobis debita nostra. Tertio modo
+            <lb ed="#V" n="56"/>remittuntur per motum reuerentiae in Deum,
+            <lb ed="#V" n="57"/>&amp; ad res diuinas. Et hoc modo remittuntur
+            <lb ed="#V" n="58"/>per bene dict ionem Episcopi, per aspersionem
+            <lb ed="#V" n="59"/>aquae lustralis, per quamlibet sacramentalem
+            <lb ed="#V" n="60"/>vnctionem. qualis lit in confirmatione, &amp; in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="61"/>collatione ordinum, &amp; per orationem
+            publi<lb ed="#V" n="62" break="no"/>cam ecclesiae ad id institutam, quales sunt
+            col<lb ed="#V" n="63" break="no"/>lectae multae in missa. Imo, vt supra diximus,
+            <lb ed="#V" n="64"/>secundum aliquos: per ingressum etiam is
+            <lb ed="#V" n="65"/>templum consecratum.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1947">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio haec Sanct. Thomae non solum
+            <lb ed="#V" n="67"/>concessio est generalis doctorum, verum &amp;
+            <lb ed="#V" n="68"/>sanctionibus moreque &amp; vsu ecclesiae celebrata,
+            <lb ed="#V" n="69"/>Vnde versus. Orans, tinctus, edens, confessus,
+            <lb ed="#V" n="70"/>dans, benedicens. Orans: scilicet, oratione
+            do<lb ed="#V" n="71" break="no"/>minica. Tinctus (aqua benedicta.) Edens
+            <lb ed="#V" n="72"/>(Eucharistiam.) Confessus, confessione
+            gene<lb ed="#V" n="73" break="no"/>rali. Dans ( eleemosynam.) Benedicens
+            <lb ed="#V" n="74"/>( Episcopus.) Sed iis omnibus generale est,
+            <lb ed="#V" n="75"/>vt nullum eorum veniale remittat, si
+            oppona<lb ed="#V" n="76" break="no"/>tur obex, vt Sanct. Thom. docet in solutione
+            <lb ed="#V" n="77"/>secundi argumenti, quod est hoc. Quodlibet
+            <lb ed="#V" n="78"/>horum sacramentalium candem relationem
+            <lb ed="#V" n="79"/>habet ad omne veniale peccatum: ergo qua
+            <lb ed="#V" n="80"/>ratione vnum dimittitur, dimittuntur omnia.
+            <lb ed="#V" n="81"/>Et respondet, per quodcunque istorum cuncta
+            <lb ed="#V" n="82"/>remitti praeter illa, quorum remissioni obstat
+            <lb ed="#V" n="83"/>obex voluntatis eis inhaerentis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e1991">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tamen est circa primum modum,
+            <lb ed="#V" n="85"/>vtrum sola infusio gratiae quomodocunque
+            <lb ed="#V" n="86"/>fiat, per se absque actu charitatis suscipientis
+            <lb ed="#V" n="87"/>remittat venialia omnia. Et quaeritur propter
+            <lb ed="#V" n="88"/>sacramenta, vtrum ex opere operato
+            remit<lb ed="#V" n="89" break="no"/>tant omnia venialia. Caietanus enim hic ait,
+            <lb ed="#V" n="90"/>duo requiri ad remissionem venialium: scilicet,
+            <lb ed="#V" n="91"/>gratiam, siue quae tunc infundatur, huc quae
+            <lb ed="#V" n="92"/>infusa fuerit, &amp; actualem vsum eius &amp;
+            mo<lb ed="#V" n="93" break="no"/>tum. Et ita visus est dicere Sanct. Thom,
+            ar<lb ed="#V" n="94" break="no"/>ticulo praecedenti, videlicet, quod quia in
+            <lb ed="#V" n="95"/>adultis non infunditur gratia sine motu liberi
+            <lb ed="#V" n="96"/>arbitrij propterea talis infusio remittit
+            venia<lb ed="#V" n="97" break="no"/>lia. Et supra quaest. 79. artic. a. dicit per
+            eu<lb ed="#V" n="98" break="no"/>charistiam remitti venialia, tum quia datur
+            <lb ed="#V" n="99"/>per modum refectionis, tum etiam quia per
+            il<lb ed="#V" n="100" break="no"/>lud sacramentum excitatur deuotio charitatis,
+            <lb ed="#V" n="101"/>cui venialia contrariantur. In praesentiarum
+            <lb ed="#V" n="102"/>tamen solum dicit, infusionem gratiae
+            suffice<lb ed="#V" n="103" break="no"/>re ad remissionem Et est argumentum de
+            om<lb ed="#V" n="104" break="no"/>nibus sacramentis, quod cum per se habeant
+            <lb ed="#V" n="105"/>infundere gratiam non opponenti obicem, quae
+            <lb ed="#V" n="106"/>sufficit ad remissionem omnium mortalium,
+            <lb ed="#V" n="107"/>fortiori ratione remittant per se omnia
+            venia<lb ed="#V" n="108" break="no"/>Iia secluso merito actus suscipientis.
+            Quan<lb ed="#V" n="109" break="no"/>quam in eucharistia, vt loco nunc citato
+            vidi<lb ed="#V" n="110" break="no"/>mus, sit peculiaris ratio ad id accommoda. Et
+            <lb ed="#V" n="111"/>ideo eucharistia singulariter definitur,
+            remit<lb ed="#V" n="112" break="no"/>tere venialia. de consecra. distinct. 2. canon.
+            <lb ed="#V" n="113"/>Cum omne crimen.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2060">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Crediderim ego, vt medium hic
+            constitua<lb ed="#V" n="115" break="no"/>mus, quod per omne sacramentum
+            remittan<lb ed="#V" n="116" break="no"/>tur omnia venialia solo illo actu concurrente,
+            <lb ed="#V" n="117"/>quo quis illud suscipit, quanquam non
+            con<lb ed="#V" n="118" break="no"/>currat alius actus dilectionis. Et illud est vsus
+            <lb ed="#V" n="119"/>gratiae, nam si per sumptionem aquae
+            benedi<lb ed="#V" n="120" break="no"/>dae, quia per illum actum homo reueretur rem
+            <lb ed="#V" n="121"/>diuinam, suscipit remissionem venialium,
+            mul<lb ed="#V" n="122" break="no"/>to efficacius per actum, quo suscipit
+            sacramen<lb ed="#V" n="123" break="no"/>tum. Ex quo fit, vt quodcunque
+            sacramen<lb ed="#V" n="124" break="no"/>tum quis attritus putans se esse contritum
+            su<pb ed="#V" n="284-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>scipiat remittantur Illi venialia, quorum non
+            <lb ed="#V" n="2"/>adest obex: nam illa attritio per gratiam
+            sa<lb ed="#V" n="3" break="no"/>cramentalem informata est vsus gratiae.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2096">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> De oratione dominica est tex. de poenitent.
+            <lb ed="#V" n="5"/>dist. 3. can. De quotidianis. supra citatus. Aug.
+            <lb ed="#V" n="6"/>in Enchiridio cap. 71. Et can. Tu autem. cod.
+            <lb ed="#V" n="7"/>tit. dist. 1. quem Gratianus citat Augustinum ad
+            Fe<lb ed="#V" n="8" break="no"/>licianum, cum non sit nisi Epist. 108. ad
+            Seleu<lb ed="#V" n="9" break="no"/>cianum, vbi ait. Est enim poenitentia humilium,
+            <lb ed="#V" n="10"/>&amp; bonorum fidelium poena quotidiana, in qua
+            <lb ed="#V" n="11"/>pectora contundimus dicentes, Dimitte nobis
+            <lb ed="#V" n="12"/>debita nostra, &amp;c. De confessione autem
+            gene<lb ed="#V" n="13" break="no"/>rali, quicquid Paludanus distin. 16. q. 1. dicat,
+            <lb ed="#V" n="14"/>non est textus expressus, sed ecclesiastica
+            con<lb ed="#V" n="15" break="no"/>suetudo. Hac enim de causa dicitur in Prima,
+            <lb ed="#V" n="16"/>&amp; in Completorio, &amp; a sacerdote sacrum sactu
+            <lb ed="#V" n="17"/>ro praemittitur ante gradum altaris. Sed de
+            a<lb ed="#V" n="18" break="no"/>qua bene licta est textus, de conlecra. dist. 2. ca
+            <lb ed="#V" n="19"/>non. Aquam. Et de eleemosyna eod. titu. dist. 1.
+            <lb ed="#V" n="20"/>canon. Medicinam. De alijs quamuis
+            Caie<lb ed="#V" n="21" break="no"/>tau. contendat canones citare, nullus est tamen
+            <lb ed="#V" n="22"/>ezpressus, sed antiquissimus ecclesiae vsus
+            suf<lb ed="#V" n="23" break="no"/>sieit. Hostiensis tamen est qui super capitul.
+            <lb ed="#V" n="24"/>Omnis vtriusque sexus, multa accumulat,
+            <lb ed="#V" n="25"/>De vnctionibus sacramentalibus cap. vnico.
+            <lb ed="#V" n="26"/>de sacra vnctione. habetur, quod vnctio
+            visi<lb ed="#V" n="27" break="no"/>bilis &amp; exterior signum est interioris, &amp;
+            inui<lb ed="#V" n="28" break="no"/>sibilis vnctionis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2154">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Dubium autem est de istis sacramentalibus
+            <lb ed="#V" n="30"/>quam habeant virtutem remittendi venialia.
+            <lb ed="#V" n="31"/>Quidam enim sunt, qui non aliam habere cen
+            <lb ed="#V" n="32"/>sent, quam quod deuotionem excitant ad
+            do<lb ed="#V" n="33" break="no"/>lorem venialium.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2168">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Haec videtur sententia S. Thom, in
+            solutio<lb ed="#V" n="35" break="no"/>ne primi argumenti, quod est huiusmodi.
+            Pec<lb ed="#V" n="36" break="no"/>cata venialia non remittuntur per poenitentiam
+            <lb ed="#V" n="37"/>formalem, aut virtualem, vt dictum est: sed
+            <lb ed="#V" n="38"/>aspersio aquae benedictae, benedictio episcopi,
+            <lb ed="#V" n="39"/>&amp; reliqua nullam habent rationem
+            poeniten<lb ed="#V" n="40" break="no"/>tiae: ergo non sufhciunt ad remistonem. Et
+            re<lb ed="#V" n="41" break="no"/>spondet ad minorem, quod haec efficiunt
+            re<lb ed="#V" n="42" break="no"/>mistionem venialium inquantum inclinant
+            ani<lb ed="#V" n="43" break="no"/>mum ad motum poenitentiae.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2193">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium tamen est, quod saepe qui se
+            <lb ed="#V" n="45"/>aqua lustrali aspergit, nullatenus excitatur,
+            <lb ed="#V" n="46"/>nec memoriam habet venialium, &amp; e
+            conuer<lb ed="#V" n="47" break="no"/>so si quis aquam non benedictam accipiat, quam
+            <lb ed="#V" n="48"/>putat esse benedictam: quia est in introitu
+            ec<lb ed="#V" n="49" break="no"/>clesiae, quamuis de venialium cogitat remissio.
+            <lb ed="#V" n="50"/>ne, non obtinebit per huiusmodi aspersionem
+            <lb ed="#V" n="51"/>eorum veniam. Dicendum ergo est hec
+            ha<lb ed="#V" n="52" break="no"/>bere vim remittendi venialia ex vi clauium ec
+            <lb ed="#V" n="53"/>clesix ex opere operato, vt patet ex verbis,
+            <lb ed="#V" n="54"/>quibus benedicitur aqua. Alioqui non plus
+            fa<lb ed="#V" n="55" break="no"/>ceret dicere Credo, quam Pater noster, &amp;
+            asper<lb ed="#V" n="56" break="no"/>gi aqua non benedicta, quam benedicta, nec
+            be<lb ed="#V" n="57" break="no"/>nedici ab episcopo, quam a simplici
+            sacerdo<lb ed="#V" n="58" break="no"/>te. Vnde responsio S. Thomae sic est
+            intelli<lb ed="#V" n="59" break="no"/>genda, quod ista dimittunt veniale peccatum:
+            <lb ed="#V" n="60"/>quia inclinant animam ad motum
+            poeniten<lb ed="#V" n="61" break="no"/>tiae. Non quod semper requiratur illa
+            excita<lb ed="#V" n="62" break="no"/>tio, sed quod de se ad hoc sint instituta. Quare
+            <lb ed="#V" n="63"/>illa suscipere tanquam per illum estectum ab
+            <lb ed="#V" n="64"/>ecclesia accommodata censetur actus poeniten
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>tit, quamuis in tunsione pectors, oratione
+            Do<lb ed="#V" n="66" break="no"/>minica, &amp; consestione generali expressior
+            appa<lb ed="#V" n="67" break="no"/>reat poenitentiae imago.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2252">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Quod si contra arguas Sequeretur ista
+            cen<lb ed="#V" n="69" break="no"/>senda esse secramenta, postquam ex opere
+            ope<lb ed="#V" n="70" break="no"/>rato effectum sort: unrur spiritualem, ac
+            perin<lb ed="#V" n="71" break="no"/>de subsequeretur ecclesiam posse instituere
+            sa<lb ed="#V" n="72" break="no"/>cramenta, quod sopra dit. 1. reprobauimus.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2266">
+            <lb ed="#V" n="73"/>Ad primum respondit Diuus l homas superius
+            <lb ed="#V" n="74"/>quaest. 65. art. 3. negando consequentam: quia
+            <lb ed="#V" n="75"/>ad rationem sacramenti est non qualemcunque
+            <lb ed="#V" n="76"/>effectum habere spiritualem, sed requiritur, vt
+            <lb ed="#V" n="77"/>gratiam infundat. Sed hutusmodi venialium
+            <lb ed="#V" n="78"/>remissio non exigit gratiae infusionem. Et
+            in<lb ed="#V" n="79" break="no"/>de colligitur, quod licet ecclesia non possit
+            in<lb ed="#V" n="80" break="no"/>stituere sacramenta, quia gratiam conferunt,
+            po<lb ed="#V" n="81" break="no"/>test nihilominus haec instituere sacramentalia.
+            <lb ed="#V" n="82"/>Enimuero quoniam haec peccata
+            frequentissi<lb ed="#V" n="83" break="no"/>ma sunt etiam in viris circunspectis,
+            consul<lb ed="#V" n="84" break="no"/>tum fuit, vt tam multis tamque praesentaneis re
+            <lb ed="#V" n="85"/>medijs succurratur eis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2297">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Peccata venialia inducunt
+            <lb ed="#V" n="87"/>aliquem reatum poenae temporalis, secundum
+            <lb ed="#V" n="88"/>illud. 1. Corinth. 3. Qui superaedificat lignum,
+            <lb ed="#V" n="89"/>foenum &amp; stipulam, (id est, venialia) saluus
+            <lb ed="#V" n="90"/>erit, sic tamen quasi per ignem: sed
+            huiusmo<lb ed="#V" n="91" break="no"/>di sacramentalia nullam in se habent afflict
+            io<lb ed="#V" n="92" break="no"/>nem poenae: ergo non sufhciunt remittere
+            cul<lb ed="#V" n="93" break="no"/>pam &amp; poenam. Respondetur, per quodlibet
+            <lb ed="#V" n="94"/>istorum remitti veniale quantum ad culpan
+            <lb ed="#V" n="95"/>virtute alicuius satisfactionis, aut motus
+            chari<lb ed="#V" n="96" break="no"/>tatis, aut affectionis erga diuina, vt expositum
+            <lb ed="#V" n="97"/>est. -Non autem per quodcunque remittuntur
+            <lb ed="#V" n="98"/>quoad poenam: quia hac ratione qui esset
+            pror<lb ed="#V" n="99" break="no"/>sus immunis a mortalibus, per solam
+            aspersio<lb ed="#V" n="100" break="no"/>nem aquae benedictae, aut tunsionem pectoris,
+            <lb ed="#V" n="101"/>euolaret in coelum sine transieu per
+            purgato<lb ed="#V" n="102" break="no"/>rium, quod non est concedendum. Remittitur
+            <lb ed="#V" n="103"/>ergo reatus poenae secundum quantitatem, &amp;
+            <lb ed="#V" n="104"/>proportionem feruoris charitatis, qui per
+            prae<lb ed="#V" n="105" break="no"/>dicta excitatur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a36py6-Dd1e2345">
+          <head xml:id="ddsliv-a36py6-Hd1e2347">Articulus 4</head>
+          <head xml:id="ddsliv-a36py6-Hd1e2349" type="question-title">Utrum veniale peccatum possit remitti sine mortali</head>
+          <p xml:id="ddsliv-a36py6-d1e2352">
+            <lb ed="#V" n="106"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="107"/>Vtrum veniale peccatum possit remitti sime mortali.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2359">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="initial"/> E remissione vnius peccati
+            <lb ed="#V" n="109"/>sine alio quadruplex fieri
+            <lb ed="#V" n="110"/>potest combinatio. Prima,
+            <lb ed="#V" n="111"/>vtrum mortule, vel ongina
+            <lb ed="#V" n="112"/>le remitti possit fine al. o.
+            <lb ed="#V" n="113"/>Et haec quaest, praecedenti,
+            <lb ed="#V" n="114"/>articul. 3. ad partem
+            nega<lb ed="#V" n="115" break="no"/>tiuam definita est: quia cum talis remissio
+            <lb ed="#V" n="116"/>non fiat nisi per infusionem gratiae, non
+            po<lb ed="#V" n="117" break="no"/>test fieri dimidiata venia. Secunda, vtrum
+            <lb ed="#V" n="118"/>vnum veniale possit remitti sine 'alio
+            venia<lb ed="#V" n="119" break="no"/>Ii. Et hanc in praecedentibus articulis
+            hu<lb ed="#V" n="120" break="no"/>ius quaestionis affirmatiue terminanimus.
+            <lb ed="#V" n="121"/>Tertia, vtrum mortale possit remitti sine
+            ve<lb ed="#V" n="122" break="no"/>niali. Et huius quoque pars affirmatiua vera
+            <lb ed="#V" n="123"/>est, quia vt dicebamus att. 2. complacentia
+            ve<lb ed="#V" n="124" break="no"/>nialis non obstat gratiae infusione, quae ad
+            re<lb ed="#V" n="125" break="no"/>missionem mortalis est necessaria. Restat erpo
+            <pb ed="#V" n="284-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quorta, verum vice versa possit veniale
+            remit<lb ed="#V" n="2" break="no"/>ti sine mortali. Ad quod- D. Thomas
+            negati<lb ed="#V" n="3" break="no"/>ne respondet tali conclusione. Illi, qui existit
+            <lb ed="#V" n="4"/>in peccato mortali nullum veniale remittitur.
+            <lb ed="#V" n="5"/>Probatur, quia remissio cuiuscunque nunquam
+            <lb ed="#V" n="6"/>fit, nisi virtute gratiae, secundum illud ad
+            Ro<lb ed="#V" n="7" break="no"/>ma. 4. Ad gratiam Dei pertinet, quod Deus
+            <lb ed="#V" n="8"/>alicui non imputet peccatum. Vbi cum
+            abs<lb ed="#V" n="9" break="no"/>que ex ceptione loquatur, glossa etiam
+            intelli<lb ed="#V" n="10" break="no"/>git de veniali: cum peccato autem mortali gratia
+            <lb ed="#V" n="11"/>tia non est simul possibilis.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2430">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio haec sanct. Thom. quae
+            antiquo<lb ed="#V" n="13" break="no"/>rum est omnium, non erat cur ab aliquo in
+            li<lb ed="#V" n="14" break="no"/>tem vocare ur. Nihilominus Scotus illi sue
+            <lb ed="#V" n="15"/>fundamento affixus, quod peccatum remitti non
+            <lb ed="#V" n="16"/>est nisi poenam condonari, vel solui, infert etiam
+            <lb ed="#V" n="17"/>in inferno posse dimitti veniale sine mortali.
+            <lb ed="#V" n="18"/>Quare aequiori ratione potest id in hoc seculo
+            <lb ed="#V" n="19"/>contingere. Vnde distinct, quaest. 1. ait, quod
+            <lb ed="#V" n="20"/>iacens in mortali culpa potest satis tacere pro
+            <lb ed="#V" n="21"/>poena peccati mortalis remissi, id quod, &amp; de
+            <lb ed="#V" n="22"/>venialibus non remissis concederet:
+            quandoqui<lb ed="#V" n="23" break="no"/>dem apud ipsum, eorum culpa non est nisi
+            rea<lb ed="#V" n="24" break="no"/>tus poenae. Atqui Durandus distinct. 16. quaest.
+            <lb ed="#V" n="25"/>2. confessus opinionem Sanct. Thomae esse
+            do<lb ed="#V" n="26" break="no"/>ctoribus communem, nihilominus tenet
+            con<lb ed="#V" n="27" break="no"/>trarium: scilicet, posse veniale, sine mortali
+            <lb ed="#V" n="28"/>remitti Quamuis agnoscat remissionem culpae
+            <lb ed="#V" n="29"/>aliud esse quam poenae. Quam opinionem
+            Ga<lb ed="#V" n="30" break="no"/>briel eadem distinct 5. clementiorem existimat.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2476">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> At vero quamuis huiusmodi opiniones mitius
+            <lb ed="#V" n="32"/>solebam reprobare, iam vero modo omnino se
+            <lb ed="#V" n="33"/>mihi representant falsissimae. Haud enim isti
+            <lb ed="#V" n="34"/>attendunt quemadmodum nulla possit esse
+            remis<lb ed="#V" n="35" break="no"/>sio culpae in homine per eius actum, nisi sit
+            <lb ed="#V" n="36"/>Deo acceptus: quia inter nos &amp; ipsum nulla
+            <lb ed="#V" n="37"/>est ratio iustitiae, quae ex nobis dimanet, sed
+            se<lb ed="#V" n="38" break="no"/>cundum suam acceptionem: cum ergo nullus
+            <lb ed="#V" n="39"/>actus peccatoris quantuncunque sit moraliter
+            <lb ed="#V" n="40"/>bonus: sit opus amici Dei, nescio quo modo
+            <lb ed="#V" n="41"/>admittere queant per vllum peccatoris actum
+            <lb ed="#V" n="42"/>remissionem fieri culpae quantumlibet
+            leuissi<lb ed="#V" n="43" break="no"/>mae Vnde Ecclesiastici. 34. Dona iniquorum
+            <lb ed="#V" n="44"/>non probat altissimus, nec eorum respicit
+            obla<lb ed="#V" n="45" break="no"/>tiones, neque in multitudine sactificiorum eorum
+            <lb ed="#V" n="46"/>propitiabitur peccatis. Et super illud Prouer.
+            <lb ed="#V" n="47"/>15. Vota iustorum placabilia, ait ad Ricardum
+            <lb ed="#V" n="48"/>Gregorius. Neque enim apud Deum quid
+            da<lb ed="#V" n="49" break="no"/>tur, led a quo datur attenditur. Respexit enim
+            <lb ed="#V" n="50"/>Dominus ad Abel &amp; ad munera eius. Quam
+            <lb ed="#V" n="51"/>ergo personam Deus non respicit, neque eius
+            <lb ed="#V" n="52"/>approbat satisfactionem. Remissio autem
+            ve<lb ed="#V" n="53" break="no"/>nialium non fit nisi per satis tactionem, iuxta
+            <lb ed="#V" n="54"/>verbum Baptistx Ioan. 3. Facite fructus
+            di<lb ed="#V" n="55" break="no"/>gnos poenitentiae. Super quibus verbis. 21. de
+            <lb ed="#V" n="56"/>Ciuita. Dei. cap. vlt. Augustin. dignas
+            eleemo<lb ed="#V" n="57" break="no"/>synas pro peccatis eas esse ait, quae ab ipso
+            pec<lb ed="#V" n="58" break="no"/>catore incipiunt. Vnde colligit, quod qui
+            ani<lb ed="#V" n="59" break="no"/>mae suae non miscretur placens Deo, nihil pro
+            <lb ed="#V" n="60"/>suis peccatis ei potest dignum offerre.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2545">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Q uinuero nihil opus est sanctorum
+            testi<lb ed="#V" n="62" break="no"/>monijs, Dominus enim ipse clamat per Esaiam
+            <lb ed="#V" n="63"/>cap. 1. Vae genti peccatrici, &amp;c. Et subdit. Quo
+            <lb ed="#V" n="64"/>mihi multitudo victimatum vestrarum, dicit
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Dominus? Plenus sum holocaustomatum
+            arie<lb ed="#V" n="66" break="no"/>tum. Non offeratis ultra sacrificium
+            frustra<lb ed="#V" n="67" break="no"/>Ad nihil ergo peccatorum opera Deo placent:
+            <lb ed="#V" n="68"/>nam si ad remissionem venialium valerent,
+            <lb ed="#V" n="69"/>non fierent frustra. Atqui vanum esset cauillum
+            <lb ed="#V" n="70"/>dicentis propterea illa opera non fuisse neo
+            <lb ed="#V" n="71"/>grata: quod mala fiebant intentione. Etenim
+            <lb ed="#V" n="72"/>nihil aliud ponitur in causa, quam quod
+            fie<lb ed="#V" n="73" break="no"/>rent in peccato: quia scilicet eorum manus
+            <lb ed="#V" n="74"/>sanguine plenae erant. Quare opera eorum
+            <lb ed="#V" n="75"/>respectu Dei erant quusi pannus menstruatae,
+            <lb ed="#V" n="76"/>vt cap. 64. subditur. Vnde Paulus 1. Corint. 13.
+            <lb ed="#V" n="77"/>Si distribuero in cibos pauperum omnes
+            facul<lb ed="#V" n="78" break="no"/>tates meas, &amp; si tradidero corpus meum ita vt
+            <lb ed="#V" n="79"/>ardeam, charitatem autem non habuero, nihil
+            <lb ed="#V" n="80"/>mihi prodest. Ad quod subinde propositum
+            <lb ed="#V" n="81"/>opume illud adducitur Matt. 5. Amen dico
+            ti<lb ed="#V" n="82" break="no"/>bi, non exies inde (scilicet ex carcere, in quem
+            <lb ed="#V" n="83"/>homo ob peccatum mortale includitur )
+            quo<lb ed="#V" n="84" break="no"/>usque reddas nouislimum quadrantem, (id
+            <lb ed="#V" n="85"/>est, vsque ad leuissimam culpam.) Accedit &amp;
+            <lb ed="#V" n="86"/>maximum argumentum ex illo Matt. 6. Si non
+            <lb ed="#V" n="87"/>dimiseritis hominbus peccata eorum, net pater
+            <lb ed="#V" n="88"/>vester caelestis dimittet vobis peccata vestra.
+            <lb ed="#V" n="89"/>Et tamen qui ait in peccato mortali posse
+            di<lb ed="#V" n="90" break="no"/>mitti veniale, subsequenter concedat oportet
+            <lb ed="#V" n="91"/>etiam illi, qui odio fratris tenetur, posse veniale
+            <lb ed="#V" n="92"/>remitti: quare impie petit dicens, Dimitte
+            <lb ed="#V" n="93"/>nobis debita nostra sicut &amp; nos dimittimus,
+            <lb ed="#V" n="94"/>&amp;c. Quid pluribus? Concedere vllum prorsus
+            <lb ed="#V" n="95"/>peccati genus, nisi per Christum &amp; meritum
+            <lb ed="#V" n="96"/>eius patsionis, remitti, quem Paul. ad Roma.
+            <lb ed="#V" n="97"/>3. &amp; loann. in 1. Cano. cap. 2 &amp; 4 generalem
+            <lb ed="#V" n="98"/>propitiatorem &amp; propitiationem patrem
+            misisse<lb ed="#V" n="99" break="no"/>affirmant pro peccatis nostris, profecto nescio
+            <lb ed="#V" n="100"/>quo modo non sit impius error. Dicens ergo
+            <lb ed="#V" n="101"/>pater. Hic est filius meus dilectus in quo mihi
+            <lb ed="#V" n="102"/>complacui, docuit nihil sibi omnino placere,
+            <lb ed="#V" n="103"/>quam quod ab homine, qui eius est membium
+            <lb ed="#V" n="104"/>per charitatem procedat. Et tamen si vera essent
+            <lb ed="#V" n="105"/>opinio putandi, sine Christi virtute posset pet
+            <lb ed="#V" n="106"/>actum viribus naturae elicitum remitti
+            pecca<lb ed="#V" n="107" break="no"/>tum, atque adeo iudaeis &amp; Sarracenis &amp;
+            idolola<lb ed="#V" n="108" break="no"/>tris illud posset remitti quod patribus,
+            credi<lb ed="#V" n="109" break="no"/>derim, quid Pelagianum subolere. Placuit rem,
+            <lb ed="#V" n="110"/>quae praua videtur, tam multis vrgere: quia
+            <lb ed="#V" n="111"/>certe non clementior, vt Grabriel existimat,
+            <lb ed="#V" n="112"/>sed impia in Christum haec opinio videtur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2663">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Primum autem argumentum Sancti
+            Tho<lb ed="#V" n="114" break="no"/>mae sumitur ex glossa super illud Ioannis. 8.
+            <lb ed="#V" n="115"/>Qui sine peccato est vestrum, primus in
+            il<lb ed="#V" n="116" break="no"/>Iam lapidem mittat, quae ait, omnes illos
+            fuis<lb ed="#V" n="117" break="no"/>se tunc in peccato mortali, quia venialia
+            in<lb ed="#V" n="118" break="no"/>quit, per caeremonias eis remittebantur. At
+            <lb ed="#V" n="119"/>nomine illic venialium non intelliguntur illa,
+            <lb ed="#V" n="120"/>de quibus nunc loquimur. quia caeremoniae
+            il<lb ed="#V" n="121" break="no"/>le non emundabant animam, vt ait ad Hebr.
+            <lb ed="#V" n="122"/>Paul. sed irregularitates, quae ex fluxu
+            sangui<lb ed="#V" n="123" break="no"/>nis, vel ex tactu morticinij atque alijs
+            contrahe<lb ed="#V" n="124" break="no"/>bantur.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2693">
+            Secundo arguit. Ad remissionem
+            <lb ed="#V" n="125"/>peccati venialis non requiritur gratiae
+            infu<lb ed="#V" n="126" break="no"/>sio, sicut ad remissionem mortalis: ergo potest
+            <lb ed="#V" n="127"/>veniale remitti sine mortali. Hoc est
+            argumen<lb ed="#V" n="128" break="no"/>tum primum Durandi paulo locupletius
+            for<pb ed="#V" n="285-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>malum. Mortale enim, inquit, a veniali
+            dif<lb ed="#V" n="2" break="no"/>sert quia in peccato sunt tria: scilicet, culpa,
+            <lb ed="#V" n="3"/>quae consistit in deordinatione actus: &amp; offen
+            <lb ed="#V" n="4"/>ia, quae est priuatio gratiae: &amp; reatus poenae
+            <lb ed="#V" n="5"/>aeternae. In veniali autem non est, nisi deordinatio
+            <lb ed="#V" n="6"/>actus absque priuatione gratiae, &amp; absque
+            pri<lb ed="#V" n="7" break="no"/>uatione poenae aeternae: ergo ad remissionem
+            <lb ed="#V" n="8"/>venialium sufficit ordinatio actus per
+            displi<lb ed="#V" n="9" break="no"/>centiam illius. Argumentum autem &amp; in
+            mi<lb ed="#V" n="10" break="no"/>nori claudicat, &amp; in consequentia peccat: nam
+            <lb ed="#V" n="11"/>vt supra dictum est, licet veniale non sit
+            offen<lb ed="#V" n="12" break="no"/>sa simpliciter, quae est priuatio gratiae, est
+            ta<lb ed="#V" n="13" break="no"/>men offensa secundum quid, quia est quaedam
+            <lb ed="#V" n="14"/>amicitiae obscuratio, alias non haberet reatum
+            <lb ed="#V" n="15"/>poenae. Et ideo ad remissionem eius non
+            suffi<lb ed="#V" n="16" break="no"/>cit quaecunque reordinatio, sed illa, quae sit
+            <lb ed="#V" n="17"/>Deo placens &amp; virtuti passionis Christi
+            subni<lb ed="#V" n="18" break="no"/>xa. Quare optime respondet S. Thom. quod
+            quan<lb ed="#V" n="19" break="no"/>uis haec remissio non exigat infusionem
+            no<lb ed="#V" n="20" break="no"/>uae gratiae, requirit tamen aliquem eius actum.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2750">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguit Durandus. Si puer veniens
+            <lb ed="#V" n="22"/>ad vsum rationis committat peccatum
+            venia<lb ed="#V" n="23" break="no"/>le, quod sit solum cum originali, in quo
+            moria<lb ed="#V" n="24" break="no"/>tur, vel punietur in inferno pro illo veniali
+            <lb ed="#V" n="25"/>poena finita, vel infinita: si finita, fortiori
+            ra<lb ed="#V" n="26" break="no"/>tione potuit in hac vita soluere, si vixisset,
+            ex<lb ed="#V" n="27" break="no"/>tra gatiam: infinita vero non est dicendum
+            <lb ed="#V" n="28"/>puniri: quoniam peccato veniale non debetur
+            <lb ed="#V" n="29"/>poena nisi finita. Ad argumentum D. Thom.
+            <lb ed="#V" n="30"/>non admittere casum: quoniam. 1. 2. quaest.
+            <lb ed="#V" n="31"/>88art. 6. probat venienti ad vsum rationis
+            ne<lb ed="#V" n="32" break="no"/>cessarium esse, aut referre suam vitam in peum
+            <lb ed="#V" n="33"/>per auxilium speciale, per quam
+            conuersio<lb ed="#V" n="34" break="no"/>nem remittitur originale, aut si id omittat,
+            pec<lb ed="#V" n="35" break="no"/>care mortaliter. De hoc autem nihil ad
+            prae<lb ed="#V" n="36" break="no"/>sens. Si casus tamen admitteretur, ait Palu,
+            di<lb ed="#V" n="37" break="no"/>stinct. 16. q. 1 quod posse illic satis facere pro
+            ve<lb ed="#V" n="38" break="no"/>niali sine remissione origmnalis. Sed profecto
+            <lb ed="#V" n="39"/>rationes modo factae hoc falsislimum probant
+            <lb ed="#V" n="40"/>sicut de existente in mortali. Et ideo indubie
+            <lb ed="#V" n="41"/>dicendum est, quod illi in limbo non posset
+            <lb ed="#V" n="42"/>remitti veniale, eo quod non posset satisfacere:
+            <lb ed="#V" n="43"/>quia licet ei non debetetur nisi poena
+            tempo<lb ed="#V" n="44" break="no"/>ralis, tamen ratione personɇ, quae non esset
+            <lb ed="#V" n="45"/>Deo grata, nunquam fieret solutio. Tertium
+            <lb ed="#V" n="46"/>argumentum addit Durandus, quod maioris
+            <lb ed="#V" n="47"/>videtur ponderis: quia opera existentis in
+            pec<lb ed="#V" n="48" break="no"/>cato mortali, autore ctiam D. Thoma in4.
+            <lb ed="#V" n="49"/>distin. 15. quaest. art. 3. valent ad
+            contecutio<lb ed="#V" n="50" break="no"/>nem temporalium bonorum, &amp; ad
+            nonnul<lb ed="#V" n="51" break="no"/>lam dispositionem ad gratiam: ergo &amp; eadem
+            <lb ed="#V" n="52"/>ratione valebunt ad remissionem venialium.
+            <lb ed="#V" n="53"/>Ad argumentum respondetur! primo quod
+            <lb ed="#V" n="54"/>quamuis illic Diuus Thomas appellet meritum
+            <lb ed="#V" n="55"/>congrui, nullam tamen rationem meriti
+            respe<lb ed="#V" n="56" break="no"/>ctu Dei in actione peccatoris agnoscit, sed
+            vo<lb ed="#V" n="57" break="no"/>cat meritum congrui, propter decentiam, quae
+            <lb ed="#V" n="58"/>est in pec, vt vbicunque aliquam inuenit
+            di<lb ed="#V" n="59" break="no"/>spositionem, beneficium conferat. Imo non
+            <lb ed="#V" n="60"/>est tanta decentia, quanta si homo existens in
+            <lb ed="#V" n="61"/>gratia illa temporalia peteret. Perpendendi enim
+            <lb ed="#V" n="62"/>I sunt tres gradus meriti. Primus est de condigno,
+            <lb ed="#V" n="63"/>- sub quo non cadit, nisi bonum gratiae &amp;
+            glo<lb ed="#V" n="64" break="no"/>riae ipsius personae merentis, nec potest fieri,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>nisi ab homine, qui est in gratia. Secundus est.
+            <lb ed="#V" n="66"/>congrui proprie, &amp; hic non est, nisi in
+            homi<lb ed="#V" n="67" break="no"/>ne existente in gratia, qui potest mereri aliis
+            <lb ed="#V" n="68"/>bonum motum in Deum, ac subinde gratiam.
+            <lb ed="#V" n="69"/>Et potest etiam mereri bona temporalia, quae
+            <lb ed="#V" n="70"/>non conferuntur ex iustitia, sed ex Dei
+            aequi<lb ed="#V" n="71" break="no"/>rate &amp; decentia. Tertius est minime proprie
+            <lb ed="#V" n="72"/>in homine existente in peccato, quando ex
+            vi<lb ed="#V" n="73" break="no"/>ribus naturalibus facit opera naturaliter
+            bo<lb ed="#V" n="74" break="no"/>na, per quae meretur bona temporalia apud
+            <lb ed="#V" n="75"/>Deum quatenus retributor est naturalium
+            vir<lb ed="#V" n="76" break="no"/>tutum, tametsi auxilio nunquam super
+            natu<lb ed="#V" n="77" break="no"/>rali disponat peccatorem ad gratiam, a remotis
+            <lb ed="#V" n="78"/>tamen. Nulla ergo est consequentia qua
+            infer<lb ed="#V" n="79" break="no"/>tur, valere illa opera ad remissionem culpae, vt
+            <lb ed="#V" n="80"/>quae absque vsu gratiae fieri non potest.
+          </p>
+          <p xml:id="ddsliv-a36py6-d1e2886">
+            Po<lb ed="#V" n="81" break="no"/>stremo arguit S. Thom. Plus distat peccatum
+            <lb ed="#V" n="82"/>veniale a mortali quam ab alio veniali: sed
+            <lb ed="#V" n="83"/>potest veniale remitti absque mortali. Negatur
+            <lb ed="#V" n="84"/>consequentia, quia veniale non excludit
+            gratia<lb ed="#V" n="85" break="no"/>tiam, per quam omnia peccata remittuntur, &amp;
+            <lb ed="#V" n="86"/>ideo potest manere cum remissione alterius
+            venia<lb ed="#V" n="87" break="no"/>lis. Sed mortale tollit gratiam, sine qua nullum
+            <lb ed="#V" n="88"/>peccatum, nec veniale nec mortale remittitur.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

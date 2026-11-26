@@ -1,0 +1,716 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 27, Quaestio 3</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 27, Quaestio 3</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="53-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b22nyn"><!-- l4d27q3 -->
+        <head xml:id="ddsliv-b22nyn-Hd1e101">Quaestio 3</head>
+        <head xml:id="ddsliv-b22nyn-Hd1e103" type="question-title">De bigamia</head>
+        <p xml:id="ddsliv-b22nyn-d1e106">
+          <lb ed="#V" n="79"/>DE BIGAMIA.
+          <lb ed="#V" n="80"/>QVAESTIO. III.
+        </p>
+        <div xml:id="ddsliv-b22nyn-Dd1e113">
+          <head xml:id="ddsliv-b22nyn-Hd1e115">Articulus 1</head>
+          <head xml:id="ddsliv-b22nyn-Hd1e117" type="question-title">Utrum per bigamiam irregularitas contrahatur</head>
+          <p xml:id="ddsliv-b22nyn-d1e120">
+            <lb ed="#V" n="81"/>ARTICVLVS. I.
+            <lb ed="#V" n="82"/>Vtrum per bigamiam
+            irregulari<lb ed="#V" n="83" break="no"/>tas contrahatur,
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e129">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="initial"/> Icuti sponsalia ui a sunt ad
+            ma<lb ed="#V" n="85" break="no"/>trimonium, ita &amp; bigamia
+            mul<lb ed="#V" n="86" break="no"/>tiplicatio est matrimonii, ob
+            <lb ed="#V" n="87"/>idque praesens distinctio de
+            il<lb ed="#V" n="88" break="no"/>la quamstionem exposcit, eo quod
+            hu<lb ed="#V" n="89" break="no"/>iusmodi matrimoni cong
+            emi<lb ed="#V" n="90" break="no"/>natio, licet per se uitium non fit,
+            <lb ed="#V" n="91"/>uitio tum datur iis, qui sacris ordinibus
+            initari<lb ed="#V" n="92" break="no"/>cupiunt. Quaeritur, ergo, utrum per bigamiam ad
+            sa<lb ed="#V" n="93" break="no"/>cros ordines irregularitas contrahatur. Et
+            ar<lb ed="#V" n="94" break="no"/>guitur a parte negatiue. Prius est cum
+            pluri<lb ed="#V" n="95" break="no"/>bus fornicari quam pluribus, saltem successiue
+            <lb ed="#V" n="96"/>uxoribus copulari, &amp; maius prae se fert
+            concupi<lb ed="#V" n="97" break="no"/>scentiae iudicium, fornicatio aut iterata nullam
+            ha<lb ed="#V" n="98" break="no"/>bet irregularitatem annexam, ergo. neque mimo
+            <lb ed="#V" n="99"/>nium.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e167">
+            Secundo arguitur. Plures simul habere
+            uxo<lb ed="#V" n="100" break="no"/>res, unam scilicet de iure, &amp; alteram defacto,
+            irregularita<lb ed="#V" n="101" break="no"/>tem non ur iducere, ergo neque illas habere
+            suc<lb ed="#V" n="102" break="no"/>cessiue, qm hoc licitum est, illud minime.
+            Ante<lb ed="#V" n="103" break="no"/>cedens uero, probatur quantum mimonium de
+            <lb ed="#V" n="104"/>facto contra ius intentatum, non est uerum
+            mrimo<lb ed="#V" n="105" break="no"/>nium, atque adeo neque bigamiam constituere ur.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e184">
+            <lb ed="#V" n="106"/>Tertio arguitur. Si ex bigamia irregularitas
+            a<lb ed="#V" n="107" break="no"/>liqua nascitur, uel hoc habet ratione
+            sacramen<lb ed="#V" n="108" break="no"/>ti, uel ratio carnalis copulae, non fm, ut modo
+            <lb ed="#V" n="109"/>dicebamus, nam alioqui ex farnicatione pariter
+            <lb ed="#V" n="110"/>oriretur, neque ratione, primi, nam alias si quis
+            <lb ed="#V" n="111"/>matrimonium contraheret per uerba de prae sen
+            <lb ed="#V" n="112"/>ti, quod per copulam non consummasset, &amp; illa
+            <lb ed="#V" n="113"/>mortua consummasset matrimonium cum altera
+            <lb ed="#V" n="114"/>esset bigamus, cuius contrarium decernit Inno.
+            <lb ed="#V" n="115"/>ca. Debitum, de bigamis.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e208">
+            In contrarium est
+            il<lb ed="#V" n="116" break="no"/>lud Paul. 1. ad Timoth. 3. quo admonet,
+            epi<lb ed="#V" n="117" break="no"/>scopum debere esse unius uxoris uirum, ubi
+            <lb ed="#V" n="118"/>nomine episcopi omnes sacerdotes compreheu
+            <lb ed="#V" n="119"/>dit, quare &amp; in diaconibus eandem conditio.
+            <lb ed="#V" n="120"/>nem exposcit. Bigamus &amp; digamus idem est,
+            <lb ed="#V" n="121"/>quod homo qui bmnas contraxit nuptias, &amp;
+            <pb ed="#V" n="53-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>muonogamus qui unis solis est contentus, gamos
+            <lb ed="#V" n="2"/>enim graece, idem est quod nuptiae a gameo
+            <lb ed="#V" n="3"/>quod est nubo. Vnde bigamia in omni extitit
+            <lb ed="#V" n="4"/>lege. In lege quippe Lamech, qui fuit
+            septi<lb ed="#V" n="5" break="no"/>mus ab Adam per Cayn, uel inde pessimus
+            cen<lb ed="#V" n="6" break="no"/>setur, quod primus fuit, qui duas uxores du
+            <lb ed="#V" n="7"/>nerit, ut Genes-4. legitur. &amp; 51. quest. 1. cap.
+            <lb ed="#V" n="8"/>Quomodo citatur, ueluti Enoch septimus
+            iti<lb ed="#V" n="9" break="no"/>dem ab Adam per Seth tanquam optimum
+            scri<lb ed="#V" n="10" break="no"/>ptura commendat, quem ideo mortis expertem
+            <lb ed="#V" n="11"/>Deus uiuum substulit. Deinde &amp; in lege
+            Mo<lb ed="#V" n="12" break="no"/>taica polygmia fuit etiam celebris, nempe
+            uxo<lb ed="#V" n="13" break="no"/>rum pluralitas. De qua re dist.;3. rediturus
+            no<lb ed="#V" n="14" break="no"/>bis est sermo.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e258">
+            At uero cum ante legem
+            euange<lb ed="#V" n="15" break="no"/>licam nulla fuerit sanctificantia sacramenta,
+            <lb ed="#V" n="16"/>quae ideo in ministris sanctitatis dignitatem
+            <lb ed="#V" n="17"/>hac ratione deposcerent, neque uero
+            matrimo<lb ed="#V" n="18" break="no"/>nium indissolubilem untonem Christi cum
+            no<lb ed="#V" n="19" break="no"/>stra humanitatem factam designaret, nulla erat
+            <lb ed="#V" n="20"/>bigamiae irregularitas annexa. Idcirco
+            eiusmo<lb ed="#V" n="21" break="no"/>di irregularitas, sub lege euangelica coepit, quae
+            <lb ed="#V" n="22"/>ideo per sacros Canones est perpendenda.
+            Di<lb ed="#V" n="23" break="no"/>ctum est autem. q. 1 Uquod ad hoc propositum
+            <lb ed="#V" n="24"/>Innoc. capit. Debitum, de bigamis inducit ] in
+            <lb ed="#V" n="25"/>matrimonio rato non consummato
+            signifi<lb ed="#V" n="26" break="no"/>cari unionem Christi &amp; ecclesiae secundum
+            ani<lb ed="#V" n="27" break="no"/>mam, hoc est, secundum charitatem, in
+            ma<lb ed="#V" n="28" break="no"/>trimonio uero consummato designari
+            unio<lb ed="#V" n="29" break="no"/>nem etusdem Christi secundum corpus, hoc
+            <lb ed="#V" n="30"/>est, humanitatis assumptionem, cuius partes
+            <lb ed="#V" n="31"/>nunquam, dimisit, atque adeo eiusmodi
+            consum<lb ed="#V" n="32" break="no"/>matum matrimonium perfec am Christi unionem
+            <lb ed="#V" n="33"/>&amp; ecclesiae demonstrare.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e302">
+            Quamobrem ecclesia
+            <lb ed="#V" n="34"/>neminem censet simpliciter bigamum, hoc est,
+            <lb ed="#V" n="35"/>irregularem, propter duo aut duodecim
+            ma<lb ed="#V" n="36" break="no"/>trimonia contracta per uerba de praesenti,
+            ni<lb ed="#V" n="37" break="no"/>si duo saltem consummauerit. Et in hoc
+            repu<lb ed="#V" n="38" break="no"/>diatur Magister sentent, qui praesenti distinct.
+            <lb ed="#V" n="39"/>tenuit, solos consensus de praesenti in duo
+            ma<lb ed="#V" n="40" break="no"/>trimonia citra copulam constituere bigamum.
+            <lb ed="#V" n="41"/>Definitur enim contrarium in praeallegato ca.
+            <lb ed="#V" n="42"/>Debitum. Quare multo minus iterata
+            sponsa<lb ed="#V" n="43" break="no"/>lia sufficiunt.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e326">
+            Neque uero fornicationes aut
+            a<lb ed="#V" n="44" break="no"/>dulteria iterata, ut habetur cap. Quia circa. eo.
+            <lb ed="#V" n="45"/>dem tit. nisi matrimoniis de iure aut facto
+            su<lb ed="#V" n="46" break="no"/>peruenerit copula. Nihilominus maioris
+            cla<lb ed="#V" n="47" break="no"/>riratis gratia duplex potest distingui bigamiae
+            <lb ed="#V" n="48"/>genus, uerum scilic t, &amp; interpretatiuum, ut
+            ha<lb ed="#V" n="49" break="no"/>bet glossa cap. Super eo. de bigamis. Verum
+            <lb ed="#V" n="50"/>est, ubi duo uera matrimonia fuerunt
+            consum<lb ed="#V" n="51" break="no"/>mata. Interpretatiuum autem, ubi unum fuit
+            <lb ed="#V" n="52"/>uerum, &amp; aliud de facto intentatum. Vnde D.
+            <lb ed="#V" n="53"/>Thom, quatuor designat bigamix modos.
+            Pri<lb ed="#V" n="54" break="no"/>mus est, dum quis successiue duas habuit
+            le<lb ed="#V" n="55" break="no"/>gitimas uxores, quxs cognouit. Et haec est ue
+            <lb ed="#V" n="56"/>tissima bigamia. Secundus, quum quis plures
+            <lb ed="#V" n="57"/>simul habet uxores, cum quibus per uerba de
+            <lb ed="#V" n="58"/>praesenti contraxit, prior enim est legitima,
+            po<lb ed="#V" n="59" break="no"/>sterior uero non nisi de facto. Tertius, cum
+            plu<lb ed="#V" n="60" break="no"/>res habuit successiue, unam de iure, &amp; alteram
+            <lb ed="#V" n="61"/>de facto.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e368">
+            Quare isti duo modi solum
+            interpre<lb ed="#V" n="62" break="no"/>tatiue dicuntur bigamia. Et sunt intelligendi,
+            <lb ed="#V" n="63"/>et bene ait Ricardus dist praesenti. arti. 4. q. 1.
+            <lb ed="#V" n="64"/>quando ille ambas cognouit, alioqui non
+            con<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>trahitur irregularitas. Quartus modus est, qui
+            <lb ed="#V" n="66"/>do quis uiduam atque ab alio uiro cognitam ducit
+            <lb ed="#V" n="67"/>uxorem, nam nisi matrimonium prius
+            consum<lb ed="#V" n="68" break="no"/>mauerit, ille non fit bigamus. Et iste etiam
+            quar<lb ed="#V" n="69" break="no"/>tus modus est uera bigamia, eo quod fuerint
+            <lb ed="#V" n="70"/>duo matrimonia ex parte uxoris. Sunt autem
+            <lb ed="#V" n="71"/>praeter duos nominatos aliis etiam tres modi in
+            <lb ed="#V" n="72"/>terpretatiuae bigamix. Quintus ergo est,
+            quan<lb ed="#V" n="73" break="no"/>do quis contrahit consummat que matrimonium cum
+            <lb ed="#V" n="74"/>illa, quae ab alio fuerat per fornicationem siue
+            ip<lb ed="#V" n="75" break="no"/>se id sciuerit, siue ignorauerit corrupta. Et
+            sex<lb ed="#V" n="76" break="no"/>tus ubi quis propriam uxorem cognoscit, post
+            <lb ed="#V" n="77"/>quam fuerat cum alio adulterata. Scptimus
+            <lb ed="#V" n="78"/>demum, quando quispam post uotum emissum
+            so<lb ed="#V" n="79" break="no"/>Ienne castitatis contrahit de facto matrimonium
+            <lb ed="#V" n="80"/>licet iure sit nullum. His praehabitis ad
+            quae<lb ed="#V" n="81" break="no"/>stionem sex conclusionibus respondetur. Prima
+            <lb ed="#V" n="82"/>Per bigamiam primi modi, scilicet, per
+            matri<lb ed="#V" n="83" break="no"/>monium cum duabus uxoribus successiue
+            con<lb ed="#V" n="84" break="no"/>summatum contrahitur irregularitas.
+            Conclu<lb ed="#V" n="85" break="no"/>sio est concilii Aurelianen. cap. 1. de bigamis, &amp;
+            <lb ed="#V" n="86"/>cap. Super eo. priuantur officio eorum
+            ordi<lb ed="#V" n="87" break="no"/>natores. Idem habetur ca Debitum, &amp; multis
+            <lb ed="#V" n="88"/>aliis. Ratio autem huiusmodi irregularitas est
+            <lb ed="#V" n="89"/>duplex. Prior sumitur ex significa ione, nam
+            <lb ed="#V" n="90"/>cum per sacrorum ordinum susceptione m
+            mi<lb ed="#V" n="91" break="no"/>nistri sacramentorum instituatur,
+            decentissi<lb ed="#V" n="92" break="no"/>mum fuit, ut qui huiusmodi sacris ordinibus
+            <lb ed="#V" n="93"/>initiarentur, ns llo essent commaculati defectu,
+            <lb ed="#V" n="94"/>cum uero sacramentum matrimonii in noua
+            <lb ed="#V" n="95"/>lege indiuiduam, ut dictum est, coniunctionem
+            <lb ed="#V" n="96"/>Christi &amp; ecclesiae designet, macula cem seretur, si
+            <lb ed="#V" n="97"/>qui ad hos ordines promouetur, eandem
+            inte<lb ed="#V" n="98" break="no"/>gram significationem non haberet, quae in
+            sin<lb ed="#V" n="99" break="no"/>gulari matrimonti unitate perficitur. Bigamus
+            <lb ed="#V" n="100"/>nanque in plures suam carne diuidit, cum
+            Chri<lb ed="#V" n="101" break="no"/>stus unicam sibi ecclesiam uno scilicet
+            baptisma<lb ed="#V" n="102" break="no"/>te &amp; fide copulauit.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e461">
+            Vnde Tanti. 6. Vna est
+            co<lb ed="#V" n="103" break="no"/>Iumba mea, &amp;c. Posterior uero ratio
+            sumi<lb ed="#V" n="104" break="no"/>tur ex sanctitate &amp; candore, qui eiusmodi
+            mi<lb ed="#V" n="105" break="no"/>nistri debet esse cognatus, qui enim uno
+            ac<lb ed="#V" n="106" break="no"/>subinde altero matrimonio complicatur,
+            indi<lb ed="#V" n="107" break="no"/>tium prae se fert nimiae incontinentiz, quae
+            e<lb ed="#V" n="108" break="no"/>iusmodi ministros dedecorat. Haesitabit
+            au<lb ed="#V" n="109" break="no"/>te quis forsan, an huiusmodi irregularitas fit
+            <lb ed="#V" n="110"/>de iure diuino, nam canonum interpretes qui
+            <lb ed="#V" n="111"/>in cortice de iure diuino iudicant, id ibi facile
+            <lb ed="#V" n="112"/>persuadebunt, propterea quod Paul. 1. ad
+            Ti<lb ed="#V" n="113" break="no"/>moth.; admonet, episcopum &amp; sacerdotem
+            <lb ed="#V" n="114"/>debere effe unius uxoris uirum, ubi ad literam
+            <lb ed="#V" n="115"/>huiusmodi bigamiam reprobat plurimum succes
+            <lb ed="#V" n="116"/>fiue uxorum. Et quicquid in sacra pagina illi
+            <lb ed="#V" n="117"/>legunt, in iure diumo reponunt. Et adiicitur
+            ar<lb ed="#V" n="118" break="no"/>gumentum, quod cap. Super eo. propter
+            au<lb ed="#V" n="119" break="no"/>toritatem Pauli cauetur, ne dispensatio fiat cum
+            <lb ed="#V" n="120"/>bigamis.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e503">
+            At uero si ius diuinum proprie
+            acci<lb ed="#V" n="121" break="no"/>piatur, irregularitas bigamiz non est de iure
+            <lb ed="#V" n="122"/>diuino, alioqui nullam Pontificis dispensationem
+            <lb ed="#V" n="123"/>admitteret, cuius contrarium artic. j.
+            monstra<lb ed="#V" n="124" break="no"/>bitur.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e514">
+            Item de iure diuino in sacramentis id dum
+            <lb ed="#V" n="125"/>taxat existit, quod ad eorum essentiam spectat,
+            <lb ed="#V" n="126"/>de essentia uero sacramentis ordinis non est, ut
+            <lb ed="#V" n="127"/>susceptor sit unius uxoris uir, si enim
+            bigamus<lb ed="#V" n="128" break="no"/>ordinaretur, uerum esset sacramentum, non ergo
+            <pb ed="#V" n="54-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>est proprie de iure diuino. Neque uero de iure ca
+            <lb ed="#V" n="2"/>naturae, quatenus matrimonium ciuili
+            contra<lb ed="#V" n="3" break="no"/>ctus est.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e536">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Adnotandn ergo, quod Apostoli non erant ram
+            <lb ed="#V" n="5"/>qu avostoli, uerum &amp; ecclesiae rectores &amp;
+            pa<lb ed="#V" n="6" break="no"/>(gres, sicut modo est summus &amp; reliqui
+            ponti<lb ed="#V" n="7" break="no"/>fices. Vnde, quatenus apostoli utebantur
+            spiri<lb ed="#V" n="8" break="no"/>eu prophetico, quo sacram scripturam condebant
+            <lb ed="#V" n="9"/>sed quatenus pastores &amp; praelati statuebant in
+            <lb ed="#V" n="10"/>concilio leges, ut Actuum. 15. &amp; consilia datant,
+            <lb ed="#V" n="11"/>nt. 1. ad Corinth. 7. Praeceptum domini non
+            ha<lb ed="#V" n="12" break="no"/>beo, consilio autem do. Et sic Paul. tanquam rem
+            <lb ed="#V" n="13"/>decentis simam &amp; significationi connubi
+            Chri<lb ed="#V" n="14" break="no"/>sti aptam admonuit, ut sacerdos esset unius
+            uxo<lb ed="#V" n="15" break="no"/>ris, uir ueluti ut esset hospitalis &amp; pudicus,
+            ne<lb ed="#V" n="16" break="no"/>que esset uinolentus, &amp;c. Et hac ratione canones
+            <lb ed="#V" n="17"/>idem Pau linum testimonium ad hoc ptoposit um
+            <lb ed="#V" n="18"/>citant. Sed de can. Super eo inferius artic. 3.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e572">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Ex bigamia secundi &amp;
+            ter<lb ed="#V" n="20" break="no"/>tii modi, plurium scilicet uxorem, unius de
+            iu<lb ed="#V" n="21" break="no"/>re &amp; alterius de facto, fiue successiue siue simul
+            <lb ed="#V" n="22"/>cont: ahitur irregularitas. Condlusio est Innoc.
+            <lb ed="#V" n="23"/>1. ca. Nuper. de bigamis, ubi ait, quod licet illi
+            <lb ed="#V" n="24"/>non sint uere bigami, quia non sunt duobus ue
+            <lb ed="#V" n="25"/>tis matrimoniis ad dicti, sunt nihilominus
+            biga<lb ed="#V" n="26" break="no"/>mi, quia quantum in ipsis tuit, secunda mulieres
+            <lb ed="#V" n="27"/>sibi matrimonialiter coniunxerunt. Quare
+            repu<lb ed="#V" n="28" break="no"/>tantur, inquit bigami, non propter sacramenti
+            <lb ed="#V" n="29"/>defectum, quia non fuerunt duo sacramenti, &amp;
+            <lb ed="#V" n="30"/>ideo non defuit significatio coniunctionis
+            Chri<lb ed="#V" n="31" break="no"/>sti &amp; ecclesiae, sed propter affectum intentionis
+            <lb ed="#V" n="32"/>cum opere subsecut o, scilicet, cum carnali
+            copu<lb ed="#V" n="33" break="no"/>la, atque adeo fuit aliqua similitudo, &amp;
+            inter<lb ed="#V" n="34" break="no"/>pretacio duorum matrimoniorum. Et subdit
+            Pa<lb ed="#V" n="35" break="no"/>pa exemplum de clerico in can. Pres byterum
+            di<lb ed="#V" n="36" break="no"/>28. ubi refertur, quod presbyter orientalis eccle
+            <lb ed="#V" n="37"/>six mortua prima uxore contraxit cum
+            secun<lb ed="#V" n="38" break="no"/>da, de facto quidem, sed non legalibus nuptiis.
+            <lb ed="#V" n="39"/>Ob quod facinus tanquam irregu laris suspensus
+            <lb ed="#V" n="40"/>est ab ofticio.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e623">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tamen est, utrum si quis duo
+            matri<lb ed="#V" n="42" break="no"/>monia ambo de facto contraxerit &amp;
+            consumma<lb ed="#V" n="43" break="no"/>uerit, neutrum tamen de iure, quia scilicet
+            con<lb ed="#V" n="44" break="no"/>traxerit cum consanguineis, uel alio
+            impedimen<lb ed="#V" n="45" break="no"/>to cohibitus, reputandus sir bigamus. Pontifex
+            <lb ed="#V" n="46"/>enim ibidem hunc casum arguendo inducit, sed
+            <lb ed="#V" n="47"/>non clare decidit. Nihilominus. Palud. distinct.
+            <lb ed="#V" n="48"/>praesenti. q. 4 censet, illum esse bigamum. Et ita
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e645">
+            <lb ed="#V" n="49"/>est credendum, quia sunt duo interpretati ua
+            ma<lb ed="#V" n="50" break="no"/>trimonia.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e652">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="initial"/> Tertia conclusio. Bigamia quarti generis, cum
+            <lb ed="#V" n="52"/>quis scilicet uiduam ab alio uiro cognitam
+            du<lb ed="#V" n="53" break="no"/>cit, secum affert irregularitatem. Definitio est
+            <lb ed="#V" n="54"/>cap. De bigamis. &amp; Debitum. eod. titu. quibus
+            ca<lb ed="#V" n="55" break="no"/>uetur, ne bigamus aut maritus uidux ad
+            sacro<lb ed="#V" n="56" break="no"/>ordines promoueatur, ubi innuitur, hunc non
+            <lb ed="#V" n="57"/>esse proprie bigamum, quia non contraxit duo
+            <lb ed="#V" n="58"/>matrimonia, sed quia duo ex parte foeminae for
+            <lb ed="#V" n="59"/>runt. Ratio autem huius conclusionis est,
+            que<lb ed="#V" n="60" break="no"/>in unitate &amp; coniunctione Christi, &amp;
+            ecclesi<lb ed="#V" n="61" break="no"/>unitas utrinque inueniatur, nam ecclesiae unicus
+            <lb ed="#V" n="62"/>fuit sponsus, nempe Christus, &amp; in qua unicum
+            <lb ed="#V" n="63"/>est baptisma, &amp; unica fides. Vnde Paulus 2. ad Co
+            <lb ed="#V" n="64"/>Ht. 11. Despondi enim uos uni uiro uirginem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>stam exhibere Christo. Quo circa
+            Iyncerituo<lb ed="#V" n="66" break="no"/>natrimonii illius, qui ad sacros ordines est
+            pru<lb ed="#V" n="67" break="no"/>nouendus postulat, ut non totum ex parre
+            ip<lb ed="#V" n="68" break="no"/>us uerum, etiam ex parte uxoris unicum sit
+            <lb ed="#V" n="69"/>natrimonium. Et intelligitur uidua ea etiam?
+            <lb ed="#V" n="70"/>uae a marito fuerit refutata, dummodo ab
+            ip<lb ed="#V" n="71" break="no"/>o fuerit cognita, ut habetur can. Qui in aliquo
+            <lb ed="#V" n="72"/>i1. 51.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e705">
+            <lb ed="#V" n="73"/>Quarta conclusio. Quintus modus bigamiae,
+            <lb ed="#V" n="74"/>quum quis uidelicet duxerit uxorem corruptam,
+            <lb ed="#V" n="75"/>icet non fuerit uidua, inducit iri egularitatem.
+            <lb ed="#V" n="76"/>Quam quodammodo contrariis praedictis
+            uer<lb ed="#V" n="77" break="no"/>ois damnare uidetur Paulus, Despondi uos
+            uir<lb ed="#V" n="78" break="no"/>ginem castam, &amp;c. De hoc est lex. eod. cano.
+            Qui<lb ed="#V" n="79" break="no"/>n aliquo. &amp; extra Qui cleri. uel uo. ca. 1. ubi
+            do<lb ed="#V" n="80" break="no"/>ctores adnotant, ut Palu. &amp; Sylue. &amp;
+            Canoni<lb ed="#V" n="81" break="no"/>stae. Imo &amp; S. Tho. mprae sentiarum quod etiam
+            <lb ed="#V" n="82"/>si ille corruptionem sponsae ignorauerit putans
+            <lb ed="#V" n="83"/>fuisse uirginem, si postea constiterit, non potest
+            <lb ed="#V" n="84"/>sacros ordines suscipere. Cuius rationem subdit
+            <lb ed="#V" n="85"/>D. Thom. quia irregularitas non est poena infli
+            <lb ed="#V" n="86"/>ca pro culpa, sed propter defectum
+            significatio<lb ed="#V" n="87" break="no"/>nis sacramenti, &amp; ideo etiam praeter unoluntate
+            <lb ed="#V" n="88"/>potest contrahi.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e742">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Existit tamen in contrarium argumentum.
+            <lb ed="#V" n="90"/>Plus impeditur homo defectu proprio quam
+            alie<lb ed="#V" n="91" break="no"/>no, si uero homo corruptus ducat uirginem tiquam
+            <lb ed="#V" n="92"/>fit bigamus, ergo nec cum ducit corruptam.
+            Re<lb ed="#V" n="93" break="no"/>spondetur maiore perempta. Discriminis autem
+            <lb ed="#V" n="94"/>huius causam decretistae, ut ait D. Tho. eam
+            asst<lb ed="#V" n="95" break="no"/>gnant, quod episcopus atque adeo sacerdos
+            si<lb ed="#V" n="96" break="no"/>gnificat ecclesiam mulitantem, cuius curam
+            ge<lb ed="#V" n="97" break="no"/>rit in qua ecclesia sunt corruptiones multae, &amp;
+            <lb ed="#V" n="98"/>ideo corruptio sponsi in uiris obstat, sponsa
+            ue<lb ed="#V" n="99" break="no"/>ro significat Christum, qui fuit uirgo. At uero
+            <lb ed="#V" n="100"/>commentum hoc nullum est, quoniam Christum
+            <lb ed="#V" n="101"/>per spousam significari falsis simum est contra
+            <lb ed="#V" n="102"/>illad Paul. ad Ephes. s. Viri diligite uxores
+            ue<lb ed="#V" n="103" break="no"/>stras sicut Christus dilexit ecclesiam. ubi
+            signifi<lb ed="#V" n="104" break="no"/>catur Christus ut sponsus, &amp; ecclesia ut sponsa.
+            <lb ed="#V" n="105"/>Ob id que subdit quod uir est caput mulieris,
+            si<lb ed="#V" n="106" break="no"/>cut Christus ecclesiae. Et secunda ad Corinth. 1r
+            <lb ed="#V" n="107"/>Despondi uos uni uiro uirginem, &amp;c. id est.
+            Chr<lb ed="#V" n="108" break="no"/>sto. Alii uero dicunt, per sponsam significari
+            ec<lb ed="#V" n="109" break="no"/>clesiam triumphantem, cuius nulla est macula
+            <lb ed="#V" n="110"/>Christus autem eius sponsus primo associaui
+            <lb ed="#V" n="111"/>sibi synagogam ceu concubinam, &amp; ideo
+            nihi<lb ed="#V" n="112" break="no"/>deperit significationi sacramenti propter
+            spon<lb ed="#V" n="113" break="no"/>si corruptionem. Hoc autem
+            interpretamen<lb ed="#V" n="114" break="no"/>tum perabsurdum est, quia synagoga non fui
+            <lb ed="#V" n="115"/>am concubina Christi, sed uera uxor, quoniam un
+            <lb ed="#V" n="116"/>eademque fuit antiquorum fides &amp; nostra, quo
+            <lb ed="#V" n="117"/>enim illa significabat futurum, nostra significa
+            <lb ed="#V" n="118"/>factum. Quare Ieremiae. 3. &amp; Ezechielis. 16.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e811">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Osex. 2. memoratur sponsatio Messiae &amp;
+            syn<lb ed="#V" n="120" break="no"/>gogae. Rei ergo ueritas sic habet, quod muli
+            <lb ed="#V" n="121"/>non potest esse irregularis, sed solus uir
+            <lb ed="#V" n="122"/>quod ipsa non est ordinibus suscipiendis ide
+            <lb ed="#V" n="123"/>nea. Defectus autem, qui causa est itregularit
+            <lb ed="#V" n="124"/>tis, est ille, qui in sacramento committitur, n
+            <lb ed="#V" n="125"/>autem ille, qui est extra sacramentum,
+            corr<lb ed="#V" n="126" break="no"/>ptio autem uiri ante matrimonium extra!
+            <lb ed="#V" n="127"/>sum sacramentum est, sed cum ipse sibi cor
+            <lb ed="#V" n="128"/>ptam matrimonio coniungit, ipsum uitiat,
+            <pb ed="#V" n="54-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ius significationem tollens, nam motus ex
+            ter<lb ed="#V" n="2" break="no"/>mino specificatur, &amp; matrimonium uiri
+            termi<lb ed="#V" n="3" break="no"/>natur ad foeminam, &amp; ideo contrahens cum
+            cor<lb ed="#V" n="4" break="no"/>gupta fit irregularis. Et pari sorte si ipsa posset
+            <lb ed="#V" n="5"/>esse irregularis, ir regularitatem contraheret nu
+            <lb ed="#V" n="6"/>bendo, ei qui corruptus est.
+            <lb ed="#V" n="7"/>Si autem quis uirginem deflorauerit, quam
+            <lb ed="#V" n="8"/>postea ducit, cum qua &amp; matrimoniun
+            consum<lb ed="#V" n="9" break="no"/>mat, sunt qui dicant, perinde fieri bigamum, ac si
+            <lb ed="#V" n="10"/>ab alio fuisset corrupta. Sed probabilius est, in
+            <lb ed="#V" n="11"/>quit S. Tho. quin uero ita tenendum est, quod
+            <lb ed="#V" n="12"/>non sit bigamus, quia neque ipse neque ipsa
+            car<lb ed="#V" n="13" break="no"/>nem suam diuisit in plures.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e869">
+            <lb ed="#V" n="14"/>Quinta conclusio. Sextum genus bigamiae,
+            nem<lb ed="#V" n="15" break="no"/>pe, dum maritus postquam uxor cum alio rem
+            <lb ed="#V" n="16"/>habuit, eam cognouerit, irregularem facit
+            secun<lb ed="#V" n="17" break="no"/>dum probabiliorem opinionem, ut ait Sanctus Thomas
+            di<lb ed="#V" n="18" break="no"/>cens quod licet de hoc sunt opiniones, haec
+            ta<lb ed="#V" n="19" break="no"/>men est probabilior &amp; tenenda, quamuis dum
+            <lb ed="#V" n="20"/>eam cognouit, eius ignorauerit adulterium, uel
+            <lb ed="#V" n="21"/>illud sciens ei indulserit, &amp; quanquam fuerit ab
+            <lb ed="#V" n="22"/>ecclesia compulsus cum illa habitare, quia
+            for<lb ed="#V" n="23" break="no"/>tasse adulterium in iudicio non probauit. In quo
+            <lb ed="#V" n="24"/>cunque ergo casu fit ille irregularis, non
+            pro<lb ed="#V" n="25" break="no"/>pter poenam culpr, sed propter defectum, ut
+            mo<lb ed="#V" n="26" break="no"/>do dicebamus, significationis, ueluti si
+            corrup<lb ed="#V" n="27" break="no"/>tam duxisset, quae ideo irregularitas contra
+            uo<lb ed="#V" n="28" break="no"/>Iuntatem quoque contrahi potest Pro hac
+            con<lb ed="#V" n="29" break="no"/>clusione cit antur canones. Si cuius &amp; si laici. 34.
+            <lb ed="#V" n="30"/>distinct.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e909">
+            Sexta conclusio. Ex postremo denique
+            <lb ed="#V" n="31"/>bigamiae genere, scilicet dum quis post uotum
+            <lb ed="#V" n="32"/>jolenne castitatis matrimonium de facto
+            con<lb ed="#V" n="33" break="no"/>trahit, irregularitas suboritur, ut patet ca. supra
+            <lb ed="#V" n="34"/>citato Presbyterum. 28. distin. quanquam illic
+            <lb ed="#V" n="35"/>sermo habetur de illo, qui ante ordines fuerat
+            <lb ed="#V" n="36"/>coniugatos, &amp; illis susceptis aliud matrimonium
+            <lb ed="#V" n="37"/>de facto contraxerat. Sed est praeterea lex. can.
+            <lb ed="#V" n="38"/>Quotquot. 27. quaest. 1. &amp; ca. Nuper. de bigamis.
+            <lb ed="#V" n="39"/>ubi sancitur, quod eum illis non dispenserur, Ii
+            <lb ed="#V" n="40"/>cet in ueritate bigami non exist ant. Matrimonium
+            <lb ed="#V" n="41"/>nanque spirituale, quod uoto contraxerant, per
+            <lb ed="#V" n="42"/>aliud de facto carne uiolarunt.
+            <lb ed="#V" n="43"/>Et superioribus ergo solutum restat primum
+            <lb ed="#V" n="44"/>argumentum, nam quamuis fornicatio &amp;
+            adul<lb ed="#V" n="45" break="no"/>terium peiora sunt quam plures ducere uxores
+            <lb ed="#V" n="46"/>imo hoc non est malum [ successiue id modo
+            <lb ed="#V" n="47"/>fac ] tamen non uitiat significationes unitatis
+            <lb ed="#V" n="48"/>iacramenti sicut uitiant matrimonia multiplicata.
+            <lb ed="#V" n="49"/>Et quamuis maiorem fornicatio ostendat
+            concu<lb ed="#V" n="50" break="no"/>piscentiam, non tanten tam penitus inhaerentem
+            <lb ed="#V" n="51"/>&amp; perpetuam quam matrimonta, que multiplicam
+            <lb ed="#V" n="52"/>cur.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e959">
+            Ad secundum quoque satis responsum, est
+            <lb ed="#V" n="53"/>quod licet matrimonia non iuri, dica, sed de
+            ta<lb ed="#V" n="54" break="no"/>cto interna non sint uera, nihilominus propter
+            <lb ed="#V" n="55"/>similitudinem matrimonit &amp; contrahentis
+            affe<lb ed="#V" n="56" break="no"/>ctum irregularitatem inducunt.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e970">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique iam supra dictum est
+            pro<lb ed="#V" n="58" break="no"/>pter ambas rationes, scilicet, &amp; propter defedum
+            <lb ed="#V" n="59"/>significationis, &amp; propter concupiscentiam
+            biga<lb ed="#V" n="60" break="no"/>miae irregularitatem annecti, sed tamen
+            requiri<lb ed="#V" n="61" break="no"/>tur quod sint duo saltem matrimonia, uel de iu
+            <lb ed="#V" n="62"/>rc uel de facto ambo consummata
+          </p>
+        </div>
+        <div xml:id="ddsliv-b22nyn-Dd1e988">
+          <head xml:id="ddsliv-b22nyn-Hd1e990">Articulus 2</head>
+          <head xml:id="ddsliv-b22nyn-Hd1e992" type="question-title">Utrum per baptismum bigamia solvatur</head>
+          <p xml:id="ddsliv-b22nyn-d1e995">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="63"/>ARTICVLVS II.
+            <lb ed="#V" n="64"/>Vtrum per baptismum bigamiam
+            sot<lb ed="#V" n="65" break="no"/>uatur.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1006">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="initial"/> Vaeritur iam de solutione
+            biga<lb ed="#V" n="67" break="no"/>miae, utrum scilicet per
+            baptis<lb ed="#V" n="68" break="no"/>mum soluatur. Et arguitur a
+            <lb ed="#V" n="69"/>parte affirmatiua. Id, quod
+            tol<lb ed="#V" n="70" break="no"/>lit maius a fortiori tollit
+            mi<lb ed="#V" n="71" break="no"/>nus sed baptismus tollit omne
+            <lb ed="#V" n="72"/>peccatum, ut suo loco dictum
+            <lb ed="#V" n="73"/>tuit, &amp; omnem paenam, ergo irregularitatem.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1027">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Bigamia contrahitur ex defectu si
+            <lb ed="#V" n="75"/>gni ficationis unionis Christi cum ecclesia, haec
+            <lb ed="#V" n="76"/>autem non fuit ante nouam legem, ergo
+            matri<lb ed="#V" n="77" break="no"/>monium antea contractum non debet in
+            nume<lb ed="#V" n="78" break="no"/>rum recenseri ad bigamiam contrahendam.
+            <lb ed="#V" n="79"/>In contrarium est autoritas Auguit. ca.
+            Acu<lb ed="#V" n="80" break="no"/>tius. 28. quaestio. 3.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1047">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> De hacre dissidium inter Hieronymum fuit
+            <lb ed="#V" n="82"/>&amp; August. Hieronymum quippe ut distinc. 26.
+            <lb ed="#V" n="83"/>patet. cano. Vnius uxori. &amp;. 26. quaest.;. cano.
+            <lb ed="#V" n="84"/>Oportet. censuit, quod si quis in infidelitate
+            fue<lb ed="#V" n="85" break="no"/>rit coniugatus, licet mortua uxore aliam post
+            <lb ed="#V" n="86"/>baptismum, ducat non censetur bigamus,
+            qui<lb ed="#V" n="87" break="no"/>cum tunc tat nonus homo, nihil quod
+            antecesse<lb ed="#V" n="88" break="no"/>rit, debet ei obesse. Augu. uero, quod citato can.
+            <lb ed="#V" n="89"/>Acutus. eadem distin. &amp; quaest. retertur,
+            contra<lb ed="#V" n="90" break="no"/>rium sentit, nempe ciusmodi hominem esse
+            bi<lb ed="#V" n="91" break="no"/>gamum, nam de sacramento, inquit, agitur, non
+            <lb ed="#V" n="92"/>de peccato, &amp; ideo qui carnem suam in plus
+            di<lb ed="#V" n="93" break="no"/>uiserit, siue ante siue post baptismum,
+            significa<lb ed="#V" n="94" break="no"/>tionem non retinet unitatis sacramenti sacris,
+            <lb ed="#V" n="95"/>ordinibus suscipiendis idoneam. Quemadmodum
+            <lb ed="#V" n="96"/>si puella ante baptismum corrupta, tuit non
+            re<lb ed="#V" n="97" break="no"/>fertur, quod haptismum in catalogum, uirginum
+            <lb ed="#V" n="98"/>atque adeo si quis eam coniugo sibi
+            copulaue<lb ed="#V" n="99" break="no"/>rit, bigamus fit, ac perinde irregularis. Quare in
+            <lb ed="#V" n="100"/>hac controuersia Hierony. relinquitur, &amp; Aug.
+            <lb ed="#V" n="101"/>tenetur.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1096">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            lresponde<lb ed="#V" n="103" break="no"/>tur negando maiorem, non enim quicquid
+            tol<lb ed="#V" n="104" break="no"/>lit maius tollit minus, nisi pariter sit ad
+            utrum<lb ed="#V" n="105" break="no"/>que institutum. Baptismus uero institutus est
+            <lb ed="#V" n="106"/>ad remissionem peccati &amp; poenarum quae
+            pecca<lb ed="#V" n="107" break="no"/>tis debentur, non tamen ad tollendas
+            irregula<lb ed="#V" n="108" break="no"/>ritates, praesertim eas, quae consequuntur, non
+            <lb ed="#V" n="109"/>peccata, led significationis defectum &amp;
+            indecen<lb ed="#V" n="110" break="no"/>tiam, qualis est haec.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1119">
+            Ad secundum respondetur,
+            <lb ed="#V" n="111"/>quod licet ante nouam legem polygamia non
+            <lb ed="#V" n="112"/>fuerit irregularitas, quia tunc nullum erat
+            sa<lb ed="#V" n="113" break="no"/>cramentum ordines, nthilominus bigamia ante
+            <lb ed="#V" n="114"/>baptismum contracta obstat sacramento
+            ordi<lb ed="#V" n="115" break="no"/>nis, quod est nouae legis. Quod si arguas, Per
+            <lb ed="#V" n="116"/>Baptismum conformamur omnino Christo,
+            er<lb ed="#V" n="117" break="no"/>»o tunc unusquisque simpliciter eum reprae
+            sen<lb ed="#V" n="118" break="no"/>tar, atque adeo nullus restat bigamus.
+            Respon<lb ed="#V" n="119" break="no"/>detur ad antecedens quod conformamur
+            omni<lb ed="#V" n="120" break="no"/>no ei secundum mentem, sed non secundum
+            <lb ed="#V" n="121"/>nem, quae in diuisione camnis consideratur
+          </p>
+        </div>
+        <div xml:id="ddsliv-b22nyn-Dd1e1147">
+          <head xml:id="ddsliv-b22nyn-Hd1e1149">Articulus 3</head>
+          <head xml:id="ddsliv-b22nyn-Hd1e1151" type="question-title">Utrum cum bigamo dispensare liceat</head>
+          <p xml:id="ddsliv-b22nyn-d1e1154">
+            <pb ed="#V" n="55-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS III.
+            <lb ed="#V" n="2"/>Vtrum cum bigamo dispensare
+            <lb ed="#V" n="3"/>liceat.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1167">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> Andem quaeritur de bigamie
+            diipen<lb ed="#V" n="5" break="no"/>satione. Et arguitur quod nul
+            late<lb ed="#V" n="6" break="no"/>nus dispensari super eam liceat. Nam
+            <lb ed="#V" n="7"/>cap. Super eo. extra de bigamis, ait
+            <lb ed="#V" n="8"/>Lucius Papa, quod cum bigamis
+            con<lb ed="#V" n="9" break="no"/>tra Apostolum dispensare non licet. Et capi.
+            <lb ed="#V" n="10"/>Nuper. ait Innocen. quod clericis, qui
+            quan<lb ed="#V" n="11" break="no"/>tum in illis fuit, secundas mulieres sibi
+            matri<lb ed="#V" n="12" break="no"/>monio coniunxerunt, tanquam cum bigamis
+            <lb ed="#V" n="13"/>non licet dispensare.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1192">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Secundo, quia significatio unionis Christi
+            <lb ed="#V" n="15"/>&amp; ecclesiae uidetur de essentia sacramenti, sed
+            <lb ed="#V" n="16"/>illa significatio tollitur per hoc quod quis
+            car<lb ed="#V" n="17" break="no"/>nem suam diuidit in plures, ergo super hoc
+            <lb ed="#V" n="18"/>non cadit dispensatio.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1207">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est textus Martini Papae tan.
+            <lb ed="#V" n="20"/>Lector distinct. 34 ubi dispem sauit cum bigamo
+            <lb ed="#V" n="21"/>ut subdiaconns fieret.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1217">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Interpretes canonum, quia de iure diuino
+            <lb ed="#V" n="23"/>censere, non est eorum munus, putantes
+            irre<lb ed="#V" n="24" break="no"/>gularitatem bigamiae iure diuino contrari,
+            pro<lb ed="#V" n="25" break="no"/>pterea quod Apostolus monuerit, sacerdotem
+            <lb ed="#V" n="26"/>debere esse unius uxoris uirum, anxie se
+            discru<lb ed="#V" n="27" break="no"/>ciant super citato cap. Super eo. de bigamis,
+            <lb ed="#V" n="28"/>perscrutantes utrum Papa possit dispensare
+            <lb ed="#V" n="29"/>cum bigamis.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1238">
+            Respondetur nihilominus
+            dua<lb ed="#V" n="30" break="no"/>bus facillimis conclusionibus. Prima. Papa
+            <lb ed="#V" n="31"/>potest super irregularitate cuiuscunque
+            biga<lb ed="#V" n="32" break="no"/>mie uniuersim dispensare, ubicunque id causa
+            <lb ed="#V" n="33"/>ex egerit. Conclusionem mos ecclesiae celebra
+            <lb ed="#V" n="34"/>tis simus satis comprobat, passim
+            dispensan<lb ed="#V" n="35" break="no"/>tis ad omnes sacros ordines suscipiendos, nam
+            <lb ed="#V" n="36"/>x Lucius Papa ferturent S. Thom. &amp; glossator
+            <lb ed="#V" n="37"/>super citatum cap. Lector, &amp; omnes referunt,
+            <lb ed="#V" n="38"/>dispensasse cum episcopo Panormitano, qui
+            <lb ed="#V" n="39"/>fuerat bigamus. Et ratio est plana, quoniam
+            <lb ed="#V" n="40"/>in omne ius positiuum eo quod ab ecclesia
+            di<lb ed="#V" n="41" break="no"/>manauerit, potestatem habet Papa
+            dispensan<lb ed="#V" n="42" break="no"/>di, haec autem irregularitas a iure positiuo, ut
+            <lb ed="#V" n="43"/>ar. 1. monstrauimus, uim obtinus.
+            Aposto<lb ed="#V" n="44" break="no"/>lus nanque non tanquam Christi praeceptum
+            <lb ed="#V" n="45"/>promulgans, sed ceu pastor ecclesiae
+            sacerdo<lb ed="#V" n="46" break="no"/>tis decentiam docens, dixit, debere esse unius
+            <lb ed="#V" n="47"/>uxoris uirum ueluti &amp; pudicum &amp; non uiolen
+            <lb ed="#V" n="48"/>tum nec percustorem &amp; c. ergo Papa, qui eadem
+            <lb ed="#V" n="49"/>pastoris ratione utitur in ecclesia, potest
+            di<lb ed="#V" n="50" break="no"/>spensare sicuti &amp; Paulus si modo ecclesiae
+            prae<lb ed="#V" n="51" break="no"/>sideret, dispensaret. Quandoquidem ad
+            essen<lb ed="#V" n="52" break="no"/>tiam sacramenti monogamia non attineat. Et
+            <lb ed="#V" n="53"/>confirmatur, nam similiter Papa cum
+            homici<lb ed="#V" n="54" break="no"/>dis dispensat, licet Paulus dicat, non
+            percul<lb ed="#V" n="55" break="no"/>sorem, uana ergo est illa coslectio, non
+            po<lb ed="#V" n="56" break="no"/>test cum eo dispensare. Enimuero neque
+            po<lb ed="#V" n="57" break="no"/>rest facere de homicida non homicidam, cum
+            <lb ed="#V" n="58"/>quo tamen dispensat. Eademque ueritas
+            con<lb ed="#V" n="59" break="no"/>firmatur per capi. Presbyter. dist. 82. ubi
+            ha<lb ed="#V" n="60" break="no"/>betur, quod quanquam secundum canones
+            apo<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>stolorum fornicatores praesbyteri sint depont
+            <lb ed="#V" n="62"/>di, habet tamen locum super eo pontificia
+            di<lb ed="#V" n="63" break="no"/>spensatio.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1315">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Licet ad
+            suscipiendos<lb ed="#V" n="65" break="no"/>sacros ordines maiores solus Papa cum
+            biga<lb ed="#V" n="66" break="no"/>mo dispensare ualeat, tamen ad suscipiendos
+            <lb ed="#V" n="67"/>minores episcopus id praestare ualet. Prima
+            <lb ed="#V" n="68"/>pars ab omnibus conceditur super citato
+            capl<lb ed="#V" n="69" break="no"/>Lector. 34. dist. ubi habetur quod si quis
+            ui<lb ed="#V" n="70" break="no"/>duam in uxorem acceperit, in lectoratu
+            per<lb ed="#V" n="71" break="no"/>maneat, aut si necessitas fuerit
+            subdiaco<lb ed="#V" n="72" break="no"/>nus fiat, id est, ad facros ordines non
+            pro<lb ed="#V" n="73" break="no"/>moueatur Illic enim notant interpretes, sub
+            <lb ed="#V" n="74"/>diaconatum non fuisse tunc inter ordines
+            sa<lb ed="#V" n="75" break="no"/>cros existimatum. Iam uero neque super
+            sub<lb ed="#V" n="76" break="no"/>diaconatum dispensatur nisi per Pontincem
+            ma<lb ed="#V" n="77" break="no"/>ximum. Ratio est, quia ordinibus sacris
+            anne<lb ed="#V" n="78" break="no"/>xum est continentiae uotum, per quos adeo
+            <lb ed="#V" n="79"/>homo diuino cultui mancipatur. Per rationem
+            <lb ed="#V" n="80"/>uero contrariam probatur secunda pars,
+            tan<lb ed="#V" n="81" break="no"/>quam probabilior opinio, quam S. Thom.
+            im<lb ed="#V" n="82" break="no"/>prae sentiarum certus affirmat, cum enim per
+            <lb ed="#V" n="83"/>nores ordines homo sacris non simpliciter mam
+            <lb ed="#V" n="84"/>cipetur, non est cur episcopis non liceat,
+            quan<lb ed="#V" n="85" break="no"/>doque ordinaria pollent potestate. Franciscus
+            <lb ed="#V" n="86"/>ergo ille iuris petitue, qui in glossa super cap.
+            <lb ed="#V" n="87"/>unico de bigamis. lib. 6. refertur, absque
+            ratio<lb ed="#V" n="88" break="no"/>ne ex dicto cap. intulit, episcopus eiusmodi
+            di<lb ed="#V" n="89" break="no"/>spensationem esse prohibitam, quia in textu
+            <lb ed="#V" n="90"/>nil aliud fancitur, quam quod bigami omni
+            cle<lb ed="#V" n="91" break="no"/>ricali priuilegio sint nudati. De dispensatione
+            <lb ed="#V" n="92"/>uero nihil prohibetur. Quinimo &amp; D. Tho. ad
+            <lb ed="#V" n="93"/>dit, quosdam dicere quod etiam episcopi possint
+            <lb ed="#V" n="94"/>dispensare quantum ad maiores ordines cum
+            <lb ed="#V" n="95"/>religiosis, ad euitandum eorum discursum'.
+            <lb ed="#V" n="96"/>Eiusmodi tamen opinio iam nunc more &amp; usu
+            <lb ed="#V" n="97"/>non celebratur, ut bene ait Palud. dif: praesenti.
+            <lb ed="#V" n="98"/>q 4. Abbates uero, nisi ex priuilegio aut ex
+            con<lb ed="#V" n="99" break="no"/>suetudine, quae priuilegit indicium sit, super
+            <lb ed="#V" n="100"/>bigamia dispensare nequeunt.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1399">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ad textum ergo Innoc. ca. Nuper, bene
+            respon<lb ed="#V" n="102" break="no"/>det D. Tho. sensum decretalis esse, quod cum
+            <lb ed="#V" n="103"/>illis, qui de facto complura illegitima
+            matri<lb ed="#V" n="104" break="no"/>monia contraxerunt, non liceat dispensare
+            ali<lb ed="#V" n="105" break="no"/>ter quam si legitima &amp; iuridica matrimonia
+            <lb ed="#V" n="106"/>contraxissent, sed non negat quin si utrunque
+            <lb ed="#V" n="107"/>dispensabile.
+          </p>
+          <p xml:id="ddsliv-b22nyn-d1e1418">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud tamen Lucii, capi Super eo. In
+            biga<lb ed="#V" n="109" break="no"/>mis contra Apostolum despensate, non licet,
+            <lb ed="#V" n="110"/>non respondet in forma, sed respondet ad
+            uer<lb ed="#V" n="111" break="no"/>ba Pauli, quod quantum ad id, quod est de
+            iu<lb ed="#V" n="112" break="no"/>re naturali &amp; de essentia sacramentorum, noi
+            <lb ed="#V" n="113"/>licet contra Apostolum dispensare.
+            Se<lb ed="#V" n="114" break="no"/>cus in aliis, quae sunt de
+            institutio<lb ed="#V" n="115" break="no"/>ne Apostolorum, cum quibus
+            <lb ed="#V" n="116"/>ecclesia nunc pari
+            fungi<lb ed="#V" n="117" break="no"/>tur potestate. Et in
+            <lb ed="#V" n="118"/>hoc sensu
+            inter<lb ed="#V" n="119" break="no"/>pretandus est
+            <lb ed="#V" n="120"/>Lucius.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

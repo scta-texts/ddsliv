@@ -1,0 +1,785 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 12, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 12, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="221-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2yivm"><!-- l4d12q2 -->
+        <head xml:id="ddsliv-a2yivm-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a2yivm-Hd1e103" type="question-title">De modo quo Christus usus est hoc sacramento</head>
+        <p xml:id="ddsliv-a2yivm-d1e106">
+          <lb ed="#V" n="97"/>DE MODO QVO
+          <lb ed="#V" n="98"/>Christus vsus est hoc
+          <lb ed="#V" n="99"/>sacramento.
+          <lb ed="#V" n="100"/>QVAESTIOSECVNDA.
+        </p>
+        <p xml:id="ddsliv-a2yivm-d1e117">
+          <lb ed="#V" n="101"/>S. Thom. 3. part. quaest. 81.
+        </p>
+        <div xml:id="ddsliv-a2yivm-Dd1e122">
+          <head xml:id="ddsliv-a2yivm-Hd1e124">Articulus 1</head>
+          <head xml:id="ddsliv-a2yivm-Hd1e126" type="question-title">Utrum Christus sumpserit suum corpus et sanguinem</head>
+          <p xml:id="ddsliv-a2yivm-d1e129">
+            <lb ed="#V" n="102"/>ARTICVLVS. I.
+            <lb ed="#V" n="103"/>Vtrum Christus sumpserit suum corpus &amp;
+            <lb ed="#V" n="104"/>sangummem.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e138">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="initial"/> Vm definitum sit, ad
+            perse<lb ed="#V" n="106" break="no"/>ctionem sacramenti
+            pertine<lb ed="#V" n="107" break="no"/>re, vt sacerdotes corpus &amp;
+            <lb ed="#V" n="108"/>sanguinem sumant,
+            accom<lb ed="#V" n="109" break="no"/>mode quaeritur: vtrum in
+            <lb ed="#V" n="110"/>hoc Christi exemplum
+            imi<lb ed="#V" n="111" break="no"/>tentur. Haud enim defuerunt
+            <lb ed="#V" n="112"/>qui dicerent, Christum
+            cor<lb ed="#V" n="113" break="no"/>pus quidem suum dedisse discipulis, non tamen
+            <lb ed="#V" n="114"/>sumpsisse. Contra quos statuitur conclusio.
+            <lb ed="#V" n="115"/>Christus primo proprium corpus consecrauit
+            <lb ed="#V" n="116"/>&amp; umpsit, ac deinde discipulis sumendum
+            tra<lb ed="#V" n="117" break="no"/>didut. Probatur primo authoritate Hieronymi
+            <lb ed="#V" n="118"/>in epistola ad Hedibim q. 2. quae refertur can.
+            <pb ed="#V" n="222-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Nec Moyses, de consecr. d. a. dicentis Dominus
+            <lb ed="#V" n="2"/>Iesus Christus ipse conuiua &amp; conuiuium, ipse
+            <lb ed="#V" n="3"/>comedens &amp; qui comeditur. Secundo
+            confir<lb ed="#V" n="4" break="no"/>matur ratione: Christus enim vt legitur Actuum.
+            <lb ed="#V" n="5"/>1. coepit, qui facere &amp; docere, ea que ab aliis
+            <lb ed="#V" n="6"/>obseruanda inttituit, primitus obseruauit.
+            Vn<lb ed="#V" n="7" break="no"/>de prius quam baptismum suum instituerit,
+            ba<lb ed="#V" n="8" break="no"/>ptiz ari voluit. Cum ergo sacerdotibus, vt dictum
+            <lb ed="#V" n="9"/>est, iusserit haec facere in sui
+            commemoratio<lb ed="#V" n="10" break="no"/>nem scilicet consecrare, &amp; sumere, sequitur vt ipse
+            <lb ed="#V" n="11"/>prius fecerit. Adiicitur &amp; glossa super illud
+            <lb ed="#V" n="12"/>Tuth 3. Cum comedisset &amp; bibisset, quae ait, quod
+            <lb ed="#V" n="13"/>Christus comedit &amp; bibit in coena cum
+            corpo<lb ed="#V" n="14" break="no"/>ris, &amp; sanguinis sui sacramentum discipulis
+            tra<lb ed="#V" n="15" break="no"/>didit. Vnde quia puri communicauerunt de
+            <lb ed="#V" n="16"/>carne &amp; sanguine, ipse participauit eisdem.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e211">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Lutherus, ne quid relinqueret, quod non
+            per<lb ed="#V" n="18" break="no"/>uerteret, in illo suo pudendo libello de
+            abro<lb ed="#V" n="19" break="no"/>ganda missa priuata, hanc veritatem abnegat,
+            <lb ed="#V" n="20"/>dicens Christum minime se ipsum sumpsisse.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e224">
+            <lb ed="#V" n="21"/>Quocirca collectionem hanc O. Thom.
+            retro<lb ed="#V" n="22" break="no"/>uertit. Ex hoc enim, quod sacerdotes sumunt,
+            <lb ed="#V" n="23"/>colligimus nos, Christum sumpsisse. Ipsc vero
+            <lb ed="#V" n="24"/>dicens Christum non se ipsum sumpsisse,
+            colli<lb ed="#V" n="25" break="no"/>pit quod neque sacer dotes debent sumere, sed
+            po<lb ed="#V" n="26" break="no"/>pulo vtranque speciem ministrare, vbi
+            consecran<lb ed="#V" n="27" break="no"/>tes deterioris in hoc facit conditionis. Contra
+            <lb ed="#V" n="28"/>cum disputat lodocus libr. 2. de officio missae
+            <lb ed="#V" n="29"/>cap. 21. Et quod sacerdotes debeant sumere,
+            <lb ed="#V" n="30"/>multis ecclesiae canonibus constitutum, est
+            qui<lb ed="#V" n="31" break="no"/>bus subinde ipse de haeresi condemnatut). Est
+            <lb ed="#V" n="32"/>enim concilium Toletanum modo, citatum ca
+            <lb ed="#V" n="33"/>non. Relatum. Vbi probatur, quod si
+            sacrifi<lb ed="#V" n="34" break="no"/>cantes non edunt, rei sunt dominici
+            sacramen<lb ed="#V" n="35" break="no"/>ti', per illud. 1. Corinth. 10. Nonne qui
+            edunt<lb ed="#V" n="36" break="no"/>hostias participes sunt altaris?
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e261">
+            Nam si
+            partici<lb ed="#V" n="37" break="no"/>pate hostias est ipsas edere, &amp; sacrificantes
+            po<lb ed="#V" n="38" break="no"/>tissimum sunt participes, fit vt ipsi primum
+            ede<lb ed="#V" n="39" break="no"/>re debeant. Quare sacerdos non sumens, vno
+            <lb ed="#V" n="40"/>anno a communionis gratia repellitur. Idem
+            <lb ed="#V" n="41"/>constituit Gelasius in citato ca. Comperimus.
+            <lb ed="#V" n="42"/>Et re vera si sacer dotes non debent sumere,
+            in<lb ed="#V" n="43" break="no"/>feriores essent sacerdotibus veteris legis, qui
+            <lb ed="#V" n="44"/>vt Leuit. 6. &amp; 7. legitur, prius de sacrificijs
+            ip<lb ed="#V" n="45" break="no"/>si sumebant, quam populo impartirent.
+            Qua<lb ed="#V" n="46" break="no"/>propter licet id falso admitteretur, quod Christus
+            <lb ed="#V" n="47"/>proprium corpus non sumpserit, iniqua
+            nihilo<lb ed="#V" n="48" break="no"/>minus esset colledio ad sacerdotes: quia
+            Chri<lb ed="#V" n="49" break="no"/>stus nulla indigebat sacramentali gratia, vt
+            sa<lb ed="#V" n="50" break="no"/>cerdotes, qua ideo priuandi non erant. At quod
+            <lb ed="#V" n="51"/>&amp; Christus sumpserit quod aliis tradidit, licet
+            <lb ed="#V" n="52"/>non sit in cuangelio expressum, sunt tamen
+            <lb ed="#V" n="53"/>praeter euangelicas coniecturas,
+            probatislimi<lb ed="#V" n="54" break="no"/>authores id affirmantes.. Fuit enin huius
+            fi<lb ed="#V" n="55" break="no"/>gura Dauid, qui, vt legitur. 1. Reg. ca. 11. coram
+            <lb ed="#V" n="56"/>Achis rege Geth suis se manibus: serebat: sic
+            <lb ed="#V" n="57"/>enim Christus, &amp; suum corpus suis tenebat
+            <lb ed="#V" n="58"/>manibus, &amp; suo sumebat ore.
+            <lb ed="#V" n="59"/>Vna autem argutiuncula posset forsan
+            scru<lb ed="#V" n="60" break="no"/>pulum inijcere: si quis quaerat, vtrun quando
+            <lb ed="#V" n="61"/>dixit, Accipite &amp; comedite, ipse comederat, an
+            <lb ed="#V" n="62"/>minime. Si enim dixeris comediste, stat contra,
+            <lb ed="#V" n="63"/>quod non ipsum tunc consecrauerat: nam per sub
+            <lb ed="#V" n="64"/>iuncta, verba, Hoc est corpus meum,
+            consecra<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>uit.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e328">
+            Si vero nondum comederat, apparet non
+            <lb ed="#V" n="66"/>prius quam discipuli comed. sse: nam
+            porri<lb ed="#V" n="67" break="no"/>gens eis dixit, Hoc est corpus meum.
+            Verunta<lb ed="#V" n="68" break="no"/>men facile hoc per ea, quae supra diximus,
+            sol<lb ed="#V" n="69" break="no"/>uitur: videlicet, quod prius in tredecim
+            buc<lb ed="#V" n="70" break="no"/>cellas panem fregerit, quas cum simul haberet
+            <lb ed="#V" n="71"/>in disco, quem manibus tenebat dixit, Accipite
+            <lb ed="#V" n="72"/>&amp; comedite, Hoc est corpus meum, suam
+            prae<lb ed="#V" n="73" break="no"/>sumens buccellam: faciebat enim cum illis
+            <lb ed="#V" n="74"/>conuiuium: &amp; ratio conuiuii exposcit, vt
+            inui<lb ed="#V" n="75" break="no"/>tans cum conuiuiis conuescatur. Id quod &amp;
+            te<lb ed="#V" n="76" break="no"/>stimonium eiusdem euangelij plane confirmat:
+            <lb ed="#V" n="77"/>ait enim. Desiderio desideraut hoc Pascha
+            man<lb ed="#V" n="78" break="no"/>ducare vobiscum. Quasi dicat, vt ego ipse &amp;
+            <lb ed="#V" n="79"/>vos simul illud manducaremus. Et rursus, Non
+            <lb ed="#V" n="80"/>bibam amodo de hoc genimine vitis donec bi
+            <lb ed="#V" n="81"/>bam illud nouum vobiscum in regno patris
+            <lb ed="#V" n="82"/>mei. Vbi denotatur tunc bibisse.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e367">
+            Vnde praeter
+            <lb ed="#V" n="83"/>authoritates Hieronymi &amp; glossae citatas, est
+            <lb ed="#V" n="84"/>Chrysosto. hom lia. 83. super illud Matth. 26.
+            <lb ed="#V" n="85"/>Bibite ex hoc omnes, vbi secundam subdit
+            ra<lb ed="#V" n="86" break="no"/>tionem dicens. Bibit ex eo, vt audientes hoc
+            <lb ed="#V" n="87"/>non dicerent, Quid sanguinem bibo, &amp; carnem
+            <lb ed="#V" n="88"/>manduco? Vt cnim non turbarentur, sicut tur
+            <lb ed="#V" n="89"/>bati fuerant, quando Aulti abierunt retro, prius
+            <lb ed="#V" n="90"/>sanguinem suum bibit. Et Isychius egregius
+            <lb ed="#V" n="91"/>author super illud Leuit. 8. Cunque de sanguine
+            <lb ed="#V" n="92"/>arietis, &amp;c. Primum inquit, sacerdos deinde
+            fi<lb ed="#V" n="93" break="no"/>lii eius sanguine vngebantur, quia Christus in
+            <lb ed="#V" n="94"/>coena prius sanguinem accepit, deinde
+            discipu<lb ed="#V" n="95" break="no"/>lis dedit.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e398">
+            Primum argumentum. S. Thom.
+            <lb ed="#V" n="96"/>cum hcreticorum genuinum, &amp; Luthero vbique
+            <lb ed="#V" n="97"/>in perniciem ecclesiae vsurpatissimum. De
+            fa<lb ed="#V" n="98" break="no"/>ctis Christi &amp; dictis nihil asseri debet, quod non
+            <lb ed="#V" n="99"/>sit in sacra scriptura traditum: in euangeliis
+            au<lb ed="#V" n="100" break="no"/>tem non legitur, Christum suum corpus aut
+            <lb ed="#V" n="101"/>sanguinem umpsisse: ergo non est asserendum.
+            <lb ed="#V" n="102"/>Respondet D. Thom. quod licet hoc non
+            lega<lb ed="#V" n="103" break="no"/>tur expresse, legitur tamen quod accepit panem &amp;
+            <lb ed="#V" n="104"/>sanguinem, quod quidem licet intelligatur
+            ma<lb ed="#V" n="105" break="no"/>nibus, vt ecclesia refert, non tamen elt
+            creden<lb ed="#V" n="106" break="no"/>dum quod acceperit solis manibus, vt haeretici
+            <lb ed="#V" n="107"/>credunt: imo accepit vt discipulis
+            accipien<lb ed="#V" n="108" break="no"/>dum tradidit Cum ergo illis dixerit, Accipite
+            <lb ed="#V" n="109"/>&amp; comedite &amp; bibite, inde colligitur, se eadem
+            <lb ed="#V" n="110"/>etiam modo scilicet ore accepisse. Vnde
+            qui<lb ed="#V" n="111" break="no"/>dam metrice dixerunt. Rex sedet in coena,
+            tur<lb ed="#V" n="112" break="no"/>ba cinctus duodena, Se tenet in manibus, se
+            <lb ed="#V" n="113"/>cibat ipse cibus.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e440">
+            Secundo arguitur. Nihil
+            <lb ed="#V" n="114"/>potell esse in se ipso, nisi forsar ratione partium
+            <lb ed="#V" n="115"/>prout vna est in alia, vt 4. Physic. habetur: sed
+            <lb ed="#V" n="116"/>illud quod manducatur, &amp; bibitur, est in ore &amp;
+            <lb ed="#V" n="117"/>stomacho manducantis, &amp; bibentis: cum igitur
+            <lb ed="#V" n="118"/>Christus fit sub vtraque specie, impossibile
+            vide<lb ed="#V" n="119" break="no"/>tur, vt sacramentum sumpsetit. Alii fic faciunt,
+            <lb ed="#V" n="120"/>argumentum. Inter sumentem &amp; sumptum de
+            <lb ed="#V" n="121"/>bet esse diuisio, Christus non est a se diuisus: et
+            <lb ed="#V" n="122"/>go non potuit se sumere.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e463">
+            Respondetur, quod
+            Chri<lb ed="#V" n="123" break="no"/>stus, vt supra dictam et, in sacramento non
+            com<lb ed="#V" n="124" break="no"/>paratur ad locum per proprias dimensiones,
+            <lb ed="#V" n="125"/>sed per dimensiones specierum: vt
+            vbicun<lb ed="#V" n="126" break="no"/>que sint ipsae, sit eius corpus &amp; sanguis. Vnde
+            <lb ed="#V" n="127"/>quia species potuit habere in ore &amp; ttomacho,
+            <lb ed="#V" n="128"/>ad comestionem carum comedit le ipsum.
+            <pb ed="#V" n="222-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Quare ad hoc non' requiritur diuisio inter
+            su<lb ed="#V" n="2" break="no"/>mentem &amp; sumptum, sed quod diuersimode
+            pona<lb ed="#V" n="3" break="no"/>tur in diuersis locis. Quare si localiter, vt est in
+            <lb ed="#V" n="4"/>caelo poneretur in alio loco sibi proximo, non
+            <lb ed="#V" n="5"/>posset suum corpus edere.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e494">
+            Tertio arguitur.
+            <lb ed="#V" n="6"/>Duplex est manducatio sacramenti scilicet
+            spiritua<lb ed="#V" n="7" break="no"/>lis &amp; sacramentalis: spiritualis autem non
+            com<lb ed="#V" n="8" break="no"/>petebat Christo, vt pote qui nihil gratiae per
+            sa<lb ed="#V" n="9" break="no"/>cramentum accepit: sacramentalis vero nuda,
+            <lb ed="#V" n="10"/>est imperfeda solis peccatoribus propria: ergo
+            <lb ed="#V" n="11"/>neutro modo Christus sacramentum sumpsit.
+            <lb ed="#V" n="12"/>Alexand. Alensis. 4 par. q. 44. memb. 1. refert
+            <lb ed="#V" n="13"/>quosdam propter hoc argumentum dicentes,
+            <lb ed="#V" n="14"/>Christum se manducasse singular! modo, nec
+            <lb ed="#V" n="15"/>tamen spiritualiter nec sacran entaliter: ipse
+            <lb ed="#V" n="16"/>autem prius censet quod manducauit se
+            sacramen<lb ed="#V" n="17" break="no"/>taliter sed non spiritualiter, sed pollea vergit
+            <lb ed="#V" n="18"/>in solutionem, N. Thom. quae est tanquam
+            legiti<lb ed="#V" n="19" break="no"/>ma amplectenda: videlicet, quod manducauit se
+            <lb ed="#V" n="20"/>&amp; spiritualiter, &amp; sacramentaliter. Tameusi
+            nul<lb ed="#V" n="21" break="no"/>lum aut gratx aut charitatis augmentum
+            tonc<lb ed="#V" n="22" break="no"/>suscepent, quia nullius egebat: sumpsit tamen
+            <lb ed="#V" n="23"/>spiritualem gustum &amp; delectationis suauitatem
+            <lb ed="#V" n="24"/>&amp; dulcedinem, quae, vt supra dixmus, funt etiim
+            <lb ed="#V" n="25"/>effectus hurus sacramenti. Id quod patet ex
+            il<lb ed="#V" n="26" break="no"/>lo Lucae. 22. Desiderio de sideraui manducare
+            <lb ed="#V" n="27"/>hoc Pascha vebiscam. Q nod Eusebius
+            Emisse<lb ed="#V" n="28" break="no"/>nus de hoc mislerio noui testamenti interpre
+            <lb ed="#V" n="29"/>ta'ur. Desiderium nanque illud tettis erat
+            spiri<lb ed="#V" n="30" break="no"/>tualis laetitiae. Quod autem sumpserit sacramt
+            <lb ed="#V" n="31"/>taliter non est dubium, postquam sumpsit
+            cor<lb ed="#V" n="32" break="no"/>pus suum sub sacramento.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e555">
+            At vero
+            acramen<lb ed="#V" n="33" break="no"/>taliter sine augmento gratiae accidit ex co, quod
+            <lb ed="#V" n="34"/>sumens non est capax gratiae. Hoc autem
+            con<lb ed="#V" n="35" break="no"/>tingit duplicuer, aut quia opponit illi obicem,
+            <lb ed="#V" n="36"/>vt pe calor, aut quia ita sit gratia plenus, vt
+            au<lb ed="#V" n="37" break="no"/>gmentum recipere nequeat, vt Christus.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a2yivm-Dd1e570">
+          <head xml:id="ddsliv-a2yivm-Hd1e572">Articulus 2</head>
+          <head xml:id="ddsliv-a2yivm-Hd1e574" type="question-title">Utrum Christus dederit Iudae corpus suum</head>
+          <p xml:id="ddsliv-a2yivm-d1e577">
+            <lb ed="#V" n="38"/>ARTICVLVS. II.
+            <lb ed="#V" n="39"/>Vmrum Christus dederit luda corpus su¬m.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e584">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="initial"/> Via mirabile est ei Christum
+            <lb ed="#V" n="41"/>tuum tradidisse corpus in
+            ci<lb ed="#V" n="42" break="no"/>bum tanquam charitatis
+            in<lb ed="#V" n="43" break="no"/>dicium qui ipsum per
+            sum<lb ed="#V" n="44" break="no"/>mum odium tradebat in
+            cru<lb ed="#V" n="45" break="no"/>eem, quaeritur an hoc verum
+            <lb ed="#V" n="46"/>fuerit. Et s. Tho-recitat
+            opi<lb ed="#V" n="47" break="no"/>nionem Hilarii super
+            Mat<lb ed="#V" n="48" break="no"/>tliaeum, qui negat ludae fuisse sacramentum
+            <lb ed="#V" n="49"/>commun carm: affirmat vero ipse contrariam
+            <lb ed="#V" n="50"/>conclusionem scilicet, quod ludas cum aliis
+            disci<lb ed="#V" n="51" break="no"/>pulis corpus domini &amp;' sanguinem suscepit.
+            <lb ed="#V" n="52"/>Et probat primo authoritate Chry sosto. homi.
+            <lb ed="#V" n="53"/>citata. 8; super Matthae. Vbi ait, quod cum
+            prodi<lb ed="#V" n="54" break="no"/>tor mestabilibus mysteriis communicasset, idem
+            <lb ed="#V" n="55"/>pormansit, &amp; diuina mensa susceptus in melius
+            <lb ed="#V" n="56"/>commutari noluit: qua tali animo mysteriis
+            <lb ed="#V" n="57"/>sust eptis nec tumore, nec beneficio nec honore
+            <lb ed="#V" n="58"/>melior factus est. Cui accedit &amp; Diony a ca
+            ec<lb ed="#V" n="59" break="no"/>clesiast hierarc. Vbi ait quod Christus ron pium
+            <lb ed="#V" n="60"/>neque concordem, videlice, ludam secum in
+            <lb ed="#V" n="61"/>coenam perceperat. Idquam; ait inter loquendum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>de sacramentali coens. Et August. trast. 6a.
+            su<lb ed="#V" n="63" break="no"/>per loann. ait quod Dominus omnibus discipulis
+            <lb ed="#V" n="64"/>distribuit sacramentum corporis &amp; sanguinis
+            <lb ed="#V" n="65"/>sui, vbi &amp; ipse Iudas crat, vt Lucas, inquit, ipse
+            <lb ed="#V" n="66"/>navrat. De quo statim. Subdi ur &amp; rato: nam
+            <lb ed="#V" n="67"/>quamuis ludae nequitia sacram illam
+            commu<lb ed="#V" n="68" break="no"/>nionem non meruisset, magisterio tamen
+            thri<lb ed="#V" n="69" break="no"/>sti, qui nobis futurus erat exemplum iustitiae,
+            <lb ed="#V" n="70"/>congruebat vt occultum peccatorem sine
+            ac<lb ed="#V" n="71" break="no"/>cusatore &amp; euidenti probatione ab aliorum
+            <lb ed="#V" n="72"/>cmmunione non separaret, ne per hoc
+            dare<lb ed="#V" n="73" break="no"/>tur exemplum praelatis ecclesiae similia
+            facien<lb ed="#V" n="74" break="no"/>di, &amp; ne ipse ludas exasperatus occasionem in
+            <lb ed="#V" n="75"/>de peccandi sumerct. De hac re ob id
+            docto<lb ed="#V" n="76" break="no"/>res discordant: quod nonnullae colliguntur
+            <lb ed="#V" n="77"/>euangeliis coniecturae in vtranque partem
+            Vn<lb ed="#V" n="78" break="no"/>de In noc. lib. 4. mysteriorum missae cap. 13 in
+            <lb ed="#V" n="79"/>partem Hilatii libentius inclinat, 'amersi aliam
+            <lb ed="#V" n="80"/>August. opinionem non respuat. Quam, praeter
+            <lb ed="#V" n="81"/>locum citatum etiam tenet in episto 163. &amp;
+            su<lb ed="#V" n="82" break="no"/>per psalmum decimum, quod refertur. 1. q. 1.
+            <lb ed="#V" n="83"/>ea. Christus. Cui concordat &amp; Hiero. tuper
+            il<lb ed="#V" n="84" break="no"/>lud Marci. 24. Biberunt ex co omnes. Si tamen
+            <lb ed="#V" n="85"/>ille eorum fuerit commentariorum author. Et
+            <lb ed="#V" n="86"/>Bernardus in quodam sermone, vbi ait, in
+            ca<lb ed="#V" n="87" break="no"/>dem mensa sunt Petrus &amp; Iudas. Et Aymo
+            lu<lb ed="#V" n="88" break="no"/>per Paul.. Corinth. 11. Et Remigi. super
+            Mat<lb ed="#V" n="89" break="no"/>th. cap. 26. Et Leo in quodam sermone de passio
+            <lb ed="#V" n="90"/>ne Domini. Quapropter sententia haec
+            esttan<lb ed="#V" n="91" break="no"/>quam sanctorum communis, imo
+            anquam<lb ed="#V" n="92" break="no"/>cuangelio affinis amplectenda. Vt autem res
+            <lb ed="#V" n="93"/>magis perspicua fiat, dubitare non licet, quin
+            <lb ed="#V" n="94"/>omnes discipuhi, qui dum Christus consecrauit,
+            <lb ed="#V" n="95"/>praesentes aderant, in sacramento
+            communica<lb ed="#V" n="96" break="no"/>uerint. Dixit enim, vt Matth. refert.. Bibire ex
+            <lb ed="#V" n="97"/>hoc omnes. Et Marcus ait, quod biberunt ex illo
+            <lb ed="#V" n="98"/>omnes. Sed status sitis est, virum tunc aderat
+            <lb ed="#V" n="99"/>Iudas, an vero iam exiuerat. Praemittenda
+            igi<lb ed="#V" n="100" break="no"/>tur est forma, &amp; ordo coenae, quae duas habuit e
+            <lb ed="#V" n="101"/>partes. Primo enim sedens coenauit
+            paschalem<lb ed="#V" n="102" break="no"/>agnum, &amp; illam appellat Ioan. cap. 13 coenam,
+            <lb ed="#V" n="103"/>cum ait, Et coena facta cum diabolus, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e728">
+            Vnde
+            <lb ed="#V" n="104"/>August tract. 55. super Ioann. Non ita, inquit,
+            <lb ed="#V" n="105"/>debemus intelligere, coenam factam quasi iam
+            <lb ed="#V" n="106"/>consummatam: nam postea recubuit, &amp;
+            buc<lb ed="#V" n="107" break="no"/>cellam suo traditori dedit, surpens a coena, &amp;
+            <lb ed="#V" n="108"/>positis vestimentis lauit discipulorum pedes,
+            <lb ed="#V" n="109"/>etiam ludae: nam ait, Et vos mundi estis sed
+            <lb ed="#V" n="110"/>non omnes: sciebat enim quisnam esset qui
+            <lb ed="#V" n="111"/>traderet eum. Deinde resumptis vestimentis
+            <lb ed="#V" n="112"/>iterum recubuit, &amp; tunc ait. Amen amen dico
+            <lb ed="#V" n="113"/>vobis, quia vnus ex vobis tradet me. Et tunc
+            <lb ed="#V" n="114"/>Petrus suggestit Ioanni recumbenti supra
+            pe<lb ed="#V" n="115" break="no"/>cus Domini, vt ab eo quaereret quisnam esset.
+            <lb ed="#V" n="116"/>Cui dominus secreto ait. Ille cui intinctum
+            pa<lb ed="#V" n="117" break="no"/>nem porrexero. Et tunc dedit ludae
+            intinctam<lb ed="#V" n="118" break="no"/>buccellam, &amp; continuo exiuit. Haec apud
+            loan<lb ed="#V" n="119" break="no"/>nem. At quia ipse nihil de instituto
+            sacramen<lb ed="#V" n="120" break="no"/>to meminit, dubium reliquit quando id tuerir
+            <lb ed="#V" n="121"/>institutum. Sed citra dubium instituit illud post
+            <lb ed="#V" n="122"/>lotionem pedum in secundo recubitu. Ille enim
+            <lb ed="#V" n="123"/>ordo erat necessarius, vt (quemadmodum
+            co<lb ed="#V" n="124" break="no"/>dem loco ait Beda) completa prius figura
+            ve<lb ed="#V" n="125" break="no"/>teris Past hatis, hoc est, esus agni, institueret no
+            <pb ed="#V" n="223-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>sum sacramentum. Ante cuius institutionem
+            <lb ed="#V" n="2"/>necessum erat pedes lauare, ad significandam
+            <lb ed="#V" n="3"/>summam munditiem: quae ad eius sumptionem
+            <lb ed="#V" n="4"/>est necessaria. Igitur dum ait Matth.
+            Coenan<lb ed="#V" n="5" break="no"/>tibus illis accepit lesus panem, &amp;c. non accipit
+            <lb ed="#V" n="6"/>coenam, sicut Ioannes pro esu agni, sed pro
+            <lb ed="#V" n="7"/>tota coena constante ex primo accubitu, &amp;
+            se<lb ed="#V" n="8" break="no"/>cundo recubitu. Nam licet fuerit per lotionem
+            <lb ed="#V" n="9"/>pedum interpollata, tota vocatur vna coena.
+            <lb ed="#V" n="10"/>Et quod tunc assideret illic Iudas, docet palam
+            <lb ed="#V" n="11"/>Lucas. cap 22. vt Chrysoflomus &amp; August.
+            <lb ed="#V" n="12"/>supra citati aiunt. Apud quem postquam Christus
+            <lb ed="#V" n="13"/>dixit. Hic est e aliae noui testamenti in
+            sangui<lb ed="#V" n="14" break="no"/>ne meo, qui pro vobis effundetur, continuo
+            <lb ed="#V" n="15"/>subdit. Veruntamen ecce manus tradentis
+            me<lb ed="#V" n="16" break="no"/>mecum est in mensa. Cum ergo, vt Marcus
+            <lb ed="#V" n="17"/>ait, omnes ex illo biberint, fit consequens, vt
+            <lb ed="#V" n="18"/>Iudas quoque sumpserit sacramentum. Quare
+            <lb ed="#V" n="19"/>sententia haec non solum tanquam docorum,
+            <lb ed="#V" n="20"/>sed etiam tanquam euangelij est suscipienda.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e827">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Argumenta vero, quibus Hilarius &amp;
+            Inno<lb ed="#V" n="22" break="no"/>centiu hallucinati sunt, adfert S. Thom.
+            Pri<lb ed="#V" n="23" break="no"/>mum est hoc. Vt Mat. 26. legitur, postquam
+            domi<lb ed="#V" n="24" break="no"/>nus corpus suum &amp; sanguinem discipulis
+            tra<lb ed="#V" n="25" break="no"/>dit, subiunxit. Non bibam amodo de hoc
+            geni<lb ed="#V" n="26" break="no"/>mine vitis vsque in diem illum, cum illud
+            bibam<lb ed="#V" n="27" break="no"/>vobiscum nouum in regno patris mei: cum
+            in<lb ed="#V" n="28" break="no"/>foelici autem Iuda non erat illud bibiturus:
+            <lb ed="#V" n="29"/>ergo iam tunc non aderat. Haec autem ratio
+            <lb ed="#V" n="30"/>Hilarij non cogit: nam Christus loquebatur
+            <lb ed="#V" n="31"/>discipulorum collegio aperiens eis animum suam,
+            <lb ed="#V" n="32"/>qui erat omnibus, quantum in se erat, pretium
+            san<lb ed="#V" n="33" break="no"/>guiuis sui impertiri, nisi aliquis sua culpa ab
+            co<lb ed="#V" n="34" break="no"/>dem collegio se subducere vellet, quod fecit Iu
+            <lb ed="#V" n="35"/>das. Quare non sequitur, non illi etiam tunc fuisse
+            <lb ed="#V" n="36"/>dictum.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e865">
+            Secundo arguitur. Dominus quicquid
+            <lb ed="#V" n="37"/>praecepit, impleuit, secundum illud Actuum. 1.
+            Coe<lb ed="#V" n="38" break="no"/>pit lesus facere &amp; docere, inhibuit autem apostolis.
+            <lb ed="#V" n="39"/>Matt. 7 dicens. Nolite sanctum dare canibus:
+            <lb ed="#V" n="40"/>cum ergo ipse nosset Iudam esse canem, videtur ei
+            <lb ed="#V" n="41"/>non tradidisse sanctum sacramentum.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e878">
+            Respondetur,
+            <lb ed="#V" n="42"/>praeceptum Christi sic esse intelligendum, quod non
+            <lb ed="#V" n="43"/>est dandum eis sanctum, quos iutidice constat
+            es<lb ed="#V" n="44" break="no"/>st canes. Christus autem vt Deus nouerat
+            iniqui<lb ed="#V" n="45" break="no"/>tate ludae, non tamen iuridice, &amp; ideo dedit ei,
+            <lb ed="#V" n="46"/>exemplum relinquens nobis, vt similiter nos de
+            <lb ed="#V" n="47"/>mus occultis peccatoribus. Tertium autem
+            argu<lb ed="#V" n="48" break="no"/>mentum est, vbi punctum difficultatis latet, vtrum,
+            <lb ed="#V" n="49"/>scilicet, buccellam intinctam ante post corpus
+            <lb ed="#V" n="50"/>&amp; sanguinem tradidit Iudx, an uero in ipsa
+            sa<lb ed="#V" n="51" break="no"/>cramentum tradiderit. Arguit igitur D. Tho.
+            <lb ed="#V" n="52"/>Si Christus corpus suum &amp; sanguinem Iudae
+            <lb ed="#V" n="53"/>tradidit, maxime dum intinctam buccellam, ut
+            <lb ed="#V" n="54"/>legitur Ioan. 13. illi porrexit, praecipue cum
+            <lb ed="#V" n="55"/>legatur ibidem, quod post buccellam introiuit in
+            <lb ed="#V" n="56"/>eum satanas, ubi August. ait, Hic nos docemur
+            <lb ed="#V" n="57"/>quam sit cauendum male accipere bonum: si
+            <lb ed="#V" n="58"/>enim corripitur qui non diiudicat, id est, qui
+            <lb ed="#V" n="59"/>non discernit corpus Domini a caeteris cibis,
+            <lb ed="#V" n="60"/>quomodo non damnatur qui eius
+            mensam<lb ed="#V" n="61" break="no"/>fingens se amicum accedit inimicus? cum
+            buc<lb ed="#V" n="62" break="no"/>cella autem intincta non accepit corpus nec
+            <lb ed="#V" n="63"/>sanguine Christi, ait quippe ide Augu. codem
+            <lb ed="#V" n="64"/>trac. 62. super ide verbum. Cum intinxisset panem de
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>dit Iudae simonis Iscariotis. Non vt
+            putan<lb ed="#V" n="66" break="no"/>quidam negligenter legentes tunc Iudas
+            cor<lb ed="#V" n="67" break="no"/>pus Christi accepit: ergo nunquam ei idem
+            <lb ed="#V" n="68"/>corpus porrexit.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e941">
+            Respondetur cum eodem
+            <lb ed="#V" n="69"/>Aug. quod sine dubio Iudas cum pane intincto
+            <lb ed="#V" n="70"/>corpus Christi non sumpsit, sed simplicem panem.
+            <lb ed="#V" n="71"/>Significabat autem buccella illa, vt idem Pater
+            <lb ed="#V" n="72"/>subdit fictionem Iudae: non enim omnia quae
+            <lb ed="#V" n="73"/>intinguntur abluuntur, id vt inficiantur
+            non<lb ed="#V" n="74" break="no"/>aulla tinguntur. Si autem bonum, inquit,
+            ali<lb ed="#V" n="75" break="no"/>quid hic significat tindt io (scilicet dulcedinem
+            <lb ed="#V" n="76"/>bonitatis diuinae: quia panis ex intinctione sa
+            <lb ed="#V" n="77"/>pidiot redditur) idem bonum ingratum non
+            <lb ed="#V" n="78"/>immerito est secuta damnatio. Haec
+            Augusti<lb ed="#V" n="79" break="no"/>nus. Et propter illam ingratitudinem id quod
+            <lb ed="#V" n="80"/>est bonum, factum est ei malum, sicut accidit
+            <lb ed="#V" n="81"/>sumentibus corpus Christi indigne. Hactenus
+            <lb ed="#V" n="82"/>ergo &amp; Hilarius &amp; vniuersi cum Augustino
+            con<lb ed="#V" n="83" break="no"/>sentiunt. i quod in buccella illa non sumpsit Iudas
+            <lb ed="#V" n="84"/>corpus nec sanguinem.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e978">
+            Neque vero vllus
+            dissen<lb ed="#V" n="85" break="no"/>tire valet. quoniam cum caeteris seorsum
+            sangui<lb ed="#V" n="86" break="no"/>nem post corpus sub forma potus porrexerit,
+            nul<lb ed="#V" n="87" break="no"/>latenus suspicandum est quod Iudae sacramentalem
+            <lb ed="#V" n="88"/>panem sanguine tinctum dederit: illud quippe
+            <lb ed="#V" n="89"/>non esset manducare, &amp; bibere. Quare can. Cum
+            <lb ed="#V" n="90"/>omne. de conse. d. 2. ob id prohibetur hostiam
+            <lb ed="#V" n="91"/>intinctam populo ministrari. Differentia tamen
+            <lb ed="#V" n="92"/>est, quod Hilarius &amp; Innoc. putant illam buccellam
+            <lb ed="#V" n="93"/>ante institutionem sacramenti fuisse illi porro
+            <lb ed="#V" n="94"/>ctam post quam comestam illico exiuit, antequam
+            sacra<lb ed="#V" n="95" break="no"/>mentum caeteris traderetur Augu. vero eodem lo.
+            <lb ed="#V" n="96"/>co ait intelligendum esle, quod Dominus iam antea
+            <lb ed="#V" n="97"/>distribuerat discipulis suis sacramentum corporis
+            <lb ed="#V" n="98"/>&amp; sanguinis sui, quia Lucas narrat dixisse tunc
+            <lb ed="#V" n="99"/>Christum, Ecce manus tradentis me, &amp;c.
+            Dein<lb ed="#V" n="100" break="no"/>de ad hoc inquit, ventum est vbi secundum
+            nar<lb ed="#V" n="101" break="no"/>rationem Ioannis Dominus per buccellam
+            intin<lb ed="#V" n="102" break="no"/>ctam atque porrectam suum exprimit proditorem.
+            <lb ed="#V" n="103"/>In eandem sententiam subscribunt Hug. libr. 2.
+            <lb ed="#V" n="104"/>de sacra. p. 8. cap. 4. &amp; Magist. Senten. dist. 11.
+            <lb ed="#V" n="105"/>&amp; omnes. De hac autem buccella posset
+            cu<lb ed="#V" n="106" break="no"/>riosus inquirere in quo fuerit intincta. Ad
+            <lb ed="#V" n="107"/>quod, licet in euangelio nihil habeatur,
+            respon<lb ed="#V" n="108" break="no"/>detur fuisse intinctam in vino: nam
+            salsamen<lb ed="#V" n="109" break="no"/>tum ad esum agni non erat necessarium, &amp;
+            Chri<lb ed="#V" n="110" break="no"/>stus delicias non curabat In aqua vero non est
+            <lb ed="#V" n="111"/>verisimile: quia nihil faciebat ad rem. Vinum at,
+            <lb ed="#V" n="112"/>quia colorem mutat panis, ad significationem
+            <lb ed="#V" n="113"/>attinebat ficti cordis Iudae, &amp; quia sapidum
+            red<lb ed="#V" n="114" break="no"/>dit panem, ad significationem charitatis, qua
+            <lb ed="#V" n="115"/>illum volebat Christus allicere. Enimuero
+            prae<lb ed="#V" n="116" break="no"/>ter vinum consecratum aliud erat in mensa,
+            <lb ed="#V" n="117"/>imo vt Lucas enarrat ante consecrationem
+            cor<lb ed="#V" n="118" break="no"/>poris accepto Christus calice dixit di cipulis,
+            <lb ed="#V" n="119"/>Accipite &amp; diuidite inter vos. Et post consecra
+            <lb ed="#V" n="120"/>tum porrectumque panem iterum ait. Similiter
+            <lb ed="#V" n="121"/>&amp; calicem postquam coenauit, dicens. Hic
+            <lb ed="#V" n="122"/>est calix, &amp;c. vbi insinuatur, coenam agni
+            con<lb ed="#V" n="123" break="no"/>summasse in potu non consecrato, &amp;
+            postmo<lb ed="#V" n="124" break="no"/>dum consecrasse aliud poculum. Tametsi de
+            <lb ed="#V" n="125"/>primo dixerit. Non bibam de generatione
+            <lb ed="#V" n="126"/>vitis donec regnum Dei veniat. Quod
+            Mat<lb ed="#V" n="127" break="no"/>thae. refert post contecrationem calicis, quasi
+            <lb ed="#V" n="128"/>dictum de sanguine, qui fuit beatificae
+            fruitio<pb ed="#V" n="223-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>nis pretium.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1080">
+            At vero &amp; de naturali vino
+            intelli<lb ed="#V" n="2" break="no"/>gi quoque posset quatenus caelestem laetitiam
+            beati<lb ed="#V" n="3" break="no"/>tudinis significat: nam &amp; post resurretionem
+            <lb ed="#V" n="4"/>fuit illud quoque impletum dum cum discipulis
+            <lb ed="#V" n="5"/>manducauit &amp; bibit. Secundo forsan quis
+            <lb ed="#V" n="6"/>obijciat quod Christus visus est illo signo
+            prodi<lb ed="#V" n="7" break="no"/>torem pro palasse, contra quam supra dictum
+            <lb ed="#V" n="8"/>est.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1099">
+            Respondetur autem quod cum Ioanni in
+            au<lb ed="#V" n="9" break="no"/>rem illud dedisset secreto signum, alij non
+            in<lb ed="#V" n="10" break="no"/>tellexerunt. Quare dum postea dixit ei. Quod
+            <lb ed="#V" n="11"/>facis, fac citius, non putauerunt nisi iussisse, vt
+            <lb ed="#V" n="12"/>emptum iret ea, quae ad festum emere
+            oporte<lb ed="#V" n="13" break="no"/>bat. Fuit autem illa secreta reuelatio
+            necessa<lb ed="#V" n="14" break="no"/>ria, vt postea constaret omnia quasi Deum prae
+            <lb ed="#V" n="15"/>nouisse. Quare ait, Amodo dico vobis antequam
+            <lb ed="#V" n="16"/>fiat, vt cum factum fuerit credatis, quia ego
+            <lb ed="#V" n="17"/>sum. Tertio quispiam forsitan sciscitetur,
+            <lb ed="#V" n="18"/>quomodo dicat loannes, quod post buccellam
+            in<lb ed="#V" n="19" break="no"/>troiuit in ludam Satanas, cum ante lotionem
+            <lb ed="#V" n="20"/>dixisset, quod diabolus misisset in cor, vt traderet
+            <lb ed="#V" n="21"/>Christum Iudas.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1130">
+            Respondetur, quod mittere
+            <lb ed="#V" n="22"/>in cor minus est quam intrare. Misit enim ia
+            <lb ed="#V" n="23"/>cor eius consensum vt traderet, sed postmodum
+            <lb ed="#V" n="24"/>intrauit, sicut intrare solet in arreptitios,
+            quo<lb ed="#V" n="25" break="no"/>rum membra mouet. Sic enim intrauit in ludam,
+            <lb ed="#V" n="26"/>vt scelus exequeretur, quod incoeperat.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a2yivm-Dd1e1144">
+          <head xml:id="ddsliv-a2yivm-Hd1e1146">Articulus 3</head>
+          <head xml:id="ddsliv-a2yivm-Hd1e1148" type="question-title">Utrum Christus sumpserit et discipulis suis dederit corpus suum impassibile</head>
+          <p xml:id="ddsliv-a2yivm-d1e1151">
+            <lb ed="#V" n="27"/>ARTICVLVS. III.
+            <lb ed="#V" n="28"/>Vtrum Christus sumpserit &amp; discipulis suis dederus
+            <lb ed="#V" n="29"/>corpus siuum impassibile.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1160">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="initial"/> Vm Christus tunc corpus
+            ha<lb ed="#V" n="31" break="no"/>buerit pastibile, in sa
+            cramen<lb ed="#V" n="32" break="no"/>to vero sit modo
+            impassibi<lb ed="#V" n="33" break="no"/>li, quaeritur quale sumpserit
+            <lb ed="#V" n="34"/>&amp; dederit. Et quaestionis
+            <lb ed="#V" n="35"/>causa fuit Hugo, qui lib. 2.
+            <lb ed="#V" n="36"/>modo citato, part. 8. c. 3.
+            te<lb ed="#V" n="37" break="no"/>net consecrasse &amp; tradidisse
+            <lb ed="#V" n="38"/>corpus impassibile, &amp; incorruptibile. Quam
+            <lb ed="#V" n="39"/>vtique opinionem Innoc. lib. 4. de mysterio
+            mis<lb ed="#V" n="40" break="no"/>sae capitu. 12. reserens refutat. Sententia ergo
+            <lb ed="#V" n="41"/>Hugonis, saltem vt loco citato refert Innocen.
+            <lb ed="#V" n="42"/>fuit quod Christus viuens omnibus quatuor
+            <lb ed="#V" n="43"/>dotibus gloriae vsus fuerit scilicet subtilitate, idum
+            <lb ed="#V" n="44"/>per vterum clausum natus est: agilitate,
+            quan<lb ed="#V" n="45" break="no"/>do ambulauit super aquas: claritate, in
+            trans<lb ed="#V" n="46" break="no"/>figuratione: &amp; impastibilitate, in coena
+            quan<lb ed="#V" n="47" break="no"/>do corpus suum tradidit discipulis manducan
+            <lb ed="#V" n="48"/>dum. Ratio Hugonis fuit: quia in
+            sacramen<lb ed="#V" n="49" break="no"/>to non est modo corruptibili: sane vbi non
+            ha<lb ed="#V" n="50" break="no"/>bet esse extensum, vt possit secundum se vel
+            <lb ed="#V" n="51"/>frangi, vel digeri: nisi secundum species. Et
+            <lb ed="#V" n="52"/>ideo ait, quod licet qui dabat visibilis erat &amp; mor
+            <lb ed="#V" n="53"/>talis, tamen quod dabatur inuilibile erat &amp; im
+            <lb ed="#V" n="54"/>mortale. Contra hanc autem opinionem. S.
+            <lb ed="#V" n="55"/>Tho. ad mentem Innocen. statuit duas
+            conclu<lb ed="#V" n="56" break="no"/>siones. Prima est. Corpus Christi, quod in
+            spe<lb ed="#V" n="57" break="no"/>cie sacramenti Christus dabat, non erat
+            impas<lb ed="#V" n="58" break="no"/>sib le. Remittit se tamen ad ea, quae in 3 p.
+            di<lb ed="#V" n="59" break="no"/>xerat. q. a5. vbi ostendit Christum nulla dote
+            <lb ed="#V" n="60"/>glorificati corporis fuisse vsum, quoniam dos
+            <lb ed="#V" n="61"/>dicit quid perpetuum, &amp; receptum per modum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>habitus. Christus vero in corpore mortali non
+            <lb ed="#V" n="63"/>habuit illas, nisi per modum transeuntis
+            dispo<lb ed="#V" n="64" break="no"/>sitionis, quare non per dotes, sed per miracula
+            <lb ed="#V" n="65"/>natus est, &amp; ambulauit super mare. Quicquid
+            <lb ed="#V" n="66"/>autem sit de illis, tamen de impassibilitate
+            im<lb ed="#V" n="67" break="no"/>possibile, inquit, est. Manifestum siquidem
+            exi<lb ed="#V" n="68" break="no"/>Itit, quod idem corpus Christi erat, quod tunc a
+            di<lb ed="#V" n="69" break="no"/>scipulis in propria specie videbatur, &amp; in
+            spe<lb ed="#V" n="70" break="no"/>cie sacramenti sumebatur. Vnde Innocen loco
+            <lb ed="#V" n="71"/>citato, tale, ait corpus tunc dedit discipulis qua
+            <lb ed="#V" n="72"/>le habuit, non autem erat in passibile secundum
+            <lb ed="#V" n="73"/>quod in propria specie videbatur, quinimo
+            <lb ed="#V" n="74"/>erat passioni paratum: non ergo erat
+            impasti<lb ed="#V" n="75" break="no"/>bile quod dabatur.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1265">
+            Secunda conclusio.
+            Im<lb ed="#V" n="76" break="no"/>pastibili modo erat sub specie sacramenti, licet
+            <lb ed="#V" n="77"/>in se esset passibile, sicut illic erat inuisibiliter,
+            <lb ed="#V" n="78"/>quod in se erat visibile. Et per hoc
+            responde<lb ed="#V" n="79" break="no"/>tur Hugoni: aliud quippe est in sacramento es l
+            <lb ed="#V" n="80"/>se impaisibile modo, quam esse impassibile.
+            <lb ed="#V" n="81"/>Quod enim sit illic impassibili modo
+            proba<lb ed="#V" n="82" break="no"/>tur, quia illic non potest pati, sicut nec videri:
+            <lb ed="#V" n="83"/>nam cum istae sint actiones extrinsecus
+            acci<lb ed="#V" n="84" break="no"/>dentes, requirunt contactum agentis ad
+            pas<lb ed="#V" n="85" break="no"/>sum: corpus autem Christi in sacramento, vt
+            <lb ed="#V" n="86"/>supra dictum est, quia non est illic localiter, non
+            <lb ed="#V" n="87"/>comparatur ad circunstantia corpora
+            med:<lb ed="#V" n="88" break="no"/>antibus proprijs dimensionbus, quibus
+            cor<lb ed="#V" n="89" break="no"/>pora se contingunt, sed mediantibus dimensio
+            <lb ed="#V" n="90"/>uibus specierum panis &amp; vini, &amp; ideo illae sunt
+            <lb ed="#V" n="91"/>quae videntur, tanguntur, &amp; patiuntur.
+            Nihilo<lb ed="#V" n="92" break="no"/>minus passionibus, quas Christus in propria
+            <lb ed="#V" n="93"/>specie reciperet, afficeretur corpus, &amp; anima in
+            <lb ed="#V" n="94"/>sacramento. Et eodem modo respondetur ad
+            <lb ed="#V" n="95"/>glossas, quas D. Thom, adfert in primo
+            argu<lb ed="#V" n="96" break="no"/>mento. Super illud enim Matthae. 17.
+            Transfi<lb ed="#V" n="97" break="no"/>guratus est, legitur, quod illud corpus, quod
+            ha<lb ed="#V" n="98" break="no"/>buit per naturam dedit discipulis in coena non
+            <lb ed="#V" n="99"/>mortale nec passibile, quod intelligitur non de
+            <lb ed="#V" n="100"/>disse mortali aut passibili modo, ita vt in
+            sacra<lb ed="#V" n="101" break="no"/>mento posset crucifigi, sicut non potest comedi
+            <lb ed="#V" n="102"/>nisi ad comestionem specierum. Et super illud
+            <lb ed="#V" n="103"/>Leuit. 2. Si oblatio tua fuerit de sartagme, &amp;c.
+            <lb ed="#V" n="104"/>legitur, quod crux super omnia fortis carnem
+            Chri<lb ed="#V" n="105" break="no"/>sti, quae ante passionem non videbatur esui apta
+            <lb ed="#V" n="106"/>tur, vt crux fuerit causa passionis, quae per
+            e¬<lb ed="#V" n="107" break="no"/>sum huius sacramenti repraesentatur. Arguit
+            <lb ed="#V" n="108"/>autem tertio loco D. Thom. Non minoris
+            vir<lb ed="#V" n="109" break="no"/>tutis sunt modo verba consecrationis quam
+            an<lb ed="#V" n="110" break="no"/>te Christi passionem: nunc autem per ea
+            con<lb ed="#V" n="111" break="no"/>secratur corpus immortale &amp; impas sibile:
+            er<lb ed="#V" n="112" break="no"/>go &amp; tunc. Negatur tamen consequentia: quia
+            <lb ed="#V" n="113"/>ex vi consecrationis solum ponitur corpus in
+            <lb ed="#V" n="114"/>sacramento, reliqua vero accidentia non n
+            <lb ed="#V" n="115"/>ex naturali concomitantia. Nunc autem
+            <lb ed="#V" n="116"/>etiam in propria specie est
+            impas<lb ed="#V" n="117" break="no"/>sibile, quale tunc non crat.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1360">
+            <lb ed="#V" n="118"/>Quo autem haec
+            lu<lb ed="#V" n="119" break="no"/>culentius
+            inno<lb ed="#V" n="120" break="no"/>tescant,
+            sub<lb ed="#V" n="121" break="no"/>iungitur.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1371">
+            <lb ed="#V" n="122"/>4. art.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a2yivm-Dd1e1377">
+          <head xml:id="ddsliv-a2yivm-Hd1e1379">Articulus 4</head>
+          <head xml:id="ddsliv-a2yivm-Hd1e1381" type="question-title">Utrum si hoc sacramentum tempore passionis fuisset servatum ibi Christus moreretur</head>
+          <p xml:id="ddsliv-a2yivm-d1e1384">
+            <pb ed="#V" n="224-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="2"/>Vtrum si boc sacramentum tempore passionis fuisset
+            <lb ed="#V" n="3"/>seruatum, ibi Christus moreretur.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1397">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> Y opinione praecedenti, quam
+            <lb ed="#V" n="5"/>Innocen. loco citato refert,
+            <lb ed="#V" n="6"/>consequitur vt seruato
+            sa<lb ed="#V" n="7" break="no"/>cramento tempore
+            passio<lb ed="#V" n="8" break="no"/>nis illic non moreretur
+            Chri<lb ed="#V" n="9" break="no"/>stus. Secundum autem
+            <lb ed="#V" n="10"/>veritatem statuuntur dux
+            <lb ed="#V" n="11"/>similes conclusiones
+            prae<lb ed="#V" n="12" break="no"/>cedentibus. Prima. Quicquid pertinet
+            <lb ed="#V" n="13"/>ad Christum secundum quod in se est,
+            con<lb ed="#V" n="14" break="no"/>uenit ei pariter &amp; vt est in propria specie, &amp;
+            <lb ed="#V" n="15"/>vt est in sacramento, sicut viuere, mori, dole
+            <lb ed="#V" n="16"/>re, animatum vel inanimatum esse, &amp; caetera
+            <lb ed="#V" n="17"/>huiusmodi. Secunda. Quaecunque vero
+            con<lb ed="#V" n="18" break="no"/>ueniunt ei per comparationem ad extrinseca
+            <lb ed="#V" n="19"/>corpora, possunt ei attribui in propria specie,
+            <lb ed="#V" n="20"/>non autem prout est in sacramento: veluti
+            irri<lb ed="#V" n="21" break="no"/>deri, conspui, crucifigi, flagellari &amp; caetera
+            hu<lb ed="#V" n="22" break="no"/>iusmodi. Ambae conclusiones colliguntur ex
+            <lb ed="#V" n="23"/>superiori articulo, vb didtum est corpus
+            Chri<lb ed="#V" n="24" break="no"/>sti idem in substantia esse in propria specie &amp;
+            <lb ed="#V" n="25"/>in sacramento: sed non codem modo: nam in
+            <lb ed="#V" n="26"/>propria specie contingit circunstantia corpora
+            <lb ed="#V" n="27"/>secundum proprias dimensiones, in
+            sacramen<lb ed="#V" n="28" break="no"/>to vero non nisi secundum alienas panis &amp;
+            vi<lb ed="#V" n="29" break="no"/>ni. Quare in sacramento non habet modum,
+            <lb ed="#V" n="30"/>vt possit videri aut tangi, sicut in propria
+            spe<lb ed="#V" n="31" break="no"/>cie. Nihilominus quicquid intelligit, aut vult,
+            <lb ed="#V" n="32"/>aut sentit, extra sacramentum, vult pariter &amp;
+            in<lb ed="#V" n="33" break="no"/>telligit &amp; sentit in sacramento. Quapropter
+            <lb ed="#V" n="34"/>dum extra sacramentum flagellabatur, dolorem
+            <lb ed="#V" n="35"/>tunc sentiebat in sacramento, si consecratum
+            <lb ed="#V" n="36"/>tunc erat. Sput a vero, quae extra sacramentum
+            <lb ed="#V" n="37"/>recipiebat, non erant in sacramento.
+            Afficieba<lb ed="#V" n="38" break="no"/>tur nihilominus illic moerore propter illa.
+            At<lb ed="#V" n="39" break="no"/>que eadem ratione dum anima separata fuit a
+            <lb ed="#V" n="40"/>corpore separata fuit etiam in sacramento: erat
+            <lb ed="#V" n="41"/>enim idem in cruce &amp; in sacramento: quare
+            <lb ed="#V" n="42"/>si moriebatur in cruce, moriebatur in
+            sacramen<lb ed="#V" n="43" break="no"/>to. Tametsi per nouum miraculum, vt supra
+            <lb ed="#V" n="44"/>dictum est, nihil obstat quominus Deus de
+            po<lb ed="#V" n="45" break="no"/>tentia absoluta posset facere vt maneret in
+            sa<lb ed="#V" n="46" break="no"/>cramento anima coniuncta corpori, licet in
+            <lb ed="#V" n="47"/>propria specie esset disiuncta. Haec autem
+            om<lb ed="#V" n="48" break="no"/>nia satis. d. 1o. quaest. 1. discussa sunt. Vnde
+            qui<lb ed="#V" n="49" break="no"/>dam metrice dixerunt. Pyxide seruato
+            pote<lb ed="#V" n="50" break="no"/>ris sociare dolorem, hoc est, Christo seruato in
+            <lb ed="#V" n="51"/>pyxide societur dolor, quo efficitur in propria
+            <lb ed="#V" n="52"/>specie. Innatus, sed non illatus conuenit illi. i.
+            <lb ed="#V" n="53"/>illic non potest illi inferri: potest tamen
+            inna<lb ed="#V" n="54" break="no"/>tum sentire si in propria specie inferatur.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1511">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Et per haec soluuntur argum. S. Thom.
+            quo<lb ed="#V" n="56" break="no"/>rum primum est. Mors Christi accidit ei per
+            <lb ed="#V" n="57"/>eius passionem: sed in sacramento non potest
+            <lb ed="#V" n="58"/>pati: ergo neque illic potest mori. Negatur
+            con<lb ed="#V" n="59" break="no"/>sequentia. Solum enim sequitur quod non potest
+            <lb ed="#V" n="60"/>mori, per passionem, quam recipit in
+            sacramen<lb ed="#V" n="61" break="no"/>to. Passio nanque dicit contactum a
+            circun<lb ed="#V" n="62" break="no"/>stantia corpore, quae accidere ei non potest in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="63"/>sacramento. Mors vero non dicit ordinem ad
+            <lb ed="#V" n="64"/>extera, sed ad interna, hoc est separationem
+            <lb ed="#V" n="65"/>animae a corpore, quae potest accidere in
+            sacra<lb ed="#V" n="66" break="no"/>mento per passionem susceptam in propria
+            spe<lb ed="#V" n="67" break="no"/>cie.
+          </p>
+          <p xml:id="ddsliv-a2yivm-d1e1546">
+            Secundo arguitur. In morte fuit
+            separa<lb ed="#V" n="68" break="no"/>tus sanguis a corpore, sed in sacramento manet
+            <lb ed="#V" n="69"/>ei coniunctus, ergo illic non moreretur.
+            Respon<lb ed="#V" n="70" break="no"/>detur ad minorem, quod sanguis, vt dictum est,
+            <lb ed="#V" n="71"/>sub specie panis non est ex vi consecrationis,
+            <lb ed="#V" n="72"/>sed ex naturali concomitantia, &amp; ideo quia
+            <lb ed="#V" n="73"/>nunc est in coelo coniunctus corpori, est etiam
+            <lb ed="#V" n="74"/>coniunctus in sacramento. In triduo vero sub
+            <lb ed="#V" n="75"/>speciebus panis tantum esset corpus, &amp; sub
+            spe<lb ed="#V" n="76" break="no"/>ciebus vini tamen esset sanguis. Et eodem
+            <lb ed="#V" n="77"/>modo respondetur ad tertium de anima, quae
+            <lb ed="#V" n="78"/>quatenus habet esse sensibile &amp; rationale non
+            <lb ed="#V" n="79"/>est in sacramento, nisi ex naturali
+            concomi<lb ed="#V" n="80" break="no"/>tantia. Sed quatenus dat esse corporeum est
+            <lb ed="#V" n="81"/>illic ex vi sacramenti. In triduo vero quia
+            <lb ed="#V" n="82"/>anima erat separata a corpore, esset in
+            sacramen<lb ed="#V" n="83" break="no"/>to corpus sine anima, quod per formam
+            cadaue<lb ed="#V" n="84" break="no"/>ris haberet esse corporeum, vt superius. d. 10.
+            <lb ed="#V" n="85"/>q. 1. art. 1. explicatum est.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

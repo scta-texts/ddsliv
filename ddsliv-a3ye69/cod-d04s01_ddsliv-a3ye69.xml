@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 23, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 23, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="409-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3ye69"><!-- l4d23prae -->
+        <head xml:id="ddsliv-a3ye69-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3ye69-d1e103">
+          <lb ed="#V" n="34"/>DE SACRAMENTO
+          <lb ed="#V" n="35"/>extremae vnctionis.
+          <lb ed="#V" n="36"/>DISTINCTIOXXIII.
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e112">
+          <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="initial"/> Vintum denique postre:
+          <lb ed="#V" n="38"/>mumque adeo
+          sacramen<lb ed="#V" n="39" break="no"/>tum eorum, quae ad
+          sin<lb ed="#V" n="40" break="no"/>gularium attinent
+          perfe<lb ed="#V" n="41" break="no"/>ctionem personarum', est
+          <lb ed="#V" n="42"/>vnctio extrema. Quae
+          <lb ed="#V" n="43"/>e quidem est sacimm vnctionis infirmorum
+          <lb ed="#V" n="44"/>ad salutem animi &amp; corporis. Tria
+          quip<lb ed="#V" n="45" break="no"/>pe sunt vnctioum genera, vt venerabilis
+          <lb ed="#V" n="46"/>Hugo ait. Ess enim vna, eadem que principalis,
+          <lb ed="#V" n="47"/>quae fit chrismate, per quam copia gratiae
+          <lb ed="#V" n="48"/>confertur, vt in confirmatione, licet
+          co<lb ed="#V" n="49" break="no"/>dem sacro unguento, &amp; sacerdos baptiza
+          <lb ed="#V" n="50"/>tum chrismet in fronte, &amp; episcopus
+          sa<lb ed="#V" n="51" break="no"/>cerdotes, quos ordinat, in capite &amp;
+          mani<lb ed="#V" n="52" break="no"/>bus. Alia est, quae oleo fit simplici
+          bene<lb ed="#V" n="53" break="no"/>dicto, qua catechumeni, &amp; neophyti
+          un<lb ed="#V" n="54" break="no"/>guntur in pectore, &amp; inter scapulas. Ac
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="55"/>demum tertia, qua infirmi in exitu
+          vi<lb ed="#V" n="56" break="no"/>tae liniuntur. Ex his ergo sola prima:
+          <lb ed="#V" n="57"/>nempe, confirmatio, &amp; haec vltima
+          sicra<lb ed="#V" n="58" break="no"/>menta sunt, reliquae vero non nisi
+          sacra<lb ed="#V" n="59" break="no"/>mentalia quaedam. Quod autem hoc sit
+          <lb ed="#V" n="60"/>sacramentum, inde constat, quod
+          quae<lb ed="#V" n="61" break="no"/>cunque ecclesiastica caeremonia, quae ceu
+          <lb ed="#V" n="62"/>passionis Christi instrumentum ad
+          re<lb ed="#V" n="63" break="no"/>missionem valet peccatorum, est
+          sacramen<lb ed="#V" n="64" break="no"/>tum. Iacobus autem ait, quod dum in
+          <lb ed="#V" n="65"/>firmus presbyteri ministerio vngitur
+          o<lb ed="#V" n="66" break="no"/>leo in nomine domini, si in peccatis est,
+          <lb ed="#V" n="67"/>remittuntur ci. Et quamuis hoc facramem
+          <lb ed="#V" n="68"/>tum pluribus perficiatur vnctionibus,
+          <lb ed="#V" n="69"/>vnicum tamen ex omnibus resultat,
+          pe<lb ed="#V" n="70" break="no"/>rinde atque ex consecra tionibus panis &amp;
+          <lb ed="#V" n="71"/>vini vnica eucharistia. Eius autem
+          insti<lb ed="#V" n="72" break="no"/>tutor nec iacobus quidem, nec
+          apostolo<lb ed="#V" n="73" break="no"/>rum collegium, vt quidam autumant, fuit,
+          <lb ed="#V" n="74"/>sed solus Christus, quod illi sua
+          praedica<lb ed="#V" n="75" break="no"/>tione promulgarunt. Nam institutio
+          sa<lb ed="#V" n="76" break="no"/>cramentorum, quippe, quae fundamenta
+          <lb ed="#V" n="77"/>legis euangelicae existunt, &amp; gratiam
+          con<lb ed="#V" n="78" break="no"/>ferunt, ad ptantis excellentiam Christi
+          at<lb ed="#V" n="79" break="no"/>tinet, quam iple nemini impertitus fuit.
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e211">
+          <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Est igitur sacramenti huius effectus,
+          <lb ed="#V" n="81"/>vt idem ait Iacobus, &amp; per remissionem
+          <lb ed="#V" n="82"/>peccatorum animum sanare, &amp; per morbo
+          <lb ed="#V" n="83"/>rum curationem alleuiare corpus.
+          Mate<lb ed="#V" n="84" break="no"/>ria vero eius est oleum oliuarum
+          episco<lb ed="#V" n="85" break="no"/>pali benedictione consecratum. Id enim
+          <lb ed="#V" n="86"/>idem apostolus designat dicens.
+          Vngen<lb ed="#V" n="87" break="no"/>tes eum oleo in nomine domini: quia
+          <lb ed="#V" n="88"/>hoc nomine, &amp; oleum benedicitur, &amp;
+          <lb ed="#V" n="89"/>vnctio exercetur. Sed forma non est
+          euum<lb ed="#V" n="90" break="no"/>ciatoris, &amp; indicatoria velut in caeteris
+          <lb ed="#V" n="91"/>sacramentis, at deprecatoria, vt verbo
+          il<lb ed="#V" n="92" break="no"/>lo apud eundem apostolum designatur,
+          <lb ed="#V" n="93"/>Orent super eum: hoc est, infirmo
+          depre<lb ed="#V" n="94" break="no"/>cando salutem. Cuius quidem ratio
+          po<lb ed="#V" n="95" break="no"/>tissima est, quod cum non solum animae,
+          <lb ed="#V" n="96"/>verum &amp; corporit sit medicina, &amp; hunc
+          <lb ed="#V" n="97"/>secundum effectum non semper infallbi
+          <lb ed="#V" n="98"/>Ii ordine sortiatur, condecet, vt
+          depreca<lb ed="#V" n="99" break="no"/>tione Deus pulsetur, qui eundem praestet
+          <lb ed="#V" n="100"/>sospitatis effectum.
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e260">
+          <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ministri autem eius sunt presbyteri, vt
+          <lb ed="#V" n="102"/>in cadem canonica epistola admonemur.
+          <lb ed="#V" n="103"/>Nec tamen sanis ministrandum est, sed
+          infir<lb ed="#V" n="104" break="no"/>mis, vt ibidem subiungitur. Neque ucro qui
+          <pb ed="#V" n="409-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>buseunque, infirmis, sed illis, qui in exitu
+          <lb ed="#V" n="2"/>sunt viuentium, tum quod abstersio per
+          ip<lb ed="#V" n="3" break="no"/>fum sit reliquiarum peccatorum, quae
+          te<lb ed="#V" n="4" break="no"/>to vitae curriculo conttahimus, tum quod
+          <lb ed="#V" n="5"/>cum virtutem habeat diuinam sanandi
+          <lb ed="#V" n="6"/>corpus, non nisi naturalibus
+          medelis<lb ed="#V" n="7" break="no"/>propemodum desperatis exhibendum est.
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e293">
+          <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Atqui cum praecipuus finis
+          sacramen<lb ed="#V" n="9" break="no"/>ti huius sit motbis animi mederi,
+          con<lb ed="#V" n="10" break="no"/>gruentifsime non tou corpori, quod per
+          <lb ed="#V" n="11"/>animam viuit, sed illis eius partibus, in
+          <lb ed="#V" n="12"/>quibus radices peccatorum vigent,
+          appli<lb ed="#V" n="13" break="no"/>catur. Radix autem prima nostrorum
+          mo<lb ed="#V" n="14" break="no"/>rum est cognitio, vnde vis appetitiua
+          ex<lb ed="#V" n="15" break="no"/>citatur, cognitio vero nostra teste
+          Ari<lb ed="#V" n="16" break="no"/>stot. a sensu incipit. Quocirca secundum
+          <lb ed="#V" n="17"/>vniuersalem ecclesiae ritum quicunque
+          <lb ed="#V" n="18"/>sensuum organa, quasi hoc sit de
+          essen<lb ed="#V" n="19" break="no"/>tia sacramenti, inunguntur: nempe,
+          ocu<lb ed="#V" n="20" break="no"/>li, aures, nares, os, &amp; manus, in quatum
+          <lb ed="#V" n="21"/>digitorum pulpis tactus praecipue
+          resi<lb ed="#V" n="22" break="no"/>sdet. Est tamen plerisque ecclesiarum
+          <lb ed="#V" n="23"/>in more, propter virtutem motiuam,
+          pe<lb ed="#V" n="24" break="no"/>e des quoque vngere, &amp; quibusdam
+          pro<lb ed="#V" n="25" break="no"/>pter appetitiuam, etiam renes. Ad
+          <lb ed="#V" n="26"/>haec cum hoc sacramentum non sit ex
+          <lb ed="#V" n="27"/>illis, quae characterem imprimunt,
+          ni<lb ed="#V" n="28" break="no"/>hil vetat quo minus etiam in eadem
+          in<lb ed="#V" n="29" break="no"/>firmitate iterari ualeat.
+          <lb ed="#V" n="30"/>DE SVBSTANT IA
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e346">
+          <lb ed="#V" n="31"/>sacramenti extremae
+          vnctio<lb ed="#V" n="32" break="no"/>nis, &amp; eius effectu &amp;
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e353">
+          <lb ed="#V" n="33"/>partibus.
+        </p>
+        <p xml:id="ddsliv-a3ye69-d1e358">
+          <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="initial"/> Nordine, quem distinctr.
+          <lb ed="#V" n="35"/>quaestio. 6. articu. 2. inter
+          sa<lb ed="#V" n="36" break="no"/>cramenta constituimus,
+          quin<lb ed="#V" n="37" break="no"/>que diximus ad
+          perfectio<lb ed="#V" n="38" break="no"/>nem vniuscuiusque personc
+          <lb ed="#V" n="39"/>pertinere: tria scilicet per
+          <lb ed="#V" n="40"/>se, vt baptismum,
+          confirma<lb ed="#V" n="41" break="no"/>tionem, &amp; eucharistiam,
+          <lb ed="#V" n="42"/>quae sunt generatio &amp; nutritio spiritualis vitae,
+          <lb ed="#V" n="43"/>&amp; duo per accidens ratione peccati, quae sunt
+          <lb ed="#V" n="44"/>poenitentia, qua sanamur, &amp; extrema vnctio,
+          <lb ed="#V" n="45"/>qua integram valetudinem recuperamus.
+          Di<lb ed="#V" n="46" break="no"/>cum est autem hactenus de quatuor,
+          dicen<lb ed="#V" n="47" break="no"/>ddum ergo modo de quinto: nam reliqua duo
+          <lb ed="#V" n="48"/>non ad perfectionem hominis quatenus
+          sin<lb ed="#V" n="49" break="no"/>gularis persona est, attinent, sed ad
+          perfectio<lb ed="#V" n="50" break="no"/>nem Christianae societatis: nempe,
+          matrimo<lb ed="#V" n="51" break="no"/>nium, vt genus nostrum corporaliter
+          propa<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>getur: &amp; ordo, quo spiritualiter
+          guberne<lb ed="#V" n="53" break="no"/>tur. De quibus ideo duobus sacramentis in
+          <lb ed="#V" n="54"/>subsequenti tomo. Deo dante, disserendum
+          re<lb ed="#V" n="55" break="no"/>stat. In hac ergo distinct. duae erunt
+          quaestio<lb ed="#V" n="56" break="no"/>nes. Prima, de sacramenti essentia effectu &amp;
+          <lb ed="#V" n="57"/>partibus. Secunda, de eius ministris, ac de
+          il<lb ed="#V" n="58" break="no"/>lis, quibus est conferendum. Atqui prima
+          quae<lb ed="#V" n="59" break="no"/>stio quatuor complectitur articulos. Primus
+          <lb ed="#V" n="60"/>est de ipso sacramento secundum se.
+          Secun<lb ed="#V" n="61" break="no"/>dus de eius effectu. Tertius de materia. Et
+          quar<lb ed="#V" n="62" break="no"/>tus de forma
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

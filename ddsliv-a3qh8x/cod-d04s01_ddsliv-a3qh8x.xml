@@ -1,0 +1,1588 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 20, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 20, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="372-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3qh8x"><!-- l4d20q2 -->
+        <head xml:id="ddsliv-a3qh8x-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a3qh8x-Hd1e103" type="question-title">De virtute et effectu clavium</head>
+        <p xml:id="ddsliv-a3qh8x-d1e106">
+          <pb ed="#V" n="372-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE VIRTVTE,
+          <lb ed="#V" n="2"/>&amp; effectu clauium.
+          <lb ed="#V" n="3"/>Distinctionis vigesimae,
+          <lb ed="#V" n="4"/>Questio secunda.
+        </p>
+        <div xml:id="ddsliv-a3qh8x-Dd1e122">
+          <head xml:id="ddsliv-a3qh8x-Hd1e124">Articulus 1</head>
+          <head xml:id="ddsliv-a3qh8x-Hd1e126" type="question-title">Utrum effectus clavium se extendat ad remissionem peccati quoad culpam et poenam</head>
+          <p xml:id="ddsliv-a3qh8x-d1e129">
+            <lb ed="#V" n="5"/>ARTICVLVS. <sic>I.</sic>
+            <lb ed="#V" n="6"/>Vtrum effectus clauium se extendat ad
+            remifte<lb ed="#V" n="7" break="no"/>nem peccati quoad culpam, &amp; pamnam
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e140">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="initial"/> Orestas clauium duplex est,
+            <lb ed="#V" n="9"/>vt arti. 1. superioris
+            quaestio<lb ed="#V" n="10" break="no"/>nis distinximus. Vna est
+            <lb ed="#V" n="11"/>sacerdotalis characteris, quam
+            <lb ed="#V" n="12"/>dicitur sacramentalis, eo quod
+            <lb ed="#V" n="13"/>effectum habet in
+            sacramen<lb ed="#V" n="14" break="no"/>to poenitentiae ligandi, &amp; sol
+            <lb ed="#V" n="15"/>uendi.. Et haec proprie, &amp;
+            <lb ed="#V" n="16"/>principaliter dicitur potestas clauium. Alia
+            <lb ed="#V" n="17"/>uero est, quae charactere non indiget: vt
+            po<lb ed="#V" n="18" break="no"/>testas iurisdictioais, quae in non sacerdotibus
+            <lb ed="#V" n="19"/>existere potest, quae non ita proprie dicitur
+            <lb ed="#V" n="20"/>potestas clauium, sed mediate, quia non est
+            <lb ed="#V" n="21"/>sacramentalis, sed extra sacramentum per
+            il<lb ed="#V" n="22" break="no"/>lam fit remissio peccatorum quoad poenam:
+            <lb ed="#V" n="23"/>per indulgentiarum largitiones, &amp; ligatio per
+            <lb ed="#V" n="24"/>excommunicationem. De effectu ergo huius
+            <lb ed="#V" n="25"/>sceund* potestatis in duabus subsequentibus
+            <lb ed="#V" n="26"/>distinctionibus agendum nobis restat. Sed de
+            <lb ed="#V" n="27"/>effectu prim*, quae est sacramentalis, praesens
+            <lb ed="#V" n="28"/>locus dicendum requirit, vt tota materia
+            sa<lb ed="#V" n="29" break="no"/>cramenti poenitentiae complementum hac quae
+            <lb ed="#V" n="30"/>stione suscipiat. Arguitur ergo: quod
+            vir<lb ed="#V" n="31" break="no"/>tus haec clauium non se extendat ad
+            remissio<lb ed="#V" n="32" break="no"/>nem culpae. Remittere peccata, quia fit per
+            <lb ed="#V" n="33"/>gratiam, est proprius effectus solius Dei per
+            <lb ed="#V" n="34"/>ipiritum sanctum, iuxta illud Psalm.
+            Gratia<lb ed="#V" n="35" break="no"/>tiam, &amp; gloriam dabit Dominus: ergo
+            sacer<lb ed="#V" n="36" break="no"/>dos non remittit peccata. Secundo. Qui ad
+            <lb ed="#V" n="37"/>poenitentiam accedit non contritus, indigne
+            <lb ed="#V" n="38"/>accedit: quia accusatio, qua se ostendit
+            poeni<lb ed="#V" n="39" break="no"/>terc Deum offendiste, mendax est: qui autem
+            <lb ed="#V" n="40"/>indigne accedit, nullam per sacramentum gratia
+            <lb ed="#V" n="41"/>tiam suscipit: qui autem accedit contritus
+            an<lb ed="#V" n="42" break="no"/>te sacramentalem absolutionem est in gratia,
+            <lb ed="#V" n="43"/>ergo nunquam virtute clamum fiet
+            peccato<lb ed="#V" n="44" break="no"/>rum remissio. Sed tertio, quod vi fclauium
+            <lb ed="#V" n="45"/>nulla remittatur pena temporalis arguitur:
+            <lb ed="#V" n="46"/>quoniam eadem ratione posset remitti tota:
+            <lb ed="#V" n="47"/>consequens tamen est falsum, quia cum satissa
+            <lb ed="#V" n="48"/>Aio sit pars sacramenti, apparet semper
+            relin<lb ed="#V" n="49" break="no"/>qui aliqua particula, quae lit satis factionis
+            ma<lb ed="#V" n="50" break="no"/>teria.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e237">
+            In contrarium est tum verbum
+            euan<lb ed="#V" n="51" break="no"/>gelicum, Quorum remiseritis peccata, remissa
+            <lb ed="#V" n="52"/>sunt: tum etiam forma sacramentalis, Ego te
+            <lb ed="#V" n="53"/>absoluo. Hanc quaestionem disputat D. Tho.
+            <lb ed="#V" n="54"/>in 4. d. 28. q. 1. ar. 3. Aliter tamen definire
+            sal<lb ed="#V" n="55" break="no"/>tem verbis illam videtur, quam similem de
+            sa<lb ed="#V" n="56" break="no"/>cramentis definit 3. part. q. 62. In «. nanque
+            tan<lb ed="#V" n="57" break="no"/>quam expositor Magistri, qui ait, sacerdotem
+            <lb ed="#V" n="58"/>non absoluere, sed ostendere ahsolutum, in illi
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="59"/>partem inclinauit, quod sacerdos absolute nos
+            <lb ed="#V" n="60"/>remittit culpam, eo quod non remittit, nisi
+            tan<lb ed="#V" n="61" break="no"/>quam instrumentum. Sed tamen in 3. part. nou
+            <lb ed="#V" n="62"/>negat, quin sacramenta simpliciter dicantur
+            con<lb ed="#V" n="63" break="no"/>ferre gratiam, licet id non faciant, nisi tanquam
+            <lb ed="#V" n="64"/>instrumenta. Tribus igitur conclusionibus sub
+            <lb ed="#V" n="65"/>distinctione respondetur. Agens enim alicuius
+            <lb ed="#V" n="66"/>effectus duplex est scilicet principanle, &amp;
+            instrumenta<lb ed="#V" n="67" break="no"/>le. Est ergo prima conclusio. Tanqui
+            agen<lb ed="#V" n="68" break="no"/>principale, &amp; per naturalem, &amp; propriam ante
+            <lb ed="#V" n="69"/>ritatem sacerdos non remittit culpam, sed
+            so<lb ed="#V" n="70" break="no"/>lus Deus: vt enim peccatum solum contra
+            ip<lb ed="#V" n="71" break="no"/>sum committitur, iuxta illud Psalm. Tibi soli
+            <lb ed="#V" n="72"/>peccaui: ita &amp; ipsius est proprium peccata
+            re<lb ed="#V" n="73" break="no"/>mittere. Ad haec, cum gratia, per quam fit
+            re<lb ed="#V" n="74" break="no"/>missio, sit acceptatio ad glor am, sicut dare
+            glo<lb ed="#V" n="75" break="no"/>riam, quae sibi propria est, non nisi illi
+            conue<lb ed="#V" n="76" break="no"/>nit, ita nec dare gratiam. Et hoc elt quod ait
+            <lb ed="#V" n="77"/>citatus psalmus, Gratiam, &amp; quod oriam dabit
+            <lb ed="#V" n="78"/>Dominus: nam qui dat supernaturalem finem,
+            <lb ed="#V" n="79"/>dat &amp; media supranaturalia ad ipsum.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e306">
+            <lb ed="#V" n="80"/>Secunda conclusio. Tanquam minister, &amp;
+            <lb ed="#V" n="81"/>instrumentum Dei sacerdos dum absoluit,
+            ve<lb ed="#V" n="82" break="no"/>re peccata remittit. Conclusio haec ex iis, quae
+            <lb ed="#V" n="83"/>diximus, dist. 1. q. 2. ubi sacramenta
+            cuange<lb ed="#V" n="84" break="no"/>lica monstrauimus conferre gratiam, liquido
+            <lb ed="#V" n="85"/>colligitur. Nam si sacramentum causa est
+            gratia<lb ed="#V" n="86" break="no"/>tiae, minister dum illud applicat ministerio suo
+            <lb ed="#V" n="87"/>peccata remittit. Haec enim fuit collectio
+            con<lb ed="#V" n="88" break="no"/>cilii Constant vbi decretum est ministrum
+            sa<lb ed="#V" n="89" break="no"/>cramentorum per ipsa sacramenta gratiam
+            con<lb ed="#V" n="90" break="no"/>ferre, quae est nostra conclusio. Sed re vera
+            cuan<lb ed="#V" n="91" break="no"/>gelium tam clare illam probat quam concilium,
+            <lb ed="#V" n="92"/>vbi ait Christus, Quaecunque solueris super
+            ter<lb ed="#V" n="93" break="no"/>ram Xc. &amp;, Quorum remiseritis &amp;c. Id quod,
+            <lb ed="#V" n="94"/>&amp; forma ipsa declarat, quae certe, si
+            sacerdo<lb ed="#V" n="95" break="no"/>peccata non remitteret, falsa esset.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e343">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> De hac vero re, vt haereticos omittamus, qui
+            <lb ed="#V" n="97"/>clauium virtutem negant, &amp; sacramentorum
+            <lb ed="#V" n="98"/>efficaciam gratiae, qui satis in superioribus
+            ex<lb ed="#V" n="99" break="no"/>pugnati sunt, lis est cum Magistro sentent.: qui
+            <lb ed="#V" n="100"/>dist. 18. negat vnquam sacerdutem vere absoluere,
+            <lb ed="#V" n="101"/>sed ait duntaxat ollendere absolutum. Et
+            ra<lb ed="#V" n="102" break="no"/>tio eius est, quam secundo loco hic secimus:
+            <lb ed="#V" n="103"/>nempe, quod neminem censet digne accedere
+            <lb ed="#V" n="104"/>ad sacramentum, nisi existat in gratia. Et haec
+            <lb ed="#V" n="105"/>fuit opinio Alexandri.,. part. quaest. 8o.
+            mem<lb ed="#V" n="106" break="no"/>bro r&amp; Bonauent. dist. 18. quaett. 2. &amp; ibidem
+            <lb ed="#V" n="107"/>Ricard. &amp; Abulent. 1. par. sui defensorum cap. 6.
+            <lb ed="#V" n="108"/>Et fuit inter iuniores opinio Gabr. distin. 14.
+            <lb ed="#V" n="109"/>quaestio. 2. &amp; Almain dittin. 18 quaest. 2. &amp;
+            Ma<lb ed="#V" n="110" break="no"/>ioris vtraque dist. 14 quaest. 2. &amp; 1S. quxft. 1.
+            <lb ed="#V" n="111"/>omnes, inquam, aiunt, quod sacramentum
+            poeni<lb ed="#V" n="112" break="no"/>tentiae nunquam conferre potest primam
+            gratia<lb ed="#V" n="113" break="no"/>tiam. Et ideo ait Alexand. &amp; omnes isti, qui
+            sa<lb ed="#V" n="114" break="no"/>cramentum poenitentiae nunquam remittit,
+            ni<lb ed="#V" n="115" break="no"/>si solam poenam. Contrarium tamen tenet
+            <lb ed="#V" n="116"/>hoc loco D Thom. scilicet, distin. 18. quaest. 1.
+            <lb ed="#V" n="117"/>artic. 3. vbi ait, quod licet quis accedat non
+            be<lb ed="#V" n="118" break="no"/>ne dispositus ad poenitentiam, si obicem non
+            <lb ed="#V" n="119"/>opponat, recipit primam gratiam sicut per ba
+            <lb ed="#V" n="120"/>puismum. Et subdit contra Alexand. rationem:
+            <lb ed="#V" n="121"/>quia hoc sacramentum non ordinatur ad remit
+            <lb ed="#V" n="122"/>sionem poenae tantum, sed ctiam culpae, vt
+            ba<pb ed="#V" n="372-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>pusmus. Idemque ait. in. 3. par. quaest. 86. arti,
+            <lb ed="#V" n="2"/>scilicet vbi dicit, quod remissio culpae est effectus
+            <lb ed="#V" n="3"/>poenitentiae, &amp; principalius quidem virtute
+            <lb ed="#V" n="4"/>clauium, &amp; formae absolutionis. Eadem est
+            o<lb ed="#V" n="5" break="no"/>pinio Scoti in quarto difl. 18. quaefl. 4. arti. 3.
+            <lb ed="#V" n="6"/>&amp; Durand. &amp; Palud, eadem dist. &amp; Marsilii in
+            <lb ed="#V" n="7"/>quarto d. st. 12. &amp; Roffenfis arti. 5. contra
+            Lu<lb ed="#V" n="8" break="no"/>the. vbi ait expresse, quod sacramentum
+            pae<lb ed="#V" n="9" break="no"/>nitentiae quandoque potest conferre primam
+            <lb ed="#V" n="10"/>gratiam attrito. Adrian, quaest. 2. de clauibus,
+            <lb ed="#V" n="11"/>ait hanc opinionem S. Thom, vniuersalius iam
+            <lb ed="#V" n="12"/>modo sustineri. In hac autem controuersia
+            di<lb ed="#V" n="13" break="no"/>stinguendi sunt tres gradus. Primo, quando
+            <lb ed="#V" n="14"/>E homo accedit ad sacramentum contritus.
+            Se<lb ed="#V" n="15" break="no"/>cundo, quando per alium extremum accedit
+            <lb ed="#V" n="16"/>cum obice ne gratiam suscipiat, licet putans
+            <lb ed="#V" n="17"/>se digne accedere confestonem faciat, &amp;
+            sacer<lb ed="#V" n="18" break="no"/>dos putans eum esse satis dispositum,
+            absol<lb ed="#V" n="19" break="no"/>uat, sed frustra. Et tertius medius modus
+            quan<lb ed="#V" n="20" break="no"/>do accedit attritus, putans se bona si lei esse
+            con<lb ed="#V" n="21" break="no"/>tritum. Et quidem in primo casu, qui est
+            Ma<lb ed="#V" n="22" break="no"/>gistri &amp; suorum sequacium, licet re vera
+            sacer<lb ed="#V" n="23" break="no"/>dos tunc non conferat primam gratiam,
+            nihilo<lb ed="#V" n="24" break="no"/>minus non est negandum quin vere absoluat,
+            <lb ed="#V" n="25"/>ac remittat, vt dist. 14. quaest. 1. arti. 1. vbi
+            egi<lb ed="#V" n="26" break="no"/>mus de forma absolutionis, secundum Sanct.
+            <lb ed="#V" n="27"/>Thom. &amp; veritatem ostendimus. Nam
+            prose<lb ed="#V" n="28" break="no"/>cto alioqui forma ipsa esset falsa, Ego te
+            ab<lb ed="#V" n="29" break="no"/>foluo.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e470">
+            Item quia quandoque etiam qui
+            ba<lb ed="#V" n="30" break="no"/>ptizatur est in gratia, &amp; tamen vera est
+            for<lb ed="#V" n="31" break="no"/>ma, Ego te baptizo: idest, ab soluo, etiam
+            spi<lb ed="#V" n="32" break="no"/>rituahter a peccatis. Item quia sacramentum
+            <lb ed="#V" n="33"/>non solum est signum gratiae, verum, &amp; vera
+            <lb ed="#V" n="34"/>causa. Quare, vt illic S. Thom. quaestione. 84.
+            <lb ed="#V" n="35"/>probe docet, cum quis formam illam profert,
+            <lb ed="#V" n="36"/>Ego te baptizo, &amp;, Ego te absoluo, non debet
+            <lb ed="#V" n="37"/>accipi in hoc sensu, Ego te ostendo
+            baptiza<lb ed="#V" n="38" break="no"/>tum, &amp; absolutum, quasi signum ostendens gratia
+            <lb ed="#V" n="39"/>tiae, sed ego te vere baptizo, &amp; abseluo
+            appli<lb ed="#V" n="40" break="no"/>cando veram causam ablutionis, &amp;
+            absolutio<lb ed="#V" n="41" break="no"/>nis.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e499">
+            Quare Magister sui oblitus fuit, dicens
+            <lb ed="#V" n="42"/>sacramenta conferre gratiam, &amp; nihilominus
+            <lb ed="#V" n="43"/>sacerdotem non vere absoluere, sed ostendere
+            <lb ed="#V" n="44"/>absolutum. Igitur licet daremus, neminem
+            di<lb ed="#V" n="45" break="no"/>gne accedere ad sacramentum, nisi qui est in
+            <lb ed="#V" n="46"/>gratia, consequentia nulla est qua infertur, quod
+            <lb ed="#V" n="47"/>Iacerdos non vere tunc
+            absoluit<lb ed="#V" n="48" break="no"/>Neque ob id solum dicitur absoluere, vt ait
+            <lb ed="#V" n="49"/>Alexand, quia remittit poenam, neque ob id,
+            <lb ed="#V" n="50"/>quod absoluit a praecepto confestonis: nam
+            <lb ed="#V" n="51"/>absolute absoluere, principaliter est a culpis,
+            <lb ed="#V" n="52"/>iuxta verbum euangelicum, Quorum remiseci
+            <lb ed="#V" n="53"/>tis &amp;c. Veritas ergo formae optime seruatur in
+            <lb ed="#V" n="54"/>illo sensu, quem illic explicat S. Thom. vt, Ego
+            <lb ed="#V" n="55"/>te absoluo, idem sit, quod ego sacramentum ab
+            <lb ed="#V" n="56"/>solutionis tibi impendo, cuius virtute, si in
+            <lb ed="#V" n="57"/>peccatis existeres, quibus obicem non
+            oppone<lb ed="#V" n="58" break="no"/>res, remissionem consequereris. Nam &amp; per
+            <lb ed="#V" n="59"/>candem abfolutionen confertur augmentum
+            <lb ed="#V" n="60"/>gratiae quae pet se sufficeret peccatum
+            temitte<lb ed="#V" n="61" break="no"/>re. Pari modo, &amp; in secundo casu, si quis cum
+            <lb ed="#V" n="62"/>cum obice gratiae accedat, veritas formae
+            sal<lb ed="#V" n="63" break="no"/>catur Ego te abfoluo: id est, sscramentum ab
+            <lb ed="#V" n="64"/>solutionis impendo, quod niti obicem ex parte
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>tua inueniret, remissionem tibi peccatorum es
+            <lb ed="#V" n="66"/>ferret, licet non opus sit conditiones illas
+            ex<lb ed="#V" n="67" break="no"/>primere.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e560">
+            Quare in nullo casu tenenda est
+            opi<lb ed="#V" n="68" break="no"/>nio Magistri, quod scilicet interpretatio
+            form<lb ed="#V" n="69" break="no"/>sit, Ego te absoluo: id est, absolutum ostendo,
+            <lb ed="#V" n="70"/>est enim synceritatem ecclesiasticae formae
+            de<lb ed="#V" n="71" break="no"/>nigrare, &amp; contaminare, &amp; in finistrum sensum
+            <lb ed="#V" n="72"/>peruertere. Nam verba cuangelica, maxime
+            <lb ed="#V" n="73"/>in re tanti mysterii debent accipi in sensu
+            pro<lb ed="#V" n="74" break="no"/>prio. Verba autem illa, Ego te absoluo, non
+            <lb ed="#V" n="75"/>possunt facere sensum illum, Ego te absolutum
+            <lb ed="#V" n="76"/>ostendo. Quoniam res diuersissimae sunt
+            absol<lb ed="#V" n="77" break="no"/>uere, &amp; ostendere. Praeter enim non potest
+            ve<lb ed="#V" n="78" break="no"/>re remittere debita, quae quis alteri debet, sed
+            <lb ed="#V" n="79"/>ostendere per suam sententiam, quod nihil
+            <lb ed="#V" n="80"/>debet. Et in hoc sensu dicitur absoluere reum,
+            <lb ed="#V" n="81"/>non quidem ab eo, quod debeat, sed a lite.
+            Cre<lb ed="#V" n="82" break="no"/>ditor autem solus est, qui potest debita
+            remit<lb ed="#V" n="83" break="no"/>tere. Et hoc pacto Deus ministerio sacerdotis
+            <lb ed="#V" n="84"/>vere remittit debita.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e599">
+            Quare verbum
+            absol<lb ed="#V" n="85" break="no"/>uo, non potest exponi per ostendo. Et
+            confir<lb ed="#V" n="86" break="no"/>matur, quia si talem posset facere sensum,
+            Il<lb ed="#V" n="87" break="no"/>ceret tunc sacerdoti commutare verba, &amp;
+            dice<lb ed="#V" n="88" break="no"/>re, Ego te absolutum ostendo. Esset tamen
+            sa<lb ed="#V" n="89" break="no"/>crilegus, qui illa vteretur forma. De tertio
+            <lb ed="#V" n="90"/>vero sensu medio, vtrum scilicet quis possit ita
+            <lb ed="#V" n="91"/>attritus ad sacramentum accedere, vt per ipsum
+            <lb ed="#V" n="92"/>primam gratiam, &amp; veram remissionem
+            pecca<lb ed="#V" n="93" break="no"/>torum obtineat, est inter citatos autores
+            schola<lb ed="#V" n="94" break="no"/>stica controuersia. Sed profecto aden est
+            opi<lb ed="#V" n="95" break="no"/>nio Sanct. Thom. verior: nempe, quod per
+            sa<lb ed="#V" n="96" break="no"/>cramentum poenitentiae nonnunquam: imo
+            sae<lb ed="#V" n="97" break="no"/>pe confertur prima gratia, vt vix possit alia
+            su<lb ed="#V" n="98" break="no"/>stineri.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e633">
+            Quocirca haec sit hic secunda
+            conclu<lb ed="#V" n="99" break="no"/>fio. Nam in primis fundamentum illorum
+            fal<lb ed="#V" n="100" break="no"/>sissimum est, vt supra distinctione. 18,
+            quaestio<lb ed="#V" n="101" break="no"/>ne secunda. artic. 2. monstrauimus: nempe, quod
+            <lb ed="#V" n="102"/>quicunque accedit sine contritione, sic
+            indi<lb ed="#V" n="103" break="no"/>gne accedat, vt peccet accedendo: nam potest
+            <lb ed="#V" n="104"/>esse attritus, &amp; bona fide putare le esse
+            contri<lb ed="#V" n="105" break="no"/>tum: quare tunc non indigne accedit. Sicut
+            e<lb ed="#V" n="106" break="no"/>conuerso qui accedit ad eucharistiam
+            contri<lb ed="#V" n="107" break="no"/>tus, si putet se non esse contritum, indigne
+            acce<lb ed="#V" n="108" break="no"/>dit.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e657">
+            Neque vero, vt Maior. sentit, quicunque
+            pu<lb ed="#V" n="109" break="no"/>tat se esse contritum perinde in alio extremo
+            <lb ed="#V" n="110"/>digne accedit, vt iam sit in gratia ante
+            absolu<lb ed="#V" n="111" break="no"/>tionem. Nam illa cogitatio mentis, qua quis
+            co<lb ed="#V" n="112" break="no"/>gitat se esse contritum, sufficit quidem ad
+            excu<lb ed="#V" n="113" break="no"/>sandam culpam, ne quis peccet accedendo, non
+            <lb ed="#V" n="114"/>tamen ad tollendum peccata praeterita: nam
+            <lb ed="#V" n="115"/>peccata non tolluntur per actum mentis, sed
+            <lb ed="#V" n="116"/>per legitimam contritionem. Quare qui
+            acce<lb ed="#V" n="117" break="no"/>dit attritus putans se esse contritum, digne
+            qui<lb ed="#V" n="118" break="no"/>dem accedit, vt obicem non ponat effectui
+            sa<lb ed="#V" n="119" break="no"/>cramenti. Vnde cum sacramentum per se conse
+            <lb ed="#V" n="120"/>rat gratiam: cam ille pet ipsum suscipit.
+            Dixe<lb ed="#V" n="121" break="no"/>rim accedens attritus putans se esse contritum,
+            <lb ed="#V" n="122"/>nam vt codem loco citato ostendimus, arbitrot
+            <lb ed="#V" n="123"/>attritionem, nisi quae existimetur contritio,
+            nun<lb ed="#V" n="124" break="no"/>quam sufficere, vt per sacramentum conferatur
+            <lb ed="#V" n="125"/>gratia: eo quod ceusatio, quae debet esse signem
+            <lb ed="#V" n="126"/>poenitentiae, qua ratione homo offendit Deum,
+            <lb ed="#V" n="127"/>non esset signum verum secundum
+            conscien<lb ed="#V" n="128" break="no"/>tiam, &amp; exiltimationem poenitentis: quia
+            lo<pb ed="#V" n="373-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>queretur contra cor.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e707">
+            Secundo probatur haec
+            <lb ed="#V" n="2"/>veritas, quod sacramentum poenitentiae
+            quan<lb ed="#V" n="3" break="no"/>doque conferat primam gratiam ex nomine
+            <lb ed="#V" n="4"/>ipso clauium. Si enim nunquam absolutio in
+            <lb ed="#V" n="5"/>se exhibita peccatum tollit, nescio, cur dicatur
+            <lb ed="#V" n="6"/>sacerdos habere claues in foro poenitentiae. Nam
+            <lb ed="#V" n="7"/>metaphora clauium, vt supra diximus,
+            sum<lb ed="#V" n="8" break="no"/>pta est ab aperiendo, &amp; claudendo ostio. Si
+            <lb ed="#V" n="9"/>autem sacerdos nunquam vere aperit caelum,
+            <lb ed="#V" n="10"/>sed solummodo ostendit apertum, inepta esset
+            <lb ed="#V" n="11"/>clauis metaphora. Nam quae metaphora est,
+            <lb ed="#V" n="12"/>Dabo tibi claues ad ostendendum? Adde quod
+            <lb ed="#V" n="13"/>tunc aptior esset forma, Ego te absolutum ostem
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e736">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, profedo hoc est in errorem
+            in<lb ed="#V" n="15" break="no"/>clinare eorum, qui claues negant ecclesiae. Nam,
+            <lb ed="#V" n="16"/>vt apud Thomam Vvalden. tom. 2. de sacra. a ca.
+            <lb ed="#V" n="17"/>131vsque 146. efertur, hoc haeretici
+            conten<lb ed="#V" n="18" break="no"/>debant, quod sacerdos, nec poterat absoluere,
+            <lb ed="#V" n="19"/>nec peccatum remittere, nisi homo prius esset
+            <lb ed="#V" n="20"/>a peccatis absolutus. Et hoc ipsum omnino
+            <lb ed="#V" n="21"/>est, quod isti aiunt. Contra quod Augutt. libr.
+            <lb ed="#V" n="22"/>de poenit. 5. comparans nostros sacerdotes
+            ve<lb ed="#V" n="23" break="no"/>teribus ait, quod illi solum ostendebant
+            mun<lb ed="#V" n="24" break="no"/>datos esse homines a lepra, nostri vero vere
+            <lb ed="#V" n="25"/>habent potestatem emundandi. Vbi ex ponens
+            <lb ed="#V" n="26"/>verbum illud Ioann. Quodcunque solueris
+            su<lb ed="#V" n="27" break="no"/>per terram &amp;c. ait, hoc est, Ego Deus, &amp; omnes
+            <lb ed="#V" n="28"/>ordines caelestis militiae, &amp; omnes sancti in
+            <lb ed="#V" n="29"/>mea ecclesia laudant vobiscum, &amp; confirmant,
+            <lb ed="#V" n="30"/>quod ligatis &amp; soluitis. Vnde Bern. in sermo.
+            <lb ed="#V" n="31"/>Apost. Petri &amp; Pauli ait, quod sententiam coeli
+            <lb ed="#V" n="32"/>praecedit sententia Petri. Quo quidem verbo
+            <lb ed="#V" n="33"/>vtitur &amp; Hugo. lib 2. de sacra. parte 14 c. 8.
+            ex<lb ed="#V" n="34" break="no"/>ponens illud, Quodcunque solueris. Vbi ait, que
+            <lb ed="#V" n="35"/>non dixit. Quodcunque tu absolutum
+            ostende<lb ed="#V" n="36" break="no"/>ris, sed quod tu vere solueris. Et Chryso. lib. 3.
+            <lb ed="#V" n="37"/>dialog. c. 5. confirmans idem omnino ait, quod
+            <lb ed="#V" n="38"/>illi mundatos ostendebant: cuangelici vero
+            <lb ed="#V" n="39"/>immunditiam mentium non ex parte
+            proban<lb ed="#V" n="40" break="no"/>di, sed omnifariam mundandi obtinent
+            pote<lb ed="#V" n="41" break="no"/>statem.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e800">
+            Quarto arguitur. Christus dicens.
+            <lb ed="#V" n="42"/>Ioan. 20. Data est mihi potestas &amp;c. Accipite
+            <lb ed="#V" n="43"/>spiritum sanctum, Quorum remiseritis &amp;c.
+            ean<lb ed="#V" n="44" break="no"/>dem Apostolis potestatem tradidit, quam ipse
+            <lb ed="#V" n="45"/>habebat, sed Christus veram habuit potestatem
+            <lb ed="#V" n="46"/>remittendi peccata conferendo primam
+            gratia<lb ed="#V" n="47" break="no"/>tiam. Per illa enim verba ad Magdalenam,
+            Re<lb ed="#V" n="48" break="no"/>mittuntur tibi peccata tua, licet tunc esset in
+            <lb ed="#V" n="49"/>peccatis remicterentur ei: ergo per illa similia
+            <lb ed="#V" n="50"/>verba, Quorum remiseritis peccata, candem
+            il<lb ed="#V" n="51" break="no"/>lis largitus est: nisi quod tribuit eis illam
+            la<lb ed="#V" n="52" break="no"/>cramentis alligatam.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e826">
+            Quinto arguitur, si
+            sa<lb ed="#V" n="53" break="no"/>cerdos non habet potestatem remittendi peccata
+            <lb ed="#V" n="54"/>per primam gratiam: profecto plus oneris quam
+            <lb ed="#V" n="55"/>emolumenti praeceptum confessionis haberet.
+            <lb ed="#V" n="56"/>Obligare enim hominem ad rem tam difuncilem quam
+            <lb ed="#V" n="57"/>est grauissima peccata alteri patefa cere, nisi
+            be<lb ed="#V" n="58" break="no"/>neficium remissionis illic posset quandoque asse
+            <lb ed="#V" n="59"/>qui, non videtur id suaui iugo Dei
+            consenta<lb ed="#V" n="60" break="no"/>neum. Dicere enim, quod hoc conducit, vt
+            sacer<lb ed="#V" n="61" break="no"/>dos ostendat hominem esse absolutum, parui
+            el<lb ed="#V" n="62" break="no"/>set momenti. Nam quaero, cui ostendit? Deo
+            qui<lb ed="#V" n="63" break="no"/>dem non: quia omnia scio: neque vero ecclesiae:
+            <lb ed="#V" n="64"/>quia non ell hoc forum exterius. sed quod net
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>poenitenti id ostendat, probatur: quia si
+            nun<lb ed="#V" n="66" break="no"/>quam homo ex attrito per consestionem
+            pos<lb ed="#V" n="67" break="no"/>set fieri contritus, nihil prorsus certitudinis
+            pae<lb ed="#V" n="68" break="no"/>nitenti per absolutionem accresceret, sed cum
+            <lb ed="#V" n="69"/>eadem ambiguitate, qua dubitabat se esse vere
+            <lb ed="#V" n="70"/>contritum, recederet haelitans se vere esse
+            abso<lb ed="#V" n="71" break="no"/>lutum. Si autem per absolutionem homo
+            po<lb ed="#V" n="72" break="no"/>test primam gratiam recipere, licet accedens
+            <lb ed="#V" n="73"/>putans se esse contritum deciperetur, certior
+            <lb ed="#V" n="74"/>tamen recedet, quod gratiam sit consecutus,
+            <lb ed="#V" n="75"/>Nam certior esse potest coniectura, obicem non
+            <lb ed="#V" n="76"/>opposuisse, dum putabat se esse contritum,
+            <lb ed="#V" n="77"/>quam quod fuerit vere contritus. Sexto.
+            Sa<lb ed="#V" n="78" break="no"/>cerdos habet autoritatem ligandi. Nam
+            pos<lb ed="#V" n="79" break="no"/>sunt tum Praelati excommunicare, tum etiam
+            <lb ed="#V" n="80"/>sacerdotes poenitentes obligare ad opera
+            satis<lb ed="#V" n="81" break="no"/>factionis exoluenda, vt illico ostensuri sumus:
+            <lb ed="#V" n="82"/>ergo &amp; possunt absoluere. Alioqui Christus in
+            <lb ed="#V" n="83"/>collatione clauium rigorem potius iustitiae
+            er<lb ed="#V" n="84" break="no"/>ga nos, quam misericordiae suae clementiam
+            de<lb ed="#V" n="85" break="no"/>clarasset. Quare neque tanti pendenda esset
+            <lb ed="#V" n="86"/>haec facultas ecclesiae quanti astimatur. Nam
+            <lb ed="#V" n="87"/>dicere, quod illic peccata quidem venialia
+            re<lb ed="#V" n="88" break="no"/>micrantur, non est res tam egregia cum illa per
+            <lb ed="#V" n="89"/>plura alia sacramentalia remittantur, vt per
+            a<lb ed="#V" n="90" break="no"/>quam lustralem, &amp;c. Septimo. Sicut
+            bapti<lb ed="#V" n="91" break="no"/>smus institutus est in remissionem originalium,
+            <lb ed="#V" n="92"/>Nisi quis renatus fuerit ex aqua, &amp; spiritu
+            san<lb ed="#V" n="93" break="no"/>co, &amp;c. ita poenitentia in remissionem actualium,
+            <lb ed="#V" n="94"/>iuxta illud Lucae 24. oportebat Christum
+            pa<lb ed="#V" n="95" break="no"/>ti &amp;c. &amp; praedicari in nomine eius poenitentiam,
+            <lb ed="#V" n="96"/>&amp; remissionem peccatorum in omnes gentes:
+            <lb ed="#V" n="97"/>sed per baptismum confertur prima gratia, vt
+            <lb ed="#V" n="98"/>patet in pueris: imo in adultis sufficit non
+            po<lb ed="#V" n="99" break="no"/>nere obicem. Ambr. enim ait, quod illic non
+            requi<lb ed="#V" n="100" break="no"/>ritur gemitus, neque planctus: imo per
+            omni<lb ed="#V" n="101" break="no"/>reliqua sacramenta potest conferri prima gratia
+            <lb ed="#V" n="102"/>tia, vt non solum de baptismo, verum de
+            eucha<lb ed="#V" n="103" break="no"/>ristia tenent fautores ipsi contrariae opinionis.
+            <lb ed="#V" n="104"/>Vt Magist. &amp; Alexand. 4. part q. 47. memb. 3.
+            <lb ed="#V" n="105"/>arti. 2. ergo &amp; per poenitentiam potest conferri
+            <lb ed="#V" n="106"/>prima gratia: praesertim cum de psa expresse
+            <lb ed="#V" n="107"/>dictum sit. Quorum remiseritis peccata.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e951">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Et confirmatur argumentum: quoniam in
+            <lb ed="#V" n="109"/>concilio Florenti, in instructione Armenorum
+            <lb ed="#V" n="110"/>decretum est, in hoc differre sacramenta nouae
+            <lb ed="#V" n="111"/>legis a veteribus, quod illa significabant quidem,
+            <lb ed="#V" n="112"/>sed non conserebant gratiam, nostra vero
+            con<lb ed="#V" n="113" break="no"/>tinent gratiam, &amp; ipsam digne suscipientibus
+            <lb ed="#V" n="114"/>conferunt: ergo vel poenitentia non est
+            sacra<lb ed="#V" n="115" break="no"/>mentum, vel gratiam primam confert. Nam
+            <lb ed="#V" n="116"/>dicere satis esse, vt illam augeat, non satisfacit
+            <lb ed="#V" n="117"/>verbo concilii: quoniam aliud est, augere gratia
+            <lb ed="#V" n="118"/>tiam, aliud conferre: nam conferre nihil aliud
+            <lb ed="#V" n="119"/>est, quam hominem inimicum Dei in eius
+            ami<lb ed="#V" n="120" break="no"/>citia, &amp; gratia constituere.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e983">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Quin vero octauo, vt rem concludamus, ar.
+            <lb ed="#V" n="122"/>guitur. Si poenitentia ex se non haberet, vt quandoque;
+            <lb ed="#V" n="123"/>primam gratiam conferret, persuaderi non
+            po¬<lb ed="#V" n="124" break="no"/>set, esse sacramentum: quoniam in euangelio
+            <lb ed="#V" n="125"/>non habetur poenitentiam, vel aliud quidpiam esse
+            sa<lb ed="#V" n="126" break="no"/>cramentum: sed quia ibidem habetur, conferre
+            <lb ed="#V" n="127"/>gratiam, concilia ex traditione Apostolorum
+            <lb ed="#V" n="128"/>collegerunt sacramentorum naturam, &amp; nomina.
+            <pb ed="#V" n="373-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Nempe, quia de baptismo dictum est. Nisi quis
+            <lb ed="#V" n="2"/>natus fuerit &amp;c. Et de eucharistia, Nisi
+            mandu<lb ed="#V" n="3" break="no"/>caueritis carnem &amp;c. ergo si idem non
+            colliga<lb ed="#V" n="4" break="no"/>tur de poenitentia ex verbis, Quorum
+            remite<lb ed="#V" n="5" break="no"/>ritis, nulla fit reliqua persuasio, quod si
+            sacra<lb ed="#V" n="6" break="no"/>mentum: imo neque elici potest, quod per
+            ip<lb ed="#V" n="7" break="no"/>sum, aut per alia augeatur gratia. Quoniam
+            au<lb ed="#V" n="8" break="no"/>gere gratiam, nec est aperire regnum, quod
+            tri<lb ed="#V" n="9" break="no"/>buitur baptismo, neque dare vitam: quod
+            tri<lb ed="#V" n="10" break="no"/>buitur eucharistiae, neque veniam concedere:
+            <lb ed="#V" n="11"/>quod tribuitur poenitentiae. Haec ad
+            consola<lb ed="#V" n="12" break="no"/>tionem poenitentium congerere fuit
+            operaepre<lb ed="#V" n="13" break="no"/>tium, vt virtus poenitentiae in remittendis
+            pec<lb ed="#V" n="14" break="no"/>catis eis lucer et, considerentque adeo
+            continge<lb ed="#V" n="15" break="no"/>re posse, vt ad hoc sacramentum in peccato
+            ac<lb ed="#V" n="16" break="no"/>cedentes, inde in gt alia recedant. Non tamen
+            <lb ed="#V" n="17"/>propterea segniores fieri debent in legitima pro
+            <lb ed="#V" n="18"/>curanda contritio ne. Falsum autem tundamen
+            <lb ed="#V" n="19"/>tum contrariae opinionis est, quod arbitrantur
+            oc<lb ed="#V" n="20" break="no"/>clusam esse Deo quamuis aliam viam
+            remitten<lb ed="#V" n="21" break="no"/>di peccata quam per legitimam contritionem
+            <lb ed="#V" n="22"/>cum tamen sacramenta, potissimum baptismi,
+            <lb ed="#V" n="23"/>. &amp; poenitentiae, ad hoc ipsum sint instituta, si
+            <lb ed="#V" n="24"/>obicem in suscipiente non inuenirent.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1060">
+            Ter<lb ed="#V" n="25" break="no"/>tia conclusio. Eadem virtus clauium se
+            exten<lb ed="#V" n="26" break="no"/>dit etiam ad remittendam poenam, nam de
+            <lb ed="#V" n="27"/>aeterna, tam damni quam sensus in dubium
+            ca<lb ed="#V" n="28" break="no"/>dere non potest: etenim cum remissio culpae non
+            <lb ed="#V" n="29"/>fiat nisi per gratiam, tunc fit homo diuino
+            con<lb ed="#V" n="30" break="no"/>spectu dignus, atque adeo ab inferno liber. Sed
+            <lb ed="#V" n="31"/>de pena temporali itidem probatur, quia plus
+            <lb ed="#V" n="32"/>est gratiam infundere, culpamque remittere quam
+            <lb ed="#V" n="33"/>poenam, quaecunque ergo causa potest primum
+            <lb ed="#V" n="34"/>potest &amp; secundum. Qua vtique ratione, &amp;
+            con<lb ed="#V" n="35" break="no"/>tritionis, &amp; cuicunque; actui meritorio hoc
+            com<lb ed="#V" n="36" break="no"/>petere supra ostensum est, quod ad poenae
+            remissio<lb ed="#V" n="37" break="no"/>nem valeat. Cum ergo virtutis clauium sit
+            po<lb ed="#V" n="38" break="no"/>testas soluendi, fit vt ad id quoque sit efficax: nam
+            <lb ed="#V" n="39"/>si vim habet ligandi ad poenam, tam in
+            sacra<lb ed="#V" n="40" break="no"/>mento, quam extra per ex communicationem,
+            ma<lb ed="#V" n="41" break="no"/>gis consentaneum est, vt habeat etiam ad remitt en
+            <lb ed="#V" n="42"/>dum poenam, idque non solum in sacramento, sed
+            <lb ed="#V" n="43"/>etiam extra per indulgentiarum rela xationes,
+            <lb ed="#V" n="44"/>vt in subsequentibus diltinctionibus
+            monstra<lb ed="#V" n="45" break="no"/>bitur: Item quia remittere peccatum totum
+            di<lb ed="#V" n="46" break="no"/>cit seilieet remittere, &amp; culpam, &amp; poenam.
+            Ita<lb ed="#V" n="47" break="no"/>que h homicidio remisso ex sua ipsius natura
+            <lb ed="#V" n="48"/>debeatur temporalis poena decem dierum acerba,
+            <lb ed="#V" n="49"/>vel, quod aiunt, intensa, vt decem, &amp; contritio
+            se<lb ed="#V" n="50" break="no"/>cundum suam quantitatem, &amp; confessio
+            secun<lb ed="#V" n="51" break="no"/>dum suam deuotionem partem remittat, &amp;
+            ab<lb ed="#V" n="52" break="no"/>solutio partem, tam extensionis, quam
+            intensio<lb ed="#V" n="53" break="no"/>nis, tunc tam paruus esse posset poenae reatus,
+            <lb ed="#V" n="54"/>aut contritio tanta, vt totus extinguatur.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1128">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Si autem quaeras vtrum totam semper
+            remit<lb ed="#V" n="56" break="no"/>tat, iam satis supra dist praecedenti. quaest. 2.
+            <lb ed="#V" n="57"/>&amp; 3 responsum est per discrimen inter haec duo
+            <lb ed="#V" n="58"/>sacramenta baptismi, &amp; poenitentiae, quod per
+            ba<lb ed="#V" n="59" break="no"/>ptismum: quia est regeneratio in nouam vitam,
+            <lb ed="#V" n="60"/>sic complantamur morti, &amp; resurrectioni
+            Chri<lb ed="#V" n="61" break="no"/>sti, vt plenistima sit illic condonatio culpae,
+            <lb ed="#V" n="62"/>&amp; totius paenae.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1149">
+            At vero quia per
+            sacramen<lb ed="#V" n="63" break="no"/>tum poenitentiae non regeneramur, sed
+            sana<lb ed="#V" n="64" break="no"/>cur virtute clasium ecclesiae, aon Et ibidem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>tam plena paenarum remissio, sed iudicio
+            sa<lb ed="#V" n="66" break="no"/>cerdotis habito respectu tam dispositionis
+            pe<lb ed="#V" n="67" break="no"/>nitentis, quam grauitatis peccatorum. Et hoc
+            dixi<lb ed="#V" n="68" break="no"/>mus esse fundamentum tam satisfactionis, quin
+            <lb ed="#V" n="69"/>purgatorii. Ad primom igitur argumentum
+            <lb ed="#V" n="70"/>negatur consequentia. Remittere enim
+            pecca<lb ed="#V" n="71" break="no"/>ta per propriam supremamque autoritatem
+            so<lb ed="#V" n="72" break="no"/>li Deo conuenit: illius autem autoritati nihil
+            de<lb ed="#V" n="73" break="no"/>rogat, imo multum honoris arrogat quod cius
+            mi<lb ed="#V" n="74" break="no"/>niitri, sicut &amp; eius sacramenta veluti suae
+            passio<lb ed="#V" n="75" break="no"/>nis instrumenta, eundem sortiantur effectum.
+            <lb ed="#V" n="76"/>Nihil enim dignitati artificis detrahitur si per
+            <lb ed="#V" n="77"/>instrumenta suam arte exerceat. Quapropter auto.
+            <lb ed="#V" n="78"/>ritas illa Esaiae, Ego sum qui deleo iniquitates
+            <lb ed="#V" n="79"/>vestras. Et illa August. Nemo tollit peccata, nisi
+            <lb ed="#V" n="80"/>solus Deus, atque aliae, quas Magist. sent. dis. 18.
+            <lb ed="#V" n="81"/>congeminat ad probandum sacerdotem non re
+            <lb ed="#V" n="82"/>mittere peccata, nullius sunt roboris: quoniam
+            <lb ed="#V" n="83"/>omnia hac ratione diluuntur. Vade Hugo
+            lo<lb ed="#V" n="84" break="no"/>co citato lib. 2. par. 14. Ait enim, inquit.
+            Domi<lb ed="#V" n="85" break="no"/>nus, in propheta. Ego solus deleo iniquitates,
+            <lb ed="#V" n="86"/>&amp; peccata populi.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1206">
+            Item Ambro. Ille solus
+            di<lb ed="#V" n="87" break="no"/>mittit peccata, qui pro peccatis nostris mortuus
+            <lb ed="#V" n="88"/>est. Et subdit. Sed istas autoritates ita
+            interpre<lb ed="#V" n="89" break="no"/>tari debemus, vt non auseramus, quod Christus
+            <lb ed="#V" n="90"/>commisit hominibus: dicit enim ipsa veritas,
+            <lb ed="#V" n="91"/>Quorum remiseritis peccata, remissa sunt.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1220">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Duo autem hic testimonia patrum videntur
+            <lb ed="#V" n="93"/>dubium facere. Primum est Ambros. de
+            poe<lb ed="#V" n="94" break="no"/>niten. dist. 1. cano. verbum. vbi ait, Verbum dei!
+            <lb ed="#V" n="95"/>hoc est, filius Dei dimittit peccata, sacerdos est
+            <lb ed="#V" n="96"/>iudex: sacerdos quidem suum officium exhibet, &amp;
+            <lb ed="#V" n="97"/>nullius potestatis iura exercet: vbi videtur
+            do<lb ed="#V" n="98" break="no"/>cere sacerdotem non absoluere. Respondetur, quod
+            <lb ed="#V" n="99"/>dum ait, nullius potestatis iura exercere, non
+            <lb ed="#V" n="100"/>negat eum absoluere, sed ait, quod non
+            exer<lb ed="#V" n="101" break="no"/>cet propriae potestatis ius, sed potestate
+            mi<lb ed="#V" n="102" break="no"/>nistri diuinitus suscepta. Sic enim dicere
+            pos<lb ed="#V" n="103" break="no"/>sumus, quod praeter non vtitur iure suo, sed regis.
+            <lb ed="#V" n="104"/>Subdit enim illico, Dominus par ius, &amp;
+            sol<lb ed="#V" n="105" break="no"/>uendi esse voluit, &amp; ligandi, qui vtrunque
+            pa<lb ed="#V" n="106" break="no"/>ri ratione commisit. Et rursus, Certum est, quod
+            <lb ed="#V" n="107"/>ecclesiae vtrumque licet. Aliud est Hierony.
+            su<lb ed="#V" n="108" break="no"/>per verbum Matth. 16. Tibi dabo claues, &amp;c.
+            <lb ed="#V" n="109"/>ubi ait. Istum locum episcopi, &amp; presbyteri
+            <lb ed="#V" n="110"/>non intelligentes, aliquid sibi de Pharisaeorum
+            <lb ed="#V" n="111"/>assumunt supercilio, vt vel damnent
+            innocen<lb ed="#V" n="112" break="no"/>tes, vel suluere se noxios arbitrentur: cum apud
+            <lb ed="#V" n="113"/>Deum non sententia sacerdotum, sed reorum
+            vi<lb ed="#V" n="114" break="no"/>ta quaeratur: docet ergo sententiam sacerdotis
+            <lb ed="#V" n="115"/>non esse absolutionem. Respondetur Hierony.
+            ni<lb ed="#V" n="116" break="no"/>hil aliud docere, quam qui presbyteris non licet,
+            <lb ed="#V" n="117"/>vt libet absoluere, sed cum iudicio clauis
+            scientie<lb ed="#V" n="118" break="no"/>Quare si suo caeco arbitratu, vel innocentes
+            <lb ed="#V" n="119"/>condemnent, vel absolutione indignos
+            absol<lb ed="#V" n="120" break="no"/>uant, illam sententiam Deus non approbat.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1286">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum iam responsum est,
+            constituen<lb ed="#V" n="122" break="no"/>do medium inter digne accedere: hoc est, vin
+            <lb ed="#V" n="123"/>gratia, &amp; indigne: hoc est, peccando in
+            acces<lb ed="#V" n="124" break="no"/>su. Nam potest quis putare se esse contritum,
+            <lb ed="#V" n="125"/>qui vere non sit, &amp; tamen non peccet
+            acceden<lb ed="#V" n="126" break="no"/>do. Quam quidem solutionem dist. 18. q. 3. arti.
+            <lb ed="#V" n="127"/>2. explicuimus, vbi tallaciam argumentorum con
+            <lb ed="#V" n="128"/>carix opinionis aperuimus, &amp; refutauimus.
+            <pb ed="#V" n="374-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Circa tertium argumentum D. Tho. dis. 18. q. 1.
+            <lb ed="#V" n="2"/>arti. 3. quaestione. 2. ad tertium habet opinionem
+            <lb ed="#V" n="3"/>extrancam, quae forsan tunc crat in vulgo
+            do<lb ed="#V" n="4" break="no"/>ctorum, quod vulgus in quarto aliquando
+            secue<lb ed="#V" n="5" break="no"/>batur. Adeo enim pro constanti habet restare
+            <lb ed="#V" n="6"/>semper poenam aliquam per satisfactionem sol
+            <lb ed="#V" n="7"/>uendam, vt cogitet virtute clauium non
+            sem<lb ed="#V" n="8" break="no"/>per aequalem poenam remitti, sed
+            proportio<lb ed="#V" n="9" break="no"/>nabiliter. Exempli gratia. Si quis debet penum,
+            <lb ed="#V" n="10"/>vt qua uor, &amp; vi clauium remittitur gradus
+            <lb ed="#V" n="11"/>vnus, si alius non deberet, nisi vnicum gradum
+            <lb ed="#V" n="12"/>&amp; per absolutionem totus remitteretur, nihil
+            re<lb ed="#V" n="13" break="no"/>staret per satisfactionem soluendum. Et ideo ait
+            <lb ed="#V" n="14"/>quod non remittitur, nisi pars aliquota, verbi gratia
+            <lb ed="#V" n="15"/>tia, quarta pars, vt debenti octo remittuntur
+            <lb ed="#V" n="16"/>duo, &amp; debenti quatuor, vnum: &amp; debenti duo,
+            <lb ed="#V" n="17"/>dimidium.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1348">
+            Porro autem opinio non est credibilis.
+            <lb ed="#V" n="18"/>Quare citra dubium, si in 3. par hucusque
+            puenis<lb ed="#V" n="19" break="no"/>set, illam mutasset. Nam effectus sacramen i,
+            <lb ed="#V" n="20"/>qui est ex opere operato, est vnus certus
+            gratia<lb ed="#V" n="21" break="no"/>dus gratiae: ergo eadem ratione vnus certus gratia
+            <lb ed="#V" n="22"/>dus remissionis poenae: nulla enim est
+            discrimi<lb ed="#V" n="23" break="no"/>nis ratio.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1364">
+            Praeterea si opinio haec esset vera, quod
+            <lb ed="#V" n="24"/>quis leuiora peccata commisisset, peioris in hac
+            <lb ed="#V" n="25"/>parte esset conditionis: nam minus ei virtute
+            <lb ed="#V" n="26"/>clauium remitteretur. Item ipse D. Tho. in
+            so<lb ed="#V" n="27" break="no"/>lutione quarti concedit, quod toties potest
+            itera<lb ed="#V" n="28" break="no"/>ri absolutio super eadem peccata, vt tota
+            poe<lb ed="#V" n="29" break="no"/>na remittatur, quod iam supra contra Scotum
+            <lb ed="#V" n="30"/>confirmauimus, dicentem, quod per secundam ab
+            <lb ed="#V" n="31"/>Iolutionem nulla remittitur poena. Si ergo
+            ab<lb ed="#V" n="32" break="no"/>solutiones subsequentes possunt omnino
+            tol<lb ed="#V" n="33" break="no"/>Iere poenam, consequens est, vt aequales partes
+            <lb ed="#V" n="34"/>tollant: nam ti non tolleret nisi partem
+            ali<lb ed="#V" n="35" break="no"/>quotam residui, nunquam tota absumeretur. Citra
+            <lb ed="#V" n="36"/>dubium eago dicendum, quod absolutio semper
+            <lb ed="#V" n="37"/>aequa lem partem poenae delet, siue poenitens sit
+            <lb ed="#V" n="38"/>reus paruae siue magnae. Quapropter
+            quan<lb ed="#V" n="39" break="no"/>deque tolit totam.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1401">
+            Imo vero ante absolutionem
+            <lb ed="#V" n="40"/>per contritionem, &amp; confessionem contingit
+            <lb ed="#V" n="41"/>totam esse sublatam. Vnum tamen fortasse
+            <lb ed="#V" n="42"/>verum est, quod accedenti ad sacramentum
+            me<lb ed="#V" n="43" break="no"/>lius disposito, etiam vi clauium maior poena
+            <lb ed="#V" n="44"/>remittitur, id quod in praedicta solutione
+            quar<lb ed="#V" n="45" break="no"/>ti s. Tho. adstruxite: nam simile de gratia
+            ba<lb ed="#V" n="46" break="no"/>ptismali asseruit. q. 69. art. 8. Et ideu ait, quod
+            <lb ed="#V" n="47"/>tanta potest esse contritio, quod tota poena
+            re<lb ed="#V" n="48" break="no"/>mittatur. Contra hoc autem arguitur.
+            Se<lb ed="#V" n="49" break="no"/>queretur, quod aliquando sacerdos nullam de
+            <lb ed="#V" n="50"/>beret imponere poenitentiam. Respondetur,
+            <lb ed="#V" n="51"/>quod si ei constaret nullum reatum poenae
+            ma<lb ed="#V" n="52" break="no"/>nere, verum concluderet argumentum, sed quia
+            <lb ed="#V" n="53"/>id non constat, semper debet aliquam iniungere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3qh8x-Dd1e1435">
+          <head xml:id="ddsliv-a3qh8x-Hd1e1437">Articulus 2</head>
+          <head xml:id="ddsliv-a3qh8x-Hd1e1439" type="question-title">Utrum sacerdos virtute clavium possit poenitentem ad poenam ligare</head>
+          <p xml:id="ddsliv-a3qh8x-d1e1442">
+            <lb ed="#V" n="54"/>ARTICVLVS. I.
+            <lb ed="#V" n="55"/>Vtrum sacerdos virtute clauium posut panitentem
+            <lb ed="#V" n="56"/>ad poenam ligars.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1451">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="initial"/> Via duo sunt clauium membra,
+            <lb ed="#V" n="58"/>soluere scilicet, &amp; legare,
+            explo<lb ed="#V" n="59" break="no"/>randum restat, vtrum vtrumque
+            va<lb ed="#V" n="60" break="no"/>leat sacerdos in sacramento
+            poe<lb ed="#V" n="61" break="no"/>nitentiae exercere. Et arguitur,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>quod ligare nequeat. Clauium enim potestas
+            <lb ed="#V" n="63"/>ex virtute passionis Christi efticax est: sed
+            ef<lb ed="#V" n="64" break="no"/>fectus passionis non est ligare, sed ignoscere:
+            er<lb ed="#V" n="65" break="no"/>go nec sacerdos ligare in sacramento potest.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1476">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Sicuti absoluere est obstaculum
+            <lb ed="#V" n="67"/>amouere, ita &amp; ligare est illud opponere:
+            ob<lb ed="#V" n="68" break="no"/>staculum autem caeli est peccatum, quod
+            sacer<lb ed="#V" n="69" break="no"/>dos impingere poenitenti non potest: ergo nec
+            <lb ed="#V" n="70"/>potest ligare. Tertio arguitur. si sacerdos
+            <lb ed="#V" n="71"/>posset poenitentem ligare ad poenitentiam,
+            se<lb ed="#V" n="72" break="no"/>queretur, quod si poenitens postea eiusdem
+            pae<lb ed="#V" n="73" break="no"/>nitentiae obliuisceretur, teneretur eandem
+            confet<lb ed="#V" n="74" break="no"/>fionem iterare, vt iterum iniungeretur
+            paeni<lb ed="#V" n="75" break="no"/>tentia: quia alia via impossibile est ei illam
+            <lb ed="#V" n="76"/>implere: consequens tamen est falsum: quia
+            <lb ed="#V" n="77"/>peccata, a quibus homo virtute clauium rite
+            <lb ed="#V" n="78"/>absolutus est, neutiquam iterato cogitur
+            con<lb ed="#V" n="79" break="no"/>fiteri.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1511">
+            In contrarium tamen est, quod in
+            euan<lb ed="#V" n="80" break="no"/>gelio vtrumque coniunxit Christus,
+            Quodcun<lb ed="#V" n="81" break="no"/>que solueris, &amp; quodcunque ligaueris, &amp;
+            Quo<lb ed="#V" n="82" break="no"/>rum remiseritis, &amp; Quorum retinueritis.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1520">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem duabus conclusionibus
+            re<lb ed="#V" n="84" break="no"/>spondetur. Prima. Sacerdos virtute clauium in
+            <lb ed="#V" n="85"/>sacramento poenitentiae, vt absoluere potest, ita &amp;
+            liga<lb ed="#V" n="86" break="no"/>re, &amp; quantum ad culpam, &amp; quantum ad poenam,
+            li<lb ed="#V" n="87" break="no"/>cet diuersimode. Probat. Sacerdos soluit, &amp;
+            li<lb ed="#V" n="88" break="no"/>gat ceu Dei minister: ergo simili modo ipse
+            fun<lb ed="#V" n="89" break="no"/>ctiones has ministerialiter exercet: quo Deus
+            <lb ed="#V" n="90"/>per suam autoritatem: Deus autem vtraque
+            ratio<lb ed="#V" n="91" break="no"/>ne peccatum quantum ad culpam absoluit, &amp;
+            li<lb ed="#V" n="92" break="no"/>gat, &amp; quantum ad poenam: ergo eodem modo
+            mini<lb ed="#V" n="93" break="no"/>itet. Declaratur minor. Operatur enim in culpam
+            <lb ed="#V" n="94"/>directe eam tollendo, si homo sit dispositus, in
+            <lb ed="#V" n="95"/>directe tamen ligando, &amp; retinendo inquantum
+            <lb ed="#V" n="96"/>indurat, &amp; excaecat: quandoquidem hoc non
+            <lb ed="#V" n="97"/>facit directe praecipitando hominem in culpam, sed
+            <lb ed="#V" n="98"/>indirecte non largiendo gram: quia homo non se
+            <lb ed="#V" n="99"/>praeparet, sed resistat motioni Dei. Eodem ergo
+            <lb ed="#V" n="100"/>pacto, &amp; sacerdos directe remittit culpam, ied
+            <lb ed="#V" n="101"/>indirecte retinet ostendendo hominem non esse
+            <lb ed="#V" n="102"/>venia dignum. In poenam vero vtroque, modo
+            di<lb ed="#V" n="103" break="no"/>recte Deus operatur: nam &amp; poenam directe par
+            <lb ed="#V" n="104"/>cit &amp; tollit, directeque etiam infligit: similiter
+            er<lb ed="#V" n="105" break="no"/>go sacerdos parte poenae poeuitenti directe re
+            <lb ed="#V" n="106"/>mittit: ergo cum aliqua poena remaneat, ad
+            il<lb ed="#V" n="107" break="no"/>lam ligat. Bifariam tamen, vt ait Sanctus Thomas d. 18.
+            <lb ed="#V" n="108"/>q. 1. art. 3. Nam si consideretur tota quantitas
+            <lb ed="#V" n="109"/>remanentis poenae, ad illam non ligat directe:
+            <lb ed="#V" n="110"/>quia non obligat, vt in hac vita sat sfaciat per
+            il<lb ed="#V" n="111" break="no"/>la, sed indirecte, quia ab illa non absoluit.
+            Con<lb ed="#V" n="112" break="no"/>siderata vero poena specialiter hac uel illa,
+            di<lb ed="#V" n="113" break="no"/>rece ligat poenitente ad illam soluendum.
+            Par<lb ed="#V" n="114" break="no"/>ticulae reliquae huius conclusionis liquidae sunt,
+            <lb ed="#V" n="115"/>&amp; omnibus in confesso,
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1595">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Hanc vero postremam Scotus, distin. 18.
+            ne<lb ed="#V" n="117" break="no"/>gat dicens, sacerdotem non habere autoritatem
+            <lb ed="#V" n="118"/>obligandi poenitente ad aliquam poenitenttam,
+            ni<lb ed="#V" n="119" break="no"/>si sua ipse sponte cam voluerit acceptare. Ad
+            <lb ed="#V" n="120"/>dit vero, quod si illam acceptauerit, debitor fit sol
+            <lb ed="#V" n="121"/>uendi ex praecepto ecclesiae, cui se voluntarie
+            <lb ed="#V" n="122"/>submisit. Vbi insinuat,, quod teneatur sub reatu
+            <lb ed="#V" n="123"/>mortali. Priorem partem non aliter probat, qui ex
+            <lb ed="#V" n="124"/>illo suo principio, quod. d. 18. q. L. art.:.
+            impugna<lb ed="#V" n="125" break="no"/>uimus: nempe, sacerdotem non esse iudicem
+            <pb ed="#V" n="374-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ordinarium, ed arbitrarium. Inde enim inferri
+            <lb ed="#V" n="2"/>in potestate cuiusque esse submittere se
+            sacer<lb ed="#V" n="3" break="no"/>doti quantum ad remissionem culpae, &amp; poenae,
+            <lb ed="#V" n="4"/>vel solum quantum ad remissionem culpae.
+            Po<lb ed="#V" n="5" break="no"/>test enim quisque, non sacerdoti, sed Deo se
+            <lb ed="#V" n="6"/>subiicere in solutione poenae, vt ei vel in hoc
+            <lb ed="#V" n="7"/>mundo vel in purgatorio eam infligat, si ipse
+            <lb ed="#V" n="8"/>vltro eam noluerit implere. Et quod tunc
+            sacer<lb ed="#V" n="9" break="no"/>dos debeat cum absoluere, licet poenitentiam
+            <lb ed="#V" n="10"/>renuat acceptare probat. Nam quamuis illud
+            <lb ed="#V" n="11"/>son sit magnum signum contritionis, tamen
+            <lb ed="#V" n="12"/>postquam poenitens dicit ie esse contritum, sub
+            <lb ed="#V" n="13"/>dereque se Deo in solutione poenae, sionum est
+            <lb ed="#V" n="14"/>illum esse in gratia, atque adeo absolutione
+            di<lb ed="#V" n="15" break="no"/>guum. Et secundo arguitur. Quia si
+            sacer<lb ed="#V" n="16" break="no"/>dos posset poenitentem obligare ad poenam,
+            <lb ed="#V" n="17"/>hoc esset quia si constat illum esse cum poena
+            <lb ed="#V" n="18"/>dimissa culpa: nam si sciret non esse reum,
+            nul<lb ed="#V" n="19" break="no"/>lam ei deberet poenam iniungerc. Sed illa non
+            <lb ed="#V" n="20"/>est susticiens ratio, alioqui consequens fieret,
+            <lb ed="#V" n="21"/>vt deberet illum obligare ad totam poenam,
+            <lb ed="#V" n="22"/>quam debet, quod est falsum, vt arti. sequen.
+            <lb ed="#V" n="23"/>videbinas. Sequuntur eum e iunioribus
+            non<lb ed="#V" n="24" break="no"/>nulli vi Cab. d. 16. q. 2. &amp; alii.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1677">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Item tertio arguitur. Nullum extat
+            satisfa<lb ed="#V" n="26" break="no"/>cionis diuinum praeceptum, ergo neque
+            eccle<lb ed="#V" n="27" break="no"/>sia neque sacerdos potuit illud ponere: nam
+            sa<lb ed="#V" n="28" break="no"/>tisfactio, vt dictum est, non est de essentia
+            sacta<lb ed="#V" n="29" break="no"/>menti, quare, neque imponitur in articulo
+            mor<lb ed="#V" n="30" break="no"/>tis. Quarto. Quod homo in hac vita per
+            le<lb ed="#V" n="31" break="no"/>uiores poenas satis faciat, quam sunt in
+            purga<lb ed="#V" n="32" break="no"/>torio, elt maxima misericordia Dei in fauorem
+            <lb ed="#V" n="33"/>hominum impensa: ergo potest homo suo
+            iu<lb ed="#V" n="34" break="no"/>ri renuntiare, &amp; totum se ad purgatorium
+            re<lb ed="#V" n="35" break="no"/>mittere. Et confirmamus nos eandem
+            conclu<lb ed="#V" n="36" break="no"/>sionem, quia posset quis tanta contritione
+            te<lb ed="#V" n="37" break="no"/>neri, vt nollet indulgentias accipere, quae ad re
+            <lb ed="#V" n="38"/>missionem poenarum purgatorii conceduntur,
+            <lb ed="#V" n="39"/>sed vsque ad nouissimum quadrante in
+            purgato<lb ed="#V" n="40" break="no"/>rio persoluere. Sed tamen hoc di. proxima
+            exa<lb ed="#V" n="41" break="no"/>minandum est. Bandem opinionem tenet
+            Syl<lb ed="#V" n="42" break="no"/>ues. verb. Confessor. 1. S. 25. &amp; 26. In cuius
+            sen<lb ed="#V" n="43" break="no"/>tentiam citat Hostien. &amp; Panor. in ca.
+            Signifi<lb ed="#V" n="44" break="no"/>cauit. de poeniten. &amp; remis. qui Scotum lequum
+            <lb ed="#V" n="45"/>tur. Sed facit limitationes. Primo, quod non
+            tene<lb ed="#V" n="46" break="no"/>tur acceptare si dicat se velle puniri a Deo. Et
+            <lb ed="#V" n="47"/>nisi esset poenitentia restituendi debitum, aut
+            <lb ed="#V" n="48"/>cauendi occasiones peccatorum. Istae autem
+            <lb ed="#V" n="49"/>limitationes superuacancae sunt: nam
+            poeni<lb ed="#V" n="50" break="no"/>tentia restituendi &amp; euitandi occasiones
+            pec<lb ed="#V" n="51" break="no"/>catorum, non pertinet ad satisfactionem, sed
+            <lb ed="#V" n="52"/>ad legitimam contritionem, vt homo exeat a
+            <lb ed="#V" n="53"/>peccato. Et dicere, quod debet poenitens habere
+            <lb ed="#V" n="54"/>propositum acceptandi a Deo in purgatorio
+            <lb ed="#V" n="55"/>satisfactionem, est ridiculum: nam poena
+            purga<lb ed="#V" n="56" break="no"/>torii non est satisfactio, nec opus est acceptari
+            <lb ed="#V" n="57"/>in hac vita, quia a Deo infligenda est, &amp; non ab
+            <lb ed="#V" n="58"/>homine eligenda. Caieta. vero in. t. quaestione
+            <lb ed="#V" n="59"/>de satisfactione, qua tertiae parti adhibuit,
+            par<lb ed="#V" n="60" break="no"/>tim consentit cum Scoto &amp; partim ab eo
+            disti<lb ed="#V" n="61" break="no"/>det. Tenet inquam, quod poenitens non tenetur
+            ac<lb ed="#V" n="62" break="no"/>ceptare poenitentiam, imo quod quamuis acceptet,
+            <lb ed="#V" n="63"/>non tenetur sub reatu mortali adimplere. Et
+            re<lb ed="#V" n="64" break="no"/>vera si alterutra esset eeneuda, haec videtur
+            o<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>pinioni Scot. praeferenda: nam si obligatio ad
+            <lb ed="#V" n="66"/>soluendam poenitentiam non nascitur ex
+            potesta<lb ed="#V" n="67" break="no"/>te sacerdotis, quia ipse obligare nequit, fit ut
+            li<lb ed="#V" n="68" break="no"/>cet poenitens sua sponte velit acceptare, non
+            <lb ed="#V" n="69"/>sic aliud vinculum, quam simplicis
+            promis<lb ed="#V" n="70" break="no"/>sionis, qua ait se facturum. Haec autem
+            pro<lb ed="#V" n="71" break="no"/>mistio genere suo non obligat sub reatu
+            mor<lb ed="#V" n="72" break="no"/>tali: quia non fit votum Deo, imo vero
+            se<lb ed="#V" n="73" break="no"/>que est proprie promitho, sed simplex
+            asser<lb ed="#V" n="74" break="no"/>tio, faciam: &amp; ideo citra mortale potest
+            poe<lb ed="#V" n="75" break="no"/>nicens mutare postea propositum remitten do
+            <lb ed="#V" n="76"/>se ad purgatorium: quia si sacerdos non
+            pe<lb ed="#V" n="77" break="no"/>test oblgare, nullam obedientiam ci in hoc
+            <lb ed="#V" n="78"/>debet, ied est quaedam venialis fallacia, qua
+            <lb ed="#V" n="79"/>eum decipit.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1801">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> At vero quamuis he duae opiniones no
+            prot<lb ed="#V" n="81" break="no"/>sus omni sint probabilitate destitutae,
+            nihilo<lb ed="#V" n="82" break="no"/>minus adhibetur secunda conclusio. Sacerdos
+            <lb ed="#V" n="83"/>sic potest poenitentem ad aliquam poenitentiam
+            <lb ed="#V" n="84"/>obligare, vt nisi manifestus error appareat,
+            te<lb ed="#V" n="85" break="no"/>neatur eam acceptare ac subinde implere,
+            id<lb ed="#V" n="86" break="no"/>que ex genere suo sub reatu mortali.
+            Conclu<lb ed="#V" n="87" break="no"/>sio est hic S. Thom. loco citato, &amp; Magist.
+            Sen<lb ed="#V" n="88" break="no"/>ten. dist. 16. &amp;18. &amp; cad. di. Ricar. art. 1. q. 5. &amp;
+            <lb ed="#V" n="89"/>Palud. dis. 2o. quaest. 2. Et ex neotericis alii.
+            Di<lb ed="#V" n="90" break="no"/>xerim, nisi manisestus error appareat: nam
+            cla<lb ed="#V" n="91" break="no"/>ue errante non tenetur poenitens obtempetare.
+            <lb ed="#V" n="92"/>Erraret autem vbi pensatis omnibus
+            circunstan<lb ed="#V" n="93" break="no"/>tiis tam personc, quam grauitatis poenitentiae
+            ma<lb ed="#V" n="94" break="no"/>nifeste constaret non esse acceptandam. Dico,
+            <lb ed="#V" n="95"/>manifeste: quia in re dubia sacerdotis iudicio
+            <lb ed="#V" n="96"/>standum est. Adiectum est autem. genere suo:
+            quo<lb ed="#V" n="97" break="no"/>niam tam parua potest esse poenitentia, vt parui
+            re<lb ed="#V" n="98" break="no"/>ferret, vel non acceptare, vel acceptam non ab
+            <lb ed="#V" n="99"/>implere, &amp; sic esset peccatum veniale. Probatur
+            <lb ed="#V" n="100"/>conclusio ex fundamento contrario illi Scoti,
+            <lb ed="#V" n="101"/>quod loco citato constabilimus-Sacerdos
+            qui<lb ed="#V" n="102" break="no"/>dem est iudex, non arbiter, qui potestatem
+            ac<lb ed="#V" n="103" break="no"/>cepit a poenitente, sed ordinarius a Christo
+            in<lb ed="#V" n="104" break="no"/>stitutus, qui tanquam eius vicarius eius
+            potesta<lb ed="#V" n="105" break="no"/>te, &amp; autoritate vtitur: ergo potest
+            poeniten<lb ed="#V" n="106" break="no"/>tem vel absoluere, vel si iudicio suo iustum
+            iu<lb ed="#V" n="107" break="no"/>dicauerit non in totum absoluere, sed
+            obligan<lb ed="#V" n="108" break="no"/>do ad aliquam sati factionem suis culpis dignam.
+            <lb ed="#V" n="109"/>Nam Gabrielis responsio, quod sit ordinarius quantum
+            <lb ed="#V" n="110"/>ad remissione culpae &amp; non quantum ad
+            abso<lb ed="#V" n="111" break="no"/>lutionem poenae, ipsa se manifeste ostendit
+            es<lb ed="#V" n="112" break="no"/>se gratis excogitatam.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1876">
+            Nam cum Christus
+            si<lb ed="#V" n="113" break="no"/>mul dixerit. Qodcunque solueris, &amp;
+            quocunqs<lb ed="#V" n="114" break="no"/>ligauerie, &amp; Quorum remiseritis, &amp; quorum
+            <lb ed="#V" n="115"/>retinueritis, esle elicitur plane commentum 9
+            <lb ed="#V" n="116"/>sit ordinarius quantum ad abfoluendum, &amp; non
+            <lb ed="#V" n="117"/>quaatum ad ligandum. Secundo ad minorem
+            <lb ed="#V" n="118"/>huius explicationem arguitur. Deus
+            commi<lb ed="#V" n="119" break="no"/>sit sacerdotibus potestatem absoluendi, non
+            <lb ed="#V" n="120"/>quomodocunque sed in iudicio: ad quod
+            cla<lb ed="#V" n="121" break="no"/>uis scientiae seruit: ergo sacerdos per eandem
+            <lb ed="#V" n="122"/>clauem discernere debet non solum an
+            poe<lb ed="#V" n="123" break="no"/>nitens sit absolutione dignus: sed quomodo
+            <lb ed="#V" n="124"/>sit dignus: nam inter dignum &amp; indignum
+            <lb ed="#V" n="125"/>est medium, vt quis sit absolutione
+            dignu<lb ed="#V" n="126" break="no"/>cum aliquo ligamine &amp; gnere, sicut
+            contin<lb ed="#V" n="127" break="no"/>git in foro exteriori iudiciario. Nulla enim est
+            <lb ed="#V" n="128"/>catio cur in hoc forum conscientiae a foro
+            ex<pb ed="#V" n="375-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tetiori differat.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1919">
+            Quare sicut iudex in foro ente
+            <lb ed="#V" n="2"/>teriori existimata causa criminis quandoque
+            <lb ed="#V" n="3"/>neque omnino condemnat toto rigore iuris nec
+            <lb ed="#V" n="4"/>omnino absoluit, sed aliquam poenam
+            arbitra<lb ed="#V" n="5" break="no"/>riam vel maiorem vel minorem infligit, quam
+            <lb ed="#V" n="6"/>reus acceptare, &amp; soluere tenetur: ita, imo
+            mul<lb ed="#V" n="7" break="no"/>to aequius, hoc habet sacerdos ius. Alioqui
+            su<lb ed="#V" n="8" break="no"/>perflua esset clauis scientiae ad considerandum
+            <lb ed="#V" n="9"/>omaium peccatorum causas, &amp; ponderanda
+            <lb ed="#V" n="10"/>merita, quod &amp; poenitens ipse facere debet, vt
+            <lb ed="#V" n="11"/>habetur can. Consideret, de poenit. distin 5. Et
+            re<lb ed="#V" n="12" break="no"/>vera, vt superius diximus, verborum spiritus
+            <lb ed="#V" n="13"/>ille est, Q uodeunque &amp; quomodocunque
+            solue<lb ed="#V" n="14" break="no"/>ris vel ligaueris, &amp; Quaecunque &amp; quomodocua
+            <lb ed="#V" n="15"/>que remiseritis, vel retinueritis siue in partem
+            <lb ed="#V" n="16"/>siue in totum, rata erit sententia in coelis, ipse
+            <lb ed="#V" n="17"/>ergo poenitens stare tenetur.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1956">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Sacerdos absoluit tanquam Dei
+            mi<lb ed="#V" n="19" break="no"/>nister: sed Deus illo modo saepe absoluit a
+            cul<lb ed="#V" n="20" break="no"/>pa retinendo aliquam poenam soluendam:
+            er<lb ed="#V" n="21" break="no"/>go pari modo poterit sacerdos absoluens a
+            cul<lb ed="#V" n="22" break="no"/>pa ad illam poenam obligare.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e1970">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Sacramentum poenitentiae est tum
+            <lb ed="#V" n="24"/>castigatio pro praeteritis, tum &amp; medicina ad
+            <lb ed="#V" n="25"/>cauendum futura: &amp; ideo poenitentia semper
+            <lb ed="#V" n="26"/>indicitur in luctu &amp; planctu, vt habetur Iohel.
+            <lb ed="#V" n="27"/>2. &amp; alijs operibus poenalibus vt diximus: ergo
+            <lb ed="#V" n="28"/>cum vtrumque sit necessarium, sacerdos potest
+            <lb ed="#V" n="29"/>obligare ad poenitentiam, quae sit non solum
+            <lb ed="#V" n="30"/>vindicatio praeteritae culpae, verum &amp;
+            medici<lb ed="#V" n="31" break="no"/>na: nam poena purgatorii non est
+            medici<lb ed="#V" n="32" break="no"/>na. Quare si omnia illuc remitte rentur, nihil
+            <lb ed="#V" n="33"/>aut parum sacramentum poenitentiae prodesset
+            <lb ed="#V" n="34"/>corruptis affectibus humanis medendis.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2000">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Quinto. Vt ius accedat canouicum, certa
+            <lb ed="#V" n="36"/>est determinatio conciln in c. Omnis
+            vtrius<lb ed="#V" n="37" break="no"/>que sexus. vbi sub eodem tenore ponitur, vt
+            <lb ed="#V" n="38"/>omnis sua peccata confiteatur, &amp; iniunctam
+            <lb ed="#V" n="39"/>sibi poenitentiam proprijs viribus studear
+            ad<lb ed="#V" n="40" break="no"/>implere, suscipiens reuerenter eucharistiae
+            sa<lb ed="#V" n="41" break="no"/>cramentum: quare si de confessone &amp;
+            eucha<lb ed="#V" n="42" break="no"/>ristiae susceptione praeceptum est, idem de
+            poe<lb ed="#V" n="43" break="no"/>nitentia implenda est sentiendum. Et cap.
+            Sta<lb ed="#V" n="44" break="no"/>tuimus. de maledicis. habetur, quod
+            blasphe<lb ed="#V" n="45" break="no"/>mo, qui noluerit acceptare poenitentiam inter
+            <lb ed="#V" n="46"/>dicatur ingressus ecclesiae: qui quidem poenae
+            <lb ed="#V" n="47"/>rigor indicium est peccatum esse mortale non
+            <lb ed="#V" n="48"/>acceptare poenitentiam. Quod si dixeris
+            il<lb ed="#V" n="49" break="no"/>lud intelligi de poenitentia publica, fateor
+            equi<lb ed="#V" n="50" break="no"/>dem.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2038">
+            Caeterum nulla est causa cur non sit
+            ea<lb ed="#V" n="51" break="no"/>dem ratio de poenitentia secreta. Atqui &amp;
+            Ros<lb ed="#V" n="52" break="no"/>fensis nobilissimus autor, articulo quinto
+            con<lb ed="#V" n="53" break="no"/>tta Lutherum, eandem sustinet conclusione,
+            <lb ed="#V" n="54"/>quam multis sanctorum sententiis corrobo.
+            <lb ed="#V" n="55"/>rat Ait enim Leo primus, &amp; refertur de
+            poe<lb ed="#V" n="56" break="no"/>nitentia distinctioe. n can. Multiplex. quod
+            me<lb ed="#V" n="57" break="no"/>diator Dei &amp; hominum homo dominus lesus
+            <lb ed="#V" n="58"/>Christus hanc praepofitis ecclesiae tradidit
+            po<lb ed="#V" n="59" break="no"/>testatem, vt confitentibus poenitentiae
+            satisfa<lb ed="#V" n="60" break="no"/>ctionem darent, &amp; eadem salubri satis factione
+            <lb ed="#V" n="61"/>purgatos ad communionem admitterent. Et
+            <lb ed="#V" n="62"/>Rabanus in collatione Synodorum.
+            Poeni<lb ed="#V" n="63" break="no"/>tens, inquit, illud quod ei institutum fuerit, ita
+            <lb ed="#V" n="64"/>caute obseruet, acsi ex ore dei fuerit prolatum.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Er ex vetustistimo Tertulliano &amp; Cypiiune
+            <lb ed="#V" n="66"/>idem colligitur. Et beatus Rhenanus in
+            pro<lb ed="#V" n="67" break="no"/>logo eiusdent Pertulliani dicit se reperisse anti
+            <lb ed="#V" n="68"/>quam Synodum, vbi iubebatur presbyteris
+            se<lb ed="#V" n="69" break="no"/>cundum canones poenitentiam iniungere, &amp;
+            <lb ed="#V" n="70"/>poenitentes vt quicquid a sacerdote illis
+            fuis<lb ed="#V" n="71" break="no"/>set institutum, acsi ab ipso omnipotentis Dei
+            <lb ed="#V" n="72"/>ore esset prolatum, diligenter ac cautissime ob
+            <lb ed="#V" n="73"/>seruarent. Idemque in poenitentia li Romano
+            <lb ed="#V" n="74"/>inbetur. Quin verq ex hoc sumitur sextum
+            <lb ed="#V" n="75"/>argumentum. Olim ecclesia sanxit canones
+            <lb ed="#V" n="76"/>poenitentiales, quos tenebantur presbyteri
+            im<lb ed="#V" n="77" break="no"/>ponere. &amp; postmodum, vt habetur cano.
+            Men<lb ed="#V" n="78" break="no"/>suram. ex Hieronymo, de pgnitentia distinct. 1.
+            <lb ed="#V" n="79"/>&amp; ca. Deus qui. de poenitent. &amp; remiss.
+            poeniten<lb ed="#V" n="80" break="no"/>tiae relictae sunt ad arbitrium sacerdotis. Et
+            <lb ed="#V" n="81"/>concilium Plorentinum. Pars, inquit,
+            poeni<lb ed="#V" n="82" break="no"/>tent iae, satisfactio est secundum arbitrium
+            sacer<lb ed="#V" n="83" break="no"/>dotis: ergo manifeste colligitur, quod sacerdotes
+            <lb ed="#V" n="84"/>autoritatem habent illas imponendi,
+            obligan<lb ed="#V" n="85" break="no"/>dique poenitentes ad illas exoluendas. Ec hoc
+            <lb ed="#V" n="86"/>est quod sonat admonitio autoris libri de
+            poe<lb ed="#V" n="87" break="no"/>nitenccano. Consideret. de poenitent: distin. 5.
+            <lb ed="#V" n="88"/>Ponat se scilicet poenitens omnino in
+            potesta<lb ed="#V" n="89" break="no"/>te iudicis, in iudicio sacerdotis nihil sibi
+            reser<lb ed="#V" n="90" break="no"/>uans sui, vt omnia eo iubente paratus sit facere
+            <lb ed="#V" n="91"/>pro recipienda vita animae. Quapropter vna
+            <lb ed="#V" n="92"/>inter conditiones consestionis ponitur, quod sit
+            pa<lb ed="#V" n="93" break="no"/>rere parata. Re vera nescio, quomodo ad haec
+            <lb ed="#V" n="94"/>satis responderi possit.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2138">
+            <lb ed="#V" n="95"/>Ad primum igitur argumentum
+            responde<lb ed="#V" n="96" break="no"/>tur quod passio ctiam Christi, quae virtute claujum
+            <lb ed="#V" n="97"/>applicatur, requirit, vt ait ad Roma. 8. Paul. vt
+            <lb ed="#V" n="98"/>cum eo compatiamut, vt simul
+            conglorifice<lb ed="#V" n="99" break="no"/>mur.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2152">
+            Ad secundum respondetur, quod non
+            lo<lb ed="#V" n="100" break="no"/>lum peccatum sed &amp; poena peccati est
+            obstacu<lb ed="#V" n="101" break="no"/>lum regni, ad quam ideo soluendam sacerdos
+            <lb ed="#V" n="102"/>ligan, vt aditus regni pateat.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2161">
+            Ad tertium.
+            Syl<lb ed="#V" n="103" break="no"/>uest. verb, Confesho. 1. paragr. 3. respondet
+            con<lb ed="#V" n="104" break="no"/>cedendo consequens: nempe quod qui oblitus
+            <lb ed="#V" n="105"/>est poenitentiae, tenetur confessionem iterare,
+            <lb ed="#V" n="106"/>secus si non est oblitus, licet non adimpleat,
+            <lb ed="#V" n="107"/>qui adimplere potest. Et est opimo Ricardi.
+            <lb ed="#V" n="108"/>dis. 17. artic. 2. quaest. 8. Et citat praeterea
+            Syl<lb ed="#V" n="109" break="no"/>uest. Palud. in eandem sententiam, sed te vera
+            <lb ed="#V" n="110"/>non est eius assertum: nam dist. 17. quaest. 5.
+            <lb ed="#V" n="111"/>postquam eam videtur tenere subdit, quod
+            mul<lb ed="#V" n="112" break="no"/>tis apparet contrarium, &amp; in illa opinione videtur
+            <lb ed="#V" n="113"/>persistere. Sed mirabilius est, quod non solum alij
+            <lb ed="#V" n="114"/>summistae, verum &amp; ipse Syluest. eandem
+            opi<lb ed="#V" n="115" break="no"/>nionem D. Thom. impingat, cum illam
+            nulli<lb ed="#V" n="116" break="no"/>bi infinuauerit. Imo dist. 16. quaest. 3. artic. 3.
+            <lb ed="#V" n="117"/>quaettiunc. L. ad quartum expresse m
+            vniuer<lb ed="#V" n="118" break="no"/>sum dicit, nullum teneri confiteri peccata, qua
+            <lb ed="#V" n="119"/>non habet, neque adeo neque illa, quae rite semel
+            <lb ed="#V" n="120"/>confessus est, &amp; a quibus est absolutus. Et ita pro
+            <lb ed="#V" n="121"/>cuhdubio tenendum est. Quare ad
+            argumen<lb ed="#V" n="122" break="no"/>tum negatur consequentia: hcet enim
+            tenea<lb ed="#V" n="123" break="no"/>tar poenitens, poenitentiam implere, tamen si
+            <lb ed="#V" n="124"/>illius oblitus est citra culpam, liber fit a
+            praece<lb ed="#V" n="125" break="no"/>pto: &amp; si ex culpa, illam solam confiteri
+            tene<lb ed="#V" n="126" break="no"/>tur. Damaum autem, quod vtroque casu
+            in<lb ed="#V" n="127" break="no"/>currit, est, quod manet reus eam in
+            purgatu<lb ed="#V" n="128" break="no"/>rio soluendi.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2220">
+            Ad primum vero arg. eorum,
+            <pb ed="#V" n="375-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quae in fauorem Scoti vrgentiora videntur, sa
+            <lb ed="#V" n="2"/>tit responsum est. Negatur enim in arbitrio
+            <lb ed="#V" n="3"/>poenitentis esse subiicere se sacerdoti, vt vult.
+            <lb ed="#V" n="4"/>Imo cum sit ille vicarius ordinarius Christi,
+            <lb ed="#V" n="5"/>tenetur se illi poenitens de plano submittere.
+            <lb ed="#V" n="6"/>Quare si iustam poenitentiam acceptare renuat,
+            <lb ed="#V" n="7"/>eo ipso non est in gratia, quia peccat, atque adeo
+            <lb ed="#V" n="8"/>non est absoluendus. Nulla enim est
+            consequen<lb ed="#V" n="9" break="no"/>tia, Dum iste confitetur est in gratia, ergo
+            nul<lb ed="#V" n="10" break="no"/>lam tenetur acceptare poenitentiam: nam &amp;
+            <lb ed="#V" n="11"/>dum contritus est, habet gratiam, &amp;
+            nihilomi<lb ed="#V" n="12" break="no"/>nus tenetur confiteri.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2253">
+            Ad secundum autem
+            <lb ed="#V" n="13"/>respondetur negata consequentia, qua infertur,
+            <lb ed="#V" n="14"/>quod possit sacerdos obligare ad implendum
+            <lb ed="#V" n="15"/>omnem poenam, quae post absolutionem
+            relin<lb ed="#V" n="16" break="no"/>quitur. Nam possent esse tam grauia peccata,
+            <lb ed="#V" n="17"/>vt homo per totam vitam nequiret quantum
+            <lb ed="#V" n="18"/>poenarum debet, persoluere. Et ideo error esset
+            <lb ed="#V" n="19"/>clauis illam imponere: sane cum non solum
+            <lb ed="#V" n="20"/>secundum peccata, sed secundum humanam
+            <lb ed="#V" n="21"/>fragilitatem imponendus sit poenitentiae
+            mo<lb ed="#V" n="22" break="no"/>dus, vt illico dicturi sumus.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2277">
+            Ad tertium
+            re<lb ed="#V" n="23" break="no"/>sponderi vno modo potest negando non esse
+            <lb ed="#V" n="24"/>diuinum praeceptum satisfactionis. Imo Magist.
+            <lb ed="#V" n="25"/>sent. dist. 16. ait, verbum illud Ioan. Matt. 3.
+            Fa<lb ed="#V" n="26" break="no"/>cite fructus dignos poenitentiae, esse praeceptum
+            <lb ed="#V" n="27"/>satisfactionis, quod S. Tho, in expositione
+            tex<lb ed="#V" n="28" break="no"/>tus glossat dicens, quod Ioan. non erat autor illius
+            <lb ed="#V" n="29"/>praecepti, sed enunciator, cuius Christus fuit
+            in<lb ed="#V" n="30" break="no"/>stitutor: quia instituit tres partes poenitentiae.
+            <lb ed="#V" n="31"/>Secundo vero ad maiorem explicationem
+            re<lb ed="#V" n="32" break="no"/>spondetur concesso non esse praeceptum
+            diui<lb ed="#V" n="33" break="no"/>num, quod per se obliget, nisi satisfactio a
+            sacer<lb ed="#V" n="34" break="no"/>dote imponitur: Nam quamuis aliis aliud
+            pla<lb ed="#V" n="35" break="no"/>ceat, re vera dicere non auderem, quod per se
+            poe<lb ed="#V" n="36" break="no"/>nitens seclusa poenitentia iniuncta teneatur
+            sa<lb ed="#V" n="37" break="no"/>tisfacere sub reatu peccati mortalis. Siquidem
+            <lb ed="#V" n="38"/>ante confessionem nemo diceret hominem teneri
+            <lb ed="#V" n="39"/>ad satisfactionem: ergo si tunc non imponatur
+            <lb ed="#V" n="40"/>poenitentia, certe nulla apparet ratio, car aliquam
+            <lb ed="#V" n="41"/>teneatur facere. Item quia sequeretur eadem
+            ra<lb ed="#V" n="42" break="no"/>tione teneri ad totam poenam soluendam, quod iam
+            <lb ed="#V" n="43"/>negatum est. Nam cum quantam facere debeat,
+            <lb ed="#V" n="44"/>arbitrio sacerdotis taxandum sit, si ille non de
+            <lb ed="#V" n="45"/>cernit quantam, poenitens iudicare non tenetur.
+            <lb ed="#V" n="46"/>Crediderim ergo praeceptum diuinum
+            satisfa<lb ed="#V" n="47" break="no"/>ctionis esse non simpliciter, sed secundum quod
+            <lb ed="#V" n="48"/>ecclesia per suos ministros satisfactionem
+            in<lb ed="#V" n="49" break="no"/>iunxerit. Quare licet ante confessionem non
+            <lb ed="#V" n="50"/>obliget, non sequitur quod non possit sacerdos
+            <lb ed="#V" n="51"/>virtute illius poenitentem obligare.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2342">
+            <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Ad quartum denique conceditur misericor.
+            <lb ed="#V" n="53"/>diam dei esse vt leuius in hac vita satisfaciamus,
+            <lb ed="#V" n="54"/>quam sunt in purgatorio tormenta: sed illa
+            miseri<lb ed="#V" n="55" break="no"/>cordia habet admixtam iustitiam, qua
+            compella<lb ed="#V" n="56" break="no"/>mur illas penas soluere. Atqui in hoc
+            cumula<lb ed="#V" n="57" break="no"/>tior apparet misericordia, vt cogamur hic pro
+            <lb ed="#V" n="58"/>leuioribus satisfacere, vt grauiora euitemus.
+            <lb ed="#V" n="59"/>Quare non possumus hac parte iuri nostro
+            ci<lb ed="#V" n="60" break="no"/>tra clauium iniuriam renunciare. Ad
+            confit<lb ed="#V" n="61" break="no"/>mationem vero respondetur, quod licet daretur
+            <lb ed="#V" n="62"/>posse hominem renunciare
+            indulgentiarum<lb ed="#V" n="63" break="no"/>subsidio, cas non accipiendo, quod dist.
+            proxi<lb ed="#V" n="64" break="no"/>ma examinabitur, non tamen inde sequitur, quod
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non tenetur acceptare poenitentiam, quia hic
+            <lb ed="#V" n="66"/>est iustitia, illic autem libertas.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3qh8x-Dd1e2382">
+          <head xml:id="ddsliv-a3qh8x-Hd1e2384">Articulus 3</head>
+          <head xml:id="ddsliv-a3qh8x-Hd1e2386" type="question-title">Utrum sacerdos secundum proprium arbitrium ligare possit et solvere</head>
+          <p xml:id="ddsliv-a3qh8x-d1e2389">
+            <lb ed="#V" n="67"/>ARTICVLVS. III.
+            <lb ed="#V" n="68"/>Vtrum sacerdos secundum proprium arbitrium
+            li<lb ed="#V" n="69" break="no"/>gare possit, &amp; soluere,
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2398">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="initial"/> I potest sacerdos poenitentem
+            <lb ed="#V" n="71"/>obligare, necesse est inquire
+            <lb ed="#V" n="72"/>re an proprio arbitrio
+            pos<lb ed="#V" n="73" break="no"/>sit, an vero aliquibus
+            tenea<lb ed="#V" n="74" break="no"/>tur legibus. Et arguitur, quod
+            <lb ed="#V" n="75"/>possit ligare secundum
+            pro<lb ed="#V" n="76" break="no"/>prium arbitrium, ex can.
+            su<lb ed="#V" n="77" break="no"/>pra citato. Mensuram. vbi!
+            <lb ed="#V" n="78"/>ait Hieronymus, Mensuram temporis in
+            agen<lb ed="#V" n="79" break="no"/>do poenitentiam idcirco non satis aperte
+            praefi<lb ed="#V" n="80" break="no"/>gunt canones pro vnoquoque crimine, vt de
+            sin<lb ed="#V" n="81" break="no"/>gulis dicant, qualiter vnumquodque sit
+            emen<lb ed="#V" n="82" break="no"/>dandum, sed magis arbitrio sacerdotis
+            intelli<lb ed="#V" n="83" break="no"/>gentis relinquendum statuunt.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2432">
+            <lb ed="#V" n="84"/>Secundo arguitur. Si sacerdos non posset
+            pro<lb ed="#V" n="85" break="no"/>prio arbitratu poenam metiri, sequeretur, quod
+            ne<lb ed="#V" n="86" break="no"/>cessarium ei esset admetiri eam quantitati
+            de<lb ed="#V" n="87" break="no"/>licti, vt tanta esset poena quantum fuit delictum:
+            <lb ed="#V" n="88"/>consequens tamen est falsum, vt supradictum
+            <lb ed="#V" n="89"/>est, tum quod quandoque; esset nimis rigida, tum quod
+            <lb ed="#V" n="90"/>sacerdos nescit semper quanta poena cuique,
+            pec<lb ed="#V" n="91" break="no"/>cato ad iustum respondeat.
+            <lb ed="#V" n="92"/>Tertio. Si sacerdos liber non esset ad
+            quan<lb ed="#V" n="93" break="no"/>cunque imponendam poenitentiam pro suo arbitrio,
+            se<lb ed="#V" n="94" break="no"/>queretur quod non semper poenitentia iniuncta
+            <lb ed="#V" n="95"/>sufficeret ad soluendam omnem poenam purga
+            <lb ed="#V" n="96"/>tit, idque citra culpam poenitentis &amp; sacerdotis.
+            <lb ed="#V" n="97"/>Vt verbi gratia, Si poenitens sit paratus
+            quan<lb ed="#V" n="98" break="no"/>cunque poenitentiam recipere, &amp; sacerdos
+            pen<lb ed="#V" n="99" break="no"/>sata qualitate personae &amp; aliis circunstantiis
+            <lb ed="#V" n="100"/>non tanta poena poenitentem plectit, quanta
+            <lb ed="#V" n="101"/>pro quantitate delicti deberet: tunc enim
+            ap<lb ed="#V" n="102" break="no"/>paret luendum restare in purgatorio residuum
+            <lb ed="#V" n="103"/>illius poenae: consequens tamen apparet
+            fal<lb ed="#V" n="104" break="no"/>sum: nam sacramentum, vbi nullus
+            interue<lb ed="#V" n="105" break="no"/>nit error suum effectum plene consequitur:
+            <lb ed="#V" n="106"/>effecus, autem poenitentiae per tres suas partes
+            <lb ed="#V" n="107"/>est remittere, &amp; culpam &amp; poenam. In
+            con<lb ed="#V" n="108" break="no"/>trarium autem, quod scilicet non possit
+            sacer<lb ed="#V" n="109" break="no"/>dos proprio arbitrio taxare poenam, probatur
+            <lb ed="#V" n="110"/>ex illo Gregorii cano. Falsas. de poenitentia
+            <lb ed="#V" n="111"/>dist. 6. Falsas poenitentias dicimus, quae non
+            se<lb ed="#V" n="112" break="no"/>cundum autoritatem sanctorum patrum pro qua
+            <lb ed="#V" n="113"/>litate criminum imponuntur. In ingressu
+            <lb ed="#V" n="114"/>quaestionis huius praesupponere oportet
+            cui<lb ed="#V" n="115" break="no"/>cunque peccato certum supplicii gradum quo
+            <lb ed="#V" n="116"/>ad poenam sensus respondere in interno, atque
+            <lb ed="#V" n="117"/>adeo postquam remissum fuerit, verbi gratia
+            <lb ed="#V" n="118"/>per minimam contritionem respondere illi
+            <lb ed="#V" n="119"/>quoque in purgatorio certam poenam tam in
+            <lb ed="#V" n="120"/>duratione temporis, quam m rigore
+            tormen<lb ed="#V" n="121" break="no"/>ti. Illius ergo quantitatis pars aliqua remitti
+            po<lb ed="#V" n="122" break="no"/>test per contritionis feruorem, &amp; per
+            conses<lb ed="#V" n="123" break="no"/>sionem, &amp; per absolutionem virtute clauium,
+            <lb ed="#V" n="124"/>vt diximus. Illud autem, quod post haec
+            om<lb ed="#V" n="125" break="no"/>nia restat, necessum est, vt vel hic per
+            satisfa<pb ed="#V" n="376-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ctionem extinguatur, vel in purgatorio
+            aequa<lb ed="#V" n="2" break="no"/>li poena perpurgetur.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2533">
+            Atqui, vt supra diximus,
+            <lb ed="#V" n="3"/>poenitentia hic libere assumpta ratione
+            meri<lb ed="#V" n="4" break="no"/>ti plus potest remittere poena purgatorii, quam
+            <lb ed="#V" n="5"/>si illic solueretur. Quod si vi clauium in facta
+            <lb ed="#V" n="6"/>: mento iaiuncta maioris efficaciae caeteris
+            pari<lb ed="#V" n="7" break="no"/>bus est, quam si sua sponte eam poenitens
+            assu<lb ed="#V" n="8" break="no"/>meret. His praehabitis ad quaestionem, tribus
+            <lb ed="#V" n="9"/>conclusionibus respondetur. Prima. Nequit
+            sa<lb ed="#V" n="10" break="no"/>cerdos poenitentiam secundum arbitrium pro
+            <lb ed="#V" n="11"/>libito suo imponere, sed arbitrari illam debet
+            <lb ed="#V" n="12"/>habita circunstantiarum consideratione.
+            Con<lb ed="#V" n="13" break="no"/>clusio liquida est: quoniam non absoluit sua
+            <lb ed="#V" n="14"/>propria autoritate, sed Dei: qua ratione data
+            <lb ed="#V" n="15"/>est ei clauis scientiae, vt secundum rationem
+            <lb ed="#V" n="16"/>perpendat, quem debet absoluere &amp;
+            quomo<lb ed="#V" n="17" break="no"/>do. Instrumentum enim, qualis est sacerdos non
+            <lb ed="#V" n="18"/>mouetur, nisi ad nutum principalis agentis.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2570">
+            <lb ed="#V" n="19"/>Vnde Dionysius in fine libri ecclesia. Hie rar.
+            sae<lb ed="#V" n="20" break="no"/>cerdotibus, inquit, vtendum est vartutibus
+            hie<lb ed="#V" n="21" break="no"/>rarchicis, quando diuinitas tos mouerit. In
+            <lb ed="#V" n="22"/>cuius signum Matt. 16. antequam Petro
+            pote<lb ed="#V" n="23" break="no"/>statem contulerit soluendi &amp; ligandi,
+            praemi<lb ed="#V" n="24" break="no"/>sioquod fidei mysteria non caro &amp; sanguis, sed
+            pa<lb ed="#V" n="25" break="no"/>ter ei reuelasset. Et Ioan. 20. Accipite, inquit,
+            <lb ed="#V" n="26"/>spiritum sanctum. Quorum remiseritis, &amp;c.
+            in<lb ed="#V" n="27" break="no"/>sinuans illa potestate remittendi non proprio
+            <lb ed="#V" n="28"/>arbittatu, sed secundum iudic. um spiritu
+            sando<lb ed="#V" n="29" break="no"/>regulatum eis esse vtendum. Atque hoc est, quod
+            <lb ed="#V" n="30"/>nuper citatus Hierony. super verb. Matth. 19.
+            <lb ed="#V" n="31"/>Quodcunque solueris, admonuit ne scilicet pre
+            <lb ed="#V" n="32"/>ibyteri Pharisaeorum supercilio tumentes
+            pu<lb ed="#V" n="33" break="no"/>tent si quem indigoum absoluerint, absolutum
+            <lb ed="#V" n="34"/>iden esse apud Deum, vel si mnocentem
+            ligauc<lb ed="#V" n="35" break="no"/>rint, putent esse ligatum. Et quod Hicrony. ait,
+            <lb ed="#V" n="36"/>quantum ad culpam, eadem ra ione
+            intelligen<lb ed="#V" n="37" break="no"/>dum est quantum ad poenam. S. enim quispiam
+            <lb ed="#V" n="38"/>in purgatorio dignus est igne vnius aani, non
+            <lb ed="#V" n="39"/>putent, quod per septem Plalmos
+            poenitentia<lb ed="#V" n="40" break="no"/>les quos in poenitentiam iniungunt, poenitens
+            <lb ed="#V" n="41"/>a tota poena liberetur: nam tunc iullitix Dei
+            <lb ed="#V" n="42"/>non fieret tatis. Neque est Chiistus de hagre in
+            <lb ed="#V" n="43"/>exemplum adducendus, quem sacerdos imitari
+            <lb ed="#V" n="44"/>debeat, qui quidem quibus pecaeata remittebat,
+            <lb ed="#V" n="45"/>nullam sacisfactiunem imponebat, sed vi
+            legi<lb ed="#V" n="46" break="no"/>ur loun 8. eos commoncbanne amplius
+            vel<lb ed="#V" n="47" break="no"/>lent peccare: nam eum haberet poteflatem
+            ex<lb ed="#V" n="48" break="no"/>cellentix, plenislime peccata remitcebat
+            quu<lb ed="#V" n="49" break="no"/>ad culpam &amp; penam. Sacerdos vero debet
+            es<lb ed="#V" n="50" break="no"/>se sacramenti legibus adstrictus.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2642">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arunas, Christus laudauit
+            villicum<lb ed="#V" n="52" break="no"/>iniquicatis, quod prudenter fecisset jum
+            debi<lb ed="#V" n="53" break="no"/>toribus Domini sui dimisisser largiter: ergo
+            <lb ed="#V" n="54"/>similiten debet facere sacendos. Negatur
+            conse<lb ed="#V" n="55" break="no"/>quentia: quia de hoc non laudabatur ille, quod
+            <lb ed="#V" n="56"/>propria autontate quae domino
+            debebantur<lb ed="#V" n="57" break="no"/>remisisset, imo in hoc tuit ettam iniquus sed de
+            <lb ed="#V" n="58"/>hoc laudatus fuit, quod secundum prudentiam
+            <lb ed="#V" n="59"/>huius seculi sibi consuluit: prudentia ergo
+            sa<lb ed="#V" n="60" break="no"/>cerdotis esse non debet, nisi legibus domine in
+            <lb ed="#V" n="61"/>solutione debitorum adstringi. Pari modo si
+            <lb ed="#V" n="62"/>pro suo arbitratu, vellet maiorem poenam
+            in<lb ed="#V" n="63" break="no"/>iungere, quam cuius poenitens debitor est,
+            er<lb ed="#V" n="64" break="no"/>raret clauis, ad quam idcopoenam ligue non
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>posset. secunda conclusio. In poenitentis
+            at<lb ed="#V" n="66" break="no"/>butrandis non debet sacerdos peccatorum tm
+            <lb ed="#V" n="67"/>grauitatem aestimare, sed etiam possibilitatem ac
+            <lb ed="#V" n="68"/>commodnatem implendi prospicere secundum
+            <lb ed="#V" n="69"/>qualitatem persunae &amp; circunstantiarum. In
+            in<lb ed="#V" n="70" break="no"/>ferno quidem, &amp; in purgatorio, vbi nullam in
+            poe<lb ed="#V" n="71" break="no"/>nis hi medicinae ratio, sed solum vindictae, aut
+            <lb ed="#V" n="72"/>purgationis, secundum qualitatem delictorum ad
+            <lb ed="#V" n="73"/>iustum infliguntur. At poenitentiae in
+            sacramen<lb ed="#V" n="74" break="no"/>to, vt saepius dictum est, non solum sunt
+            pecca<lb ed="#V" n="75" break="no"/>torum vindictae, sed etiam medicinae: vnde
+            si<lb ed="#V" n="76" break="no"/>cut medicus non semper rigore medieaminum I
+            <lb ed="#V" n="77"/>vtitur, quae morbus exigit, sed ad aegri
+            debi<lb ed="#V" n="78" break="no"/>litatem attendit, qui si rigorem illum ferre
+            <lb ed="#V" n="79"/>nequit, remissius cum eo agit: ita sacerdos
+            li<lb ed="#V" n="80" break="no"/>cet admonere debeat poenitentiam quantam
+            pec<lb ed="#V" n="81" break="no"/>cata sua satisfactionem exigant, eumque
+            ani<lb ed="#V" n="82" break="no"/>mare, vt satis faciat, nihilominus si poenitens
+            <lb ed="#V" n="83"/>ei suam imbecillitatem exponit, praesumiturque;
+            <lb ed="#V" n="84"/>aut propter debilitatem corporis, aut propter
+            <lb ed="#V" n="85"/>animi spiritusque languorem, &amp; teporem non
+            <lb ed="#V" n="86"/>esse condignam poenitentiam impleturus,
+            de<lb ed="#V" n="87" break="no"/>bet illi morem gerere, &amp; remissiores
+            impo<lb ed="#V" n="88" break="no"/>nere. Imo quamuis poenitens paratissimus
+            <lb ed="#V" n="89"/>sit omnes acceptare poenitentias, nihilominus
+            <lb ed="#V" n="90"/>sacerdos debet qualitatem personae aestimate
+            <lb ed="#V" n="91"/>considerare. Haud enim homini secundum suum
+            <lb ed="#V" n="92"/>statum pauperi, aut alenti familiam debent lat
+            <lb ed="#V" n="93"/>g2 eleemosy nae imponi, neque is qui labore,
+            <lb ed="#V" n="94"/>&amp; sudore vultus sui pane vescitur, in magnam
+            <lb ed="#V" n="95"/>iciuniorum inediam adigendus est.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2745">
+            Item &amp;
+            <lb ed="#V" n="96"/>honori consulendum: non cnim illi sunt
+            pae<lb ed="#V" n="97" break="no"/>nitentiae iniungendae; quas personam
+            imple<lb ed="#V" n="98" break="no"/>se non deceat F'pecretum est Leonis Papae
+            ca<lb ed="#V" n="99" break="no"/>no. Tempora. 15. q7 &amp; cano. His qui. ex
+            con<lb ed="#V" n="100" break="no"/>cilio Laodicen. Nam ets: in tota illa quaes: de
+            <lb ed="#V" n="101"/>penirentia publica fiat mentio, ratio tamen
+            <lb ed="#V" n="102"/>eadem est de priuata, &amp; secreta.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2763">
+            Item licet
+            <lb ed="#V" n="103"/>oculus ad magnitudinem delictorum
+            coniicia<lb ed="#V" n="104" break="no"/>hur impenitentia, quae ratione vindidae
+            impo<lb ed="#V" n="105" break="no"/>nimrcofideranda est tamen contnitionis vis.
+            <lb ed="#V" n="106"/>nam quanto plus per contritionem, &amp; alia
+            <lb ed="#V" n="107"/>opera remissum fuerit, tanto minor in iungen
+            <lb ed="#V" n="108"/>da est poeaitentia, &amp; quanto minus, maior.
+            <lb ed="#V" n="109"/>Rursus &amp; in ratione medicinalis remedii
+            ha<lb ed="#V" n="110" break="no"/>benda est ratio pertonae, vt vbi vehementior est
+            <lb ed="#V" n="111"/>peccati illecebra, maior iniungatur
+            poeniten<lb ed="#V" n="112" break="no"/>tia. Quare iuueni pro eadem fornicatione
+            ma<lb ed="#V" n="113" break="no"/>ior est iniungenda poenitentia quam seni,
+            ta<lb ed="#V" n="114" break="no"/>metsi minus peccet: quia cum vehementius
+            <lb ed="#V" n="115"/>instigetur ad malum, vehementiori indiget co
+            <lb ed="#V" n="116"/>hibicione. Et homini auaro, &amp; tenaci
+            am<lb ed="#V" n="117" break="no"/>plior est iniungenda cleemosy na, vt hberalita
+            <lb ed="#V" n="118"/>tis virtuti assuescat. At quoniam dictum elt
+            <lb ed="#V" n="119"/>virtute clauium posse: sacer dotem
+            sarisfactio<lb ed="#V" n="120" break="no"/>nem arbitrari, quaeritur, vtrum secundum suum
+            <lb ed="#V" n="121"/>arbitramentum claue non ertante remittatur
+            <lb ed="#V" n="122"/>poena purgatomi. Exempli gratia! Iudicat, ido
+            <lb ed="#V" n="123"/>prudenter sacerdos istis delictus tantam
+            respou<lb ed="#V" n="124" break="no"/>dere poenam in purgatorio, vt tali satis
+            <lb ed="#V" n="125"/>ctione possit tota deleri, vtrum quamuis for.
+            <lb ed="#V" n="126"/>te maior illa purgatorii fuerit, tota per illa
+            <lb ed="#V" n="127"/>satisfactionem vi clauium remittatur.
+            <lb ed="#V" n="128"/>detur cuim tota remitti: siquidem illa commu
+            <pb ed="#V" n="376-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ratio fit claue non errante: quae vim habet per
+            <lb ed="#V" n="2"/>absolutionem, &amp; per iniunctam satisfactionem
+            <lb ed="#V" n="3"/>aperiendi regnum caelorum.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2833">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Scotus distinct. 18. ait iustitiam poenae, quae
+            <lb ed="#V" n="5"/>debetur peccato, verbi gratia, homicidio, non
+            con<lb ed="#V" n="6" break="no"/>sistere in indiuisibili. Imo vero sicut in
+            com<lb ed="#V" n="7" break="no"/>mutationibus pretium rei, quae valet decem,
+            <lb ed="#V" n="8"/>latitudinem habet pretii, vt iuste possit paulo
+            <lb ed="#V" n="9"/>plus minusve aestimari, vt nouem, vel vndecim:
+            <lb ed="#V" n="10"/>ita est de iustitia poenae, quae debetur peccato.
+            <lb ed="#V" n="11"/>Quod si intelligat de poena, quae est in
+            purga<lb ed="#V" n="12" break="no"/>torio, falsum est: nam illa ad punctum
+            aequali<lb ed="#V" n="13" break="no"/>tatis exigitur, sicut in inferno. Si autem
+            intelli<lb ed="#V" n="14" break="no"/>gat (vt videtur) secundum taxationem
+            sacerdo<lb ed="#V" n="15" break="no"/>ti commissam virtute clauium, verum dicit.
+            <lb ed="#V" n="16"/>Exempli gratia. Si poena vt decem respondet
+            <lb ed="#V" n="17"/>homicidio in purgatorio, commissum est
+            sacer<lb ed="#V" n="18" break="no"/>doti vt illam possit remittere vsque ad sex. Hoc
+            <lb ed="#V" n="19"/>non aliunde conuincitur, nisi quia vintute
+            ela<lb ed="#V" n="20" break="no"/>uium dum Christus dixit, Quorum remis &amp;c.
+            <lb ed="#V" n="21"/>fecit sacerdotes ordinarios iudices, vt illam pe
+            <lb ed="#V" n="22"/>nam prudenti arbitramento remitterent. IEt
+            <lb ed="#V" n="23"/>quia zqualitatis punctum non poterat homo
+            <lb ed="#V" n="24"/>percipere, fit maxime credibile, quod
+            arbitrium<lb ed="#V" n="25" break="no"/>vt nomen ipsum sonat haberet latitudinem, vt
+            <lb ed="#V" n="26"/>posset remittere vsque ad quinque vel vsque, ad
+            <lb ed="#V" n="27"/>septem. Ait ergo Scotus, quod quando
+            arbitra<lb ed="#V" n="28" break="no"/>mentum fit intra illam latitudinem, elauis non
+            <lb ed="#V" n="29"/>errat, si vero deficiat vel excedat, tunc errat
+            <lb ed="#V" n="30"/>Hie autem nonnulla sunt tenui iudicio meo
+            <lb ed="#V" n="31"/>adnotanda. Primum spectat ad sacerdotis
+            au<lb ed="#V" n="32" break="no"/>toritatem. Potest enim, vt bene ait Scotus,
+            poe<lb ed="#V" n="33" break="no"/>nam, quae in purgatorio est vt decem, taxare ad
+            <lb ed="#V" n="34"/>septem, ita vt eius sententia rata habeatur in
+            <lb ed="#V" n="35"/>caelo: quare illa impleta, mhil amplius debetur
+            <lb ed="#V" n="36"/>in purgatorio. Et potest etiam remittere vsque
+            <lb ed="#V" n="37"/>ad sex vel quinque. Itaque si tres aequalia
+            om<lb ed="#V" n="38" break="no"/>nino peccata confiteantur diuersis
+            sacerdoti<lb ed="#V" n="39" break="no"/>bus, licet vnus imponat vni poenitentiam vt
+            <lb ed="#V" n="40"/>quinque, &amp; alius vt sex, &amp; alius vt septem,
+            nul<lb ed="#V" n="41" break="no"/>lius clauis errabit: &amp; ideo onmes tenentur suas
+            <lb ed="#V" n="42"/>implere poenitentias. Quare vbi primus
+            imple<lb ed="#V" n="43" break="no"/>uerit quinque erit liber a purgatorio: secundus
+            <lb ed="#V" n="44"/>vero minin e quousque impleat sex: neque
+            ter<lb ed="#V" n="45" break="no"/>tius quousque impleat septem. Et li moriatur
+            <lb ed="#V" n="46"/>antequam compleat omnia septem, in
+            purgato<lb ed="#V" n="47" break="no"/>rio soluet tantum, quantum illi residuo, quod
+            <lb ed="#V" n="48"/>hic non soluit, respondet. Si autem sacerdos ta
+            <lb ed="#V" n="49"/>xet vltra septem, quamuis sit error clauis,
+            nihi<lb ed="#V" n="50" break="no"/>Iominus si non excedat denarium numerum,
+            <lb ed="#V" n="51"/>qui de betut in purgatorio, quamuis posset poe.
+            <lb ed="#V" n="52"/>nitens non acceptare propter rigorem
+            poeni<lb ed="#V" n="53" break="no"/>tentiae, tamen a poena purgatorij non
+            liberabi<lb ed="#V" n="54" break="no"/>tur, nisi totam acceptet &amp; soluat, vel sacerdos
+            <lb ed="#V" n="55"/>minorem imponat, quia si non acceptetur,
+            ni<lb ed="#V" n="56" break="no"/>hil virtute clauium remittitur. Haec omnia, si
+            <lb ed="#V" n="57"/>superficie tenus aspiciantur, videri poterunt gratia
+            <lb ed="#V" n="58"/>tis asserta.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e2957">
+            At vero si medullitus considerentur,
+            <lb ed="#V" n="59"/>profecto, ex natura clauium soluendi &amp; ligandi
+            <lb ed="#V" n="60"/>colligi apparebunt. Si autem imponatur
+            poeni<lb ed="#V" n="61" break="no"/>tentia infra quinque, tunc clauis errat per
+            de<lb ed="#V" n="62" break="no"/>fectum. Et ideo sunt qui dicant, nihil tunc
+            vir<lb ed="#V" n="63" break="no"/>cute illius remitti in purgatorio, eo quod claue
+            <lb ed="#V" n="64"/>crrante nihil fit, Est tamen haee sententia dura,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>dura, &amp; certe falsa: nam licet clauis erret non
+            <lb ed="#V" n="66"/>imponendo poenitentiam au iustum, non tamen
+            <lb ed="#V" n="67"/>errat in totum: &amp; ideo remittetur illud, quod
+            <lb ed="#V" n="68"/>illi gradui poenitentir respondet. Alioqui hac
+            <lb ed="#V" n="69"/>nostra tempostate, in qua poenitentiae quam
+            le<lb ed="#V" n="70" break="no"/>uistimae imponuntur, nihil virtute illarum in
+            <lb ed="#V" n="71"/>purgatorio diminueretur.
+            <lb ed="#V" n="72"/>Secundum etiam ex parte sacerdotis
+            notan<lb ed="#V" n="73" break="no"/>dum, quod non habet potestatem ligandi au
+            <lb ed="#V" n="74"/>poenam, quae illam excedat, quae in purgatorio
+            <lb ed="#V" n="75"/>debetur, nisi forsan per viam salutaris
+            medici<lb ed="#V" n="76" break="no"/>nae ad cauendum in futurum. Quo fit, vt si in
+            <lb ed="#V" n="77"/>casu praesenti sacerdos imponeret poenitentium
+            <lb ed="#V" n="78"/>vsque ad vndecim, vel duodecim, eamque,
+            poeni<lb ed="#V" n="79" break="no"/>tens acceptaret, cum partem illius soluenet
+            vs<lb ed="#V" n="80" break="no"/>que ad decem, liber esset a purgatorio.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3009">
+            Quare
+            <lb ed="#V" n="81"/>ille excessus reponeretur in thesauro ecclesiae.
+            <lb ed="#V" n="82"/>Teruum qutem ad poenitentem spectans est,
+            <lb ed="#V" n="83"/>quod vt non teneatur poenitentiam acceptare,
+            <lb ed="#V" n="84"/>non requiritur vt excedat illam, quae debetur
+            <lb ed="#V" n="85"/>in purgatorio, sed satis est, vt sit excedens
+            secun<lb ed="#V" n="86" break="no"/>dum tenortm secundae conclusionis assertae:
+            pen<lb ed="#V" n="87" break="no"/>satis. si non solum peccatorum grauitatibus,
+            <lb ed="#V" n="88"/>sed personae qualitate &amp; alijs circunstantiis,
+            <lb ed="#V" n="89"/>Ex his plane infertur tertia conclusio. Saepe
+            <lb ed="#V" n="90"/>&amp; quam saepissime, persoluta poenitentia in
+            sa<lb ed="#V" n="91" break="no"/>cramento iniuncta restat poenitens debitor
+            al<lb ed="#V" n="92" break="no"/>terius in purgatorio soluendae.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3038">
+            Nam si clauis
+            <lb ed="#V" n="93"/>errat, res est clara, siquidem propter vitium
+            mi<lb ed="#V" n="94" break="no"/>nistri iustitia Dei non variatur. Et quamuis non
+            <lb ed="#V" n="95"/>erret, idem etiam accidit: nempe, dum
+            sacer<lb ed="#V" n="96" break="no"/>dos, vel ob imbecillitatem personae, vel ob
+            a<lb ed="#V" n="97" break="no"/>siam causam prudenten non totam poenam
+            in<lb ed="#V" n="98" break="no"/>umgit, quam alias iniungeret. Nam
+            circunstan<lb ed="#V" n="99" break="no"/>tiae illae, quamuis sufficiant ad excusandum
+            sa<lb ed="#V" n="100" break="no"/>cerdotem &amp; forte poenitentem a culpa, non
+            ta<lb ed="#V" n="101" break="no"/>men apud Deum ad mucandum
+            stabilimen<lb ed="#V" n="102" break="no"/>tum suae iustitiae. Haec fit culpam esse
+            sacerdo<lb ed="#V" n="103" break="no"/>tum non animare poenitentes ad
+            acceptandas<lb ed="#V" n="104" break="no"/>condignas poenitentias, vel eas saltem, quae
+            es<lb ed="#V" n="105" break="no"/>sent alicuius ponderis, quibus ace rba
+            purgato<lb ed="#V" n="106" break="no"/>rii supplicia tollerentur, vel bona ex parte
+            re<lb ed="#V" n="107" break="no"/>laxarentur: nam profecto quae modo in vsu
+            <lb ed="#V" n="108"/>sunt non tam poenitentiae, quam
+            poenitentia<lb ed="#V" n="109" break="no"/>rum ludibria existimantur.
+            <lb ed="#V" n="110"/>In calce autem quaestionis huius dubitatur
+            <lb ed="#V" n="111"/>vtrum possit sacerdos mutare poenitentiam ab
+            <lb ed="#V" n="112"/>alio eidem poenitenti impositam. Syluester enim
+            <lb ed="#V" n="113"/>verb. Confessio. 1. S. 27. citat quosdam
+            Cano<lb ed="#V" n="114" break="no"/>nistas, quos hac parte sequitur: videlicet, quod
+            <lb ed="#V" n="115"/>si crimen, pro quo imposita fuit poenitentia,
+            <lb ed="#V" n="116"/>non sit superiori reseruatum, potest secundus la
+            <lb ed="#V" n="117"/>cerdos poenitentiam ab alio impositam
+            mu<lb ed="#V" n="118" break="no"/>tare- Sed re vera quauis hoc in vsu versetur,
+            <lb ed="#V" n="119"/>non video qua autoritate id fieri queat. Si
+            se<lb ed="#V" n="120" break="no"/>cundus non sit superior primo, sed ambo sint
+            <lb ed="#V" n="121"/>priuati &amp; equales. Nam sacerdos quicunque
+            <lb ed="#V" n="122"/>iniungens poenitentiam est absolutus iudex, qui
+            <lb ed="#V" n="123"/>non subditur, niti superiori: cum ergo ille
+            fue<lb ed="#V" n="124" break="no"/>rit officio suae clauis perfunctus, non video quo
+            <lb ed="#V" n="125"/>iure alter possit sententiam eius mutare.
+            Prae<lb ed="#V" n="126" break="no"/>sertim si veruni sit, vt verum est, quod
+            saceidos<lb ed="#V" n="127" break="no"/>claue non errrante potest obligare de iustitia
+            <lb ed="#V" n="128"/>poenitentem. Ad dubium ergo dicendum est
+            <pb ed="#V" n="377-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>primo, quod quando poenitentia illa errorem
+            <lb ed="#V" n="2"/>continet, pensatis omnibus circunstantijs
+            iu<lb ed="#V" n="3" break="no"/>xta tenorem secundae conclusionis, potest
+            qui<lb ed="#V" n="4" break="no"/>dem secundus non vtique mutare, sed declarare
+            <lb ed="#V" n="5"/>illam poenitentiam non fuisse obligatoriam. Id
+            <lb ed="#V" n="6"/>tamen non potest, nisi audita consellione
+            crimi<lb ed="#V" n="7" break="no"/>nis, vt perpendat, an elauis errauerit.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3138">
+            Secundo
+            <lb ed="#V" n="8"/>dicitur, &amp; si iudicauerit clauem non errasse,
+            <lb ed="#V" n="9"/>non potest sententiam alterius mutare: quia
+            <lb ed="#V" n="10"/>par in parem non habet imperium. Et
+            confir<lb ed="#V" n="11" break="no"/>matur: quia cum in foro exteriori non possit
+            <lb ed="#V" n="12"/>vnus iudex alterius sententiam irritare, aut re
+            <lb ed="#V" n="13"/>uocare, nisi sit superior, nulla permittit ratio,
+            <lb ed="#V" n="14"/>vt id fieri valeat in foro poenitentiae. Atque
+            <lb ed="#V" n="15"/>ad hanc sententiam alludit canon Placuit.
+            Vr<lb ed="#V" n="16" break="no"/>bani, de poeniten. distinct 6. vbi caucter ne
+            vl<lb ed="#V" n="17" break="no"/>lus sacerdos commissum alteri poenitentem ad
+            <lb ed="#V" n="18"/>poenitentiam suscipiat, nisi de illius consensu,
+            <lb ed="#V" n="19"/>nisi pro ignorantia illias prioris.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3167">
+            Nam etsi
+            <lb ed="#V" n="20"/>de poenitentia publica illic habeatur sermo,
+            ea<lb ed="#V" n="21" break="no"/>dem tamen ratio de priuata &amp; clancularia
+            cen<lb ed="#V" n="22" break="no"/>setur. Tertio additur, quod hoc quoque fieri
+            po<lb ed="#V" n="23" break="no"/>test extra confessionem: si emm poenitens
+            sen<lb ed="#V" n="24" break="no"/>tiens se esse grauatum, doctorem consulat
+            reci<lb ed="#V" n="25" break="no"/>tando peccatum, &amp; eius merita, potest
+            respon<lb ed="#V" n="26" break="no"/>dere doctor. Illa poeoitentia non est valida,
+            <lb ed="#V" n="27"/>quia clauis errauit. Quarto. Forsan licen
+            claui<lb ed="#V" n="28" break="no"/>non errauerit, superior illo sacerdote, dum
+            ta<lb ed="#V" n="29" break="no"/>men confessionem eiusdem peccati
+            sacramen<lb ed="#V" n="30" break="no"/>taliter audiat, poterit mutare, &amp; absoluere a
+            <lb ed="#V" n="31"/>priori praecepto: quia est superior, non solum
+            <lb ed="#V" n="32"/>in foro exteriori, sed in interiori ad
+            corrigen<lb ed="#V" n="33" break="no"/>dam eius sententiam bona causa. Tandem ipse
+            <lb ed="#V" n="34"/>idem sacerdos, qui poenitentiam imposuit, si
+            <lb ed="#V" n="35"/>i poenitens ad eum recurrat, poterit mitigare
+            sen<lb ed="#V" n="36" break="no"/>a tentiam, si tamen in tempore recurrat, quo
+            cen<lb ed="#V" n="37" break="no"/>setur idem durare iudicium. Si enim quis
+            ho<lb ed="#V" n="38" break="no"/>die, vel heri quempiam absoluit, recuttit
+            poe<lb ed="#V" n="39" break="no"/>nitens cras, vel postridie, quando adhuc in
+            me<lb ed="#V" n="40" break="no"/>moria sunt peccata, videtur idem iudicium du
+            <lb ed="#V" n="41"/>raro. Si autem longius tempus defluxerit,
+            ne<lb ed="#V" n="42" break="no"/>gotium iam transiuit in rem iudicatam: &amp; ideo
+            <lb ed="#V" n="43"/>non potest aliud facere, quam quod de alio
+            sa<lb ed="#V" n="44" break="no"/>cerdote dictum ect.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3224">
+            Ad primum igitur
+            argu<lb ed="#V" n="45" break="no"/>mentum respondetur, quod poenitentiae sic
+            impo<lb ed="#V" n="46" break="no"/>nendae sunt arbitrio sacerdotis, vt tamen illud
+            <lb ed="#V" n="47"/>sit diuino instinctu, &amp; iudicio regulatum.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3234">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum etiam responsum est negata
+            <lb ed="#V" n="49"/>consequentia scilicet quod debeat imponere poenitentiam
+            <lb ed="#V" n="50"/>ad aequalitatem delicti: quia habendus est
+            re<lb ed="#V" n="51" break="no"/>spectus, vt poenitentia sit poenitenti medicina.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3246">
+            <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Ac perinde ad tertium simul responsum ell
+            <lb ed="#V" n="53"/>in tertia conclusione, concesso eo, quod
+            conclu<lb ed="#V" n="54" break="no"/>ditur: videlicet, y etiam claue non errante,
+            <lb ed="#V" n="55"/>aon semper oportet, vt poenitens maneat liber
+            <lb ed="#V" n="56"/>ab omni poena pur gatorii-quia mos gerendus
+            <lb ed="#V" n="57"/>est ingenio poenitentis, si non potest condignam
+            <lb ed="#V" n="58"/>hic poenitentiam persoluere.
+          </p>
+          <p xml:id="ddsliv-a3qh8x-d1e3265">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="centred"/> Tractatus paenitentiae finitum
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

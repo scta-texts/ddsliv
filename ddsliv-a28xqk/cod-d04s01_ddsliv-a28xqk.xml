@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 4, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 4, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="87-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a28xqk"><!-- l4d4prae -->
+        <head xml:id="ddsliv-a28xqk-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a28xqk-d1e103">
+          <lb ed="#V" n="27"/>DE MINISTRIS
+          <lb ed="#V" n="28"/>baptismi.
+          <lb ed="#V" n="29"/>DISTINCTIO QVARTA.
+        </p>
+        <p xml:id="ddsliv-a28xqk-d1e112">
+          <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="initial"/> E sacramentorum
+          qui<lb ed="#V" n="31" break="no"/>dem ministris in genere
+          <lb ed="#V" n="32"/>satis superque
+          distinctio<lb ed="#V" n="33" break="no"/>ne prima scriptum
+          reli<lb ed="#V" n="34" break="no"/>quimus. De illis, qui
+          <lb ed="#V" n="35"/>baptismi sunt
+          peculia<lb ed="#V" n="36" break="no"/>res: facilima erit consideratio. Ministri
+          <lb ed="#V" n="37"/>quippe sacramenti huius post Episcopos
+          <lb ed="#V" n="38"/>sunt ex officio omnes presbyteri, non
+          ta<lb ed="#V" n="39" break="no"/>men diaconi, aut subdiaconi. Sententia
+          <lb ed="#V" n="40"/>Isidori est in epistola ad Ludifred. &amp; lib.
+          <lb ed="#V" n="41"/>2. de officijs. Atque adeo Gelasij Pape
+          <lb ed="#V" n="42"/>in epistola ad Episcopos per Ciliciam &amp;
+          <lb ed="#V" n="43"/>Laconiam constitutos. Presbyteri enim
+          <lb ed="#V" n="44"/>co quod potestate funguntur
+          consecran<lb ed="#V" n="45" break="no"/>di corpus Christi verum, eadem
+          subse<lb ed="#V" n="46" break="no"/>quenter per baptismum possunt
+          homi<lb ed="#V" n="47" break="no"/>nes ad eius corpus mysticum admittere.
+          <lb ed="#V" n="48"/>Diacones vero, quia vt nomen ipsum
+          <lb ed="#V" n="49"/>Graece admonet, non sunt, nisi
+          sacer<lb ed="#V" n="50" break="no"/>dotum administri, id nisi in necessitate
+          <lb ed="#V" n="51"/>nequeunt.
+        </p>
+        <p xml:id="ddsliv-a28xqk-d1e163">
+          <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="indent"/> Quin etiam laici, vt ibidem ait
+          Ge<lb ed="#V" n="53" break="no"/>las. cuiuscunque sint sexus ordinis &amp; se
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="54"/>ctae ob vrgentem necessitatem idem
+          va<lb ed="#V" n="55" break="no"/>lent sacramentum absque solennitate
+          ex<lb ed="#V" n="56" break="no"/>hibere. Nam in Christo Iesu, vt ad
+          <lb ed="#V" n="57"/>Galat 3. ait Paul, non est masculus &amp; fo
+          <lb ed="#V" n="58"/>mina, ludaeus &amp; Graecus. At quonian
+          <lb ed="#V" n="59"/>vt. t. Corint. 11. idem ait Apostolus,
+          ca<lb ed="#V" n="60" break="no"/>put mulieris vir est, &amp; utri Christus,
+          ne<lb ed="#V" n="61" break="no"/>que in praesentia viri mulieri baptizare
+          <lb ed="#V" n="62"/>fas, neque vero laico, si sacerdos adsit.
+          <lb ed="#V" n="63"/>Qui autem laicus extra necessitatem
+          e<lb ed="#V" n="64" break="no"/>iusmodi munus usurpat, lethale
+          sacrile<lb ed="#V" n="65" break="no"/>gium committit. Et qui ab illo tunc
+          re<lb ed="#V" n="66" break="no"/>cepit, si modo ad vsum rationis
+          peruene<lb ed="#V" n="67" break="no"/>rit, simili se culpa commaculat.
+          Qua<lb ed="#V" n="68" break="no"/>propter characterem quidem suscipere
+          <lb ed="#V" n="69"/>potest, gratiam uero non item.
+        </p>
+        <p xml:id="ddsliv-a28xqk-d1e208">
+          <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Plures autem si vnum baptizare
+          con<lb ed="#V" n="71" break="no"/>tendant, dummodo &amp; uterque materiam
+          <lb ed="#V" n="72"/>applicet, &amp; legitimam formam simul
+          <lb ed="#V" n="73"/>proferant, sacramentum quidem
+          perfi<lb ed="#V" n="74" break="no"/>ciunt, veluti si plures eandem hostiam
+          con<lb ed="#V" n="75" break="no"/>secrarent. Tametsi turpi contentionis
+          <lb ed="#V" n="76"/>culpa deturpentur. Si autem sicut
+          par<lb ed="#V" n="77" break="no"/>tiales se ingerant, vt non uterque
+          seor<lb ed="#V" n="78" break="no"/>sum, sed ambo complexim id facere
+          con<lb ed="#V" n="79" break="no"/>tendant, sacramentum non conficitur.
+          <lb ed="#V" n="80"/>Quare mutus &amp; mancus vnum simul
+          ba<lb ed="#V" n="81" break="no"/>ptizare nequeunt.
+        </p>
+        <p xml:id="ddsliv-a28xqk-d1e239">
+          <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="indent"/> At neque solo baptizante opus est, sed
+          <lb ed="#V" n="83"/>&amp; susceptore, qui neophytum de fonte le
+          <lb ed="#V" n="84"/>uet, interesse oportet, vt Dionysius lib. 2.
+          ec<lb ed="#V" n="85" break="no"/>cles. hierar. autor existit. Est enim
+          ba<lb ed="#V" n="86" break="no"/>ptismus spiritualis regeneratio: ac subin
+          <lb ed="#V" n="87"/>de poedagogo regeniti indigent, qui
+          nu<lb ed="#V" n="88" break="no"/>tricis instar lacte eos Christiano lactet,
+          <lb ed="#V" n="89"/>&amp; ceu patronus erudiat. Quo fit, vt
+          su<lb ed="#V" n="90" break="no"/>sceptor ille affinitatem quandam cum
+          clien<lb ed="#V" n="91" break="no"/>tulo suo contrahat. Atque adeo
+          subse<lb ed="#V" n="92" break="no"/>quitur, vt ipsum in necessitate debeat
+          do<lb ed="#V" n="93" break="no"/>ctrina articulorum fidei mandatorumque;
+          <lb ed="#V" n="94"/>decalogi, atque horum similium
+          imbue<lb ed="#V" n="95" break="no"/>re &amp; instruere, dicente in quodam
+          sermo<lb ed="#V" n="96" break="no"/>ne paschali Augu. Vos ante omnia tam
+          <lb ed="#V" n="97"/>viros quam mulieres, qui filios ir
+          <lb ed="#V" n="98"/>baptismate sufcepistis, moneo
+          <lb ed="#V" n="99"/>vt vos cognoscatis fide
+          <lb ed="#V" n="100"/>iussores apud Deum
+          <lb ed="#V" n="101"/>extitisse pro
+          <lb ed="#V" n="102"/>illis,
+          <lb ed="#V" n="103"/>quos visi estis de sacro fonte
+          <lb ed="#V" n="104"/>furripere.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

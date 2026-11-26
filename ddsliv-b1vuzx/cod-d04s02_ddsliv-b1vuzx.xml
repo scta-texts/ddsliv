@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 26, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 26, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="29-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b1vuzx"><!-- l4d26prae -->
+        <head xml:id="ddsliv-b1vuzx-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b1vuzx-d1e103">
+          <lb ed="#V" n="86"/>DE SACRAMENTI
+          <lb ed="#V" n="87"/>oniugii institutione &amp;
+          <lb ed="#V" n="88"/>ueritate.
+          <lb ed="#V" n="89"/>DISTINCTIO XXVI.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e114">
+          <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="initial"/> Vemadmodum ordinis
+          sa<lb ed="#V" n="91" break="no"/>cramentum procreandis
+          <lb ed="#V" n="92"/>Dei filiis sedm spiritum
+          ido<lb ed="#V" n="93" break="no"/>neum est, ita &amp;
+          matrimo<lb ed="#V" n="94" break="no"/>nium propagando generi
+          <lb ed="#V" n="95"/>nostro necessarium. Est enim non qua
+          lecunque<lb ed="#V" n="96" break="no"/>inuentum: nempe, aut iure gentium, aut
+          ci<lb ed="#V" n="97" break="no"/>uili positum, sed uinculum natura
+          magi<lb ed="#V" n="98" break="no"/>stra, eiusque parente Deo praecimpiente
+          insti<lb ed="#V" n="99" break="no"/>tutum: ante peccatum quidem in officium, post
+          <lb ed="#V" n="100"/>uero in remedium. Legitur enim in Genesi, que
+          <lb ed="#V" n="101"/>Adae prius de terra psalmato Euam, quam
+          <lb ed="#V" n="102"/>de eius latere Deus efformauit, in
+          adiu<lb ed="#V" n="103" break="no"/>torium adiunxit. Ob idque spum Derille at
+          <lb ed="#V" n="104"/>flatts, Hoc nunc os, inquit, ex ossibus meis,
+          <lb ed="#V" n="105"/>&amp; caro de carne mea, Quam ob re
+          relin<lb ed="#V" n="106" break="no"/>quet homo patrem &amp; matrem &amp;adhaerebit
+          uxo<lb ed="#V" n="107" break="no"/>ri suae, &amp; erunt duo in carne una. Quibus
+          <lb ed="#V" n="108"/>Deus &amp; mandatum adiecit dicens, Crescite,
+          <lb ed="#V" n="109"/>&amp; multiplicamini. Vbi Aug. super Genes.
+          <lb ed="#V" n="110"/>Non ui leo, inquit, ad quod aliud adiutorium
+          <lb ed="#V" n="111"/>mulier data sit, uiro, si generandi causa
+          <lb ed="#V" n="112"/>subtrahatur. Sed quia concupiscentia, qus
+          <lb ed="#V" n="113"/>ante peccatum rationi prorsus obedies
+          <lb ed="#V" n="114"/>fuisset, post lapsum exorbitare a recto
+          <lb ed="#V" n="115"/>coepit, idem ipsum matrimonii
+          uincu<lb ed="#V" n="116" break="no"/>um in remedium permansit, ut gen
+          ttri<pb ed="#V" n="30-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cem naturam a culpa exciperet.
+          Vtrius<lb ed="#V" n="2" break="no"/>que enim sexus infirmitas sut ibidem
+          <lb ed="#V" n="3"/>subdit Aug ] propendens turpitudinis,
+          <lb ed="#V" n="4"/>recte excipitur honestate nuptiarum,
+          <lb ed="#V" n="5"/>ut quod sanis possit esse in officium, fit
+          <lb ed="#V" n="6"/>aegrotis in remedium.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e191">
+          <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Illud autem coniugale praeceptum',
+          <lb ed="#V" n="8"/>tamquam naturae necessarium, suum
+          <lb ed="#V" n="9"/>etiam semper uigorem retinet, ut
+          quo<lb ed="#V" n="10" break="no"/>ties humanum genus fuerit periclitatum,
+          <lb ed="#V" n="11"/>nuptiarum beneficio reparetur. At uero
+          <lb ed="#V" n="12"/>ubi generis propagatio abundat, quia
+          <lb ed="#V" n="13"/>Dei prouidentia est, ut non desint, qui
+          <lb ed="#V" n="14"/>rei uxoriae operas impediat, praeceptio
+          <lb ed="#V" n="15"/>haec minime castitatis uirginitatisque
+          <lb ed="#V" n="16"/>uotum auessatur, imo singulis liberum
+          <lb ed="#V" n="17"/>est sancta haec consilia sequi, iuxta
+          uer<lb ed="#V" n="18" break="no"/>bum Pauli, Volo omnes uos esse sicut
+          <lb ed="#V" n="19"/>me ipsuni, sed unusquisque proprium
+          do<lb ed="#V" n="20" break="no"/>num habet ex Deo, alius quidem sic,
+          <lb ed="#V" n="21"/>alius uero sic. Dico non nuptis &amp; uiduis,
+          <lb ed="#V" n="22"/>bonum est illis si sic permanserint, sicut
+          <lb ed="#V" n="23"/>&amp; ego.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e231">
+          <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Meritissimo ergo haeresis damnati
+          <lb ed="#V" n="25"/>sunt Tatiani &amp; Encratitae, &amp; quicunque
+          <lb ed="#V" n="26"/>Marcionem &amp; Manichaeum secuti
+          con<lb ed="#V" n="27" break="no"/>iugalem torum, ceu rem illicitam &amp;
+          ab<lb ed="#V" n="28" break="no"/>surdam, repudiabant, contra decretum
+          <lb ed="#V" n="29"/>Pauli, Virgo non peccat si nubat. Hoc
+          <lb ed="#V" n="30"/>enim caeco errore, ut natura nostra, quam
+          <lb ed="#V" n="31"/>Deus bonam condidit, absumeretur &amp;
+          <lb ed="#V" n="32"/>periret, contendebant. Quos ideo
+          spiri<lb ed="#V" n="33" break="no"/>tu prophetico Paul. ad Timoth.
+          uitupe<lb ed="#V" n="34" break="no"/>rabat, &amp; ut ab illis caueremus,
+          admone<lb ed="#V" n="35" break="no"/>bat. In nouis simis enim, inquit,
+          tempori<lb ed="#V" n="36" break="no"/>bus quidam discedent a fide in spiritu
+          <lb ed="#V" n="37"/>daemoniorum prohibentium nubere, &amp;
+          <lb ed="#V" n="38"/>iubentium abstinere a cibis, quos deus
+          <lb ed="#V" n="39"/>creauit. Adeo ergo uerum est coniugum
+          <lb ed="#V" n="40"/>torum non esse prohibitum, ut Dei ope
+          <lb ed="#V" n="41"/>ualeat ad meritum apud ipsum.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e275">
+          <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Hoc autem coniugii foedus, quod ab
+          <lb ed="#V" n="43"/>orbe condito originem duxerat, in lege
+          <lb ed="#V" n="44"/>gratiae in sacramentum instituit, ut
+          con<lb ed="#V" n="45" break="no"/>iuges sacramentali gratia sanctificaret.
+          <lb ed="#V" n="46"/>Hanc enim ut induceret religionem,
+          nu<lb ed="#V" n="47" break="no"/>ptiis conuiua interesse perrexit. Nempe,
+          <lb ed="#V" n="48"/>ut aqua in uinum conuersa illam
+          desi<lb ed="#V" n="49" break="no"/>gnaret gratiam, per quam id quod erat
+          <lb ed="#V" n="50"/>in officium, ubi amor coniugum solis ca
+          <lb ed="#V" n="51"/>ducis rebus innixus frigore solet &amp;
+          lan<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>guere, uirtutem nouam &amp; uim ad
+          pro<lb ed="#V" n="53" break="no"/>creandos Dei filios acquireret. Vnde
+          in<lb ed="#V" n="54" break="no"/>terrogantibus Pharisaeis, an liceret
+          uxo<lb ed="#V" n="55" break="no"/>rem dimittere, uetus institutum nouo
+          <lb ed="#V" n="56"/>mandato confirmauit. Ait enim. Nou
+          <lb ed="#V" n="57"/>legistis, quia qui fecit hominem a
+          prin<lb ed="#V" n="58" break="no"/>cipio masculum &amp; soeminam fecit eos?
+          <lb ed="#V" n="59"/>Et dixit, Propter hoc dimittet homo
+          <lb ed="#V" n="60"/>patrem &amp; matrem, &amp; adhaerebit uxori
+          <lb ed="#V" n="61"/>suae, iam enim non sunt duo, sed una
+          ca<lb ed="#V" n="62" break="no"/>ro. Quos ergo Deus couiunxit, homo
+          <lb ed="#V" n="63"/>non separet.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e327">
+          <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Signum ergo mysteriumque hoc
+          sa<lb ed="#V" n="65" break="no"/>cramentum est duplicis significatus,
+          quip<lb ed="#V" n="66" break="no"/>pe quod! &amp; Jdesponsatio nem Christi cum
+          <lb ed="#V" n="67"/>ecclesia extrinsecus designat, &amp; gratiam,
+          <lb ed="#V" n="68"/>quam continet, &amp; intus confert. Vnde
+          <lb ed="#V" n="69"/>Apostolos, Sacramentum hoc, inquit,
+          <lb ed="#V" n="70"/>magnum est, ego autem dico in Christo
+          <lb ed="#V" n="71"/>&amp; ecclesia. Quapropter tum coniugum
+          <lb ed="#V" n="72"/>dilectio amorem, quo Christus ecclesiam
+          <lb ed="#V" n="73"/>ad mortem usque dilexit, repraesentat,
+          <lb ed="#V" n="74"/>tum &amp; commistio sexuum, unionem,
+          <lb ed="#V" n="75"/>qua nostram sibi copulauit naturam.
+          <lb ed="#V" n="76"/>Quocirca Paul. Vir, inquit, caput est
+          mu<lb ed="#V" n="77" break="no"/>lieris, sicut Christus caput est ecclesiae.
+          <lb ed="#V" n="78"/>Et infra. Virt diligite uxores uestras
+          si<lb ed="#V" n="79" break="no"/>cut Christus dilexit ecclesiam, &amp;
+          seme<lb ed="#V" n="80" break="no"/>tipsum tradidit pro ea. Ad hunc ergo
+          <lb ed="#V" n="81"/>conglutinandum amorem hoc gratiae
+          <lb ed="#V" n="82"/>sacramentum instituit, que de eius
+          late<lb ed="#V" n="83" break="no"/>re, unde ecclesia, sicut Eua de costa Ade
+          <lb ed="#V" n="84"/>educta est, promanauit.
+        </p>
+        <p xml:id="ddsliv-b1vuzx-d1e376">
+          <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> At uero quamuis finis matrimonii
+          <lb ed="#V" n="86"/>propagatio sit generis nostri per
+          genera<lb ed="#V" n="87" break="no"/>tionem, tamen consummatio carnali
+          <lb ed="#V" n="88"/>copulae non est de essentia, quippe qu
+          <lb ed="#V" n="89"/>solo spontaneo contractu constat.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

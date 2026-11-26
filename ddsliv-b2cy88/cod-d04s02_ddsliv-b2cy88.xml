@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 31, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 31, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="76-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2cy88"><!-- l4d31prae -->
+        <head xml:id="ddsliv-b2cy88-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2cy88-d1e103">
+          <lb ed="#V" n="101"/>DE BONIS
+          MATRIMO<lb ed="#V" n="102" break="no"/>nio excusantibus.
+          <lb ed="#V" n="103"/>DISTINCTIO XXXI.
+        </p>
+        <p xml:id="ddsliv-b2cy88-d1e112">
+          <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="initial"/> Acramentum hoc quod p
+          <lb ed="#V" n="105"/>causas hucusque
+          denarra<lb ed="#V" n="106" break="no"/>tas constituitur, quamuis
+          <lb ed="#V" n="107"/>bonum per se utique
+          ho<lb ed="#V" n="108" break="no"/>nestumque sit, tamen quia
+          <lb ed="#V" n="109"/>molestias secum fert, adnexaque
+          incom<lb ed="#V" n="110" break="no"/>moda, exposcere uidetur, ut bona ei
+          ap<lb ed="#V" n="111" break="no"/>pendantur, quibus excusari honestarique
+          <lb ed="#V" n="112"/>ualeat. Haec sunt numero tria, que
+          Hug<lb ed="#V" n="113" break="no"/>lib. 9. super Genes. scripta reliquit:
+          nempe<lb ed="#V" n="114" break="no"/>fides, proles, &amp; sacramentum. In fide
+          at<lb ed="#V" n="115" break="no"/>tenditur, ne coniux cum alio aliave se se
+          <lb ed="#V" n="116"/>commisceat. In prole, ut amanter
+          susce<lb ed="#V" n="117" break="no"/>pta religiose educetur. In sacramento,
+          <lb ed="#V" n="118"/>ut consummatum coniugium quoad
+          sub<lb ed="#V" n="119" break="no"/>stantiam non dirimatur, tametsi
+          coniu<pb ed="#V" n="76-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ges, seu fornicationis causa, seu gratia re
+          <lb ed="#V" n="2"/>Iigionis, toto separari ualeant.
+        </p>
+        <p xml:id="ddsliv-b2cy88-d1e157">
+          At uero si
+          <lb ed="#V" n="3"/>des &amp; proles, licet bona sint intentioni,
+          <lb ed="#V" n="4"/>&amp; naturae sacramenti innata, quippe quid
+          <lb ed="#V" n="5"/>in hoc institutum est, ut mutua fide
+          constri<lb ed="#V" n="6" break="no"/>cti coniuges generi propagando
+          incum<lb ed="#V" n="7" break="no"/>bant, tamen re &amp; usu non sunt eius
+          substan<lb ed="#V" n="8" break="no"/>tiae necessariae. Fides nanque ab
+          adulte<lb ed="#V" n="9" break="no"/>ris uiolata, uinculum sacramenti non ab
+          <lb ed="#V" n="10"/>rumpit, sed si coniugio ad fuerit, ut ait
+          ue<lb ed="#V" n="11" break="no"/>nerabilis Hugo, amplius commendatur, si
+          <lb ed="#V" n="12"/>ro de fuerit, non inde annihilatur. Neque
+          <lb ed="#V" n="13"/>uero sterilitas eorum, qui fructu prolis
+          <lb ed="#V" n="14"/>frustrantur, coniugium diluit.
+        </p>
+        <p xml:id="ddsliv-b2cy88-d1e186">
+          Quocirca, p
+          <lb ed="#V" n="15"/>les fructuosius sacramentum reddit, siue
+          <lb ed="#V" n="16"/>ro sterile fuerit, non ideo nullum erit.
+          Ra<lb ed="#V" n="17" break="no"/>tio uero sacramenti est matrimonio
+          na<lb ed="#V" n="18" break="no"/>tiua, ac perinde inseparabilis nam uti li.
+          <lb ed="#V" n="19"/>1. de nuptiis autor est Augu. usque adeo
+          <lb ed="#V" n="20"/>manent inter uiuentes semel inita
+          nup<lb ed="#V" n="21" break="no"/>tiarum iura, ut quamuis toro separati
+          a<lb ed="#V" n="22" break="no"/>lias inire tentarent, potius sint inter se
+          <lb ed="#V" n="23"/>coniuges, quam quibus. adhaeserint, sicut
+          <lb ed="#V" n="24"/>A postata anima de congiugio Christi re
+          <lb ed="#V" n="25"/>cedens, etiam fide perdita, sacramentum
+          <lb ed="#V" n="26"/>fidei non amittit, quod lauacro
+          regene<lb ed="#V" n="27" break="no"/>rationis recepit. Est ergo gradus
+          sacra<lb ed="#V" n="28" break="no"/>menti inter reliqua matrimonii bona po
+          <lb ed="#V" n="29"/>tiss imum. Concubitus itaque coniugalis
+          <lb ed="#V" n="30"/>huiusmodi bonis exornatus, nempe, qui
+          <lb ed="#V" n="31"/>causi uel prolis uel fidei leruandae fit, a
+          <lb ed="#V" n="32"/>deo est cuiuslibet culpae expers, ut sit
+          sae<lb ed="#V" n="33" break="no"/>pe Deo acceptus &amp; gratus. Vbi autem haec
+          <lb ed="#V" n="34"/>defuerint, si uoluptatis libidine fiat,
+          la<lb ed="#V" n="35" break="no"/>bem contrahit uenialis culpae. Vnde
+          Au<lb ed="#V" n="36" break="no"/>gu. lib. de bono coniugali. Coniugalis,
+          <lb ed="#V" n="37"/>inquit, concubitus generandi causa non
+          <lb ed="#V" n="38"/>habet culpam, concupiscentiae uero
+          satian<lb ed="#V" n="39" break="no"/>dae, sed tamen cum coniuge, propter fidem
+          <lb ed="#V" n="40"/>tori uenialem habet culpam. Et rursus.
+          <lb ed="#V" n="41"/>Reddere debitum coniugale nullius est
+          <lb ed="#V" n="42"/>criminis, exigere autem ultra generandi
+          <lb ed="#V" n="43"/>necessitatem culpae uenialis. Vbi docere
+          <lb ed="#V" n="44"/>uidetur, quod debitum soluere ad
+          cauen<lb ed="#V" n="45" break="no"/>dam in coniuge fornicationis
+          turpitudi<lb ed="#V" n="46" break="no"/>nem, legttimum sit, exigere autem ad eandem
+          <lb ed="#V" n="47"/>in se uitandam, non item. Quamuis nefas
+          <lb ed="#V" n="48"/>forte non sit rigorem sententiae huius
+          fic<lb ed="#V" n="49" break="no"/>mitigare, ut ubi humano more remedium
+          <lb ed="#V" n="50"/>hoc necessarium fuerit iudicatum, id
+          for<lb ed="#V" n="51" break="no"/>tasse liceat, nempe, ut in hoc sensu
+          audia<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>tur. 1. Corint. 7. Pau. ubi ait, Propter
+          for<lb ed="#V" n="53" break="no"/>nicationem unusquisque suam uxorem habeat,
+          <lb ed="#V" n="54"/>&amp; unaqueque suum uirum. Et inferius.
+          Ite<lb ed="#V" n="55" break="no"/>rum reuertimini in id ipsum, ne tenet uos
+          <lb ed="#V" n="56"/>Satanas propter icontinentiam uestram.
+          <lb ed="#V" n="57"/>Hoc autem dico secundum indulgentiam.
+          <lb ed="#V" n="58"/>Tametsi Augu. in li-de uerbis domin. in.
+          <lb ed="#V" n="59"/>dulgentiae nomen ad matrimonium sic
+          re<lb ed="#V" n="60" break="no"/>ferat, ut intelligatur permissum tanquam
+          <lb ed="#V" n="61"/>minus bonum quam castitas. Sed si
+          rese<lb ed="#V" n="62" break="no"/>rat ad unum causa fornicationis cauendae,
+          p<lb ed="#V" n="63" break="no"/>mittatur tanquam minus malum.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

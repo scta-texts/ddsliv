@@ -1,0 +1,928 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 22, Quaestio 3</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 22, Quaestio 3</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="406-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3xxa2"><!-- l4d22q3 -->
+        <head xml:id="ddsliv-a3xxa2-Hd1e101">Quaestio 3</head>
+        <head xml:id="ddsliv-a3xxa2-Hd1e103" type="question-title">De interdicto et cessatione a divinis</head>
+        <p xml:id="ddsliv-a3xxa2-d1e106">
+          <lb ed="#V" n="14"/>DE INTERDICTO
+          <lb ed="#V" n="15"/>&amp; cessatione a diuinis.
+          <lb ed="#V" n="16"/>Distinctionis vigesimae secundae,
+          <lb ed="#V" n="17"/>Quaestio tertia.
+        </p>
+        <div xml:id="ddsliv-a3xxa2-Dd1e117">
+          <head xml:id="ddsliv-a3xxa2-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-a3xxa2-Hd1e121" type="question-title">Utrum interdictum sit expediens censura</head>
+          <p xml:id="ddsliv-a3xxa2-d1e124">
+            <lb ed="#V" n="18"/>ARTICVLVS. I.
+            <lb ed="#V" n="19"/>Vtrum interdictum sit expediers censura.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e131">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="initial"/> Ateriae excommunicationis,
+            <lb ed="#V" n="21"/>ne curta relinqueretur,
+            sin<lb ed="#V" n="22" break="no"/>gulos articulos de
+            interdi<lb ed="#V" n="23" break="no"/>cto, &amp; cessatione a diuinis
+            <lb ed="#V" n="24"/>adhibendos du ximus. Non
+            <lb ed="#V" n="25"/>quod totam terum syluam, quae
+            <lb ed="#V" n="26"/>de interdicto cumulatur,
+            ex<lb ed="#V" n="27" break="no"/>plicare proponamus: est enim
+            <lb ed="#V" n="28"/>prolixa, &amp; Summistis propria, sed vt
+            nonnul<lb ed="#V" n="29" break="no"/>lam eius depingamus effigiem. Arguitur
+            er<lb ed="#V" n="30" break="no"/>go, quod interdictum non sit licitum, quia
+            ne<lb ed="#V" n="31" break="no"/>mo sine culpa puniendus est: solet autem
+            in<lb ed="#V" n="32" break="no"/>terdictum contrajnnocuos, &amp; innocentes
+            po<lb ed="#V" n="33" break="no"/>ni, cum locus interdicitur, ne populus sacra
+            <lb ed="#V" n="34"/>audiat. secundo. Id non est fas in ecclesia
+            <lb ed="#V" n="35"/>permittere, quod in detrimentum diuini
+            cul<lb ed="#V" n="36" break="no"/>-tus vergit: dum autem Christiani per
+            interdi<lb ed="#V" n="37" break="no"/>dum a sacris arcentur, religio diuini cultus
+            no<lb ed="#V" n="38" break="no"/>cumentum patitur: nesas ergo, est id
+            permitte<lb ed="#V" n="39" break="no"/>re.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e178">
+            In contrarium tamen est catholicae
+            ec<lb ed="#V" n="40" break="no"/>clesiae vsus. Interdicere, vt in superficie
+            ver<lb ed="#V" n="41" break="no"/>ba sonant, est inter duos aliquid dicere, id est,
+            <lb ed="#V" n="42"/>constituere. Sed tamen altera est eius significa
+            <lb ed="#V" n="43"/>no, vt idem sit quod prohibere, vt interdico
+            ti<lb ed="#V" n="44" break="no"/>-bi ingressum domus meae, aut interdico te
+            in<lb ed="#V" n="45" break="no"/>gressu: hoc est, prohibeo. Et secundum has
+            <lb ed="#V" n="46"/>-duas fignificationes nomen interdicti
+            diuersi<lb ed="#V" n="47" break="no"/>mode vsurpatut, &amp; iure ciuili, &amp; ecclesiastico:
+            <lb ed="#V" n="48"/>nam id iure ciuili interdictum est formata
+            quae<lb ed="#V" n="49" break="no"/>dam, &amp; lolennis verborum conceptio quibus
+            <lb ed="#V" n="50"/>praeter inter duos: hoc est, inter actorem, &amp;
+            <lb ed="#V" n="51"/>reum aliquid dicendo conttituit: hoc est,
+            ali<lb ed="#V" n="52" break="no"/>quid iubet, aut prohibet, vt habetur Intti. de
+            <lb ed="#V" n="53"/>interdidtis. &amp;. ff &amp; Codice eod. titu. Quod
+            qui<lb ed="#V" n="54" break="no"/>dem tuam dicitur interdidio, que est, aut
+            <lb ed="#V" n="55"/>prohibitocia, aut reflitutoria, aut exhibitoria.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="56"/>Vt cum praeter prohibet aedes extrui in loco,
+            <lb ed="#V" n="57"/>in quo actor eas petebat extrui, aut cum iubet
+            <lb ed="#V" n="58"/>aliquid restitui, quod reus per exceptionem
+            <lb ed="#V" n="59"/>defendebat non esse ab eo restituendum. Hoc
+            <lb ed="#V" n="60"/>autem interdicti genus non attinet ad rem
+            prae<lb ed="#V" n="61" break="no"/>sentem, sed interdictum ecclesiasticum, &amp;
+            ca<lb ed="#V" n="62" break="no"/>nonicum, quod idem est quod prohibitio a
+            sa<lb ed="#V" n="63" break="no"/>cris. Est autem operaepretium hic in fronte
+            <lb ed="#V" n="64"/>discrimina inter censuras ecclesiasticas, quae
+            <lb ed="#V" n="65"/>in vsu habentur, constituere. Sunt enim quae
+            <lb ed="#V" n="66"/>ad rem praesentem attinent numero quinque scilicet
+            <lb ed="#V" n="67"/>excommunicatio, suspen sio, irregularitas,
+            in<lb ed="#V" n="68" break="no"/>terdictum, &amp; cessatio a diuinis. Conueniunt enim
+            <lb ed="#V" n="69"/>omnes primo, quia omnes sunt ecclesiasticae
+            cen<lb ed="#V" n="70" break="no"/>surae propter delictum, licet irregularitas
+            non<lb ed="#V" n="71" break="no"/>nunquam citra delictum incurratur.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e253">
+            Item
+            ra<lb ed="#V" n="72" break="no"/>tione causae efficientis, quia omnes possunt de-r
+            <lb ed="#V" n="73"/>cerni, vel a iure, vel ab homine, saltem ex
+            fun<lb ed="#V" n="74" break="no"/>damento, quod est in iure. Nam itregularitas
+            <lb ed="#V" n="75"/>proprie non decernitur ab homine: quia non
+            <lb ed="#V" n="76"/>potest iudex imponere poenam irregularitatis,
+            <lb ed="#V" n="77"/>nisi sit iure decreta propter aliquod factum:
+            <lb ed="#V" n="78"/>Neque cessatio proprie decernitur a iure
+            pro<lb ed="#V" n="79" break="no"/>pter aliquod factum, vt ipso facto intelligatur
+            <lb ed="#V" n="80"/>posita, sed, vt articu. proximo videbimus,
+            con<lb ed="#V" n="81" break="no"/>ceditur ecclesiae facultas, vt quando iustum
+            iu<lb ed="#V" n="82" break="no"/>dicauerit cesset. Tertio, quia omnes
+            praeexi<lb ed="#V" n="83" break="no"/>guunt canonicam monitionem, vel quae in
+            iu<lb ed="#V" n="84" break="no"/>re sit, vel quae ab homine fiat.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e284">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Differunt autem primo, definitione &amp;
+            effe<lb ed="#V" n="86" break="no"/>cu: nam excommunicatio, vt supra diximus,
+            <lb ed="#V" n="87"/>est ecclesiastica censura, qua homo priuatur
+            <lb ed="#V" n="88"/>sacramentis, &amp; suffragiis, &amp; conuictu fidelium.
+            <lb ed="#V" n="89"/>Suspensio vero est ecclesiastica cenlura, qua quis
+            <lb ed="#V" n="90"/>priuatur vsu potestatis ecclesiasticae, quam
+            ha<lb ed="#V" n="91" break="no"/>bet. Potest enim sacerdos suspendi, vel ab
+            exe<lb ed="#V" n="92" break="no"/>cutione ordinum, ne consecret, vel ab vsu
+            iuris<lb ed="#V" n="93" break="no"/>dictionis, ne ius dicat, vel absoluat, vel ab actu
+            <lb ed="#V" n="94"/>praedicationis &amp;c. Sed irregularitas est quasi
+            <lb ed="#V" n="95"/>priuatio regulae: hoc est, indignitas secundum
+            <lb ed="#V" n="96"/>canones, ne quis possit ad ecclesiasticos
+            ordi<lb ed="#V" n="97" break="no"/>nes promoueri, vel si promotus fuerit, nequeat
+            <lb ed="#V" n="98"/>in eis ministrare. Tametsi haec secunda
+            suspen<lb ed="#V" n="99" break="no"/>sionis potius imaginem prae se fert, quam
+            ir<lb ed="#V" n="100" break="no"/>regularitatis. Interdictum autem canonicum
+            <lb ed="#V" n="101"/>est ecclesiastica censura, qua homo separatur a
+            <lb ed="#V" n="102"/>certis sacramentis, omnibusque diuinis officiis,
+            <lb ed="#V" n="103"/>&amp; ecclesiast ca sepultura, vt ex c. Non est
+            vo<lb ed="#V" n="104" break="no"/>bis. despousa. &amp; ex c. Quod in te de poeniten.
+            <lb ed="#V" n="105"/>&amp; remiss. colligitur. Cessatio demum a diumis
+            <lb ed="#V" n="106"/>est organorum suspensio: hoc est, ministrorum
+            <lb ed="#V" n="107"/>prohibitio, ne sacra faciant, aut diuina
+            dele<lb ed="#V" n="108" break="no"/>brent. Secundum discrimen est, quod
+            qua<lb ed="#V" n="109" break="no"/>tuor istorum non decerunntur, nisi propter
+            pec<lb ed="#V" n="110" break="no"/>catum, irregularitas vero potest citra peccatum
+            <lb ed="#V" n="111"/>contrabi. Est enim duplex irregularitas, altera
+            <lb ed="#V" n="112"/>quae in poenam peccati est imposita, vt si
+            excom<lb ed="#V" n="113" break="no"/>municatus ordines suscipiat, vt c. 1. de iis qui
+            <lb ed="#V" n="114"/>surt. ordi. suscepit. vel ab episcopo
+            excommu<lb ed="#V" n="115" break="no"/>nicato, vt 1. q. 1. cah. Gratia. &amp; can. Statuimus.
+            <lb ed="#V" n="116"/>vel si excommunicatus celebrat: &amp; propter alia
+            <lb ed="#V" n="117"/>complura peccata. Et haec proprie dicitur
+            cen<lb ed="#V" n="118" break="no"/>sura irregularitatis. Sed altera irregularitas est,
+            <pb ed="#V" n="406-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quae in curritur citra culpam, vt propter
+            biga<lb ed="#V" n="2" break="no"/>miam, vt extra eodem titul. vel propter
+            effusio<lb ed="#V" n="3" break="no"/>nem sanguinis etiam licitam. vt cum iudex
+            su<lb ed="#V" n="4" break="no"/>spendere facit reum. Et haec non est censura,
+            <lb ed="#V" n="5"/>quia non habet rationem poenae.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e376">
+            Quocirca
+            quan<lb ed="#V" n="6" break="no"/>do confertur in bulla cruciatae tacultas
+            absol<lb ed="#V" n="7" break="no"/>uendi ab omni censura ecclesiastica, illo
+            nomi<lb ed="#V" n="8" break="no"/>ne includitur etiam irregularitas ratione
+            pec<lb ed="#V" n="9" break="no"/>cati contracta, sed tamen aliud irregularitatis
+            <lb ed="#V" n="10"/>genus, vt propter bigamiam, effusionem
+            san<lb ed="#V" n="11" break="no"/>guinis, orbitatem membri, aut foeditatem
+            cor<lb ed="#V" n="12" break="no"/>poris, quia non est censura, sub illo nomine non
+            <lb ed="#V" n="13"/>comprehenditur. Praesertim, quod absolutio
+            <lb ed="#V" n="14"/>non fit nisi a culpa, vel paena: huiusmodi autem
+            <lb ed="#V" n="15"/>irregularitas, nec est culpa, nec poena: quare non
+            <lb ed="#V" n="16"/>opus habet absolutione, sed habilitate, quae no
+            <lb ed="#V" n="17"/>¿ mine absolutionis non intelligitur. Tertium
+            <lb ed="#V" n="18"/>i discrimen inter alia quatuor est, quod licet non
+            <lb ed="#V" n="19"/>i decernantur, nisi propter peccatum,
+            differen<lb ed="#V" n="20" break="no"/>ter tamen: nam excommunicatio, &amp; suspensio
+            <lb ed="#V" n="21"/>non decernitur, nisi propter peccatum ipsius
+            <lb ed="#V" n="22"/>personae, quae excommunicatur, vel suspenditur,
+            <lb ed="#V" n="23"/>interdictum vero non semper deeernitur
+            pro<lb ed="#V" n="24" break="no"/>pter peccatum illorum, qui sacris
+            interdicun<lb ed="#V" n="25" break="no"/>tur, sed propter alienum. Nam in odium illius,
+            <lb ed="#V" n="26"/>qui pertinaciter obitinatus est in
+            excommuni<lb ed="#V" n="27" break="no"/>catione interdicitur ciuitas. Atque idipsum de
+            <lb ed="#V" n="28"/>cessatione a diuinis dicturi sumus. Hinc sub
+            <lb ed="#V" n="29"/>sequitur quartum discrimen, qui
+            excommunica<lb ed="#V" n="30" break="no"/>tio, suspensio, &amp; irregularitas non decernuntur,
+            <lb ed="#V" n="31"/>nisi aduersus personam in poenam sui delicti,
+            <lb ed="#V" n="32"/>interdictum autem, &amp; cessatio decernitur
+            ad<lb ed="#V" n="33" break="no"/>uer sus totam ciuitatem, vel regnum, eo quod citra
+            <lb ed="#V" n="34"/>vniuersalis culpam potest ipsa interdici.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e441">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Suspensione autem &amp; irregularitare
+            praeter<lb ed="#V" n="36" break="no"/>mistis ad quaestionem sex conclusionibus
+            respon<lb ed="#V" n="37" break="no"/>detur. Prima. Interdictum legitime positum
+            <lb ed="#V" n="38"/>res est ecclesiae gubernaculo necessaria. Nam
+            <lb ed="#V" n="39"/>etsi excommunieatio, vt supra dicebamus,
+            poe<lb ed="#V" n="40" break="no"/>na sit, qua ecclesia maiorem non habeat, tamen
+            <lb ed="#V" n="41"/>quando quis obstinato animo in ipsa
+            recrude<lb ed="#V" n="42" break="no"/>scit, condecens est, vt eadem ecclesia sensum
+            <lb ed="#V" n="43"/>moeroris, &amp; tristitiae repraesentet, &amp; quasi totum
+            <lb ed="#V" n="44"/>populum &amp; indignatione aduersus eum
+            com<lb ed="#V" n="45" break="no"/>moueat, &amp; a iure, quod habet sacra audiendi, suspe
+            <lb ed="#V" n="46"/>dat, vt vel illa populi indignatione, &amp;
+            sacro<lb ed="#V" n="47" break="no"/>rum silentio, perterrefactus ille resipiscat.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e473">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Atqui interdictum est duplex, scilicet
+            inter<lb ed="#V" n="49" break="no"/>dicum loci, &amp; interdictum personarum. Inter
+            <lb ed="#V" n="50"/>dictum locale seu loci est, quando interdicitur
+            <lb ed="#V" n="51"/>ciuitas, ne illic diuina officia audiantur, &amp; tunc
+            <lb ed="#V" n="52"/>populus, praeter personas illas, quae causam
+            de<lb ed="#V" n="53" break="no"/>derunt interdicti, potest extra ciuitatem, &amp; sub
+            <lb ed="#V" n="54"/>urbia illa audire: nam nomine ciuitatis etiam
+            <lb ed="#V" n="55"/>suburbia intelliguntur. cap. Si ciuitas. de fontem.
+            <lb ed="#V" n="56"/>ex commun. lib. 6. Interdictum autem
+            persona<lb ed="#V" n="57" break="no"/>le est, quo interdicitur populus, vel aliqua eius
+            <lb ed="#V" n="58"/>persona: nam etiam populus citra propriam
+            cul<lb ed="#V" n="59" break="no"/>pam in odium excommunicati, praesertim si sit
+            <lb ed="#V" n="60"/>rector, vel princeps, potest interdici, vt patet
+            <lb ed="#V" n="61"/>can. Mitor. 17 q. 4. vbi Aug. propter delictum
+            <lb ed="#V" n="62"/>Bonifacii interdixit eum facris, totamque eius
+            <lb ed="#V" n="63"/>domum, &amp; familiam. Imo potest interdici
+            po<cb ed="#V" n="b"/><lb ed="#V" n="64" break="no"/>pulus sine clero, &amp; elerus sine populo, Et tune
+            <lb ed="#V" n="65"/>personae interdictae nullibi, scilicet neque in illo
+            <lb ed="#V" n="66"/>loco, neque in alio audire sacra possunt. Haec
+            <lb ed="#V" n="67"/>omnia habentur cap. Si sententia. de sent.
+            ex<lb ed="#V" n="68" break="no"/>commun lib. 6. Ex quo fit vt, interdicto loco,
+            <lb ed="#V" n="69"/>non censeatur populus interdictus, nisi ne in
+            il<lb ed="#V" n="70" break="no"/>lo loco audiat, &amp; e conuerso interdicto populo
+            <lb ed="#V" n="71"/>non censetur interdictus locus. Quare
+            popu<lb ed="#V" n="72" break="no"/>lo excluso ctiam in praesentia peregrinorum
+            <lb ed="#V" n="73"/>possunt solenniter celebrari diuina.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e534">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Et utrunque istorum interdidum sunt qui
+            di<lb ed="#V" n="75" break="no"/>stinguant in tria, scilicet in generale, speciale,
+            <lb ed="#V" n="76"/>&amp; singulare. Sed tamen satis est diuidere in duo;
+            <lb ed="#V" n="77"/>videlicet, in generale, &amp; speciale. Generale enim
+            <lb ed="#V" n="78"/>interdictum loci est, quando interdicitur totum
+            <lb ed="#V" n="79"/>regnum, vel tota ciuitas, vel totum castruns.
+            <lb ed="#V" n="80"/>Dicitur enim generale, quia nulla ecclesia
+            ex<lb ed="#V" n="81" break="no"/>eipitur, vt colligitur ex cap. Cum in partibus.
+            <lb ed="#V" n="82"/>de verb. sign. Interdictum speciale loci est,
+            quan<lb ed="#V" n="83" break="no"/>do aliqua ecclesia, vel ecclesiae ciuitatis vel ca
+            <lb ed="#V" n="84"/>stri interdicuntur, &amp; non omnes. Et tunc inter
+            <lb ed="#V" n="85"/>dicta ecclesia, interdicuntur omnes eius
+            capel<lb ed="#V" n="86" break="no"/>lae, vt codem cap. Si ciuitas admoneatur, non
+            <lb ed="#V" n="87"/>tamen clerus eiusdem ecclesiae: potest enim
+            ali<lb ed="#V" n="88" break="no"/>bi celebrare. Pari modo interdictum
+            persona<lb ed="#V" n="89" break="no"/>rum esle potest, aut generale, vt dum propter
+            <lb ed="#V" n="90"/>peccatum regis interdicitur totus populus
+            re<lb ed="#V" n="91" break="no"/>gni, aut propter delictum domini totus
+            popu<lb ed="#V" n="92" break="no"/>Ius ciuitatis, vel castri. Speciale autem est cum
+            <lb ed="#V" n="93"/>interdicitur aliqua persona, vel personae eiu ita
+            <lb ed="#V" n="94"/>tis. Quare hoc imponi potest propter peccata
+            <lb ed="#V" n="95"/>ipsarum personarum, quae nominatim
+            interdi<lb ed="#V" n="96" break="no"/>cuntur. Quae quidem poena est minor, quatt
+            <lb ed="#V" n="97"/>sententia excommunicationis, nam minor
+            pe<lb ed="#V" n="98" break="no"/>na est arceri a sacris tantum audiendis, quam
+            <lb ed="#V" n="99"/>priuari suffragiis ecclesiae, &amp; conuictu fidelium.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e595">
+            <lb ed="#V" n="100"/>Quocirca episcopis saepe Pontifex prius
+            praeci<lb ed="#V" n="101" break="no"/>pit sub comminatione, vt arceantur ab
+            ingres<lb ed="#V" n="102" break="no"/>su ecclesiae, quam sub comminatione
+            excom<lb ed="#V" n="103" break="no"/>municationis. De illis au em qui
+            interdice<lb ed="#V" n="104" break="no"/>re possunt subiungitur secunda conclusio.
+            Om<lb ed="#V" n="105" break="no"/>nes praelati ecclesiarum cathedralium, aut
+            col<lb ed="#V" n="106" break="no"/>legiatarum: nempe, &amp; episcopi, &amp; abbates, qui
+            <lb ed="#V" n="107"/>praesunt, collegiatis ecclesiis, possunt
+            interdi<lb ed="#V" n="108" break="no"/>cere, tam personas, quam locum: quia habent
+            <lb ed="#V" n="109"/>iurisdictionem ordinariam, vt notatur in
+            ca<lb ed="#V" n="110" break="no"/>Cum inter. de consuetud. &amp; in c. Cum ab
+            eccle<lb ed="#V" n="111" break="no"/>siarum. de officio ordin. Pariter concilium
+            ge<lb ed="#V" n="112" break="no"/>nerale, &amp; capitulum sede vacante. Minores
+            <lb ed="#V" n="113"/>autem praelati, qui excommunicare possunt,
+            <lb ed="#V" n="114"/>vt praelati religionum, eadem ratione possunt
+            <lb ed="#V" n="115"/>interdicere subditos: id est, ab audiendis
+            diui<lb ed="#V" n="116" break="no"/>nis cohibere, vt ex eod cap. Cum ab
+            ecclesia<lb ed="#V" n="117" break="no"/>rum. colligitur: quia hoc minus est quam
+            ex<lb ed="#V" n="118" break="no"/>communicare. Interdicere autem ecclesiam,
+            <lb ed="#V" n="119"/>vel locum non est in consuetudine, nisi habeant
+            <lb ed="#V" n="120"/>iurisdictionem in oppidum aliquod vel castrum.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e643">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Ad interdictum
+            requiri<lb ed="#V" n="122" break="no"/>tur causa eademque grauis, &amp; digna: nam
+            cer<lb ed="#V" n="123" break="no"/>te locus, &amp; populus non est nisi grauissima de
+            <lb ed="#V" n="124"/>causa interdicendus, nec quaecunque sufficit,
+            <lb ed="#V" n="125"/>quae ad excommunicandum satis esset. Nam
+            <lb ed="#V" n="126"/>excommunicatio fertur contra singularem per
+            <pb ed="#V" n="407-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>sonam, interdidtum vero in damnum populi
+            <lb ed="#V" n="2"/>citra eius culpam. Imo interdictum quamuis
+            <lb ed="#V" n="3"/>ex vna parte ad terrorem
+            excommunicato<lb ed="#V" n="4" break="no"/>rum conducat, ex altera tamen in periculum
+            <lb ed="#V" n="5"/>diuini cultus vergit, pot shmum si sit
+            proli<lb ed="#V" n="6" break="no"/>xum: nam tune non solum populus
+            desuc<lb ed="#V" n="7" break="no"/>tudine frequentandi diuina officia, affectum
+            <lb ed="#V" n="8"/>eorum, &amp; icasum perdit, verum etiam &amp;
+            cle<lb ed="#V" n="9" break="no"/>rus ipse remistior fit, &amp; ignauior ad eadem
+            di<lb ed="#V" n="10" break="no"/>sina celebranda. Qua vtique ratione, &amp;
+            diui<lb ed="#V" n="11" break="no"/>na religio detrimentum patitur, &amp; populus
+            so<lb ed="#V" n="12" break="no"/>let in moribus syluescere. Vnde Innoc. &amp;
+            Ho<lb ed="#V" n="13" break="no"/>stiens. super. c. Q uaesiuit, de iis quae fiunt a
+            ma<lb ed="#V" n="14" break="no"/>iori parte capit, sentiunt sententiam interdicti
+            <lb ed="#V" n="15"/>non esse serendam ob delictum particularis
+            per<lb ed="#V" n="16" break="no"/>sonae, sed vniuersitatis, nisi sit dominus loci,
+            <lb ed="#V" n="17"/>vt. c. Non est vobis. de sponsa. Et Bonifac.
+            <lb ed="#V" n="18"/>ectauus in extrauag. Prouide, sanxit, ne pro
+            <lb ed="#V" n="19"/>debito pecuniario, vel cuiusuis pecuniae
+            quan<lb ed="#V" n="20" break="no"/>ritate possit iudex ordinatis, vel delegata po
+            <lb ed="#V" n="21"/>restate locum, vel populum interdicere. Secus,
+            <lb ed="#V" n="22"/>vt ait Archidia. de interdicto singularis
+            perso<lb ed="#V" n="23" break="no"/>nae. Non autem saltem in aliquibus locis
+            Hispa<lb ed="#V" n="24" break="no"/>niae solet ciuitas pro exigua causa
+            pecuniaria<lb ed="#V" n="25" break="no"/>interdicto obnubilari, quod profecto
+            aullate<lb ed="#V" n="26" break="no"/>nus esler ferendum. Putant enim illa ratione
+            ec<lb ed="#V" n="27" break="no"/>clesiastici iudices suam authoritatem asserere,
+            <lb ed="#V" n="28"/>&amp; tamen praeterquam, quod grauissimum dant
+            po<lb ed="#V" n="29" break="no"/>palo damnum, &amp; iniuriam grandem Irrogant,
+            <lb ed="#V" n="30"/>sandem autho itatem extenuant, quae hac
+            ra<lb ed="#V" n="31" break="no"/>uone indies mino is babetur. In abis
+            narioni<lb ed="#V" n="32" break="no"/>bus vix vno seculo interdictum vaum auditue,
+            <lb ed="#V" n="33"/>in Hispania vero creberrima videntur. Atqui
+            <lb ed="#V" n="34"/>solebat mos priscus vigere, vt posito
+            interdi<lb ed="#V" n="35" break="no"/>co, personae excommunicatae intra triduum vr
+            <lb ed="#V" n="36"/>be pellerentur, vt cessaret, nunc vero temporis
+            <lb ed="#V" n="37"/>nulla huius Christiani moris habetur ratio.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e744">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Debet praeterea, &amp; monitione canonica
+            ex<lb ed="#V" n="39" break="no"/>communicatus praemoneri in scriptis, vt cap.
+            <lb ed="#V" n="40"/>Cam medicinalis. de sentent, excom. libr. 6.
+            <lb ed="#V" n="41"/>iubetur. Forma autem sententiae est, talem
+            po<lb ed="#V" n="42" break="no"/>pulum, aut locum interdicto ecclesiastico
+            super<lb ed="#V" n="43" break="no"/>ponimus, de verb. signi. cap. Cum in
+            parti<lb ed="#V" n="44" break="no"/>bus. &amp; de ofticio delegati. cap. Sanz. in 2.
+            <lb ed="#V" n="45"/>Estque notandum, quod post concilium Con
+            <lb ed="#V" n="46"/>stannemo interdictum seruare tenetur siue a
+            <lb ed="#V" n="47"/>iure siue a iudice positum, nisi aduersus certum
+            <lb ed="#V" n="48"/>locum, aut contra certam personam fuerit
+            <lb ed="#V" n="49"/>enunciatum. Sufficit autem interdictum
+            eccle<lb ed="#V" n="50" break="no"/>tae matrici intimari, quod quidem ipsa scruan
+            <lb ed="#V" n="51"/>e, &amp; reliquae omnes ecclesiae seruare tenentur.
+            <lb ed="#V" n="52"/>Et haec de interdicto, quod ab homine
+            de<lb ed="#V" n="53" break="no"/>cernitur. Nam sunt multi casus, in quibus, &amp;
+            <lb ed="#V" n="54"/>ipso iure decretum est. Ciuitas enim vbi Papa
+            <lb ed="#V" n="55"/>moritur, si non illico ad elect onem seruatis
+            <lb ed="#V" n="56"/>iuris conditionibus procedatur, eo ipso
+            inter<lb ed="#V" n="57" break="no"/>dicto subiicitur. cap. Vbi periculum. de
+            de<lb ed="#V" n="58" break="no"/>ctio. libr. 6. Item quando vniuersitas ciurtatis
+            <lb ed="#V" n="59"/>ab ecclesiis, vel ecclesiasticis personis
+            peda<lb ed="#V" n="60" break="no"/>gia, vel alia tributa exigit, vt cap.
+            Quanquam<lb ed="#V" n="61" break="no"/>de censib. lib. 6. Et in multis aliis casibuz, quoz
+            <lb ed="#V" n="62"/>Syluest. verb. Interdidum. 4. refert.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e802">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Atqui illud, quod a indice decernitur, ab
+            co<cb ed="#V" n="b"/><lb ed="#V" n="64" break="no"/>dem est tollendum, &amp; relaxandum, imo &amp; ids
+            <lb ed="#V" n="65"/>iudex potest illud suspendere, vel in tota
+            vr<lb ed="#V" n="66" break="no"/>be, vel in aliqua ecclesia, vel per diem, vel
+            <lb ed="#V" n="67"/>per aliud tempus, causa alicuius officii celebrum
+            <lb ed="#V" n="68"/>di, aut defuncti sepeliendi, aut alia legitima, vt
+            <lb ed="#V" n="69"/>cum Innocentio, &amp; Hostien. contra Bernard.
+            <lb ed="#V" n="70"/>ait Syluest. verb. Interdictum. 3. 5. 8.
+            <lb ed="#V" n="71"/>Qui n vero quantum est ex tenore iuris
+            viden<lb ed="#V" n="72" break="no"/>tur mterdicta iure posita cessante causa, &amp;
+            <lb ed="#V" n="73"/>facta satisfactione per ordinarium posse tolli;
+            <lb ed="#V" n="74"/>quoniam interdicta iure non reseruantur
+            Pa<lb ed="#V" n="75" break="no"/>pe sicut excommunicationes. Si autem
+            alicu<lb ed="#V" n="76" break="no"/>bi rescruetur, standum est verbis iuris.
+            Suspen<lb ed="#V" n="77" break="no"/>di autem manente causa, aut non facta
+            satis<lb ed="#V" n="78" break="no"/>factione per nullum, nisi per summum
+            Pon<lb ed="#V" n="79" break="no"/>tificem possunt.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e844">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec, &amp; de natura, &amp; effectibus
+            interdi<lb ed="#V" n="81" break="no"/>di, adhibetur quarta conclusio. Effectus &amp;
+            natu<lb ed="#V" n="82" break="no"/>ra interdicti est trina prohibitio: scilicet,
+            dini<lb ed="#V" n="83" break="no"/>nis inceresse, &amp; certa suscipere sacramenta, &amp; in
+            <lb ed="#V" n="84"/>loco sacro sepeliri. Enimuero antiquitus fere
+            <lb ed="#V" n="85"/>nihil interdictum a cessacione disserebat: nam
+            <lb ed="#V" n="86"/>cum tempore interdicti interesse sacris non
+            lice<lb ed="#V" n="87" break="no"/>ret, clerus iple ab eis celebrandis omnino
+            ab<lb ed="#V" n="88" break="no"/>Rinebat, vt colligitur ex cap. Non est vobis,
+            <lb ed="#V" n="89"/>de sponsalib. &amp; capit. Quod in te. de
+            poeni<lb ed="#V" n="90" break="no"/>tent. &amp; remissio. sed semel in hebdomada
+            cau<lb ed="#V" n="91" break="no"/>sa conficiendi sacramenti celebrari
+            permitte<lb ed="#V" n="92" break="no"/>batur. de sentent. excommu. capit.
+            Permitui<lb ed="#V" n="93" break="no"/>mus.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e878">
+            At vero Bonifacius octauus capit. Alma
+            <lb ed="#V" n="94"/>mater. referens quemadmodum antiquitus
+            <lb ed="#V" n="95"/>tempore interdidi nulla celebrabaatur
+            offi<lb ed="#V" n="96" break="no"/>cia, &amp; subdens, quod ex districtione
+            huius<lb ed="#V" n="97" break="no"/>modi statutorum, decresceret deuotio populi,
+            <lb ed="#V" n="98"/>pullularent haereses, &amp; infinita pericula
+            ani<lb ed="#V" n="99" break="no"/>marum inturgerent, &amp; ecclesiis sine earum
+            cul<lb ed="#V" n="100" break="no"/>pa debita obsequia sub traherentur, concestit,
+            <lb ed="#V" n="101"/>vt tempore interdicti siue ab homine, siue a
+            <lb ed="#V" n="102"/>iure prolati possent homines non solum in
+            ar<lb ed="#V" n="103" break="no"/>ticulo mortis, sed etiam sani quoties vellent
+            sa<lb ed="#V" n="104" break="no"/>cramentum poenitentie suscipere, dum tamen
+            <lb ed="#V" n="105"/>non essent excommunicati, qui quidem, praeter
+            <lb ed="#V" n="106"/>quam in articulo mortis, ad sacramenta non
+            <lb ed="#V" n="107"/>admittuntur. Et nisi essent illi, qui interdicto
+            <lb ed="#V" n="108"/>causam dederant. Secundo concestit, vt
+            exclu<lb ed="#V" n="109" break="no"/>sis interdictis, &amp; excommunicatis, quotidie
+            di<lb ed="#V" n="110" break="no"/>uma officia submissa voce, ianuis clausis, non
+            <lb ed="#V" n="111"/>pulsatis campanis celebrarentur. Tertio,
+            vr<lb ed="#V" n="112" break="no"/>in die natalis Domini, paschae, &amp;
+            penteco<lb ed="#V" n="113" break="no"/>stes, &amp; assumptionis Beatae virginis
+            pulsatis<lb ed="#V" n="114" break="no"/>campanis, apertis ianuis, alta voce eadem
+            offi<lb ed="#V" n="115" break="no"/>cia solenniter fierent. Iure autem antiquo
+            per<lb ed="#V" n="116" break="no"/>mittebatur baptismus &amp; poenitentia
+            morien<lb ed="#V" n="117" break="no"/>tium, &amp; viaticum, cap. Non est vobis de
+            spo<lb ed="#V" n="118" break="no"/>salibus &amp; confirmatio in fronte, vt cap.
+            Re<lb ed="#V" n="119" break="no"/>sponso. de sentem. excom Festa autem illa
+            <lb ed="#V" n="120"/>quatuor solennia incipiunt a primis vesperis,
+            <lb ed="#V" n="121"/>sed festum pasthatis a missa vigilix, saltem ab
+            <lb ed="#V" n="122"/>initio Gloriae, quando pulsantar campaaz,
+            <lb ed="#V" n="123"/>fniuntur tamca in vltimo completorio
+            vlti<lb ed="#V" n="124" break="no"/>mi diei paschatis, aut diei assumptionis. Haud
+            <lb ed="#V" n="125"/>tamen licet in iisdem festiutatibus
+            saera<lb ed="#V" n="126" break="no"/>mentum eucharistiae suscipere, nisi ab his.
+            <pb ed="#V" n="407-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>qui priuilegium habent, quia hoc in dicto c.
+            <lb ed="#V" n="2"/>Almi mater. non conceditur. Hoc autem sunt
+            <lb ed="#V" n="3"/>qui dubitant, vtrum cum priuilegiatus sumit
+            <lb ed="#V" n="4"/>eucharistiam, possit populus interesse, eo quod
+            <lb ed="#V" n="5"/>illud expresse non concedatur.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e968">
+            At vero cum
+            <lb ed="#V" n="6"/>populo concedatur tunc publice interesse
+            sa<lb ed="#V" n="7" break="no"/>crificio missae, non est cur dubitetur, quin
+            li<lb ed="#V" n="8" break="no"/>ceat interesse sumptioni eucharistiae, cum non
+            <lb ed="#V" n="9"/>sit nisi pars sacrificii, Potest, &amp; die
+            assumptio<lb ed="#V" n="10" break="no"/>nis virginis benedictio coniugum solennis
+            sie<lb ed="#V" n="11" break="no"/>ri, quia illud non est sacramentum. Imo &amp; de
+            <lb ed="#V" n="12"/>fundi solenniter sepeliri, vt at Syluester verb.
+            <lb ed="#V" n="13"/>—Interdictum. 5. paragr. 4,
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e988">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Igitur extra illa festa trinus est interdidti
+            es<lb ed="#V" n="15" break="no"/>sectus, vt conclusio asserit. Primus. scilicet quod
+            ne<lb ed="#V" n="16" break="no"/>mo audire sacra valet, nisi clerici, etiam
+            pri<lb ed="#V" n="17" break="no"/>mae tonsurae. Nisi sint coniugati: nam illi
+            om<lb ed="#V" n="18" break="no"/>nia priuilegia clericalia amittunt, vt habetur
+            <lb ed="#V" n="19"/>cap. Ioannes. de clericis coniugatis. praeter
+            <lb ed="#V" n="20"/>duo, vt Bouifacius decreuit cap. vnico, codem
+            <lb ed="#V" n="21"/>titulo libr. 6. Nam si tonsuras deferant,
+            gau<lb ed="#V" n="22" break="no"/>dent priuilegio canonis. Si quis suadente
+            dia<lb ed="#V" n="23" break="no"/>bolo. &amp; ne conueniri debeant coram iudice
+            <lb ed="#V" n="24"/>seculari. Sed praesertim priuilegium audiendi
+            <lb ed="#V" n="25"/>sacra tempore interdicti perdunt: quia iam non
+            <lb ed="#V" n="26"/>sunt altaris ministri, neque ecclesiae. Possunt
+            <lb ed="#V" n="27"/>etiam audire sacra quicunque per pontificis di
+            <lb ed="#V" n="28"/>plomata sunt priuilegiati. Et qui huiusmodi
+            <lb ed="#V" n="29"/>priuilegium habet, potest familiam suam,
+            <lb ed="#V" n="30"/>quae eum comitatur, in ecclesiam secum
+            indu<lb ed="#V" n="31" break="no"/>cere, iuxta concestionem eiusdem Bonifacii
+            <lb ed="#V" n="32"/>c. Licet vobis de priuileg. libr. 6. Nisi vel
+            cau<lb ed="#V" n="33" break="no"/>sam dederint interdicti, vel in fraudem hanc
+            <lb ed="#V" n="34"/>ob causam fuerint in eandem familiam
+            assum<lb ed="#V" n="35" break="no"/>pti. c. vlt. de verb sign. lib. 6.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1039">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Adde hic quod supra dist. 13. q. 2. articu. 1. in
+            <lb ed="#V" n="37"/>ter explicandum praeceptum audiendi missam
+            <lb ed="#V" n="38"/>diebus festis diximus: nempe, quod
+            priuile<lb ed="#V" n="39" break="no"/>giati non excusantur tempore interdicti
+            audi<lb ed="#V" n="40" break="no"/>re sacra die lesto. Non quod priuilegium eos
+            <lb ed="#V" n="41"/>per se obliget, sed praeceptum audiendi
+            mis<lb ed="#V" n="42" break="no"/>sam obligat omni tempore omnes audire
+            po<lb ed="#V" n="43" break="no"/>tentes. Secundus effectus interdicti est, quia nec
+            <lb ed="#V" n="44"/>possunt suscipi sacramenta ordinum aut
+            extre<lb ed="#V" n="45" break="no"/>me vndtionis, vt notant doctores super cap. Re
+            <lb ed="#V" n="46"/>sponso. de sent. excomm.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1066">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Tertius, quia nec defuncti gaudere possunt
+            <lb ed="#V" n="48"/>ecclesiastica sepultura, praeter clericos, vt cap.
+            <lb ed="#V" n="49"/>Quod in te de poenit. &amp; remist. Et quamuis illic
+            <lb ed="#V" n="50"/>addatur, quod clerici sepeliantur sine solennitate,
+            <lb ed="#V" n="51"/>&amp; cum silentio, iam vero hodie, vt ait Syl. verb.
+            <lb ed="#V" n="52"/>Interdictum. 5. paragr. 1o. conceditur vt missa
+            <lb ed="#V" n="53"/>&amp; officium funeris cum moderamine capituli.
+            <lb ed="#V" n="54"/>Alma mater, celebretur. Ad haec de
+            violan<lb ed="#V" n="55" break="no"/>tibus interdictum distinguendum est inter
+            cle<lb ed="#V" n="56" break="no"/>ricos &amp; laicos: nam de clericis subnectitur
+            quin<lb ed="#V" n="57" break="no"/>ta conclusio. Clerici interdictum violantes
+            pec<lb ed="#V" n="58" break="no"/>cant mortaliter, fiuntque irregulares, &amp; vt verbis
+            <lb ed="#V" n="59"/>iuris vtamur ineligibiles &amp; impostulabiles. Ita
+            <lb ed="#V" n="60"/>que nec eligere valent, nec eligi, nec postulari,
+            <lb ed="#V" n="61"/>suntque suspensi ab officio &amp; beneficio. Prima
+            <lb ed="#V" n="62"/>pars, licet eam concedere renuat Caie. in
+            sum<lb ed="#V" n="63" break="no"/>ma verb. Iaterdictum. nihilominus vera
+            pro<cb ed="#V" n="b"/><lb ed="#V" n="64" break="no"/>fecto censenda est. Et probatur, quis
+            manda<lb ed="#V" n="65" break="no"/>tum interdicti imponitur proprie clericis
+            se<lb ed="#V" n="66" break="no"/>cundum antiquum ius, vt non celebrent, &amp;
+            se<lb ed="#V" n="67" break="no"/>cundum ius nouum, vt non celebrent nisi
+            iu<lb ed="#V" n="68" break="no"/>xta tenorem capituli. Alma mater. excluso
+            po<lb ed="#V" n="69" break="no"/>pulo, clausis ianuis, &amp;c, &amp; cum praeceptum
+            <lb ed="#V" n="70"/>sit de re graui, fit consequens, vt non
+            obtempe<lb ed="#V" n="71" break="no"/>rantes lethaliter delinquant.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1125">
+            Secundo id
+            con<lb ed="#V" n="72" break="no"/>firmatur ex poenarum grauitate, quae
+            violato<lb ed="#V" n="73" break="no"/>ribus iure decernuntur, vt irregularitatis &amp;
+            a<lb ed="#V" n="74" break="no"/>liae: tam graui enim censura non plectuntur
+            <lb ed="#V" n="75"/>nisi mortaliter delinquentes. Quod autem tria
+            <lb ed="#V" n="76"/>illa poenarum genera incurrant, probatur, cas
+            <lb ed="#V" n="77"/>Is qui. capit. Is cui. de sentent. excommuuic.
+            <lb ed="#V" n="78"/>lib. 6. &amp; cap. Cum aeterni tribunal de sent. &amp; re
+            <lb ed="#V" n="79"/>iudi. cod. lib. &amp; cap. i. de postulat. praelatorum.
+            <lb ed="#V" n="80"/>Sed quod sint suspensi officio, &amp; beneficio
+            pro<lb ed="#V" n="81" break="no"/>batur ex cap. Tanta. de excessib. praelator.
+            <lb ed="#V" n="82"/>Imo sunt beneficiis expoliandi, vt patet
+            cap<lb ed="#V" n="83" break="no"/>Postulastis. de clerico excommunicato. Ate
+            <lb ed="#V" n="84"/>qui si sit religiosus, &amp; sciens matricem
+            eccle<lb ed="#V" n="85" break="no"/>siam interdictum seruare, &amp; non seruat, est
+            ex<lb ed="#V" n="86" break="no"/>communicatus, per clem. Ex frequentibus, de
+            <lb ed="#V" n="87"/>sentent, excommunicatio. Et est notandum,
+            <lb ed="#V" n="88"/>quod clericus dupliciter est interdicti
+            viola<lb ed="#V" n="89" break="no"/>tor: scilicet, vel dum ipse est interdictus, tunc
+            <lb ed="#V" n="90"/>enim oullibi, vt dictum est, officia sacrorum
+            <lb ed="#V" n="91"/>ordinum exercere potest, &amp; si decedat
+            interdi<lb ed="#V" n="92" break="no"/>cus, caret ecclesiastica sepulturs, vt in dicto
+            <lb ed="#V" n="93"/>cap. Is cui. habetur.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1175">
+            Secundo, si locus sit
+            in<lb ed="#V" n="94" break="no"/>terdictus, licet clericus ipse non sit interdictus,
+            <lb ed="#V" n="95"/>exercendo ordines in eodem loco, violat inter
+            <lb ed="#V" n="96"/>dictum. Sunt tamen notanda verba
+            capitulo<lb ed="#V" n="97" break="no"/>rum irregularitatem decernentium, quia non
+            <lb ed="#V" n="98"/>loquuntur nisi de clericis, qui sunt in sacris, &amp;
+            <lb ed="#V" n="99"/>celebrant, vel officia diuinorum ordinum
+            exe<lb ed="#V" n="100" break="no"/>quuntur. Quare licet religiosus, qui non est
+            <lb ed="#V" n="101"/>in sacris, &amp; secularis, &amp; monialis solenniter
+            <lb ed="#V" n="102"/>in ecclesia canant, non fiunt irregulares, vt non
+            <lb ed="#V" n="103"/>possint ad ordines sacros promoueri, sunt
+            ta<lb ed="#V" n="104" break="no"/>men aliter puniendi in aliquod arctius
+            mona<lb ed="#V" n="105" break="no"/>sterium intrusi, vt eodem cap. Poslulastis,
+            <lb ed="#V" n="106"/>sancitur. Nam &amp; moniales &amp; religiosi non
+            cle<lb ed="#V" n="107" break="no"/>rici nomine clericorum hoc casu
+            intelligun<lb ed="#V" n="108" break="no"/>tur, quibus incumbit diuina officia
+            solenni<lb ed="#V" n="109" break="no"/>ter facere, vt censeantur violatores interdicti,
+            <lb ed="#V" n="110"/>non autem quantum ad irregularitatem.
+            Qua<lb ed="#V" n="111" break="no"/>propter simplex clericus primae tonsurae, imo
+            <lb ed="#V" n="112"/>qui minoribus ordinibus initiati sunt, (vt
+            Syl<lb ed="#V" n="113" break="no"/>uester contra quosdam Canonistas cum
+            theo<lb ed="#V" n="114" break="no"/>logis sentit, verb. Interdictum. 5. paragr. 6.)
+            <lb ed="#V" n="115"/>quamuis solenniter in ecclesia canant, &amp; sua
+            mu<lb ed="#V" n="116" break="no"/>nera exerceant deferendo cereos, aut legendo,
+            <lb ed="#V" n="117"/>&amp; agendo ea, quae sunt sui muneris, non fiunt
+            <lb ed="#V" n="118"/>irregulares, vt non possint ad maiores ordines
+            <lb ed="#V" n="119"/>promoueri: quia prima tonsura, &amp; minores
+            <lb ed="#V" n="120"/>ordines non sunt ordines sacri, sed
+            dispositio<lb ed="#V" n="121" break="no"/>nes ad illos.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1239">
+            Et ideo non est eis matrimonium
+            <lb ed="#V" n="122"/>interdicum. Q uinuero quamuis presbyteri
+            <lb ed="#V" n="123"/>aliqua munera exerceant in ecclesia
+            tempo<lb ed="#V" n="124" break="no"/>re interdicti, quae quidem munera non sunt
+            <lb ed="#V" n="125"/>propria sacrorum ordinum, sed possunt per
+            lai<lb ed="#V" n="126" break="no"/>cum exerceri, vt responsorium cauere, vel
+            Psal<pb ed="#V" n="408-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>mum, non ideo fiunt iregulares, ve cum
+            Pa<lb ed="#V" n="2" break="no"/>normit ano ait ibidem Syluester. Vnde
+            con<lb ed="#V" n="3" break="no"/>eluditur regula, illos tantum clericos
+            irregula<lb ed="#V" n="4" break="no"/>ritatem incurrere, qui sunt in sacris, vt
+            subdia<lb ed="#V" n="5" break="no"/>coni &amp; superiores, &amp; exercent aliquod
+            offi<lb ed="#V" n="6" break="no"/>cium, quod est ordini annexum. Imo
+            quan<lb ed="#V" n="7" break="no"/>uis subdiaconus sine apparatu epistolam
+            di<lb ed="#V" n="8" break="no"/>ceret, non fieret irregularis: quia illam illo
+            <lb ed="#V" n="9"/>pado laico dicere permittitur, secus si cum
+            <lb ed="#V" n="10"/>apparatu tanquam subdiaconus eam diceres.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1276">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> At vero de laicis interdictum co modo
+            vio<lb ed="#V" n="12" break="no"/>lantibus, quod ad audiendum sacrum, vel alia
+            <lb ed="#V" n="13"/>diuina officia sese ingerunt grauius est
+            du<lb ed="#V" n="14" break="no"/>bium, vtrum mortaliter peccent. Nam quod
+            <lb ed="#V" n="15"/>nullam iuris poenam incurrant vt certissimum
+            <lb ed="#V" n="16"/>supponitur, est tamen argumentum, quod
+            pec<lb ed="#V" n="17" break="no"/>cent, &amp; quidem mortaliter: nam de
+            excom<lb ed="#V" n="18" break="no"/>manicatione diximus, quod non solum
+            ex<lb ed="#V" n="19" break="no"/>communicati peccant communicando cum
+            <lb ed="#V" n="20"/>aliis, verum &amp; alii communicando enm
+            ip<lb ed="#V" n="21" break="no"/>sis: ergo aequali ratione non solum clerus
+            vio<lb ed="#V" n="22" break="no"/>lat interdictum diuina coram populo
+            crle<lb ed="#V" n="23" break="no"/>brando, sed &amp; populus insinuando se in
+            ecele<lb ed="#V" n="24" break="no"/>siam, vel per valuarum rimas audiendo
+            di<lb ed="#V" n="25" break="no"/>uina, &amp; adorando sacramentum. Accedit &amp;
+            <lb ed="#V" n="26"/>autoritas Innocentii &amp; Archidiaconi, quos in
+            <lb ed="#V" n="27"/>candem sententiam citat Syluester verb. Inter
+            <lb ed="#V" n="28"/>dictum. 6. S. 7. Nihilominus tanquam
+            pro<lb ed="#V" n="29" break="no"/>babilior, &amp; fortasse certa subiungitur sexta
+            <lb ed="#V" n="30"/>conclusio. Laicus, si sit totus populus, vel
+            <lb ed="#V" n="31"/>ipse interdictus, mortaliter peccat ingerendo
+            <lb ed="#V" n="32"/>se diuinis officiis audiendis: li tamen ipse non
+            <lb ed="#V" n="33"/>sit interdictus, sed solus locus, non peccat
+            <lb ed="#V" n="34"/>ingerendo se, saltem mortaliter, nisi
+            ali<lb ed="#V" n="35" break="no"/>quod violentiae genus faciat', vt se ingerat, vel
+            <lb ed="#V" n="36"/>clericis eum expellentibus non obtemperet,
+            <lb ed="#V" n="37"/>Prima pars liquida est: nam populum vel
+            ali<lb ed="#V" n="38" break="no"/>quos ciues interdicere est eis inhibere ne
+            diui<lb ed="#V" n="39" break="no"/>na officia audiant, &amp; ideo si non sint ecclesiae
+            <lb ed="#V" n="40"/>audientes, cum sit res grauis, certum est eos
+            <lb ed="#V" n="41"/>peccare mortaliter. Secunda vero pars est
+            sen<lb ed="#V" n="42" break="no"/>tentia Syluest. loco citato, vbi ait, quod nisi
+            <lb ed="#V" n="43"/>sese ex contemptu ingerant, nihil faciendo
+            ec<lb ed="#V" n="44" break="no"/>clesiae interdictum vel autoritatem, non
+            pec<lb ed="#V" n="45" break="no"/>cant mortaliter. Sed &amp; Caietanus verb.
+            In<lb ed="#V" n="46" break="no"/>terdictum. candem sententiam asseuerantius
+            <lb ed="#V" n="47"/>affirmat, dicens, quod violatio interdicti
+            so<lb ed="#V" n="48" break="no"/>lum est clericorum. Et ratio, quae id suadere,
+            <lb ed="#V" n="49"/>nescio an persuadere videtur, est quod
+            quan<lb ed="#V" n="50" break="no"/>do solus locus interdicitur, mandatum iudicis
+            <lb ed="#V" n="51"/>non dirioitur ad laicos, neque illis intimatur,
+            <lb ed="#V" n="52"/>sed tantum ad clericos, quibus praecipitur, vt
+            <lb ed="#V" n="53"/>interdictum seruent. Et pariter religiosis ne
+            <lb ed="#V" n="54"/>ianuas perforent, aut fenestras faciant, per
+            <lb ed="#V" n="55"/>quas seculares possint diuina videre, vel
+            au<lb ed="#V" n="56" break="no"/>dire, vt clement. 1. de sentent.
+            excommuni<lb ed="#V" n="57" break="no"/>catio. illis ergo incumbit a diuinis populum
+            <lb ed="#V" n="58"/>arcere, quibus laici, cum ab ipsis
+            expellun<lb ed="#V" n="59" break="no"/>tur, parere tenentur. Alioqui si contemptus
+            <lb ed="#V" n="60"/>absis &amp; scandalum, certe non videntur
+            morta<lb ed="#V" n="61" break="no"/>liter peccare, licet se ingerant, sed solum esset
+            <lb ed="#V" n="62"/>quaedam venialis culpa, propterea, quod
+            inter<lb ed="#V" n="63" break="no"/>pretatiue faciunt contra clericorum
+            inten<cb ed="#V" n="b"/><lb ed="#V" n="64" break="no"/>tionem.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1398">
+            Atqui, vt ibidem addit Caietauus, qui
+            <lb ed="#V" n="65"/>uis dum diuina sumus, audientes interdictus
+            <lb ed="#V" n="66"/>ecclesiam intraret; non tenemur eum vitare,
+            <lb ed="#V" n="67"/>quia non iubemur non participare cum
+            inter<lb ed="#V" n="68" break="no"/>dictis, sed solum clerici tenentur a sacris eos
+            <lb ed="#V" n="69"/>elicere. Ad argumentum ergo contrariae
+            par<lb ed="#V" n="70" break="no"/>tis respondetur, non esse idem de
+            excommu<lb ed="#V" n="71" break="no"/>nicatis omnes prohibentur communicare,
+            om<lb ed="#V" n="72" break="no"/>nibusque imponitur poena maioris, vel
+            mino<lb ed="#V" n="73" break="no"/>ris excommunicanonis si cum illis communi
+            <lb ed="#V" n="74"/>cent: sed in interdicto soli clerici plectuntur,
+            <lb ed="#V" n="75"/>nisi illud seruent: quare illis solis videtur
+            pr<lb ed="#V" n="76" break="no"/>ceptum impositum. Clementina vero Grauis
+            <lb ed="#V" n="77"/>de sententia excommunicatio.. quam fautores
+            <lb ed="#V" n="78"/>contrariae opinionis pro se asserunt, nihil
+            <lb ed="#V" n="79"/>eis suffragatur: quoniam illic non habetur
+            <lb ed="#V" n="80"/>sermo de laicis qui tempore interdicti ingerunt
+            <lb ed="#V" n="81"/>se sacris, sed de illis dominis qui eo tempore
+            <lb ed="#V" n="82"/>missas, &amp; diuina officia in ecclesijs p-blice, &amp;
+            <lb ed="#V" n="83"/>solenniter faciunt celebrari, aliosque
+            conuo<lb ed="#V" n="84" break="no"/>cant, imo compellunt, vt eisdem sacris
+            inter<lb ed="#V" n="85" break="no"/>sint, quos quidem non est dubium mortaliter,
+            <lb ed="#V" n="86"/>&amp; grauissime peccare, qui ideo ob id peccatum
+            <lb ed="#V" n="87"/>illic excommunicantur. In horum ergo
+            con<lb ed="#V" n="88" break="no"/>sequentiam non possunt adduci qui
+            simplici<lb ed="#V" n="89" break="no"/>ter se sacris ingerunt.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1455">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Primum igitur argumentum iam supra
+            so<lb ed="#V" n="91" break="no"/>lutum est, conceditur nanque neminem nisi pro
+            <lb ed="#V" n="92"/>sua culpa puniendum, tamen quando populus
+            <lb ed="#V" n="93"/>interdicitur sacris pro sola culpa ex
+            communi<lb ed="#V" n="94" break="no"/>cati, non punitur populus, sed
+            excommuni<lb ed="#V" n="95" break="no"/>catus ipse in populo. Sicuti dum propter
+            cul<lb ed="#V" n="96" break="no"/>pam patris soboles perdit nobilitatem, non
+            pu<lb ed="#V" n="97" break="no"/>nitur soboles, licet damnum patiatur, sed
+            pa<lb ed="#V" n="98" break="no"/>ter sobolis.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1478">
+            Ad secundum vero respondetur,
+            <lb ed="#V" n="99"/>quod etsi aliqua detrimenta ex interdictio
+            se<lb ed="#V" n="100" break="no"/>quantur in diuino cultu, &amp; deuotione populi,
+            <lb ed="#V" n="101"/>recompensantur tamen per necessitatem
+            defen<lb ed="#V" n="102" break="no"/>dendi autoritatem ecclesiasticam. Dum tamen,
+            <lb ed="#V" n="103"/>vt diximus, modus adhibeatur, ne vel sine
+            vr<lb ed="#V" n="104" break="no"/>gentistma causa interdictam ponatur, vel tantum
+            <lb ed="#V" n="105"/>duret, quod in populo diuinorum sensus tepescat.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3xxa2-Dd1e1497">
+          <head xml:id="ddsliv-a3xxa2-Hd1e1499">Articulus 2</head>
+          <head xml:id="ddsliv-a3xxa2-Hd1e1501" type="question-title">Utrum cessatio a divinis sit licita</head>
+          <p xml:id="ddsliv-a3xxa2-d1e1504">
+            <lb ed="#V" n="106"/>ARTICVLVS. I1.
+            <lb ed="#V" n="107"/>Vtrion cessatio a diuinis sit licita.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1511">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="initial"/> Ecundo quaeritur de cessatio
+            <lb ed="#V" n="109"/>ne, &amp; arguitur, quod non
+            <lb ed="#V" n="110"/>fit licita. Diuina officia
+            ce<lb ed="#V" n="111" break="no"/>lebrari est de iure diuino, ac
+            <lb ed="#V" n="112"/>potissimum missam, quae, vt
+            <lb ed="#V" n="113"/>supra diximus, est proprium
+            <lb ed="#V" n="114"/>Christianorum sacrificium:
+            <lb ed="#V" n="115"/>per nullum autem ius
+            hu<lb ed="#V" n="116" break="no"/>manum derogatur diuinum: ergo nulla de
+            <lb ed="#V" n="117"/>causa cessatio a diuinis est licita. In
+            contra<lb ed="#V" n="118" break="no"/>rium est concestio iuris cap. Si canonici de
+            os<lb ed="#V" n="119" break="no"/>ficio ordina. lib. 6. Supremum
+            afhictionis<lb ed="#V" n="120" break="no"/>documentum, quod ecclesia ostendere potest,
+            <lb ed="#V" n="121"/>est cessatio a diuinis, quae dicitur organorum
+            <lb ed="#V" n="122"/>suspensio: hoc est ministrorum ecclesiae
+            silen<lb ed="#V" n="123" break="no"/>tium. Et sumitur ex illo Psalm. 136. In
+            salici<pb ed="#V" n="408-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>bus in medio eius suspendimus orzana
+            no<lb ed="#V" n="2" break="no"/>stra. Vt enim populus Israeliticus in
+            Baby<lb ed="#V" n="3" break="no"/>loniam captiuus adductus organz, quibus in
+            <lb ed="#V" n="4"/>templo sacrificabat, suspeudit, x petentibus
+            <lb ed="#V" n="5"/>Babylonicis, vt quae in templo consueuerant,
+            <lb ed="#V" n="6"/>canerent, responderunt, Quomodo
+            cantabi<lb ed="#V" n="7" break="no"/>mus canticum domini in terra aliena? Ita
+            ec<lb ed="#V" n="8" break="no"/>clesia in vltimas angustias coacta cessatione a
+            <lb ed="#V" n="9"/>diuinis afflictionem suam significat. Ad que
+            <lb ed="#V" n="10"/>stionem ergo tribus conclusionibus
+            responde<lb ed="#V" n="11" break="no"/>tut. Prima. Nulla cessatio a diuinis propter
+            <lb ed="#V" n="12"/>aliquod crimen ipso facto iure imponitur,
+            sicu<lb ed="#V" n="13" break="no"/>ti aliae quatuor censurae, vt art. proximo
+            di<lb ed="#V" n="14" break="no"/>cebamus, sed solum iure conceditur, vt
+            quan<lb ed="#V" n="15" break="no"/>do ecclesiae visum fuerit, cesset. Quare
+            ces<lb ed="#V" n="16" break="no"/>satio, vt Panormi. in cap. Dilectus. de
+            appel<lb ed="#V" n="17" break="no"/>latio. adnorauit, hoc differt ab interdicto, quod
+            <lb ed="#V" n="18"/>sententia interdicti est quid iuris, cessatio
+            ve<lb ed="#V" n="19" break="no"/>ro non est nisi quid facti, non quidem iure
+            la<lb ed="#V" n="20" break="no"/>tum aut decretum, sed iure permissum, &amp;
+            con<lb ed="#V" n="21" break="no"/>cessum.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1597">
+            Secunda conclusio. Cessatio, si
+            le<lb ed="#V" n="22" break="no"/>gitime fiat, est licita, &amp; decens propter
+            cau<lb ed="#V" n="23" break="no"/>sam dictam: nempe, vt quos rebelles
+            eccle<lb ed="#V" n="24" break="no"/>sia iure, &amp;&amp; ordine vincere, &amp; cogere nequit,
+            <lb ed="#V" n="25"/>saltem tamen ingenti doloris sensu extetreat.
+            <lb ed="#V" n="26"/>Quod autem cessatio iure concessa fit, patet
+            <lb ed="#V" n="27"/>ca. Irrefragabili. de officio ordi. &amp; ca. Si
+            cano<lb ed="#V" n="28" break="no"/>nici, &amp; cap. Quamuis, cod. titul. libr. 6. Et clem.
+            <lb ed="#V" n="29"/>1. de senten, excommu. ait papa cessationem
+            <lb ed="#V" n="30"/>vnicum esse lumen ad repellendas iniurias
+            ec<lb ed="#V" n="31" break="no"/>clesiis illatas.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1622">
+            Tertia conclusio. Ingentisti.
+            <lb ed="#V" n="32"/>ma grauitas incommodorum, quae cessatio prae
+            <lb ed="#V" n="33"/>sclert, exigit, vt sit legitima, conditiones
+            de<lb ed="#V" n="34" break="no"/>cem. Illas ex ordine recenset Bonila. octauus in
+            <lb ed="#V" n="35"/>didto cap. Quamuis, adiundtis glossis loan.
+            <lb ed="#V" n="36"/>Andteae, &amp; aliorum. Primum requiritur, vt
+            ces<lb ed="#V" n="37" break="no"/>santes habeant a iure, vel consuctudine, vt
+            ces<lb ed="#V" n="38" break="no"/>sare possint, vt in praeallegato. c. Si canonici.
+            <lb ed="#V" n="39"/>habetur. Vbi notandum est, quod episcopus
+            <lb ed="#V" n="40"/>officio suo proprio, &amp; ordinario cessare
+            po<lb ed="#V" n="41" break="no"/>test, capitulum vero minime sine autoritate,
+            <lb ed="#V" n="42"/>&amp; consensu episcopi, vt ex citato. c.
+            Irretraga<lb ed="#V" n="43" break="no"/>bili. colligitur: alioqui cessatio non est valida,
+            <lb ed="#V" n="44"/>&amp; episcopus potest eam reuocare, nisi sede
+            va<lb ed="#V" n="45" break="no"/>cante capitulum cestauerit, vel idem capitulum
+            <lb ed="#V" n="46"/>consuetudine, vel priuilegio obtinuerit, vt
+            incon<lb ed="#V" n="47" break="no"/>sulto episcopo cessare posht. Tunc ergo
+            re<lb ed="#V" n="48" break="no"/>quiritur secunda conditio, scilicet, vt omnes
+            ca<lb ed="#V" n="49" break="no"/>nonici nemine dempto conuocentur, etiam
+            ab<lb ed="#V" n="50" break="no"/>sentes, qui conuenire possunt, acsi de electione
+            <lb ed="#V" n="51"/>ageretur. Tertio requiritr, vt de causa
+            ces<lb ed="#V" n="52" break="no"/>sandi mature, &amp; diligenter tractetur.
+            Quar<lb ed="#V" n="53" break="no"/>to, quod de cessando deliberent. Et videtur
+            ne<lb ed="#V" n="54" break="no"/>cessarium, quod maior pars capituli
+            conclu<lb ed="#V" n="55" break="no"/>dat cessandum esse: nam in dict. cap. Quamuis
+            <lb ed="#V" n="56"/>conuocatio ad cessationem faciendam
+            aequi<lb ed="#V" n="57" break="no"/>paratur ei, quae fit ad electionem canonice
+            fa<lb ed="#V" n="58" break="no"/>ciendam. Vnde et am colligitur, quod
+            conclu<lb ed="#V" n="59" break="no"/>sio deliberationis debeat fieri a maiori parte
+            <lb ed="#V" n="60"/>omnium deliberantium. Itaque ti alii
+            conclu<lb ed="#V" n="61" break="no"/>dant cessandum, &amp; alii non cessandum, &amp;
+            ter<lb ed="#V" n="62" break="no"/>tii indifferenter se habeant, pars prima debet
+            <lb ed="#V" n="63"/>alias ambas superare. Quinto requiritur,
+            <lb ed="#V" n="64"/>quod offensa propter quam cessatur sit
+            ma<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>nifesta &amp; notoria: alloqui aulla
+            coostetod<lb ed="#V" n="66" break="no"/>sufficeret, quia esset onerosa, vt cap. 1. de
+            con<lb ed="#V" n="67" break="no"/>suetu. habetur. Quapropter vt ait Syluester
+            <lb ed="#V" n="68"/>verb. Cessacio. non sufficit, vt cum illo, contra que
+            <lb ed="#V" n="69"/>cessatur, probabilibus rationibus agatur, sed te
+            <lb ed="#V" n="70"/>quiritur, quod apertis, &amp; notoriis conuincatur
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1710">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Sexto requiritur, quod causa illa manifeste
+            <lb ed="#V" n="72"/>sit rationabilis. Haec autem conditio per
+            prae<lb ed="#V" n="73" break="no"/>cedentem satis explicatur: quia non sufficit,
+            <lb ed="#V" n="74"/>quod sit rationabilis, sed apertis rationibus
+            <lb ed="#V" n="75"/>demonstrata. Septimo, quod ante
+            cessatio<lb ed="#V" n="76" break="no"/>nem instrumento publico, vel parentibus
+            lite<lb ed="#V" n="77" break="no"/>ris authentico sigillo munitis causa cessationis
+            <lb ed="#V" n="78"/>exprimatur. Et Octauo, vt idem
+            instrumen<lb ed="#V" n="79" break="no"/>tum, ei contra quem cessatur, tradatur.
+            No<lb ed="#V" n="80" break="no"/>no, quod cessaturi requirant illam, vt
+            emendez<lb ed="#V" n="81" break="no"/>competenter iniuriam vel offensam, propter
+            <lb ed="#V" n="82"/>quin volunt cessare, quod ti ille emendare
+            no<lb ed="#V" n="83" break="no"/>luerit, tunc habet locum cessatio.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1742">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="indent"/> Decimo tandem requiritur, vt infra
+            men<lb ed="#V" n="85" break="no"/>setn vtraque pars tam cessans, quam contra qui
+            <lb ed="#V" n="86"/>cessatur, pet se vel per procuratores iter ad
+            se<lb ed="#V" n="87" break="no"/>dem apostolicam arripiat, &amp; competenti
+            die<lb ed="#V" n="88" break="no"/>rum spacio se ei representent, vt cognita
+            cau<lb ed="#V" n="89" break="no"/>sa pontifex remedium adhibeat. Hinc autem
+            <lb ed="#V" n="90"/>quidam, qui de hoc mecum dum semel
+            cessa<lb ed="#V" n="91" break="no"/>tio posita crat, congressi sunt, collipebant, quod
+            <lb ed="#V" n="92"/>mense transacto licet concordia inter partes
+            <lb ed="#V" n="93"/>componeretur, nullatenus posset ante iussum
+            <lb ed="#V" n="94"/>Pontificis cessatio tolli. Sed reuera nescio quo
+            <lb ed="#V" n="95"/>colore hoc ex dicto capitulo colligatur: nam
+            <lb ed="#V" n="96"/>Papa illud ad se iter non iubet nisi ad tollendum
+            <lb ed="#V" n="97"/>ecclesiae, &amp; populi grauamen: nempe, ad
+            proui<lb ed="#V" n="98" break="no"/>dendum ne cessatio diu duret, ut licet pattes non
+            <lb ed="#V" n="99"/>consentiant, ipse eam tollat. Intentio ergo
+            Pon<lb ed="#V" n="100" break="no"/>tificis non est viam occludere quominus etiam
+            tran<lb ed="#V" n="101" break="no"/>sacto mense quocunque tempore inter partes
+            <lb ed="#V" n="102"/>conueniat possit cessatio tolli autoritate eius,
+            <lb ed="#V" n="103"/>qui cam posuit.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1789">
+            Imo vero secundum Ioannem
+            <lb ed="#V" n="104"/>Andream, si omnes istae decem conditiones non
+            <lb ed="#V" n="105"/>concurrant, cestatio non est valida: Vnde
+            in<lb ed="#V" n="106" break="no"/>fert, quod si transacto mense iter non arripiatur,
+            <lb ed="#V" n="107"/>ad sedem apostolicam, cessatio non est
+            seruan<lb ed="#V" n="108" break="no"/>da. Q uinuero textus id ipsum de paite
+            sal¬<lb ed="#V" n="109" break="no"/>tem cessante asserit, nempe, quod si pars
+            <lb ed="#V" n="110"/>cessans iter non arripuerit ad sedem
+            apo<lb ed="#V" n="111" break="no"/>stolicam, non seruetur cessatio. Secus vt
+            <lb ed="#V" n="112"/>ait syluest verb. cessatio. Si pars, contra quam
+            <lb ed="#V" n="113"/>cessatur idem iter aggredi renuerit: nam
+            pro<lb ed="#V" n="114" break="no"/>pter eius contumaciam non debet ecclesia
+            iu<lb ed="#V" n="115" break="no"/>re cessandi spoliari.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1818">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> De poenis autem clericorum cessationem
+            <lb ed="#V" n="117"/>violantium est dubium, vtrum ctiam
+            irregu<lb ed="#V" n="118" break="no"/>laritatem incurrant sicut dum violant
+            inter<lb ed="#V" n="119" break="no"/>dictum. Ad quod Syluester verb. Cessatio.
+            <lb ed="#V" n="120"/>paragr. 5. respondet, quod si cessatio est
+            par<lb ed="#V" n="121" break="no"/>ticularis vnius ecclesiae, vel duarum aut
+            <lb ed="#V" n="122"/>plarium, non autem generalis omnium
+            to<lb ed="#V" n="123" break="no"/>tius vrbis, non incurritur irregularitas etiam
+            <lb ed="#V" n="124"/>si sit matrix ecclesia: quia illa non
+            aequi<lb ed="#V" n="125" break="no"/>pollet interdico. Si autem sit generalis in
+            <lb ed="#V" n="126"/>vrbe, vel castro, vel regno refert
+            quos<lb ed="#V" n="127" break="no"/>dam dicentes, quod incurritur eadem
+            ir<lb ed="#V" n="128" break="no"/>regularitas, &amp; quod religiosi non
+            feruan<pb ed="#V" n="409-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tes excommunicatione feriuntur, iuxta tenorem
+            <lb ed="#V" n="2"/>Clemen. 1. de sententia excommunica. Ipse
+            ta<lb ed="#V" n="3" break="no"/>men contrarium cum aliis sentit propter
+            cele<lb ed="#V" n="4" break="no"/>brem illam regulam de sentent, excommu. Is
+            <lb ed="#V" n="5"/>qui. libr. e quod nunquam fiat quis
+            irregula<lb ed="#V" n="6" break="no"/>ris, niti in casibus a iure expressis. Attamen
+            <lb ed="#V" n="7"/>quantum ad excommunicationem
+            religioso<lb ed="#V" n="8" break="no"/>rum contrarium profecto crediderim? nam
+            <lb ed="#V" n="9"/>in praedicta Clement. postquam religiosi non
+            <lb ed="#V" n="10"/>seruantes interdictum anathemate plectuntur
+            <lb ed="#V" n="11"/>subdit Papa. In cessationibus generalibus a
+            <lb ed="#V" n="12"/>diuinis ciuitatum, terrarum, aut aliorum loco
+            <lb ed="#V" n="13"/>rum idem intelligimus obseruandum, quibus
+            <lb ed="#V" n="14"/>T verbis eadem insinuatur poena. Tenentur
+            <lb ed="#V" n="15"/>praeterea qui sine legitima, &amp; canonica causa
+            <lb ed="#V" n="16"/>cessant, omnina, quae de quibuscunque
+            prouenti<lb ed="#V" n="17" break="no"/>bus illius ecclesiae, in qua cessatum fuerit
+            susce<lb ed="#V" n="18" break="no"/>perint, eidem ecclesiae restituere, &amp; quae sibi
+            de<lb ed="#V" n="19" break="no"/>bentur, non possunt percipere. Tenenturque sub
+            <lb ed="#V" n="20"/>inde alteri parti, sumptus restituere. Si vero
+            <lb ed="#V" n="21"/>causa propter quam cessatum est, inuenta
+            fue<lb ed="#V" n="22" break="no"/>rit iusta &amp; canonica, tunc tenetur pars contra
+            <lb ed="#V" n="23"/>ria cessantibus resarcire omnia damna &amp;
+            detri<lb ed="#V" n="24" break="no"/>menta, quae causa cessationis acceperunt.
+          </p>
+          <p xml:id="ddsliv-a3xxa2-d1e1904">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Ad capitale igitur argumentum
+            responde<lb ed="#V" n="26" break="no"/>rur, 9 quanquam diuina ofticia, &amp; potissimum
+            <lb ed="#V" n="27"/>missarum solennia sint de iure diuino, tamen
+            <lb ed="#V" n="28"/>singulis diebus celebrare, aut singulis mensibus
+            <lb ed="#V" n="29"/>non tam strictum ius est, quin possit ecclesia,
+            <lb ed="#V" n="30"/>quando ratio poposcerit, ad asserendam suam
+            <lb ed="#V" n="31"/>autoritatem, quae etiam est de iure diuino, in
+            <lb ed="#V" n="32"/>tempus organa sua suspendere. Et haec de
+            cla<lb ed="#V" n="33" break="no"/>uium potestate, &amp; cius partibus.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

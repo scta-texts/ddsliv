@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 38, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 38, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="116-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2tkep"><!-- l4d38prae -->
+        <head xml:id="ddsliv-b2tkep-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2tkep-d1e103">
+          <lb ed="#V" n="111"/>DE IMPEDIMENTIS
+          <lb ed="#V" n="112"/>ordinis, &amp; uoti.
+          <lb ed="#V" n="113"/>DISTINCTIO XXXVIII.
+        </p>
+        <p xml:id="ddsliv-b2tkep-d1e112">
+          <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="initial"/> Actenus de impedimentis
+          <lb ed="#V" n="115"/>tum aliis, tum etiam
+          cri<lb ed="#V" n="116" break="no"/>minum, nuncuero &amp; de
+          <lb ed="#V" n="117"/>aliis ad religione
+          pertinen<lb ed="#V" n="118" break="no"/>tibus initur sermo. De
+          or<lb ed="#V" n="119" break="no"/>dinibus ergo sic discernere sacris canon.
+          <lb ed="#V" n="120"/>admonemur, ut minores qde nullatenus
+          <lb ed="#V" n="121"/>matrimonium respuant. Sic enim ait Leo
+          Pa<pb ed="#V" n="117-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>pa, can. Serintim. dist. 32. Lectores,
+          ostia<lb ed="#V" n="2" break="no"/>rios. exoreistas, atolytos, si extra uotum
+          <lb ed="#V" n="3"/>&amp; habitum inuentuntur, &amp; continentiam
+          <lb ed="#V" n="4"/>profiteri nolunt, uxorem ducere
+          uirgi<lb ed="#V" n="5" break="no"/>nem ecclesia Romana permittit, non ui
+          <lb ed="#V" n="6"/>duam nec repudiatam, alioqui ad
+          subdia<lb ed="#V" n="7" break="no"/>conatum deinceps prouchi non poterunt.
+          <lb ed="#V" n="8"/>Maiores uero, qui sacri habentur,
+          ordi<lb ed="#V" n="9" break="no"/>nes tum incundo matrimonio oblunt,
+          <lb ed="#V" n="10"/>tum, etiam si contrahatur, dirimunt, ut
+          <lb ed="#V" n="11"/>in concilio Ca rthaginensis sub his
+          uer<lb ed="#V" n="12" break="no"/>bis habetur. Placuit episcopos,
+          presby<lb ed="#V" n="13" break="no"/>teros, diaconos, subdiaconos etiam ab
+          <lb ed="#V" n="14"/>uxo ibus abstinere, quod si non fecerint
+          <lb ed="#V" n="15"/>etiam ab ecclesiastico remoueantur
+          offi<lb ed="#V" n="16" break="no"/>cio, caeteros uero clericos ad hoc non
+          co<lb ed="#V" n="17" break="no"/>gi. A deo ergo semper fuit sacris ordini.
+          <lb ed="#V" n="18"/>bus haec habita reuerentia, ut neque
+          oc<lb ed="#V" n="19" break="no"/>cidentalis, neque uero orientalis,
+          eccle<lb ed="#V" n="20" break="no"/>sia cuipiam sactis ordim: bus initiato ad
+          <lb ed="#V" n="21"/>nuptiatum contractum retrogradi siuerit.
+          <lb ed="#V" n="22"/>Vnde antiquissimus Calixtus, can.
+          Pres<lb ed="#V" n="23" break="no"/>by: eris, inquit, diaconibus,
+          subdiaconi<lb ed="#V" n="24" break="no"/>bus, &amp; monachis concubinas habere, seu
+          <lb ed="#V" n="25"/>matrimonium contrahere penitus inter
+          <lb ed="#V" n="26"/>dicimus, contractaque matrimonia ab
+          hu<lb ed="#V" n="27" break="no"/>iusmodi persona disiungi iuxta sacrorum
+          <lb ed="#V" n="28"/>canonum definitionem iudicamus. Et in
+          <lb ed="#V" n="29"/>sexta Grecorum synodo. Si quis eorum,
+          <lb ed="#V" n="30"/>qui ad clericatum accedunt, uoluerit
+          nu<lb ed="#V" n="31" break="no"/>ptiali lege mulieri copulari, hoc ante
+          or<lb ed="#V" n="32" break="no"/>dinem subdia conatus faciat.
+        </p>
+        <p xml:id="ddsliv-b2tkep-d1e204">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> At uero quoniam Greci ordinibus non
+          <lb ed="#V" n="34"/>admittunt adnexum solenne uotum
+          ca<lb ed="#V" n="35" break="no"/>stitatis, quamuis propter ordinis
+          dignita<lb ed="#V" n="36" break="no"/>tem eos, qui ordinati sunt, coniugari
+          de<lb ed="#V" n="37" break="no"/>inceps non sinant, coniugatos tamen
+          ne<lb ed="#V" n="38" break="no"/>que ab ordinibus suscipiendi repellunt,
+          <lb ed="#V" n="39"/>neque ab uxoria usu cohibent, ut ex sex
+          <lb ed="#V" n="40"/>1a synodo Gratianus cano. Quoniam,
+          <lb ed="#V" n="41"/>retulit. Veruntamen ecclesia Latina, ab
+          <lb ed="#V" n="42"/>ipso Apostolorum tempore sic instituta
+          <lb ed="#V" n="43"/>huiusmodi solenne uotum ordinibus agno
+          <lb ed="#V" n="44"/>scit adnexum, ob idque coniugatos,
+          ni<lb ed="#V" n="45" break="no"/>si uel diuortio celebrato, uel de
+          consen<lb ed="#V" n="46" break="no"/>su uxoris castitatem uiuentis
+          nullate<lb ed="#V" n="47" break="no"/>aus facris ordinibus initiari permittit,
+          <lb ed="#V" n="48"/>ut Gregorius Papa hisce uerbis ait. Nullum
+          <lb ed="#V" n="49"/>facere Diaconum Episcopi praesumant,
+          <lb ed="#V" n="50"/>nisi qui se caste uicturum promiserit, quia
+          <lb ed="#V" n="51"/>nullus debet ad ministerim alteris
+          acce<lb ed="#V" n="52" break="no"/>dere, nisi cuius castitas ante susceptum
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>ordinem fuerit approbata. Quamuis
+          quo<lb ed="#V" n="54" break="no"/>modocunque ordines sacri
+          matrimo<lb ed="#V" n="55" break="no"/>nio superueniant, sacrameneum cum suo
+          <lb ed="#V" n="56"/>charactere luscipiatur. Quo fit, ut Grae
+          <lb ed="#V" n="57"/>eorum mos non ex aliqua ecclesiae
+          san<lb ed="#V" n="58" break="no"/>ctione, sed ex Vigilantii aut.
+          Nicolaita<lb ed="#V" n="59" break="no"/>rum errore originem duxerit, qui, ut att
+          <lb ed="#V" n="60"/>Hierony. &amp; lib. de haeresibus Augu.
+          nomi<lb ed="#V" n="61" break="no"/>ne, nisi prius coniugatum, ad sacros
+          or<lb ed="#V" n="62" break="no"/>dines admittebant. Hunc enim errorem
+          <lb ed="#V" n="63"/>Niceta Graecus sue genti persuasit, ut
+          Vm<lb ed="#V" n="64" break="no"/>bertus Leonis noni legatus in libr.
+          con<lb ed="#V" n="65" break="no"/>tra ipsum retert
+          <lb ed="#V" n="66"/>Quorum duritiem ecclesiae Latina mi
+          <lb ed="#V" n="67"/>lerata cum ipsis dispensare censetur.
+        </p>
+        <p xml:id="ddsliv-b2tkep-d1e286">
+          <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum ut sacris ordinibus uotorum
+          <lb ed="#V" n="69"/>religionem ea precisa rationem, qua
+          <lb ed="#V" n="70"/>rem praesentem attinet, adiungamus,
+          uo<lb ed="#V" n="71" break="no"/>tum est teficatio quaedam
+          permissio<lb ed="#V" n="72" break="no"/>nis spontaneae, quae Deo, eiusued iuis, &amp;
+          <lb ed="#V" n="73"/>ex iis, quae Dei sunt, proprie fieri debet.
+          <lb ed="#V" n="74"/>Votorum autem, ut alias a loco praesenti
+          <lb ed="#V" n="75"/>extraneas diuisiones omittamus, aliud
+          <lb ed="#V" n="76"/>est priuatum &amp; simplex, aliud uero solen
+          <lb ed="#V" n="77"/>ne. Simplex quidem est nuda dromissio
+          <lb ed="#V" n="78"/>qua homo se aut sua Deo pollicetur.
+          So<lb ed="#V" n="79" break="no"/>lenne uero est illud, quo se se in
+          domi<lb ed="#V" n="80" break="no"/>nium &amp; possessionem Dei &amp; prelati eius
+          <lb ed="#V" n="81"/>uicem garentis tradit. Quo fit, ut simplex
+          <lb ed="#V" n="82"/>uotum matrimonium quidem sub reatu
+          <lb ed="#V" n="83"/>mortalis labis interdicat
+          contrahen<lb ed="#V" n="84" break="no"/>dum, esse enim fidem deo obstrictam
+          in<lb ed="#V" n="85" break="no"/>fringere, illud tamen non dirimit, nam
+          <lb ed="#V" n="86"/>qui promisit, nondum dominio
+          expolia<lb ed="#V" n="87" break="no"/>tas est, quo minus si se alteri dedat,
+          con<lb ed="#V" n="88" break="no"/>tractus consistat. Votum uero
+          solen<lb ed="#V" n="89" break="no"/>ne non solum contrahendum impedit,
+          <lb ed="#V" n="90"/>uerum &amp; contractum diluit, nam
+          domi<lb ed="#V" n="91" break="no"/>nium deo traditum ab illo abdicari non
+          ua<lb ed="#V" n="92" break="no"/>let. Vnde ad Iulianum Augu. In uidiali
+          con<lb ed="#V" n="93" break="no"/>tinentia &amp; uirginali excellentia uirtute
+          <lb ed="#V" n="94"/>electa &amp; uoto oblata iam non solum
+          ca<lb ed="#V" n="95" break="no"/>pessere nuptias, sed etiam si non
+          nubatur<lb ed="#V" n="96" break="no"/>nubere uelle damnabile est. Et Hierony.
+          <lb ed="#V" n="97"/>Vouentibus, inquit, uirginitatem &amp;
+          <lb ed="#V" n="98"/>uiduitatem non solum nubere, sed
+          uel<lb ed="#V" n="99" break="no"/>le dannabile est. Id quod Apostolus
+          <lb ed="#V" n="100"/>Tim. scribens admonet, uiduas enim,
+          <lb ed="#V" n="101"/>inquit, adolescentiores euira, cum enim
+          <lb ed="#V" n="102"/>luxuriatae fuerint in Christo nubere
+          uo<lb ed="#V" n="103" break="no"/>Iunt habentes dannationem, quia
+          pri<lb ed="#V" n="104" break="no"/>mam fidems scilicet quam deo uouerunt
+          <pb ed="#V" n="117-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>irritam fecerunt. Hisce ergo uerbis Aug.
+          <lb ed="#V" n="2"/>&amp; Hierony tam simplex uotum quam solen
+          <lb ed="#V" n="3"/>ne designant.
+        </p>
+        <p xml:id="ddsliv-b2tkep-d1e382">
+          At uero Grego. ad
+          Bonifa<lb ed="#V" n="4" break="no"/>cium scribens distinctus ait. Viduas a
+          pro<lb ed="#V" n="5" break="no"/>posito discedetes uiduitatis sper nuptias
+          <lb ed="#V" n="6"/>uidelicet ] nisi conuertatur, apostolica
+          <lb ed="#V" n="7"/>authoritate dannandas censemus, nempe,
+          <lb ed="#V" n="8"/>quousque ad bonum, quod coeperunt,
+          <lb ed="#V" n="9"/>uel uoluntariae uel inuitae reuertantur.
+          <lb ed="#V" n="10"/>Hactenus de solenni uoto. Et subdit
+          sta<lb ed="#V" n="11" break="no"/>tim. De uirginibus autem non uelatisspu
+          <lb ed="#V" n="12"/>ta quae uotum duntaxat simplex
+          suscepe<lb ed="#V" n="13" break="no"/>runt] si deuiauerint, a sanctae memoriae
+          <lb ed="#V" n="14"/>praedecessore nostro Papa Innoc. taliter
+          <lb ed="#V" n="15"/>decretum habemus. Hae uero, quae
+          non<lb ed="#V" n="16" break="no"/>dum facto uelamine sunt rectae si
+          nupse<lb ed="#V" n="17" break="no"/>rint, aliquanto tempore iis agenda
+          peni<lb ed="#V" n="18" break="no"/>tentia est quia sponsio a domino
+          teneba<lb ed="#V" n="19" break="no"/>tur. Virgines enim non uelatas eas
+          cen<lb ed="#V" n="20" break="no"/>set, quae uotum solenne non susceperunt.
+          <lb ed="#V" n="21"/>Et extat decretum Innocentii ibidem
+          ca<lb ed="#V" n="22" break="no"/>none, Hae uero.
+        </p>
+        <p xml:id="ddsliv-b2tkep-d1e426">
+          <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Qui ergo post uotum simplex nuptiarum
+          <lb ed="#V" n="24"/>sarcinam sibi imposuit, exigere quidem
+          <lb ed="#V" n="25"/>coniugale debitum propter fidem uoti
+          <lb ed="#V" n="26"/>non potest, reddere tamen propter fide
+          <lb ed="#V" n="27"/>coniugi datam tenetur. Sic nos enim
+          <lb ed="#V" n="28"/>pontifices sub titulo de conuersione
+          con<lb ed="#V" n="29" break="no"/>iugatorum, atque alibi pluribus decreti
+          <lb ed="#V" n="30"/>commonent. Ad haec Innoc. pontifex,
+          ca<lb ed="#V" n="31" break="no"/>Cum ad monasterium, de statu monacho.
+          <lb ed="#V" n="32"/>adiecit, quod abdicatio proprietatis,
+          si<lb ed="#V" n="33" break="no"/>cut etiam custodia castitatis, adeo
+          adne<lb ed="#V" n="34" break="no"/>xa est regulae monachali, ut contra eam
+          <lb ed="#V" n="35"/>nec summus Pontifex possit indulgere.
+          <lb ed="#V" n="36"/>Vbi diuinum ius interpretatus super
+          uo<lb ed="#V" n="37" break="no"/>tum solenne nullam dispensationem
+          lo<lb ed="#V" n="38" break="no"/>cum habere decernit.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

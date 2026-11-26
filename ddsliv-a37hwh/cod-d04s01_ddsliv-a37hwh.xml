@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 16, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 16, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="285-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a37hwh"><!-- l4d16prae -->
+        <head xml:id="ddsliv-a37hwh-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a37hwh-d1e103">
+          <lb ed="#V" n="89"/>DE REDITV
+          PECCA<lb ed="#V" n="90" break="no"/>torum, &amp;
+          recuperatio<lb ed="#V" n="91" break="no"/>ne virtutuni.
+          <lb ed="#V" n="92"/>DISTINCTIOXVI.
+        </p>
+        <p xml:id="ddsliv-a37hwh-d1e114">
+          <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="initial"/> Erito autem antiqui
+          pa<lb ed="#V" n="94" break="no"/>tres dubitarunt, vtrum
+          <lb ed="#V" n="95"/>peccata per poenitentiam
+          <lb ed="#V" n="96"/>semel dimissa per
+          subse<lb ed="#V" n="97" break="no"/>quentem relapsum
+          re<lb ed="#V" n="98" break="no"/>deant. Quod quidam
+          <lb ed="#V" n="99"/>exemplo serui illius nequam apud
+          Mat<lb ed="#V" n="100" break="no"/>thaeum affirmare nituntur, qui cum
+          mi<lb ed="#V" n="101" break="no"/>sericordiam, quam a Domino
+          remitten<lb ed="#V" n="102" break="no"/>te ei omne debitum, susceperat,
+          con<lb ed="#V" n="103" break="no"/>seruo suo non impendisset, iussus a
+          Do<lb ed="#V" n="104" break="no"/>mino est in carcerem obtrudi donec
+          no<lb ed="#V" n="105" break="no"/>uissimum quadrantem persolueret. Vbi
+          <lb ed="#V" n="106"/>Gregor. &amp; refertur can. Constat. de
+          poe<lb ed="#V" n="107" break="no"/>nitent. distinct a. Constat, inquit, quia si
+          <lb ed="#V" n="108"/>quod in nos delinquitur ex corde non
+          <lb ed="#V" n="109"/>dimittimus, &amp; illud rursus exigitur, quid
+          <lb ed="#V" n="110"/>nobis iam per poenitentiam dimissum
+          fuis<lb ed="#V" n="111" break="no"/>se gaudebamus. Et Rabanus, quod cadem
+          <lb ed="#V" n="112"/>dist. refertur can. Si ludas.
+          Consideran<lb ed="#V" n="113" break="no"/>dum est, quod dicit, vniuersum debitum: quia
+          <lb ed="#V" n="114"/>non solum peccata, quae post baptismum
+          <lb ed="#V" n="115"/>homo egerit, reputabuntur ei ad
+          poe<lb ed="#V" n="116" break="no"/>nam, verum etiam peccatum originalel
+          <pb ed="#V" n="285-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>quod in baptismo ei dimissum est.
+          Verun<lb ed="#V" n="2" break="no"/>tamen his non obstantibus certum est
+          <lb ed="#V" n="3"/>peccata semel dimissa non redire quantum
+          <lb ed="#V" n="4"/>ad maculam, quatenus ab illis fuerat
+          effe<lb ed="#V" n="5" break="no"/>cta, atque adeo, nec quantum ad aequalem
+          <lb ed="#V" n="6"/>reatum poenae: quoniam donatio Der
+          ab<lb ed="#V" n="7" break="no"/>soluta est, nullatenus ex futuro
+          depen<lb ed="#V" n="8" break="no"/>dens: quare quod semel donauit, nunquam
+          <lb ed="#V" n="9"/>repetit, iuxta illud Paul. ad Roma. 12.
+          <lb ed="#V" n="10"/>Sine poenitentia sunt dona, &amp; vocatio
+          <lb ed="#V" n="11"/>Dei. Vnde can. Diuina. ead. dist.
+          Gela<lb ed="#V" n="12" break="no"/>sius, Diuina, inquit, clementia dimissa
+          <lb ed="#V" n="13"/>peccata in vltionem vlterius redire non
+          <lb ed="#V" n="14"/>patitur. Redeunt tamen per
+          ingratitu<lb ed="#V" n="15" break="no"/>dinem, quae vniuersalis conditio est
+          om<lb ed="#V" n="16" break="no"/>nium peccatorum, quae post baptismum
+          <lb ed="#V" n="17"/>committuntur, licet peculiari modo in
+          <lb ed="#V" n="18"/>eo, quod contra fraternam charitatem
+          <lb ed="#V" n="19"/>committitur, &amp; in apostasia a fide, &amp; in
+          <lb ed="#V" n="20"/>contemptu sacramentorum, per quae
+          pec<lb ed="#V" n="21" break="no"/>cata remittuntur, existat.
+        </p>
+        <p xml:id="ddsliv-a37hwh-d1e219">
+          <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Neque uero haec sola est peccati
+          pra<lb ed="#V" n="23" break="no"/>uitas, vt dimissa hoc pacto redire faciat,
+          <lb ed="#V" n="24"/>verum &amp; bona opera ex gratia &amp;
+          chari<lb ed="#V" n="25" break="no"/>tate profecta mortificat, iuxta illud
+          Eze<lb ed="#V" n="26" break="no"/>chiel. 18. Si auerterit se iustus a
+          iusti<lb ed="#V" n="27" break="no"/>tia sua, omnes iustitiae eius, quas fecerat,
+          <lb ed="#V" n="28"/>non recordabuntur. Nam cum iustitia
+          <lb ed="#V" n="29"/>nostra apud Deum nulla sit, nisi quae eius
+          <lb ed="#V" n="30"/>gratiae innititur, per eius amissionem fit
+          <lb ed="#V" n="31"/>homo corundem meritorum praemio
+          <lb ed="#V" n="32"/>indignus.
+        </p>
+        <p xml:id="ddsliv-a37hwh-d1e246">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> At uero tanta est poenitentiae virtus,
+          <lb ed="#V" n="34"/>vt per ipsam non modo gratia &amp;
+          virtu<lb ed="#V" n="35" break="no"/>tes restituantur, verum &amp; mortificata
+          <lb ed="#V" n="36"/>opera reuiuiscant. Quod exemplo illius
+          <lb ed="#V" n="37"/>filij euangelici, qui dilapidatis bonis suis
+          <lb ed="#V" n="38"/>ad viscera tandem paterna refugit,
+          com<lb ed="#V" n="39" break="no"/>monstratur, dum pater eum indui
+          ius<lb ed="#V" n="40" break="no"/>sit stola prima. Haud tamen necessum
+          <lb ed="#V" n="41"/>est, semper poenitens aequali gratia, &amp;
+          <lb ed="#V" n="42"/>virtute resurgat, aut quod mortificata
+          <lb ed="#V" n="43"/>merita ad aequale praemium vitam
+          recu<lb ed="#V" n="44" break="no"/>peret, sed potest vel in gratia aequali, vel
+          <lb ed="#V" n="45"/>maiori, vel minori resurgere.
+          Poeniten<lb ed="#V" n="46" break="no"/>tia nanque, vt ait Ambrosius res optima
+          <lb ed="#V" n="47"/>est, quae omnes defectus reuocat ad
+          perfe<lb ed="#V" n="48" break="no"/>ctum. Ob idque vbi perfectissima est,
+          <lb ed="#V" n="49"/>gratiam omnem amissam renouat.
+          Vn<lb ed="#V" n="50" break="no"/>de fit, vbi non est vsqueadeo perfecta,
+          se<lb ed="#V" n="51" break="no"/>cundum eius proportionem iactura
+          re<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>sarciatur gratiae &amp; virtutum, quae fuerant
+          <lb ed="#V" n="53"/>per peccatum mortificatae. Vnde
+          Hiero<lb ed="#V" n="54" break="no"/>nym. vt distinct. 50. can. Quicunque,
+          re<lb ed="#V" n="55" break="no"/>fertur. Quicunque, inquit, dignitatem
+          <lb ed="#V" n="56"/>diuini gradus non custodiunt, contenti
+          <lb ed="#V" n="57"/>fiant, animam saluare: reuerti enim in
+          <lb ed="#V" n="58"/>pristinum gradum difficile est. Dicens
+          <lb ed="#V" n="59"/>autem, difficile, non negat esse possibile.
+          <lb ed="#V" n="60"/>Veruntamen opera mortua, id est, quae
+          <lb ed="#V" n="61"/>in peccato fiunt, quia ex gratia, quae fons
+          <lb ed="#V" n="62"/>est vitae salientis in vitam aeternam,
+          <lb ed="#V" n="63"/>non emanarunt, vitam nunquam
+          habe<lb ed="#V" n="64" break="no"/>re valent.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

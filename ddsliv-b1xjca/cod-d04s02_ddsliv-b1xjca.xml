@@ -1,0 +1,1563 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 26, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 26, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="34-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b1xjca"><!-- l4d26q2 -->
+        <head xml:id="ddsliv-b1xjca-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b1xjca-Hd1e103" type="question-title">De matrimonio secundum rationem sacramenti</head>
+        <p xml:id="ddsliv-b1xjca-d1e106">
+          <lb ed="#V" n="53"/>DE MATRIMONI
+          <lb ed="#V" n="54"/>secundum rationem
+          sa<lb ed="#V" n="55" break="no"/>ramenti.
+          <lb ed="#V" n="56"/>QVAESTIO II.
+        </p>
+        <div xml:id="ddsliv-b1xjca-Dd1e117">
+          <head xml:id="ddsliv-b1xjca-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b1xjca-Hd1e121" type="question-title">Utrum matrimonium sit sacramentum novae legis</head>
+          <p xml:id="ddsliv-b1xjca-d1e124">
+            <lb ed="#V" n="57"/>ARTICVLVS L
+            <lb ed="#V" n="58"/>Vtrum matrimonium sit sacramentum nouae legis.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e131">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="initial"/> Oris sima ratio matrimonii,
+            p<lb ed="#V" n="60" break="no"/>terquam quod est in officium
+            <lb ed="#V" n="61"/>&amp; in remedium, est esse
+            sacra<lb ed="#V" n="62" break="no"/>mentum. Sed nihilominus
+            <lb ed="#V" n="63"/>parte opposita arguitur.
+            Om<lb ed="#V" n="64" break="no"/>ne sacramentum nouae legis
+            <lb ed="#V" n="65"/>constat ex materia &amp; torma:
+            <lb ed="#V" n="66"/>matrimonii autem neque ulla est forma: quia
+            <lb ed="#V" n="67"/>benedictio sacerdotis in nuptiis 'non est de es.
+            <lb ed="#V" n="68"/>sentia matrimonii: neque uero ulla est materia:
+            <lb ed="#V" n="69"/>quia nulla est illic materia sensibilis: &amp; tamen
+            <lb ed="#V" n="70"/>Hugo ait, quod sacramentum est matertale
+            <lb ed="#V" n="71"/>elementum: ergo matrimonium non est inter
+            <lb ed="#V" n="72"/>sacramenta. Secundo arguitur. Omne
+            sacra<lb ed="#V" n="73" break="no"/>mentum nouae legis efficit quod figurat:
+            ma<lb ed="#V" n="74" break="no"/>trimonium autem figurat coniunctione
+            Chri<lb ed="#V" n="75" break="no"/>sti cum ecclesia, quam tamen non efficit: ergo
+            <lb ed="#V" n="76"/>non est sacramentum. Tertio. In omni
+            sacra<lb ed="#V" n="77" break="no"/>mento distinguuntur tria: scilicet, id quod est
+            <lb ed="#V" n="78"/>sacramentum tantum: puta, signum sensibile:
+            <lb ed="#V" n="79"/>&amp; id quod est res tantum, ut gratia: &amp; aliquid
+            <lb ed="#V" n="80"/>quod sit res &amp; sacramentum simul, quod non
+            <lb ed="#V" n="81"/>potest in matrimonio tignari, cum non impri.
+            <lb ed="#V" n="82"/>mat characterem, ergo non est sacramentum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e189">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est uerbum Pauli ad Ephesios.
+            <lb ed="#V" n="84"/>5. Sacramentum hoc magnum est, ego autem
+            <lb ed="#V" n="85"/>dico in Christo &amp; ecclesia
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e200">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio inter catholicos quam facillima
+            <lb ed="#V" n="87"/>est. Non autem defuerunt haeretici
+            sacramen<lb ed="#V" n="88" break="no"/>tum hoc abnegantes. Cuius erroris autores, ut
+            <lb ed="#V" n="89"/>ait Guido Carmelita, fuerunt Armeni. Et
+            no<lb ed="#V" n="90" break="no"/>stris teporibus patroni sunt Luthetani, qui
+            ne<lb ed="#V" n="91" break="no"/>gant ulla ratione sacramentum esse, quia
+            nun<lb ed="#V" n="92" break="no"/>quam tuit, inquiunt, institutum in signum
+            cuiuipi<lb ed="#V" n="93" break="no"/>gratiae, atque adeo neque illam confert. Hunc
+            <lb ed="#V" n="94"/>enim effectum omnibus sacramentis
+            subtra<lb ed="#V" n="95" break="no"/>hunt. Igitur cum omne sacramentum
+            nou<lb ed="#V" n="96" break="no"/>legis gratiam conferat, duo sunt
+            impraesentia<lb ed="#V" n="97" break="no"/>rum examinanda. Primum scilicet, utrum
+            ma<lb ed="#V" n="98" break="no"/>trimontum sit sacramentum, accipiendo
+            no<lb ed="#V" n="99" break="no"/>men generaliter: id est, signum &amp; mysterium
+            <lb ed="#V" n="100"/>alicuius sanctitatis, siue illam conferat, siue non
+            <lb ed="#V" n="101"/>conferat, quod quidem nomen est commune
+            <lb ed="#V" n="102"/>tam sacramentis ueteris legis, quam nouae. Et
+            <lb ed="#V" n="103"/>secundum, an gratiam conterat. Vtrumque enim
+            <lb ed="#V" n="104"/>Lutherani negant. De hoc autem secundo
+            mem<lb ed="#V" n="105" break="no"/>bro articulus nos tertius erudiet.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e247">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Sed ad primum, quod hic disputatur, unica
+            <lb ed="#V" n="107"/>conclusione respondetur. Matrimonium est
+            <lb ed="#V" n="108"/>sacramentum ecclesiae, Probatur. Nomine
+            sa<lb ed="#V" n="109" break="no"/>cramenti, ut distin. 1. praediximus, intelligitur
+            <lb ed="#V" n="110"/>mysterium aliquod sanctitatis nouae legis, quam
+            <lb ed="#V" n="111"/>sacramenta uetera significabant futuram,
+            no<lb ed="#V" n="112" break="no"/>stra uero significant praesentem: sed
+            matrimo<lb ed="#V" n="113" break="no"/>nium est huiusmodi: ergo est sacramentum.
+            Mi<lb ed="#V" n="114" break="no"/>norem docuit nos loco proxime citato
+            Pau<lb ed="#V" n="115" break="no"/>Ius admonens, ut subiecti inuicem Christiani
+            <lb ed="#V" n="116"/>sint in timore Christi. Mulieres enim, inquit,
+            <lb ed="#V" n="117"/>uiris suis subditae sint sicut Domino, quoniam
+            <lb ed="#V" n="118"/>uir caput est mulieris, sicut Christus caput est
+            <lb ed="#V" n="119"/>ecclesiae. Ecce mysterium, quod coniunctio
+            mu<lb ed="#V" n="120" break="no"/>Iieris cum uiro, qui sunt quasi membrum &amp;
+            ca<lb ed="#V" n="121" break="no"/>put, sit sigaum coniunctionis ecclesiae cum
+            <lb ed="#V" n="122"/>Christo, sub quo quasi sub capite suo uiurt. Et
+            <pb ed="#V" n="34-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quii ex hac coniundione pullulat mutuus
+            a<lb ed="#V" n="2" break="no"/>mor, subinfert. Viri diligite uxores uestras,
+            si<lb ed="#V" n="3" break="no"/>cut Christus dilexit ecdesiam, &amp; semetipsum
+            <lb ed="#V" n="4"/>tradidit pro ca.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e300">
+            Quocirca dilectio uiri &amp; uxo.
+            <lb ed="#V" n="5"/>ris signum est etiom dilectionis Christi &amp;
+            ec<lb ed="#V" n="6" break="no"/>clesix. Vnde sicut Christus diligit ecclesiam,
+            <lb ed="#V" n="7"/>ueluti caput suum proprium corpus: ita &amp;
+            ui<lb ed="#V" n="8" break="no"/>ri sicut propria corpora debent uxores
+            dilige<lb ed="#V" n="9" break="no"/>re. Imo qui uxorem, inquit, diligit, seipsum
+            di<lb ed="#V" n="10" break="no"/>ligit. Vide quanta cum exaggeratione &amp;
+            em<lb ed="#V" n="11" break="no"/>phasi commendat unionem uiri &amp; uxoris ceu
+            <lb ed="#V" n="12"/>sacramentum unionis Christi &amp; ecclesiae. Quo
+            <lb ed="#V" n="13"/>circa omnes, inquit, membra sumus Chiisti, de
+            <lb ed="#V" n="14"/>carne eius &amp; de os sibus eius, alludes &amp; Euam,
+            <lb ed="#V" n="15"/>quae de ossibus Adae fuit fabricata. Atque adeo
+            <lb ed="#V" n="16"/>subdit uerba Adae, Propter hoc relinquet
+            ho<lb ed="#V" n="17" break="no"/>mo patrem &amp; matrem suam, &amp; adhaerebit
+            uxo<lb ed="#V" n="18" break="no"/>ri suae, &amp; erunt duo in caine una. Ex his
+            er<lb ed="#V" n="19" break="no"/>go catholicam ueritatem concludit dicens,
+            Sa<lb ed="#V" n="20" break="no"/>cramentum hoc magnum est: ego autem dico
+            <lb ed="#V" n="21"/>in Christo &amp; ecclesia: ubi duas
+            coniunctiu<lb ed="#V" n="22" break="no"/>nes, si considerate perspexeris, tam in
+            con<lb ed="#V" n="23" break="no"/>iugibus, quam in Christo designauit
+            Aposto<lb ed="#V" n="24" break="no"/>lus Sunt enim coniuges unum unitate naturae:
+            <lb ed="#V" n="25"/>quia duo in carne una, per commistionem
+            co<lb ed="#V" n="26" break="no"/>pula. Ac subinde unum unitate charitatis:
+            <lb ed="#V" n="27"/>qui debent se ambo mutuo, sicut uterque
+            se<lb ed="#V" n="28" break="no"/>ipsum, diligere. Quarum prior unio significat
+            <lb ed="#V" n="29"/>unitatem naturae Christi &amp; ecclesiae, quia
+            no<lb ed="#V" n="30" break="no"/>stram naturam induit. Et posterior significat
+            <lb ed="#V" n="31"/>item charitatem Christi, qui se pro ecclesia
+            <lb ed="#V" n="32"/>morti exposuit.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e363">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Duplici nero cauillo abigere conatur
+            Lu<lb ed="#V" n="34" break="no"/>therus Paulinum hunc sensum. Priro, quod
+            <lb ed="#V" n="35"/>Apostolus graece scribens non dixit sactamen
+            <lb ed="#V" n="36"/>r tum, sed mysterium. Attamen hoc futile est:
+            <lb ed="#V" n="37"/>quoniam idem est mysterium &amp; sacramentum,
+            <lb ed="#V" n="38"/>ut in tronte primae distinctionis
+            praemonstra<lb ed="#V" n="39" break="no"/>uimus. Quare interpretes Latini utroque
+            no<lb ed="#V" n="40" break="no"/>mine promiscue utuntur. Secundo sensum prae
+            <lb ed="#V" n="41"/>uaricatur dicens, Paulum non affirmasse de
+            <lb ed="#V" n="42"/>matrimonio, quod sit sacramentum aut
+            my<lb ed="#V" n="43" break="no"/>sterium, sed de coniundtione Christi &amp;
+            eccle<lb ed="#V" n="44" break="no"/>siae: illam enim, inquit, appellat sacramentum
+            <lb ed="#V" n="45"/>sanctificationis per fidem.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e395">
+            At uero
+            praeuarica<lb ed="#V" n="46" break="no"/>tio haec ex uerbis ipsis Pauli falsitatis
+            conuin<lb ed="#V" n="47" break="no"/>citur. Nam cum coniunctionem tam naturae
+            <lb ed="#V" n="48"/>quam amoris uiri &amp; uxoris, ita multis uerbis
+            <lb ed="#V" n="49"/>conferat cum coniunctione &amp; amore Christi
+            <lb ed="#V" n="50"/>&amp; ecclesiae, palam demonstrat arctis simam
+            il<lb ed="#V" n="51" break="no"/>lam communionem uiri &amp; uxoris esse signum
+            <lb ed="#V" n="52"/>desponsationis &amp; amplexus Christi &amp;
+            eccle<lb ed="#V" n="53" break="no"/>siae, in quo consistit ratio sacramenti.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e415">
+            Quocir<lb ed="#V" n="54" break="no"/>ca potuisse optime Caieta. illam
+            adnotatiun<lb ed="#V" n="55" break="no"/>culam excusare, quam adiecit in expositione
+            <lb ed="#V" n="56"/>huius Paulini loci: nempe, quod ex illo uerbo,
+            sa<lb ed="#V" n="57" break="no"/>cramentum hoc magnum est, non colligitur
+            <lb ed="#V" n="58"/>matrimonium esse sacramentum: quia non
+            di<lb ed="#V" n="59" break="no"/>xit, nisi mysterium. Nam re uera idem est
+            my<lb ed="#V" n="60" break="no"/>sterium &amp; sacramentum, si modo de collatione
+            <lb ed="#V" n="61"/>gratiae non contendamus. Leo enim Papa in
+            <lb ed="#V" n="62"/>Epistola. 11. ad Constantinopolitanos in hoc
+            <lb ed="#V" n="63"/>sensu adduxir hoc uerbum: nempe, quod ab
+            <lb ed="#V" n="64"/>exordio generis humani praenunciatus est
+            Chri<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>stus per coniugium primorum parentum,
+            di<lb ed="#V" n="66" break="no"/>cente Apostolo, sacramentum hoc magnum
+            <lb ed="#V" n="67"/>est. Et concilium Florentinum hoc Pauli test
+            i<lb ed="#V" n="68" break="no"/>monio probat, matrimonium esse sacramentum.
+            <lb ed="#V" n="69"/>Et Ambrosius super eundem locum, Mysterii,
+            <lb ed="#V" n="70"/>inquit, sacramentum grande in unitate uiti &amp;
+            <lb ed="#V" n="71"/>foeminae esse significat. At demum Magister
+            sen<lb ed="#V" n="72" break="no"/>tentiarum, eodem ipso testimonio eandem
+            <lb ed="#V" n="73"/>confirmat ueritatem. Quin uero expresse
+            ibi<lb ed="#V" n="74" break="no"/>dem Augustinus, Non tantum, inquit,
+            foecun<lb ed="#V" n="75" break="no"/>ditas, cuius fructus in prole est: neque tantum
+            <lb ed="#V" n="76"/>pudicit a, cuius uinculum est fides, uerum etiam
+            <lb ed="#V" n="77"/>sacramentum nuptiarum commendatui
+            fideli<lb ed="#V" n="78" break="no"/>bus coniugatis. Vnde dicit Apostolus, Viri
+            <lb ed="#V" n="79"/>diligite uxores uestras sicut Christus dilexit
+            <lb ed="#V" n="80"/>ecclesiam.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e478">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Haec uero cauenda est hic fallacia, nequis
+            <lb ed="#V" n="82"/>uerbis Pauli seducatur, arbitratus uoluisse
+            di<lb ed="#V" n="83" break="no"/>cere, illo tunc temporis articulo, quo dixit
+            A<lb ed="#V" n="84" break="no"/>dam, Hoc nunc os ex ossibus meis, &amp;c. illam eius
+            <lb ed="#V" n="85"/>coniunctionem cum Eua fuisse sacramentum,
+            <lb ed="#V" n="86"/>sicutt est modo: tunc enim, quia nullum
+            uige<lb ed="#V" n="87" break="no"/>bat peccatum, nullo opus erat sacramento.
+            <lb ed="#V" n="88"/>Sensus ergo Apostoli est, quod tunc fuit
+            sa<lb ed="#V" n="89" break="no"/>cramentuui: hoc est, mysterium &amp; figura
+            fu<lb ed="#V" n="90" break="no"/>turae unionis Christi &amp; ecclesiae, sed postquam
+            <lb ed="#V" n="91"/>ex latere eius in croce emanauerunt noua
+            sa<lb ed="#V" n="92" break="no"/>cramenta, ac subinde ecclesia quasi de eius
+            co<lb ed="#V" n="93" break="no"/>sta, sicuti Eua ex Adam plasmata fuit, idem
+            <lb ed="#V" n="94"/>ipsum con iugale umeulum uim obtinuit
+            sacra<lb ed="#V" n="95" break="no"/>menti. Secundo eadem ueritas confirmatur,
+            <lb ed="#V" n="96"/>Sacramentum nouae legis est signum alicuius
+            <lb ed="#V" n="97"/>occulti remedii contra aliquod peccatum? sed
+            <lb ed="#V" n="98"/>matrimonium est huiusmodi: nam cum
+            pro<lb ed="#V" n="99" break="no"/>pagatio humani generis, quod ad aeternam
+            <lb ed="#V" n="100"/>beatitudinem creatum est, &amp; per Christum
+            re<lb ed="#V" n="101" break="no"/>creatum, fuerit ad illum finem necessaria, quae
+            <lb ed="#V" n="102"/>quidem sine concupiscentia carnis fieri non
+            <lb ed="#V" n="103"/>potest, decentissimum fuit, ut
+            matrimo<lb ed="#V" n="104" break="no"/>nium in remedium illius concupiscentiae
+            insti<lb ed="#V" n="105" break="no"/>tueretur. Quod si arguas. Alia sunt peccata
+            <lb ed="#V" n="106"/>grauiora, contra quae nullum est institutum
+            <lb ed="#V" n="107"/>sacramentum: ergo nec debuit contra
+            concupi<lb ed="#V" n="108" break="no"/>scentiam.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e542">
+            Respondetur, quod concupiscentia,
+            <lb ed="#V" n="109"/>quia est uitium totius naturae, idque
+            homi<lb ed="#V" n="110" break="no"/>ni quasi natiuum, indigebat prae aluis remedio
+            <lb ed="#V" n="111"/>potissimum in re tam necessaria, quam est
+            no<lb ed="#V" n="112" break="no"/>itri generis propagatio. Sed de hoc latius
+            arti<lb ed="#V" n="113" break="no"/>culo. 3. Veritas praeterea haec: nempe, quod
+            <lb ed="#V" n="114"/>matrimonium sit lactamentum, multis est
+            ca<lb ed="#V" n="115" break="no"/>nonibus constituta Primum capit. Ad
+            abolen<lb ed="#V" n="116" break="no"/>dam. de haeretic. damnantur qui aliter quam
+            <lb ed="#V" n="117"/>ecclesia Romana de septem sacramentis
+            eccle<lb ed="#V" n="118" break="no"/>siae senserint, inter quae numeratur
+            matrimo<lb ed="#V" n="119" break="no"/>nium. Et in concilio Constantiensi sessione. 15.
+            <lb ed="#V" n="120"/>de hoc inter alios errores condemnatus fuit
+            <lb ed="#V" n="121"/>Ioannes Hus, quod septem sacramenta
+            eccle<lb ed="#V" n="122" break="no"/>siae inficiabatur. Ac su binde in concilio
+            Floren<lb ed="#V" n="123" break="no"/>tino &amp; hoc quoque in ordine sacramentorum
+            <lb ed="#V" n="124"/>collocatum est. Quapropter, quicquid sit de
+            <lb ed="#V" n="125"/>collatione gratiae, de quo statim dicturi
+            su<lb ed="#V" n="126" break="no"/>mus, manifest aria haeresis est, negare hoc esse
+            sa<lb ed="#V" n="127" break="no"/>cramentum ecclesiae nouae legis perinde ac
+            re<lb ed="#V" n="128" break="no"/>liqua sex. Atque adeo semper inter sacramenta
+            <pb ed="#V" n="35-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>aoux legis fuit cultum. Et ideo Erasmus
+            con<lb ed="#V" n="2" break="no"/>sultus fecisset hoc non reuocare in dubium, qui
+            <lb ed="#V" n="3"/>in antidoto epistolae Hieronymi ad
+            Geron<lb ed="#V" n="4" break="no"/>tiam ait. Haud scio an aetate Hieronymi
+            eccle<lb ed="#V" n="5" break="no"/>sia matrimonium inter sacramenta
+            numera<lb ed="#V" n="6" break="no"/>uerit. Neque Dionysius, inquit, libr. ecclesia.
+            <lb ed="#V" n="7"/>hierar, inter alia Sacramenta mentionem
+            hu<lb ed="#V" n="8" break="no"/>ius facit. Cum enim tum Hieronymus contra
+            <lb ed="#V" n="9"/>Iouinianum, tum Augustinus tam late de
+            fi<lb ed="#V" n="10" break="no"/>delium matrimonio disputauerint,
+            ptoculdu<lb ed="#V" n="11" break="no"/>bio erat Sacramentum, fuitque semper ex
+            insti<lb ed="#V" n="12" break="no"/>tutione Christi.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e618">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Ad primnm igitur argumentum respondetur
+            <lb ed="#V" n="14"/>cum D. Tho. Durandus quippe in 4 dist. 1. q.
+            <lb ed="#V" n="15"/>i. fateri renuit proprie in matrimonio materiam
+            <lb ed="#V" n="16"/>&amp; formam distingui posse, nam dicere, ut
+            Pa<lb ed="#V" n="17" break="no"/>Iudanus comminiscitur ead. dist, q. 4. quod materia
+            <lb ed="#V" n="18"/>sint ipsi contrahentes, non est consentaneum,
+            <lb ed="#V" n="19"/>propterea quod materia debet esse pars
+            sacramen<lb ed="#V" n="20" break="no"/>ti, &amp; tame contrahentes non sunt pars eius, sed
+            <lb ed="#V" n="21"/>subiectum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e641">
+            Item neque dicere, quod materia sint
+            in<lb ed="#V" n="22" break="no"/>terni consensus, forma uero extera uerba,
+            ra<lb ed="#V" n="23" break="no"/>tioni consonat, quoniam tam materia quam forma
+            <lb ed="#V" n="24"/>debent esse res sensibiles. Si ergo dicatur, quod
+            uer<lb ed="#V" n="25" break="no"/>ba aut nutus alterius sint formae. Contra
+            re<lb ed="#V" n="26" break="no"/>darguit Durandus, Primo, quia materia solet
+            <lb ed="#V" n="27"/>dici res, sicut ablutio baptismi, forma uero
+            <lb ed="#V" n="28"/>uerba, e rebus enim &amp; uerbis sacramenta
+            perfi<lb ed="#V" n="29" break="no"/>ciuntur, in matrimonio uero non dist inguntur
+            <lb ed="#V" n="30"/>materia &amp; formaut res &amp; uerba, quia in
+            utro<lb ed="#V" n="31" break="no"/>que contrahentium sunt tantum uerba uel
+            nu<lb ed="#V" n="32" break="no"/>tus. Secundo, quia illa uerba ex aequo se habent
+            <lb ed="#V" n="33"/>in utroque quare non possunt discerni, ut
+            praece<lb ed="#V" n="34" break="no"/>dentia sint materia, &amp; sequentia forma. Hoc
+            <lb ed="#V" n="35"/>praeter alia argumento mouetur Durand. ut non
+            <lb ed="#V" n="36"/>satis pline affirmet matrimonin esse
+            sacramen<lb ed="#V" n="37" break="no"/>tum nouae legis. De hoc autem art. 3. aduersus
+            <lb ed="#V" n="38"/>eum acturi sumus. Interim tamen respondetur,
+            contra<lb ed="#V" n="39" break="no"/>hentium uerba, aut nutus, qui eorum loco
+            substi<lb ed="#V" n="40" break="no"/>tuuntur, esse materiam &amp; forma, ut dist. 1. q. 1.
+            <lb ed="#V" n="41"/>art. 6. latius dissertum a nobis est. Neque refert
+            <lb ed="#V" n="42"/>praecedentia ne sint, an subsequentia, ut illa sint
+            <lb ed="#V" n="43"/>materia, haec uero forma, ut Ricard. dist. pati
+            <lb ed="#V" n="44"/>art. 4. q. 2. autumat. Sed siue uir prius
+            consen<lb ed="#V" n="45" break="no"/>sum exprimat, siue axor, amborum uerba sunt
+            <lb ed="#V" n="46"/>sibi inuicem materia &amp; forma, nam utriusque
+            uer<lb ed="#V" n="47" break="no"/>baper uerba alterius informantur, uimq.
+            ob<lb ed="#V" n="48" break="no"/>tinent significandi, colligandique coniugalem
+            <lb ed="#V" n="49"/>nodum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e704">
+            Quocirca quando D. Thom. Iuperius
+            <lb ed="#V" n="50"/>distinct. 1. articul. 3. ad quintum, dixit,
+            for<lb ed="#V" n="51" break="no"/>mam in matrimonio esse uerba exprimentia
+            <lb ed="#V" n="52"/>consensum, iterum benedictiones ab ecclesia
+            <lb ed="#V" n="53"/>institutas, non intelligit ex aequo, sed quod
+            <lb ed="#V" n="54"/>ueiba exprimentia consensum sunt forma
+            es<lb ed="#V" n="55" break="no"/>sentialis, benedictio uero accidentaria ad
+            solen<lb ed="#V" n="56" break="no"/>nitatem pertinens, ut expresse hic ait. Verba
+            <lb ed="#V" n="57"/>enim, inquit, quibus matrimonialis consensus
+            <lb ed="#V" n="58"/>exprimitur, sunt forma huius sacramenti, non
+            <lb ed="#V" n="59"/>autem benedictio sacerdotis, quae est quoddam
+            <lb ed="#V" n="60"/>sacramentale. Et statim in solutione secundi
+            <lb ed="#V" n="61"/>aeonfert hoc sacramentum cum sacramento
+            poe<lb ed="#V" n="62" break="no"/>nitentiae dicens, quod quia utrunque per actum
+            <lb ed="#V" n="63"/>eius perficieur, qui Sacramento utitur, non est
+            <lb ed="#V" n="64"/>in istis alia ma eria praeter actus suscipientis.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Id quod distinct. 14. quaestione prima. articu.
+            <lb ed="#V" n="66"/>1. latius expresserat.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e746">
+            Respondetur ergo ad
+            Du<lb ed="#V" n="67" break="no"/>randum, quando dicimus materiam esse rem, non
+            ac<lb ed="#V" n="68" break="no"/>cipi sic stricte, ut res distinguatur a uerbo, sed
+            <lb ed="#V" n="69"/>utriusque uerba possunt esse materia respectu
+            <lb ed="#V" n="70"/>uerborum alterius, siue praecedant siue lequanc.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e758">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Non autem desunt qui arbierentur uerba la
+            <lb ed="#V" n="72"/>cerdotis, dum nuptiae solenniter
+            contrahun<lb ed="#V" n="73" break="no"/>tur, esse formam essentialem. Sed de hoc artic.
+            <lb ed="#V" n="74"/>j. Ad illud autem Diony sii respondetur, quod
+            <lb ed="#V" n="75"/>non fuit eius mens omnia sacramenta
+            percen<lb ed="#V" n="76" break="no"/>sere, sed illa, quae ad actus hierarchicos attinent
+            <lb ed="#V" n="77"/>qualia sunt quinque, &amp; ideo uti de poenitentia,
+            <lb ed="#V" n="78"/>ita &amp; de matrimonio subricuit.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e779">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod hoc
+            sacra<lb ed="#V" n="80" break="no"/>mentum significat &amp; aliquid exterius, quod
+            <lb ed="#V" n="81"/>est desponsatio Christi cum ecclesia, &amp; aliquid
+            <lb ed="#V" n="82"/>interius, quod est gratia, &amp; haec est res
+            conten<lb ed="#V" n="83" break="no"/>ta. Sacramentum autem non debet efficere id
+            <lb ed="#V" n="84"/>quod exterius significat, sed rem contentam
+            <lb ed="#V" n="85"/>At uero Magister sententiarum, ut hic ait
+            San<lb ed="#V" n="86" break="no"/>ctus Thomas, quia erat illius opinionis, quod
+            <lb ed="#V" n="87"/>in hoc sacramento nulla esset res contenta, non
+            <lb ed="#V" n="88"/>asseruit per ipsum significari nisi rem exteram,
+            <lb ed="#V" n="89"/>scilicet, despon sationem Christi &amp; ecclesiae.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e806">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur, quod
+            Sacramen<lb ed="#V" n="91" break="no"/>tum tantum in praelentiarum sunt actus &amp;
+            con<lb ed="#V" n="92" break="no"/>sensus contranentium exterius significati. Res
+            <lb ed="#V" n="93"/>autem &amp; Sacramentum est unio &amp; nexus
+            ma<lb ed="#V" n="94" break="no"/>ritalis, qui ex illis actibus resultat. Sed res tas
+            <lb ed="#V" n="95"/>tum contenta est gratia.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1xjca-Dd1e824">
+          <head xml:id="ddsliv-b1xjca-Hd1e826">Articulus 2</head>
+          <head xml:id="ddsliv-b1xjca-Hd1e828" type="question-title">Utrum matrimonium fuerit in nova lege in sacramentum institutum</head>
+          <p xml:id="ddsliv-b1xjca-d1e831">
+            <lb ed="#V" n="96"/>ARTICVLVS II.
+            <lb ed="#V" n="97"/>Vtrum matrimonium fuerit in noua lege in
+            <lb ed="#V" n="98"/>sacramentum institutum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e840">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="initial"/> Rticulo proximo hic ad eius
+            <lb ed="#V" n="100"/>expositionem adnectitur de
+            e<lb ed="#V" n="101" break="no"/>ius institutione, quatenus
+            Sa<lb ed="#V" n="102" break="no"/>cramentum est. Et arguitur,
+            <lb ed="#V" n="103"/>quod non fuerit in noua lege
+            <lb ed="#V" n="104"/>institutum, atque adeo quod
+            <lb ed="#V" n="105"/>non sit sacramentum noue
+            le<lb ed="#V" n="106" break="no"/>gis. Vnum Sacramentum pluribus
+            institutioni<lb ed="#V" n="107" break="no"/>bus non indiget, matrimonium autem, ut
+            quaestio<lb ed="#V" n="108" break="no"/>ne superiori dictum est, fuit institutum ante
+            <lb ed="#V" n="109"/>peccatum, &amp; post peccatum in lege naturae,
+            er<lb ed="#V" n="110" break="no"/>go non fuit institutum a Christo.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e870">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Non apparet in euangelio locus
+            <lb ed="#V" n="112"/>ubi de nouo fuerit institutum, nam Matthaei.
+            <lb ed="#V" n="113"/>19. antiquam institutionem retulit Christus
+            <lb ed="#V" n="114"/>dicens, Non legistis, quia ab initio qui fecit
+            ho<lb ed="#V" n="115" break="no"/>minem, masculum &amp; foeminam fecit illos?
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e885">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod omnia sacramenta
+            <lb ed="#V" n="117"/>habent uirtutem a passione Christi, atque adeo
+            <lb ed="#V" n="118"/>ipso authore instituta sunt.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e895">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio est facilis, ad quam tribus
+            conclu<lb ed="#V" n="120" break="no"/>sionibus respondetur. Prima Matrimonium fuit
+            <lb ed="#V" n="121"/>in officium institutum ante peccatum.
+            Matrimo<lb ed="#V" n="122" break="no"/>nium enim, ut predictum est, naturali instinctu
+            <lb ed="#V" n="123"/>&amp; praecepto est omnibus inditum, Deus
+            au<lb ed="#V" n="124" break="no"/>tem &amp; natura in bonum semper sua opera
+            re<pb ed="#V" n="35-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>fert, &amp; secundum illum bonum finem eadem
+            <lb ed="#V" n="2"/>opera admeritur, tria autem sunt bona in
+            ma<lb ed="#V" n="3" break="no"/>trimonio, quorum primum &amp; naturae
+            indi<lb ed="#V" n="4" break="no"/>nationi proximum est procreatio humani
+            ge<lb ed="#V" n="5" break="no"/>neris, quod quidem &amp; ante peccatum erat
+            ne<lb ed="#V" n="6" break="no"/>cessarium, &amp; ideo in hoc officium illico condi
+            <lb ed="#V" n="7"/>to homine institutum est matrimonium.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e929">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Secundum bonum est remedium contra
+            pec<lb ed="#V" n="9" break="no"/>catum, &amp; de hoc subiungitur secunda
+            condlu<lb ed="#V" n="10" break="no"/>fio. Illico pote hominis lapsum mansit idem
+            <lb ed="#V" n="11"/>matrimonium remedium contra
+            concupiscen<lb ed="#V" n="12" break="no"/>tiam, ut quaestione praecedenti articulo. 2.
+            la<lb ed="#V" n="13" break="no"/>te expositum est. Et ideo quantum ad haec
+            <lb ed="#V" n="14"/>duo tantum beneficia uigorem habuit in lege
+            <lb ed="#V" n="15"/>naturae. Et praeterea suo lege Moysi aliqua
+            <lb ed="#V" n="16"/>huic sacramento adiuncta fuit personarum de
+            <lb ed="#V" n="17"/>terminatio. Nam quamuis lex naturae
+            iube<lb ed="#V" n="18" break="no"/>ret, ut matrimonii foedus indissolubile esset,
+            <lb ed="#V" n="19"/>quod quidem ubicunque naturae lumen
+            emica<lb ed="#V" n="20" break="no"/>bat, seruabatur, &amp; sicuti dit imebatur, ut
+            uiuen<lb ed="#V" n="21" break="no"/>te priore coniuge alter alias nuptias inirer, hoc
+            <lb ed="#V" n="22"/>erat propterea quod eiusmodi lumen
+            contenebre<lb ed="#V" n="23" break="no"/>sceret. Nihilominus quod una non nisi
+            uni<lb ed="#V" n="24" break="no"/>uiro nuberet, &amp; matrimouia in certis
+            consan<lb ed="#V" n="25" break="no"/>guinitatis gradibus non permitterentur, non
+            <lb ed="#V" n="26"/>fuit ita liquidum, &amp; ideo lex Mosayca de
+            hu<lb ed="#V" n="27" break="no"/>iusmodi personarum cautione nonnulla
+            adhi<lb ed="#V" n="28" break="no"/>buit mandata Quamuis uiris uxorum
+            multitu<lb ed="#V" n="29" break="no"/>do non fuerit usquequaque interdicta, ut
+            di<lb ed="#V" n="30" break="no"/>stinct. 33 disput abimus.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e982">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Tertium munus matrimonii est mysterium
+            <lb ed="#V" n="32"/>desponsationis Christi cum ecclesia indicate,
+            <lb ed="#V" n="33"/>atque adeo, tanquam eiusdem redemptoris
+            <lb ed="#V" n="34"/>instrumentum, gratiam ad idoneum enus
+            u<lb ed="#V" n="35" break="no"/>sum infundere. Et de hoc subditur tertia
+            con<lb ed="#V" n="36" break="no"/>clusio. Sacramentum matrimonii, qua
+            ratio<lb ed="#V" n="37" break="no"/>ne est sacramentum, in noua lege a Christo
+            in<lb ed="#V" n="38" break="no"/>stitutum est. Et ratio est huic cum reliquis
+            sa<lb ed="#V" n="39" break="no"/>cramentis communis, quoniam omnia
+            sacra<lb ed="#V" n="40" break="no"/>menta, eo quod instrumenta sunt patsionis
+            Chri<lb ed="#V" n="41" break="no"/>sti, ab ipso fuerunt instituta. At uero quantum
+            <lb ed="#V" n="42"/>ad alia commoda, quae ex hoc coniugali foede
+            <lb ed="#V" n="43"/>re in rempublicam pullulant, qua le est mutuum
+            <lb ed="#V" n="44"/>obsequium, &amp; uicaria officia coniugum,
+            qui<lb ed="#V" n="45" break="no"/>bus eorum amicitia colitur, iure etiam gentium
+            <lb ed="#V" n="46"/>&amp; ciuili nonnullae abhibentur leges, quibus
+            <lb ed="#V" n="47"/>nuptiaram conciliatio decoratur, &amp;
+            constabili<lb ed="#V" n="48" break="no"/>tur, ut de dotibus. Nam reipublicae interest
+            do<lb ed="#V" n="49" break="no"/>tes mulieribus conseruari, ad sobolem
+            pro<lb ed="#V" n="50" break="no"/>creandam, &amp; replendam liberis ciuitatem. l. 1.
+            <lb ed="#V" n="51"/>f. solu. matr. Et de libero bonorum usu, qui con
+            <lb ed="#V" n="52"/>petit uiro, de successione uxoris in partem
+            bo<lb ed="#V" n="53" break="no"/>norum, &amp; de legatis, &amp; iure haereditatis, &amp;c.
+            <lb ed="#V" n="54"/>Vnde inter leges ciuiles extat titulus de
+            spon<lb ed="#V" n="55" break="no"/>salibus. ff. &amp; de iure dotium. atque alii.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1040">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit consequens hoc peculiare esse
+            <lb ed="#V" n="57"/>huic sacramento, quod cum reliqua in noua lege
+            <lb ed="#V" n="58"/>tanquam res prorsus nouae &amp; ante illam
+            nun<lb ed="#V" n="59" break="no"/>quam auditae fuerint instituta, hoc, cum res
+            <lb ed="#V" n="60"/>uetus fuerit, nouam rationem sacramenti per
+            <lb ed="#V" n="61"/>Christi institutionem acquisiuit. Primitus enim
+            <lb ed="#V" n="62"/>Christus hac forte de causa, si coniectari licet,
+            <lb ed="#V" n="63"/>nuptias sua praesentia honestate uoluit, &amp;
+            pri<lb ed="#V" n="64" break="no"/>mo, quod in mundo edidit, miraculo
+            insigni<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>re, ut illic facto ipso insinuaret, illud, quod
+            an<lb ed="#V" n="66" break="no"/>tea solum erat officium &amp; remedium, per suam
+            <lb ed="#V" n="67"/>legem celebrandum fore ut sacramentum.
+            <lb ed="#V" n="68"/>Praescius, inquam, illucusque nuptiarum uinum,
+            <lb ed="#V" n="69"/>hoc est, amicitiam, gaudium &amp; gustum
+            pluri<lb ed="#V" n="70" break="no"/>mum defecisse, quia sine gratia Dei omnis
+            hu<lb ed="#V" n="71" break="no"/>mana necessitudo ueluti aqua friget &amp;
+            lan<lb ed="#V" n="72" break="no"/>guet, iuit conuer sum aquam in uinum, quo
+            fu<lb ed="#V" n="73" break="no"/>tura gratia sacramenti designata fuit. Vbi &amp;
+            <lb ed="#V" n="74"/>coniunges uniuersos admonitos curanit, ne
+            <lb ed="#V" n="75"/>matrimonialia foedera in bonis caducis, hoc em,
+            <lb ed="#V" n="76"/>in amplius dotibus aut aliis formis &amp; causis
+            fun<lb ed="#V" n="77" break="no"/>darent, quae facile dilabuntur, sed in sola
+            uirtu<lb ed="#V" n="78" break="no"/>te, quae perpetuae laetitiae &amp; amicitiae
+            coniuga<lb ed="#V" n="79" break="no"/>lis custos est. Deinde uero, ut Matthaei. 19.
+            legi<lb ed="#V" n="80" break="no"/>tur, a Pharisaeis rogatus, liceret ne hominibus
+            <lb ed="#V" n="81"/>uxorem quacunque de causa dimittere? quae
+            <lb ed="#V" n="82"/>quidem interrogatio indicabat lumen naturae,
+            <lb ed="#V" n="83"/>quo indissolubilis coniugalis nexus
+            admone<lb ed="#V" n="84" break="no"/>tur, obscuratum illis iam tunc fuisse, contrarium
+            <lb ed="#V" n="85"/>eos docuit, non quidem denuo naturam
+            ma<lb ed="#V" n="86" break="no"/>trimonii instituens, sed ostendens ab orbe con
+            <lb ed="#V" n="87"/>dito a Deo naturae conditore fuisse institut am.
+            <lb ed="#V" n="88"/>Et ideo, Non legistis, inquit, quia qui hominem
+            <lb ed="#V" n="89"/>fecit a principio, mastulum &amp; foeminam tecit
+            <lb ed="#V" n="90"/>eos? Et dixit, hoc est, Adamum instigauit, ut
+            <lb ed="#V" n="91"/>diceret, Propter hoc dimittet homo patrem
+            <lb ed="#V" n="92"/>&amp; matrem, &amp; adhaerebit uxori suae. Itaque
+            <lb ed="#V" n="93"/>iam non sunt duo, sed una caro, hoc est,
+            indi<lb ed="#V" n="94" break="no"/>uisibilis. Non autem haec Christi euangelica
+            <lb ed="#V" n="95"/>institutio solum fuit, sut quidam uolunt ]
+            de<lb ed="#V" n="96" break="no"/>claratio naturalis iuris, sed insuper conhrma
+            <lb ed="#V" n="97"/>tio. Quare subdit, Quos Deus coniunxit, hoc
+            <lb ed="#V" n="98"/>mo non separet, quasi diceret, Hanc, quam
+            <lb ed="#V" n="99"/>Deus coniunctionem sanxit, ego, quatenus
+            <lb ed="#V" n="100"/>orbis redemptor, nouo iure &amp; praecepto meo
+            <lb ed="#V" n="101"/>confirmo. Quo quidem loco id, quod
+            ante<lb ed="#V" n="102" break="no"/>erat in officium &amp; iemedium, fecit esse
+            sacra<lb ed="#V" n="103" break="no"/>mentum, ut per suam deinceps passionem uim
+            <lb ed="#V" n="104"/>nouam diuinae conferendae gratiae obtineret.
+            <lb ed="#V" n="105"/>Nam licet illuc usque sic fuisset in remedium,
+            <lb ed="#V" n="106"/>ut maritalis, concupiscentia non esset peccatum
+            <lb ed="#V" n="107"/>imo posset esse meritum, non tamen singularem
+            <lb ed="#V" n="108"/>habebat ad id muneris fauorem diuinae gratiae.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1160">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Per haec ergo argumentis responsum est.
+            <lb ed="#V" n="110"/>Concedimus enim ad primum, nullum
+            Sacra<lb ed="#V" n="111" break="no"/>mentum, quatenus Sacra nentum est, plurium
+            <lb ed="#V" n="112"/>egere institutionem, sed tamen hoc, quia
+            <lb ed="#V" n="113"/>non est solum Sacramentum, sed etiam
+            na<lb ed="#V" n="114" break="no"/>turae officium, decuit ut postquam sub una
+            <lb ed="#V" n="115"/>ratione prius fuerat institutum, denuo fieret
+            <lb ed="#V" n="116"/>sacramentum, in locis euangelicis modo
+            desi<lb ed="#V" n="117" break="no"/>gnatis. Per quae secundo argumento satis
+            fa<lb ed="#V" n="118" break="no"/>stum est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1xjca-Dd1e1187">
+          <head xml:id="ddsliv-b1xjca-Hd1e1189">Articulus 3</head>
+          <head xml:id="ddsliv-b1xjca-Hd1e1191" type="question-title">Utrum matrimonium gratiam conferat</head>
+          <p xml:id="ddsliv-b1xjca-d1e1194">
+            <lb ed="#V" n="119"/>ARTICVLVS III.
+            <lb ed="#V" n="120"/>Vtrum matrimonium gratiam conferat,
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1201">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="initial"/> On satis concluditur matrimonium
+            <lb ed="#V" n="122"/>esse Sacramentum nouae legis,
+            quous<lb ed="#V" n="123" break="no"/>que ostendatur conferre gratiam, quod
+            <lb ed="#V" n="124"/>nostrorum Sacramentorum
+            priui<pb ed="#V" n="36-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>legium est. Arguitur ergo a parte negatiua.
+            <lb ed="#V" n="2"/>Omne sacramentum, quod gratiam confert,
+            <lb ed="#V" n="3"/>per materiam suam &amp; formam eam infundit:
+            <lb ed="#V" n="4"/>materia autem &amp; forma sacramenti huius sunt
+            <lb ed="#V" n="5"/>actus contrahentium: dicere uero quod
+            no<lb ed="#V" n="6" break="no"/>stra propria opera sint causa gratiae haeresis est
+            <lb ed="#V" n="7"/>Pelagiana contra Paulum: nam si ex operibus',
+            <lb ed="#V" n="8"/>iam non esset gratia: ergo matrimonium
+            gratia<lb ed="#V" n="9" break="no"/>tiam non confert. Et augetur dubium de
+            ma<lb ed="#V" n="10" break="no"/>trimonio, quod inter absentes conciliatur, aut
+            <lb ed="#V" n="11"/>per epistolam, aut per internuncium, non enim
+            <lb ed="#V" n="12"/>uidetur quomodo gratiam conferat, cum usu
+            <lb ed="#V" n="13"/>uenire possit, ut dum posterior consentit, prior
+            <lb ed="#V" n="14"/>dormiat.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1246">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Si gratiam conferret,
+            ma<lb ed="#V" n="16" break="no"/>xime contra concupiscentiam: at per
+            matri<lb ed="#V" n="17" break="no"/>monium concupiscentia potius inflammatur,
+            <lb ed="#V" n="18"/>quam extinguatur, sicut ignis alio apposito
+            <lb ed="#V" n="19"/>igne. Vnde Philosophus. 3. Ethicor.
+            Concu<lb ed="#V" n="20" break="no"/>piscentia, inquit, uoluptatum insatiabilis est,
+            <lb ed="#V" n="21"/>&amp; sua ipsius ratione tanquam sui simili
+            auge<lb ed="#V" n="22" break="no"/>tur: ergo matrimonium non est remedium
+            con<lb ed="#V" n="23" break="no"/>cupiscentiae.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1270">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si tale remedium gratia praestaret,
+            <lb ed="#V" n="25"/>cum concupiscentia omnibus sit mortalibus
+            <lb ed="#V" n="26"/>commune malum, salubre consilium cunctis
+            <lb ed="#V" n="27"/>esset matrimonium, quod est contra consilium
+            <lb ed="#V" n="28"/>Pauli. 1. Corinth. 7. ergo non est remedium
+            con<lb ed="#V" n="29" break="no"/>cupiscentiae.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1287">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Quarto arguitur. Si sacramentum
+            matrimo<lb ed="#V" n="31" break="no"/>nii conferret gratiam, hoc esset fidelibus
+            bapti<lb ed="#V" n="32" break="no"/>zatis: nam baptismus est ianua omnium
+            sacra<lb ed="#V" n="33" break="no"/>mentorum: hoc autem apparet falsum: quia ut
+            <lb ed="#V" n="34"/>cap. Gaudemus. de diuortiis. decernitur,
+            sacra<lb ed="#V" n="35" break="no"/>mentum coniugii apud fideles &amp; infideles
+            exi<lb ed="#V" n="36" break="no"/>stit, iuxta uerbum Pauli. 1. Corinth. 7. Si quis
+            <lb ed="#V" n="37"/>frater uxorem habet infidelem, &amp; haec
+            consen<lb ed="#V" n="38" break="no"/>tit habitare cum eo, non illam dimittat.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1310">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium autem est, quod matrimonium
+            <lb ed="#V" n="40"/>est per Christum institutum tanquam remedium,
+            <lb ed="#V" n="41"/>juxta uerbum Augustini libr. 9. super Genesis.
+            <lb ed="#V" n="42"/>ad literam cap. 7. Matrimonium, quod sanis
+            <lb ed="#V" n="43"/>est ad otficium, aegrotis est ad remedium:
+            Chri<lb ed="#V" n="44" break="no"/>sti autem remedia aduersus peccata non sunt
+            <lb ed="#V" n="45"/>nisi per gratiam: ergo matrimonium confert
+            <lb ed="#V" n="46"/>gratiam.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1331">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> De hac quaestione, ut haereticos
+            praterea<lb ed="#V" n="48" break="no"/>mus, qui effectum gratiae in sacramentis non
+            <lb ed="#V" n="49"/>agnoscunt, etiam inter cazholicos
+            controuer<lb ed="#V" n="50" break="no"/>titur. Durandus nanque dist. praesenti. ouaest.
+            <lb ed="#V" n="51"/>quamuis affirmet matrimonium esse hac
+            ratio<lb ed="#V" n="52" break="no"/>ne sacramentum, quod est signum, ut ad Ephes. 5.
+            <lb ed="#V" n="53"/>ait Paulus, desponsationis Christi &amp; ecclesiae,
+            <lb ed="#V" n="54"/>ait tamen citra prriculum haeresis licitum esse
+            <lb ed="#V" n="55"/>opinari non esse sacramentum gratiam
+            confe<lb ed="#V" n="56" break="no"/>rens, at que adeo non esse sacramentum
+            uniuo<lb ed="#V" n="57" break="no"/>ce, ut ait, cum aliis sacramentis nouae legis. Quam
+            <lb ed="#V" n="58"/>quidem opinionem, ceu probabiliorem
+            susti<lb ed="#V" n="59" break="no"/>net. Non tamen aliter probat, quam quia ex
+            <lb ed="#V" n="60"/>interpretibus sacrorum Canonum nonnulli sic
+            <lb ed="#V" n="61"/>opinati sunt, ut Gaufredus in summa
+            subtitu<lb ed="#V" n="62" break="no"/>lo de sacramentis non iterandis. &amp; Hostiem. sub
+            <lb ed="#V" n="63"/>codem titulo. &amp; Bernar. in apparatu extra de
+            <lb ed="#V" n="64"/>simonia super cap. Cum in ecclesiae corpore. Et
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>est praeterea Glossa. 23. q. 2. can. Honorantut.
+            <lb ed="#V" n="66"/>Et ratio omnium istorum est, quia pro
+            matri<lb ed="#V" n="67" break="no"/>monio contrahendo potest pecunia in do te pa
+            <lb ed="#V" n="68"/>scisci, ut eodem can. permittitur. Ec extra de com
+            <lb ed="#V" n="69"/>di. appositis. c. de illis. Ait uero Durandus se non
+            <lb ed="#V" n="70"/>determinare, an istorum opinio suxque
+            allega<lb ed="#V" n="71" break="no"/>tiones uerae uel falsae sint, sed hoc solum
+            acci<lb ed="#V" n="72" break="no"/>pere ut uerum, quod cum iura canonica nouerint,
+            <lb ed="#V" n="73"/>neque eorum scripta reprobentur, non sit
+            eo<lb ed="#V" n="74" break="no"/>rum opinio, ut erronea censenda. Adiungit
+            <lb ed="#V" n="75"/>aliud fulcimentum ex Magistro sentent. in. 4.
+            <lb ed="#V" n="76"/>dist. 2. ubi ait, quod quaedam sacramenta sunt
+            <lb ed="#V" n="77"/>remedium contra peccatum, &amp; gratiam
+            ad<lb ed="#V" n="78" break="no"/>iutricem conterunt, ut baptismus: alia in
+            re<lb ed="#V" n="79" break="no"/>medium tantum sunt, ut coniugium: alia
+            gratia<lb ed="#V" n="80" break="no"/>tia &amp; uirtute nos fulciunt, ut eucharistia &amp; ot
+            <lb ed="#V" n="81"/>do.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1413">
+            At uero S. Thom. tres hic opiniones refert.
+            <lb ed="#V" n="82"/>Vaam negantium omnino in matrimonio
+            ul<lb ed="#V" n="83" break="no"/>lam suftundi gratiam. Aliam dicentium, quod
+            <lb ed="#V" n="84"/>confert gratiam in ordine ad recessum a malo:
+            <lb ed="#V" n="85"/>puta, ad excusandum actum peccati, non tamen
+            <lb ed="#V" n="86"/>ad auxiliandum in bonum. Quibus reprobatis
+            <lb ed="#V" n="87"/>subiungit tanquam probabilius, quod
+            simpli<lb ed="#V" n="88" break="no"/>citer confert gratiam.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1431">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Duabus ergo conclusionibus ad quaestionem
+            <lb ed="#V" n="90"/>respondetur. Prima. Matrimonium, sicut
+            caete<lb ed="#V" n="91" break="no"/>ra sacramenta ecclesiɇ, gratiam confert. Haec
+            <lb ed="#V" n="92"/>est opinio communis theologorum: uidelicet,
+            <lb ed="#V" n="93"/>S. Tho. Scoti, Bonauenturae, Ricardi &amp; aliorum
+            <lb ed="#V" n="94"/>distin. praesenti. Et probatur. Matrimonium ab
+            <lb ed="#V" n="95"/>ecclesia inter sacramenta nouae legis connume.
+            <lb ed="#V" n="96"/>ratur, ut dist. 1. referebamus: sacramentum
+            au<lb ed="#V" n="97" break="no"/>tem nouae legis, ut ead. dist. monstrauimus,
+            gratia<lb ed="#V" n="98" break="no"/>tiam confert. Id quod concilium Florentinum
+            ex<lb ed="#V" n="99" break="no"/>presse decernit. Et est sententia Augustini super
+            <lb ed="#V" n="100"/>psalm. 73. dicentis, quod uetera sacramenta
+            pro<lb ed="#V" n="101" break="no"/>mittebant tantum &amp; significabant, haec uero
+            <lb ed="#V" n="102"/>dant salutem.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1466">
+            Vnde conciium intulit, quod nostra
+            <lb ed="#V" n="103"/>sacramenta in hoc ab illis differunt, atque
+            abun<lb ed="#V" n="104" break="no"/>dant, quod illa gratiam significabant, non autem
+            <lb ed="#V" n="105"/>conferebant: ergo matrimonium confert gratiam.
+            <lb ed="#V" n="106"/>Atque hinc colligitur, q Magister senten. non
+            <lb ed="#V" n="107"/>fuerit sibi constans, sane qui cum distin. 1. hoc
+            <lb ed="#V" n="108"/>ipsum discrimen inter illa &amp; nostra usque adeo
+            <lb ed="#V" n="109"/>agnouerit, ut sacramentum sic diffinierit, quod
+            <lb ed="#V" n="110"/>sit signum muisibilis gratiae, cuius imaginem
+            ge<lb ed="#V" n="111" break="no"/>rit, &amp; causa existit Postmodum distindione
+            se<lb ed="#V" n="112" break="no"/>cunda, septem sacramenta ecclesiae confessus,
+            <lb ed="#V" n="113"/>coniugium, quod illis adnumerat, ait, in
+            reme<lb ed="#V" n="114" break="no"/>dium tantum fuisse institutum. Tametsi fortas
+            <lb ed="#V" n="115"/>se, non simpliciter gratiam huic sacramento sub
+            <lb ed="#V" n="116"/>duxerit, sed illam secundam opinionem, quam
+            <lb ed="#V" n="117"/>hic refert Sanct. Thom. forte insinuauit, quod
+            <lb ed="#V" n="118"/>gratia matrimonii non sit nisi in remedium ad
+            <lb ed="#V" n="119"/>recedendum a malo, gratia uero aliorum
+            sacra<lb ed="#V" n="120" break="no"/>mentorum sit adiutrix ad promouendum
+            bo<lb ed="#V" n="121" break="no"/>num. Attamen neque moderatio haec ueritati
+            <lb ed="#V" n="122"/>consonat, tum quod cum gratia auxilium dei
+            <lb ed="#V" n="123"/>sit, nulla est, quae non in utramque partem
+            iu<lb ed="#V" n="124" break="no"/>stitiae sufficiat, tunc etiam quia hac ratione
+            nul<lb ed="#V" n="125" break="no"/>Iatenus matrimonium in noua lege illi pstaret,
+            <lb ed="#V" n="126"/>quod sub lege naturae decurrebat: quoniam
+            <lb ed="#V" n="127"/>matrimonium eatenus fuit semper in
+            reme<lb ed="#V" n="128" break="no"/>dium, ut coniugalis totus sullam impingeret
+            <pb ed="#V" n="36-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>culpae maculam, imo posset meritum
+            accumu<lb ed="#V" n="2" break="no"/>lare. Christus autem illud denuo in remedium
+            <lb ed="#V" n="3"/>eiusdem concupiscentiae confi mauit, ut
+            Apo<lb ed="#V" n="4" break="no"/>stolus. 1. Corinth. 7. admonet dicens. Propter
+            <lb ed="#V" n="5"/>fornicationem unusquisque suam uxorem
+            ha<lb ed="#V" n="6" break="no"/>beat, quae debitum uiro reddat, &amp; uir uxori: &amp;
+            <lb ed="#V" n="7"/>infra. Iis, qui matrimonio iuncti sunt,
+            praeci<lb ed="#V" n="8" break="no"/>pio non ego, sed dominus, uxorem a uiro non
+            <lb ed="#V" n="9"/>discedere, &amp;c. Et. 1. ad Thessalo. 4. Haec est uo.
+            <lb ed="#V" n="10"/>Iuntas Dei sanctificatio uestra, ut abstineatis
+            <lb ed="#V" n="11"/>uos a fornicatione, ut sciat unusquisque uestrum
+            <lb ed="#V" n="12"/>uas suum pos sidere in sanctificatione &amp; hono
+            <lb ed="#V" n="13"/>re, ad matrimonium alludens, quo haec sancta
+            <lb ed="#V" n="14"/>&amp; honorifica posses sio coniugum perficitur:
+            <lb ed="#V" n="15"/>ergo certum est Christum nouam uim
+            matri<lb ed="#V" n="16" break="no"/>monio ad id adiunxisse, quae esse non censetur
+            <lb ed="#V" n="17"/>alia, quam gratia, qualis est in caeteris
+            sacra<lb ed="#V" n="18" break="no"/>mentis.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1568">
+            Et ideo Sanctus Thomas in expositione literae
+            <lb ed="#V" n="19"/>distinctionis. 2. aliter exposuisse uidetur
+            Ma<lb ed="#V" n="20" break="no"/>gistrum: scilicet, quod non aliud senserit, quam quod
+            <lb ed="#V" n="21"/>principalis finis matrimonii fuerit in remedia,
+            <lb ed="#V" n="22"/>non tamen negauerit ad illum finem conferre
+            <lb ed="#V" n="23"/>gratiam. Citat enim Magister distinct praesenti
+            <lb ed="#V" n="24"/>illud inter alia Augustini in lib. de bono
+            con<lb ed="#V" n="25" break="no"/>iugali cap. 18. In nuptiis plus ualet sanctitas
+            <lb ed="#V" n="26"/>sacramenti, quam foecunditas uentris. Non
+            au<lb ed="#V" n="27" break="no"/>tem sanctitatem appellasset, nisi sacramentalem
+            <lb ed="#V" n="28"/>gratiam. Re uera qui negat matrimonium
+            con<lb ed="#V" n="29" break="no"/>ferre gratiam, in uirtute negat esse
+            sacramen<lb ed="#V" n="30" break="no"/>tum nouae legis. Et idcirco Durandus negans
+            <lb ed="#V" n="31"/>conferre gratiam, simul in priori aeditione, ut
+            <lb ed="#V" n="32"/>impraesentiarum refert Capreolus, negauit esse
+            <lb ed="#V" n="33"/>simpliciter sacramentum nouae legis: sed in
+            <lb ed="#V" n="34"/>posteriori aeditione, quia de hac haeresi male
+            <lb ed="#V" n="35"/>audiebat, ut periculum sibi caueret,
+            conces<lb ed="#V" n="36" break="no"/>fit quidem esse sacramentum, sed tamen
+            ne<lb ed="#V" n="37" break="no"/>gando conferre gratiam, fi id simpliciter
+            ne<lb ed="#V" n="38" break="no"/>gasset, asserendoque subinde non esse cum aliis
+            <lb ed="#V" n="39"/>nouae legis uniuocum, parum sibi cauisset. Et
+            <lb ed="#V" n="40"/>ideo solum dixit, non censt ri haereticum.
+            Fal<lb ed="#V" n="41" break="no"/>lit tamen, hoc ceu probabile sustinendo. Nam
+            <lb ed="#V" n="42"/>si non diceretur sacramentum, nisi ob id
+            dun<lb ed="#V" n="43" break="no"/>taxat quod significat unionem Christi &amp; eccle
+            <lb ed="#V" n="44"/>fiz, illam profedto rationem ab initio
+            con<lb ed="#V" n="45" break="no"/>diti orbis habuit: de illo enim matrimonio
+            <lb ed="#V" n="46"/>primorum parentum ait Paulus fuisse magnum
+            <lb ed="#V" n="47"/>sacramentum: hoc est, mysterium Christi &amp;
+            <lb ed="#V" n="48"/>ecclesiae, quia illud significat: tamen
+            asseren<lb ed="#V" n="49" break="no"/>tes esse sacramentum ecclesiae, quidpiam ei
+            no<lb ed="#V" n="50" break="no"/>ui attribuunt.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1640">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Et confirmatur hoc plane, quia sicut Eua tunc
+            <lb ed="#V" n="52"/>e costa Adae educta fuit in officium
+            matrimo<lb ed="#V" n="53" break="no"/>nii: ita &amp; de latere Christi in cruce educta est
+            <lb ed="#V" n="54"/>ecclesia, ut per sacramentum matrimonii
+            Chri<lb ed="#V" n="55" break="no"/>stiani filii procrearentur, qui eius colerent
+            reli<lb ed="#V" n="56" break="no"/>gionem, atque adeo in spirituales Dei filios ad
+            <lb ed="#V" n="57"/>optarentur: ergo matrimonium gratiam ex
+            <lb ed="#V" n="58"/>eodem latere promanantem ueluti reliqua
+            sa<lb ed="#V" n="59" break="no"/>cramenta confert.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1663">
+            Quocirca non
+            concludi<lb ed="#V" n="60" break="no"/>mus nos, ut censet Durandus, ex boc solum esse
+            <lb ed="#V" n="61"/>sacramentum, quod sit remedium contra
+            pec<lb ed="#V" n="62" break="no"/>catum: nam hoc antea habebat, sed inde quod
+            <lb ed="#V" n="63"/>est a Christo institutum, ut idonee coniugale
+            <lb ed="#V" n="64"/>officium exerceretur, ueluti sacramentum
+            or<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>dinis, ut idonce sacerdos sacramenta admini.
+            <lb ed="#V" n="66"/>stret. Haec autem sacramentalis gratia contra
+            <lb ed="#V" n="67"/>trinam concupiscentiae peruersitatem, ut aut
+            <lb ed="#V" n="68"/>Bonauentura, fert opem. Concupiscentia
+            nan<lb ed="#V" n="69" break="no"/>que nec numerum personarum moderatur?:
+            <lb ed="#V" n="70"/>quia impudicus quamcunque promiscue optat,
+            <lb ed="#V" n="71"/>neque commoditatem, sed delectationem
+            pro<lb ed="#V" n="72" break="no"/>curat. Ac demum satiatus foeminas fastidit.
+            <lb ed="#V" n="73"/>Gratia uero sacramentalis adminiculatur, ut uir
+            <lb ed="#V" n="74"/>sua sit contentus, &amp; uxor suo, ut officium
+            de<lb ed="#V" n="75" break="no"/>bitum coniugio utantur, neque ubi opus
+            fue<lb ed="#V" n="76" break="no"/>rit ob satietate a debito reddendo abhorreant.
+            <lb ed="#V" n="77"/>Guillielmus Parisiensis in materia
+            matrimo<lb ed="#V" n="78" break="no"/>nii, capit. illo, ubi tractat de eius uirtute,
+            plu<lb ed="#V" n="79" break="no"/>rimum energiae ei tribuit aduersus concupisce
+            <lb ed="#V" n="80"/>tiam. Tametsi malitia possit huic gratiae
+            prae<lb ed="#V" n="81" break="no"/>ualere. Quod si scisciteris quando nam eius¬.
+            <lb ed="#V" n="82"/>modi gratiam conferat, respondetur, quod tunc,
+            <lb ed="#V" n="83"/>dum consensus de praesenti amborum
+            coniu<lb ed="#V" n="84" break="no"/>gum simul concurrunt, ut paulo inferius
+            re<lb ed="#V" n="85" break="no"/>petetur. Si uero quis interroget, utrum eum
+            <lb ed="#V" n="86"/>gradum haec ueritas obtineat, ut sit habenda
+            <lb ed="#V" n="87"/>tanquam catholica, eiusque negatio tanquam
+            <lb ed="#V" n="88"/>haeretica, profecto utrinque sunt angustiae.
+            N.<lb ed="#V" n="89" break="no"/>hilominus adhibetur secunda conclusio.
+            Quan<lb ed="#V" n="90" break="no"/>uis hoc non sit in sacris oibliis uel in sacris
+            con<lb ed="#V" n="91" break="no"/>ciliis expressum, tamen aegre defensari posset
+            <lb ed="#V" n="92"/>non esse erroneum, imo haereticum id negare,
+            <lb ed="#V" n="93"/>saltem est temerarium &amp; ualde periculosum.
+            <lb ed="#V" n="94"/>Vtimur hoc moderamine, eo quod Canonistae
+            <lb ed="#V" n="95"/>opinantes matrimonium non conferre
+            gratia<lb ed="#V" n="96" break="no"/>tiam, non sunt de hoc condemnati, nec
+            Duran<lb ed="#V" n="97" break="no"/>dus eorum patronus.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1749">
+            Imo uero Diuus
+            Tho<lb ed="#V" n="98" break="no"/>mas, Bonauentura, Scotus &amp; reliqui solum
+            <lb ed="#V" n="99"/>aiunt, partem affirmatiuam esse
+            probabilio<lb ed="#V" n="100" break="no"/>rem. Sed ex altera parte extat capitu. Ad
+            abo<lb ed="#V" n="101" break="no"/>lendam. de haereticis, anathematis mucrone
+            <lb ed="#V" n="102"/>eos confodiens, qui de septem sacramentis
+            ali<lb ed="#V" n="103" break="no"/>ter quam ecclesia Romana senserint. Et in
+            con<lb ed="#V" n="104" break="no"/>cilio Florentino illud, iuxta uerbum
+            Augusti<lb ed="#V" n="105" break="no"/>ni, constitutum est discrimen inter uetera &amp;
+            <lb ed="#V" n="106"/>noua, quod illa fignificabant tantum salutem
+            <lb ed="#V" n="107"/>&amp; gratiam, nostra uero dant illam, uirtutemque
+            <lb ed="#V" n="108"/>conferendi in se continet. Profeno adeo
+            ur<lb ed="#V" n="109" break="no"/>get argumentum, ut si Sanctus Thomas, &amp;
+            <lb ed="#V" n="110"/>an iqui patres hoc concilium aetate attigissent,
+            <lb ed="#V" n="111"/>non tantum asseruissent, ut reor esse hoc
+            <lb ed="#V" n="112"/>probabile, uerum &amp; esse catholicum. Nam
+            <lb ed="#V" n="113"/>negare illud concilium non fuisse legitime
+            con<lb ed="#V" n="114" break="no"/>gregatum, non esset tutum, quando quidem
+            <lb ed="#V" n="115"/>celeberrima illa in eo fuerit celebrata
+            conci<lb ed="#V" n="116" break="no"/>hatio Armenorum cum ecclesia Romana.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1793">
+            <lb ed="#V" n="117"/>Imo uero Canonistae, ut arbitror, suam
+            opinio<lb ed="#V" n="118" break="no"/>nem recantassent. Praeterquam quod miror
+            Du<lb ed="#V" n="119" break="no"/>randum tantam authoritatem eis de hac re pre
+            <lb ed="#V" n="120"/>ter suum morem det ulisse. Primum, cum hoc ad
+            <lb ed="#V" n="121"/>ius diuinum spectet, cuius ipsi non sunt adeo
+            <lb ed="#V" n="122"/>doct fidique interpretes. Secundo, quod
+            mani<lb ed="#V" n="123" break="no"/>sestum est non maiorem habere in hac parte
+            au<lb ed="#V" n="124" break="no"/>thoritatem, quam ratio ab eis allata illis
+            arro<lb ed="#V" n="125" break="no"/>gat, &amp; tamen rationem illorum palam est
+            nul<lb ed="#V" n="126" break="no"/>Iius esse uigoris.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1818">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Omnium enim unum hoc fundamentum est,
+            <lb ed="#V" n="128"/>quod pro matrimonio confertur pecunia, 8
+            <pb ed="#V" n="37-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tamen debuissent attendere sacramentum
+            ma<lb ed="#V" n="2" break="no"/>trimonii propterea quod conferat gratiam,
+            ra<lb ed="#V" n="3" break="no"/>tionem non exuere contractus ciuilis, &amp; ideo
+            <lb ed="#V" n="4"/>nil uetat, quominus ista ratione pecunia
+            pos<lb ed="#V" n="5" break="no"/>sit inter contrahentes interuenire uictus
+            cau<lb ed="#V" n="6" break="no"/>sa, sicut in emptione &amp; uenditione, &amp; aliis
+            con<lb ed="#V" n="7" break="no"/>tractibus, licet illa non detur pro matrimonio
+            <lb ed="#V" n="8"/>quatenus res est sacra. Igitur sic illi, qui
+            conci<lb ed="#V" n="9" break="no"/>lium Florentmum antecesserunt, non sunt
+            hae<lb ed="#V" n="10" break="no"/>e resis damnandi, ut iam sine uehementer suspe
+            <lb ed="#V" n="11"/>di qui gratiam matrimonio negauerint.
+            Prae<lb ed="#V" n="12" break="no"/>lertim quod illa negata debent dicere non
+            es<lb ed="#V" n="13" break="no"/>se proprie &amp; simpliciter sacramentum. Adde
+            <lb ed="#V" n="14"/>quod Lutherani etiam de hoc sinistre audiunt,
+            <lb ed="#V" n="15"/>quod huiusmodi gratiam in hoc
+            iacramento<lb ed="#V" n="16" break="no"/>difntentur Quocirca authores, qui contra
+            tos<lb ed="#V" n="17" break="no"/>scripserunt, ut Roffensis &amp; Elcius, &amp; concilia
+            <lb ed="#V" n="18"/>Parisiis, &amp; Coloniae congregata tanquam
+            erro<lb ed="#V" n="19" break="no"/>rem eum uituperant. Et si oecumenica Synodus
+            <lb ed="#V" n="20"/>Tridenti fuisset progressa, id ipsum difinisset,
+            <lb ed="#V" n="21"/>nam sic erat patribus in animo.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e1876">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Circa materiam ucro primi argumenti
+            ca<lb ed="#V" n="23" break="no"/>pitalis posset quispiam forte commiuisci
+            a<lb ed="#V" n="24" break="no"/>ctus contrahentium, nempe, expreslos
+            con<lb ed="#V" n="25" break="no"/>Iensus non esse materiam &amp; formam
+            sufficien<lb ed="#V" n="26" break="no"/>tes ad conferendum gratiam, sed formam
+            ne<lb ed="#V" n="27" break="no"/>cessariam, per quam confertur, esse uerba
+            mi<lb ed="#V" n="28" break="no"/>nistri, nempe, sacerdotis, qui amborum
+            ce<lb ed="#V" n="29" break="no"/>lebrat coniunctionem. Cuius magnum
+            argu<lb ed="#V" n="30" break="no"/>mentum ex uerbis concilii Florentini duci
+            <lb ed="#V" n="31"/>posset, quibus asseritur omnia sacramenta
+            <lb ed="#V" n="32"/>tribus perfici, uidelicet, rebus tanquam
+            ma<lb ed="#V" n="33" break="no"/>teria, uerbis tanquam forma, &amp; persona
+            mi<lb ed="#V" n="34" break="no"/>nistri conferentis sacramentum cum
+            inten<lb ed="#V" n="35" break="no"/>tione faciendi quod facit ecclesia. Inde enim
+            <lb ed="#V" n="36"/>sunt, qui colligant praeter contrahentes neces
+            <lb ed="#V" n="37"/>sasium esse sacerdotem ministrum, cuius
+            uer<lb ed="#V" n="38" break="no"/>ba sint forma necessaria sacramenti. Id quod
+            <lb ed="#V" n="39"/>reliquorum omnium sacramentorum
+            exem<lb ed="#V" n="40" break="no"/>plo confirmatur. Accedit quod actiones
+            sa<lb ed="#V" n="41" break="no"/>tramentorum, ut distinctione. i. in fronte
+            ex<lb ed="#V" n="42" break="no"/>positum reliquimus, sunt actus religionis,
+            qui<lb ed="#V" n="43" break="no"/>bus profitemur diuinitus sanctificari, actus
+            <lb ed="#V" n="44"/>uero religionis absque ministri benedictiones
+            <lb ed="#V" n="45"/>non reperitur, qui quidem minister, ut arguit
+            <lb ed="#V" n="46"/>Durandus, debet esse sacerdos, nisi ubi
+            sacra<lb ed="#V" n="47" break="no"/>mentum tantae necessitatis est, ut eadem
+            lai<lb ed="#V" n="48" break="no"/>cum permittat ministerium, ut in baptismo.
+            <lb ed="#V" n="49"/>Tertio argu tur, quod cum matrimonium,
+            <lb ed="#V" n="50"/>quod erat tantum in officium, institutum sit
+            <lb ed="#V" n="51"/>in sacramentum, decentiss imum fuit nouum
+            <lb ed="#V" n="52"/>illi ministrum, nouamque formam
+            necessa<lb ed="#V" n="53" break="no"/>riam adscribere, uerba enim contrahentium
+            <lb ed="#V" n="54"/>non uidentur uim habere, nisi contractus
+            cu<lb ed="#V" n="55" break="no"/>iusdam &amp; pacti, sicut in emptione &amp;
+            uendi<lb ed="#V" n="56" break="no"/>tione, neque habent pra scriptam formam
+            <lb ed="#V" n="57"/>nam &amp; nutus satis sunt. Concedendum ergo
+            <lb ed="#V" n="58"/>secundum istos esset nunquam per
+            matrimo<lb ed="#V" n="59" break="no"/>nium conferri gratiam quando priuatim &amp;
+            <lb ed="#V" n="60"/>clanculum absque ministro contrahitur, nisi
+            <lb ed="#V" n="61"/>sacerdos cum la sua forma interuenerit. Atqui
+            <lb ed="#V" n="62"/>sanctus Thom. 4. lib. contra gentes capitu. 78.
+            <lb ed="#V" n="63"/>ait, quod matrimonium inquantum ad bonum
+            <lb ed="#V" n="64"/>ecclesiae ordinatur, oportet quod subiaceat
+            re<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>gimini ecclesiae, ea autem quae populo per
+            mi<lb ed="#V" n="66" break="no"/>nistros ecclesiae dispensantur, sacramenta
+            di<lb ed="#V" n="67" break="no"/>cuntur. Vbi insinuat matrimonium non esse
+            <lb ed="#V" n="68"/>sacramentum, nisi quando per ministrum
+            ec<lb ed="#V" n="69" break="no"/>clesiae dispensatur. Et Gaillelmus Parisiensis
+            <lb ed="#V" n="70"/>capit. citato de matrimonio, ait quod forsit an
+            ma<lb ed="#V" n="71" break="no"/>trimonium, dummodo nuptialis benedictio
+            <lb ed="#V" n="72"/>non contemnatur, sacramentum est, sed
+            uir<lb ed="#V" n="73" break="no"/>tutem sacramenti talem non habet, nec ueri
+            <lb ed="#V" n="74"/>nominis est sacramentum, nisi sicut diximus.
+            <lb ed="#V" n="75"/>Haec ille. Vbi insinuat absque benedictione
+            sa<lb ed="#V" n="76" break="no"/>cerdotis non esse uerum sacramentum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2000">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Hanc autem opinionem, quia singularis
+            es<lb ed="#V" n="78" break="no"/>set, nullum arbitror habursse hactenus asserto
+            <lb ed="#V" n="79"/>rem, sed disputatorem nam praeterquam quod
+            <lb ed="#V" n="80"/>nemo eorum, qui hucusque scripserunt, eius
+            <lb ed="#V" n="81"/>meminerit, non apparet quemadmodum sit
+            <lb ed="#V" n="82"/>sustentabilis. In primis enim de benedictione
+            <lb ed="#V" n="83"/>nuptiarum, qua in ecclesia sponsi solenniter
+            <lb ed="#V" n="84"/>benedicuntur, affirmari nequit, quod fit
+            for<lb ed="#V" n="85" break="no"/>ma necessaria. Nam Sanct. Thom. &amp; uniuersi,
+            <lb ed="#V" n="86"/>nemine excepto, fatentur impraesentiarum
+            <lb ed="#V" n="87"/>non esse de essentia, sed de solennitate
+            sacra<lb ed="#V" n="88" break="no"/>menti, quippe quod iam antea per consensus
+            <lb ed="#V" n="89"/>de praesenti fuerit confirmatum. Id ergo
+            su<lb ed="#V" n="90" break="no"/>stinere quis forte contendat, de forma
+            mini<lb ed="#V" n="91" break="no"/>stri, dum sponsalia de praesenti I quae
+            matrimo<lb ed="#V" n="92" break="no"/>nium sunt ] publice in forma ecclesiae
+            celebran<lb ed="#V" n="93" break="no"/>tur, tunc etenim ad interrogationem
+            sacerdo<lb ed="#V" n="94" break="no"/>tis uterque coniugum respondet se alterum in
+            <lb ed="#V" n="95"/>coniugem accipere, &amp; sacerdos addere solet.
+            <lb ed="#V" n="96"/>Ego igitur uos coniungo in nomine patris, &amp;c.
+            <lb ed="#V" n="97"/>Quod autem haec non sit necessaria forma, de
+            <lb ed="#V" n="98"/>monstratur, quia si esset necessaria,
+            proculdu<lb ed="#V" n="99" break="no"/>bio ecclesia illam expressisset tanquam
+            neces<lb ed="#V" n="100" break="no"/>sario ubique seruandam, &amp; tamen nullibi in
+            <lb ed="#V" n="101"/>ter sacros canones talis extat forma, cum
+            ta<lb ed="#V" n="102" break="no"/>men saepissime de hoc sacramento fiat
+            men<lb ed="#V" n="103" break="no"/>tio, &amp; potissimum capit. Licet. de sponsa.
+            duo<lb ed="#V" n="104" break="no"/>rum, exprimitur forma solennis exprimentium
+            <lb ed="#V" n="105"/>consensus. Ego te accipio in meam, &amp; Ego te
+            <lb ed="#V" n="106"/>accipio in meum, licet neque haec, ut
+            Glostam<lb ed="#V" n="107" break="no"/>hene ait, sit necessaria, si ergo &amp; forma
+            sacer<lb ed="#V" n="108" break="no"/>doti esset necessario adhibenda, eius illic
+            cer<lb ed="#V" n="109" break="no"/>te facta fuisset mentio. Sed &amp; concilium ipsum
+            <lb ed="#V" n="110"/>Florentinum, quod recitata opinio sibi
+            sustra<lb ed="#V" n="111" break="no"/>gari censet, ei maxime retragatur, nam licet
+            <lb ed="#V" n="112"/>prius in genere ministrum omnium
+            sacramen<lb ed="#V" n="113" break="no"/>torum nominauerit, tamen dum in specie ad
+            <lb ed="#V" n="114"/>matrimonium descendit [ uide potissimum
+            <lb ed="#V" n="115"/>debet argumentum peti ] solum ait quod
+            cau<lb ed="#V" n="116" break="no"/>sa etficiens matrimonii regulariter est mutus
+            <lb ed="#V" n="117"/>consensus per uerba de praesenti expressus.
+            <lb ed="#V" n="118"/>Vbi cum in reliquis omnibus expresse
+            mate<lb ed="#V" n="119" break="no"/>riam explicuerit &amp; formam, si qua esset
+            ma<lb ed="#V" n="120" break="no"/>tr. monii alia, praeter uerba contrahentium,
+            ne<lb ed="#V" n="121" break="no"/>cessaria forma, ambigere non licet, quominus
+            <lb ed="#V" n="122"/>illam expressisset. Cum ergo de illa nihil
+            me<lb ed="#V" n="123" break="no"/>minerit, manifeste colligitur non aliam
+            po<lb ed="#V" n="124" break="no"/>suisse, quam contrahentium uerba.
+            Nomina<lb ed="#V" n="125" break="no"/>uit autem illa, non formam, sed causam
+            effi<lb ed="#V" n="126" break="no"/>cientem, quia compertissimum habebat
+            Sy<lb ed="#V" n="127" break="no"/>nodus easdem causas efficientes, quibus
+            sacra<lb ed="#V" n="128" break="no"/>mentum perficitur, rationem habere
+            materi<pb ed="#V" n="37-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>&amp; formae, quae sunt necessariae, sed quia non
+            <lb ed="#V" n="2"/>habebant illam imaginem extrin secarum
+            ma<lb ed="#V" n="3" break="no"/>reriɇ &amp; formae, quae est in caeteris
+            sacramen<lb ed="#V" n="4" break="no"/>cis, appellauit eas causas efficientes, sicut actus
+            <lb ed="#V" n="5"/>poenitentis appellauerat quasi materiam, non
+            <lb ed="#V" n="6"/>quod non sit uere materta, sed quia non sunt ex
+            <lb ed="#V" n="7"/>trin seca, ut in caeteris.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2134">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Praeterea. Forma sacramentorum, quae a
+            sa<lb ed="#V" n="9" break="no"/>cerdote apponitur, significat effectum
+            sacra<lb ed="#V" n="10" break="no"/>menti, ut patet in baptismo. Ego te baptizo
+            <lb ed="#V" n="11"/>&amp;c &amp; in caeteris, effectus autem matrimonii
+            <lb ed="#V" n="12"/>est coniuctio coniugium, hanc autem
+            consen<lb ed="#V" n="13" break="no"/>sus mpsi expressi contrahentium satis
+            signifi<lb ed="#V" n="14" break="no"/>cant, uerba ergo ipsa contrahencium sunt sibi
+            <lb ed="#V" n="15"/>mutuo pro materia &amp; forma. Quae quidem,
+            <lb ed="#V" n="16"/>expressa sententia est Hugonis libro. 2. de
+            sa<lb ed="#V" n="17" break="no"/>cramentis part. 11. capit. 5. ubi interrogatus,
+            <lb ed="#V" n="18"/>quando coniugium esse incipiebat, respondet,
+            <lb ed="#V" n="19"/>quod ex quo consensus inter masculum &amp;
+            foe<lb ed="#V" n="20" break="no"/>minam factus fuerit, ex eo statim coniugium
+            <lb ed="#V" n="21"/>est. Quare licet sacerdos aduiciat. Ego uos
+            con<lb ed="#V" n="22" break="no"/>iungo, torma illa non potest accipi in sensu,
+            <lb ed="#V" n="23"/>quem sonat. quasi per illam coniungantur,
+            sa<lb ed="#V" n="24" break="no"/>ne cum illi per suos consensus fuerint coniun.
+            <lb ed="#V" n="25"/>Ri, sicuti tempore antiquo antequam
+            matri<lb ed="#V" n="26" break="no"/>monium esset sacramentum, sed in hoc sensu.
+            <lb ed="#V" n="27"/>Ego approbo, uel benedico coniunctionem
+            ue<lb ed="#V" n="28" break="no"/>stram.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2183">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Et confirmatur hoc maxime. Opinio illa
+            <lb ed="#V" n="30"/>non negat, quia nec negare potest, absque
+            for<lb ed="#V" n="31" break="no"/>ma sacerdotis coniungi coniuges per suos
+            con<lb ed="#V" n="32" break="no"/>sensus, atque adeo matrimonium fieri tunc in
+            <lb ed="#V" n="33"/>dissolubile, sed ait, non esse sacramentum.
+            Ar<lb ed="#V" n="34" break="no"/>guitur ergo sic contra. Ergo quando sacerdos
+            <lb ed="#V" n="35"/>ait, Ego uos coniungo, non applicat
+            coniun<lb ed="#V" n="36" break="no"/>crices causas, nam illas contrahentes ipsi sibi
+            <lb ed="#V" n="37"/>inuicem applicant. Ego te accipio, &amp;c erpo
+            sa<lb ed="#V" n="38" break="no"/>cerdos non uere eos coniungit, quippe qui iam
+            <lb ed="#V" n="39"/>sunt coniuncti, ergo nec tunc facit
+            sacramen<lb ed="#V" n="40" break="no"/>tum coniugii, nam idem est facere
+            sacramen<lb ed="#V" n="41" break="no"/>tum coniugui, &amp; facere coniugium, situ idem
+            <lb ed="#V" n="42"/>est facere seu administrare sacramentum
+            ba<lb ed="#V" n="43" break="no"/>ptismi, &amp; ministrare baptismum, &amp; sic in
+            cae<lb ed="#V" n="44" break="no"/>teris, quare nec sacerdos est agens, sed ipsi
+            con<lb ed="#V" n="45" break="no"/>trahentes sunt sibi mutuo agentes &amp;
+            recipien<lb ed="#V" n="46" break="no"/>tes. Quo cu ca forma illa sacerdotis non est de
+            <lb ed="#V" n="47"/>essentia, imo neque est uniuersalis in ecclesia
+            <lb ed="#V" n="48"/>sed alii dicunt Ego uos sponso, &amp; sacramentum
+            <lb ed="#V" n="49"/>confirmo, &amp; alii. Quos Deus coniunxit, homo
+            <lb ed="#V" n="50"/>non separet, atque aliim aliter.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2234">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Arguitur demum. Excludere omnia
+            clan<lb ed="#V" n="52" break="no"/>destina matrimonia, quibus sacerdos, non
+            in<lb ed="#V" n="53" break="no"/>terest, a ratione sacramenti, cum nullo
+            ecclesia<lb ed="#V" n="54" break="no"/>stico iure id expressum sit, imo neque
+            hacte<lb ed="#V" n="55" break="no"/>nus ab aliquo sanctorum assertum, temerarium
+            <lb ed="#V" n="56"/>est. Et certe cum clandestin a matrimonia sint
+            <lb ed="#V" n="57"/>iure prohibita, ut patet eodem titu. si illa non
+            <lb ed="#V" n="58"/>essent sacramenta, ab ecclesia quidem fuisset
+            <lb ed="#V" n="59"/>admonitum. Accedit quod tunc non solum
+            iu<lb ed="#V" n="60" break="no"/>re pontificio, sed &amp; diuino essent interdicta,
+            tan<lb ed="#V" n="61" break="no"/>quam non habentia legitimam formam, nec
+            <lb ed="#V" n="62"/>gratiam conferentia, &amp; tamen solo pontificum,
+            <lb ed="#V" n="63"/>iure inhibentur, &amp; propter solam mobedien
+            <lb ed="#V" n="64"/>tiam &amp; excommunicationem ecclesiae non
+            con<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ferunt gratiam.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2272">
+            Imo uero si non essent
+            sacra<lb ed="#V" n="66" break="no"/>menta, deberent postea solenniter iterari, ut ra
+            <lb ed="#V" n="67"/>tificatia consensibus forma sacramenti acce le
+            <lb ed="#V" n="68"/>ret, quod tamen non fit. Accedit &amp; Sanctus
+            <lb ed="#V" n="69"/>Thomas distinctio. 28. art.;. ubi secundo loco
+            <lb ed="#V" n="70"/>arguens, quod cum in caeteris sacramentis
+            re<lb ed="#V" n="71" break="no"/>quiratur ecclesiasticus minister, idem uidetur
+            <lb ed="#V" n="72"/>in matrimonio necessarius, negat
+            consequen<lb ed="#V" n="73" break="no"/>tiam, quoniam in caeteris, ut in poenitentia actus
+            <lb ed="#V" n="74"/>nostri licet sint de essentia, tamen non sufficiunt
+            <lb ed="#V" n="75"/>ad inducendum effectum sacramenti, scilicet
+            <lb ed="#V" n="76"/>absolutionem a peccatis sine sacerdote, sed in
+            <lb ed="#V" n="77"/>matrimonio actus nostri sunt sutficientes
+            cau<lb ed="#V" n="78" break="no"/>sae proximi effectus, scilicet, colli gationis, &amp;
+            <lb ed="#V" n="79"/>ideo benedictio sacerdotis non est necessaria.
+            <lb ed="#V" n="80"/>vbi insinuat, quod quia actus nostri sunt
+            cau<lb ed="#V" n="81" break="no"/>sa coniunctionis, in qua consistit substantia
+            ma<lb ed="#V" n="82" break="no"/>trimonii sunt subinde causa gratiae absque
+            sa<lb ed="#V" n="83" break="no"/>cerdotis munere. Sed non opus est pluribus.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2314">
+            <lb ed="#V" n="84"/>Respondetur ergo ad argumentum cum
+            San<lb ed="#V" n="85" break="no"/>cto Thoma, quae omnium est uniuersalis
+            respon<lb ed="#V" n="86" break="no"/>sio, ut articu. 1. expositum est, quod actus illi
+            <lb ed="#V" n="87"/>contrahentium, nempe, uerba exprimentia
+            con<lb ed="#V" n="88" break="no"/>sen sum, eo quod directe faciunt nexum, qui est
+            <lb ed="#V" n="89"/>sacramentum matrimonii, non quidem tanquam
+            <lb ed="#V" n="90"/>meri actus humani, ut aibat Pelagiani, sed ex
+            <lb ed="#V" n="91"/>institutione Christi conterunt gratiam, quae
+            <lb ed="#V" n="92"/>ideo tunc confertur dum amborum
+            consen<lb ed="#V" n="93" break="no"/>sus coeunt, nempe, in illo momento, quo
+            po<lb ed="#V" n="94" break="no"/>sterior consensus accedit prior. Neque alia
+            ex<lb ed="#V" n="95" break="no"/>pectatur forma. Quo fit, ut ibi spontalia de tu
+            <lb ed="#V" n="96"/>curo praecesserint, illo post articulo, quo
+            am<lb ed="#V" n="97" break="no"/>plexu maritali se se per copulam commiscent,
+            sa<lb ed="#V" n="98" break="no"/>cramentalis gratia conferatur, quia tunc con
+            <lb ed="#V" n="99"/>sentus perficiuntur. Ex quo secundo
+            subsequi<lb ed="#V" n="100" break="no"/>tur, quod quando dicitur per matrimonium
+            con<lb ed="#V" n="101" break="no"/>ferri gratiam, intelligitur per causas, quibus fit
+            <lb ed="#V" n="102"/>matrimontum, nempe, per consensus, quibus fit
+            <lb ed="#V" n="103"/>obligatio &amp; uinculum, quod est matrimonium,
+            <lb ed="#V" n="104"/>Vnde ad argumentum primum contraciae partis
+            <lb ed="#V" n="105"/>respondetur, quod concilium ipsum, quod prae
+            <lb ed="#V" n="106"/>dixerat, in omni sacramento requiri ministrum,
+            <lb ed="#V" n="107"/>&amp; mate iam &amp; tormam, se in matrimonio
+            expli<lb ed="#V" n="108" break="no"/>cuit docens, mutuos consensus per uerba de
+            prae<lb ed="#V" n="109" break="no"/>senti qua ratione cauta sunt etficiens
+            matrimo<lb ed="#V" n="110" break="no"/>nit, materiam esse &amp; formam, atque adeo non
+            <lb ed="#V" n="111"/>esse alium necessarium minist um praeter ipsos
+            <lb ed="#V" n="112"/>contrahentes, qui materiam applicant &amp;
+            tor<lb ed="#V" n="113" break="no"/>mam. Cum enim Christus hoc inst: tuens
+            sacra<lb ed="#V" n="114" break="no"/>mentum nihil aliud, fecerit, quam antiquum
+            foe<lb ed="#V" n="115" break="no"/>dus sanctificare, neque nouam materiam neque
+            <lb ed="#V" n="116"/>formam instituit, sed eosdem actus uoluit esse
+            <lb ed="#V" n="117"/>ad haec officia destinatos &amp; sanctos.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2390">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc ad aliud de religione
+            responde<lb ed="#V" n="119" break="no"/>tur, quod actus ipsi, qui antea non erant nisi
+            <lb ed="#V" n="120"/>legitima quaedam pactio &amp; metus contractus,
+            <lb ed="#V" n="121"/>iam nunc in lege euangelica sunt uere actus
+            <lb ed="#V" n="122"/>religionis, ueluti materia &amp; forma in baptismo.
+            <lb ed="#V" n="123"/>licet per laicum applicentur. Tametsi
+            benedi<lb ed="#V" n="124" break="no"/>ctiones ecclesiae, quibus sponsi in nuptiali
+            mis<lb ed="#V" n="125" break="no"/>sa consecrantur, eiusdem religionis sint
+            maxi<lb ed="#V" n="126" break="no"/>mum documentum. At que hoc pacto Guilliel.
+            <lb ed="#V" n="127"/>Parisiensis est sntelligendus, paliam enim est eum
+            <lb ed="#V" n="128"/>non loqui ce uerbis sacerdotis dum spousalia
+            <pb ed="#V" n="38-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fiunt de presenti, sed de benedictionibus, quibus
+            <lb ed="#V" n="2"/>in templo sponsi benedicuntur, nam fortasse suo
+            <lb ed="#V" n="3"/>tempore matrimonia non celebrantur nisi illo
+            <lb ed="#V" n="4"/>temporis articulo. Constat autem communi
+            om<lb ed="#V" n="5" break="no"/>nium consensu illas non esset de essentia, sed
+            <lb ed="#V" n="6"/>eas commendauit doctor ille ita fieri in
+            testimo<lb ed="#V" n="7" break="no"/>nium religtonis Christianae, ut si contemnantur
+            <lb ed="#V" n="8"/>maneat matrimonium quodammodo siue
+            solen<lb ed="#V" n="9" break="no"/>nitate imperfectum, nihilominus uerum
+            sacramen<lb ed="#V" n="10" break="no"/>tum. Atque ipsum sentit loco citato Sanct. Th.
+            <lb ed="#V" n="11"/>probat enim esle sacramentum quia regimini
+            ec<lb ed="#V" n="12" break="no"/>clesiae subditur, ut materia eius determinetur
+            <lb ed="#V" n="13"/>non constare inter consanguineos, &amp; benedictio
+            <lb ed="#V" n="14"/>per ministrios ecclesiae nubent ibus adhibeatur.
+            <lb ed="#V" n="15"/>Et ideo ait hoc sacramentum dispensari per
+            mi<lb ed="#V" n="16" break="no"/>nistros ecclesiae.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2456">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> De matrimonio autem inter absentes aut p
+            <lb ed="#V" n="18"/>epistolam aut per internuncium maior offertur
+            <lb ed="#V" n="19"/>dubitandi occasio, sed haec disputatio dist.
+            se<lb ed="#V" n="20" break="no"/>quenti suum habet locum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2468">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum principale argumentum
+            respon<lb ed="#V" n="22" break="no"/>detur, quod quamuis concupiscientia absolute
+            con<lb ed="#V" n="23" break="no"/>siderata, quo magis exercetur, eo ardentius
+            fer<lb ed="#V" n="24" break="no"/>uescat, tamen dum eius necessarius usus
+            ratio<lb ed="#V" n="25" break="no"/>nis ordini per matrimonium subiicitur, illam
+            <lb ed="#V" n="26"/>repiimit, quatenus illae actiones habitus, qui
+            <lb ed="#V" n="27"/>alias essent uitiosi, studiosos generant.
+            Matri<lb ed="#V" n="28" break="no"/>monium ergo concupiscentiae medetur tam ex
+            <lb ed="#V" n="29"/>parte actus, quam ex parte ipsius concupiscentiae.
+            <lb ed="#V" n="30"/>Ex parte quidem actus ea ratione qua est
+            legi<lb ed="#V" n="31" break="no"/>timum uinculum in officium naturae per
+            bo<lb ed="#V" n="32" break="no"/>na sibi annexa. Et hoc dupliciter. Vno modo
+            <lb ed="#V" n="33"/>quia facit actum licitum ratione generationis,
+            <lb ed="#V" n="34"/>qui si esset concubitus uagus, esset illicitus.
+            <lb ed="#V" n="35"/>Secundo quia cum per ipium homo
+            concupi<lb ed="#V" n="36" break="no"/>scentiae satis faciat, cohibetur ab aliis
+            turpibus<lb ed="#V" n="37" break="no"/>congressibus &amp; immunditiis, iuxta uerbum
+            Pau<lb ed="#V" n="38" break="no"/>li. Melius est nubere, quam uri. Sed tamen ex
+            <lb ed="#V" n="39"/>parte concupiscentiae secundum se opem fert
+            <lb ed="#V" n="40"/>coniugium quatenus est sacramentum, qu'ppe
+            <lb ed="#V" n="41"/>quod per gratiam, quatenus est ex natura
+            gratia<lb ed="#V" n="42" break="no"/>tiae, concupiscentiam in sua radice extinguit &amp;
+            <lb ed="#V" n="43"/>eneruat ad actus illicitos.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2521">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium autem, quo inferebatur
+            consi<lb ed="#V" n="45" break="no"/>Ilum esse omnibus matrimonia contrahere,
+            ne<lb ed="#V" n="46" break="no"/>gatur consequentia. Nam alia sunt salubriora
+            <lb ed="#V" n="47"/>remedia, ut carnem ieiuniis &amp; uigiliis
+            macera<lb ed="#V" n="48" break="no"/>re, contemplationi &amp; orationi uacare, quae
+            ope<lb ed="#V" n="49" break="no"/>ra esse debent uirginum, &amp; eorum. qui in coeli
+            <lb ed="#V" n="50"/>batu uiuunt. Ob idque Pau. consulebat, ut omnes
+            <lb ed="#V" n="51"/>essent sicut ipse, si tamen possent, nam ut
+            Chii<lb ed="#V" n="52" break="no"/>stus Matth. 19. apostolis dicentibus, Non
+            ex<lb ed="#V" n="53" break="no"/>pedit nubere, dixit, Non omnes capiunt
+            uer<lb ed="#V" n="54" break="no"/>bum istud, scilicet. consilium non nubendi, sed
+            <lb ed="#V" n="55"/>quibus datum est, &amp; ideo qui potest capere
+            ca<lb ed="#V" n="56" break="no"/>piat.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2554">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ad quartum argumentum Adria. in
+            mate<lb ed="#V" n="58" break="no"/>ria de matrimonio quaest. 1. sub dubio
+            respon<lb ed="#V" n="59" break="no"/>dit, utrum matrimonium infidelium sit
+            sacra<lb ed="#V" n="60" break="no"/>mentum nouae legis. Tametsi gratiam illis eo
+            <lb ed="#V" n="61"/>non infandant, quod obicem opponunt. Ac
+            <lb ed="#V" n="62"/>perinde sub iudice relinquit, utrum fidelibus non
+            <lb ed="#V" n="63"/>baptizatis, nempe, catechumenis, gratiam
+            con<lb ed="#V" n="64" break="no"/>ferat, pro eo quod in cap. Veniens. de
+            presby<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tero non baptizato, quasi arguendo ait
+            Inno<lb ed="#V" n="66" break="no"/>centius, quod uideatur sacramentum
+            matrimo<lb ed="#V" n="67" break="no"/>nii, eucharistiae, &amp; ordinum absque baptismo
+            su<lb ed="#V" n="68" break="no"/>scipi posse.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2585">
+            At uero non est cur huiusmodi
+            du<lb ed="#V" n="69" break="no"/>bitatione, quae nulla est, conturbemur. Enim
+            ue<lb ed="#V" n="70" break="no"/>ro si nomen sacramenti accipiatur pro legitimo
+            <lb ed="#V" n="71"/>uinculo in officium &amp; pro mysterio, quo
+            signisi<lb ed="#V" n="72" break="no"/>catur unio Christi &amp; ecclesiae, liquidum est
+            ma<lb ed="#V" n="73" break="no"/>trimonium infidelium esse tacramentum,
+            qui<lb ed="#V" n="74" break="no"/>hac ratione ab orbe condito fuit institutum. Et
+            <lb ed="#V" n="75"/>hoc est quod predicto ca. Gaudemus. definimur.
+            <lb ed="#V" n="76"/>Hanc enim ob causam docet Apostolus
+            uxoram<lb ed="#V" n="77" break="no"/>infidelem posse cum marico ad fidem conuerso
+            <lb ed="#V" n="78"/>manere, si hat citra periculum fidei. Si uero
+            no<lb ed="#V" n="79" break="no"/>men accipiatur pro sacramento nouae legis
+            con<lb ed="#V" n="80" break="no"/>ferente gratiam, certissimum est matrimonium
+            <lb ed="#V" n="81"/>infidelium non esse sacramentum. Neque
+            contra<lb ed="#V" n="82" break="no"/>rium affirmat in dicto cap. Veniens. Innocentius.
+            <lb ed="#V" n="83"/>Primum, quia solum disputando ait, baptismum
+            <lb ed="#V" n="84"/>non esse fundamentum omnium sacramentorum.
+            <lb ed="#V" n="85"/>Et forsan accipit sacramentum matrimonii ut
+            <lb ed="#V" n="86"/>est duntaxat uinculum in officium. Quare
+            con<lb ed="#V" n="87" break="no"/>cludendo diffinit cum concilio apud
+            compen<lb ed="#V" n="88" break="no"/>dium cap. Si quis presbyter. eodem titu. ut
+            cleri<lb ed="#V" n="89" break="no"/>cus non baptizatus, iterum suscepto baptismo
+            <lb ed="#V" n="90"/>de integro ordinetur, nam absque baptismo, qui
+            <lb ed="#V" n="91"/>est ianua sacramentorum nullum suscipitur
+            sa<lb ed="#V" n="92" break="no"/>crament um noue legis, Quapropter licet
+            catechu<lb ed="#V" n="93" break="no"/>menus, qui per fidem sacramenti formatam est
+            <lb ed="#V" n="94"/>iam membrum Christi, matrimonium
+            contra<lb ed="#V" n="95" break="no"/>hac, tamen non suscipit sacramentalem gratiam
+            <lb ed="#V" n="96"/>quia neque illud est sacramentum, sicut neque
+            <lb ed="#V" n="97"/>esse sacramentum si ordinaretur, aut
+            confite<lb ed="#V" n="98" break="no"/>retur.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2653">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Sed hoc forsan dubit abit curiosus lector,
+            <lb ed="#V" n="100"/>utrum si baptizatus contraheret cum muliere
+            <lb ed="#V" n="101"/>non baptizata, quae esset catechumena, esset
+            ue<lb ed="#V" n="102" break="no"/>rum sacramentum nouae legis. Apparet enim
+            <lb ed="#V" n="103"/>non esse, quia alias esset claudicans ea altera
+            par<lb ed="#V" n="104" break="no"/>te. Attamen nulla apparet absurditas si dicatur
+            <lb ed="#V" n="105"/>esse sacramentum ex parte uiri, qui est aptum
+            <lb ed="#V" n="106"/>subiectum, non tamen ex parte foeminae, quae est
+            <lb ed="#V" n="107"/>ineptum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1xjca-Dd1e2677">
+          <head xml:id="ddsliv-b1xjca-Hd1e2679">Articulus 4</head>
+          <head xml:id="ddsliv-b1xjca-Hd1e2681" type="question-title">Utrum commixtio sexuum per copulam sit de essentia et integritate matrimonii</head>
+          <p xml:id="ddsliv-b1xjca-d1e2684">
+            <lb ed="#V" n="108"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="109"/>Vtrum commistio sexuum per copulam
+            si<lb ed="#V" n="110" break="no"/>de essentia &amp; integritate
+            <lb ed="#V" n="111"/>matrimonii,
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2695">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="initial"/> Andem, ut perfectio
+            matrimo<lb ed="#V" n="113" break="no"/>nii innotescat, quaeritur, utrum
+            <lb ed="#V" n="114"/>actualis commistio coniugum
+            <lb ed="#V" n="115"/>sit de eius essentia. Et arguitur
+            <lb ed="#V" n="116"/>a parte affirmatiua. Primo ex
+            <lb ed="#V" n="117"/>unionis natura. Dictum est in
+            <lb ed="#V" n="118"/>institutione, Erunt duo in
+            car<lb ed="#V" n="119" break="no"/>ne una, quod non fit nisi in maritali
+            complexu<lb ed="#V" n="120" break="no"/>Secundo ex fine, est enim tam in officium
+            <lb ed="#V" n="121"/>generandi. quam in remedium, &amp; tamen
+            neutrim<lb ed="#V" n="122" break="no"/>coniuges assequuntur, nisi per carnis
+            commi<lb ed="#V" n="123" break="no"/>stionem.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2725">
+            <pb ed="#V" n="38-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Tertio ex significatione, significat enim
+            con<lb ed="#V" n="2" break="no"/>iunctionem Christi &amp; ecclesiae in unitate
+            natu<lb ed="#V" n="3" break="no"/>rae, haec autem non designatur, nisi per corporum
+            <lb ed="#V" n="4"/>copulationem in actu.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2743">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium autem est, quod inter primos
+            <lb ed="#V" n="6"/>parentes ante lapsum fuit uerum matrimonium,
+            <lb ed="#V" n="7"/>quando tamen nulla fuit copula consummata,
+            <lb ed="#V" n="8"/>quia iam tunc dictum fuit, Erunt duo in carne
+            <lb ed="#V" n="9"/>una, &amp; Crescite &amp; mult iplicamini.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2757">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Circa hanc quaestionem in eo fuit errore
+            VVit<lb ed="#V" n="11" break="no"/>cleff, ut crederet ante coniugum carnalem
+            copu<lb ed="#V" n="12" break="no"/>lam matrimonium non esse solidum nec firmum,
+            <lb ed="#V" n="13"/>quemadmodum Thomas VValdensis tomo. 2.
+            <lb ed="#V" n="14"/>de sacramenti cap. 1 jo. refert. Quin uero &amp; Gratia
+            <lb ed="#V" n="15"/>tianus. 27. quaest. 2. can. Institutum. S. Potest &amp;
+            <lb ed="#V" n="16"/>aliter. &amp; can. Sic quippe. S. Ex his. ex quibn sdam
+            <lb ed="#V" n="17"/>sanctorum autoritatibus id ipsum sibi uidetur
+            <lb ed="#V" n="18"/>elicere. Haec tamen assertio non tantum falsa
+            <lb ed="#V" n="19"/>opinio, sed error censenda est.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2782">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem ergo distinctione
+            praemis<lb ed="#V" n="21" break="no"/>sa per duas conclusiones facile respondetur. In
+            <lb ed="#V" n="22"/>matrimonio enim, sicuti &amp; in qualibet
+            renatura<lb ed="#V" n="23" break="no"/>li, duplex integritas, &amp; persed io consideratur.
+            <lb ed="#V" n="24"/>Vna quae consistit in essentia iei &amp; definitiouis
+            <lb ed="#V" n="25"/>complemento. Atque haec decitur perfectio
+            pri<lb ed="#V" n="26" break="no"/>ma ipsius substantiae &amp; speciei, ueluti est ignis,
+            <lb ed="#V" n="27"/>licet in uacuo positus non calefaceret. Altera
+            <lb ed="#V" n="28"/>uero est perfectio, quae attenditur penes
+            opera<lb ed="#V" n="29" break="no"/>tionem, &amp; illa est perfectio secunda, per quam res
+            <lb ed="#V" n="30"/>suum assequitur finem.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2809">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Prior ergo conclusio sit. Matrimonium per
+            <lb ed="#V" n="32"/>mutuum consensum de praesenti conciliatum,
+            <lb ed="#V" n="33"/>est integrum &amp; pertectum integritate prima &amp;
+            <lb ed="#V" n="34"/>essentiali.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2821">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Posterior autem. Matrimonium non est
+            perfe<lb ed="#V" n="36" break="no"/>ctum pertectione secunda quosque commistio
+            <lb ed="#V" n="37"/>carnalis copulae accedat. Haec per se manifesta
+            <lb ed="#V" n="38"/>est sed, prior, in qua est difficultas probatur.
+            Ma<lb ed="#V" n="39" break="no"/>trimonium, ut habetur capit. Illud. de prae
+            sum<lb ed="#V" n="40" break="no"/>ptio. &amp; citatur a Gratiano in fonte. 2.
+            quaestio<lb ed="#V" n="41" break="no"/>nis, causa 27 ubi haec materia compilatur, est
+            <lb ed="#V" n="42"/>maris &amp; foeminae coniunctio indiuiduam
+            uit<lb ed="#V" n="43" break="no"/>consuetudinem retinens, quate essentialis
+            natu<lb ed="#V" n="44" break="no"/>ra matrimonii est nodus &amp; uinculum quo
+            per<lb ed="#V" n="45" break="no"/>sonae sibi se mutuo tradunt, tunc enim
+            contra<lb ed="#V" n="46" break="no"/>here dicuntur matrimonium, quia tunc contra
+            <lb ed="#V" n="47"/>ctus celebratur, hoc autem fit dum amborum
+            <lb ed="#V" n="48"/>consensus de praesenti concurrunt, ergo tunc
+            <lb ed="#V" n="49"/>matrimonium in sua substantia perficitur.
+            Id<lb ed="#V" n="50" break="no"/>que inde secundo confirmatur, quod cum usus
+            <lb ed="#V" n="51"/>&amp; operatio rei non tit de eius essentia, fit ut
+            an<lb ed="#V" n="52" break="no"/>te copulae consummationem sit legitimum
+            ma<lb ed="#V" n="53" break="no"/>trimonium.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2866">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, arguitur, quia alias matrimonium
+            <lb ed="#V" n="55"/>steriliam, &amp; sonum non esset uerum
+            matrimo<lb ed="#V" n="56" break="no"/>nium, quoniam coniugalis copula non
+            reter<lb ed="#V" n="57" break="no"/>tur, nisi ad piolis generationem, consequens
+            ta<lb ed="#V" n="58" break="no"/>men est falsum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2881">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Internus finis sacramenti est
+            homi<lb ed="#V" n="60" break="no"/>nes per gratiam sanctificare, sed tunc, ut
+            prae<lb ed="#V" n="61" break="no"/>dictum est, dum consensus amborum inte. ue.
+            <lb ed="#V" n="62"/>niunt, gratia sacramentalis confertur, ergo tunc
+            <lb ed="#V" n="63"/>fit sacramentum. Atque hic distinct. sequenti quae
+            <lb ed="#V" n="64"/>stio. 1. articul. 3. collecturi sumus, consentum in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>carnalem copulam non esse ad essentiam
+            matri<lb ed="#V" n="66" break="no"/>monii necessarium.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2904">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Quanto ueritas haec catholica multis
+            canoni<lb ed="#V" n="68" break="no"/>bus ead. causa &amp; quaest. comprobatut. Ait enim
+            <lb ed="#V" n="69"/>can. Matrimonium. Chysostomus super Matth.
+            <lb ed="#V" n="70"/>Matrimonium non facit coitus, sed uoluntas.
+            <lb ed="#V" n="71"/>Et alludit ad illud Pauli. 1. Corinth. 7. Praecipio
+            <lb ed="#V" n="72"/>non ego, sed dominus, uxorem a uiro non
+            di<lb ed="#V" n="73" break="no"/>scere, quod si discesserit, manere inauptam, ubi
+            <lb ed="#V" n="74"/>docet, separationem tori non dissoluere
+            matri<lb ed="#V" n="75" break="no"/>monium. Hic ergo euidens sumitur
+            argumen<lb ed="#V" n="76" break="no"/>tum. Si enim poit copulam separatio tori non
+            <lb ed="#V" n="77"/>dissoluit matrimonium, fit ut etiam si ante
+            co<lb ed="#V" n="78" break="no"/>pulam, ut uacent oratione, ut ait Paulus
+            constitue<lb ed="#V" n="79" break="no"/>rent perpetuo abstinere, nthilominus esset
+            ue<lb ed="#V" n="80" break="no"/>rum matrimonium. Vnde in libro de bono
+            con<lb ed="#V" n="81" break="no"/>iugali capitulo 18. August. In nuptiis, inquit,
+            <lb ed="#V" n="82"/>plus ualet sanctitas sacramenti, quam
+            foecun<lb ed="#V" n="83" break="no"/>ditas uentris, ubi ante coniugalem congressum
+            <lb ed="#V" n="84"/>matrimonium nominat Cui consonat Nicolaus
+            <lb ed="#V" n="85"/>papa can. Sufnciat. ead. cau. &amp; quaest. ubi ait
+            so<lb ed="#V" n="86" break="no"/>lum consensum matrimonium facere, ut sint
+            ue<lb ed="#V" n="87" break="no"/>ri coniuges.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e2953">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Prrterea id patet, quia inter Ioseph &amp; Dei
+            <lb ed="#V" n="89"/>param uirginem fuit uerum matrimonium, ut
+            <lb ed="#V" n="90"/>dist. 3o. quaest. 2. uidebimus, idemque docet Au.
+            <lb ed="#V" n="91"/>gust. lib. 1. de nuptiis &amp; concupiscentia cap. 9. &amp;
+            <lb ed="#V" n="92"/>refertur can. Beata Maria. cad. cau. &amp; quaest.
+            iux<lb ed="#V" n="93" break="no"/>ta uerbum angeli Matth. 1. Noli timere
+            accipe<lb ed="#V" n="94" break="no"/>re Mariam coniugem tuam. Vnde infert, quod
+            <lb ed="#V" n="95"/>coniux uocatur ex prima fide desponsatiouis,
+            <lb ed="#V" n="96"/>quam concubitu nec cognouerat, nec fuerat
+            co<lb ed="#V" n="97" break="no"/>gniturus Quo uerbo condemnatur ecroris
+            glos<lb ed="#V" n="98" break="no"/>sa Gratianis locis citatis ubi ait, coniuges
+            con<lb ed="#V" n="99" break="no"/>suetudine scripturae non appellari nisi spe
+            futu<lb ed="#V" n="100" break="no"/>rorum, quia scilicet in animo habent contungi
+            <lb ed="#V" n="101"/>carnali commercio. Esset enim haeresis dicere,
+            <lb ed="#V" n="102"/>quod beata Maria &amp; Ioseph in proposito
+            ha<lb ed="#V" n="103" break="no"/>buerint illam carnalem copula, cum prius illud
+            <lb ed="#V" n="104"/>diuinɇ uoluntati commiserint, &amp; postea uoto
+            <lb ed="#V" n="105"/>continentiae confirmauerint. Sed de hoc
+            uirgi<lb ed="#V" n="106" break="no"/>nis matrimonio inferius. Vnde Ambrosius Lb de
+            <lb ed="#V" n="107"/>uirginibus, &amp; citatur can. Cum initiatur.
+            Deflo<lb ed="#V" n="108" break="no"/>ratio, inquit, uirginitatis non facit
+            mattimo<lb ed="#V" n="109" break="no"/>nium, sed pactio coniugii. Quod profecto pes
+            si<lb ed="#V" n="110" break="no"/>me Gratianus can. Sc quippe interpretatur
+            di<lb ed="#V" n="111" break="no"/>cens, quod coniugalis pactio facit, ut mulier in
+            <lb ed="#V" n="112"/>d floratione suae uirginitatis nubere utro
+            dica<lb ed="#V" n="113" break="no"/>tur, imo antea per consensum uere nubit,
+            fit<lb ed="#V" n="114" break="no"/>que uero coniux. Id ipsum Isidorus, libro. 9.
+            <lb ed="#V" n="115"/>Et ymologiarum censet, ut ibidem cano.
+            Om<lb ed="#V" n="116" break="no"/>nis res.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3019">
+            <lb ed="#V" n="117"/><milestone ed="#V" unit="p" rend="indent"/> Falsus autem fuit Gratianus, primum non
+            di<lb ed="#V" n="118" break="no"/>stinguens secundum philosophiam inter
+            perfe<lb ed="#V" n="119" break="no"/>ctionem essentialem, quae consistit natura rei
+            <lb ed="#V" n="120"/>&amp; accidentarium, quae ad eius attinet
+            operatio<lb ed="#V" n="121" break="no"/>nem. Deinde quia inter citaados Doctores
+            sa<lb ed="#V" n="122" break="no"/>cros non satis eorum sensu penetrauit. In
+            pri<lb ed="#V" n="123" break="no"/>mis enim canon ille, Non est dubium, illam
+            mu<lb ed="#V" n="124" break="no"/>lierem non pertinere ad matrimonium, cum
+            <lb ed="#V" n="125"/>qua commistio sexus non docetur fuisse, nescio
+            <lb ed="#V" n="126"/>an in Augustino reperiatur, quamuis Magister
+            <lb ed="#V" n="127"/>etiam, ceu illius ipsum citet. Hugo nanque lib.
+            <lb ed="#V" n="128"/>2. de sacrament. part. 11. illum non tribuit
+            Au<pb ed="#V" n="39-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>gustino. Cuiuscunque tamen ille fuerit, nor
+            <lb ed="#V" n="2"/>facit illum sensum, in quo Gratianus illum
+            ci<lb ed="#V" n="3" break="no"/>tat, cum saepissime Augustinus docuerit
+            ma<lb ed="#V" n="4" break="no"/>trimonium ante carnalem copulam esse uerum
+            sa<lb ed="#V" n="5" break="no"/>cramentum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3062">
+            Et ideo uel intelligitur, ut ait Diuus
+            <lb ed="#V" n="6"/>Thomas, quod non est perfectum perfectione
+            <lb ed="#V" n="7"/>accidentali secundum operationem. Vel quantum
+            <lb ed="#V" n="8"/>coniicio, commistio non accipitur illic pro
+            co<lb ed="#V" n="9" break="no"/>pula &amp; congressu carnali, sed pro uinculo, quod
+            <lb ed="#V" n="10"/>per mutuum consed sum innodatur, ut a
+            ratio<lb ed="#V" n="11" break="no"/>ne matrimonit non excludatur matrimonium
+            <lb ed="#V" n="12"/>non conlummatum, sed concubinatus. Hic
+            <lb ed="#V" n="13"/>enim est legitimus sensus Leonis cano.
+            proxi<lb ed="#V" n="14" break="no"/>mo. Cum societas, secundum expositionem
+            <lb ed="#V" n="15"/>Hugonis in summa sententiarum tracta. 7. cap.
+            <lb ed="#V" n="16"/>6. Quod Gratianus animaduertere debuislet,
+            <lb ed="#V" n="17"/>Extat enim ille textus in epistola eius. 70.
+            <lb ed="#V" n="18"/>cap.. ubi tractat discrimen inter ueram
+            uxo<lb ed="#V" n="19" break="no"/>rem &amp; concubinam, &amp; inter uerum &amp; falsum
+            <lb ed="#V" n="20"/>haeredem, ubi citat historiam de Sara &amp; Agar,
+            <lb ed="#V" n="21"/>quam adducit Pau!. ad Galat. 4. At ucro Agar
+            <lb ed="#V" n="22"/>licet dicatur Genes. 25. concubina, non tamen
+            <lb ed="#V" n="23"/>taliter, ut non fuerit uxor, sed quia erat ancilla,
+            <lb ed="#V" n="24"/>ut infra distinct. 33 quaest. 1. arti- 2. plenius
+            ex<lb ed="#V" n="25" break="no"/>plicabit, &amp; ideo nec eius filius fuit legitimus
+            <lb ed="#V" n="26"/>haeres, ob idque praecepit Deus Abrahae dicens.
+            <lb ed="#V" n="27"/>Eitce ancillam &amp; filium eius, Genes. 21.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3112">
+            Ex his
+            <lb ed="#V" n="28"/>ergo concludit Pontifex dicens, quod cum
+            <lb ed="#V" n="29"/>praeter commistionem sexuum, nempe, per
+            <lb ed="#V" n="30"/>matrimonialem consensum, non habeant in
+            <lb ed="#V" n="31"/>se nuptiae coniunctionis Christi &amp; ecclesiae
+            <lb ed="#V" n="32"/>sacramentum, non dubium est illam
+            mulie<lb ed="#V" n="33" break="no"/>rem non pertinere ad matrimonium, cum qua
+            <lb ed="#V" n="34"/>docetur non fuisse nuntiale mysterium, ubi
+            <lb ed="#V" n="35"/>non est legendum, nuptiale ministerium, sed
+            <lb ed="#V" n="36"/>mysterium, hoc est, numptiale sacramentum.
+            <lb ed="#V" n="37"/>Insinuat enim illic. Pontifex, quod splerent
+            pa<lb ed="#V" n="38" break="no"/>cta turpia inter concubinario interuenire
+            per<lb ed="#V" n="39" break="no"/>petua instar matrimonii, &amp; haec sunt, quae illic
+            <lb ed="#V" n="40"/>condemnat. Hugo uero loco citato idem
+            ex<lb ed="#V" n="41" break="no"/>ponens ait, quod ubi copula carnalis non
+            in<lb ed="#V" n="42" break="no"/>teruenit non est integra significatio
+            desponsa<lb ed="#V" n="43" break="no"/>tionis Chisti cum nostra humana natura,
+            <lb ed="#V" n="44"/>quam induit, nihilominus est uerum coniugium,
+            <lb ed="#V" n="45"/>uerum que sacramentum significans eandem
+            <lb ed="#V" n="46"/>unionem Christi per amorem. Et inde illud
+            <lb ed="#V" n="47"/>desumpsit Innocentius capit. Debitum, de
+            bi<lb ed="#V" n="48" break="no"/>gamis non ordinan. Verum est tamen quod
+            <lb ed="#V" n="49"/>Ongenes, ut refertur can. Inuenta. beatam
+            uir<lb ed="#V" n="50" break="no"/>ginem non uult simpliciter appellari uxorem
+            <lb ed="#V" n="51"/>Ioseph. Neque Hieronymus, ut refertur cano.
+            <lb ed="#V" n="52"/>Genuit, neque Gregorius cano. Sic quippe
+            ap<lb ed="#V" n="53" break="no"/>pellant illas ueras nuptias, quia nuptiarum
+            no<lb ed="#V" n="54" break="no"/>men coaptari non censec nisi carnali copulae,
+            <lb ed="#V" n="55"/>sed tamen non negant quin citra illam sit
+            ue<lb ed="#V" n="56" break="no"/>rum sacramentum.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3178">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Atque hac de causa matrimonium per
+            con<lb ed="#V" n="58" break="no"/>sensus firmatum dicitur ratum, attamen nisi
+            <lb ed="#V" n="59"/>adueniente copula, non est consummatum. Et
+            <lb ed="#V" n="60"/>ea propter illud per ingressum religionis
+            alte<lb ed="#V" n="61" break="no"/>rutrius coniugum dirimitur, hoc uero minime,
+            <lb ed="#V" n="62"/>nisi per mortem, id quod inferius ex aminatu
+            <lb ed="#V" n="63"/>ri sumus distin.
+            proxima<lb ed="#V" n="64" break="no"/>Ad primum igitur principale argumentum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>1 respondetur, quod Adam uerbis illis. Erunt
+            <lb ed="#V" n="66"/>duo in carne una, naturam sacramenti
+            secun<lb ed="#V" n="67" break="no"/>dum utramque perfectiones explicuit.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3208">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum autem respondetur, quod finis
+            <lb ed="#V" n="69"/>rei non est de cius essentia, &amp; ideo quamuis
+            ma<lb ed="#V" n="70" break="no"/>trimonium non nisi per copulam finem
+            asse<lb ed="#V" n="71" break="no"/>quatur prolis, nihilominus antea est uerum la
+            <lb ed="#V" n="72"/>cramentum. Praeterquam quod &amp; alterum
+            asse<lb ed="#V" n="73" break="no"/>quitur finem, qui est cohabitatio &amp; mutua
+            con<lb ed="#V" n="74" break="no"/>iugum obsequia, ut inde bono coniugali ait
+            <lb ed="#V" n="75"/>Augustinus. Remedium autem contra
+            concupi<lb ed="#V" n="76" break="no"/>scentiam est duplex, alterum in habitu &amp;
+            proxi<lb ed="#V" n="77" break="no"/>ma potentia, &amp; hoc praestatur per gratiam
+            an<lb ed="#V" n="78" break="no"/>te copulam, ut scilicet idoneo astectu
+            coniu<lb ed="#V" n="79" break="no"/>ges dum libuerit possint le amplecti. Alterum
+            <lb ed="#V" n="80"/>autem est in actu &amp; in usu, per quem homo
+            sa<lb ed="#V" n="81" break="no"/>tistaciendo concupiscentiae ab alia cauet
+            tur<lb ed="#V" n="82" break="no"/>pitudine. Sed hoc non est de essentia.
+          </p>
+          <p xml:id="ddsliv-b1xjca-d1e3244">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, duplicem
+            <lb ed="#V" n="84"/>esse in matrimonium significationem Christi &amp;
+            <lb ed="#V" n="85"/>ecclesiae. Vnam scilicet per effectum, &amp;
+            unio<lb ed="#V" n="86" break="no"/>nem charitatis, quemadmodum admonet Paul.
+            <lb ed="#V" n="87"/>ut coniux coniugem, sicut Christus ecclesia,
+            di<lb ed="#V" n="88" break="no"/>ligat. Et haec essentialiter in mutuo consensu
+            <lb ed="#V" n="89"/>consistit, qui est ante copulam. Sed alia est
+            si<lb ed="#V" n="90" break="no"/>gnificatio per commistionem carnalem, per quam
+            <lb ed="#V" n="91"/>significatur unio hypostatica Christi cum
+            no<lb ed="#V" n="92" break="no"/>stra natura. Atqui haec pertinet ad secundam
+            <lb ed="#V" n="93"/>perfectionem, quae nou est de essentia.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

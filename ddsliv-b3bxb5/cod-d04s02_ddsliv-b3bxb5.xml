@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 44, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 44, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="178-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3bxb5"><!-- l4d44prae -->
+        <head xml:id="ddsliv-b3bxb5-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3bxb5-d1e103">
+          <lb ed="#V" n="99"/>DE TERMINOET
+          <lb ed="#V" n="100"/>qualitate &amp; quantitate
+          re<lb ed="#V" n="101" break="no"/>surgentium.
+          <lb ed="#V" n="102"/>DISTINCTIO. XLIIII.
+        </p>
+        <p xml:id="ddsliv-b3bxb5-d1e114">
+          <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="initial"/> Vo autem haec, quae dicta
+          <lb ed="#V" n="104"/>sunt, luculentius eluceant
+          <lb ed="#V" n="105"/>sic Resurrectionis
+          ueri<lb ed="#V" n="106" break="no"/>tatem profiteri oportet,
+          <lb ed="#V" n="107"/>ut credamus, eundem ipsum
+          <lb ed="#V" n="108"/>hominem qui uita defungitur, in eodeque,
+          <lb ed="#V" n="109"/>quod cecidit, corpore resurrecturum,
+          iu<lb ed="#V" n="110" break="no"/>xta illud Iob. Que (. s. Redemptorem)
+          <lb ed="#V" n="111"/>uisurus sum ego inse &amp; oculi mei
+          con<lb ed="#V" n="112" break="no"/>specturi sunt, &amp; non alius, &amp; in carne mea
+          <lb ed="#V" n="113"/>uidebo Deum Saluatorem meum. Vnde
+          <lb ed="#V" n="114"/>in enchridio, August. Non perit, inquit
+          <lb ed="#V" n="115"/>Deo terrena materies, de qua
+          morta<lb ed="#V" n="116" break="no"/>lium creatur caro, sed in quenlibet
+          pul<lb ed="#V" n="117" break="no"/>uerem cineremve soluatur, in quos libet
+          <lb ed="#V" n="118"/>halitus aurasque diffugiat, in quancunque
+          <lb ed="#V" n="119"/>aliorum corporum substantiam uel in ipsa
+          <pb ed="#V" n="179-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>elementa uertatur, in quorumcunque
+          ani<lb ed="#V" n="2" break="no"/>malium, etiam hominum, cibum cedat
+          <lb ed="#V" n="3"/>carnemque mutetur, illi animae
+          huma<lb ed="#V" n="4" break="no"/>ne puncto temporis redit, quae illam
+          pri<lb ed="#V" n="5" break="no"/>mitus, ut homo fieret, cresceret, uiueret,
+          <lb ed="#V" n="6"/>animauit.
+        </p>
+        <p xml:id="ddsliv-b3bxb5-d1e172">
+          <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Quicquid ergo ad perfectionem
+          hu<lb ed="#V" n="8" break="no"/>manae attinet nature tam secundum
+          ani<lb ed="#V" n="9" break="no"/>mam, quam secundum corpus resurget, ut
+          <lb ed="#V" n="10"/>membra cuncta, humores &amp; organa, etiam
+          <lb ed="#V" n="11"/>si aliquo membro homo aut orbatus
+          gen<lb ed="#V" n="12" break="no"/>tus fuerit, aut uiuens truncatus, qu Dei
+          <lb ed="#V" n="13"/>perfecta sunt opera, qui ideo
+          quemad<lb ed="#V" n="14" break="no"/>modum naturam integram primitus
+          condi<lb ed="#V" n="15" break="no"/>dit, integram instaurabit, iuxta illam
+          Chri<lb ed="#V" n="16" break="no"/>sti pollicitationem, Capillus de capite
+          ue<lb ed="#V" n="17" break="no"/>stro non peribit. Neque ita multum refert,
+          <lb ed="#V" n="18"/>utrum singulae particulae in singula,
+          qui<lb ed="#V" n="19" break="no"/>bus primitus inerant membra, reuertanim.
+          <lb ed="#V" n="20"/>Sed queadmodumsut ait ibidem Augu. ]
+          <lb ed="#V" n="21"/>si statuta cuiuslibet metalli, aut igne
+          li<lb ed="#V" n="22" break="no"/>quesceret, aut contereretur in puluerem,
+          <lb ed="#V" n="23"/>aut confunderetur in massam, &amp; eam
+          uel<lb ed="#V" n="24" break="no"/>let artifex rursus ex illius materiae
+          quanti<lb ed="#V" n="25" break="no"/>tate reparare, nihil intesset ad eius
+          inte<lb ed="#V" n="26" break="no"/>gritatem, quae particulam materiae cui me
+          <lb ed="#V" n="27"/>bro statuae redderetur, dum tamen
+          to<lb ed="#V" n="28" break="no"/>tuni, ex quo constituta fuerat, restituta
+          <lb ed="#V" n="29"/>resumeret, ita Deus mirabiliter, atque
+          <lb ed="#V" n="30"/>ineffabiliter artifex de toto, opera
+          no<lb ed="#V" n="31" break="no"/>stra constiterat, eam mirabili &amp; meffabi
+          <lb ed="#V" n="32"/>Ii celeritate restituet.
+        </p>
+        <p xml:id="ddsliv-b3bxb5-d1e232">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Resurgent igitur, ut idem ibidem ait
+          <lb ed="#V" n="34"/>Augustinus, Sanctorum corpora sine
+          ul<lb ed="#V" n="35" break="no"/>lo uitio, sine ulla deformitate, sicut sine
+          <lb ed="#V" n="36"/>ulla corruptione, onere, difficultate. In
+          <lb ed="#V" n="37"/>quibus tanta facilitas resurgendi,
+          quan<lb ed="#V" n="38" break="no"/>ta foelicitas erit. Propter quod
+          spiritua<lb ed="#V" n="39" break="no"/>lia dicta sunt, cum proculdubio
+          corpo<lb ed="#V" n="40" break="no"/>ra sint futura, non spiritus. Dereprobis
+          <lb ed="#V" n="41"/>autem subiungit, Quicunque uero ab illa
+          <lb ed="#V" n="42"/>pertitionis massa, quae facta est per
+          ho<lb ed="#V" n="43" break="no"/>mine primum non lberantur per unum
+          me<lb ed="#V" n="44" break="no"/>diatorem Dei &amp; hominum, resurgent
+          qui<lb ed="#V" n="45" break="no"/>dem etiam ipsi, unusquisque cum sua carne,
+          <lb ed="#V" n="46"/>sed ut cum diabolo &amp; Angelis eius puniam
+          <lb ed="#V" n="47"/>tur. Vtrum sane ipsi cum uitiis &amp;
+          defor<lb ed="#V" n="48" break="no"/>mitatibus suorum corporum resurgant,
+          <lb ed="#V" n="49"/>quicunque in in eis uitiosa &amp; deformia
+          <lb ed="#V" n="50"/>membra gestarunt, inquirendo laborare
+          <lb ed="#V" n="51"/>quid opus est? Neque enim fatigare nos
+          <lb ed="#V" n="52"/>debet incerta eorum habitudo uel
+          pul<cb ed="#V" n="b"/><lb ed="#V" n="53" break="no"/>chritudo, quorum erit certa &amp;
+          sempiter<lb ed="#V" n="54" break="no"/>na damnatio.
+        </p>
+        <p xml:id="ddsliv-b3bxb5-d1e285">
+          <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> At quoniam ad Ephes. ait Paulus
+          Do<lb ed="#V" n="56" break="no"/>nec occurramus in uirum perfectum, in
+          <lb ed="#V" n="57"/>mensuram aetatis plenitudinis Christi, sunt
+          <lb ed="#V" n="58"/>qui arbitrent, eadem cuctnos etate &amp; sta
+          <lb ed="#V" n="59"/>tura fore suscitandos. At uerout 22. de
+          <lb ed="#V" n="60"/>ciuit. Dei, ait Augustinus non dictum est, in
+          men<lb ed="#V" n="61" break="no"/>suram corporis uel staturae Christi, sed in
+          <lb ed="#V" n="62"/>mensuram aetatis. Et ideo cum Christus
+          aeta<lb ed="#V" n="63" break="no"/>te agens trigintatrium annorum passus
+          fue<lb ed="#V" n="64" break="no"/>rit, in illo aetatis flore resurgent, quia illud
+          <lb ed="#V" n="65"/>est medium iuuenilis aetatis. Quod autem
+          di<lb ed="#V" n="66" break="no"/>xit, in uirum perfectum, non ad lexum retulit,
+          <lb ed="#V" n="67"/>imo Deo, qui utrunque sexum instituit,
+          utrun<lb ed="#V" n="68" break="no"/>que restituet, cum sexus foemineus non
+          <lb ed="#V" n="69"/>sit naturae uitium, led necessitas, led uirum
+          <lb ed="#V" n="70"/>perfectum per metaphoram appellauit
+          cor<lb ed="#V" n="71" break="no"/>pus ecclesiae mysticum, quod ante finem
+          <lb ed="#V" n="72"/>mundi ad illam fidei unitate &amp; agnitionem
+          <lb ed="#V" n="73"/>filii Dei peruenturum est, ut Christiani non
+          <lb ed="#V" n="74"/>tanquam paruuli omni uento iactati
+          nu<lb ed="#V" n="75" break="no"/>tent, sed contra omnia satanica tela, &amp;
+          <lb ed="#V" n="76"/>praesertim contra Antichristi iacula
+          sta<lb ed="#V" n="77" break="no"/>re per Dei gratiam ualeant. Resurgent
+          igi<lb ed="#V" n="78" break="no"/>tur omnes in eadem iuuenili aetate. Caeterum
+          <lb ed="#V" n="79"/>neque in eodem sexu, neque eadem statura
+          <lb ed="#V" n="80"/>aequales, sed in ea singuli, ad quam
+          cuius<lb ed="#V" n="81" break="no"/>que corpus, natura neque impedit a neque
+          <lb ed="#V" n="82"/>errante, sub illum aetatis flore adoleuisset.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

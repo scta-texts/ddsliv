@@ -1,0 +1,1782 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 16, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 16, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="289-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3b3wr"><!-- l4d16q2 -->
+        <head xml:id="ddsliv-a3b3wr-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a3b3wr-Hd1e103" type="question-title">De recuperatione virtutum post poenitentiam</head>
+        <p xml:id="ddsliv-a3b3wr-d1e106">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="56"/>DE
+          RECVPERATIO<lb ed="#V" n="57" break="no"/>ne virtutum post
+          poe<lb ed="#V" n="58" break="no"/>nitentiam.
+          <lb ed="#V" n="59"/>Distinctionis decimaesextae,
+          <lb ed="#V" n="60"/>Quaest. secunda.
+        </p>
+        <p xml:id="ddsliv-a3b3wr-d1e122">
+          <lb ed="#V" n="61"/>Sanct. Tho. 3. part. Quaest. 89.
+        </p>
+        <div xml:id="ddsliv-a3b3wr-Dd1e127">
+          <head xml:id="ddsliv-a3b3wr-Hd1e129">Articulus 1</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e131" type="question-title">Utrum per poenitentiam virtutes restituantur</head>
+          <p xml:id="ddsliv-a3b3wr-d1e134">
+            <lb ed="#V" n="62"/>ARTICVLVSL...<lb ed="#V" n="63" break="no"/>Utrium per poenitentiam virtutes
+            <lb ed="#V" n="64"/>restutuamtur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e143">
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="initial"/> Primus est ordo, vt post
+            <lb ed="#V" n="66"/>reditum peccatorum per
+            in<lb ed="#V" n="67" break="no"/>gratitudinis labem, de
+            redi<lb ed="#V" n="68" break="no"/>tu gratiae &amp; virtutum per
+            <lb ed="#V" n="69"/>poenitentiam disputetur.
+            Pri<lb ed="#V" n="70" break="no"/>mo in genere, vtrum per
+            <lb ed="#V" n="71"/>poenitentiam vintutes
+            resti<lb ed="#V" n="72" break="no"/>tuantur. Cuius breuissima est responsio per vnam
+            <lb ed="#V" n="73"/>conclusionem. Per poenitentiam omnes
+            virtu<lb ed="#V" n="74" break="no"/>tes restituuntur. Probatur ex illo Lucae. 11.
+            <lb ed="#V" n="75"/>Vbi pater mandauit filium, qui bona sua
+            dila<lb ed="#V" n="76" break="no"/>pidauerat, stola prima indui, quae secundum
+            <lb ed="#V" n="77"/>Ambrosium est amictus sapientiae, quam simul
+            <lb ed="#V" n="78"/>insequuntur virtutes omnes, iuxta illud Sapiem.
+            <lb ed="#V" n="79"/>8. Sobrietatem &amp; iustitiam docet, prudentiam
+            <lb ed="#V" n="80"/>&amp; virtutem, quibus vtilius nihil est in vita
+            ho<lb ed="#V" n="81" break="no"/>minibus. Et ratione confirmatur. Per
+            poeniten<lb ed="#V" n="82" break="no"/>tiam, vt dictum est, peccata remittuntur:
+            remis<lb ed="#V" n="83" break="no"/>sio autem peccatorum esse non potest, nisi per
+            <lb ed="#V" n="84"/>infusionem gratiae: per poenitentiam ergo
+            ho<lb ed="#V" n="85" break="no"/>mini gratia infunditur, ad gratiam autem
+            con<lb ed="#V" n="86" break="no"/>sequuntur omnes virtutes &amp; dona, sicut ex
+            es<lb ed="#V" n="87" break="no"/>sentia animae fluunt omnes potentiae: sunt enim
+            <lb ed="#V" n="88"/>virtutes potentiae, quibus gratia operatur: sit
+            <lb ed="#V" n="89"/>ergo, vt per poenitentiam omnes virtutes
+            resti<lb ed="#V" n="90" break="no"/>tuantur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e203">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio haec sic in genere asserta nemini
+            <lb ed="#V" n="92"/>dubia est: imo si poenitentia accipitur, vt est
+            sa<lb ed="#V" n="93" break="no"/>cramentum, eodem gradu fidei tenendum est
+            <lb ed="#V" n="94"/>per ipsam infundi gratiam ac subinde virtutes,
+            <lb ed="#V" n="95"/>quo de sacramento baptismi affirmatur.
+            Prae<lb ed="#V" n="96" break="no"/>terquam quod cum fides, &amp; spes informes in
+            pec<lb ed="#V" n="97" break="no"/>catore permaneant, el qui non apostatauit a
+            fi<lb ed="#V" n="98" break="no"/>de, non infunduntur per poenitentiam duo illi
+            <lb ed="#V" n="99"/>habitus, sed informantur gratia &amp; charitate,
+            <lb ed="#V" n="100"/>quas tunc suscipit. In apostata vero dum
+            in<lb ed="#V" n="101" break="no"/>gremium ecclesiae redit, habitus etiam ipsi cum
+            <lb ed="#V" n="102"/>caeteris per poenitentiam restituuntur. Q uinue
+            <lb ed="#V" n="103"/>ro regula sit vniuersalis, quod fiue per
+            sacramen<lb ed="#V" n="104" break="no"/>tum quodcunque, siue per internam
+            conuersio<lb ed="#V" n="105" break="no"/>nem virtutis poenitentiae, vbicunque
+            infundi<lb ed="#V" n="106" break="no"/>tur gratia, infunduntur virtutes, quae sunt
+            resti<lb ed="#V" n="107" break="no"/>tutu possibiles: nam virginitas simpliciter
+            <lb ed="#V" n="108"/>restitui non potest, sicut neque innocentia vt
+            <lb ed="#V" n="109"/>arti. 3. patebit. De virtutibus autem acquisitis
+            <lb ed="#V" n="110"/>nullus est hic sermo, illae enim non generantur
+            <lb ed="#V" n="111"/>nisi ex similibus actibus. Est autem primum
+            <pb ed="#V" n="289-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>argu. S. Thom. Nequeunt virtutes amissae, per
+            <lb ed="#V" n="2"/>poehitentiam restitui, nisi ipsa sit earum causa:
+            <lb ed="#V" n="3"/>poenitentia autem est virtus: ergo non est
+            <lb ed="#V" n="4"/>causa omnium: nempe, sui ipsius, imo cum
+            poe<lb ed="#V" n="5" break="no"/>nitentia, vt d. 14. q. 2. arti. 5-dictum est, virtutes
+            <lb ed="#V" n="6"/>theologicas: puta, fidem, spem, &amp; charitatem
+            <lb ed="#V" n="7"/>praesupponat, fit vt neque illarum sit causa.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e273">
+            Re<lb ed="#V" n="8" break="no"/>spondetur eodem modo per poenitentiam
+            resti<lb ed="#V" n="9" break="no"/>tui virtutes, per quem poenitentia est causa gratia
+            <lb ed="#V" n="10"/>tiae: poenitentia vero inquantum est
+            sacramen<lb ed="#V" n="11" break="no"/>tum est causa instrumentalis gratiae, vt supra di
+            <lb ed="#V" n="12"/>Gum est, sed tamen inquantum est virtus
+            po<lb ed="#V" n="13" break="no"/>tius est gratiae effectus: quoniam nulla est
+            sim<lb ed="#V" n="14" break="no"/>pliciter virtus, nisi quae ex gratia procedit, &amp;
+            <lb ed="#V" n="15"/>ideo inquantum poenitentia est virtus, per
+            ip<lb ed="#V" n="16" break="no"/>sam non restituuntur virtutes, imo ipsa potius
+            <lb ed="#V" n="17"/>simul cum caeteris per sacramentum
+            poeniten<lb ed="#V" n="18" break="no"/>tiae infunditur &amp; posterius natura, quam
+            theo<lb ed="#V" n="19" break="no"/>logice, vr d. 14. q. 2. artic. 6 visum est.
+            secun<lb ed="#V" n="20" break="no"/>do arguitur. Poenitentia in quibusdam actibus
+            <lb ed="#V" n="21"/>poenitentiae consistit, sed virtutes gratuitae, id
+            <lb ed="#V" n="22"/>est, infusae non generantur ex actibus nostris,
+            <lb ed="#V" n="23"/>sed vt in lib. de libero arbitrio ait Augustinus illas
+            <lb ed="#V" n="24"/>Deus in nobis sine nobis operatur: ergo per
+            pae<lb ed="#V" n="25" break="no"/>nitentiam non restituuntur virtutes.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e315">
+            Responde<lb ed="#V" n="26" break="no"/>tur eadem distinctione, qui si poenitentiam, vt est
+            <lb ed="#V" n="27"/>sacramentum, contemplemur, actus poeniten tis
+            <lb ed="#V" n="28"/>non sunt, nisi causa materialis illius, sed vis
+            sa<lb ed="#V" n="29" break="no"/>cramenti pendet ex virtute clauium, quae
+            appli<lb ed="#V" n="30" break="no"/>catur per formam, Ego te absoluo, &amp; ideo
+            vir<lb ed="#V" n="31" break="no"/>tus clauium, quae est instrumentalis virtus Dei,
+            <lb ed="#V" n="32"/>efficit gratiam &amp; virtutes. Sed tamen actus
+            pri<lb ed="#V" n="33" break="no"/>mus poenitentis: nempe contritio, se habet vt
+            <lb ed="#V" n="34"/>vltima dispositio ad gratiam consequendam.
+            <lb ed="#V" n="35"/>Alij vero sequentes actus poenitentiae: scilicet
+            <lb ed="#V" n="36"/>confessio, &amp; satisfactio, procedunt ex gratia &amp;
+            <lb ed="#V" n="37"/>virtutibus. Sed arguitur contra. Contritio est
+            <lb ed="#V" n="38"/>actus simpliciter virtutis infusae, vt supra
+            dixi<lb ed="#V" n="39" break="no"/>mus, ergo informatur gratia atque adeo sub
+            se<lb ed="#V" n="40" break="no"/>quitur illam: id autem quod posterius est, non
+            <lb ed="#V" n="41"/>potest esse dispositio ad id quod prius est.
+            Caie<lb ed="#V" n="42" break="no"/>tanus respondet hic quod contritio potest
+            consi<lb ed="#V" n="43" break="no"/>derari vt nuda &amp; informis, atque hac ratione
+            <lb ed="#V" n="44"/>es dispositio ad gratiam. Et potest intelligi vt
+            <lb ed="#V" n="45"/>formata, &amp; tunc est posterior. Hoc autem alij
+            <lb ed="#V" n="46"/>vix intelligunt: arbitror tamen intelligendum
+            <lb ed="#V" n="47"/>esse quemadmodum loco eitaro d. 14. q. 2. arti.
+            <lb ed="#V" n="48"/>scilicet id interpretati sumus: videlicet quod cum
+            con<lb ed="#V" n="49" break="no"/>tritio &amp; a libero arbitrio &amp; a gratia procedat:
+            <lb ed="#V" n="50"/>si consideretur duntaxat, vt a libero arbitrio
+            <lb ed="#V" n="51"/>procedit, non est vera virtus meritoria, sed est
+            <lb ed="#V" n="52"/>vltima dispositio materialis ad gratiam, atque
+            <lb ed="#V" n="53"/>adeo ad virtutes gratiam consequentes, sicut
+            <lb ed="#V" n="54"/>dispositio ad introductionem animae
+            rationa<lb ed="#V" n="55" break="no"/>Iis est pariter dispositio ad introductionem
+            po<lb ed="#V" n="56" break="no"/>tentiarum &amp; pa stionum subsequentium. Si
+            au<lb ed="#V" n="57" break="no"/>tem consideretur, quatenus procedit a gratia,
+            <lb ed="#V" n="58"/>tunc habet veram rationem contritionis, &amp;
+            se<lb ed="#V" n="59" break="no"/>quitur virtutes theologicas. quare contritio,
+            <lb ed="#V" n="60"/>vt fit a libero arbitrio, est dispositio ad se
+            ip<lb ed="#V" n="61" break="no"/>sam, vt fit a gratia. Confessio vero inde
+            pro<lb ed="#V" n="62" break="no"/>cedens manifestum est procedere ex gratia &amp;
+            <lb ed="#V" n="63"/>potissimum satisfactio, quae sequitur formam
+            <lb ed="#V" n="64"/>absolutionis. De illo autem, qui attritus
+            confi<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tetur, nulla hic habetur! ratio. Tertio
+            argui<lb ed="#V" n="66" break="no"/>rur. Studiosus, qui habitu pollet virtutis, absque
+            <lb ed="#V" n="67"/>difficultate laetus operatur: vnde Philosophus. I.
+            <lb ed="#V" n="68"/>Ethico. Non est. inquit, iustus, qui virtutis opere
+            <lb ed="#V" n="69"/>non gaudet: sunt autem poenitentes, qui
+            virtu<lb ed="#V" n="70" break="no"/>tum officia non cum delectatione, imo cum
+            gratia<lb ed="#V" n="71" break="no"/>uedine &amp; segnitie exercent: ergo per
+            poeniten<lb ed="#V" n="72" break="no"/>tiam non restituuntur virtutes. Negatur
+            conse<lb ed="#V" n="73" break="no"/>quentia. Sed causa difficultatis est, quod cum per
+            <lb ed="#V" n="74"/>poenitentiam, vt supra dictum est, non prorsus
+            <lb ed="#V" n="75"/>omnes abstergantur peccatorum reliquiae:
+            nem<lb ed="#V" n="76" break="no"/>pe, vitiosi si habitus acquisiti &amp; languores
+            quan<lb ed="#V" n="77" break="no"/>uis restitutae virtutes infusae per se inclinent, &amp;
+            <lb ed="#V" n="78"/>instigenr ad bonum, homo patitur
+            difficulta<lb ed="#V" n="79" break="no"/>tem quousque illi habitus per contrarios actus
+            <lb ed="#V" n="80"/>pellantur: sicuti si e somnolentia vel alio
+            cor<lb ed="#V" n="81" break="no"/>poris morbo difficultatem sentiret in operando.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3b3wr-Dd1e442">
+          <head xml:id="ddsliv-a3b3wr-Hd1e444">Articulus 2</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e446" type="question-title">Utrum post poenitentiam resurgat homo in aequali virtute</head>
+          <p xml:id="ddsliv-a3b3wr-d1e449">
+            <lb ed="#V" n="82"/>ARTICVLVS. II.
+            <lb ed="#V" n="83"/>Utrum post poenitentiam resiegat homo
+            <lb ed="#V" n="84"/>in aquali virtute.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e458">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="initial"/> Veniam virtutes restitui
+            perfe<lb ed="#V" n="86" break="no"/>cte possunt &amp; imperfecte,
+            quaeri<lb ed="#V" n="87" break="no"/>tur, vtrum homo semper surgat
+            <lb ed="#V" n="88"/>in aequali virtute. Ad quod D.
+            <lb ed="#V" n="89"/>Thom. duabus conclusionibus
+            re<lb ed="#V" n="90" break="no"/>spondet. Prior. Secundum quod motus liberi
+            ar<lb ed="#V" n="91" break="no"/>bitrij in poenitentia est intensior, vel remistior,
+            <lb ed="#V" n="92"/>secundum hoc poenitens consequitur maiorem
+            <lb ed="#V" n="93"/>uel minorem gratiam. Probatur. Motus liberi
+            <lb ed="#V" n="94"/>arbitrij, vt superius dicebamus, est in
+            iustifica<lb ed="#V" n="95" break="no"/>tione impii vltima dispositio ad gratiam,
+            quen<lb ed="#V" n="96" break="no"/>admodum proxime explicabamus, qua
+            ratio<lb ed="#V" n="97" break="no"/>ne procedit a libero arbitrio: ob idque codem
+            <lb ed="#V" n="98"/>momento cum eodem motu fit gratiae infusio.
+            <lb ed="#V" n="99"/>vt1. 2. q. 112ar. 7. monstratum est: motus aute
+            <lb ed="#V" n="100"/>ille includit actum poenitentiae: formae vero,
+            <lb ed="#V" n="101"/>quae recipere possunt magis aut minus (vt
+            sub<lb ed="#V" n="102" break="no"/>stantiales excludas ) intenduntur &amp;
+            remittun<lb ed="#V" n="103" break="no"/>tur secunduw diuersam dispositionem subiedti:
+            <lb ed="#V" n="104"/>intensior enim calor in lignum siccum
+            induci<lb ed="#V" n="105" break="no"/>tur, quam in viride: ergo secundum
+            propor<lb ed="#V" n="106" break="no"/>rionem contritionis fiet testiutio virtutum.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e509">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Posterior conclusio est prioris corollaria.
+            <lb ed="#V" n="108"/>Poenitens quandoque consurgit in maiori
+            gratia<lb ed="#V" n="109" break="no"/>tia, quam prius habuerat, quandoque in
+            aequa<lb ed="#V" n="110" break="no"/>li, quandoque in minori. Probatur. Nam
+            <lb ed="#V" n="111"/>contingit quandoque resurgentis contritionem
+            <lb ed="#V" n="112"/>proportionari maiori gratiae quam habuerat,
+            <lb ed="#V" n="113"/>quandoque vero aequali, &amp; quandoque
+            mino<lb ed="#V" n="114" break="no"/>ri, atque idem est de infusis virtutibus
+            iudi<lb ed="#V" n="115" break="no"/>cium. Quaestionem hanc varietas opinionum
+            <lb ed="#V" n="116"/>celebrem fecit. Et quia multum refert eius
+            <lb ed="#V" n="117"/>veritatem liquido eruere, operaepretium est
+            <lb ed="#V" n="118"/>in eius explicatione nonnihil immorari. Et
+            <lb ed="#V" n="119"/>primo vt mentem Sanct. Thom. in ordine
+            ar<lb ed="#V" n="120" break="no"/>ticulorum huius quaestionis percipias,
+            distin<lb ed="#V" n="121" break="no"/>guendum est inter virtutes &amp; virtutum
+            ope<lb ed="#V" n="122" break="no"/>ra. Virtutes nanque sicuti &amp; gratia, pet
+            <lb ed="#V" n="123"/>peccatum omnino tolluntur, nisi quod
+            fi<lb ed="#V" n="124" break="no"/>des &amp; spes manent informes. Et ideo in
+            tri<lb ed="#V" n="125" break="no"/>bus prioribus articulis agitur de reditu gratic
+            <pb ed="#V" n="290-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>&amp; virtutum. Opera vero virtutum, quae fiunt ex
+            <lb ed="#V" n="2"/>gratia, non proprie tolluntur, sed
+            mortifican<lb ed="#V" n="3" break="no"/>tur, &amp; ut sic dicamus, suspenduntur. Quare de
+            eo<lb ed="#V" n="4" break="no"/>rum mortificatione &amp; viuificatione agit in
+            tri<lb ed="#V" n="5" break="no"/>bus subsequentibus. Quaestio ergo praesens in
+            <lb ed="#V" n="6"/>quanta scilicet gratia homo resurgat, respectum etiam
+            <lb ed="#V" n="7"/>habere debet ad opera meritoria, quae homo
+            <lb ed="#V" n="8"/>ante peccatum secerat, per quae gratia eius
+            au<lb ed="#V" n="9" break="no"/>ca fuerat. Et quamuis de ista quaestione tot
+            fe<lb ed="#V" n="10" break="no"/>re fuerint sensus quot capita, quatuor tamen
+            <lb ed="#V" n="11"/>sunt opiniones, quae in scholis versantur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e583">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Prima quidem fuit Henrici Gandensis quod
+            <lb ed="#V" n="13"/>lib. 5. q. 22. qui ait omnes resurgentes, in gratia
+            <lb ed="#V" n="14"/>aequali resurgere. Itaque si illos inter se conferas
+            <lb ed="#V" n="15"/>siue ab aequali gratia omnes ceciderint, siue
+            <lb ed="#V" n="16"/>ab inaequalibus gradibus, siue per aequales con
+            <lb ed="#V" n="17"/>tritiones resurgant, siue per gradus inaequales,
+            <lb ed="#V" n="18"/>omnes in aequali gradu resurgunt. Facit ergo
+            <lb ed="#V" n="19"/>homines resurgentes pueris similes dum
+            bapti<lb ed="#V" n="20" break="no"/>zantur, quos gratiam aequali gradu suscipere
+            su<lb ed="#V" n="21" break="no"/>pra monstrauimus. Hinc sequitur secundum istum
+            <lb ed="#V" n="22"/>autorem nonnunquam resurgentem in gratia
+            <lb ed="#V" n="23"/>aequali resurgere illi, a qua ceciderat, &amp;
+            quan<lb ed="#V" n="24" break="no"/>doque in maiori, &amp; quandoque in minori. Sed
+            di<lb ed="#V" n="25" break="no"/>uersa ratione ab hac S. Tho. Non scilicet, quia
+            <lb ed="#V" n="26"/>gratia respondeat motui resurgentis, sed quia
+            <lb ed="#V" n="27"/>Deus omnibus aequalem confert gratiam. Haec
+            <lb ed="#V" n="28"/>tamen opinio merito ab omnibus tanquam in
+            <lb ed="#V" n="29"/>credibilis refutatur. Primum enim sequeretur, quod nil
+            <lb ed="#V" n="30"/>reserret poenitentiam feruentissimo contritionis
+            <lb ed="#V" n="31"/>motu resurgere, aut tepidissimo: quod mens
+            sa<lb ed="#V" n="32" break="no"/>na concedere abhorret. Deinde sequeretur, quod
+            <lb ed="#V" n="33"/>in quodcunque mortale delictum homo
+            colla<lb ed="#V" n="34" break="no"/>beretur, nulla prorsus in perpetuum haberetur
+            <lb ed="#V" n="35"/>amplius ratio apud Deum rettoactae vitae
+            quan<lb ed="#V" n="36" break="no"/>tuncunque sanctislimae. Quod magis ctiam
+            ab<lb ed="#V" n="37" break="no"/>sonum apparet. Demus hominem ceu Ioannem
+            <lb ed="#V" n="38"/>Baptistam longo temporis curriculo vixisse
+            san<lb ed="#V" n="39" break="no"/>ctislime, qui forte vnum mortale delictum
+            so<lb ed="#V" n="40" break="no"/>lo mentis consensu commisit, &amp; exemplo
+            ardentis<lb ed="#V" n="41" break="no"/>simo doloris affectu eum sui delicti poenitet. De
+            <lb ed="#V" n="42"/>mus vero alium flagitiosissimum, qui eodem
+            tem<lb ed="#V" n="43" break="no"/>pore scelestissime vixit, &amp; tepidislimo
+            contri<lb ed="#V" n="44" break="no"/>tionis motu conuertitur, isti secundum hanc
+            opi<lb ed="#V" n="45" break="no"/>nionem in aequali gratia resurgunt. Quod
+            a<lb ed="#V" n="46" break="no"/>deo est concessum absurdum, vt nulla in opinione
+            <lb ed="#V" n="47"/>e maneat probabilitas. Sed videamus eius
+            ra<lb ed="#V" n="48" break="no"/>tionem. Arguitur enim sic. Gratia, vt ait Paulus.
+            <lb ed="#V" n="49"/>&amp; contra Pelagium decretum est, non fit ex nostris
+            <lb ed="#V" n="50"/>operibus, sed a solo Deo: etgo in nobis nullus
+            <lb ed="#V" n="51"/>est motus, qui sit eius causa, sed tantum a
+            no<lb ed="#V" n="52" break="no"/>bis exigitur ei non resistere: haec autem non
+            resi<lb ed="#V" n="53" break="no"/>stentia, non recipit magis aut minus, &amp; ideo sic
+            <lb ed="#V" n="54"/>in omnibus est aequalis: Deus autem non est
+            per<lb ed="#V" n="55" break="no"/>sonarum acceptor: ergo omnibus in gradu aequa
+            <lb ed="#V" n="56"/>Ii gratiam confert. Et confirmatur, quia si
+            ali<lb ed="#V" n="57" break="no"/>quod opus nostrum requireretur, ex illo
+            pende<lb ed="#V" n="58" break="no"/>ret gratia Dei, contra illud ad Rom. 9. Non est
+            <lb ed="#V" n="59"/>volentis neque currentis, sed Dei miserentis.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e691">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Sed profecto ratio peior est quam opinio:
+            <lb ed="#V" n="61"/>nam dicere quod nullus actus conuersionis in
+            no<lb ed="#V" n="62" break="no"/>bis requiratur, est negare motum liberi arbitrij
+            <lb ed="#V" n="63"/>in peccatum esse necessarium, atque adeo actum
+            <lb ed="#V" n="64"/>virtutis poenitentiae &amp; conuersionis in Deum,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>contra illud Iohel. 2. Conuertim ini ad me in
+            <lb ed="#V" n="66"/>toto corde vestro. &amp; Zachariae. 1.
+            Conuerti<lb ed="#V" n="67" break="no"/>mini ad me, &amp; ego conuertar ad vos. &amp; Lucae.
+            <lb ed="#V" n="68"/>11 nisi poenitentiam habueritis, omnes simul
+            <lb ed="#V" n="69"/>peribitis, quibus quam plurima simil a
+            supe<lb ed="#V" n="70" break="no"/>rius relata sunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e721">
+            Item si non resistere Deo
+            ni<lb ed="#V" n="71" break="no"/>hil aliud esset quam pura negatio, naturaliter
+            <lb ed="#V" n="72"/>se homo posset ad gratiam disponere, quod est
+            <lb ed="#V" n="73"/>Pelagiano errori germanius. Respondetur
+            er<lb ed="#V" n="74" break="no"/>go, quod non resistere Spiritui sancto non est
+            me<lb ed="#V" n="75" break="no"/>ra negatio, sed consentire cius motioni, iuxta
+            <lb ed="#V" n="76"/>verbum Christi Ioan. 6. Qui audit &amp; discit,
+            ve<lb ed="#V" n="77" break="no"/>nit ad me: &amp; ille motus est dispositio ad
+            gratia<lb ed="#V" n="78" break="no"/>tiam. Vnde ad eius argumentum per illam
+            distin<lb ed="#V" n="79" break="no"/>ctionem gratiae respondetur, quam D. Thom.
+            <lb ed="#V" n="80"/>1. 2. q. 112. arti. v. declarat. Accipitur enim
+            V<lb ed="#V" n="81" break="no"/>no modo pro pratia gratum faciente, atque altero p
+            <lb ed="#V" n="82"/>auxilio speciali, qui est motus Dei. Et quidem
+            <lb ed="#V" n="83"/>ad auxilium speciale nulla in nobis dispositio
+            <lb ed="#V" n="84"/>praerequiritur: illud enim est tractio Dei, qua
+            <lb ed="#V" n="85"/>Deus nos praeuenit mouendo liberum nostrum
+            <lb ed="#V" n="86"/>arbitrium. Ille autem motus, vt supra
+            diceba<lb ed="#V" n="87" break="no"/>mus, per quem Deo consentimus, est vltima
+            <lb ed="#V" n="88"/>dispositio ad gratiam gratum facientem. At
+            <lb ed="#V" n="89"/>vero quia vt est a libero arbitrio non est
+            me<lb ed="#V" n="90" break="no"/>ritoria, fit vt gratia non sit ex nostris
+            operi<lb ed="#V" n="91" break="no"/>bus: nam fieri ex operibus, est fieri ex nostris
+            <lb ed="#V" n="92"/>meritis: &amp; quia idem motus noster
+            praeuen<lb ed="#V" n="93" break="no"/>tur ab auxilio Dei nullatenus gratia pendere
+            <lb ed="#V" n="94"/>censetur a nostris operibus. Restat ergo opinio
+            <lb ed="#V" n="95"/>salua, quod secundum nostram dispositionem
+            ho<lb ed="#V" n="96" break="no"/>mo resurgit in gratia &amp; virtutibus. Sed hoc
+            <lb ed="#V" n="97"/>admisso est secunda opinio Scoti dist. 22. qu
+            <lb ed="#V" n="98"/>vnicarti. 2. vbi ait, quod omnis resurgens a
+            pect<lb ed="#V" n="99" break="no"/>cato resurgit ad maiorem gloriam, quam
+            fue<lb ed="#V" n="100" break="no"/>rat illa, ad quam an equam deliquerat erat
+            or<lb ed="#V" n="101" break="no"/>dinatus. Non tamen oportet, vt semper
+            resur<lb ed="#V" n="102" break="no"/>gat ad tantam gratiam, quanta fuerat illa a
+            <lb ed="#V" n="103"/>qua ceciderat. Quo enim ad maiorem
+            glo<lb ed="#V" n="104" break="no"/>riam resurgat, probat, nam gloria respondet
+            <lb ed="#V" n="105"/>meritis, omni autem resurgens plura habet
+            <lb ed="#V" n="106"/>merita quam ante casum: namhabet illa
+            <lb ed="#V" n="107"/>omnia, a quibus ceciderat, quae reuluiscunt,
+            <lb ed="#V" n="108"/>&amp; praeterea actum contritionis dum resurgit.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e806">
+            <lb ed="#V" n="109"/>Quod autem non oporteat resurgere ad
+            tan<lb ed="#V" n="110" break="no"/>tam gratiam, probatur: quia gratia, inquit, non
+            <lb ed="#V" n="111"/>datur nisi secundum dispositionem in
+            detestan<lb ed="#V" n="112" break="no"/>do peccatum commissum intense vel remisse:
+            <lb ed="#V" n="113"/>quare existimat non resurgere nisi in tanta
+            gratia<lb ed="#V" n="114" break="no"/>tia adaequate, quantus fuit actus detestationis.
+            <lb ed="#V" n="115"/>Et fundamentum ipsius est, quod gratia &amp; charitas,
+            <lb ed="#V" n="116"/>vt censet sunt idem: habitus autem charitatu
+            <lb ed="#V" n="117"/>crescit secundum quantitatem actus. Sed
+            pro<lb ed="#V" n="118" break="no"/>fecto quod quis resurgat ad maiorem gloriam q
+            <lb ed="#V" n="119"/>gratiam, res est prorsus inopinabilis: nam gratia
+            <lb ed="#V" n="120"/>tia, quiquid quis fingat, esse non potest aliud
+            <lb ed="#V" n="121"/>quam acceptatio ad gloriam: quare resurgere
+            <lb ed="#V" n="122"/>ad gloriam vt decem, nihil aliud est, quan,
+            es<lb ed="#V" n="123" break="no"/>se acceptum ad gloriam vt decem, atque adeo
+            <lb ed="#V" n="124"/>habere grat: am &amp; amicitiam vt decem. Et
+            <lb ed="#V" n="125"/>confirmatur. Si homo esset gratus Deo non
+            <lb ed="#V" n="126"/>per qualitatem, quae in co existeret, sed quia
+            di<lb ed="#V" n="127" break="no"/>ligitur ab co, sicut ego sum gratus amico,
+            pro<lb ed="#V" n="128" break="no"/>fecto fingi non posset, vt sim acceptus ad
+            glu<pb ed="#V" n="290-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>riam vt decem, quin fuerim gratus vt decem,
+            <lb ed="#V" n="2"/>&amp; dilectus vt decem. Itaque tria haec diligi gratia
+            <lb ed="#V" n="3"/>tum esse, &amp; acceptum ad gloriam, sunt semper
+            <lb ed="#V" n="4"/>paria: ergo licet gratia sit qualitas, qua homo
+            <lb ed="#V" n="5"/>dicitur gratus &amp; dilectus &amp; acceptus, aequalis
+            <lb ed="#V" n="6"/>erit &amp; glortae &amp; meritis. Alia autem ratio est
+            <lb ed="#V" n="7"/>de habitu charitatis, qua homo diligit Deum:
+            <lb ed="#V" n="8"/>nam cum sit habitus potentiae, non augetur per
+            <lb ed="#V" n="9"/>actus remissiores illo, vt alio loco superius
+            di<lb ed="#V" n="10" break="no"/>ximus.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e876">
+            Secundo arguitur. Si homo resurgit
+            <lb ed="#V" n="11"/>ad tantam gloriam, quanta respondebat
+            meri<lb ed="#V" n="12" break="no"/>tis a quibus cecidit, &amp; praeterea ad illam, quae
+            <lb ed="#V" n="13"/>contritioni adaequatur, cum illa essent accepta
+            <lb ed="#V" n="14"/>ad illam gloriam per aliquam gratiam, fit vt re
+            <lb ed="#V" n="15"/>lurgat ad eundem gradum gratiae, praeter illum,
+            <lb ed="#V" n="16"/>qui respondet contritioni. Profecto ne scio quid
+            <lb ed="#V" n="17"/>- vere ad argumentum responderi possit. Fingit
+            <lb ed="#V" n="18"/>autem Scotus, quod cum quis cecidit a gratia &amp;
+            <lb ed="#V" n="19"/>meritis, alius gradus respondebat meritis &amp;
+            <lb ed="#V" n="20"/>alius gratiae: &amp; ideo resurgit homo ad illam
+            <lb ed="#V" n="21"/>gloriam respondentem meritis, quia omnia
+            re<lb ed="#V" n="22" break="no"/>uiuiscunt, sed non reuiuiscit prior gratia, si erat
+            <lb ed="#V" n="23"/>minor quam merita: quia illam iam homo
+            re<lb ed="#V" n="24" break="no"/>ceperat a Deo, nam erat opus Dei: quare si per
+            <lb ed="#V" n="25"/>didit, non est dignus vt amplius recipiat.
+            Meri<lb ed="#V" n="26" break="no"/>ta vero, qua non fuerunt premiata, reuiuiscunt.
+            <lb ed="#V" n="27"/>Sed re vera &amp; hoc etiam est inopinabilius,
+            quo<lb ed="#V" n="28" break="no"/>modo scilicet, alia gloria respondeat meritis, &amp;
+            <lb ed="#V" n="29"/>alia gratiae, cum non sit nisi acceptatio
+            merito<lb ed="#V" n="30" break="no"/>rum ad gloriam. Cum enim homo facit opus
+            <lb ed="#V" n="31"/>meritorium vt vnum, necesse est vt gratia
+            respon<lb ed="#V" n="32" break="no"/>deat illi vt vnum: si autem alia gloria
+            respon<lb ed="#V" n="33" break="no"/>det gratiae, &amp; alia merito, per illud meritum vt
+            <lb ed="#V" n="34"/>vnum obtineret homo meritum vt duo: cum
+            <lb ed="#V" n="35"/>ergo hoc sit manifeste falsum, fit vt eadem
+            glo<lb ed="#V" n="36" break="no"/>ria meritis &amp; gratiae respondeat.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e935">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Quod si loquamur de gratia collata
+            paruu<lb ed="#V" n="38" break="no"/>lis propter merita Christi, etiam illa est
+            acce<lb ed="#V" n="39" break="no"/>ptatio ad gloriam. Quare nulla est ratio, cur
+            <lb ed="#V" n="40"/>homo resurgat ad gloriam respondentem
+            pro<lb ed="#V" n="41" break="no"/>priis meritis, &amp; non ad illam, quae respondet
+            <lb ed="#V" n="42"/>illi gratiae.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e953">
+            Postremo arguitur etiam ad
+            homi<lb ed="#V" n="43" break="no"/>nem. Si homo resurgit semper ad gloriam
+            respon<lb ed="#V" n="44" break="no"/>dentem omnibus meritis: ergo resurgit ad
+            ean<lb ed="#V" n="45" break="no"/>dem charitatem, quam habebat: &amp; cum secundum
+            <lb ed="#V" n="46"/>Scotum gratia &amp; charitas sint idem, resurgit
+            <lb ed="#V" n="47"/>ad gratiam praecedentem, atque adeo non ad
+            il<lb ed="#V" n="48" break="no"/>lam solam, quae contritioni resurgentis
+            respon<lb ed="#V" n="49" break="no"/>det. Tertia est opinio Okam tamen 4. q. 8. quem
+            <lb ed="#V" n="50"/>Gabriel. distin. 14. q. 3. &amp; Almain &amp; Maioris.
+            <lb ed="#V" n="51"/>d. 22. atque alij nominales sequuntur: videlicet,
+            <lb ed="#V" n="52"/>quod homo semper resurgit ad maiorem gratiam
+            <lb ed="#V" n="53"/>&amp; gloriam. nempe, ad illam, quae conttitioni
+            <lb ed="#V" n="54"/>respondet, &amp; ad omnem illam, a qua homo
+            ce<lb ed="#V" n="55" break="no"/>cidit.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e984">
+            At vero ex hac opinione multa
+            incredi<lb ed="#V" n="56" break="no"/>bilia subiequuntur. In primis enim
+            consequi<lb ed="#V" n="57" break="no"/>tur, quod siquis innocentissimus vt Ioannes
+            Ba<lb ed="#V" n="58" break="no"/>ptista (mittamus enim sacratissimam virginem)
+            <lb ed="#V" n="59"/>qui magnis meritis copiosissimum gratiae
+            cu<lb ed="#V" n="60" break="no"/>mulum adeptus in multa collaberetur
+            flagi<lb ed="#V" n="61" break="no"/>tia &amp; scelera, &amp; postmodum minimo legitimae
+            <lb ed="#V" n="62"/>contritionis motu ad mentem rediret,
+            conseque<lb ed="#V" n="63" break="no"/>retur inquam, quod iste per minimum illum
+            contri<lb ed="#V" n="64" break="no"/>cionis motum ex Dei auxilio procedentem eodem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>momento copiosistimam illam gratiam &amp;
+            gle<lb ed="#V" n="66" break="no"/>riam meritis respondentem recuperaret, quod
+            <lb ed="#V" n="67"/>profecto nescio quis concedat. Nam vtcunque
+            <lb ed="#V" n="68"/>Deus sit ad milerendum promptistimus: tamen,
+            <lb ed="#V" n="69"/>quod tantum amicitiae gradum hominem
+            fla<lb ed="#V" n="70" break="no"/>gitiosislimum, eundemque; ad se tep distme
+            con<lb ed="#V" n="71" break="no"/>uersum vno momento reciperet, non videtur
+            <lb ed="#V" n="72"/>eadem sapientia &amp; iustitia permittere. Inter
+            <lb ed="#V" n="73"/>homines enim, ex quibus ad Deum argumentum
+            <lb ed="#V" n="74"/>sumere licet, qui regi fuerat arctissima
+            amici<lb ed="#V" n="75" break="no"/>tia coniunctus, si illi sit deinceps multis modis
+            <lb ed="#V" n="76"/>iniurius, non qualicunque amicitiae
+            reconcilia<lb ed="#V" n="77" break="no"/>tione ista facile ad tantum gradum apud regem
+            <lb ed="#V" n="78"/>admittetur. Ait Hier. quem art. 3. citat STh.
+            <lb ed="#V" n="79"/>Quicunque dignitatem diuini gradus non
+            cu<lb ed="#V" n="80" break="no"/>stodiunt, contenti fiant animam saluare:
+            reuer<lb ed="#V" n="81" break="no"/>ti enim in pristinum gradum difficile est: &amp;
+            ta<lb ed="#V" n="82" break="no"/>men isti totam gratiam recuperare facillimum
+            <lb ed="#V" n="83"/>faciunt. Sed secundo arguitur ex ratione S. Th.
+            <lb ed="#V" n="84"/>Contritio resurgentis non solum est vltima
+            di<lb ed="#V" n="85" break="no"/>spositio ad gratiam, quae tunc confertur, verum
+            <lb ed="#V" n="86"/>&amp; ad illam, per quam opera mortificata
+            viuifi<lb ed="#V" n="87" break="no"/>cantur: ergo sicut gratia noua datur secundum
+            <lb ed="#V" n="88"/>quantitatem illius dispositionis, ita &amp; antiqua
+            <lb ed="#V" n="89"/>debet secundum eius proportionem restitui.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1062">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur experientia qua constat,
+            vi<lb ed="#V" n="91" break="no"/>ros, qui integerrimam vitam longo tempore
+            dege<lb ed="#V" n="92" break="no"/>runt, si posteam vitijs illam contaminent,
+            segnio<lb ed="#V" n="93" break="no"/>res se sentire dum resurgunt ad virtutum officia,
+            <lb ed="#V" n="94"/>quod non potest totum prauis habitibus
+            acquisi<lb ed="#V" n="95" break="no"/>tis attribui: nam certe si ad maiorem gratiam
+            <lb ed="#V" n="96"/>semper resurgerent, maiori quoque charitate
+            im<lb ed="#V" n="97" break="no"/>buerentur, quae cum vt ait Gregorius otiosa non sit, sed
+            <lb ed="#V" n="98"/>magna operatur vbi est, difficultatem illorum
+            <lb ed="#V" n="99"/>habituum superaret. Quapropter viri
+            pruden<lb ed="#V" n="100" break="no"/>tes, qui ab optima vita ceciderunt, eamque
+            cor<lb ed="#V" n="101" break="no"/>ruptis moribus deturparunt, vix putant ad
+            pri<lb ed="#V" n="102" break="no"/>stinum redire gradum, quem ideo
+            congemina<lb ed="#V" n="103" break="no"/>tis poenitentiae fructibus recuperare
+            conten<lb ed="#V" n="104" break="no"/>dunt, tantum abest, vt minimo contritionis actu
+            <lb ed="#V" n="105"/>illum arbitrentur lucrifecisse. Sunt nihilominus
+            <lb ed="#V" n="106"/>contrariae opinionis argumenta nonnulla, vt
+            <lb ed="#V" n="107"/>illud Ezech. 18. si impius egerit poenitentiam,
+            <lb ed="#V" n="108"/>omnium iniquitatum eius non recordabor. Et
+            <lb ed="#V" n="109"/>rursus cap. 33. Impietas eius non nocebit ei, si
+            <lb ed="#V" n="110"/>egerit poenitentiam. Et Iohel. 2. postquam
+            di<lb ed="#V" n="111" break="no"/>xit, Conuertimini ad me, xc. subdit. Et reddam
+            <lb ed="#V" n="112"/>vobis annos, quos comedit locusta &amp; bruchus.
+            <lb ed="#V" n="113"/>Et Ambro. quem refert D. Tho. arg. 2. ait quod
+            pae<lb ed="#V" n="114" break="no"/>nitentia est res optima, quae omnes defectus re
+            <lb ed="#V" n="115"/>uocat ad perfectum. Cui consonat illud Lucae.
+            <lb ed="#V" n="116"/>15. dum pater praecepit filio restitui stolam
+            pri<lb ed="#V" n="117" break="no"/>mam.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1126">
+            Ex quibus apparet omnem gratiam in
+            <lb ed="#V" n="118"/>integrum restitui, alias peccatorum poenitentis
+            <lb ed="#V" n="119"/>Deus in perpetuum recordaretur, cum propter
+            <lb ed="#V" n="120"/>ipsa aon tanta gratia mortificata opera
+            viuifi<lb ed="#V" n="121" break="no"/>caret, atque adeo semper er nocerent, &amp; al quo
+            <lb ed="#V" n="122"/>pacto punirentur in patria, quandoquidem
+            pro<lb ed="#V" n="123" break="no"/>pter ipsum perpetuo priuaretur homo aliquo
+            <lb ed="#V" n="124"/>gradu gloriae, qui respondebat mortificatis
+            me<lb ed="#V" n="125" break="no"/>ritis. Veruntamen vt ad haec perspicacius
+            re<lb ed="#V" n="126" break="no"/>spondeamus, explicare oportet opinionem
+            <lb ed="#V" n="127"/>quartam S. Tho. Etc enim, quod gratia &amp;
+            virtute<lb ed="#V" n="128" break="no"/>praeteriaeae restituuntur secundum quantitatem,
+            <pb ed="#V" n="291-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>&amp; proportionem contritionis, qua homo
+            re<lb ed="#V" n="2" break="no"/>surgit. Et haec est opinio doctorum
+            antiquissi<lb ed="#V" n="3" break="no"/>ma, vt Alexan. 4. p. q. 57. membr 5. &amp; Alber. d.
+            <lb ed="#V" n="4"/>, 14. &amp; Bona. in. 2. pa: eiusdem distinctio. artic. 2.
+            <lb ed="#V" n="5"/>-q. 1. &amp; Duran. in 3. Sent. dis. 31. q. 1. Potest
+            ta<lb ed="#V" n="6" break="no"/>men opinio duos habere sensus: vnus, quod
+            gratia<lb ed="#V" n="7" break="no"/>tia pristina recuperetur, ad aequalitatem
+            contri<lb ed="#V" n="8" break="no"/>tionis resurgentis, itaque si contritio est vt vnum,
+            <lb ed="#V" n="9"/>gratia sit simplicitervt vnum, &amp; sit vt quatuor,
+            <lb ed="#V" n="10"/>gratia erit simpliciter vt quatuor. Et hic est
+            sen<lb ed="#V" n="11" break="no"/>sus quem Thomistae sustentare consueuerunt,
+            <lb ed="#V" n="12"/>&amp; quem Capreo. d. 14-q. 2. insinuare videtur,
+            <lb ed="#V" n="13"/>licet non se clare explicet. Et sunt qui
+            arbitren<lb ed="#V" n="14" break="no"/>tur esse sententiam s. Th. inferius arti. 5. quem
+            <lb ed="#V" n="15"/>locum tunc explicab: mus, monstrantes nunq
+            <lb ed="#V" n="16"/>id S. Tho. somniasse: Quicunque igitur fuerit
+            <lb ed="#V" n="17"/>sensus huius autor: tum falsissimus est, tum
+            men<lb ed="#V" n="18" break="no"/>ti s. Tho. aduersistimus. Primum ex isto sensu
+            <lb ed="#V" n="19"/>sequetur il ud absurdum quod contra Henricum
+            <lb ed="#V" n="20"/>inferebamus, quod si vir quinquaginta annos
+            san<lb ed="#V" n="21" break="no"/>ctistimam vitam agens: forte vno leui mortali
+            <lb ed="#V" n="22"/>in fine vitae deliquit, &amp; alius, qui totam vitam
+            <lb ed="#V" n="23"/>flagitijs contaminauit, eadem contritione
+            re<lb ed="#V" n="24" break="no"/>surgerent, ad aequalem gratiam &amp; gloriam
+            re<lb ed="#V" n="25" break="no"/>uocarentur, atque adeo illius sanctissimae vitae
+            <lb ed="#V" n="26"/>nulla haberetur ratio, quod profecto
+            sapien<lb ed="#V" n="27" break="no"/>tis animus concedere abhorret, quod tamen
+            <lb ed="#V" n="28"/>isti concedunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1217">
+            Secundo arguitur. Secundum
+            <lb ed="#V" n="29"/>istos sequeretur, bona opera per peccatum
+            mor<lb ed="#V" n="30" break="no"/>tificata non viuificari per poenitentiam, cuius
+            <lb ed="#V" n="31"/>contrarium affirmat &amp; docet Sanctus Thomas artic. 5.
+            <lb ed="#V" n="32"/>Et testimonia modo citata firmissime
+            asseuc<lb ed="#V" n="33" break="no"/>tantnam viuificari opera nihil aliud est, quam
+            <lb ed="#V" n="34"/>iterum ad gloriam acceptati per gratiam: cum
+            <lb ed="#V" n="35"/>ergo isti concedant per resurgentis
+            contritio<lb ed="#V" n="36" break="no"/>nem non ei dari, nisi nouam gratiam, quae illi
+            <lb ed="#V" n="37"/>contritioni respondet, quae quidem quamuis
+            <lb ed="#V" n="38"/>nulla bona opera resurrectura praecestissent,
+            da<lb ed="#V" n="39" break="no"/>retur, fit vt illa nullatenus resurgant.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1243">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Sed vide lepidam quorundam solutionem.
+            <lb ed="#V" n="41"/>Aiunt, inquam, quod illa gratia &amp; gloria respondens
+            <lb ed="#V" n="42"/>contritioni, quae daretur si nulla opera
+            praeces<lb ed="#V" n="43" break="no"/>sissent bona, datur propter contritionem &amp;
+            si<lb ed="#V" n="44" break="no"/>mul propter illa opera. Itaque per ipsam
+            om<lb ed="#V" n="45" break="no"/>nia illa opera acceptantur. At vero si nil
+            plu<lb ed="#V" n="46" break="no"/>mihi gloriae accreseit propter illa mortificata
+            <lb ed="#V" n="47"/>quam si nulla fuissent, quid mihi prodest
+            illavi<lb ed="#V" n="48" break="no"/>uificari? Sed aiunt augeri accidentale gaudium:
+            <lb ed="#V" n="49"/>quia gaudebit homo illa secisse. Attamen
+            pro<lb ed="#V" n="50" break="no"/>fecto cum hominis vita non sit, nisi illa
+            aeter<lb ed="#V" n="51" break="no"/>na, consequitur, vt nisi illis meritis respondeat
+            <lb ed="#V" n="52"/>essentiale premium vitae aeternae, non proprie
+            <lb ed="#V" n="53"/>reuiuiscant. Imo sequeretur secundum istos, quod
+            <lb ed="#V" n="54"/>quantacunque merita poenitens accumularet.
+            <lb ed="#V" n="55"/>nunquam mortificata reuiuiscerent: quoniam
+            nun<lb ed="#V" n="56" break="no"/>quam homo assequetur nisi tantam gratiam,
+            quan<lb ed="#V" n="57" break="no"/>ta fuerint merita. Verissimus ergo sensus
+            oplo<lb ed="#V" n="58" break="no"/>nis S. Tho. qui inter extrema praedictarum
+            opi<lb ed="#V" n="59" break="no"/>nionum medius est, in his propositionibus
+            con<lb ed="#V" n="60" break="no"/>sistit. Prima. Ratione contritionis resurgentis
+            <lb ed="#V" n="61"/>non solum confertur diuinitus gratia illi aequa
+            <lb ed="#V" n="62"/>Iis, verum &amp; nonus gradus ratione meritorum
+            <lb ed="#V" n="63"/>mortificatorum, quae tunc viuificantur.
+            Proba<lb ed="#V" n="64" break="no"/>tur, quia non solum est dispositio ad nouam
+            gratia<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tiam, sed ad viuific ationem aliorum.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1305">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Quod fi quaeras quantus gradus dabitur
+            pro<lb ed="#V" n="67" break="no"/>pter praecedentia: posset quis forsan respondere
+            <lb ed="#V" n="68"/>&amp; tantus, quantus datur nouus ratione
+            contri<lb ed="#V" n="69" break="no"/>tionis. Itaque si contritio est vt vnum, donatur
+            <lb ed="#V" n="70"/>vnus gradus nouus ratione ipsius, atque alter
+            <lb ed="#V" n="71"/>propter merita praecedentia. Sed huic responso
+            <lb ed="#V" n="72"/>non acquiescit animus: quoniam non solum
+            <lb ed="#V" n="73"/>habenda est ratio quantitatis, verum &amp;
+            multi<lb ed="#V" n="74" break="no"/>tudinis magnitudinisque meritorum, quae
+            fue<lb ed="#V" n="75" break="no"/>runt mortificata. Nam resurgenti per
+            contritio<lb ed="#V" n="76" break="no"/>nem, vt vnum, liquida ratio exposcit, vt plus
+            <lb ed="#V" n="77"/>gratiae restituatur si a gratia vt decem
+            cecide<lb ed="#V" n="78" break="no"/>rat, quam si a quinque duntaxat cecidisset. Qua
+            <lb ed="#V" n="79"/>enim ratione considerantur merita, debet
+            mul<lb ed="#V" n="80" break="no"/>titudo &amp; magnitudo considerari.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1341">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Hanc igitur db rem statuerim secundam
+            pro<lb ed="#V" n="82" break="no"/>positionem. Ille qui summo conatu, quem per
+            <lb ed="#V" n="83"/>auxilium Dei habere potest resurgit, praeter gratia
+            <lb ed="#V" n="84"/>dum gratiae respondentem contritioni
+            recupe<lb ed="#V" n="85" break="no"/>rat omnem gratiam, a qua ceciderat, siue
+            ma<lb ed="#V" n="86" break="no"/>gna fuerat siue parua. Propositio probatur, quando
+            <lb ed="#V" n="87"/>si contritio est dispositio ad viuificationem
+            ope<lb ed="#V" n="88" break="no"/>rum, fit vt optima que esse potest in integrum
+            <lb ed="#V" n="89"/>illa restituat: nam sicut posita dispositione
+            poni<lb ed="#V" n="90" break="no"/>tur effectus, posita summa ponitur sumus
+            effe<lb ed="#V" n="91" break="no"/>Gus. Atque hanc eandem propositionem
+            vide<lb ed="#V" n="92" break="no"/>tur S. Tho. in solutione secundi argumenti
+            do<lb ed="#V" n="93" break="no"/>cere. Ait enim Ambrosius, quod poenitentia res
+            opti<lb ed="#V" n="94" break="no"/>ma est que omnes defectus reuocat ad perfectum.
+            <lb ed="#V" n="95"/>Vnde arguit S. Tho. quod resurgens semper
+            resur<lb ed="#V" n="96" break="no"/>gat in gratia aequali. Et respondet, quod
+            poeniten<lb ed="#V" n="97" break="no"/>tia quantum est de se habet virtutem
+            reparan<lb ed="#V" n="98" break="no"/>di defectus ad perfectum, &amp; etiam promouendi ad
+            <lb ed="#V" n="99"/>vlteriorem statum. Infero ego. Igitur si
+            perse<lb ed="#V" n="100" break="no"/>da est totam resecit ruinam. Ad ideque; facit glot
+            <lb ed="#V" n="101"/>sa super Leuit. 7. Acque placet Deo y ruis
+            iu<lb ed="#V" n="102" break="no"/>storum &amp; poenitentia peccatorum, quae restituit
+            <lb ed="#V" n="103"/>in gradum pristinum Dauid &amp; Petrum: summa scilicet
+            <lb ed="#V" n="104"/>poenitentia conuersos. Et Chry sostom, quod
+            <lb ed="#V" n="105"/>refertur de poenitentia di. 3. can. Talis. Deus in
+            <lb ed="#V" n="106"/>quit, suscipit poenitentem &amp; libentes
+            amplecti<lb ed="#V" n="107" break="no"/>tur, &amp; facit omnia quatenus ad priorem reuocet
+            <lb ed="#V" n="108"/>statum. Propterea enim dixit Hieronymus hoc i
+            <lb ed="#V" n="109"/>esse difficile, quia raro contingit summam hanc
+            <lb ed="#V" n="110"/>habere contrit: onem. Ex hac secunda
+            propo<lb ed="#V" n="111" break="no"/>sitione subsequitur tertia. Si contritio deficit
+            <lb ed="#V" n="112"/>ab illa summa, in ca propositione, qua ab illa
+            <lb ed="#V" n="113"/>distat, restituitur antiqua gratia, vt si contritio
+            <lb ed="#V" n="114"/>est medietas summae, restituetur medietas
+            gratia<lb ed="#V" n="115" break="no"/>tiae, a qua homo cecidit: &amp; si fuerit quarta pars,
+            <lb ed="#V" n="116"/>restituetur ei quarta pars gratiae pristinae:
+            quo<lb ed="#V" n="117" break="no"/>niam si per summam poenitentiam tota
+            ruina<lb ed="#V" n="118" break="no"/>reparatur, apparet, vt. 6 &amp; 7. Physi. docet
+            Phi<lb ed="#V" n="119" break="no"/>lolophus, quod illa sit proportio seruanda inter
+            <lb ed="#V" n="120"/>minores causas &amp; effectus.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1431">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Colligamus ergo, quod resurgens semper ad all
+            <lb ed="#V" n="122"/>quem gradum cumulatiorem gratiae resurgit,
+            <lb ed="#V" n="123"/>quae fit quantitas contritionis: qui quidem
+            mor<lb ed="#V" n="124" break="no"/>tificats operibus respondeat, aut praecedenti
+            <lb ed="#V" n="125"/>gratiae baptismali si forsan post illam antequam
+            <lb ed="#V" n="126"/>boni aliqd faceret meritorium apud Deum
+            peec<lb ed="#V" n="127" break="no"/>ret: non tamen semper ad tantum resurgit
+            gratit<lb ed="#V" n="128" break="no"/>cumulum, a quanto occiderat. Opinione hanc
+            <pb ed="#V" n="291-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>praeter rationes dictas ob id lum arbitratus
+            ve<lb ed="#V" n="2" break="no"/>ram esse, quod neque in nimium rigorem iustitiae
+            <lb ed="#V" n="3"/>vergit dicentium non resurgere homo, nisi ad
+            <lb ed="#V" n="4"/>gratiam aequalem contritioni resurgentis:
+            ne<lb ed="#V" n="5" break="no"/>que in nimiam misericordiam dicentium quod
+            sem<lb ed="#V" n="6" break="no"/>per homo ad maiorem gratiam resurgit, led
+            <lb ed="#V" n="7"/>media ratione vtrumque extremum temperat.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1471">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Igitur ad obiectiones, qua parte aduersus
+            <lb ed="#V" n="9"/>nos mititare videntur, respondetur primum
+            <lb ed="#V" n="10"/>autoritatem Ezechielis. 18. solum concludere,
+            <lb ed="#V" n="11"/>quod per poenitentiam Deus sit immemor
+            praeteri<lb ed="#V" n="12" break="no"/>torum criminum ad puniendum illa, non tamen,
+            <lb ed="#V" n="13"/>quod mortificata offcia iustitiae in integrum
+            resti<lb ed="#V" n="14" break="no"/>tuantut: Imo cum subdit, in iustitia, quam
+            ope<lb ed="#V" n="15" break="no"/>ratus est, viuet, insinuatur quod secundum
+            quanti<lb ed="#V" n="16" break="no"/>tatem iustitiae qur est in contritione
+            recupera<lb ed="#V" n="17" break="no"/>bit gratiam. Quod si arguas, peccata illa
+            remis<lb ed="#V" n="18" break="no"/>sa quodammodo puniri postquam ratione
+            il<lb ed="#V" n="19" break="no"/>lorum non restituitur tota tustitia. Non esset id
+            <lb ed="#V" n="20"/>concedere, absurdum, quia peccata remissa
+            pu<lb ed="#V" n="21" break="no"/>miuntur poena temporali in purgatorio, imo
+            <lb ed="#V" n="22"/>&amp; perpetuo in inferno, si homo extra gratiam
+            <lb ed="#V" n="23"/>decedat.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1509">
+            At vero non est ita consentaneum in
+            <lb ed="#V" n="24"/>coelo concedere punitionem. Et ideo negatur,
+            <lb ed="#V" n="25"/>quod illud sit punire peccata, sed non praemiare
+            <lb ed="#V" n="26"/>virtutes, nisi quantum homo Dei auxilium
+            me<lb ed="#V" n="27" break="no"/>ruit: alias concederetur: quod qui in hoc seculo
+            <lb ed="#V" n="28"/>non fecit plura bona quam fecit, punietur in coelo,
+            <lb ed="#V" n="29"/>quia non recipit maiora praemia. Quod autem
+            <lb ed="#V" n="30"/>subdit, impietas impi, scilicet, poenitentis non
+            <lb ed="#V" n="31"/>nocebit ei, solum itelligitur ad damnationem:
+            <lb ed="#V" n="32"/>nam in alijs nocet, siquidem post poenitentiam
+            <lb ed="#V" n="33"/>restant vitiosi habitus acquisiti, &amp; reatus poenae
+            <lb ed="#V" n="34"/>temporalis, atque adeo sunt quandoque causa,
+            <lb ed="#V" n="35"/>vt tota gratia non semper in integrum
+            restitua<lb ed="#V" n="36" break="no"/>tur. Quod ex eisdem locis colligitur: nam sicut
+            <lb ed="#V" n="37"/>de iusto dicitur, quod in quacunque hora
+            pecca<lb ed="#V" n="38" break="no"/>uerit, iustitia eius tradetur obliuioni: ita de
+            poe<lb ed="#V" n="39" break="no"/>nitente, quod impietas eius non nocebit: ergo
+            si<lb ed="#V" n="40" break="no"/>cut per peccatum non redeunt omnia peccatz
+            <lb ed="#V" n="41"/>remissa secundum totam eorum nequitiam:
+            <lb ed="#V" n="42"/>ita nec per poenitentiam, nisi quando fuerit per
+            <lb ed="#V" n="43"/>secta, redibunt in integrum opera mortificata.
+            <lb ed="#V" n="44"/>Illud autem euangelicum, quod pater restituit
+            fi<lb ed="#V" n="45" break="no"/>lio primam stolam, non docet eandem
+            restituis<lb ed="#V" n="46" break="no"/>se: prima enim non significat illic, nisi
+            principa<lb ed="#V" n="47" break="no"/>lem, qualis est gratia gratum faciens sub
+            quocun<lb ed="#V" n="48" break="no"/>que gradu existat. Quod si quis arguat. Ergo
+            <lb ed="#V" n="49"/>non semper per poenitentiam omnia opera
+            <lb ed="#V" n="50"/>mortificata reuiuiscunt: puta, quando non
+            resti<lb ed="#V" n="51" break="no"/>tuitur tota gratia: quoniam cuicunque
+            tespon<lb ed="#V" n="52" break="no"/>det suus gradus gratiae. Quare illa tantum
+            vide<lb ed="#V" n="53" break="no"/>tur reuiuiscere, quorum restituitur gratia, qua
+            <lb ed="#V" n="54"/>reuiuiscit.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1579">
+            Respondetur, non esse fic
+            intelligen<lb ed="#V" n="55" break="no"/>dum gratiam respondere meritis, vt tot sint
+            <lb ed="#V" n="56"/>gratiae quot merita, sed est homo gratus pro
+            to<lb ed="#V" n="57" break="no"/>to illo statu meritorum. Quare semper omnia
+            <lb ed="#V" n="58"/>reuiuiscunt, At si homo resurgit ad medietatem
+            <lb ed="#V" n="59"/>gratiae, singula erunt accepta ad subduplo
+            mi<lb ed="#V" n="60" break="no"/>norem gloriam quam antea, &amp; eadem
+            propor<lb ed="#V" n="61" break="no"/>tione si resurgat ad minores gradus. Sed
+            con<lb ed="#V" n="62" break="no"/>tra. Bona opera mortificata per poenitentiam
+            <lb ed="#V" n="63"/>reuluiscere, vt ar. 5. videbimus, non est aliud q
+            <lb ed="#V" n="64"/>per ipsam tolli peccatum, quod erat obstaculum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ne efficacia essent in peccatore ac Deo
+            aece<lb ed="#V" n="66" break="no"/>pta ad vitam aeternam: sublato autem funditus
+            <lb ed="#V" n="67"/>impedimento redit plenarius effectus: ergo ad
+            <lb ed="#V" n="68"/>aequalem gratiam priori reuiuiscunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1615">
+            Responde<lb ed="#V" n="69" break="no"/>tur ad maiorem, quod licet per poenitentiam
+            sim<lb ed="#V" n="70" break="no"/>pliciter tollatur peccatum: tamen quia
+            contri<lb ed="#V" n="71" break="no"/>no est actus procedens a libero arbitrio, sicut
+            <lb ed="#V" n="72"/>non consequitur homo nouam gratiam nisi
+            se<lb ed="#V" n="73" break="no"/>cundum eius quantitatem: ita neque antiquam,
+            <lb ed="#V" n="74"/>nisi secundum eius proportionem. Suboriun
+            <lb ed="#V" n="75"/>tur autem ex iis nonnulla dubia. Primum, vtrum
+            <lb ed="#V" n="76"/>non solum per illam primam contritionem re
+            <lb ed="#V" n="77"/>furgentis, verum &amp; per alios deinceps
+            conge<lb ed="#V" n="78" break="no"/>minatos dolores reuiuiscant opera mortificata
+            <lb ed="#V" n="79"/>&amp; augeatur gratia deperdita. Apparet enim
+            <lb ed="#V" n="80"/>pars negatiua vera, quia subsequentes actus
+            <lb ed="#V" n="81"/>non censentur resurrectionis cum iam sint
+            vi<lb ed="#V" n="82" break="no"/>uentis opera.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1648">
+            Respondetur nihilominus per
+            <lb ed="#V" n="83"/>omnes succedentes dolores restitui gratiam, vt si
+            <lb ed="#V" n="84"/>homo a gratia vt decem cecidit, &amp; per primam
+            <lb ed="#V" n="85"/>contritionem non recuperauit nisi gradus
+            qua<lb ed="#V" n="86" break="no"/>tuor, per sublequentes dolores &amp; gemitus potest
+            <lb ed="#V" n="87"/>totam gratiam recuperare. Quin vero non solum
+            <lb ed="#V" n="88"/>per illos actus poenitentiae, sed per quoscunque
+            <lb ed="#V" n="89"/>actus charitatis, vt per eleemosynas &amp; alia
+            ope<lb ed="#V" n="90" break="no"/>ra. Nam cum illi gemitus, &amp; officia ex
+            charita<lb ed="#V" n="91" break="no"/>te perminentur, atque adeo meritorii sunt apud
+            <lb ed="#V" n="92"/>Deum, non est cur, vt sunt merita nouae gratiae,
+            <lb ed="#V" n="93"/>sint etiam recuperandae deperditae. Alioqui
+            fie<lb ed="#V" n="94" break="no"/>ret consequens, vt qui per primam contritionem
+            <lb ed="#V" n="95"/>non resarserit totam, nequibit postea iacturam
+            <lb ed="#V" n="96"/>reticere: quod est absurdum. Et quod alia etiam
+            ope<lb ed="#V" n="97" break="no"/>ra ad id valeant, probatur: nam inter homines
+            <lb ed="#V" n="98"/>pluris amicus facit alia officia illius, qui cius
+            <lb ed="#V" n="99"/>amicitiam laesetat, quam identidem veniam petere.
+            <lb ed="#V" n="100"/>Et a fortiori Deus post legitimum dolore
+            pecca<lb ed="#V" n="101" break="no"/>torum, pluris aestimat charitatis officia in
+            pro<lb ed="#V" n="102" break="no"/>ximos, quam si poenitens semper in gemitu
+            perma<lb ed="#V" n="103" break="no"/>neret. Vnde Christus Lucae. 11. Date
+            eleemosi<lb ed="#V" n="104" break="no"/>nam, &amp; ecce omnia munda sunt, vobis.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1698">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Secundum dubium est, vtrum per baptismum
+            <lb ed="#V" n="106"/>tota deperdita gratia restituatur. Pac
+            catechu<lb ed="#V" n="107" break="no"/>menum: qui magnam habet copiam gratiae,
+            pec<lb ed="#V" n="108" break="no"/>care mortaliter, vtrum postea dum baptiz atut
+            <lb ed="#V" n="109"/>praeter gratiam baptismalem in totam illam
+            <lb ed="#V" n="110"/>restituatur. Si enim poenitentia sua esset summa,
+            <lb ed="#V" n="111"/>restitueretur quidem, vt dictum est, sed si
+            tepi<lb ed="#V" n="112" break="no"/>da contritione baptizatetur, est dubium. Ad
+            <lb ed="#V" n="113"/>quod respondetur, quod possumus priuilegium hoc
+            <lb ed="#V" n="114"/>baptismo tribuere: nam postquam habet hanc
+            <lb ed="#V" n="115"/>excellentiam supra poenitentiam, quod totam
+            re<lb ed="#V" n="116" break="no"/>mittit culpam &amp; poenam, nihil mirum si &amp;
+            to<lb ed="#V" n="117" break="no"/>tam gratiam deperditam reficiat. Attamen ab
+            <lb ed="#V" n="118"/>altera parte existit argumentum, quod
+            sacramen<lb ed="#V" n="119" break="no"/>tum poenitentiae per se maiorem gradum
+            gratia<lb ed="#V" n="120" break="no"/>tig tribuit, quam baptismus: si ergo per ipsum
+            <lb ed="#V" n="121"/>non semper redit tota gratia amissa,
+            apparen<lb ed="#V" n="122" break="no"/>tia est, quod nec baptismus hoc habeat.
+            Mar<lb ed="#V" n="123" break="no"/>tyrium autem citra vllam ambiguitatem
+            cte<lb ed="#V" n="124" break="no"/>diderim totam gratiam, in qua martyr
+            vn<lb ed="#V" n="125" break="no"/>quam fuerat, renouare: nam illud re vera est
+            <lb ed="#V" n="126"/>intensistimum dilectionis opus, iuxta
+            ver<lb ed="#V" n="127" break="no"/>bum Christi, Maiorem charitatem nemo
+            ha<lb ed="#V" n="128" break="no"/>bet, quam vt animam suam ponat quis pro
+            <pb ed="#V" n="292-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>t. amicis suis.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1760">
+            Tertium dubium est de
+            attritio<lb ed="#V" n="2" break="no"/>ne, vtrum per illam quoque in gratiam, qua
+            <lb ed="#V" n="3"/>homo ceciderat, reducatur: nempe, dum quis
+            <lb ed="#V" n="4"/>attritus putans se esse contritum
+            sacramen<lb ed="#V" n="5" break="no"/>tum poenitentiae suscipit. Arguitur enim a
+            <lb ed="#V" n="6"/>parte negatiua. Gratia, a qua homo decidit,
+            <lb ed="#V" n="7"/>restituitur secundum dilpolitionem
+            resurgen<lb ed="#V" n="8" break="no"/>tis: attritio autem non est per se dispositio ad
+            <lb ed="#V" n="9"/>gratiam: ergo neque ad restitutionem
+            deper<lb ed="#V" n="10" break="no"/>ditae.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1782">
+            Secundo arguitur. Sequeretur, dato
+            op<lb ed="#V" n="11" break="no"/>posito, quod, si attritio illa esset summe
+            in<lb ed="#V" n="12" break="no"/>tensa, per illam quoque restitueretur tota
+            gratia<lb ed="#V" n="13" break="no"/>tia Num si per quemcunque contritionis
+            gratia<lb ed="#V" n="14" break="no"/>dum aliquis gratia dus gratiae reslituitur, per
+            sum<lb ed="#V" n="15" break="no"/>mum restituetur tota. Consequentis autem
+            <lb ed="#V" n="16"/>falsitas probatur. Per remissam contritionem
+            <lb ed="#V" n="17"/>non restituitur tota gratia: illa autem est
+            prae<lb ed="#V" n="18" break="no"/>stantior, quam summa attritio: ergo nec per
+            <lb ed="#V" n="19"/>summam attritionem restituatur tota. Imo
+            pro<lb ed="#V" n="20" break="no"/>batur, quod per illam nullus gradus
+            restitua<lb ed="#V" n="21" break="no"/>eur: nam si dederis restitui: verbi gratia,
+            me<lb ed="#V" n="22" break="no"/>dietatem, tunc arguitur. Per quartam partem
+            <lb ed="#V" n="23"/>contritionis non restituitur, nisi quarta pars
+            <lb ed="#V" n="24"/>gratiae: &amp; illa est melior quam summa attritio:
+            <lb ed="#V" n="25"/>ergo per illam non restituitur medietas. Quod
+            <lb ed="#V" n="26"/>si dederis restitui quartam partem, tunc redit
+            <lb ed="#V" n="27"/>fic argumentum. Per octauam partem
+            contri<lb ed="#V" n="28" break="no"/>tonis non restituitur, nisi octaua pars gratiae:
+            <lb ed="#V" n="29"/>&amp; illa est melior quam summa contritio:
+            er<lb ed="#V" n="30" break="no"/>go, &amp;c. Accedit demum, quod attrito, dum
+            sacra<lb ed="#V" n="31" break="no"/>mentum recipit, nulla gratia ratione
+            attritio<lb ed="#V" n="32" break="no"/>nis confertur: quia illa non facit nisi tollere
+            <lb ed="#V" n="33"/>obicem, sed solus gradus sacramentalis. Pro
+            <lb ed="#V" n="34"/>secto non prorsus esset rationi absonum
+            nega<lb ed="#V" n="35" break="no"/>re per solam atritionem cum sacramento
+            quic<lb ed="#V" n="36" break="no"/>quam resarciri amisse gratiae. In contritum
+            <lb ed="#V" n="37"/>autem est vrgens argumentum, qui tunc
+            sequere<lb ed="#V" n="38" break="no"/>tur non quotiescunque homo reconciliatur in
+            <lb ed="#V" n="39"/>gratiam Dei mortificata opera bona
+            reuiuisce<lb ed="#V" n="40" break="no"/>re, quod est absurdum. Nam vt bona opera
+            mor<lb ed="#V" n="41" break="no"/>tificari non est, nisi personam per peccatum
+            im<lb ed="#V" n="42" break="no"/>pediri, ne sit acceptus ad gloriam, ita eadem
+            vi<lb ed="#V" n="43" break="no"/>uificari, non est nisi tolli peccatum, quod fit per
+            <lb ed="#V" n="44"/>gratiam sacramentalem. Et ideo dicendum, quod
+            <lb ed="#V" n="45"/>Licet attritione per se quicunque gradus
+            con<lb ed="#V" n="46" break="no"/>tritionis sit melior, tamen per gratiam
+            sacra<lb ed="#V" n="47" break="no"/>mentalem informata perinde valet ad
+            restitu<lb ed="#V" n="48" break="no"/>tionem gratiae praeteritae atque contritio. Et tunc
+            <lb ed="#V" n="49"/>est concedendum, qui per summam attritionem
+            <lb ed="#V" n="50"/>tota gratia restituitur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1871">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum S. Thomae procedit
+            <lb ed="#V" n="52"/>contra id, quod homo aliquando resurgat in
+            <lb ed="#V" n="53"/>minori gratia ab illa, a qua ceciderat.
+            Diligen<lb ed="#V" n="54" break="no"/>tibus enim Deum, vt ait Apostolus ad Rom.
+            <lb ed="#V" n="55"/>S. omnia cooperantur in bonum: quod ait
+            Au<lb ed="#V" n="56" break="no"/>gustin. adeo verum esse, vt si qui eorum
+            exor<lb ed="#V" n="57" break="no"/>bitent, hoc est prolabantur, hoc ipsum Deus
+            <lb ed="#V" n="58"/>faciat eix in bonum proficere, sed hoc
+            neuti<lb ed="#V" n="59" break="no"/>quam essit verum, nisi homo semper in
+            maio<lb ed="#V" n="60" break="no"/>rem, vel aequalem gratiam resurgeret, ergo
+            nun<lb ed="#V" n="61" break="no"/>quam resurgit in minori.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1899">
+            Respondetur autem
+            <lb ed="#V" n="62"/>quod non semper diligentibus Deum
+            coopera<lb ed="#V" n="63" break="no"/>tur in bonum hoc ipsum quod ab eius amore
+            <lb ed="#V" n="64"/>cadunt, vt patet in ijs, qui nunquam resurgunt,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>vel licet resurgant, in fine tandem peccatis
+            ob<lb ed="#V" n="66" break="no"/>noxii sunt vita defuncti, sed illis tantum, qui
+            se<lb ed="#V" n="67" break="no"/>cundum propositum vocati sunt sancti, id est,
+            <lb ed="#V" n="68"/>praedestinatis, qui licet cadant &amp; recidant, in
+            <lb ed="#V" n="69"/>fine tamen resurgunt. Cedit ergo eis in
+            bo<lb ed="#V" n="70" break="no"/>num cadere non quia semper ad aequalem, vel
+            <lb ed="#V" n="71"/>maiorem gratiam resurgant, sed quia
+            cautio<lb ed="#V" n="72" break="no"/>nes resurgunt, vt siut in gratii
+            perseuerantio<lb ed="#V" n="73" break="no"/>res. Neque id quidem prouenit ex parte gratiae
+            <lb ed="#V" n="74"/>minoris ad quam resurgunt, quia quo maior
+            <lb ed="#V" n="75"/>est gratia, per se est permanentior, sed ex
+            par<lb ed="#V" n="76" break="no"/>te hominis, qui tanto firmius in gratia
+            per<lb ed="#V" n="77" break="no"/>durat, quanto per pecca um humilior fit &amp;
+            cau<lb ed="#V" n="78" break="no"/>tior. Scotus &amp; qui cum eo sentiunt,
+            quencun<lb ed="#V" n="79" break="no"/>que resurgentium ad maiorem gloriam
+            repre<lb ed="#V" n="80" break="no"/>di, aliter informant argumentum: videlicet, quod
+            <lb ed="#V" n="81"/>homo de suo peccato reportaret
+            commodum<lb ed="#V" n="82" break="no"/>Nulla tamen est in argumento apparentia: quia
+            <lb ed="#V" n="83"/>commodum non reportatur, nisi ex
+            poeniten<lb ed="#V" n="84" break="no"/>tia, quae occasionem ex peccato nacta est. Hoe
+            <lb ed="#V" n="85"/>tamen consequitur secundum illos, quod melius
+            <lb ed="#V" n="86"/>est semper iusto homini peccare &amp; poenitere,
+            <lb ed="#V" n="87"/>quam si toto illo tempore dormiret, quia
+            sem<lb ed="#V" n="88" break="no"/>per augetur ei gratia. Id autem non sequitur
+            <lb ed="#V" n="89"/>ex nostra opinione nisi raro, quando scilicet
+            <lb ed="#V" n="90"/>homo resurgit ad maiorem gratiam. Nunquam
+            <lb ed="#V" n="91"/>autem est concedendum, quod melius sit homini
+            <lb ed="#V" n="92"/>peccare, quantumcunque postea poeniteat sed
+            <lb ed="#V" n="93"/>quod habet meliorem statum dum post peccatum
+            <lb ed="#V" n="94"/>fe ruentissime conuersus est: Magdalena enim
+            <lb ed="#V" n="95"/>in caelo maiorem habet gloriam quam si
+            ante<lb ed="#V" n="96" break="no"/>quam peccasset in innocentia deceslisstt, &amp;
+            Pe<lb ed="#V" n="97" break="no"/>tus &amp; Paulus, &amp; multi alij.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1982">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Super illud Genes. 1. factum
+            <lb ed="#V" n="99"/>est vespere &amp; mane dies vnus, ait glossa,
+            Vesper<lb ed="#V" n="100" break="no"/>tina lux est, a qua quis cecidit, matutina, in
+            <lb ed="#V" n="101"/>qua resurgit: matutina autem est maior quam
+            <lb ed="#V" n="102"/>vespertina: ergo semper homo ad maiorem
+            <lb ed="#V" n="103"/>gratiam resurgit.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e1999">
+            Respondetur illam
+            similitudi<lb ed="#V" n="104" break="no"/>nem non alio tendere quam ad ordinis
+            conse<lb ed="#V" n="105" break="no"/>quentiam. Vt enim vespertinam lucem
+            subse<lb ed="#V" n="106" break="no"/>quuntur noctis tenebrae, &amp; matutinam lux
+            me<lb ed="#V" n="107" break="no"/>ridiana, sic se habet gratia, quam homo per
+            <lb ed="#V" n="108"/>peccatum obnubilat, &amp; illa, quae in resurgente
+            <lb ed="#V" n="109"/>peccata screnat. Quod autem ad Rom. 5. ait
+            <lb ed="#V" n="110"/>Paul. Vbi abundauit delictum, superabundauit
+            <lb ed="#V" n="111"/>&amp; gratia, de gratia Christi duntaxat
+            intelligen<lb ed="#V" n="112" break="no"/>dun est, quae superat vniuersa mundi delicta.
+            <lb ed="#V" n="113"/>Non aute est verum in omnibus quod quanto
+            abuu<lb ed="#V" n="114" break="no"/>dantius quis peccauit, tanto abundantiorem
+            <lb ed="#V" n="115"/>gratiam consequatur quantitate pensata
+            habi<lb ed="#V" n="116" break="no"/>tualis gratiae, licet semper gratia resurgentis sit
+            <lb ed="#V" n="117"/>abundans quantum ad rationem gratiae: quia
+            <lb ed="#V" n="118"/>ei qui plus pluriesve peccat, magis gratis
+            bene<lb ed="#V" n="119" break="no"/>ficium remissionis confertur. Tametsi
+            quando<lb ed="#V" n="120" break="no"/>que grauiter peccantes feruentius doleant, &amp;
+            <lb ed="#V" n="121"/>sic vberiotem gratiae habitum consequantur:
+            <lb ed="#V" n="122"/>veluti Magdalena. Arguitur autem quod
+            sem<lb ed="#V" n="123" break="no"/>per homo resurgat in minori gratia: nam gratia
+            <lb ed="#V" n="124"/>tia resurgenris semper est gratia incipientis: &amp;
+            <lb ed="#V" n="125"/>tamen poruir homo cadere a charitate
+            profi<lb ed="#V" n="126" break="no"/>cientis, vel perfecta, quae semper est maior quam
+            <lb ed="#V" n="127"/>incipientis.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2054">
+            Respondetur quod dum vna &amp; eadem
+            <lb ed="#V" n="128"/>gratia continuatur in homine, semper
+            proficiem<pb ed="#V" n="292-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>est maior quam incipiens, sed in diuersis non
+            <lb ed="#V" n="2"/>est hoc necesse. Potest enimresurgens maiori
+            co<lb ed="#V" n="3" break="no"/>natu incipere: quam ille vel alius habut in
+            <lb ed="#V" n="4"/>statu prosectus. vt in 2. dialogorum de D. Bene
+            <lb ed="#V" n="5"/>dicto ait Gregorius: qui puer a magna
+            perfe<lb ed="#V" n="6" break="no"/>ctione conuersationis gratiam iniuit.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3b3wr-Dd1e2075">
+          <head xml:id="ddsliv-a3b3wr-Hd1e2077">Articulus 3</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e2079" type="question-title">Utrum per poenitentiam restituatur homo in pristinam dignitatem</head>
+          <p xml:id="ddsliv-a3b3wr-d1e2082">
+            <lb ed="#V" n="7"/>ARTICVLVS. III.
+            <lb ed="#V" n="8"/>Vtrum per poemtentiquem restituatur homo in
+            pri<lb ed="#V" n="9" break="no"/>stinam digautatem.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2091">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="initial"/> Via personae dignitas non nil a
+            <lb ed="#V" n="11"/>gratia &amp; virtutibus distat,
+            quaeri<lb ed="#V" n="12" break="no"/>tur, vtrum per poenitentiam
+            resti<lb ed="#V" n="13" break="no"/>tuacur semper homo in pristinam
+            <lb ed="#V" n="14"/>dignitatem. Et suppositis
+            dua<lb ed="#V" n="15" break="no"/>bus distinctionibus respondetur
+            <lb ed="#V" n="16"/>per tres conclusiones. Homo enim per
+            pec<lb ed="#V" n="17" break="no"/>catum duplicem amioeit dignitatem. vnam
+            sci<lb ed="#V" n="18" break="no"/>licet apud Deum, atque alteram apud
+            eccle<lb ed="#V" n="19" break="no"/>fiam. Atqui apud Deum etiam duplicem:
+            v<lb ed="#V" n="20" break="no"/>nam scilicet praecipu am, qua inter eius filios
+            <lb ed="#V" n="21"/>per gratiam comput: abatur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2121">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> De qua respondet prima conclusio.
+            Dignita<lb ed="#V" n="23" break="no"/>tem hanc, vt homo connumeretur inter filios
+            <lb ed="#V" n="24"/>Dei, semper per poenitentiam acquirit. Id quod
+            <lb ed="#V" n="25"/>Lucae. 15 significa cur in filio prodigo, cui
+            pa<lb ed="#V" n="26" break="no"/>ter reuertenti rest itui iussit stolam primam &amp;
+            <lb ed="#V" n="27"/>annulum &amp; calce mmenta, quae erant filiorum
+            <lb ed="#V" n="28"/>ornatus &amp; insign ia, quibus a seruis
+            dignosce<lb ed="#V" n="29" break="no"/>bantur. Alterar n vero dignitatem amittit
+            se<lb ed="#V" n="30" break="no"/>cundariam: (ci' licet, mnocentiam, de qua vt
+            <lb ed="#V" n="31"/>ibidem legitur, gloriabatur filius senior dicens.
+            <lb ed="#V" n="32"/>Ecce tot anni, teruio tibi, &amp; nunquam manda
+            <lb ed="#V" n="33"/>tum tuum pi aeteriui.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2152">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> De qua st ibditur secunda conclusio.
+            Digni<lb ed="#V" n="35" break="no"/>tatem inno -entiae neque per poenitentiam quis
+            <lb ed="#V" n="36"/>potest, neg ue vero per Dei absolutam
+            poten<lb ed="#V" n="37" break="no"/>tiam reco perare: recuperat tamen quandoque
+            <lb ed="#V" n="38"/>aliquid maius. Prior pars liquida est: quia ad
+            <lb ed="#V" n="39"/>praeteritum nulla est potentia: recuperare
+            aute<lb ed="#V" n="40" break="no"/>innocestiam, esset, fiert vt qui peccauit, nunquam
+            <lb ed="#V" n="41"/>peccauerit. Posterior vero pars probatur, quia
+            <lb ed="#V" n="42"/>et Grego. homil. de centum ouibus author est.
+            <lb ed="#V" n="43"/>Qui errasse a Deo se considerant, damna
+            praece<lb ed="#V" n="44" break="no"/>dentia lucris sequentibus recompensant, &amp; idco
+            <lb ed="#V" n="45"/>gaudium de cis in coelo sumitur maius, quia
+            <lb ed="#V" n="46"/>dux in praelio plus eum militem diligit qui post
+            <lb ed="#V" n="47"/>fugam reuersus hostem fortiter premit, quam
+            <lb ed="#V" n="48"/>illum, qui nunquam terga dedit, Z nunquam
+            <lb ed="#V" n="49"/>aliquid fortiter fecit. Aliam vero dignitate m
+            <lb ed="#V" n="50"/>homo perdit ecclesiasticam per peccatum: quia
+            <lb ed="#V" n="51"/>indignum se ad ea exercenda reddit, quae
+            eccle<lb ed="#V" n="52" break="no"/>siasticae dignitati competunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2197">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> De hac ergo subiungitur tertia conclusio.
+            <lb ed="#V" n="54"/>Peccator dignitatem ecclesiasticam recuperare
+            <lb ed="#V" n="55"/>prohibetur in quatuor casibus. Primus vero
+            <lb ed="#V" n="56"/>non est, quia per poenitentiam non recuperetur,
+            <lb ed="#V" n="57"/>sed quia peccator impoenitens est. Vnde. 50.
+            di<lb ed="#V" n="58" break="no"/>stin. can. Domino. ad Massianum episcopum ait
+            <lb ed="#V" n="59"/>Isidorus. Illos ad pristinos gradus redire
+            ca<lb ed="#V" n="60" break="no"/>nones praecipiunt, quos poenitentiae praecessit
+            <lb ed="#V" n="61"/>atissactio, vel condigna peccatorum confessio,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>at contra ij, qui a vitio corruptionis non emen
+            <lb ed="#V" n="63"/>dantur, nec gradum honoris, nec gratiam
+            reci<lb ed="#V" n="64" break="no"/>piunt communionis. Secundus casus est, quando
+            <lb ed="#V" n="65"/>negligenter clericus agit poenitentiam. Vnde
+            <lb ed="#V" n="66"/>ead. ditt. can. si quis diaconus. Cum in
+            aliqui<lb ed="#V" n="67" break="no"/>bus, nec compunctio humilitatis, nec instantia
+            <lb ed="#V" n="68"/>orandi apareat, nec ieiunis aut le ctionibus cos
+            <lb ed="#V" n="69"/>vacate videamus, possumus agnoscere si ad pri
+            <lb ed="#V" n="70"/>stinos honores redirent, cum quanta
+            negligen<lb ed="#V" n="71" break="no"/>tia permancrent. Certi s castis est, si quis
+            pecca<lb ed="#V" n="72" break="no"/>tum, cui annexa est irregularitas, committeret, imo
+            <lb ed="#V" n="73"/>licet sit casus citra peccatum. Vnde can. Si
+            qui<lb ed="#V" n="74" break="no"/>viduam. ead. dist. ex decreto Martint papae sic
+            <lb ed="#V" n="75"/>legitur. Si quis viduam vel ab alio relictam
+            <lb ed="#V" n="76"/>duxerit, non admittatur ad clerum, quod si
+            irre<lb ed="#V" n="77" break="no"/>pserit, eliciatur, scilicet, propter bigamiam.
+            »i<lb ed="#V" n="78" break="no"/>militer si homicidij aut facto, aut praecepto,
+            <lb ed="#V" n="79"/>aut consilio, aut defeusione post baptismum
+            <lb ed="#V" n="80"/>conscius fuerit. Et hoc etiam incurritur citra
+            <lb ed="#V" n="81"/>peccatum propter irregularitatem. Quartus
+            <lb ed="#V" n="82"/>casus est propter scandalum. Vnde ead. dist.
+            <lb ed="#V" n="83"/>can. Deij vero Rabanus. Ii qui depraehensi,
+            <lb ed="#V" n="84"/>vel capti fuerint publice in peniurio, furto,
+            <lb ed="#V" n="85"/>atque fornicatione, &amp; caeteris huiusmodi
+            crimi<lb ed="#V" n="86" break="no"/>nibus, secundum canonem sacrorum instituta
+            <lb ed="#V" n="87"/>a proprio gradu decidant: quia scandalum est
+            <lb ed="#V" n="88"/>populo Dei tales personas super se positas
+            ha<lb ed="#V" n="89" break="no"/>bere. Qui autem de praedictis peccatis, absconse
+            <lb ed="#V" n="90"/>a se commissis, occulte sacerdoti confitentur, si
+            <lb ed="#V" n="91"/>se per teiunia &amp; eleemosvnas, vig liasque; &amp;
+            sa<lb ed="#V" n="92" break="no"/>cras orationes purgare curauerint, us, etiam
+            <lb ed="#V" n="93"/>gradu proprio seruato, spes veniae de
+            miseri<lb ed="#V" n="94" break="no"/>cordia Dei promit tenda est Et hoc decernitur
+            <lb ed="#V" n="95"/>extra de qualitate ordinandorum. cap.
+            Quaesi<lb ed="#V" n="96" break="no"/>tum. sub his verbis. Si crimina ordine iudicia
+            <lb ed="#V" n="97"/>rio comprobata, vel alias notoria non
+            fuc<lb ed="#V" n="98" break="no"/>nnt, praeter reos homicidii post poenitentiam
+            <lb ed="#V" n="99"/>in iam susceptis, vel suscipiendis ordinibus
+            <lb ed="#V" n="100"/>impediri non possunt. Atque id ipsum con si rma
+            <lb ed="#V" n="101"/>tur autoritate Gregorii ad Secundinum, can.
+            <lb ed="#V" n="102"/>Quia sanctitas. 50. di. Post dignam, inque, satit
+            <lb ed="#V" n="103"/>factionem credimus hominem redire posse ad
+            <lb ed="#V" n="104"/>suum honorem. Et can. Con umaces. ex
+            conci<lb ed="#V" n="105" break="no"/>lio Agathen si. cad. distin. Contuma ces clerici
+            <lb ed="#V" n="106"/>prout dignitatis ordo permiserit, ab episcopis
+            <lb ed="#V" n="107"/>corrigantur: ita vt cum eos poenitentia
+            corte<lb ed="#V" n="108" break="no"/>xcrit, gradum tu um dignitatemque recipiant.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2324">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Duae priores conclusiones manifestissima
+            <lb ed="#V" n="110"/>sunt: circa tertiam vero hoc est notandum, quod
+            <lb ed="#V" n="111"/>casus primux &amp; secundus de impoenitentibus
+            <lb ed="#V" n="112"/>&amp; negligenter poenitentibus intelligend sunt,
+            <lb ed="#V" n="113"/>quando peccatum erat publicum. Ia primitiua enim
+            eccle<lb ed="#V" n="114" break="no"/>sia publici pconres siue clerici cennt siue laici non
+            <lb ed="#V" n="115"/>admittebant ad sacra, post vero rigor ille
+            cessa<lb ed="#V" n="116" break="no"/>uit, &amp; nisi sit propter certa peccata &amp; casus,
+            <lb ed="#V" n="117"/>nemo sua dignitate priuatur, aut suspenditur.
+            <lb ed="#V" n="118"/>Error enim tuit Armachani, quem dist. 1. q. 5.
+            <lb ed="#V" n="119"/>arti. 5. tetigimus, quod propter quodcunque
+            pecca<lb ed="#V" n="120" break="no"/>tum, etiam citra condemnationem, perditut
+            <lb ed="#V" n="121"/>dignitas &amp; officium quodcunque. Secundo
+            no<lb ed="#V" n="122" break="no"/>tandum, quod irregularitas quomodocunque
+            com<lb ed="#V" n="123" break="no"/>mittatur etiam secreto, impedit ordines
+            susci<lb ed="#V" n="124" break="no"/>piendos, &amp; qui bigamusest aut sanguinis essusor
+            <lb ed="#V" n="125"/>ctiam citra pecaeatum, vi cum iudex
+            authori<pb ed="#V" n="293-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tate publica hominem oecidit, dummodo
+            fue<lb ed="#V" n="2" break="no"/>rit post baptismum commissa: nam per
+            baptif<lb ed="#V" n="3" break="no"/>mum omnis irregularitas tollitur. Quod autem
+            <lb ed="#V" n="4"/>ait D. Tho. per homicidium in defensione pro
+            <lb ed="#V" n="5"/>prir personae irregularitatem incurri, in ellig i
+            <lb ed="#V" n="6"/>tur tempore suo: am postmodum in concilio
+            <lb ed="#V" n="7"/>Viennensi casus ille optimo consilio exceptus
+            <lb ed="#V" n="8"/>est, vt qui cum moderamine inculpatae tutelae
+            <lb ed="#V" n="9"/>sese desendens homicidium faceret, non esset ir
+            <lb ed="#V" n="10"/>regulatis sicuti qui ex ignorantia inculpabili
+            <lb ed="#V" n="11"/>illud perpetraret, quia illud non est voluntarium.
+            <lb ed="#V" n="12"/>vt habetur in clem. Si sutiosus. de homicidio.
+            <lb ed="#V" n="13"/>Et eodem modo respondendum est ad ca. De
+            <lb ed="#V" n="14"/>iis. 50 dis. vbi qui in obsidionis necessitate
+            posi<lb ed="#V" n="15" break="no"/>ti homicidr fueranta sacris arcentur
+            ordini<lb ed="#V" n="16" break="no"/>bus. Illud enim per idem concilium Viennense
+            <lb ed="#V" n="17"/>temperatum est &amp; mutatum. Propter scandalum
+            <lb ed="#V" n="18"/>autem meretricibus, aut alijs publice peccato
+            <lb ed="#V" n="19"/>ribus non est communio dada, vt supra di. 12.
+            <lb ed="#V" n="20"/>q. 1. arti. 6, dictum est.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2410">
+            <lb ed="#V" n="21"/>Primum argumentum S. Thom. est. Super
+            <lb ed="#V" n="22"/>illud Amos. 5. Virgo Israel cecidit, ait glossa,
+            <lb ed="#V" n="23"/>Non negat pose resurpere, sed non resurget
+            vir<lb ed="#V" n="24" break="no"/>go Israel quia semel aberrans ouis, &amp; si
+            re<lb ed="#V" n="25" break="no"/>pouetur humeris paltoris, non habet tantam
+            <lb ed="#V" n="26"/>glortam, quantam quae nunquam errauit:
+            er<lb ed="#V" n="27" break="no"/>go poenitentia non restituit pristinam
+            dignita<lb ed="#V" n="28" break="no"/>tem. Respondetur, quod eadem est ratio de vir
+            <lb ed="#V" n="29"/>ginitare &amp; de inuocentia, quae pertinet ad
+            se<lb ed="#V" n="30" break="no"/>cundartam dignitatem apud Deum:
+            virgini<lb ed="#V" n="31" break="no"/>tas enim vtz. 2. quaett. 52. articu.. ait sanct.
+            <lb ed="#V" n="32"/>Thom. aliud dicit de formali &amp; aliud de
+            ma<lb ed="#V" n="33" break="no"/>teri ali: formale enim est propositum nunquam
+            <lb ed="#V" n="34"/>experiendi Ventreum actum corrupeionis, quod
+            <lb ed="#V" n="35"/>quidem perditut per contrarium propositum
+            <lb ed="#V" n="36"/>ctiam studiosum. Quare si puella moreretur
+            <lb ed="#V" n="37"/>in proposito nubendi, non esset virgo, imo
+            sor<lb ed="#V" n="38" break="no"/>san laurcola vrrgmnitat s non donantur in
+            cae<lb ed="#V" n="39" break="no"/>lo, nisi qui virginitatis voto confirmarunt. Vir
+            <lb ed="#V" n="40"/>giniras ergo quando per solum propositum
+            <lb ed="#V" n="41"/>con rar um corrupitur recuperabilis est per
+            <lb ed="#V" n="42"/>poenitentiam, vt virgo, quae stuprum habet in
+            <lb ed="#V" n="43"/>proposito, fi ante experientiam eam
+            poeni<lb ed="#V" n="44" break="no"/>teat, virgo permanet. Materiale autem
+            vir<lb ed="#V" n="45" break="no"/>ginitatis est in experienua voluntariae
+            venc<lb ed="#V" n="46" break="no"/>ris. Et qui semel veneream voluptatem
+            ex<lb ed="#V" n="47" break="no"/>pertus est, non potest non fuisse expertum.
+            Vn<lb ed="#V" n="48" break="no"/>de Hierouym. super eisdem verbis Amos, Cum
+            <lb ed="#V" n="49"/>Deus, inquit, omnta possit, de corrupta
+            fa<lb ed="#V" n="50" break="no"/>cere virginem non ptest.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2478">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Circa hanc vero solutionem &amp; secundam
+            <lb ed="#V" n="52"/>conclusionem notanda est Gregoriana
+            conso<lb ed="#V" n="53" break="no"/>latio, quod qui ir recuperabilia damna
+            inno<lb ed="#V" n="54" break="no"/>centx, virginitatis, aut aliorum' honorum
+            <lb ed="#V" n="55"/>per insamia crimina incurterunt, possunt &amp; de
+            <lb ed="#V" n="56"/>bent cumulatissimis virtutum officijs
+            Magda<lb ed="#V" n="57" break="no"/>lenam imitati, &amp; Dauidem at que alios
+            poeniten<lb ed="#V" n="58" break="no"/>tes etrata repensare, vt suam ab oculis populi
+            <lb ed="#V" n="59"/>infamiam abstergant, vt in die iudicij charitas
+            <lb ed="#V" n="60"/>illis multitudinem peccatorum operiat, &amp;
+            cla<lb ed="#V" n="61" break="no"/>tissima poenitentiae virtus perinde illa
+            conte<lb ed="#V" n="62" break="no"/>gat, ac si nunquam fuissent
+            commissa<lb ed="#V" n="63" break="no"/>Secundo arguitur. Hieronymus ait.
+            Qui<lb ed="#V" n="64" break="no"/>cunque dignitatem diuini gradus non
+            culto<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>diunt contenti fiant animam saluare, reuerti
+            <lb ed="#V" n="66"/>enim in pristinum gradum difficile est,
+            can<lb ed="#V" n="67" break="no"/>Quicunque. ditt. 50. &amp; Innocentius papa can.
+            <lb ed="#V" n="68"/>Canones, addit, quod apud Nicaeam
+            constitu<lb ed="#V" n="69" break="no"/>ti canones poenitentes etiam ab infimis officijs
+            <lb ed="#V" n="70"/>clericorum excludunt: ergo poenitentia
+            pristi<lb ed="#V" n="71" break="no"/>nam dignitatem non restuuit. Ad
+            Hierony<lb ed="#V" n="72" break="no"/>mum respondetur, quod non reputat
+            impossi<lb ed="#V" n="73" break="no"/>bile, sed solum difficile pristinum gradum
+            re<lb ed="#V" n="74" break="no"/>cuperare, quod ar. praecedenti satis expositum
+            <lb ed="#V" n="75"/>est. Ad Innocentium vero respondetur
+            autori<lb ed="#V" n="76" break="no"/>tate Augustini ad Bonifacium can. Vt
+            consti<lb ed="#V" n="77" break="no"/>tueretur. eadem distinct. vbi ait, Vt
+            constitue<lb ed="#V" n="78" break="no"/>retur in ecclesia ne quisquam post alicuius
+            eri<lb ed="#V" n="79" break="no"/>minis poenitentiam clericatum accipiat, vel in
+            <lb ed="#V" n="80"/>clericatu maneat, non desperatione
+            indulgen<lb ed="#V" n="81" break="no"/>tiae, sed rigore factum est disciplinz,
+            alio<lb ed="#V" n="82" break="no"/>qui contra claues ecclesiae datas ditputabitur,
+            <lb ed="#V" n="83"/>de quibus dictum est, Quaecunque solueritis
+            <lb ed="#V" n="84"/>in terra, soluta erunt &amp; in caelo. Et postea
+            <lb ed="#V" n="85"/>subdit. Nam &amp; Sanctus Dauid de criminibus
+            <lb ed="#V" n="86"/>mortiferis egit poenitent am, &amp; tamen in
+            ho<lb ed="#V" n="87" break="no"/>nore suo perstitit: &amp; Beatum Petrum, quando
+            <lb ed="#V" n="88"/>amarissimas lachrymas fudit, vtique
+            Domi<lb ed="#V" n="89" break="no"/>num negasse poenituit, &amp; tamen apostolus
+            per<lb ed="#V" n="90" break="no"/>mansit, sed non ideo putanda est superuacua
+            <lb ed="#V" n="91"/>posteriorum doctorum diligentia, qui vbi
+            sa<lb ed="#V" n="92" break="no"/>Iutinihil detrahebatur, humilitati aliquid
+            ad<lb ed="#V" n="93" break="no"/>diderunt ( scilicet, negando etiam
+            poenitenti<lb ed="#V" n="94" break="no"/>bus honores priscos) experti, inquit, vt credo
+            <lb ed="#V" n="95"/>aliquorum fictas per affectatas honorum
+            po<lb ed="#V" n="96" break="no"/>tent ias. Et idem legitur ead. dist. can. Bene
+            va<lb ed="#V" n="97" break="no"/>let.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2585">
+            Tertio arguitur. Ante peccatum potest
+            <lb ed="#V" n="98"/>aliquis ad maiorem gradum ascendere, non
+            <lb ed="#V" n="99"/>autem hoc post peccatum conceditur poenitenti:
+            <lb ed="#V" n="100"/>legitur entm Ezechiel. 44. Leuitae qui
+            recesse<lb ed="#V" n="101" break="no"/>runt a me nunquam appropinquabunt mihi,
+            <lb ed="#V" n="102"/>vt sacerdotio fungantur. Vnde ead. dist. 50.
+            <lb ed="#V" n="103"/>can. Hi qui. ex concilio Hilerdensi legitur, Hi,
+            <lb ed="#V" n="104"/>qui sancto altari deseruiunt si subito in flenda
+            <lb ed="#V" n="105"/>carnis fragilitate corruerint, &amp; Domino
+            respi<lb ed="#V" n="106" break="no"/>ciente digne poenituerint, officiorum suorum
+            <lb ed="#V" n="107"/>sic loca recipiant, vt non possint ad altiora
+            <lb ed="#V" n="108"/>officia vlterius promoueri: non ergo
+            poeni<lb ed="#V" n="109" break="no"/>tens in pristinam regreditur dignitatem.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2615">
+            Re<lb ed="#V" n="110" break="no"/>spondetur, illud intelligi de illis, qui
+            publi<lb ed="#V" n="111" break="no"/>cam agunt &amp; solennem poenitentiam: nam
+            Pe<lb ed="#V" n="112" break="no"/>trus post negationem Christi pastor ouium sa
+            <lb ed="#V" n="113"/>ctus est, vt patet Ioan. vlt. Vbi etiam
+            Chryso<lb ed="#V" n="114" break="no"/>stomus dicit, quod Petrus post negationem,
+            <lb ed="#V" n="115"/>&amp; poenitentiam ostendit se habere maiorem
+            <lb ed="#V" n="116"/>fiduciam ad Christum. Qui enim in coena non
+            <lb ed="#V" n="117"/>audebat interrogare, &amp; loanni
+            interrogatio<lb ed="#V" n="118" break="no"/>nem commisit, huic postea &amp; praepositura
+            fta<lb ed="#V" n="119" break="no"/>trum credita est: &amp; non solum non
+            com<lb ed="#V" n="120" break="no"/>mittit alteri interrogare quae ad
+            ip<lb ed="#V" n="121" break="no"/>sum pertinent, sed de reliquo
+            <lb ed="#V" n="122"/>ipse pro Ioanne
+            magi<lb ed="#V" n="123" break="no"/>strum interrogat.
+            Di<lb ed="#V" n="124" break="no"/>cens, scilicet,
+            <lb ed="#V" n="125"/>Hic autem
+            <lb ed="#V" n="126"/>quidem
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3b3wr-Dd1e2655">
+          <head xml:id="ddsliv-a3b3wr-Hd1e2657">Articulus 4</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e2659" type="question-title">Utrum opera virtutum in caritate facta possint mortificari</head>
+          <p xml:id="ddsliv-a3b3wr-d1e2662">
+            <pb ed="#V" n="293-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS, IIII.
+            <lb ed="#V" n="2"/>Vtrum opera virtutum in charutat sasta
+            <lb ed="#V" n="3"/>possint mortificari.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2675">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> Est restitutionem habituum
+            <lb ed="#V" n="5"/>gratiae, &amp; virtutum, sequitur
+            <lb ed="#V" n="6"/>de actibus, &amp; operibus
+            ea<lb ed="#V" n="7" break="no"/>rundem virtutum, &amp; primum
+            <lb ed="#V" n="8"/>vtrum mortificari possint.
+            <lb ed="#V" n="9"/>Ad quod S. Thom. respondet
+            <lb ed="#V" n="10"/>hac conclusione. Opera in
+            <lb ed="#V" n="11"/>charitate facta mortificari
+            <lb ed="#V" n="12"/>dicuntur per sequens mortale peccatum.
+            Pro<lb ed="#V" n="13" break="no"/>batur ex illo Ezech. 1o. Si auerterit se iustus a
+            <lb ed="#V" n="14"/>iustitia sua, omnes iustitiae eius, quas fecerat, non
+            <lb ed="#V" n="15"/>recordabuntur. Et confirmatur ratione. Res
+            vi<lb ed="#V" n="16" break="no"/>ua per mortem perdit operationem vitae:
+            er<lb ed="#V" n="17" break="no"/>go per analogiam res mortificari dicuntur,
+            quan<lb ed="#V" n="18" break="no"/>do a suo proprio effectu, vel operatione
+            impe<lb ed="#V" n="19" break="no"/>diuntur: effectus autem operum studiosorum,
+            <lb ed="#V" n="20"/>quae in charitate fiunt, est perducereo ad vitam
+            <lb ed="#V" n="21"/>aeternam: cum ergo hanc virtutem habeant
+            <lb ed="#V" n="22"/>ex gratia, quae per mortale peccatum
+            tolli<lb ed="#V" n="23" break="no"/>tur, fit vt per idem peccatum eadem opera
+            <lb ed="#V" n="24"/>mortificentur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2724">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio verissima est eademque; claristima,
+            <lb ed="#V" n="26"/>circa quam adnotandum est, moralia opera
+            <lb ed="#V" n="27"/>in triplici esse differentia Alia enim sunt viua,
+            <lb ed="#V" n="28"/>vt quae ex gratia &amp; charitate dimanant. Alia
+            <lb ed="#V" n="29"/>vero mortua apud Deum, vt cuncta quae fiunt
+            <lb ed="#V" n="30"/>in peccato mortali: nam vita animae sola
+            gratia<lb ed="#V" n="31" break="no"/>tia &amp; charitas est. Quare quae ex illo fonte non
+            <lb ed="#V" n="32"/>manant, licent esse possint moraliter bona,
+            nul<lb ed="#V" n="33" break="no"/>lius tamen meriti sunt apud Deum. De sola enim
+            <lb ed="#V" n="34"/>fide charitate informata dixit Christus
+            Ioan<lb ed="#V" n="35" break="no"/>4. Viet in eo fons aquae salientis in vitam
+            aeter<lb ed="#V" n="36" break="no"/>nam. Videant ergo miseri in peccato iacentes
+            <lb ed="#V" n="37"/>quantam faciant iacturam temporis, &amp; vitae, quam
+            <lb ed="#V" n="38"/>diuinitus in hoc solum receperunt, vt
+            iugibus<lb ed="#V" n="39" break="no"/>officijs singulis momentis. gratiam sibi apud
+            <lb ed="#V" n="40"/>Deum &amp; gloriam accumularent. Alia denique
+            <lb ed="#V" n="41"/>sunt opera, quae viua quidem prodierunt, sed
+            ta<lb ed="#V" n="42" break="no"/>men per peccatum sunt mortificata.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2768">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguit primo loco Sancti Thomae Quod non
+            <lb ed="#V" n="44"/>est, immutari non potest, atque adeo nec
+            mor<lb ed="#V" n="45" break="no"/>tificari, quod sonat mutationem de vita in
+            mor<lb ed="#V" n="46" break="no"/>tem: sed opera virtutum postquam facta sunt
+            <lb ed="#V" n="47"/>non permanent: ergo non mortificantur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2782">
+            Re<lb ed="#V" n="48" break="no"/>spondetur, quod sicut peccata postquam transierunt
+            <lb ed="#V" n="49"/>actu manent reatu: ita opera virtutum manent
+            <lb ed="#V" n="50"/>in merito apud Deum. Et hac ratione, quia
+            ho<lb ed="#V" n="51" break="no"/>mo per peccatum indignum se praebet illo
+            prae<lb ed="#V" n="52" break="no"/>mio dicuntur mortifica
+            ri<lb ed="#V" n="53" break="no"/>Secundo arguitur. Per opera charitatis
+            ho<lb ed="#V" n="54" break="no"/>mo meretur vitam aeternam: sed subtrahere
+            <lb ed="#V" n="55"/>mercedem merenti est iniustitia, quae non
+            ca<lb ed="#V" n="56" break="no"/>dit in Deum: ergo per nullum peccatum illa
+            <lb ed="#V" n="57"/>ratione mortificantur, vt fraudentur suo
+            prae<lb ed="#V" n="58" break="no"/>mio. Memini me Romae offendisse quendam
+            <lb ed="#V" n="59"/>theologiae, vt aiebat, studiosum, qui isto
+            argu<lb ed="#V" n="60" break="no"/>mento vincebatur nulla opera bona manere
+            <lb ed="#V" n="61"/>apud Deum sine praemio, qui ideo illa tenebatur
+            <lb ed="#V" n="62"/>phantastica opinione, quod quicunque de hac vita
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="63"/>decedit, sicut igne in purgatorio debet
+            omni<lb ed="#V" n="64" break="no"/>no expurgari antequam in coelum euole: ita si
+            <lb ed="#V" n="65"/>ad tartara est descensurus in aliquo loco
+            reserua<lb ed="#V" n="66" break="no"/>tur, vbi prius vniuersorum bonorum operum
+            prae<lb ed="#V" n="67" break="no"/>mia recipiat. Adeo modicus illud dictum
+            retine<lb ed="#V" n="68" break="no"/>bat, Nullum est bonum, quod non praemiet, nec ma
+            <lb ed="#V" n="69"/>Ium quod non puniat: alioqui, Deus esset
+            iniu<lb ed="#V" n="70" break="no"/>stus Iudicabat ergo iste de iustitia inter Deum
+            <lb ed="#V" n="71"/>&amp; homines perinde ac de illa, quae est inter
+            ho<lb ed="#V" n="72" break="no"/>mines, cum tamen plus distent, quam caelum a terra.
+            <lb ed="#V" n="73"/>Nam in politia humana: ga homo homini
+            po<lb ed="#V" n="74" break="no"/>test ex se ipso quippiam tribuere, restat alter
+            sim<lb ed="#V" n="75" break="no"/>pliciter debitor. Quare si mercenarius locauit
+            <lb ed="#V" n="76"/>suas operas apud quempiam, quamuis nullatenus
+            <lb ed="#V" n="77"/>sit ei amicus, manet nihilominus dignus
+            mer<lb ed="#V" n="78" break="no"/>cede sua: quia iustitia ab amicitia non pendet.
+            <lb ed="#V" n="79"/>Tamen quia nulla creatura ex se &amp; suis
+            natu<lb ed="#V" n="80" break="no"/>ralibus viribus quippiam potest Deo reddere,
+            <lb ed="#V" n="81"/>quod sit apud ipsum praemio aeterno dignum,
+            <lb ed="#V" n="82"/>iuxta illud primae Ioan. 4. Quis prior dedit
+            il<lb ed="#V" n="83" break="no"/>li, &amp; retribuetur ei? sed omne meritum operum
+            <lb ed="#V" n="84"/>fundatur in personae dignitate apud ipsum, quae
+            <lb ed="#V" n="85"/>quidem dignitas ex mera gratia Dei pendet, per
+            <lb ed="#V" n="86"/>quam homo Dei membrum efficitur, inde fit
+            <lb ed="#V" n="87"/>vt peccatori nullum fiat ius reliquum illius
+            <lb ed="#V" n="88"/>prgmij aeterni apud Deum: imo cum per
+            pecca<lb ed="#V" n="89" break="no"/>tum indignum se fecerit illo, nulla fit ei
+            iniu<lb ed="#V" n="90" break="no"/>stitia: imo est summa iustitia, vt illo priuetur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2880">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Sed ais. Deberent ergo dici illa opera
+            mor<lb ed="#V" n="92" break="no"/>tua, &amp; non mortificata: quandoquidem
+            mot<lb ed="#V" n="93" break="no"/>tali peccato delentur. Respondetur quod
+            pec<lb ed="#V" n="94" break="no"/>catum dicitur mortale respectu vitae gratiae,
+            <lb ed="#V" n="95"/>quam tollit. non tamen respectu gloriae
+            simpli<lb ed="#V" n="96" break="no"/>citer, nisi sit finale: nam mors spiritualis
+            ho<lb ed="#V" n="97" break="no"/>minis simpliciter est damnatio. Et ideo resp
+            e<lb ed="#V" n="98" break="no"/>ctu gratiae potius dicitur morbus, quam mors.
+            <lb ed="#V" n="99"/>Et eadem ratione opera bona dicuntur, non
+            <lb ed="#V" n="100"/>mortua, vt illa, quae nunquam habuerunt vitam,
+            <lb ed="#V" n="101"/>sed mortificata, hoc est suspensa, queusqs
+            ho<lb ed="#V" n="102" break="no"/>mo per gratiam, quae radix eorum suit, dignus
+            <lb ed="#V" n="103"/>fiat eorum praemio. Tertio arguitur. Fortius
+            <lb ed="#V" n="104"/>a debiliori non corrumpitur: sed opera
+            chari<lb ed="#V" n="105" break="no"/>tatis sunt fortiora quibuslibet peccatis, iuxta
+            <lb ed="#V" n="106"/>illud Prouerb. 16. Vniuersa delicta operit
+            cha<lb ed="#V" n="107" break="no"/>ritas: ergo non mortificantur per peccata.
+            Re<lb ed="#V" n="108" break="no"/>spondet, eiusmodi mortificationem non euenire,
+            <lb ed="#V" n="109"/>aut ex debilitate charitatis, aut ex fortitudine
+            <lb ed="#V" n="110"/>peccati, sed ex libertate voluntatis, quae a bono
+            <lb ed="#V" n="111"/>potest in malum deflecti.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3b3wr-Dd1e2930">
+          <head xml:id="ddsliv-a3b3wr-Hd1e2932">Articulus 5</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e2934" type="question-title">Utrum opera per peccatum mortificata per poenitentiam reviviscant</head>
+          <p xml:id="ddsliv-a3b3wr-d1e2937">
+            <lb ed="#V" n="112"/>ARTICVLVS. V.
+            <lb ed="#V" n="113"/>Utrum opera per peccatum mortificata per
+            poeniten<lb ed="#V" n="114" break="no"/>tiam reuiusscant,
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e2946">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="initial"/> I virtutum officia per peccatum
+            <lb ed="#V" n="116"/>mortificantur, congruum est quae
+            <lb ed="#V" n="117"/>rere, vtrum per poenitentiam
+            reui<lb ed="#V" n="118" break="no"/>uiscant. Non enim defuerunt, qui
+            <lb ed="#V" n="119"/>hanc potestatem virtuti
+            poeniten<lb ed="#V" n="120" break="no"/>tiae denegarent, propter illam rationem, quod
+            <lb ed="#V" n="121"/>postquam transierunt, non permanent, vt
+            mu<lb ed="#V" n="122" break="no"/>tari possint contra quos statuitur conclusio.
+            <lb ed="#V" n="123"/>Opera mortificata per pgnitentiam reuiuilcunt.
+            <pb ed="#V" n="294-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Probatur ratione, quia illa opera non habent
+            <lb ed="#V" n="2"/>vim perducendi in vitam rternam(in quo
+            eo<lb ed="#V" n="3" break="no"/>rum vita consistit) solum secundum quod adtu
+            <lb ed="#V" n="4"/>existunt: verum postquam esse desinunt,
+            qua<lb ed="#V" n="5" break="no"/>tenus remanent in acceptatione diuma-hac
+            au<lb ed="#V" n="6" break="no"/>tem ratione quantum est ex parte ipsorum
+            sem<lb ed="#V" n="7" break="no"/>per remanent etiam postquam per peccatum
+            <lb ed="#V" n="8"/>mortificantur: quia semper Deus illa opera,
+            <lb ed="#V" n="9"/>prout facta fuerant, acceptat, eo quod voluntas
+            <lb ed="#V" n="10"/>eius nunquam mutatur, sed homo est qui
+            mu<lb ed="#V" n="11" break="no"/>tatur Quare &amp; sancti, etiam si non viuificaren
+            <lb ed="#V" n="12"/>tur, de illis alienis operibus bene factis semper
+            <lb ed="#V" n="13"/>gaudebunt ec, quod in honore &amp; cultum Dei
+            fue<lb ed="#V" n="14" break="no"/>rint facta. Et nhoc sensu accipitur illud
+            A<lb ed="#V" n="15" break="no"/>pocalyp. 2. Tene quod habes, ne alius accipiat
+            <lb ed="#V" n="16"/>coronam tuam. Oaudebunt inquam
+            acciden<lb ed="#V" n="17" break="no"/>tali gaudio. Quapropter simpliciter nulla
+            bo<lb ed="#V" n="18" break="no"/>na opera pereunt et am si facienti non
+            remune<lb ed="#V" n="19" break="no"/>rentur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3015">
+            Quod autem peccatori illa non sint ad
+            <lb ed="#V" n="20"/>'vitam aeternam efficacia solum est propter
+            im<lb ed="#V" n="21" break="no"/>pedimentum suae indionitatis. Hoc vero
+            tolli<lb ed="#V" n="22" break="no"/>tur per poenitentiam per quam peccatum
+            ex<lb ed="#V" n="23" break="no"/>pungitur. Fit ergo consequens, vt per
+            poeni<lb ed="#V" n="24" break="no"/>tentiam efficaciam suam recuperent perducen
+            <lb ed="#V" n="25"/>di poenitentem in vitam aeternam.
+            Conclusio<lb ed="#V" n="26" break="no"/>nem hanc satis art. 2. elucidauimus, quare non
+            <lb ed="#V" n="27"/>aliud est notandum, quam quod conclusio haec
+            <lb ed="#V" n="28"/>adeo est certa, vt temerarium in primis esset
+            il<lb ed="#V" n="29" break="no"/>lam negare: nempe contra Theologorum
+            tur<lb ed="#V" n="30" break="no"/>mam in 4. distin. 14. &amp; 22. Imo quamuis non sit
+            <lb ed="#V" n="31"/>in sacra pagina expressa, sunt tamen
+            testimo<lb ed="#V" n="32" break="no"/>nia, quibus cortoboratur, &amp; praeterea patrum
+            <lb ed="#V" n="33"/>fanctiones. Illud enim Ezech. 18. In
+            quacun<lb ed="#V" n="34" break="no"/>que hora impius egerit poenitentiam, iniquita
+            <lb ed="#V" n="35"/>tum eius non recordabor &amp;33. Impietas
+            im<lb ed="#V" n="36" break="no"/>pij non nocebit ei: licet ad hteram
+            intelligan<lb ed="#V" n="37" break="no"/>tur, quod non erunt in memoria Dei, nec
+            noce<lb ed="#V" n="38" break="no"/>bunt ad condemnationem, Et ideo D. Thom.
+            <lb ed="#V" n="39"/>ad hoc propositum illud non adduxit,
+            nihilo<lb ed="#V" n="40" break="no"/>minus nonnullam vim habet ad probandum,
+            <lb ed="#V" n="41"/>quod si poenitentia sit perfecta, reducit
+            homi<lb ed="#V" n="42" break="no"/>nem ad statum pristinum, atque adeo si sit
+            re<lb ed="#V" n="43" break="no"/>missior, reducet illum in partem. Textus
+            au<lb ed="#V" n="44" break="no"/>» tem hic allegatus Iohelis 2. Reddam vobis an
+            <lb ed="#V" n="45"/>nos, quos comedit locusta &amp; bruchus, non
+            in<lb ed="#V" n="46" break="no"/>telligitur nisi de restitutione bonorum
+            tempo<lb ed="#V" n="47" break="no"/>ralium. Sed glossa est, quae id ad
+            restitutio<lb ed="#V" n="48" break="no"/>nem bonorum spiritualium transfert. Et
+            quan<lb ed="#V" n="49" break="no"/>uis symbolica, &amp; metaphorica theologia, vt
+            <lb ed="#V" n="50"/>ait Augustinus non habent tantam vim arguendi,
+            <lb ed="#V" n="51"/>nihilominus est optima similitudo. Et pariter
+            <lb ed="#V" n="52"/>est glossa Leuit. 7. supra citata, quae ait per
+            poe<lb ed="#V" n="53" break="no"/>nitentiam restituit hominem in statum
+            pristi<lb ed="#V" n="54" break="no"/>num. Accedit &amp; locus ad Hebrae. 6. Vbi post
+            <lb ed="#V" n="55"/>obiurgationem, qua Apostolus Hebreis
+            impro<lb ed="#V" n="56" break="no"/>perauerat suam ingratitudinem in Deum,
+            sub<lb ed="#V" n="57" break="no"/>dit Confidimus autem de vobis fratres
+            melio<lb ed="#V" n="58" break="no"/>ra: noh enim iniustus est Deus, vt obliuiscatur
+            <lb ed="#V" n="59"/>operis vestri, &amp; laboris &amp; dilectionis vestrae,
+            <lb ed="#V" n="60"/>quam ostendistis in sanctos, &amp;c. Quem locum
+            <lb ed="#V" n="61"/>tum Anselmus &amp; Theophilactus, tum praesertim
+            <lb ed="#V" n="62"/>Gregorius, qui refertur de poenit. distin. 4 can.
+            <lb ed="#V" n="63"/>Intermittentes. de operibus mortificatis per
+            <lb ed="#V" n="64"/>peccatum, quae per poenitentiam reuiuiseunt,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>exponunt. Ait enim Gregorius quod sicut priora
+            <lb ed="#V" n="66"/>bona opera per peccatum fiunt irrita: ita per
+            <lb ed="#V" n="67"/>poenitentiam reuiuiscunt. Et Aug. ad
+            Macedo<lb ed="#V" n="68" break="no"/>nium ait, quod Deus non minus tribuit
+            poeniten<lb ed="#V" n="69" break="no"/>tibus quam antea tribuerat munera vitae &amp;
+            sa<lb ed="#V" n="70" break="no"/>lutis. Et semper intellipi o, si sit summa. Atque
+            <lb ed="#V" n="71"/>ad idem facit illud, quod refertur de poenit.
+            <lb ed="#V" n="72"/>dist. 3. can. Pium. ex lib. de vera &amp; falsa
+            poeni<lb ed="#V" n="73" break="no"/>tentia c. 14-vbi ait. Pium est credere, &amp; nostra
+            <lb ed="#V" n="74"/>fides hoc expostulat, vt cum gratia Christi
+            <lb ed="#V" n="75"/>destruxerit mala priora in homine, etiam
+            re<lb ed="#V" n="76" break="no"/>muneret bona. Et can. Talis. ead. dist. ait
+            Chry<lb ed="#V" n="77" break="no"/>sost. quod Deus suscipit poenitentiam, &amp; fac t
+            om<lb ed="#V" n="78" break="no"/>nia qua enus ad priorem reuocet statum. Cui
+            <lb ed="#V" n="79"/>consonat &amp; illud supra citatum Ambrosij, quod
+            <lb ed="#V" n="80"/>poenitentia res optima est, quae omnes defectus
+            <lb ed="#V" n="81"/>reuocat ad perfectum. Non ergo solum te
+            me<lb ed="#V" n="82" break="no"/>rarium, verum &amp; erroneum esse negare
+            morti<lb ed="#V" n="83" break="no"/>ficata opera reuiuiscere In quo autem gradu
+            <lb ed="#V" n="84"/>reuiuiscant, di putatio est doctorum, quam
+            sa<lb ed="#V" n="85" break="no"/>tis luperque ar. 2. ventilasse credimus, &amp; fortasse
+            <lb ed="#V" n="86"/>satis clare conclusisse.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3166">
+            Primum argumentum
+            <lb ed="#V" n="87"/>scilicet t'ho. rem magis clarificat Arguit enim.
+            Si<lb ed="#V" n="88" break="no"/>cuti per sublequeutem poen tentiam
+            remittun<lb ed="#V" n="89" break="no"/>tur peccata praeterita, ita per peccatum
+            subse<lb ed="#V" n="90" break="no"/>quens mortificantur opera prius sact a in
+            cha<lb ed="#V" n="91" break="no"/>ritate: sed peccata per poenitentiam dimissa
+            <lb ed="#V" n="92"/>nunquam redeunt secundum se, vt. q.
+            praeceden<lb ed="#V" n="93" break="no"/>ti didum est: ergo neque opera mortificata re
+            <lb ed="#V" n="94"/>uiuiseunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3186">
+            Respondetur ad maiorem plurimum
+            <lb ed="#V" n="95"/>interesse discrim nis: nam peccata pet
+            poeni<lb ed="#V" n="96" break="no"/>tentiam secundum se abolentur, ita scilicet vt Deo
+            <lb ed="#V" n="97"/>indulgeute nil vlterius ex eis inducaeur, aut
+            <lb ed="#V" n="98"/>reatus, sed hoc solum, quod peccatum
+            sequen<lb ed="#V" n="99" break="no"/>inde contrahat ingratitudinem. Sed tamen
+            o<lb ed="#V" n="100" break="no"/>pera charitatis per peccatum non sic prorsus
+            <lb ed="#V" n="101"/>coram Deo abolentur, quin vero in eius
+            accep<lb ed="#V" n="102" break="no"/>tationem secundum se manent, impedita tamen
+            <lb ed="#V" n="103"/>per peccatum hominis, quo ideo ex parte
+            ip<lb ed="#V" n="104" break="no"/>lius hominis sublato, peus ex parte sua id
+            im<lb ed="#V" n="105" break="no"/>plet, quod opera merebantur vel in partem, vt
+            <lb ed="#V" n="106"/>expositum elt. Et eodem modo soluitur
+            se<lb ed="#V" n="107" break="no"/>cundum argumentum quod est. Opera
+            mortifi<lb ed="#V" n="108" break="no"/>cantur ad similitudinem animalis, quod
+            simpli<lb ed="#V" n="109" break="no"/>aeiter moritur: ergo sicut illud non viuificatur,
+            <lb ed="#V" n="110"/>ita neque illa opera. Negatur, finquam, quod
+            <lb ed="#V" n="111"/>per se perinde mortificentut vt animal, sed
+            im<lb ed="#V" n="112" break="no"/>pediuntur ex parte hominis. Tertio tandem
+            <lb ed="#V" n="113"/>arguitur. Opera bona merentur gloriam
+            secun<lb ed="#V" n="114" break="no"/>dam quantitatem gratiae &amp; charitatis: sed
+            quan<lb ed="#V" n="115" break="no"/>doque homo per poenitentiam resuroit in
+            mi<lb ed="#V" n="116" break="no"/>nori gratia, &amp; charitate: ergo tunc non
+            simpli<lb ed="#V" n="117" break="no"/>citer reuiuiscunt.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3238">
+            Respondetur, quod ille, qui
+            <lb ed="#V" n="118"/>per poenitentiam resurgit in minori charitate
+            <lb ed="#V" n="119"/>consequetur quidem praemium essentiale
+            secun<lb ed="#V" n="120" break="no"/>dum quantitatem charitatis, in qua inuenitur:
+            <lb ed="#V" n="121"/>habebit tamen de operibus in charitate factis
+            <lb ed="#V" n="122"/>maius gaudium quam de operibus, quae ln
+            se<lb ed="#V" n="123" break="no"/>cunda fecit. Haec verba sunt, quibus nonnulli
+            <lb ed="#V" n="124"/>putant sententiam Sancti Thomae esse, quod resurgens
+            <lb ed="#V" n="125"/>nunquam resurgit nisi ad tantam adaequate gratia
+            <lb ed="#V" n="126"/>tiam, quanta est contritio: ita vt ratione
+            viui<lb ed="#V" n="127" break="no"/>ficatorum bonorum operum nullum habeat
+            <lb ed="#V" n="128"/>homo essentiale praemium in caelo, sed tantum
+            <pb ed="#V" n="294-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>accidentale gaudium.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3271">
+            At vero S. Thom. id
+            mi<lb ed="#V" n="2" break="no"/>nime insinuat, imo cum restricte loquatur. s. 9
+            <lb ed="#V" n="3"/>cum homo resurgit in minori gratia, non con
+            <lb ed="#V" n="4"/>sequetur essentiale praemium propter opera
+            <lb ed="#V" n="5"/>morcificata, docet quod quando resurgit in gratia
+            <lb ed="#V" n="6"/>equali vel maiori, habebit essentiale praemium
+            <lb ed="#V" n="7"/>propter illam: videlicet, dum poenitentia
+            fue<lb ed="#V" n="8" break="no"/>rit perfecta. Ex quo infertur, quod si fuerit minus
+            <lb ed="#V" n="9"/>perfecta, habet in proportione aliquid etiam
+            <lb ed="#V" n="10"/>praemii essentialis virtute illorum. Solum ergo
+            <lb ed="#V" n="11"/>ait, quod tunc non habebit ad eundem pradum
+            <lb ed="#V" n="12"/>praemium essentiale, quod illis respondebat.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3297">
+            <lb ed="#V" n="13"/>Neque vero ait, quod solum habebit de illis
+            viuifi<lb ed="#V" n="14" break="no"/>catis gaudium accidentale, sed comparat
+            gau<lb ed="#V" n="15" break="no"/>dium accidentale illorum ad accidentale
+            alio<lb ed="#V" n="16" break="no"/>rum secundae charitatis, quae nunquam fuerunt
+            <lb ed="#V" n="17"/>mortificata, dicens, quod illud prius erit maius,
+            <lb ed="#V" n="18"/>propterea quod magis gratis per remissionem
+            obti<lb ed="#V" n="19" break="no"/>nebit praemium essentiale illorum, cuius fuerat
+            <lb ed="#V" n="20"/>factus indignus, quam praemium aliorum
+            ope<lb ed="#V" n="21" break="no"/>rum, quae nunquam fuerunt mortificata.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3b3wr-Dd1e3320">
+          <head xml:id="ddsliv-a3b3wr-Hd1e3322">Articulus 6</head>
+          <head xml:id="ddsliv-a3b3wr-Hd1e3324" type="question-title">Utrum per poenitentiam subsequentem opera etiam mortua vivificentur</head>
+          <p xml:id="ddsliv-a3b3wr-d1e3327">
+            <lb ed="#V" n="22"/>ARTICVLVS. VI.
+            <lb ed="#V" n="23"/>Vtrun per poenitentiam subsequentem opera ctiam
+            <lb ed="#V" n="24"/>mortua vimificentur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3336">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="initial"/> Vanuis de operibus mortuis nulla
+            <lb ed="#V" n="26"/>appareat ambiguitas, existit tamen
+            <lb ed="#V" n="27"/>nonnulla, vtrum possunt
+            viuifica<lb ed="#V" n="28" break="no"/>ri. Ad quod praemissa
+            distinctio<lb ed="#V" n="29" break="no"/>ne, duabus conclusionibus
+            respon<lb ed="#V" n="30" break="no"/>detur. Opus aliquod dupliciter dicitur
+            mor<lb ed="#V" n="31" break="no"/>tuum. Vno modo effectiue: quia scilicet est
+            cau<lb ed="#V" n="32" break="no"/>sa mortis animae, &amp; secundum hoc omnia
+            pec<lb ed="#V" n="33" break="no"/>cata mortalia sunt opera mortua, iuxta illud
+            <lb ed="#V" n="34"/>ad Hebrae. 9. Sanguis Christi emundauit
+            con<lb ed="#V" n="35" break="no"/>scientias nostras ab operibus mortuis. Et de
+            <lb ed="#V" n="36"/>istis statuitur prima conclusio. Huiusmodi
+            o<lb ed="#V" n="37" break="no"/>pera, id est, peccata mortalia, non possunt per
+            <lb ed="#V" n="38"/>poenitentiam viuificari, sed potius, per ipsam
+            <lb ed="#V" n="39"/>abolentur, secundum illud ad Hebr. 6. Non
+            <lb ed="#V" n="40"/>tursus iacientes fundamentum poenitentiae in
+            <lb ed="#V" n="41"/>operibus mortuis. Et ratio est manifesta, quia
+            <lb ed="#V" n="42"/>peccata non solum non emanant ex fonte
+            vi<lb ed="#V" n="43" break="no"/>tae, quod est gratia, verum e rebellione
+            aduer<lb ed="#V" n="44" break="no"/>sus Deum, quae est vitae contraria. Sed altero
+            <lb ed="#V" n="45"/>modo opera dicuntur mortua priuatiue: quia
+            <lb ed="#V" n="46"/>scilicet carent spirituali vita: quae ex
+            charita<lb ed="#V" n="47" break="no"/>te pullulat, per quam anima Deo coniuncta
+            spi<lb ed="#V" n="48" break="no"/>ritualiter viuit, sicut corpus per animam. Atque
+            <lb ed="#V" n="49"/>hoc pacto fides, quae est sine charitate dicitur
+            <lb ed="#V" n="50"/>mortua, secundum illud Iacobi. 2. Fides sinc
+            o<lb ed="#V" n="51" break="no"/>peribus mortua est. Et per hunc modum
+            om<lb ed="#V" n="52" break="no"/>nia opera, quae sunt bona e genere, si sine
+            chari<lb ed="#V" n="53" break="no"/>tate fiant, dicuntur mortua, licet sint moraliter
+            <lb ed="#V" n="54"/>bona. Sunt, inquam mortua: quia non
+            procc<lb ed="#V" n="55" break="no"/>dunt ex principio vitae, sicut si dicamus sonum
+            <lb ed="#V" n="56"/>citharae vocem mortuam. De ijs ergo
+            subiungi<lb ed="#V" n="57" break="no"/>tur secunda conclusio, quod &amp; opera huius
+            ge<lb ed="#V" n="58" break="no"/>neris mortua impossibile est, vt per poenitentiam
+            <lb ed="#V" n="59"/>fiant viua. Probatur, quia differentia mortis, &amp;
+            <lb ed="#V" n="60"/>vitae simmitur a principio a quo proceduntope
+            <lb ed="#V" n="61"/>ta autem qua non proccficrunt, ex principio
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>a quo procedunt: opera autem quae non
+            pro<lb ed="#V" n="63" break="no"/>cesserunt ex principio vitae, nempe ex gratia,
+            <lb ed="#V" n="64"/>quia iam transierunt, non possunt iterum ex
+            co<lb ed="#V" n="65" break="no"/>dem principio procedere, atque adeo nec
+            viui<lb ed="#V" n="66" break="no"/>ficari. Hic nota, vt supra diximus, quantam
+            <lb ed="#V" n="67"/>miser peccator iacturam faciat operum, quae si
+            <lb ed="#V" n="68"/>in gratia essent, ad cumulum gloriae sibi confer:
+            <lb ed="#V" n="69"/>rent. Graphice enim profedo hoc Paula.
+            Co<lb ed="#V" n="70" break="no"/>rint. 13. explicuit. Si linguis hominum loquar
+            <lb ed="#V" n="71"/>&amp; angelorum, charitatem autem non habuero,
+            <lb ed="#V" n="72"/>tactus sum velut aes sonans, &amp; cymbalum
+            tin<lb ed="#V" n="73" break="no"/>niens, quod dat sonum sine spiritu &amp; mente
+            <lb ed="#V" n="74"/>vitae: &amp; si distribuero in cibos pauperum
+            om<lb ed="#V" n="75" break="no"/>nes facultates meas, &amp; si tradidero corpus
+            <lb ed="#V" n="76"/>meum ita, vt ardeam, charitatem autem non
+            <lb ed="#V" n="77"/>habuero, nihil mihi prodest: prodesset autem
+            <lb ed="#V" n="78"/>si illa opera moraliter bona per poenitentiam
+            <lb ed="#V" n="79"/>viuificarentur: non ergo viuisicantur. Quin
+            <lb ed="#V" n="80"/>vero addiderim nec per absolutam Dei
+            poten<lb ed="#V" n="81" break="no"/>tiam viuificari posse. Quod si sciolus in
+            contra<lb ed="#V" n="82" break="no"/>rium arguat. Posset Deus de potentia absoluta
+            <lb ed="#V" n="83"/>gloriam suam conferre homine propter bona
+            <lb ed="#V" n="84"/>opera, quae in peccato egit.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3472">
+            Respondetur, quod
+            <lb ed="#V" n="85"/>licet possit Deus de sua potentia absoluta illis
+            <lb ed="#V" n="86"/>gloriam conferre, qui non fuerunt eius filij
+            <lb ed="#V" n="87"/>per gratiam (quod quidem non tam affirmare,
+            <lb ed="#V" n="88"/>quam alij assero) dabit tamen pro suo
+            bene<lb ed="#V" n="89" break="no"/>placito, attamen non pro, eorum dignitate:
+            <lb ed="#V" n="90"/>quia non poterit facere illeus praemij dignos,
+            <lb ed="#V" n="91"/>nisi faciendo sibi amicos. Quare nec potest
+            dla<lb ed="#V" n="92" break="no"/>re gloriam pro operibus, quae non procedunt
+            <lb ed="#V" n="93"/>ex gratia: nam, pro, dicit dignitatem opersi:
+            <lb ed="#V" n="94"/>quae certe, nisi homines faciendo oratos non
+            <lb ed="#V" n="95"/>potest digna facere atque adeo nec viuificare.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3499">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguit primo loco Sancti Thomae Difficilius
+            <lb ed="#V" n="97"/>est, quod ad vitam illud perueniat, quod fuse mor
+            <lb ed="#V" n="98"/>tificatum, quam quod illud, quod nunquam fuit
+            <lb ed="#V" n="99"/>viuum, viuificetur: quia secundum naturam,
+            <lb ed="#V" n="100"/>illud quod suit prius viuens, &amp; postea mortuum
+            <lb ed="#V" n="101"/>nunquam reuiuiscit: illud autem quod
+            nun<lb ed="#V" n="102" break="no"/>quam fuit viuum, generatur ad vitam, vt
+            arbo<lb ed="#V" n="103" break="no"/>res ex terra, &amp; animalia ex semine: igitur si
+            <lb ed="#V" n="104"/>per poenitentiam viuificentur opera
+            mortifica<lb ed="#V" n="105" break="no"/>ta, a fortiori, &amp; opera quae nunquam fuerunt
+            <lb ed="#V" n="106"/>viua.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3526">
+            Negatur consequentia, quia in rebus
+            na<lb ed="#V" n="107" break="no"/>turalibus tam mortua quam mortificata carent
+            <lb ed="#V" n="108"/>principio vitae. Appellat autem hic S. Tho.
+            o<lb ed="#V" n="109" break="no"/>pera mortificata, illa, quae cum vitam haberent,
+            <lb ed="#V" n="110"/>illam per mortem perdiderunt, licet vere
+            dican<lb ed="#V" n="111" break="no"/>tur mortua: &amp; mortua appellat illa, quae
+            nun<lb ed="#V" n="112" break="no"/>quam habuerunt vitam, vt semina, in quorum
+            neu<lb ed="#V" n="113" break="no"/>tris est principium vitae, sed causa quare natura
+            <lb ed="#V" n="114"/>non potest priora viuificare, est quia ide
+            nume<lb ed="#V" n="115" break="no"/>ro non potest redire: leo quod conditiones
+            mate<lb ed="#V" n="116" break="no"/>riales indiuidui eodem loco, &amp; tempore non
+            pos<lb ed="#V" n="117" break="no"/>sunt eaedem redire: quae autem non fuerunt in
+            <lb ed="#V" n="118"/>rerum natura, potest educere de potentia
+            mate<lb ed="#V" n="119" break="no"/>ria. Sed tamen opera charitatis mortificata
+            <lb ed="#V" n="120"/>non carent ex se principio intrinseco, sed
+            extrin<lb ed="#V" n="121" break="no"/>secus impediuntur, mortua vero nunquam
+            ha<lb ed="#V" n="122" break="no"/>buerunt principium vitae: &amp; ideo nullum est
+            in<lb ed="#V" n="123" break="no"/>ter haec naturalia simile. secundo arguitur.
+            <lb ed="#V" n="124"/>Remota causa, remouetur effectus: sed causa
+            <lb ed="#V" n="125"/>cur opera de genere bonorum sint charitate
+            fa<pb ed="#V" n="295-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tta', aunquam vixerunt, fuit defectus gratiae
+            <lb ed="#V" n="2"/>charitatis, qui tollitur per poenitentiam: ergo
+            <lb ed="#V" n="3"/>per ipsam viuificantur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3578">
+            Respondetur, quod opera
+            <lb ed="#V" n="4"/>mortua habent defectum gratiae &amp; charitatis
+            <lb ed="#V" n="5"/>in genere principij: quia non processerunt ex
+            <lb ed="#V" n="6"/>illis: per poenitentiam vero licet restituatur
+            <lb ed="#V" n="7"/>gratia, non tamen fit, vt ex ipsa processerint, &amp;
+            <lb ed="#V" n="8"/>ideo non viuificantur.
+          </p>
+          <p xml:id="ddsliv-a3b3wr-d1e3591">
+            Tertio arguitur. Ait
+            <lb ed="#V" n="9"/>Hieron. (&amp; refertur de poenitentia dist. 3. can. si
+            <lb ed="#V" n="10"/>quando.) Si quando videris inter multa
+            ma<lb ed="#V" n="11" break="no"/>la opera facere peccatorem quenq aliqua, quae
+            <lb ed="#V" n="12"/>iusta sunt, non est tam iniustus Deus, vt
+            pro<lb ed="#V" n="13" break="no"/>pter multa mala obliuiscatur paucorum
+            bono<lb ed="#V" n="14" break="no"/>rum: sed hoc maxime videtur, quando mala
+            <lb ed="#V" n="15"/>praeterita per poenitentiam tolluntur: ergo
+            vi<lb ed="#V" n="16" break="no"/>detur quod post poenitentiam Deus remuneret
+            <lb ed="#V" n="17"/>bona genere suo, quae in peccato facta sunt.
+            Re<lb ed="#V" n="18" break="no"/>spondet primo S. Thom, quod Hierony mus non
+            <lb ed="#V" n="19"/>intelligit illa opera remunerari aeterno
+            prae<lb ed="#V" n="20" break="no"/>mio, quod solis operibus viuis ex charitate
+            <lb ed="#V" n="21"/>profectis debetur sed temporali, non quod sint
+            <lb ed="#V" n="22"/>vlla mercede digna apud Deum, sed quod sit
+            quae<lb ed="#V" n="23" break="no"/>dam diuina largitio. Vnde Gregorius in homil.
+            <lb ed="#V" n="24"/>de diuite &amp; Lazaro. quod refertur ead. distin.
+            <lb ed="#V" n="25"/>can. Cauendum. ait, quod nisi diues ille aliquod
+            <lb ed="#V" n="26"/>bonum egisset, &amp; in praesenti seculo
+            remunera<lb ed="#V" n="27" break="no"/>tionem aecepisset, nequaquam ei Abraham
+            di<lb ed="#V" n="28" break="no"/>ceret, recepisti bona in vita tua. Secunda
+            re<lb ed="#V" n="29" break="no"/>sponsio est, quod moriens in peccato propter
+            <lb ed="#V" n="30"/>opera bona, quae extra gratiam fecit
+            tolerabi<lb ed="#V" n="31" break="no"/>lius patietur in inferno. Verbum tamen hoc
+            <lb ed="#V" n="32"/>S. Tho. distinct. 19. de satisfactione
+            considera<lb ed="#V" n="33" break="no"/>tius e xaminabitur. Non enim vult dicere, qui
+            <lb ed="#V" n="34"/>si quis in concubinatu viuens multa faciat modo
+            <lb ed="#V" n="35"/>talia opera, concubinatui, verbi gratia,
+            de<lb ed="#V" n="36" break="no"/>creti sint in inferno cruciatus vt decem
+            gratia<lb ed="#V" n="37" break="no"/>dus, propter illa bona opera remittantur ad
+            no<lb ed="#V" n="38" break="no"/>uem: quoniam illa re vera nullius momenti
+            <lb ed="#V" n="39"/>sunt apud Deum, aut in praemio aeterno, aut in
+            <lb ed="#V" n="40"/>remissione aeterni supplicii, sed ideo cum. illo
+            <lb ed="#V" n="41"/>mitius agetur: quod exercitus in bonis operibus,
+            <lb ed="#V" n="42"/>alia euitat noua peccata, pro quibus acrius
+            pu<lb ed="#V" n="43" break="no"/>niretur. Et hunc sensum insinuat Augustinus
+            <lb ed="#V" n="44"/>in illo lib. de patientia cap. 26. quem hic citat
+            <lb ed="#V" n="45"/>D. Thom, loquitur enim de illo, qui alijs
+            crimi<lb ed="#V" n="46" break="no"/>nibus irretitus persistit in fide, pro cuius con
+            <lb ed="#V" n="47"/>festione multis tribulationibus affligitur.
+            Cu<lb ed="#V" n="48" break="no"/>ius vtique patientia bona est ex genere, &amp; ideo
+            <lb ed="#V" n="49"/>ait, Non possumus dicere schismatico melius
+            <lb ed="#V" n="50"/>ei fuisse, vt Christum negando nihil eorum
+            pa<lb ed="#V" n="51" break="no"/>teretur, quae passus est confitendo, sed
+            existiman<lb ed="#V" n="52" break="no"/>dum fortasse tolerabilius ei futurum iudicin,
+            <lb ed="#V" n="53"/>quam si Christum negando cuncta illa vitaret.
+            <lb ed="#V" n="54"/>Vbi non dicit, quod tolerabilius habebit propter
+            <lb ed="#V" n="55"/>peccata, in quibus permanet, sed tolerabilius,
+            <lb ed="#V" n="56"/>quam si Christum negaret. Quare in hoc
+            sen<lb ed="#V" n="57" break="no"/>su citat Paulum. Si tradidero corpus meum
+            <lb ed="#V" n="58"/>ita, vt ardeam, charitatem autem non
+            habue<lb ed="#V" n="59" break="no"/>ro, nihil mihi prodest. Sed tamen ad patiendum
+            <lb ed="#V" n="60"/>minora tormenta quam si Christum negasset,
+            <lb ed="#V" n="61"/>multum prodesset. Et haec de primo trium
+            <lb ed="#V" n="62"/>membrorum, in quae tractatum poeniten
+            <lb ed="#V" n="63"/>paruti sumus
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

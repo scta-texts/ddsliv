@@ -1,0 +1,2324 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 13, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 13, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="224-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a30kqm"><!-- l4d13q1 -->
+        <head xml:id="ddsliv-a30kqm-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-a30kqm-Hd1e103" type="question-title">De ministro huius sacramenti</head>
+        <p xml:id="ddsliv-a30kqm-d1e106">
+          <lb ed="#V" n="55"/>DE MINISTRO HVIVS
+          <lb ed="#V" n="56"/>sacramenti.
+          <lb ed="#V" n="57"/>Distinctio duedecima, Quaest. prima.
+        </p>
+        <p xml:id="ddsliv-a30kqm-d1e115">
+          <lb ed="#V" n="58"/>S. Thom. 3. parte, quaest. 82.
+        </p>
+        <div xml:id="ddsliv-a30kqm-Dd1e120">
+          <head xml:id="ddsliv-a30kqm-Hd1e122">Articulus 1</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e124" type="question-title">Utrum consecratio huius sacramenti sit propria sacerdotis</head>
+          <p xml:id="ddsliv-a30kqm-d1e127">
+            <lb ed="#V" n="59"/>ARTCVLVS. L.
+            <lb ed="#V" n="60"/>Vtrum consecratio hunus sacramenti sit
+            pre<lb ed="#V" n="61" break="no"/>pria facerdorit.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e136">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="initial"/> Acrosancta eucharissia
+            in<lb ed="#V" n="63" break="no"/>ter caetera sacramenta, ut
+            <lb ed="#V" n="64"/>in fronte statim totius
+            hu<lb ed="#V" n="65" break="no"/>ius materiae propositum a
+            <lb ed="#V" n="66"/>nobis est, hac excellentia
+            <lb ed="#V" n="67"/>pollet, quod non tantum
+            sacra<lb ed="#V" n="68" break="no"/>mentum, verum &amp;
+            sacrifi<lb ed="#V" n="69" break="no"/>cium est. Cum ergo
+            hacte<lb ed="#V" n="70" break="no"/>nus de priori eius ratione satis dictum fuerit,
+            <lb ed="#V" n="71"/>tandem in hac distinctione, de eodem
+            sacra<lb ed="#V" n="72" break="no"/>mento quatenus sacrificium est, dicere restat.
+            <lb ed="#V" n="73"/>Et quia in sacrificio minister primum
+            conside<lb ed="#V" n="74" break="no"/>randus venit, prior quaestio est de ministro,
+            <lb ed="#V" n="75"/>atque adeo primus articulus, Vtrum sit tantum
+            <lb ed="#V" n="76"/>sacerdos. Ad quod D. Th. hac conclusione
+            re<lb ed="#V" n="77" break="no"/>spondet, Proprium est sacerdotum conficere
+            <lb ed="#V" n="78"/>hoc sacramentum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e176">
+            Probatur primo
+            authoti<lb ed="#V" n="79" break="no"/>tate Isidori ditt. 25. can. Perfectis. Vhi ait. Ad
+            <lb ed="#V" n="80"/>presbyterum pertinet sacramentum corporis
+            <lb ed="#V" n="81"/>&amp; sanguinis Domini in altario Dei conficere.
+            <lb ed="#V" n="82"/>Mox confirmatur ratione. Sacramentum hoc,
+            <lb ed="#V" n="83"/>vt in superioribus explicatum est, tantae est
+            di<lb ed="#V" n="84" break="no"/>gnitatis, vt, nonnisi in persona Christi
+            confi<lb ed="#V" n="85" break="no"/>ciatur: nemo autem in persona alterius apere
+            <lb ed="#V" n="86"/>quicquam potest, nisi per potellatem ab ipso sibi
+            <lb ed="#V" n="87"/>collatam: igitur sicut per sacramentum baptismi
+            <lb ed="#V" n="88"/>baptizatis potestas conceditur sumendi hoc
+            <lb ed="#V" n="89"/>&amp; reliqua sacramenta, ita solis sacerdotibus
+            <lb ed="#V" n="90"/>cum ordinantur confertur potestas hoc
+            sacra<lb ed="#V" n="91" break="no"/>mentum consecrandi in persona Christi.
+            Soli<lb ed="#V" n="92" break="no"/>enim illis, quos Christus sacerdotes ordinauit,
+            <lb ed="#V" n="93"/>munus hoc iniunxit dicens, Hoc facite in meam
+            <lb ed="#V" n="94"/>commemorationem. Conclusio huius
+            quan<lb ed="#V" n="95" break="no"/>uis non sit expressa in euangelio, tamen
+            san<lb ed="#V" n="96" break="no"/>ctorum interpretationibus, &amp; orthodoxis
+            san<lb ed="#V" n="97" break="no"/>cae matris ecclesiae decretis elt constabilita, vt
+            <lb ed="#V" n="98"/>in can. Isidori citato de sum. tri. &amp; fide cath. c.
+            <lb ed="#V" n="99"/>Firmiter. Et in concilio Florentino, quibus
+            <lb ed="#V" n="100"/>habetur solis presbyteris facultatem inesse
+            con<lb ed="#V" n="101" break="no"/>secrandi: ita vt si quis extra ordinem
+            sacerdo<lb ed="#V" n="102" break="no"/>talem hoc sacramentum coniecrare tentatet,
+            nul<lb ed="#V" n="103" break="no"/>lum esset sacramentum. Quare ecclesia
+            solenni<lb ed="#V" n="104" break="no"/>ter canit, Cuius officium committi uoluit solis pre
+            <lb ed="#V" n="105"/>abyteris quibus sic congruit, ut sumant, &amp; det ca
+            <lb ed="#V" n="106"/>teris.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e240">
+            At uero quia nulla est ueritas, quam non
+            <pb ed="#V" n="225-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Satanas per suos satellites oppugnare
+            conten<lb ed="#V" n="2" break="no"/>derit, non detuerunt haeretici, qui omnes
+            di<lb ed="#V" n="3" break="no"/>gnitates ecclesiae confuse permiscentes
+            conten<lb ed="#V" n="4" break="no"/>derunt, nullos esse sacerdotes a reliquo vulgo
+            <lb ed="#V" n="5"/>distinctos, sed vniuersos Christianos
+            promi<lb ed="#V" n="6" break="no"/>scue esse sacerdotes. Hanc haeresim coluit
+            <lb ed="#V" n="7"/>Vvitcleff, contra quem de hac re
+            disputa<lb ed="#V" n="8" break="no"/>uit Thomas Vvaldensis tomo. 2. de sacram.
+            <lb ed="#V" n="9"/>c. 7. &amp;. 28. vbi quandam inducit Firmani
+            epi<lb ed="#V" n="10" break="no"/>stolam ad Cyprianum, qua de
+            praestigiatrice<lb ed="#V" n="11" break="no"/>puella refert, quae se sacerdotissam faciens
+            eu<lb ed="#V" n="12" break="no"/>charistam consectabat. Eandenque postmodum
+            h<lb ed="#V" n="13" break="no"/>resim Lutherus haeres Vvitcleff, colaeres autem
+            <lb ed="#V" n="14"/>Antichristi in libro illo pestilenti de
+            abrosan<lb ed="#V" n="15" break="no"/>da missa priuata, suis Germanis persuasit. Et
+            <lb ed="#V" n="16"/>peculiariter de hoc sacramento dixit, quod
+            vaus<lb ed="#V" n="17" break="no"/>quisque paterfamilias posset domi suae panem &amp;
+            <lb ed="#V" n="18"/>vinum consecrare, &amp; corpus &amp; sanguinem suae
+            exhi<lb ed="#V" n="19" break="no"/>bere familiae. Itaque omnes cuiuscunque aetatis &amp;
+            <lb ed="#V" n="20"/>sexus, etiam mulieres dixit esse sacerdotes. Ex
+            <lb ed="#V" n="21"/>qua quidem haeresi tota illius nationis
+            perni<lb ed="#V" n="22" break="no"/>cies oborta est. Contra quem lodocus
+            Clichto<lb ed="#V" n="23" break="no"/>ueus. 2. lib. de officio missae. per septem prima
+            <lb ed="#V" n="24"/>capitula non infeliciter disputauit. Fuit enim in
+            <lb ed="#V" n="25"/>gunium i lius bestix populares animos demus
+            <lb ed="#V" n="26"/>cere, &amp; contra sedem apostolicam, &amp; sacrosancta
+            <lb ed="#V" n="27"/>sacramenta concitare, quod sic perficere
+            arbi<lb ed="#V" n="28" break="no"/>tratus est, si omnes ordines ecclesiae
+            demolire<lb ed="#V" n="29" break="no"/>tur, &amp; persuaderet omnes esse Christianos
+            aequa<lb ed="#V" n="30" break="no"/>ter: neque sacerdotes laicis praecellere, neque
+            agri<lb ed="#V" n="31" break="no"/>colis episcopos, neque Papam bubulco.
+            Vniuer<lb ed="#V" n="32" break="no"/>si autem rerum ordines &amp; hierarchiae aduersus
+            <lb ed="#V" n="33"/>hanc iniquissimam aqualitatem proclamant:
+            <lb ed="#V" n="34"/>nam &amp; rerum natura ex partibus constat
+            pul<lb ed="#V" n="35" break="no"/>cherrimo ordine distinctis, in qua caeli
+            praemi<lb ed="#V" n="36" break="no"/>nent, elementaque subsunt, quibus omnibus
+            <lb ed="#V" n="37"/>terra subditur a quibus suam suscipiat virtutem.
+            <lb ed="#V" n="38"/>Et supracaelestes spiritus in suas sunt
+            hierar<lb ed="#V" n="39" break="no"/>chias distincti, quorum inferioribus
+            superio<lb ed="#V" n="40" break="no"/>res praesident &amp; diuina dispensant. At qui eorum
+            <lb ed="#V" n="41"/>instar D. Diony. apostolorum discipulis
+            eccle<lb ed="#V" n="42" break="no"/>siasticam hierarchiam diuino munere
+            institu<lb ed="#V" n="43" break="no"/>tam docet, in qua sub pontificibus sacerdotes, sub
+            <lb ed="#V" n="44"/>illisque alios ministros diumitus inftimtos
+            o<lb ed="#V" n="45" break="no"/>stendit. Cui &amp; Ignatius ei coaetaneus, &amp;
+            loan<lb ed="#V" n="46" break="no"/>nis Euangelistae dist pulus, crebro in suis episto
+            <lb ed="#V" n="47"/>li, &amp; potissimum in prima ad Tra l anos
+            epi<lb ed="#V" n="48" break="no"/>scopos, presbyteros &amp; diaconos secundum
+            tra<lb ed="#V" n="49" break="no"/>ditionem magistri sui ex ordine recenset. In
+            le<lb ed="#V" n="50" break="no"/>ge veteri solam Leui tribum sacrorum ministerio
+            <lb ed="#V" n="51"/>dedicatam legimus, cuius sacerdos vt digne
+            sa<lb ed="#V" n="52" break="no"/>cerdotio fungeretur, sanctis vestibus diuma
+            in<lb ed="#V" n="53" break="no"/>stitutione decoratus est, sacrosandoque oleo
+            <lb ed="#V" n="54"/>vnctus, vt Exod. 28. &amp;. 29. est videre. Cui soli
+            <lb ed="#V" n="55"/>inter alios sacerdotes, vt ad Hebrae. 9. ait
+            Apo<lb ed="#V" n="56" break="no"/>sto. licebat semel in anno introire in sanca,
+            <lb ed="#V" n="57"/>vbi Christi sacerdotium designabatur. Quin
+            ve<lb ed="#V" n="58" break="no"/>ro &amp; ciuilis respublca nunquam line
+            pontifici<lb ed="#V" n="59" break="no"/>bus &amp; sacerdotibus legitur. Vt apud Liuium de
+            <lb ed="#V" n="60"/>Numa Pomp lio, Et Gene.. 47. de sacerdotibus
+            <lb ed="#V" n="61"/>Acgypti memonae prod tum est. Quis ergo non
+            <lb ed="#V" n="62"/>videat quam sit absurda impietas, ecclesiam, vbi
+            di<lb ed="#V" n="63" break="no"/>uina superque; naturalia sacramenta tractantur,
+            <lb ed="#V" n="64"/>illo ministcriorum ordine &amp; decore priuare
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quo reliqua Dei opificia coruscant? In nouo
+            <lb ed="#V" n="66"/>autem testamento plura sunt huiusce rei
+            testi<lb ed="#V" n="67" break="no"/>monia, quam vt praesens locus capere posset.
+            Ele<lb ed="#V" n="68" break="no"/>git enim Christus Matth. 19. Petrum, cui
+            pro<lb ed="#V" n="69" break="no"/>prie claues regni caelorum commisit: quod munus
+            <lb ed="#V" n="70"/>censeri non potest cunctis Christianis
+            commis<lb ed="#V" n="71" break="no"/>sum: nam peculiariter illi dictum est. Tu es Petrus,
+            <lb ed="#V" n="72"/>&amp; super hanc petr am aedificabo ecclesiam meam.
+            <lb ed="#V" n="73"/>Cui &amp; alios vndecim astociauit apottolos. Ac
+            <lb ed="#V" n="74"/>subinde, vt Lucae. 1o. legitur, alios septu aginta
+            <lb ed="#V" n="75"/>duos discipu os.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e412">
+            Vnde vt. d. 21. can. In
+            nouo<lb ed="#V" n="76" break="no"/>habetur, episcopi apostolis successerunt, &amp;
+            re<lb ed="#V" n="77" break="no"/>liquis discipulis tacerdores. Neque Christus
+            di<lb ed="#V" n="78" break="no"/>xisset. Quis putas est fidelis seruus &amp; prudens
+            <lb ed="#V" n="79"/>quem constituit dominus soper familiam suam,
+            <lb ed="#V" n="80"/>Lucae. 12. nisi alij alijs essent praefecti.. Vnde
+            <lb ed="#V" n="81"/>Pau. 1. Cor. 4. Sic nos exillimet homo, vt
+            mi<lb ed="#V" n="82" break="no"/>nistros Christi, &amp; dispensatores ministeriorum
+            <lb ed="#V" n="83"/>Dei. Et ad Ro12. Sicut in vno corpore
+            mul<lb ed="#V" n="84" break="no"/>ta membra habemus, omnia autem membra
+            <lb ed="#V" n="85"/>non eundem actum habent: ita multi vnum
+            cor<lb ed="#V" n="86" break="no"/>pus sumus in Christo. Ac subinde. 1. Cot. 12.
+            <lb ed="#V" n="87"/>si dixerit pes: quia non sum manus, non idco
+            <lb ed="#V" n="88"/>non est de corpore. Lutherus autem cum caecus
+            <lb ed="#V" n="89"/>esset, omnes voluit esse oculos, vt corpus
+            eccle<lb ed="#V" n="90" break="no"/>siae monstrum esset. Cum secundum eundem
+            <lb ed="#V" n="91"/>Apostolum ad Ephes. 3. Alios Christus dederit
+            <lb ed="#V" n="92"/>apostolos, alios euangelistas, alios doctores &amp;
+            <lb ed="#V" n="93"/>alios pastores. Et. 1. ad Timot. 3. &amp;. 5. &amp; ad
+            Ti<lb ed="#V" n="94" break="no"/>tum. 1. admonet non omnes &amp; sine defectu crei
+            <lb ed="#V" n="95"/>dos esse episcopos, quorum qualitates describit.
+            <lb ed="#V" n="96"/>Etc. 4. Noli, inquit, negligere gratam, quae in te
+            <lb ed="#V" n="97"/>est per manuum impositionem prebyterij. Et Ti
+            <lb ed="#V" n="98"/>tum admonet per omnes ciuitates creare
+            pres<lb ed="#V" n="99" break="no"/>byteros. Quos &amp; apostoli per singulas
+            eccle<lb ed="#V" n="100" break="no"/>sias constituebant, vt Actuum. 14. legitur. Sed
+            Lu<lb ed="#V" n="101" break="no"/>therani presbyteros appellant seniores. At
+            <lb ed="#V" n="102"/>quia diximus ex ista haeresi totam pernitiem
+            <lb ed="#V" n="103"/>Germanorum esse: obortam, rationem subiungam.
+            <lb ed="#V" n="104"/>Qui enim sacerdotibus peculiarem potestatem
+            <lb ed="#V" n="105"/>sacramentorum a Christo concessam inficiantur,
+            <lb ed="#V" n="106"/>negare subinde debent eadem sacramenta
+            vI<lb ed="#V" n="107" break="no"/>Ium habere supranaturalem effsectum. Est enim
+            <lb ed="#V" n="108"/>Lutheranis in more, vt ciuilis tespublica creet
+            <lb ed="#V" n="109"/>suos presbyteros, cum quibus aliquando ego con
+            <lb ed="#V" n="110"/>gressus postulabam ex eis, Vtrum ciuilis
+            respu<lb ed="#V" n="111" break="no"/>blica potestatem habeat aliquam
+            supranatura<lb ed="#V" n="112" break="no"/>lem ad conferenda Christi munera. Quod
+            qui<lb ed="#V" n="113" break="no"/>dem affirmare non poterant. Rursus quaerebam,
+            <lb ed="#V" n="114"/>vtrum consecratio sacramenti sit effectus supia
+            <lb ed="#V" n="115"/>naturalis. Et quidam discipuli Lutheri, qui tenent
+            <lb ed="#V" n="116"/>verum corpus existere in sacramento, negare ne
+            <lb ed="#V" n="117"/>quiuerunt. Inferebam, ergo neque prefectus vr
+            <lb ed="#V" n="118"/>bis neque vllus e senatu consecrare potest,
+            quo<lb ed="#V" n="119" break="no"/>modo ergo hanc valeat facultatem alicui
+            ci<lb ed="#V" n="120" break="no"/>uium conferre? Oecolampadius vero, qui
+            veri<lb ed="#V" n="121" break="no"/>tate corporis &amp; sanguinis in sacramento non
+            <lb ed="#V" n="122"/>apnoscit, &amp; Lutherani, qui nihil grat ae
+            sacra<lb ed="#V" n="123" break="no"/>menta conferre docent, nihil mirum si nec
+            sacer<lb ed="#V" n="124" break="no"/>dotis, nec episcopi dignutatem admittant.
+            Sa<lb ed="#V" n="125" break="no"/>cramenta enim &amp; sacerdotes mutua se
+            conse<lb ed="#V" n="126" break="no"/>quentia inferunt. Et munera sacerdotum, quae
+            a<lb ed="#V" n="127" break="no"/>pud istos haereticos sunt praedicare, &amp;
+            bapti<lb ed="#V" n="128" break="no"/>zart, &amp; coenam Dant in mero pane! &amp; vino
+            cile<pb ed="#V" n="225-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>brant, quicunque cerdonum &amp; sartorum
+            exerce<lb ed="#V" n="2" break="no"/>re potest. Qui autem fatetur potestatem, quam
+            <lb ed="#V" n="3"/>Christus habuit diuinam dimittendi peccata,
+            <lb ed="#V" n="4"/>in ecclesia reliquisse, &amp; functionem sui
+            corpo<lb ed="#V" n="5" break="no"/>ris &amp; sanguinis consecrandi, atque alios
+            Chris<lb ed="#V" n="6" break="no"/>matum effectus conserendi, necesse habet
+            dice<lb ed="#V" n="7" break="no"/>re, quibusdam eiusmodi functiones
+            peculiari<lb ed="#V" n="8" break="no"/>ter commisisse, quos aliquo sacramento ad id
+            <lb ed="#V" n="9"/>muneris initiatos esse voluit. Id quod plane
+            <lb ed="#V" n="10"/>Ioan. 20. declarauit dicens. Data est mihi
+            om<lb ed="#V" n="11" break="no"/>nis potestas in coelo &amp; in terra. Accipite
+            Spiri<lb ed="#V" n="12" break="no"/>tum sanctum: quorum remiseritis peccata,
+            re<lb ed="#V" n="13" break="no"/>missa erunt, &amp;c. super quem locum
+            Chrysosto<lb ed="#V" n="14" break="no"/>mus lib 3. dialogorum cap. 4. &amp; 2. lib. de
+            sacer<lb ed="#V" n="15" break="no"/>dotio, ait, sacerdotibus collatam esse in terra
+            <lb ed="#V" n="16"/>potestatem, quam neque angelis neque
+            archange<lb ed="#V" n="17" break="no"/>lis Deus vnquam dedit: ipsam enim contingit
+            <lb ed="#V" n="18"/>animam, transit coelos, vt sententiam eorum
+            <lb ed="#V" n="19"/>in terra, Deus confirmet in coelis.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e573">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Arguantur autem Lutherani cum suo
+            Vuit<lb ed="#V" n="21" break="no"/>cleff ex illo. 1. Petr. 2. Vos autem genus electum,
+            <lb ed="#V" n="22"/>regale sacerdotium, gens sancta, populus
+            ac<lb ed="#V" n="23" break="no"/>quisitionis. Et Apocalypsis. 5. Fecisti nos Deo
+            <lb ed="#V" n="24"/>nostro regnum, &amp; sacerdotes, quae quidem loca
+            <lb ed="#V" n="25"/>de vniuersis Christianis intelliguntur. Ad quae
+            <lb ed="#V" n="26"/>nos quidem distinguentes respondemus: quod
+            <lb ed="#V" n="27"/>sicut sacrificium vno modo accipitur
+            generali<lb ed="#V" n="28" break="no"/>ter pro quacunque hostia, quae Deo offertur, &amp;
+            <lb ed="#V" n="29"/>secundo modo specialiter pro sacramentorum
+            <lb ed="#V" n="30"/>administratione, &amp; potissimum pro sacrificio
+            <lb ed="#V" n="31"/>altaris, quod est munus publicum, quod in
+            per<lb ed="#V" n="32" break="no"/>sona totius ecclesiae fit: sic &amp; sacerdos vno
+            mo<lb ed="#V" n="33" break="no"/>do generaliter dicitur omnis Christianus, qui
+            <lb ed="#V" n="34"/>corpus &amp; animam suam coram Deo virtutum
+            <lb ed="#V" n="35"/>officiis sacrificat. Hanc enim potestatem
+            Chri<lb ed="#V" n="36" break="no"/>stus suae etiam familiae tradidit, dum in cruce
+            <lb ed="#V" n="37"/>se obtulit Deo pro nobis, filios nos Dei
+            adopti<lb ed="#V" n="38" break="no"/>uos constituens: cui omnia nostra merita &amp;
+            sa<lb ed="#V" n="39" break="no"/>crificia nituntur. Sed &amp; altero modo
+            peculia<lb ed="#V" n="40" break="no"/>riter &amp; per antonomasiam sacerdotes non
+            di<lb ed="#V" n="41" break="no"/>cuntur, nisi qui sacra dant, hoc est, qui
+            sacra<lb ed="#V" n="42" break="no"/>menta administrant. Suntque adeo
+            mediato<lb ed="#V" n="43" break="no"/>res inter Deum &amp; populum, vt &amp; Dei munera
+            <lb ed="#V" n="44"/>populo administrent, &amp; vicissim pro populo
+            <lb ed="#V" n="45"/>apud Deum preces fundant, &amp; sacrificia
+            offe<lb ed="#V" n="46" break="no"/>rant. Vnde secundum argumentum Sanct.
+            <lb ed="#V" n="47"/>Thomae in praesentiarum est. Sacerdos hoc
+            sa<lb ed="#V" n="48" break="no"/>cramentum conficit in persona Christi, sed
+            lai<lb ed="#V" n="49" break="no"/>cus sanctus est vnitus Christo per charitatem:
+            <lb ed="#V" n="50"/>ergo videtur posse ipsum conficere: ait enim
+            <lb ed="#V" n="51"/>super Matth. autor imperfecti, quod omnis
+            san<lb ed="#V" n="52" break="no"/>ctus est sacerdos. Ad quod respondet, quod
+            li<lb ed="#V" n="53" break="no"/>cet omnis iustus sit Christo per fidem &amp;
+            chari<lb ed="#V" n="54" break="no"/>tatem vnitus, non tamen per sacramentalem
+            <lb ed="#V" n="55"/>potestatem, &amp; ideo licet nou sit sic sacerdos, vt
+            <lb ed="#V" n="56"/>possit sacramenta conficere, habet tamen
+            spiri<lb ed="#V" n="57" break="no"/>tuale sacerdotium ad offerendum spirituales
+            <lb ed="#V" n="58"/>hostias, de quibus dicitur in psalmo.
+            Sacrifi<lb ed="#V" n="59" break="no"/>cium Deo spiritus contribulatus. Et ad Roma.
+            <lb ed="#V" n="60"/>12. Exhibeatis corpora vestra hostiam
+            viuen<lb ed="#V" n="61" break="no"/>tem, Deo placentem, &amp;c. Vnde Petrus
+            aposto<lb ed="#V" n="62" break="no"/>lus loco citato ante illa verba, Genus electum,
+            <lb ed="#V" n="63"/>regale sacerdotium, praemittit quemadmodum
+            <lb ed="#V" n="64"/>Christiani esse debeant sacerdotium sanctum,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>offerentes spirituales hostias acceptabiles Deo
+            <lb ed="#V" n="66"/>per Iesum Christum. At quia Lutherani alia
+            <lb ed="#V" n="67"/>sacrificia non admittunt quam virtutum
+            ope<lb ed="#V" n="68" break="no"/>ra, fit vt sacerdotium eccle siasticum repudient.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e685">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="indent"/> Primo autem loco arguit sanct. Thomas sic.
+            <lb ed="#V" n="70"/>Sacramentum hoc consecratur virtute
+            verbo<lb ed="#V" n="71" break="no"/>rum, quae sunt forma sacramenti, sed illa non
+            <lb ed="#V" n="72"/>sunt minoris virtutis a laico prolata quam a
+            sa<lb ed="#V" n="73" break="no"/>cerdote: ergo &amp; laicus consecrare potest.
+            Re<lb ed="#V" n="74" break="no"/>spondetur, virtutem non solum esse in verbis,
+            <lb ed="#V" n="75"/>verum in omni sacramentali instrumento,
+            ve<lb ed="#V" n="76" break="no"/>luti in ablutione baptismi. Quare virtus
+            consi<lb ed="#V" n="77" break="no"/>ciendi sacramentum est etiam in sacerdote per
+            <lb ed="#V" n="78"/>potestatem ei in sua ordinatione traditam
+            di<lb ed="#V" n="79" break="no"/>cente episcopo, Accipe potestatem offerendi in
+            <lb ed="#V" n="80"/>ecclesia sacrificium tam pro viuis quam pro
+            <lb ed="#V" n="81"/>mortuis. Nam &amp; seculares artifices pluribus
+            <lb ed="#V" n="82"/>instrumentis vtuntur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e719">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Sicuti baptismus, ita &amp; hoc
+            <lb ed="#V" n="84"/>sacramentum in salutem hominum institutum
+            <lb ed="#V" n="85"/>est sed laicas baptizare potest: ergo &amp;
+            conse<lb ed="#V" n="86" break="no"/>crare. Negatur consequentia: quia hoc
+            sacra<lb ed="#V" n="87" break="no"/>mentum non est tantae ne cestitatis quam illud.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e733">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Quarto arguitur. Hoc sacramentum
+            perfi<lb ed="#V" n="89" break="no"/>citur in consecratione materiae: sed alias
+            ma<lb ed="#V" n="90" break="no"/>terias, vt chrisma, &amp; oleum sanctum, &amp;
+            tem<lb ed="#V" n="91" break="no"/>pla, &amp; altaria, quae non sunt tantae dignitatis
+            <lb ed="#V" n="92"/>quam hoc sacramentum, solus epispopus
+            con<lb ed="#V" n="93" break="no"/>secrare potest: ergo non est proprsuim
+            sacerdo<lb ed="#V" n="94" break="no"/>tis eucharistiam conficere. Negatur
+            conse<lb ed="#V" n="95" break="no"/>quentia: nam cpiscopur non solum accipit
+            po<lb ed="#V" n="96" break="no"/>testatem super corpus Christi verum, sed super
+            <lb ed="#V" n="97"/>mysticum: nempe, super ecclesiam, quam in
+            <lb ed="#V" n="98"/>persona Christi gubernat: &amp; ideo illa, quae non
+            <lb ed="#V" n="99"/>pertinent ad dispositionem corporis mvstici,
+            <lb ed="#V" n="100"/>non reseruantur episcopo: quale munus est
+            <lb ed="#V" n="101"/>sacramentum consecrare. Episcopo vero
+            tan<lb ed="#V" n="102" break="no"/>quam principi totius ecclesiastici ordinis
+            pro<lb ed="#V" n="103" break="no"/>prie incumbit tum sacerdotes ordinare, tum
+            <lb ed="#V" n="104"/>subinde &amp; omnia praeparare, consecrare, &amp;
+            be<lb ed="#V" n="105" break="no"/>nedicere quae ad sacramenta, per sacerdotes con
+            <lb ed="#V" n="106"/>hcienda, idonea sunt, vt templa, altaria,
+            chris<lb ed="#V" n="107" break="no"/>ma, oleum, &amp;c.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e782">
+          <head xml:id="ddsliv-a30kqm-Hd1e784">Articulus 2</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e786" type="question-title">Utrum plures sacerdotes possint unam simul eandemque hostiam consecrare</head>
+          <p xml:id="ddsliv-a30kqm-d1e789">
+            <lb ed="#V" n="108"/>ARTICVLVS. II.
+            <lb ed="#V" n="109"/>Vtrum plures sacerdotes posint vnam simul
+            can<lb ed="#V" n="110" break="no"/>demque hostiam consecrare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e798">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="initial"/> Ropter, ritum quarundam
+            <lb ed="#V" n="112"/>ecclesiarum, vbi sacerdotes
+            <lb ed="#V" n="113"/>dum ordinantur, simul
+            con<lb ed="#V" n="114" break="no"/>secrant, quaeritur, vtrum
+            plu<lb ed="#V" n="115" break="no"/>res simul possint candem
+            <lb ed="#V" n="116"/>consecrare hostiam. Et
+            re<lb ed="#V" n="117" break="no"/>spondet Sanct. Tho.
+            aftirma<lb ed="#V" n="118" break="no"/>tiuc, quod plures possunt v.
+            <lb ed="#V" n="119"/>num sacramentum perficere, vt fit in
+            ordina<lb ed="#V" n="120" break="no"/>tione sacerdotum. Probatur, quia sacerdos
+            <lb ed="#V" n="121"/>dum ordinatur, constituitur in eorum
+            gratia<lb ed="#V" n="122" break="no"/>du, qui a Domino in coena potestatem
+            con<lb ed="#V" n="123" break="no"/>secrandi acceperunt. Quare non est inepta
+            <lb ed="#V" n="124"/>quarundam ceclesiarum consuetudo, quae
+            ha<lb ed="#V" n="125" break="no"/>bet, quod sicut apostoli Christo coenante simul
+            <pb ed="#V" n="226-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>coenarunt: ita qui ordinintur cum epicosco.
+            <lb ed="#V" n="2"/>po celebrante concelebrent. Neque inde
+            subse<lb ed="#V" n="3" break="no"/>quitur, vt sacramentum iteretur: quoniam, vt ait
+            <lb ed="#V" n="4"/>Innocen. lib. 4. de mysterio missae. cap. 25.
+            om<lb ed="#V" n="5" break="no"/>nid intentiones debent referri ad idem instans.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e849">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Sententia haec S. Thomae, quia non est
+            asser<lb ed="#V" n="7" break="no"/>tio euangelica, neque vniuersalis ecclesiae, sed
+            <lb ed="#V" n="8"/>quatun dam, vt ipse fatetur,, non caret
+            serupu<lb ed="#V" n="9" break="no"/>lo: quare licet de illa disputare. Innocentius
+            <lb ed="#V" n="10"/>enim, quem hic sequitur, non tanquam Papa
+            <lb ed="#V" n="11"/>eam decreuit, sed tanquam doctor
+            approba<lb ed="#V" n="12" break="no"/>uit. Durandus ergo dist. praesenti quaest. 3. non
+            <lb ed="#V" n="13"/>est veritus eam refutare. Ad cuius intellectum
+            <lb ed="#V" n="14"/>a lnotandm est, trifariam posse plures
+            saccr<lb ed="#V" n="15" break="no"/>dotes ad consecrationem vnius hostix
+            concur<lb ed="#V" n="16" break="no"/>rere. Vno modo, si vnusquilibet intenderet
+            <lb ed="#V" n="17"/>suam panem consecrare: &amp; quidem si nullus
+            <lb ed="#V" n="18"/>signaret quam partem consecrat, sed ia
+            confu<lb ed="#V" n="19" break="no"/>so quisque intenderet consecrare vnam partem,
+            <lb ed="#V" n="20"/>tum consecratio nulla esset: quia pronomen,
+            <lb ed="#V" n="21"/>hoc, debet singularem demonstrare materiam.
+            <lb ed="#V" n="22"/>Sed si aliquo penicillo partes delinearentur,
+            <lb ed="#V" n="23"/>vnusquisque posset consecrare suam: imo
+            quan<lb ed="#V" n="24" break="no"/>uis male faceret &amp; peccare, posset vnus
+            con<lb ed="#V" n="25" break="no"/>secrare vnam partem, alijs manentibus non
+            con<lb ed="#V" n="26" break="no"/>secratis. Concurrunt enim illic omnia quae sunt
+            <lb ed="#V" n="27"/>de essentia sacramenti. Et quantitas tunc
+            spe<lb ed="#V" n="28" break="no"/>cierum consecratarum continuatur cum
+            quan<lb ed="#V" n="29" break="no"/>titate residui panis. Tametsi ingenue fatear
+            <lb ed="#V" n="30"/>difficillime posse partem consecratam a non
+            <lb ed="#V" n="31"/>consecrata discerni: &amp; ideo est peccatum
+            mor<lb ed="#V" n="32" break="no"/>tale id facere.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e912">
+            Secundo modo possent duo
+            in<lb ed="#V" n="33" break="no"/>tentionem habere consecrandi eandem totam
+            <lb ed="#V" n="34"/>hostiam complexim, vt scilicet, nemo per se
+            <lb ed="#V" n="35"/>absolute consecrare intenderet nisi simul cum
+            <lb ed="#V" n="36"/>altero: ita vt esset vtraque intentio
+            conditio<lb ed="#V" n="37" break="no"/>nalis ab altera pendens, &amp; hanc in materia
+            ba<lb ed="#V" n="38" break="no"/>ptismi distin. 4. art. 4. diximus esse sacrilegam:
+            <lb ed="#V" n="39"/>nam intentio debet esse absoluta sicut forma,
+            <lb ed="#V" n="40"/>atque adeo non sufficeret ad conficiendum
+            sa<lb ed="#V" n="41" break="no"/>cramentum. Tertio possunt concurrere quasi
+            <lb ed="#V" n="42"/>habentes suam quisque intentionem totalem
+            <lb ed="#V" n="43"/>per se consecrandi. Et isto modo neque
+            Duran<lb ed="#V" n="44" break="no"/>dus dubitat, neque vllus dubitare potest, quin
+            <lb ed="#V" n="45"/>si omnes codem adaequato tempore formam
+            <lb ed="#V" n="46"/>simul proferant super eadem hostia singuli
+            <lb ed="#V" n="47"/>consecrent: quia singulorum intentio fertur
+            <lb ed="#V" n="48"/>super legitimam materiam. Si tamen vnus alios
+            <lb ed="#V" n="49"/>praeueniat, ille solus consecrat', &amp;
+            subsequen<lb ed="#V" n="50" break="no"/>tes nihil faciunt: quia reperiunt consecratam
+            <lb ed="#V" n="51"/>materiam. Hinc ergo Durandus infert,
+            consue<lb ed="#V" n="52" break="no"/>tudinem, vt plures dum ordinantur simul
+            con<lb ed="#V" n="53" break="no"/>secrent cum episcopo esse periculosam, ac per
+            <lb ed="#V" n="54"/>inde abolendam potius quam seruandam!. Et
+            <lb ed="#V" n="55"/>quod Innocentius ait eandem consuetudinem
+            <lb ed="#V" n="56"/>in cappella pontificis obseruari, vt cardinales
+            <lb ed="#V" n="57"/>presbyteri cum ipso simul consecrent, negat
+            <lb ed="#V" n="58"/>tunc tempore suo seruari: nam licet forsan
+            <lb ed="#V" n="59"/>tempore Iunocentij leruaretur, Ipropter
+            peri<lb ed="#V" n="60" break="no"/>culum iam tunc abrogata erat. Fuit enim ipse
+            <lb ed="#V" n="61"/>magister sacri palatij, qui occullate id nouerat.
+            <lb ed="#V" n="62"/>Neque vero, inquit, exemplum Innocentij &amp;
+            <lb ed="#V" n="63"/>Sanct. Thomae de apostolis cum Christo
+            coe<lb ed="#V" n="64" break="no"/>nantibus ad rem attinet: quoniam Apostoli
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non simul cum Christo consecrarunt, sed
+            con<lb ed="#V" n="66" break="no"/>secratum ab ipso sacramentum sumplerunt.
+            <lb ed="#V" n="67"/>Quare mos ille, inquit, deberet obseruari, vt
+            <lb ed="#V" n="68"/>qui ordinantur simul cum episcopo canonem
+            <lb ed="#V" n="69"/>legant, verba vero consecrationis silenter
+            prae<lb ed="#V" n="70" break="no"/>tereant. Et ratio eius est: quia vix fieri potest
+            <lb ed="#V" n="71"/>vt simul verba concurrant, ob idque siquis prius
+            <lb ed="#V" n="72"/>quam episcopus prolationem perficiat, ille
+            <lb ed="#V" n="73"/>duntaxat consecrat, &amp; postea neque episcopus,
+            <lb ed="#V" n="74"/>neque alii consecrant. Neque valet, inquit, dicere
+            <lb ed="#V" n="75"/>omnium intentionem ad illud instans referri, quo
+            <lb ed="#V" n="76"/>episcopus consecrat: quia intetio facere non
+            <lb ed="#V" n="77"/>potest. vt verba antea, vel postea quam
+            proferan<lb ed="#V" n="78" break="no"/>tur effectum habeant. Alioqui posset quis
+            pro<lb ed="#V" n="79" break="no"/>ferre nunc verba cum intentione
+            consecran<lb ed="#V" n="80" break="no"/>di post horam. Paludanus vero praesenti dist.
+            <lb ed="#V" n="81"/>quaest. 4. licet prius vacillet, tamen opinionem
+            <lb ed="#V" n="82"/>tandem S. Thomae, &amp; Innocentit sustinet.
+            Ca<lb ed="#V" n="83" break="no"/>ietanus autem in praesentiarum videtur
+            mul<lb ed="#V" n="84" break="no"/>to propensius in opinionem Durandi inclinare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1029">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Et fateor profecto consuetudinem hanc, vt
+            <lb ed="#V" n="86"/>dum multitudo sacerdotum ordinatur, omnes
+            <lb ed="#V" n="87"/>intendant consecrare, non esse tam tutam,
+            se<lb ed="#V" n="88" break="no"/>cus dum episcopus ordinatur, vt bene ait
+            Ca<lb ed="#V" n="89" break="no"/>ietanus: nam tune ordinans &amp; ordinatus sunt
+            <lb ed="#V" n="90"/>tantum duo, vel forsan tres si duo ordinantnt
+            <lb ed="#V" n="91"/>super eodem altari se mutuo expectantes: quo
+            <lb ed="#V" n="92"/>circa nullum est periculum quin simul
+            con<lb ed="#V" n="93" break="no"/>currant.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1052">
+            At vero vbi tanta est sacerdotum
+            <lb ed="#V" n="94"/>turba, vix possunt episcopum audire.
+            Qua<lb ed="#V" n="95" break="no"/>proprer non difficilie in praesentiarum cum
+            Caie<lb ed="#V" n="96" break="no"/>tano crediderim in primitiua ecclesia non
+            fuis<lb ed="#V" n="97" break="no"/>se in more, vt noui sacerdotes consecrare
+            inten<lb ed="#V" n="98" break="no"/>derent, sed forsan recitabant canonem cum
+            ver<lb ed="#V" n="99" break="no"/>bis consecrationis, sed tamen absque intentione
+            <lb ed="#V" n="100"/>consecrandi. Vnde in vetusto pontificali
+            Ro<lb ed="#V" n="101" break="no"/>mano de nouiter ordinatis presbyteris sic
+            le<lb ed="#V" n="102" break="no"/>gitur. Dicant omnia quae sunt in missali sicut
+            <lb ed="#V" n="103"/>si celebrarent. Vnde &amp; mos modo durat, vt
+            <lb ed="#V" n="104"/>hostia non adoretur quousque episcopus conse
+            <lb ed="#V" n="105"/>crauerit. Sed pontificale nouum a tempore
+            <lb ed="#V" n="106"/>Innocentij octaui paulo ante annum Domini
+            <lb ed="#V" n="107"/>millesimum quingentesimnm est vni legitur.
+            <lb ed="#V" n="108"/>Curet pontifex vt morose &amp; alte canonem
+            <lb ed="#V" n="109"/>dicat. Et subditur, quod codem momento
+            de<lb ed="#V" n="110" break="no"/>bent ab ordinatis verba consecrationis dici,
+            <lb ed="#V" n="111"/>quo dicuntur ab episcopo. Et fortassc, vt ait
+            <lb ed="#V" n="112"/>Caietanus, appositum illud fuit ad tuendam
+            opi<lb ed="#V" n="113" break="no"/>nionem Innocen. 3.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1098">
+            At vero quoniam in qui
+            <lb ed="#V" n="114"/>busdam ecclesiis moris est, vt omnes dicant
+            <lb ed="#V" n="115"/>verba cum intentione consecrandi, non
+            aude<lb ed="#V" n="116" break="no"/>rem huic mori &amp; opinioni refragari quousque
+            <lb ed="#V" n="117"/>ecclesia aliud censeret. Quapropter opinio
+            Ca<lb ed="#V" n="118" break="no"/>ietani, quod noui sacerdotes proferant formam,
+            <lb ed="#V" n="119"/>nullam habendo intentionem determinatam
+            <lb ed="#V" n="120"/>consecrandi, aut non consecrandi, sed
+            inten<lb ed="#V" n="121" break="no"/>dendo apud se facere quod debent, tuta
+            qui<lb ed="#V" n="122" break="no"/>dem est, tamen non est consona ritui, qui
+            ob<lb ed="#V" n="123" break="no"/>seruatur, &amp; ab ipso episcopo ordinante
+            iube<lb ed="#V" n="124" break="no"/>tur. Debent ergo dicere, quam maxime
+            pos<lb ed="#V" n="125" break="no"/>sunt simul cum episcopo, &amp; omnes qui codem
+            <lb ed="#V" n="126"/>instanti verba perficiunt, licet non codem
+            mo<lb ed="#V" n="127" break="no"/>mento incoeperint, citra dubium vere
+            conse<lb ed="#V" n="128" break="no"/>crant. Si vero aliquis ante prolationem formae
+            <pb ed="#V" n="226-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>absoluat quam empiscopus, vel postea, tunc est
+            <lb ed="#V" n="2"/>dubium vtrum omnes consecrent. Et D. Tho.
+            <lb ed="#V" n="3"/>eum Innocent, videtur partem affirmatiuam
+            <lb ed="#V" n="4"/>sentire, eo quod omnium, inquit, intentiones
+            refer<lb ed="#V" n="5" break="no"/>rentur ad idem instans: videlicet, quo
+            episco<lb ed="#V" n="6" break="no"/>pus consecra.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1150">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Sed profecto fateor hoc me non satis
+            intelli<lb ed="#V" n="8" break="no"/>gere? nam vel intelligunt illam relationem ad
+            <lb ed="#V" n="9"/>idem instuns resetri ex intentione ecclesiae, vel
+            <lb ed="#V" n="10"/>ex intentione sacerdotum illo solo indanti
+            con<lb ed="#V" n="11" break="no"/>secrare proponentium. Primum quidem
+            ali<lb ed="#V" n="12" break="no"/>quando dicere solebam, sed nunc non audeo:
+            <lb ed="#V" n="13"/>quia cum non fit hoc decretum vniuersalis
+            ec<lb ed="#V" n="14" break="no"/>clesiae tanquam necessario obseruandum, sed
+            <lb ed="#V" n="15"/>sola opinio Innocentij &amp; consuetudo
+            particu<lb ed="#V" n="16" break="no"/>larium ecclesiarum, non apparet tutum dicere
+            <lb ed="#V" n="17"/>ex intentione ecclesiae referri ad aliud instans,
+            <lb ed="#V" n="18"/>quam ad illud, quo forma profertur: siquidem
+            <lb ed="#V" n="19"/>tunc virtute significationis suum sortitur
+            effe<lb ed="#V" n="20" break="no"/>ctum. Secundo quia si hoc esset verum, non
+            <lb ed="#V" n="21"/>tam anxie iuberetur in pontificali, vt eodem
+            <lb ed="#V" n="22"/>momento ordinati cum episcopo proferrent
+            <lb ed="#V" n="23"/>verba: nam cum sic iubeatur, signum est quod
+            <lb ed="#V" n="24"/>nullus consecrat nisi quando verba profert.
+            <lb ed="#V" n="25"/>si autem dixeris intentiones referri ad illud
+            <lb ed="#V" n="26"/>instans: quia sacerdotes eas ad illud
+            momen<lb ed="#V" n="27" break="no"/>tum debent referre, tunc est argumentum, quod in
+            <lb ed="#V" n="28"/>pontificali hoc non admonetur, neque
+            episco<lb ed="#V" n="29" break="no"/>pi ordinantes talem faciunt monitionem. Imo
+            <lb ed="#V" n="30"/>forsan non esset talis intentio legitima,
+            quo<lb ed="#V" n="31" break="no"/>niam verba ex sua significatione habent, vt
+            pri<lb ed="#V" n="32" break="no"/>mum instans non esse prolationis, sit primum
+            <lb ed="#V" n="33"/>esse corporis in sacramento. Quare sacerdos
+            in<lb ed="#V" n="34" break="no"/>tentionem debet illi momento admetiri.
+            Place<lb ed="#V" n="35" break="no"/>bat etiam mihi aliquando dicere non requiri
+            <lb ed="#V" n="36"/>cam iustum &amp; adae quatum concursum omnium
+            <lb ed="#V" n="37"/>formarum pro eodem instanti, sed quod
+            dum<lb ed="#V" n="38" break="no"/>modo non esset longa mora, licet vna prolatio
+            <lb ed="#V" n="39"/>paululo post aliam proferretur, virtute omnium
+            <lb ed="#V" n="40"/>fieret consecratio. Modo autem aliud mihi
+            vi<lb ed="#V" n="41" break="no"/>deor sentire: nam licet in baptismo vbi
+            con<lb ed="#V" n="42" break="no"/>currit materia &amp; forma, non exigatur tam
+            adae<lb ed="#V" n="43" break="no"/>quatus concursus vnius cum altera, vt suo
+            lo<lb ed="#V" n="44" break="no"/>co diximus, hic tamen vbi ad consecrationem
+            <lb ed="#V" n="45"/>non requiritur vsus materiae, led sola forma
+            <lb ed="#V" n="46"/>super materiam prolata, apparet necessaria
+            con<lb ed="#V" n="47" break="no"/>sequentia, quod sicut dum quis solus consecrat,
+            in<lb ed="#V" n="48" break="no"/>stans terminatiuum prolationis formae est
+            ini<lb ed="#V" n="49" break="no"/>tia tiuum corporis in sacramento, ita omnino
+            <lb ed="#V" n="50"/>fiat, dum plures simul consecrant.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1249">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Cogi ergo mihi in hanc sententiam videor,
+            <lb ed="#V" n="52"/>( nescio an leuiter ) quod si non omnes adaequate
+            <lb ed="#V" n="53"/>absoluant prolationem, ille solus qui primo ab
+            <lb ed="#V" n="54"/>soluit (siue sit episcopus, siue alius) consecrat:
+            <lb ed="#V" n="55"/>aliorum vero, qui subsequuntur, nemo.
+            Atta<lb ed="#V" n="56" break="no"/>men non ideo mos iste censendus est omnino
+            <lb ed="#V" n="57"/>absurdus: quia cum certum sit eorum
+            quem<lb ed="#V" n="58" break="no"/>piam consecrare, nullum imminet idololatrie
+            <lb ed="#V" n="59"/>periculum. Et cum in consecratione nulla sit
+            <lb ed="#V" n="60"/>characteris inprestio, vt in baptismo, nullum
+            <lb ed="#V" n="61"/>est sacrilegium super hostiam consecratam
+            for<lb ed="#V" n="62" break="no"/>mam iterare, quando vnusquisque putat le
+            con<lb ed="#V" n="63" break="no"/>secrare, praesertim ecclesia id permittente.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1282">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit saluberrimum esse consilium dum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non omnes possunt punctim &amp; syllabatim ci
+            <lb ed="#V" n="66"/>pontifice proserte formam, vt potius studeant
+            <lb ed="#V" n="67"/>paulo morosius proferre quam sestinatius: nam
+            <lb ed="#V" n="68"/>ti aliquis prius contecraturus est, maxime
+            de<lb ed="#V" n="69" break="no"/>cet, vt ille sit episcopus. Quare antequam ille
+            <lb ed="#V" n="70"/>contecret non solet sacramentum adorari, &amp;
+            il<lb ed="#V" n="71" break="no"/>lo perficiente formam, statim adoratur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1305">
+            <lb ed="#V" n="72"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum s. Thomae est.
+            Plu<lb ed="#V" n="73" break="no"/>res non possunt simul eundem baptizare: sed
+            <lb ed="#V" n="74"/>non minor est vis sacerdotis consecrantis, quam
+            ho<lb ed="#V" n="75" break="no"/>minis baptizantis: ergo nec plures simul
+            pos<lb ed="#V" n="76" break="no"/>sunt eandem hostiam consecrare. Videtur San.
+            <lb ed="#V" n="77"/>Thom concedere totum antecedens, &amp; negare
+            <lb ed="#V" n="78"/>consequentiam: eo quod Christus, inquit, non
+            <lb ed="#V" n="79"/>legitur simul baptizasse cum apostolis quando
+            <lb ed="#V" n="80"/>instituit baptismum, sicut simul cum illis coena
+            <lb ed="#V" n="81"/>uit quando instituit eucharistiam. Quod aute
+            <lb ed="#V" n="82"/>negat plures simul posse vnum baptizare,
+            in<lb ed="#V" n="83" break="no"/>telligit de iure: quia peccarent si id facerent?
+            <lb ed="#V" n="84"/>nihilominus si id attentarent, baptismus
+            tene<lb ed="#V" n="85" break="no"/>ret eo modo quo supra. q. 67. artic. 6. ipse
+            con<lb ed="#V" n="86" break="no"/>cessit. Ratio vero discriminis baptismi &amp;
+            eu<lb ed="#V" n="87" break="no"/>charistiae non est nisi congruentia quaedam.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1343">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Quod potest fieri per
+            v<lb ed="#V" n="89" break="no"/>num, superflue fit per multos: in sacramento
+            <lb ed="#V" n="90"/>autem nihil esse debet superfluum.
+            Responde<lb ed="#V" n="91" break="no"/>tur, quod cum sacerdos non operetur virtute pre
+            <lb ed="#V" n="92"/>pria, sed Christi, in quo multi vnum sunt,
+            fi<lb ed="#V" n="93" break="no"/>mul possunt plures consecrare, tempore &amp;
+            or<lb ed="#V" n="94" break="no"/>dine ab ecclesia constituto. Nam si pro libito
+            <lb ed="#V" n="95"/>alio tempore id attentarent, sacrilegi essent, &amp;
+            <lb ed="#V" n="96"/>mortaliter peccarent.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1366">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Hoc sucramentum est vnitatis, vt Augustinus.
+            <lb ed="#V" n="98"/>ait super loannem: cui quidem vnitati
+            pluralt<lb ed="#V" n="99" break="no"/>tas repugnat. Respondetur, quod est
+            sacramen<lb ed="#V" n="100" break="no"/>tum vnitatis in ordine ad suscipientes, qui per
+            <lb ed="#V" n="101"/>ipsum profitentur esse vnum corpus mysticum,
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e1381">
+          <head xml:id="ddsliv-a30kqm-Hd1e1383">Articulus 3</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e1385" type="question-title">Utrum dispensatio huius sacramenti pertineat solum ad sacerdotem</head>
+          <p xml:id="ddsliv-a30kqm-d1e1388">
+            <lb ed="#V" n="102"/>ARTICVLVS. III.
+            <lb ed="#V" n="103"/>Utrum dispensatio huius sacramenti pertineas
+            <lb ed="#V" n="104"/>solum ad sacerdotem.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1397">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="initial"/> Veniam dispensatio
+            sacra<lb ed="#V" n="106" break="no"/>menti res est a
+            consecratio<lb ed="#V" n="107" break="no"/>ne distincta, merito
+            quaeri<lb ed="#V" n="108" break="no"/>tur, vtrum ipsa solis etiam
+            <lb ed="#V" n="109"/>sacerdotibus incumbat. Et
+            <lb ed="#V" n="110"/>respondet S. Th. tribus
+            con<lb ed="#V" n="111" break="no"/>clusionibus. Prima. Ad
+            sa<lb ed="#V" n="112" break="no"/>cerdotem pertinet dispensatio
+            <lb ed="#V" n="113"/>corporis Christi. Probatus primo authoritate
+            <lb ed="#V" n="114"/>concilij Remensis can. Peruenit. de conse. dist.
+            <lb ed="#V" n="115"/>2. vbi sic legitur, Peruenit ad notitiam nostram,
+            <lb ed="#V" n="116"/>quod quidam presbyteri laico aut foeminae corpus
+            <lb ed="#V" n="117"/>domini tradunt ad deferendum ifirmis, quod
+            <lb ed="#V" n="118"/>horribilɇ &amp; detestabile svnodus censet. Et idco
+            <lb ed="#V" n="119"/>interdicit ne talis temeratia praesumptio
+            vlte<lb ed="#V" n="120" break="no"/>rius siat, sed omnino presbyter infirmum per
+            <lb ed="#V" n="121"/>semetipsum communicet. Et subiungit D. Th.
+            <lb ed="#V" n="122"/>rationem trinam. Primo, quia cum sacerdos
+            <lb ed="#V" n="123"/>in persona Christi consecret, ipsum imitari de
+            <lb ed="#V" n="124"/>bet, qui corpus suum consecrauit, &amp; suis manibus
+            <lb ed="#V" n="125"/>discipulis tradidit: quare sacerdoti, cui
+            con<pb ed="#V" n="227-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>uenit consecrare, conuenit &amp; sacramentum
+            di<lb ed="#V" n="2" break="no"/>spensare. Secundo quia sacerdos constituitur
+            <lb ed="#V" n="3"/>medius inter Deum &amp; populum: vnde sicut ei
+            <lb ed="#V" n="4"/>conuenit populi munera Deo offerre: ita &amp;
+            <lb ed="#V" n="5"/>Dei dona populo tradere. Tertio, quia in
+            reue<lb ed="#V" n="6" break="no"/>rentiam huius sacramenti a nulla te
+            contingi<lb ed="#V" n="7" break="no"/>tur nisi consecrata: vnde sicut corporale &amp;
+            ca<lb ed="#V" n="8" break="no"/>lix: ita &amp; sacerdotis manus ad tangendum
+            sa<lb ed="#V" n="9" break="no"/>cramentum consecrantur'. Quapropter nulli alij
+            <lb ed="#V" n="10"/>tangere licet nisi in necessitate, vt puta si inter
+            <lb ed="#V" n="11"/>ra iaceret, aut in al lquo alio casu necessario.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1472">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio subnectitur in solutione
+            <lb ed="#V" n="13"/>primi. Diacono conuenit dispensare sanguinem.
+            <lb ed="#V" n="14"/>Intellige ex nfficio. Probatur, quoniam adeo
+            <lb ed="#V" n="15"/>elt propinquus sacerdotali ordini, vt aliquid de
+            <lb ed="#V" n="16"/>eius officio participet, atque adeo possit
+            sangui<lb ed="#V" n="17" break="no"/>nem dispensare. Et confirmatur ex historia
+            Lau<lb ed="#V" n="18" break="no"/>rentii diaconi supra citata, qui dixit Sixto.
+            Ex<lb ed="#V" n="19" break="no"/>perire, vtrum idoneum ministrum elegeris, cui
+            <lb ed="#V" n="20"/>commisisti dominici sanguinis dispensationem.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1496">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio ibidem subiuncta.
+            Diaco<lb ed="#V" n="22" break="no"/>nus nequit corpus administrare nisi in
+            necessi<lb ed="#V" n="23" break="no"/>tate iubente episcopo, vel pres bytero. Quod si
+            <lb ed="#V" n="24"/>arguas, tantam esse dignitatem in calice
+            quan<lb ed="#V" n="25" break="no"/>tam in corpore: ex quo inferri videtur, vt quod
+            <lb ed="#V" n="26"/>quis potest in sanguinem, possit in corpus.
+            Ne<lb ed="#V" n="27" break="no"/>gatur coasequentia propter duo discrimina.
+            <lb ed="#V" n="28"/>Primum, quia sanguis continetur in calice,
+            at<lb ed="#V" n="29" break="no"/>que adeo non est opus, vt a dispensante
+            tanga<lb ed="#V" n="30" break="no"/>tut sicut corpus. Secundo, quia sanguis effusus
+            <lb ed="#V" n="31"/>designat redemptionem Christi ad populum
+            <lb ed="#V" n="32"/>deriuatam: quare vino admiscetur aqua,
+            po<lb ed="#V" n="33" break="no"/>pulum significans: diaconus autem est medius
+            <lb ed="#V" n="34"/>inter sacerdotem &amp; populum, &amp; ideo illi ex
+            of<lb ed="#V" n="35" break="no"/>ficio magis incumbit dispensare sanguinem
+            <lb ed="#V" n="36"/>quam corpus. Circa primam conclusionem
+            <lb ed="#V" n="37"/>vnum est paruum dubium, vtrum iure diuino
+            <lb ed="#V" n="38"/>competat soli sacerdoti sicut consecrare, ita
+            di<lb ed="#V" n="39" break="no"/>spensare corpus: nam de iure pon ificio non
+            <lb ed="#V" n="40"/>dubitatut, vt patet cap. citato. Peruenit. &amp; cap.
+            <lb ed="#V" n="41"/>Omnis vtriusque sexus. de poeniten. &amp; remis.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1545">
+            Re<lb ed="#V" n="42" break="no"/>spondetur id ex iure diuino colligi. Primum,
+            <lb ed="#V" n="43"/>quia praedictum cap. Peruenit: nunquam tam
+            <lb ed="#V" n="44"/>acriter prohiberet laicis, tanquam horribile &amp;
+            <lb ed="#V" n="45"/>execrabile, nisi respectu iuris diuini
+            dedecere<lb ed="#V" n="46" break="no"/>censeret. Accedit, quod reliqua sacramenta, quae
+            <lb ed="#V" n="47"/>necessarium requirunt ministrum, (quod ad
+            ex<lb ed="#V" n="48" break="no"/>cipiendum matrimonium dixerim) cuncta
+            com<lb ed="#V" n="49" break="no"/>petunt iure diuino sacerdotibus ex officio,
+            iux<lb ed="#V" n="50" break="no"/>ta verbum Pauli. 1. Cor. 4. Sic nos existimet
+            ho<lb ed="#V" n="51" break="no"/>mo sicut ministros Christi, &amp; dispensatores
+            mi<lb ed="#V" n="52" break="no"/>nisteriorum Dei, nisi quod baptismus propter
+            <lb ed="#V" n="53"/>eius necesliratem laicis permittitur. Quod si
+            <lb ed="#V" n="54"/>arguas, vt arguit secundo loco Sancti Thomae Hoc
+            sacra<lb ed="#V" n="55" break="no"/>mentum perficitur in consecratione materiae, non
+            <lb ed="#V" n="56"/>tamen in vsu, ad quem pertinet dispensatio:
+            er<lb ed="#V" n="57" break="no"/>go sacerdotes in consecratione suo ministerio
+            <lb ed="#V" n="58"/>satis perfunguntur, atque adeo ministratio
+            po<lb ed="#V" n="59" break="no"/>terit alus competere.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1587">
+            Negatur consequentia:
+            <lb ed="#V" n="60"/>imo propter causas iam dictas non solum
+            con<lb ed="#V" n="61" break="no"/>secrare, sed &amp; dispensare ad eorum officium
+            at<lb ed="#V" n="62" break="no"/>tinet. At vero non est tam arctum ius vt soli
+            sa<lb ed="#V" n="63" break="no"/>cerdotes sacramentum administrent, quam vt
+            <lb ed="#V" n="64"/>soli consecrent: nam consecrare neque ex
+            dispen<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>satione alii possent sicut administrare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1604">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Vtrum vero omnes sacerdotes id habeant
+            <lb ed="#V" n="67"/>de iure diuino, alia res est. Arguit enim D. Th.
+            <lb ed="#V" n="68"/>tertio loco, quod solis episcopis hoc
+            conue<lb ed="#V" n="69" break="no"/>niat. Ait quippe Dionysius lib. de ecclesiast.
+            <lb ed="#V" n="70"/>Hierar. quod hoc sacramentum habet
+            perse<lb ed="#V" n="71" break="no"/>ctiuam virtutem sicut chrisma: signare autem
+            <lb ed="#V" n="72"/>chrismate baptizatos non pertinet ad
+            sacerdo<lb ed="#V" n="73" break="no"/>tes, sed ad episcopos, ergo neque cosdem
+            bapti<lb ed="#V" n="74" break="no"/>zatos per sacramenti administrationem
+            perfi<lb ed="#V" n="75" break="no"/>cere. Respondetur, quod per sumptionem
+            eu<lb ed="#V" n="76" break="no"/>charistie perficitur homo secundum se in
+            ordi<lb ed="#V" n="77" break="no"/>ne ad Christum, cuius fit membrum, quod
+            po<lb ed="#V" n="78" break="no"/>test sacerdos quatenus aliquam perfectiuam
+            di<lb ed="#V" n="79" break="no"/>spensationem episcopi participat: nempe
+            sacer<lb ed="#V" n="80" break="no"/>dotalem, sicuti diaconus, quia aliquo modo
+            <lb ed="#V" n="81"/>participat cum sacerdote, potest ministrare
+            san<lb ed="#V" n="82" break="no"/>guinem. Per Chrisma autem confirmationis
+            <lb ed="#V" n="83"/>perficitur homo in ordine ad alios: nempe, ad
+            <lb ed="#V" n="84"/>propugnandam fidem aduersus hostes: &amp; ideo
+            <lb ed="#V" n="85"/>sic perficere incumbit episcopo, tanquam
+            prin<lb ed="#V" n="86" break="no"/>cipi Christianae militiae.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1653">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguitur praeterea. Nullus sacerdotum!
+            <lb ed="#V" n="88"/>potest administrare sacramenta, nisi paroecius
+            <lb ed="#V" n="89"/>suis paroecianis, vt patet in dicto cap. allegato,
+            <lb ed="#V" n="90"/>omnis vtriusque sexus. &amp; in concilio
+            Carthagi<lb ed="#V" n="91" break="no"/>nensi. 1. ca. 7. &amp; in clemen. Dudum. de
+            sepultu<lb ed="#V" n="92" break="no"/>ris. ergo non omnibus sacerdotibus id
+            compe<lb ed="#V" n="93" break="no"/>tit. Respondetur, in prae sentiarum hoc tantum
+            <lb ed="#V" n="94"/>constitui, quod solis sacerdotibus ex officio
+            in<lb ed="#V" n="95" break="no"/>cumbat, sicut consecrare, ita &amp; administrare.
+            <lb ed="#V" n="96"/>At quoniam sacramentorum administratio
+            a<lb ed="#V" n="97" break="no"/>ctus iuridicus est, requiritur amplius vt
+            admi<lb ed="#V" n="98" break="no"/>nistrans iurisdictionem habeat in eos, quibus
+            <lb ed="#V" n="99"/>administrat, vel iure communi, vel ex
+            priuile<lb ed="#V" n="100" break="no"/>gio, vt possit illos absoluere, &amp; absolutis
+            eucha<lb ed="#V" n="101" break="no"/>ristiam dare. Quare in paschate soli paroecii
+            <lb ed="#V" n="102"/>possunt suis subditis eucharistiam
+            administra<lb ed="#V" n="103" break="no"/>re. Reliquo vero tempore omnes religiosi id
+            <lb ed="#V" n="104"/>possunt, sicut consessiones audire, vt patet ca.
+            <lb ed="#V" n="105"/>Religiosi. de priuilegijs. Haec autem disputatio
+            <lb ed="#V" n="106"/>non est praesentis loci, sed ad materiam clauium
+            <lb ed="#V" n="107"/>spectat dist. 20.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1702">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Appendit autem D. Tho. eidem primae
+            con<lb ed="#V" n="109" break="no"/>clusionis vnum verbum: videlicet, quod in
+            necessita<lb ed="#V" n="110" break="no"/>te potest laicus sacramentum de terra leuare.
+            <lb ed="#V" n="111"/>Vbi adnotandum est, illud, quod dixerat,
+            sacra<lb ed="#V" n="112" break="no"/>mentum hoc non debere tangi nisi a re
+            conse<lb ed="#V" n="113" break="no"/>crata, non esse intelligendum, nisi dum
+            sacra<lb ed="#V" n="114" break="no"/>mentum perficitur, &amp; ideo consecratur calix, &amp;
+            <lb ed="#V" n="115"/>linteola, imo altare &amp; vestes, &amp; templum, sed ad
+            <lb ed="#V" n="116"/>conseruandum sacramentum non est necesse,
+            <lb ed="#V" n="117"/>vt pyxis consecretur. Et eadem ratione potest
+            <lb ed="#V" n="118"/>laicus manu tangere corpus in necessitate.
+            Qua<lb ed="#V" n="119" break="no"/>re licet tunc esset in peccato, credo non
+            pec<lb ed="#V" n="120" break="no"/>caret, si reuerentur in absentia sacerdotis
+            tan<lb ed="#V" n="121" break="no"/>geret. Secus si osculo infirmus adoraret dum
+            <lb ed="#V" n="122"/>recipere non potest: esset enim tunc peccatum,
+            <lb ed="#V" n="123"/>&amp; nescio an mortale, licet non eiusdem generis,
+            <lb ed="#V" n="124"/>ac si illud in peccato susciperet: nam cum per
+            <lb ed="#V" n="125"/>adorationem non conferatur gratia, vt
+            dixi<lb ed="#V" n="126" break="no"/>mus, non opponitur tunc obex, sicut per
+            sum<lb ed="#V" n="127" break="no"/>ptionem. Contra hoc autem assertum
+            ar<lb ed="#V" n="128" break="no"/>guitur. Oza, qui vt legitur. 2. reg. 6. co quod
+            ma<pb ed="#V" n="227-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>nibus contingere ausus est arcam testamenti,
+            <lb ed="#V" n="2"/>dum ruinam minaretur, morte mulctatus est,
+            li<lb ed="#V" n="3" break="no"/>cet causa pietatis id fecerit: maioris autem
+            san<lb ed="#V" n="4" break="no"/>ctitauis est sacramentum: ergo nullo casu licet
+            <lb ed="#V" n="5"/>laico illud tangere. Sunt qui respondeant ob id
+            <lb ed="#V" n="6"/>illum poenas dedisse, quod illa nocte rei vxoriae
+            ope<lb ed="#V" n="7" break="no"/>ram dederat. Attamen hoc, postquam historia id
+            <lb ed="#V" n="8"/>non refert, sine authoritate asseritur. Et licet talis
+            <lb ed="#V" n="9"/>coniux modo tangeret sacramentum non peccaret.
+            <lb ed="#V" n="10"/>Alijex iudaeis, vt Nicolaus illic refert, aiunt non
+            <lb ed="#V" n="11"/>fuisse punitum, nisi quia consilium dederat, vt
+            <lb ed="#V" n="12"/>plaustro arca reportaretur, quae humeris Leuita
+            <lb ed="#V" n="13"/>rum vehenda crat. Et ideo vbi periculum
+            ap<lb ed="#V" n="14" break="no"/>paruit, supplicio plexus fuit. Veruntamen si
+            histo<lb ed="#V" n="15" break="no"/>riam attendamus, non apparet mortuus, nisi quia
+            <lb ed="#V" n="16"/>manibus tetigit. Ec ideo fortasse levitima
+            re<lb ed="#V" n="17" break="no"/>sponsio est, quod Deus tam exacte volebat populum
+            <lb ed="#V" n="18"/>illum mandata caeremonialia obseruare, vt
+            nul<lb ed="#V" n="19" break="no"/>lam illis permitteret interpretandi licentiam: tum
+            <lb ed="#V" n="20"/>quia figura erant Christi, tum ne passim &amp;
+            te<lb ed="#V" n="21" break="no"/>mere omnia interpretarentur. Et ideo quia
+            ob<lb ed="#V" n="22" break="no"/>stricte iusserat, vt sola Leuitica tribus arcam
+            <lb ed="#V" n="23"/>contingeret, nulla necessitas alijs facultatem
+            <lb ed="#V" n="24"/>tangendi faciebat, ob idque fuit ille
+            temerita<lb ed="#V" n="25" break="no"/>tis condenatus. Cum autem lex euangelica non sit
+            <lb ed="#V" n="26"/>iam seruorum, led filiorum, nullum argumentum
+            <lb ed="#V" n="27"/>ex illis caeremonijs ad rem euangelicam
+            du<lb ed="#V" n="28" break="no"/>cendum est. Contra secundam
+            conclusio<lb ed="#V" n="29" break="no"/>nem arguitur. Iam modo nullibi mos est, vt
+            <lb ed="#V" n="30"/>diaconus sanguinem ministret, neque in
+            eo<lb ed="#V" n="31" break="no"/>rum ordinatione illa exprimitur facultas:
+            er<lb ed="#V" n="32" break="no"/>go non videntur tale officium habere
+            iniun<lb ed="#V" n="33" break="no"/>ctum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1826">
+            Respondetur, illud in primitiua
+            eccle<lb ed="#V" n="34" break="no"/>sia, dum populo admin istrabatur sanguis,
+            fuis<lb ed="#V" n="35" break="no"/>se solitum, vt cum sacerdos non posset toti
+            <lb ed="#V" n="36"/>multitudini corpus &amp; sanguinem porrigere,
+            <lb ed="#V" n="37"/>diaconus post ipsum, sicut nunc dat lotionem,
+            <lb ed="#V" n="38"/>tunc ministraret sanguinem. Neque illam
+            faculta<lb ed="#V" n="39" break="no"/>tem necessum erat in eorum ordinatione
+            ex<lb ed="#V" n="40" break="no"/>primere. Eo enim ipso quod diaconus, vt
+            habe<lb ed="#V" n="41" break="no"/>tur. d. 23. can. Diaconus. tanquam proprius
+            <lb ed="#V" n="42"/>sacerdotis minister ordinatur, habet calicem
+            <lb ed="#V" n="43"/>cum hostia ei ministrare, ipsumque consecratum
+            <lb ed="#V" n="44"/>calicem dum opus est, propinare populo. Iam
+            <lb ed="#V" n="45"/>vero vsus ille cessauit in populo: durat tamen
+            <lb ed="#V" n="46"/>in capella pontificis, vt Durandus praesente
+            <lb ed="#V" n="47"/>dist. q. 4. refert, videlicet, quod dum ipse
+            solen<lb ed="#V" n="48" break="no"/>niter celebrat post sumptionem corporis
+            ses<lb ed="#V" n="49" break="no"/>sum vadit, &amp; tunc diaconus consecratum
+            ca<lb ed="#V" n="50" break="no"/>licem el adfert, &amp; porrigit. Contra tertiam de
+            <lb ed="#V" n="51"/>mum conclusionem arguitur. Si presbyter in
+            ne<lb ed="#V" n="52" break="no"/>cessitate, quia iacet aeprotans, posset per
+            dia<lb ed="#V" n="53" break="no"/>conum hostium consecratam ad infirmum
+            mit<lb ed="#V" n="54" break="no"/>tere: sequeretur primo quod si sacerdos
+            abes<lb ed="#V" n="55" break="no"/>set, absque eius iussu posset diaconus idem
+            mu<lb ed="#V" n="56" break="no"/>nus exequi: si eadem necessitas id
+            expostula<lb ed="#V" n="57" break="no"/>ret. Ac subinde sequeretur secundo, quod etiam
+            <lb ed="#V" n="58"/>dum praesens sacerdos vel ex negligentia, vel
+            <lb ed="#V" n="59"/>ex ne juitia nollet sacramentum deferre,
+            pos<lb ed="#V" n="60" break="no"/>set tunc idem diaconus ctiam reclamante &amp;
+            re<lb ed="#V" n="61" break="no"/>luctante sacerdote eoden munere fungi. Imo
+            <lb ed="#V" n="62"/>rero sequitur tertio, vt subdiaconus, quinuero
+            <lb ed="#V" n="63"/>&amp; laicus posset id facere, quando juidem
+            ne<lb ed="#V" n="64" break="no"/>ec-si tas non habet legem, prasertim si in quus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sacerdos nollet infirmi confessionem audire,
+            <lb ed="#V" n="66"/>quia tunc accidere posset, vt per sanctam
+            com<lb ed="#V" n="67" break="no"/>munionem ex attrito fieret contritus.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1904">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Primum illatum conceditur, cum San.
+            Tho<lb ed="#V" n="69" break="no"/>ma in. 4. di. praesenti. quaest. 1. ar. 3. quaelliuncvla.
+            <lb ed="#V" n="70"/>2. vbi ait, quod in absentia presbyteri
+            necessi<lb ed="#V" n="71" break="no"/>tas ipsa interpres esset eius voluntatis, quod
+            ra<lb ed="#V" n="72" break="no"/>tum haberet, vt diaconus eius vices impleret.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1918">
+            <lb ed="#V" n="73"/>Ad secundum respondetur, nefas esse diacono
+            <lb ed="#V" n="74"/>cum presbytero litigare, sed si negligens est,
+            sa<lb ed="#V" n="75" break="no"/>lutare elt ipsum admonere. At veto tanta esse
+            <lb ed="#V" n="76"/>posset iniquitas sacerdouis nolentis misero
+            in<lb ed="#V" n="77" break="no"/>firmo in extremis succurrere, vt posset tunc
+            dia<lb ed="#V" n="78" break="no"/>conus suum munus praestare. Durandus loco
+            ci<lb ed="#V" n="79" break="no"/>tato commemorat se uidisse Romae, dum Papa
+            <lb ed="#V" n="80"/>cardinalibus sacram communionem exhibet,
+            <lb ed="#V" n="81"/>diaconum cardinalem candem administrare
+            <lb ed="#V" n="82"/>capellanis sacerdotibus. Quem quidem
+            mo<lb ed="#V" n="83" break="no"/>rem approbare metuit. Sed tamen non est cur
+            <lb ed="#V" n="84"/>Papa annuente, reprobetur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e1947">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Tertium autem illatum nullatenus
+            admitte<lb ed="#V" n="86" break="no"/>rem: videlicet, vt subdiacono administratio
+            <lb ed="#V" n="87"/>sacramenti huius vllo casu committeretur.
+            <lb ed="#V" n="88"/>Primum, quia nunquam est auditum.
+            Secun<lb ed="#V" n="89" break="no"/>do, quia ve nomen eius sonat, non est
+            mini<lb ed="#V" n="90" break="no"/>ster sacer locis, sed diaconi, cui tradit materiam
+            <lb ed="#V" n="91"/>consecrandam, vt diaconus ipse tradat
+            sacerdo<lb ed="#V" n="92" break="no"/>ti, ratio admonet, ne sanguinem pousit
+            admini<lb ed="#V" n="93" break="no"/>strare. De laicis Syluester verbo. Eucharistia. 3.
+            <lb ed="#V" n="94"/>S. 4. allegat cuiusdam opinonem tenentis in
+            ex<lb ed="#V" n="95" break="no"/>trema neces sitare posse laicum sacramentum in
+            <lb ed="#V" n="96"/>firmo deferre. Est tamen intolerab lis opinio. Et
+            <lb ed="#V" n="97"/>enim sacramentum hoc non est tantae
+            necessita<lb ed="#V" n="98" break="no"/>tis vt bapuismus, vt debeat laico commuti.
+            Vn<lb ed="#V" n="99" break="no"/>de in praedicto cap. Peruenit. tanquam homibi
+            <lb ed="#V" n="100"/>le &amp; detestabile synodus abominatur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e1986">
+          <head xml:id="ddsliv-a30kqm-Hd1e1988">Articulus 4</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e1990" type="question-title">Utrum sacerdos consecrans teneatur sumere hoc sacramentum</head>
+          <p xml:id="ddsliv-a30kqm-d1e1993">
+            <lb ed="#V" n="101"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="102"/>virum sacerdos consecrans teneatur samere
+            <lb ed="#V" n="103"/>hoc sacramentum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2002">
+            <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="initial"/> Vanuis supra dictum fuerit
+            <lb ed="#V" n="105"/>consecrantem teneri sumere,
+            <lb ed="#V" n="106"/>tamen vt adiungantur
+            pro<lb ed="#V" n="107" break="no"/>priae rationes, eadem nunc
+            <lb ed="#V" n="108"/>onclusio affirmatur: scilicet
+            <lb ed="#V" n="109"/>quod sacerdos
+            quotiescun<lb ed="#V" n="110" break="no"/>que consecrat, de necessitate
+            <lb ed="#V" n="111"/>sacramentum iuo vtraque specie tenetur
+            sume<lb ed="#V" n="112" break="no"/>re.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2025">
+            Probatur primo autoritate concilui
+            Toleta<lb ed="#V" n="113" break="no"/>ni de consecra. distin. 2. can. Relatum. vbi sic
+            le<lb ed="#V" n="114" break="no"/>gitur. Modis omnibus tenendum est, vt
+            quotie<lb ed="#V" n="115" break="no"/>scunque sacrificans corpus Christi, a
+            sangui<lb ed="#V" n="116" break="no"/>nem Domini nostri Iesu Christi in altar
+            immo<lb ed="#V" n="117" break="no"/>lat, toties perceptionis corporis &amp; sanguinis
+            <lb ed="#V" n="118"/>Christi participem se praebeat.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2042">
+            Et confirmatur
+            <lb ed="#V" n="119"/>ratione, quia eucharistia non solum
+            sacramen<lb ed="#V" n="120" break="no"/>tum est, sed &amp; sacrificium: quicunque autem
+            sa<lb ed="#V" n="121" break="no"/>crificium offert tenetur eius fieri particeps:
+            <lb ed="#V" n="122"/>quia exterius sacrificium signum est iterioris,
+            <lb ed="#V" n="123"/>quo seipsum homo offert Deo vt Augustinus 10. de
+            <lb ed="#V" n="124"/>ciuitate Dei autor est. vnde per hoc quod
+            sacri<lb ed="#V" n="125" break="no"/>ficio participat, ipsum sumendo, ostendit ad se
+            <pb ed="#V" n="228-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>interius pertinere. Secundo: quia cum ipse
+            <lb ed="#V" n="2"/>consecrans debeat populo sacramentum
+            dispen<lb ed="#V" n="3" break="no"/>sare, debet se ostendere eiusdem esse participem,
+            <lb ed="#V" n="4"/>quod aluis impertitur, vt ait Diony sius in lib.
+            <lb ed="#V" n="5"/>de ecclesiast. hierar. &amp; ideo ipse debet ante
+            su<lb ed="#V" n="6" break="no"/>mere Vnde in allegato cap. subditur. Quale est
+            <lb ed="#V" n="7"/>sacrificium cui nec ipse sacrificans partireps
+            <lb ed="#V" n="8"/>esse dignoscitur? Particeps autem non fit uisi
+            <lb ed="#V" n="9"/>qui de sacramento participat: secundum illud
+            <lb ed="#V" n="10"/>Apostoli. 1. ad Corint. 10. Nonne qui edunt
+            ho<lb ed="#V" n="11" break="no"/>stias participes sunt altaris?
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2088">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Conclusionem hanc quaest praecedenti art.
+            <lb ed="#V" n="13"/>3. contra Lutherum statuimus, tenendum quod
+            <lb ed="#V" n="14"/>cum Christus non sumpserit suum corpus, nec
+            <lb ed="#V" n="15"/>sacerdotes debent sumere. Sed est haereticus
+            <lb ed="#V" n="16"/>in vtroque. Est autem adnotanda haec ratio san.
+            <lb ed="#V" n="17"/>Thomae: videlicet quia hoc sacramentum est
+            <lb ed="#V" n="18"/>e sacrificium, debet sacerdos ipsum
+            consumma<lb ed="#V" n="19" break="no"/>re. Ratio nanque, sacramenti in sola
+            coasecra<lb ed="#V" n="20" break="no"/>tione consistit, vt dictum est: led tamen quia
+            ra<lb ed="#V" n="21" break="no"/>tio sacrisicii consistit in repraesentatione
+            pas<lb ed="#V" n="22" break="no"/>sionis Christi, fit vt dum a sacerdote sumitur,
+            <lb ed="#V" n="23"/>tunc quasi Christus immoletur, morsque eius &amp;
+            <lb ed="#V" n="24"/>sepultura designetur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2120">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Arguit autem Lutherus apud Iodocum. 2.
+            <lb ed="#V" n="26"/>lib. de officio missae ca. 15. Natura lacrificijest,
+            <lb ed="#V" n="27"/>si sit perfectum holocaustum, vt totum Deo
+            relin<lb ed="#V" n="28" break="no"/>quatur, atque adeo igne concremetur, vt
+            Leui<lb ed="#V" n="29" break="no"/>ti. i. legitur: si autem victima tunc pars deo
+            re<lb ed="#V" n="30" break="no"/>linquebatur igne cremata, partem vero
+            sume<lb ed="#V" n="31" break="no"/>bat sacerdos, sancerdotes autem, inquit, nostri
+            to<lb ed="#V" n="32" break="no"/>tum absumunt, &amp; deo nihil relinquunt.
+            Perspi<lb ed="#V" n="33" break="no"/>ce hominis blasphemiam quasi hoc
+            sacramen<lb ed="#V" n="34" break="no"/>tum vt Deo relinqueretur, deberet igne
+            crema<lb ed="#V" n="35" break="no"/>ri. Illae enim erant figurarum caeremoniae: in
+            <lb ed="#V" n="36"/>euangelica vero veritate id potissimum deo
+            da<lb ed="#V" n="37" break="no"/>tur, quod sacerdotes eius nomine consumunt:
+            <lb ed="#V" n="38"/>sic enim sacrificium agni Iudei sumebant &amp;
+            pa<lb ed="#V" n="39" break="no"/>nes propositionis Deo oblatos. Et sacerdotes
+            <lb ed="#V" n="40"/>ea, quae prius erant sacrificia in cibum suum ver
+            <lb ed="#V" n="41"/>tebant, vt Exodi. 12. Nume. 23. &amp; Leuitic. 24.
+            <lb ed="#V" n="42"/>legitur. De hac autem sacrificii ratione
+            quae<lb ed="#V" n="43" break="no"/>stio proxima arti. I. latius.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2165">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Solutum ergo restat primum argumentum
+            <lb ed="#V" n="45"/>S. Thom. cur sculicet in aliis
+            consectationibus<lb ed="#V" n="46" break="no"/>consecrans non vtitur materia consecrata, vt
+            <lb ed="#V" n="47"/>episcopus dum Chrisma consecrat, non delini
+            <lb ed="#V" n="48"/>tur: nempe, quia illa consecratio non est
+            sacri<lb ed="#V" n="49" break="no"/>ficium, sicut consecratio eucharistiae.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2182">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. In aliis sacramentis
+            mi<lb ed="#V" n="51" break="no"/>nister non sibi ipsi sacramentum praebet: nemo
+            <lb ed="#V" n="52"/>enim se ipsum aut baptizare potest, aut
+            confir<lb ed="#V" n="53" break="no"/>mare: eroo neque sacramentum sumere. Negatur
+            <lb ed="#V" n="54"/>consequent'a: quia reliqua sacramenta
+            perfi<lb ed="#V" n="55" break="no"/>ciuntur in ipso vsu &amp; applicatione materiae, &amp;
+            <lb ed="#V" n="56"/>ideo quia nullus esse potest &amp; agens &amp; patiens,
+            <lb ed="#V" n="57"/>nullus se potest baptizare, sicut nullus se potest
+            <lb ed="#V" n="58"/>consecrare: in contecratione nanque perficitur
+            <lb ed="#V" n="59"/>sacramentum, vsus aant est quid consequens, &amp; ideo
+            <lb ed="#V" n="60"/>potest sacerdos sacramento vti, quod conlecrauit.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2209">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Contingit quandoque,, vt
+            su<lb ed="#V" n="62" break="no"/>pra dictum est, corpus Christi in altari sub
+            spe<lb ed="#V" n="63" break="no"/>cie carnis, &amp; sanguinem sub specie sanguinis
+            <lb ed="#V" n="64"/>apparere, quae vt supra diximus, cibo &amp; potui
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>apta non sunt: ob hoc enim sub specie panis &amp;
+            <lb ed="#V" n="66"/>vini traduntur ne sint horrori sumentibes:
+            er<lb ed="#V" n="67" break="no"/>go tunc sacerdos sumere non debet.
+            Responde<lb ed="#V" n="68" break="no"/>tur, eo quod infertur, concesso, iuxta verbum
+            <lb ed="#V" n="69"/>Hieronymi super Leuit. dicentis. De hac
+            qui<lb ed="#V" n="70" break="no"/>dem hostia, quae in Christi communicatione
+            <lb ed="#V" n="71"/>mirabiliter fit, edere licet: de alia vero quam
+            <lb ed="#V" n="72"/>Christus in ara crucis obtulit, secundum se
+            ne<lb ed="#V" n="73" break="no"/>mint edere licet Nec propter hoc sacerdos
+            trans<lb ed="#V" n="74" break="no"/>gressor efficitur: quia ea quae mirabiliter fiunt,
+            <lb ed="#V" n="75"/>Ieoibus non subduntur. Consulendum tamen
+            <lb ed="#V" n="76"/>esset tunc sacerdoti, vt iterato corpus &amp;
+            san<lb ed="#V" n="77" break="no"/>guinem consecraret &amp; lumeret. Atque idem
+            <lb ed="#V" n="78"/>dicendum si pust consecrationem
+            deprehende<lb ed="#V" n="79" break="no"/>ret venenum sibi propinatum in calice. Sed
+            <lb ed="#V" n="80"/>nota verbum, consulendum, quo insinuatur, non
+            <lb ed="#V" n="81"/>esse praeceptum vt illo casu, vt ait Caietanus,
+            <lb ed="#V" n="82"/>consecrato treretur, &amp; sumptio: nam
+            miracu<lb ed="#V" n="83" break="no"/>lum absoluit hominem a praecepto, sed tamen
+            <lb ed="#V" n="84"/>melius est vt iteretur. In casu autem
+            veneni<lb ed="#V" n="85" break="no"/>fortasse esset necessarium. Sed de hoc iterum. q.
+            <lb ed="#V" n="86"/>proxima.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e2272">
+          <head xml:id="ddsliv-a30kqm-Hd1e2274">Articulus 5</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e2276" type="question-title">Utrum malus sacerdos eucharistiam consecrare possit</head>
+          <p xml:id="ddsliv-a30kqm-d1e2279">
+            <lb ed="#V" n="87"/>ARTICVLVS. V.
+            <lb ed="#V" n="88"/>Vtrum malus sacerdos eucharistiam
+            <lb ed="#V" n="89"/>consecrare possit.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2288">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="initial"/> Est sacerdotes in genere quae
+            <lb ed="#V" n="91"/>ritur de illis, qui morum
+            ido<lb ed="#V" n="92" break="no"/>neitate non pollent, vtrum
+            <lb ed="#V" n="93"/>mali: nempe, illi qui mortali
+            <lb ed="#V" n="94"/>crimine deturpantur, valeant
+            <lb ed="#V" n="95"/>eucharistiam conficere. Et
+            <lb ed="#V" n="96"/>respondetur hac
+            conclusio<lb ed="#V" n="97" break="no"/>ne. Sacerdotes, etiam si non sint iusti sed
+            pec<lb ed="#V" n="98" break="no"/>catores, possunt eucharistiam consecrare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2311">
+            Pro<lb ed="#V" n="99" break="no"/>batur primo authoritate Augustini in lib. de
+            <lb ed="#V" n="100"/>corpore Domini dicentis. Intra ecclesiam
+            ca<lb ed="#V" n="101" break="no"/>tholicam in mysterio corporis &amp; sanguinis
+            <lb ed="#V" n="102"/>Domini nihil a bono maius nihil a malo
+            mi<lb ed="#V" n="103" break="no"/>nus perficitur sacerdote: quia non in merito
+            <lb ed="#V" n="104"/>consecrantis, sed in verbo perficitur creatoris,
+            <lb ed="#V" n="105"/>&amp; virtute spiritus sancti. 1. quaest. 1. can. Intra
+            <lb ed="#V" n="106"/>catholicam: &amp; de conse. distinct. 2. can. vtrum
+            <lb ed="#V" n="107"/>sub figura.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2334">
+            Secundo probatur ratione.
+            Sacer<lb ed="#V" n="108" break="no"/>dos consecrat non virtute propria, sed
+            tan<lb ed="#V" n="109" break="no"/>quam Dei minister in eius persona,
+            maligni<lb ed="#V" n="110" break="no"/>tas vero non priuat ministrum Domini
+            pote<lb ed="#V" n="111" break="no"/>state, sane qui bonos &amp; malos habet ministros
+            <lb ed="#V" n="112"/>&amp; seruos Vnde Matt. 24. postquam ait
+            Chri<lb ed="#V" n="113" break="no"/>stus. Quis putas est fidelis seruus &amp; prudens, &amp;c.
+            <lb ed="#V" n="114"/>subdit. Si autem dixerit malus seruus ille in
+            cor<lb ed="#V" n="115" break="no"/>de suo, &amp;c. Et Apostolus. 1. Corin. 4. postquam
+            di<lb ed="#V" n="116" break="no"/>xerat, sic nos existimet homo, sicut ministros
+            <lb ed="#V" n="117"/>Christi, subnectit, Nihil mihi conscius sum, sed
+            <lb ed="#V" n="118"/>neque in hoc iustificatus sum. Esse ergo potest
+            cer<lb ed="#V" n="119" break="no"/>tum aliquem esse ministrum absque, eius pbitatis
+            certi<lb ed="#V" n="120" break="no"/>tudine. Quod ti quis obiiciet, hoc Christi
+            maie<lb ed="#V" n="121" break="no"/>stati derogare, vt iniquis ministris vtatur: res pom
+            <lb ed="#V" n="122"/>detur id potius eius excellentiae congruere, cui
+            <lb ed="#V" n="123"/>sicut vero Deo seruiunt non solum bona, sed etiam
+            <lb ed="#V" n="124"/>mala, quae per ipsius prouidentia in cius
+            glo<lb ed="#V" n="125" break="no"/>riam ordinantur. Conclusio haec nemini est
+            <pb ed="#V" n="228-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>orthodororum ambigua: sed haeretici sunt, qui
+            <lb ed="#V" n="2"/>contrarium docent, vt VVitcleft apud
+            Vvalden<lb ed="#V" n="3" break="no"/>sem tomo. 2. de facrament. cap. 7. qui sic arguta
+            <lb ed="#V" n="4"/>cur. Si spiritus sanctus cum laico sanctu simo
+            <lb ed="#V" n="5"/>quem inhabitat, non concurrit ad consecrandum,
+            <lb ed="#V" n="6"/>a fortiori neque cum pessimo sacerdote in quo
+            <lb ed="#V" n="7"/>non est spiritus sanctus. Est au em haeretica
+            ta<lb ed="#V" n="8" break="no"/>Iis illatio, sicuti siquis sic colligeret. Non
+            con<lb ed="#V" n="9" break="no"/>cirrit cum optimo Nathanae, vt esset
+            aposto<lb ed="#V" n="10" break="no"/>Lis, ergo, neque ad id muneris concurrit cum
+            <lb ed="#V" n="11"/>pessimo Iuda: potestates enim diuinitus collatae
+            <lb ed="#V" n="12"/>non in bonum singularium personarum, sed in
+            <lb ed="#V" n="13"/>bonum commune totius ecclesiae, non sunt ex
+            <lb ed="#V" n="14"/>moribus ministrorum dependentes: alias cum
+            <lb ed="#V" n="15"/>hominum crimina occultissima, sint, vix
+            vn<lb ed="#V" n="16" break="no"/>quam esse possemus certi an publici ministri
+            <lb ed="#V" n="17"/>ecclesiae potestatem habeant, vt iuridica eorum
+            <lb ed="#V" n="18"/>acta &amp; sacramenta solida sint &amp; valida. Vnde
+            sem<lb ed="#V" n="19" break="no"/>per in ecclesia confusio, &amp; turbatio oborire tur:
+            <lb ed="#V" n="20"/>quam eiusmodi perturbatores moliuntur.
+            At<lb ed="#V" n="21" break="no"/>qui ratio potissimum in sacerdotibus viget:
+            <lb ed="#V" n="22"/>character enim, vt suo loco diximus, non
+            im<lb ed="#V" n="23" break="no"/>primitur ad modum habitus tanquam uirtus
+            <lb ed="#V" n="24"/>ad bene operandum, sed est mera potentia &amp;
+            <lb ed="#V" n="25"/>indelebilis facultas ad operandum, siue bene
+            <lb ed="#V" n="26"/>siue male. Et secundum istos nunquam
+            esse<lb ed="#V" n="27" break="no"/>mus certi vtrum verum sacramentum
+            adore<lb ed="#V" n="28" break="no"/>mus, an vero idololatremus. De hac autem
+            <lb ed="#V" n="29"/>re satis superque diximus dist. 1. quaest. 5. artic.
+            <lb ed="#V" n="30"/>5. &amp; 6. vbi innumeris testimoniis Augustini &amp;
+            <lb ed="#V" n="31"/>aliorum sanctorum aduersus Donatistas,
+            quo<lb ed="#V" n="32" break="no"/>rum plurima distinct. a. de consecrat,
+            reserun<lb ed="#V" n="33" break="no"/>tur, stabilitam hanc veritatem ostendimus, quod
+            <lb ed="#V" n="34"/>mali ministri, quantumuis haeretici, uera
+            ad<lb ed="#V" n="35" break="no"/>ministrant sacramenta. Vbi &amp; errorem
+            Arma<lb ed="#V" n="36" break="no"/>chani repulimus, dicentis per quodcunque
+            <lb ed="#V" n="37"/>mortale delictum quamcunque publicam
+            po<lb ed="#V" n="38" break="no"/>testatem delinquentis deperire. Quapropter
+            <lb ed="#V" n="39"/>de eadem re nihil hic amplius.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2464">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum Sanct. Thom. est
+            au<lb ed="#V" n="41" break="no"/>toritas Hieronymi super Sophoniam, &amp;
+            refer<lb ed="#V" n="42" break="no"/>tur. 1. quaest. 1. can. Sacerdotes dicentis.
+            Sacerdo<lb ed="#V" n="43" break="no"/>tes qui eucharistiae seruiunt, &amp; sanguinem
+            Do<lb ed="#V" n="44" break="no"/>mini populis diuidunt, impie agunt in lege
+            <lb ed="#V" n="45"/>Christi, putantes eucharistiam precantis
+            face<lb ed="#V" n="46" break="no"/>re uerba, non uitam, &amp; necessariam esse
+            solen<lb ed="#V" n="47" break="no"/>nem orationem, &amp; non 'sacerdotis merita lde
+            <lb ed="#V" n="48"/>quibus dicitur. Sacerdos in quacunque fuerit
+            <lb ed="#V" n="49"/>macula, non accedat offerre oblationes
+            Domi<lb ed="#V" n="50" break="no"/>no. Respondetur Hieronymum illic tantum
+            ad<lb ed="#V" n="51" break="no"/>monere, quod indigne accedere ad
+            sacramen<lb ed="#V" n="52" break="no"/>tum sit graue scelus contra illos, qui credebant
+            <lb ed="#V" n="53"/>se digne posse eucharistiam consecrare eo
+            tan<lb ed="#V" n="54" break="no"/>tum merito, quod sunt sacerdotes, quamuis sint
+            ne<lb ed="#V" n="55" break="no"/>quam. Haud tamen negat esse verum
+            sacramen<lb ed="#V" n="56" break="no"/>tum etiam dum in crimine consecrant.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2504">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Damascenus lib. 4. C. 14.
+            <lb ed="#V" n="58"/>ait quod panis &amp; vinum per aduentum
+            spiri<lb ed="#V" n="59" break="no"/>tus sancti supernaturaliter transit in corpus &amp;
+            <lb ed="#V" n="60"/>sanguinem Domini: Gelasius autem Papa(vt
+            <lb ed="#V" n="61"/>habetur. 1. q. 1. can. Sacrosancta ) ait. Q
+            uomo<lb ed="#V" n="62" break="no"/>do ad Domini mysterii consecrationem
+            coele<lb ed="#V" n="63" break="no"/>stis spiritus uocatus aduenit, si sacerdos qui
+            <lb ed="#V" n="64"/>eum adesse deprecatur criminosis plenus
+            actio<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>nibus comprobetur? Respondetur mentem
+            <lb ed="#V" n="66"/>Damasceni non esse nisi dissuadere sacerdoti
+            <lb ed="#V" n="67"/>ne in peccato ad sacramentum accedat, vt ex
+            <lb ed="#V" n="68"/>his etus praecedentibus verbis co ligitur.
+            Sa<lb ed="#V" n="69" break="no"/>crosancta religio, quae catholicam continet
+            <lb ed="#V" n="70"/>disciplinam, tantam sibi reuerentiam
+            vendi<lb ed="#V" n="71" break="no"/>cat, vt ad eam quilibet nisi pura
+            conscien<lb ed="#V" n="72" break="no"/>tia non audeat peruenire. Dicens igitur.
+            Quo<lb ed="#V" n="73" break="no"/>modo coelestis spiritus adueniet? solum
+            intel<lb ed="#V" n="74" break="no"/>ligi quod non adueniet merito sacerdotis, ni hi
+            <lb ed="#V" n="75"/>lominus adueniet virtute Christi, cuius verba
+            <lb ed="#V" n="76"/>sacerdos profert.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2552">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Hoc sacramentum
+            sacer<lb ed="#V" n="78" break="no"/>dotis benedictione consecratur: benedictio
+            au<lb ed="#V" n="79" break="no"/>tem delictoris sacerdotis non est efficax ad
+            con<lb ed="#V" n="80" break="no"/>secrationem sacramenti, cum Malachiae 2.
+            scri<lb ed="#V" n="81" break="no"/>ptum sit. Maledicam benedidu onibus vestris,
+            <lb ed="#V" n="82"/>Et Dionysius in epistola ad Demophilum.
+            <lb ed="#V" n="83"/>Perfecte, inquit, cecidit a sacerdotali ordine
+            <lb ed="#V" n="84"/>qui non est illuminatus, &amp; audax quidem
+            ni<lb ed="#V" n="85" break="no"/>mium mihi videtur talis sacerdos manum
+            ap<lb ed="#V" n="86" break="no"/>ponens, &amp; audet immundas infamias ( non
+            c<lb ed="#V" n="87" break="no"/>nim dicam orationes ) super diuina symbola
+            <lb ed="#V" n="88"/>Christi formiter enunciare. Adde quod cum
+            <lb ed="#V" n="89"/>consecratio scelesti ministri scelus sit, &amp; ad
+            <lb ed="#V" n="90"/>peccatum Deus non concurrat, apparet ad
+            <lb ed="#V" n="91"/>talem consecrationem non concurrere.
+            Re<lb ed="#V" n="92" break="no"/>spondetur quod sicut eadem actio inquantum
+            <lb ed="#V" n="93"/>fit ex praua intentione ministri potest esse
+            ma<lb ed="#V" n="94" break="no"/>la, &amp; inquantum fit ex bona intentione
+            Domi<lb ed="#V" n="95" break="no"/>ni esse bona, vt dum seruus iussu probi
+            Domi<lb ed="#V" n="96" break="no"/>ni praua intentione dat eleemosynam, ita
+            bene<lb ed="#V" n="97" break="no"/>dictio &amp; consecratio praui sacerdotis
+            inquan<lb ed="#V" n="98" break="no"/>tum indigne ab ipso fit, est peccatum &amp;
+            maledi<lb ed="#V" n="99" break="no"/>ctione digna, atque adeo ca ratione non
+            con<lb ed="#V" n="100" break="no"/>currit ad illam Deus, sed tamen inquantum
+            <lb ed="#V" n="101"/>prosertur ex persona Christi est sancta &amp;
+            effi<lb ed="#V" n="102" break="no"/>cax ad quam ipse concurrit. Vnde signanter
+            <lb ed="#V" n="103"/>dicitur, Maledicam benedictionibus vestris (id
+            <lb ed="#V" n="104"/>est) qua ratione vestrae sunt.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e2617">
+          <head xml:id="ddsliv-a30kqm-Hd1e2619">Articulus 6</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e2621" type="question-title">Utrum missa mali sacerdotis minus valeat quam missa sacerdotis boni</head>
+          <p xml:id="ddsliv-a30kqm-d1e2624">
+            <lb ed="#V" n="105"/>ARTICVLVS. VI.
+            <lb ed="#V" n="106"/>Utrum missa mali sacerdotus minus valeat:
+            <lb ed="#V" n="107"/>quam missa sacerdotis bomt.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2633">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="initial"/> I iniquus sacerdos, vt iam
+            <lb ed="#V" n="109"/>modo dicebamus,
+            sacrifi<lb ed="#V" n="110" break="no"/>cando peccat, &amp;
+            nihilomi<lb ed="#V" n="111" break="no"/>nus vere consecrat, merito
+            <lb ed="#V" n="112"/>quaeritur, vtrum eius missa
+            <lb ed="#V" n="113"/>tanti sit valoris ac si digne
+            <lb ed="#V" n="114"/>consecraret. Ad quod
+            San<lb ed="#V" n="115" break="no"/>Thom. distinctione praemissa tribus
+            conclu<lb ed="#V" n="116" break="no"/>sionibus respondet. In missa nanque duo est
+            <lb ed="#V" n="117"/>considerare: scilicet, &amp; sacramentum, quod
+            <lb ed="#V" n="118"/>est principale, &amp; orationes, quae illic pro viuis
+            <lb ed="#V" n="119"/>&amp; mortuis funduntur. Est ergo prima
+            conclu<lb ed="#V" n="120" break="no"/>sio. Quantum ad sacramentum non minus
+            va<lb ed="#V" n="121" break="no"/>let missa improbi sacerdotis, quam probi:
+            quo<lb ed="#V" n="122" break="no"/>niam vt arti. proximo dicebamus, ab vtroque
+            <lb ed="#V" n="123"/>idem perficitur sacramentum. Oratio
+            dutem<lb ed="#V" n="124" break="no"/>bifariam potest considerari. Vno modo
+            in<lb ed="#V" n="125" break="no"/>quantum ex deuotione sacerdotis
+            proficisci<pb ed="#V" n="229-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tur, &amp; sic subnectitur secunda conculsio. Non
+            <lb ed="#V" n="2"/>elt dubium quin missa boni sacerdotis magis
+            <lb ed="#V" n="3"/>sit fructuosa. Probatur, primo authoritate
+            ca<lb ed="#V" n="4" break="no"/>nonis. Ipsi lacerdores. 1. quaestio. 1 vbi
+            habe<lb ed="#V" n="5" break="no"/>tur, quod quanto sacerdotes fuerit digniores,
+            <lb ed="#V" n="6"/>tanto facilius in necessitattibus pro quibus
+            cla<lb ed="#V" n="7" break="no"/>mant, exaudiuntur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2693">
+            Imo vero ex orationibus
+            <lb ed="#V" n="8"/>sacerdotis, qui est in peccato, nullus fructus
+            <lb ed="#V" n="9"/>sacramento accrescit apud Deum, quoniam
+            <lb ed="#V" n="10"/>nullius sunt meriti apud ipsum. Sed alio modo
+            <lb ed="#V" n="11"/>ciusmodi orationes considerantur, vt a
+            sacer<lb ed="#V" n="12" break="no"/>dote in persona totius ecclesiae, cuius
+            ministe<lb ed="#V" n="13" break="no"/>rium agit, proferuntur. Quod quidem
+            ministe<lb ed="#V" n="14" break="no"/>rium etiam in iniustis permanet: vt de
+            ministe<lb ed="#V" n="15" break="no"/>rio Christi proxime dicebamus. Et tunc
+            adhi<lb ed="#V" n="16" break="no"/>betur tertia conclusio. Non solum hac ratione
+            <lb ed="#V" n="17"/>oratio iniusti sacerdotis in missa fructuosa est,
+            <lb ed="#V" n="18"/>verum &amp; omnes eius orationes, quas personam
+            <lb ed="#V" n="19"/>ecclesiae gerens in officiis ecclesiasticis soluit,
+            <lb ed="#V" n="20"/>tametsi priuatae eius orationes nullius sint
+            fru<lb ed="#V" n="21" break="no"/>ctus apud deum, secundum illud Prouerb. 28.
+            <lb ed="#V" n="22"/>Qui declinat aures suas ne audiat legem,
+            ora<lb ed="#V" n="23" break="no"/>tio eius erit exccrabilis.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2731">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio praesens celebris est, in qua multi
+            <lb ed="#V" n="25"/>multa extra propriam lineam commiscent
+            Pri<lb ed="#V" n="26" break="no"/>mum quaestionem illam, vtrum missa oblata pro
+            <lb ed="#V" n="27"/>pluribus tan um singulis prosit quantum
+            obla<lb ed="#V" n="28" break="no"/>ta pro vno. Sed haec mhil ad praesentem locum
+            <lb ed="#V" n="29"/>attinet. Dicturi enim de illa sumus, quaestio.
+            se<lb ed="#V" n="30" break="no"/>quenti arti. 1. Nunc ergo non comparatur mis
+            <lb ed="#V" n="31"/>ia respectu eorum pro quibus offertur, sed
+            re<lb ed="#V" n="32" break="no"/>spectu sacerdotum offerentium, caeteris paribus,
+            <lb ed="#V" n="33"/>vtrum ex malitia sacerdotis minuatur valor
+            <lb ed="#V" n="34"/>sacrificii siue pro vno, siue pro pluribus
+            offe<lb ed="#V" n="35" break="no"/>ratur. Et S. Tho. non videtur ad formam
+            quae<lb ed="#V" n="36" break="no"/>stionis respondisse: haud enim conclusit
+            simpli<lb ed="#V" n="37" break="no"/>citer &amp; absolute, vtrum omnibus consideratis
+            <lb ed="#V" n="38"/>missa mali sacerdotis minus valeat. quam
+            mis<lb ed="#V" n="39" break="no"/>sa bom. Nihilominus intendit concludere
+            sim<lb ed="#V" n="40" break="no"/>pliciter partem affirmatiuam.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2771">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Pro cuius intellectu notandum est primo, quod
+            <lb ed="#V" n="42"/>nomine mali sacerdotis intelligimus eum qui est
+            <lb ed="#V" n="43"/>in peccato moutali: nam peccata venialia non
+            <lb ed="#V" n="44"/>obstant gratiae functioni sacramentali.
+            Secun<lb ed="#V" n="45" break="no"/>do notandum, hoc sacramentum considerandum
+            <lb ed="#V" n="46"/>esse, &amp; qua ratione est sacramentum, &amp; qua est
+            <lb ed="#V" n="47"/>sacrificium. Qua enim est sacramentum, effectus
+            <lb ed="#V" n="48"/>eius &amp; fructus est gratia: quae suscipienti conser
+            <lb ed="#V" n="49"/>tur. De qua in praesentiarum nullus habetur
+            <lb ed="#V" n="50"/>sermo: satis enim supra distin. 11. 'quaest. 2. de
+            <lb ed="#V" n="51"/>eo dictum est. Sed quatenus est sacrificiutu,
+            effe<lb ed="#V" n="52" break="no"/>ctus eius est triplex: scilicet, per modum
+            meri<lb ed="#V" n="53" break="no"/>ti, per modum satisfactionis &amp; per modum
+            im<lb ed="#V" n="54" break="no"/>petrationis, quos latius quaest one proxima
+            ar<lb ed="#V" n="55" break="no"/>tic. 1. sumus explicaturi. Vbi &amp; de
+            ofserentibus<lb ed="#V" n="56" break="no"/>habendus est sermo. Congruentius enim
+            duxi<lb ed="#V" n="57" break="no"/>mus, omnia quae ad rationem sacrificu
+            perti<lb ed="#V" n="58" break="no"/>nent, simul illic tractare, vt vicatia se luce
+            dilu<lb ed="#V" n="59" break="no"/>cident, quam membratim ea discerpere. Et
+            <lb ed="#V" n="60"/>ideo hi quae hic desiderentur, illic patebunt.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2818">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Satis ergo erit nudam literam S. Thom,
+            ex<lb ed="#V" n="62" break="no"/>ponere. Ait cnim primum, quod in misia cst duo
+            <lb ed="#V" n="63"/>considerare: scilicet, &amp; sacramentum, quod est
+            <lb ed="#V" n="64"/>principale: &amp; praeterea orationes. Sed rogas,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quod nam istorum sit sacrificium, vtrum solsi
+            <lb ed="#V" n="66"/>sacramentum, an etiam orationes? Nam si
+            so<lb ed="#V" n="67" break="no"/>lum sacramentum, dum consecratur, est
+            sacrisi<lb ed="#V" n="68" break="no"/>cium, consequitur, vt simpliciter sit tanti
+            valo<lb ed="#V" n="69" break="no"/>ris missa mali sacerdotis, quam boni. Et tunc
+            <lb ed="#V" n="70"/>sensus primae conclusionis esset, quod missa
+            <lb ed="#V" n="71"/>mali sacerdotis non minoris est valoris: quia
+            <lb ed="#V" n="72"/>tam vere consecrat ratione characteris: quam
+            <lb ed="#V" n="73"/>bonus. Sed re vera sensus hic non potest stare:
+            <lb ed="#V" n="74"/>nam tunc missa illius nequam sacerdotis, etiam
+            <lb ed="#V" n="75"/>inquantum sacrificium, esset tanti valoris,
+            quan<lb ed="#V" n="76" break="no"/>ti missa boni, quod Sanct. Th. negare videtur.
+            <lb ed="#V" n="77"/>Sensus ergo eius non est iste, quod sola
+            conse<lb ed="#V" n="78" break="no"/>cratio sacramenti censeatur sacrificium: nam
+            <lb ed="#V" n="79"/>sacrificium, vt diximus, dicit oblationem &amp;
+            im<lb ed="#V" n="80" break="no"/>molationem, atque adeo, vt quaestio. sequenti
+            <lb ed="#V" n="81"/>commonstrabimus, non consistit in sola
+            conse<lb ed="#V" n="82" break="no"/>cratione. Quare Sanct. Thomas consulto dixit
+            <lb ed="#V" n="83"/>sacramentum in missa esse principale, quasi
+            <lb ed="#V" n="84"/>non sit totum sacrificium, sed praecipuum in
+            <lb ed="#V" n="85"/>sacrificio, ceu eius substantia.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2878">
+            Imo vero ad
+            sa<lb ed="#V" n="86" break="no"/>crificium non solum concurrunt illa, quae sunt
+            <lb ed="#V" n="87"/>de eius essentia, vt oblatio &amp; sumptio: verum
+            <lb ed="#V" n="88"/>&amp; preces, &amp; orationes, quibus ecclesia instituit
+            <lb ed="#V" n="89"/>sacrificium osserti, quasque sacerdos nomine
+            <lb ed="#V" n="90"/>eius fundit, licet de iure positiuo. At
+            nihilo<lb ed="#V" n="91" break="no"/>minus stat semper argumentum, quod missa
+            <lb ed="#V" n="92"/>mali sacerdotis, etiam quatenus est sacrificium,
+            <lb ed="#V" n="93"/>aequiualeat missae boni. Cuius contrarium
+            vi<lb ed="#V" n="94" break="no"/>detur Sanct. Thom. insinuare, vt patet ex
+            argu<lb ed="#V" n="95" break="no"/>mento, quod affert ex 1. quaest. 1. vbi habetur, &amp;
+            <lb ed="#V" n="96"/>digniores facilius exaudiuntur. Consequentia
+            <lb ed="#V" n="97"/>vero probatur, quoniam nomine sacrificii
+            in<lb ed="#V" n="98" break="no"/>telligitur primo sacramentum, quod idem est
+            <lb ed="#V" n="99"/>prorsus boni &amp; mali, mox preces. Precum
+            au<lb ed="#V" n="100" break="no"/>tem illae, quas sacerdos tanquam persona
+            pri<lb ed="#V" n="101" break="no"/>uata accumulat, per accidens se habent ad
+            sa<lb ed="#V" n="102" break="no"/>crificium, atque adeo inde nihil ei per se
+            accre<lb ed="#V" n="103" break="no"/>scit aut decrescit. Eo vel maxime quod potest
+            <lb ed="#V" n="104"/>contingere, vt nullas adhibeat praeter
+            commu<lb ed="#V" n="105" break="no"/>nes ecclesiae. Illae autem, quas fundit nomine
+            <lb ed="#V" n="106"/>ecclesiae, &amp; potissimum oblationes, eiusdem sunt
+            <lb ed="#V" n="107"/>valoris in bono &amp; malo: quia non innituntur
+            <lb ed="#V" n="108"/>merito ministri, sed ecclesiae. Caietanus hoc
+            <lb ed="#V" n="109"/>loco ob hanc rationem, concedit illatum
+            conse<lb ed="#V" n="110" break="no"/>quens: nempe, simpliciter tanti valoris esse
+            <lb ed="#V" n="111"/>missam mali, quam boni sacerdotis, quoniam
+            <lb ed="#V" n="112"/>vt atque est minister ecclesiae, arbitraturque
+            <lb ed="#V" n="113"/>hanc esse sententiam D. Thomae. Quare ait in
+            <lb ed="#V" n="114"/>tertia conclusione minus dicere, quam
+            inten<lb ed="#V" n="115" break="no"/>dat. Ait enim, quod oratio mali sacerdotis tan
+            <lb ed="#V" n="116"/>quan ministri ecclesiae est fructuosa, sed
+            inten<lb ed="#V" n="117" break="no"/>dit, quod non est minus fructuosa, quam oratio
+            <lb ed="#V" n="118"/>boni sacerdotis. Et subtexit rationem, quod
+            <lb ed="#V" n="119"/>ministerium in persona ecclesiae non est minus
+            <lb ed="#V" n="120"/>fructuosum, quam in persona Christi: minister
+            <lb ed="#V" n="121"/>autem Christi seu bonus, seu malus, aeque
+            san<lb ed="#V" n="122" break="no"/>ctificat. Scotus vero in praesenti distinct.
+            quae<lb ed="#V" n="123" break="no"/>stio. 2. ad tertium principale contrarium
+            te<lb ed="#V" n="124" break="no"/>net: nam meritum, inquit, ecclesiae non est
+            <lb ed="#V" n="125"/>idea abstracta ab indiuiduis, sed meritum
+            ap<lb ed="#V" n="126" break="no"/>plicatum per istum ministrum. Quare ex illa
+            <lb ed="#V" n="127"/>parte non est tanti valoris.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e2972">
+            <lb ed="#V" n="128"/><milestone ed="#V" unit="p" rend="indent"/> Veritatis tamen, nisi fallor, summa sic
+            ha<pb ed="#V" n="229-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>bet. Ad sacrificij valorem astimandum non
+            <lb ed="#V" n="2"/>est habenda ratio peregrinarum orationum,
+            <lb ed="#V" n="3"/>si quas forte sacerdos praeter ecclesiae
+            institu<lb ed="#V" n="4" break="no"/>tum adhibeat: quoniam accidentariae sunt, &amp;
+            <lb ed="#V" n="5"/>saepe nullas adtungit, imo forsan consuluus
+            es<lb ed="#V" n="6" break="no"/>set nullas passim multiplicare. Quare de illis
+            <lb ed="#V" n="7"/>nail, arbitror, sanctum Thomam hic fuitse
+            lo<lb ed="#V" n="8" break="no"/>cutum. Quanui si illas prudentes &amp; scrias
+            in<lb ed="#V" n="9" break="no"/>terserat, suo non careant merito, sicuti neque
+            <lb ed="#V" n="10"/>illae, quas circunstans populus cordate fundit.
+            <lb ed="#V" n="11"/>Tametsi neque debeant illas coaceruare,
+            qu<lb ed="#V" n="12" break="no"/>artentionem audiendae missae pertu bent.
+            Pre<lb ed="#V" n="13" break="no"/>ces itaque, quarum in valore missae habenda
+            <lb ed="#V" n="14"/>est ratio, sunt illae, quae ex ecclesiae
+            institutio<lb ed="#V" n="15" break="no"/>ne fiunt. Illaeque funt, de quibus in
+            praesentia<lb ed="#V" n="16" break="no"/>rum. D. I homas distinguit, quae quidem
+            du<lb ed="#V" n="17" break="no"/>pliciter considerantur. Si enim spectentur
+            qua<lb ed="#V" n="18" break="no"/>tenus sunt ecclesiae, eiusdem valeris sunt in
+            be<lb ed="#V" n="19" break="no"/>no &amp; in malo ministro: sicuti si vir bonus
+            aequa<lb ed="#V" n="20" break="no"/>lem eleemosynam per seruum nequam &amp; per
+            <lb ed="#V" n="21"/>bonum faceret, nihil enim malitia serui officit
+            <lb ed="#V" n="22"/>hero. Sed tamen quatenus eaedem preces
+            con<lb ed="#V" n="23" break="no"/>fiderantur, vt ex peculiari deuotione
+            sacerdo<lb ed="#V" n="24" break="no"/>tis emanat, maioris valoris sunt in bono
+            la<lb ed="#V" n="25" break="no"/>cerdote, quam in malo Hoc autem sufficit, vt
+            <lb ed="#V" n="26"/>missa boni sacerdous simpliciter &amp; absolute
+            <lb ed="#V" n="27"/>omnibus pentatis, melior fit, quam mali.
+            At<lb ed="#V" n="28" break="no"/>que hanc sententiam arbitror esse tum veram,
+            <lb ed="#V" n="29"/>tum ctiam Sanct. Thomae. Primum, quia licet
+            <lb ed="#V" n="30"/>meritum ecclesiae sit in personis Christianae
+            <lb ed="#V" n="31"/>reipublicae, nihilominus applicatur per istum
+            <lb ed="#V" n="32"/>ministrum, quare applicatio, &amp; oblatio
+            sacrifi<lb ed="#V" n="33" break="no"/>cij non est tanti valoris dum fit per prauum
+            <lb ed="#V" n="34"/>sacerdotem. Nam canon citatus, vbi habetur,
+            <lb ed="#V" n="35"/>quod quanto sacerdotes fuerint dioniores,
+            tan<lb ed="#V" n="36" break="no"/>to facilius exaudiuntur, palam loquitur de
+            sa<lb ed="#V" n="37" break="no"/>cerdotibus quatenus sunt ministri ecclesiae,
+            <lb ed="#V" n="38"/>alias non magis denotaret sacerdotes, quam
+            <lb ed="#V" n="39"/>laicos. Et cleemosvna per malum seruum
+            mi<lb ed="#V" n="40" break="no"/>nistrata, licet nilul de merito Domini deterat,
+            <lb ed="#V" n="41"/>nihilominus considerata in particulari non
+            <lb ed="#V" n="42"/>est Deo aque grata. Et quod haec sit opinio
+            <lb ed="#V" n="43"/>sanct. Thomae apparet primo, quia conlulto
+            <lb ed="#V" n="44"/>non dixit oblationem &amp; orationem mali
+            sa<lb ed="#V" n="45" break="no"/>cerdotis, vt est minister ecclesiae,
+            comparati<lb ed="#V" n="46" break="no"/>ue esse tam fructuosam.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3080">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Item in solutionibus argumentorum plane
+            <lb ed="#V" n="48"/>fatetur missam boni ministri esse meliorem,
+            <lb ed="#V" n="49"/>Arguit enim primo loco, quod videatur
+            mis<lb ed="#V" n="50" break="no"/>sa sucerdotis mali non minus valere quam
+            <lb ed="#V" n="51"/>boni, propter illam authoritatem Gregorij in
+            <lb ed="#V" n="52"/>registro. Heu in quam magnum laqueum
+            in<lb ed="#V" n="53" break="no"/>cidunt, qui diuina, &amp; occulta mysteria plus
+            <lb ed="#V" n="54"/>ab alijs sandtificata posse fieri credunt: cum
+            <lb ed="#V" n="55"/>vnus idemque spiritus sanctus ea mysteria
+            occul<lb ed="#V" n="56" break="no"/>te atque inuisibiliter, operando sanctificet.
+            <lb ed="#V" n="57"/>Quam quidem authoritatem D. Thomas
+            in<lb ed="#V" n="58" break="no"/>telligendam censet de sanctitate sacramenti:
+            <lb ed="#V" n="59"/>nam ministri sacramentorum, vt supra dictum
+            <lb ed="#V" n="60"/>est, euam si sint haeretici, vere sacramenta
+            per<lb ed="#V" n="61" break="no"/>ficiunt, quare malus tam vere consecrat quam
+            <lb ed="#V" n="62"/>bonus: ergo a contraria sensu intelligit quod
+            <lb ed="#V" n="63"/>rano sactifici quae consistet in oblatione, secus
+            <lb ed="#V" n="64"/>habet. Id quod in secundo argumento
+            am<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>plius declarat: sicut enim, inquit, baptismus
+            <lb ed="#V" n="66"/>traditur a ministro in virtute Christi, qui
+            ba<lb ed="#V" n="67" break="no"/>ptizat: ita &amp; hoc sacramentum in persona
+            Chri<lb ed="#V" n="68" break="no"/>sti, cuius nomine consecratur, sed non melior
+            <lb ed="#V" n="69"/>baptismus datur a meliore ministro, vt supra
+            <lb ed="#V" n="70"/>dictum est: ergo neque melior missa est, quae
+            <lb ed="#V" n="71"/>celebratur a meliori sacerdote. Et respondet quod
+            <lb ed="#V" n="72"/>in tacramento bapt smi non fiunt solemnes
+            <lb ed="#V" n="73"/>orationes pro omnibus fidelibus sicuti in
+            mis<lb ed="#V" n="74" break="no"/>sa, &amp; ideo non est simile: sed erit simile
+            quan<lb ed="#V" n="75" break="no"/>tum ad sacramentum. Cum ergo hic
+            loqua<lb ed="#V" n="76" break="no"/>tur de oratio nibus, &amp; oblationibus sacerdotis,
+            <lb ed="#V" n="77"/>quatenus est minister, postquam illum
+            con<lb ed="#V" n="78" break="no"/>fert cum ministro baptismi, fit vt illa ratione
+            <lb ed="#V" n="79"/>intelligat missam melioris sacerdotis esse meliorem.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3157">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Et ad maiorem explicationem arguit
+            ter<lb ed="#V" n="81" break="no"/>tio loco. Sicut merua sacerdotum differunt
+            <lb ed="#V" n="82"/>per bonum &amp; melius, ita &amp; per bonum &amp;
+            <lb ed="#V" n="83"/>malum: si ergo missa melioris sacerdotis est
+            me<lb ed="#V" n="84" break="no"/>lior, sequitur quod missa mali est mala, quod est
+            <lb ed="#V" n="85"/>inconueniens: quia malitia ministrorum non
+            <lb ed="#V" n="86"/>potest redundare in Christi mysteria.
+            Re<lb ed="#V" n="87" break="no"/>spondet concesso semper missam melioris
+            sa<lb ed="#V" n="88" break="no"/>cerdots esse mel orem: sed negat
+            consequen<lb ed="#V" n="89" break="no"/>tiam, quod missa mali sit mala: nam per virtute
+            <lb ed="#V" n="90"/>spiritus sancti, cuius char tatis vinculo Chritti
+            <lb ed="#V" n="91"/>membra copulantur, fieri potest, vt priuatum
+            <lb ed="#V" n="92"/>bonum vnius redundet in bonum alue rius,
+            ma<lb ed="#V" n="93" break="no"/>lum autem vnius nunquam in alterum,
+            ni<lb ed="#V" n="94" break="no"/>si per eius proprium consensum, redundat. Et
+            <lb ed="#V" n="95"/>ideo missa mali sacerdotis virtute &amp; merito
+            <lb ed="#V" n="96"/>ecclesiae semper est bona.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3197">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Sit ergo articuli resolutio, quod cum ex
+            sa<lb ed="#V" n="98" break="no"/>crificio missae triplex percipiatur fructus, vnus!
+            <lb ed="#V" n="99"/>per modum meriti talem hostiam offerentis,
+            <lb ed="#V" n="100"/>hic in sacerdote, qui culpa mortali maculatut,
+            <lb ed="#V" n="101"/>nullus est prorsus quatenus oblatio ex ipsius
+            <lb ed="#V" n="102"/>deuotione procedit, quia extra gratiam
+            nul<lb ed="#V" n="103" break="no"/>lum est meritum. Sed quatenus illa oblatio
+            <lb ed="#V" n="104"/>est ecclesiae, applicabitur illic Christi &amp;
+            etele<lb ed="#V" n="105" break="no"/>six meritum
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3220">
+            <lb ed="#V" n="106"/>secundus effectus est satisfactio virtute
+            ope<lb ed="#V" n="107" break="no"/>ris, id est, hottiae exhibitae, qui quidem, vt vanct.
+            <lb ed="#V" n="108"/>Thom. quaeflio. 79. articu. 5. nos docuit
+            cre<lb ed="#V" n="109" break="no"/>sen ex deuotione oflerentis. Ex quo fit, vt
+            ra<lb ed="#V" n="110" break="no"/>tione mali la cerdotis non crescat: quia sua
+            de<lb ed="#V" n="111" break="no"/>uotio nullius est valoris, sed quatenus per ipsum
+            <lb ed="#V" n="112"/>authoritate ecclesiae sacrificium offertur, erit
+            <lb ed="#V" n="113"/>aequalis in omnibus malis sacerdotibus, ad
+            mo<lb ed="#V" n="114" break="no"/>dum quo de gratia baptismi paruulorum
+            lo<lb ed="#V" n="115" break="no"/>quuti sumus. Augetur nihilominus in
+            vnoquo<lb ed="#V" n="116" break="no"/>que aliorum offerentium, qui in gratia
+            extite<lb ed="#V" n="117" break="no"/>rint-quales sunt, (vt quaestio. proxima
+            videbi<lb ed="#V" n="118" break="no"/>mus )circunstantes, atque omnes, qui in
+            alimen<lb ed="#V" n="119" break="no"/>tum sacerdotis eleemosy natum subsidia
+            confe<lb ed="#V" n="120" break="no"/>runt. Pari modo tertius efectus
+            impetratio<lb ed="#V" n="121" break="no"/>nis, qui per modum luffragii applicatur
+            defun<lb ed="#V" n="122" break="no"/>ctis nihil virtute mali sacerdotis, quatenus est
+            <lb ed="#V" n="123"/>priuata persona, vasebit. Nihilominus
+            quate<lb ed="#V" n="124" break="no"/>nus oblatio fit authoritate &amp; institutione
+            ec<lb ed="#V" n="125" break="no"/>clesiae, suum obtinebit valorem. Atque idem
+            <lb ed="#V" n="126"/>dicendum de circunstantibus, aut eleemosynam
+            <lb ed="#V" n="127"/>offerentibus si sunt in peccato.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3270">
+            <lb ed="#V" n="128"/><milestone ed="#V" unit="p" rend="indent"/> sed quispiam forsan contra hanc decisionem
+            <pb ed="#V" n="230-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fic insurget. Si val or missae potissimum
+            eccle<lb ed="#V" n="2" break="no"/>siae merito nititur, sequeretur etiam ex hac
+            par<lb ed="#V" n="3" break="no"/>te esse variabilem: nam vno tempore in
+            eccle<lb ed="#V" n="4" break="no"/>sia est amplior iustorum numerus, quam in
+            <lb ed="#V" n="5"/>altero, &amp; nonnunquam personae maioris
+            san<lb ed="#V" n="6" break="no"/>ctitatis. Gabriel super canonem lectionc. 26.
+            <lb ed="#V" n="7"/>suum secutus Al a cum conclusionem
+            conce<lb ed="#V" n="8" break="no"/>dit Cuius tamen veritatis nihil certi aut
+            ex<lb ed="#V" n="9" break="no"/>plorati habeo. Primum enim apparet
+            praefa<lb ed="#V" n="10" break="no"/>ta ratio non prorsus despicabilis. Sed tamen
+            <lb ed="#V" n="11"/>ab altera parte apparet argumentum, quod
+            <lb ed="#V" n="12"/>sacramentorum ministeria non fundantur in
+            <lb ed="#V" n="13"/>gratia personarum ecclesiae, sed in passione
+            <lb ed="#V" n="14"/>Christi. Quare l'cet per impossibile nulla
+            es<lb ed="#V" n="15" break="no"/>set in tota ecclesia persona Deo grata,
+            nihilo<lb ed="#V" n="16" break="no"/>minus sacrificium, suum haberet valorem.
+            <lb ed="#V" n="17"/>Item quia ecclesia per habitus pertonarum
+            ni<lb ed="#V" n="18" break="no"/>hil ad sacrificium attendendum, sed
+            dormien<lb ed="#V" n="19" break="no"/>tium, vel alijs vacantium rebus, non offert
+            <lb ed="#V" n="20"/>sacrificium, led solum per actum sacerdotis &amp;
+            <lb ed="#V" n="21"/>circunstantium &amp; eleemosynas ministrantium:
+            <lb ed="#V" n="22"/>ergo ex aliorum dignitate nulla fieri videtur
+            <lb ed="#V" n="23"/>ecclesiae acceslio.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e3331">
+          <head xml:id="ddsliv-a30kqm-Hd1e3333">Articulus 7</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e3335" type="question-title">Utrum haeretici, schismatici et excommunicati possint consecrare</head>
+          <p xml:id="ddsliv-a30kqm-d1e3338">
+            <lb ed="#V" n="24"/>ARTICVLVS. VII.
+            <lb ed="#V" n="25"/>Vtrum haeretici, schismatici, &amp; excomusunicati,
+            <lb ed="#V" n="26"/>possint consecrare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3347">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="initial"/> Nter iniquos ministros
+            qui<lb ed="#V" n="28" break="no"/>dam sunt simpliciter
+            pec<lb ed="#V" n="29" break="no"/>catores, quos dictum est
+            con<lb ed="#V" n="30" break="no"/>secrare posse: sed alij unt
+            <lb ed="#V" n="31"/>ab ecclesia praecisi, de
+            qui<lb ed="#V" n="32" break="no"/>ous maius est dubiom.
+            Qua<lb ed="#V" n="33" break="no"/>re non defuerunt, qui
+            dice<lb ed="#V" n="34" break="no"/>rent haereticos,
+            schismati<lb ed="#V" n="35" break="no"/>cos &amp; excommunicatos: quia sunt extra
+            ec<lb ed="#V" n="36" break="no"/>clesiam, non posse perficere hoc sacramentum.
+            <lb ed="#V" n="37"/>Quibus Magister Sententiarum distinctione
+            <lb ed="#V" n="38"/>praesenti subscribere visus est. Sed Diuus
+            Tho<lb ed="#V" n="39" break="no"/>mas praemisus quibusdam distinctionibus,
+            qua<lb ed="#V" n="40" break="no"/>tuor respondet conclusionibus. Possumus
+            e<lb ed="#V" n="41" break="no"/>nim loqui &amp; de receptione potestatis sacerdo
+            <lb ed="#V" n="42"/>talis, &amp; de eius vsu.
+            <lb ed="#V" n="43"/>Est ergo prima conclusio. Illi qui intra
+            ec<lb ed="#V" n="44" break="no"/>clesiam constituti &amp; secundum erus statuta
+            or<lb ed="#V" n="45" break="no"/>dinati sunt, postmodum vero per haeresim,
+            schi<lb ed="#V" n="46" break="no"/>sma, vel ex communicationem ab ipsa
+            praescin<lb ed="#V" n="47" break="no"/>duntur, recte quidem facultatem susceperunt,
+            <lb ed="#V" n="48"/>sed non recte ea vtuntur, eo quod contra eccle
+            <lb ed="#V" n="49"/>six iossum illam exercent.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3400">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Qui dum sunt ab
+            eccle<lb ed="#V" n="51" break="no"/>sia praec si ordinem sacerdotii recipiunt, illi
+            <lb ed="#V" n="52"/>nec recte potestatem habent, nec quamdiu sunt prae
+            <lb ed="#V" n="53"/>tisi recte illa utuntur, quia vtruno, est contra
+            <lb ed="#V" n="54"/>ecclesiae ordinem, quae precilos ab ordmnibus,
+            <lb ed="#V" n="55"/>cohibet, tam suscipiendis, quam exercendis.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3418">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Vtrique veram habent
+            <lb ed="#V" n="57"/>potellatem, vt siue sacra pentum consecrare at
+            <lb ed="#V" n="58"/>tentent, vere conserrent, siue minstrare, vero
+            <lb ed="#V" n="59"/>ministrent. Probarut autoritete Augustint lio.
+            <lb ed="#V" n="60"/>secundo contra Parmgnianum, vei a t. Aliud
+            <lb ed="#V" n="61"/>ell aliquid omnino non habere, aliud autem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>non recte habere. Et similiter, est aliud non
+            <lb ed="#V" n="63"/>dare, &amp; aliud non recte dare. Et quod haeretici
+            <lb ed="#V" n="64"/>eandem habeant potestatem, illo documento
+            il<lb ed="#V" n="65" break="no"/>lic monstrat, quod cum redeunt ad vnitatem
+            <lb ed="#V" n="66"/>ecclesiae, non reordinantur, sed recipiuntur in
+            <lb ed="#V" n="67"/>suis ordinibus. Ad idem facit quod artic. 5. ex
+            <lb ed="#V" n="68"/>eodem Augustino libro De corpore Domini,
+            <lb ed="#V" n="69"/>cano. intra catholicam ecclesiam. 1. quaest. 1.
+            ci<lb ed="#V" n="70" break="no"/>tauimus, vbi in hunc modum legitur. Intra
+            <lb ed="#V" n="71"/>catholicam ecclesiam in myllerio corporis &amp;
+            <lb ed="#V" n="72"/>sanguinis domini nihil a bono maius, nhil a
+            <lb ed="#V" n="73"/>malo minus perficitur sacerdote.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3463">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Qui extra ecclesiam vel
+            <lb ed="#V" n="75"/>ondmnatur, vel potestate ordinum vtitur,
+            morta<lb ed="#V" n="76" break="no"/>liter peccat: quia non recte secundum
+            eccle<lb ed="#V" n="77" break="no"/>siae ordinem id facit: quare neque fructum
+            sa<lb ed="#V" n="78" break="no"/>crificii percipere potest.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3477">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> De his conclusionibus nullum est hic
+            neces<lb ed="#V" n="80" break="no"/>se adhibere verbum: quippe, quas
+            distinctio<lb ed="#V" n="81" break="no"/>ne. 1. q. 5 art. 5. in tractatu de ministris in genc
+            <lb ed="#V" n="82"/>re quam plurimis autoritatibus Augustini
+            at<lb ed="#V" n="83" break="no"/>que aliorum sanctorum ac perinde ecclesiae
+            <lb ed="#V" n="84"/>sanctionibus satis monstrauimus esse
+            constabi<lb ed="#V" n="85" break="no"/>litas, quorum prima de consecrat. distinct. 4.
+            <lb ed="#V" n="86"/>referuntur, vt can. Romanus can. Si qui. &amp; can.
+            <lb ed="#V" n="87"/>Si re vera: &amp; quamplurimis aliis.
+            Quapro<lb ed="#V" n="88" break="no"/>pter in hac parte opinio Magistri
+            sententia<lb ed="#V" n="89" break="no"/>rum repudiatur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3504">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum colligit Sanct.
+            Tho<lb ed="#V" n="91" break="no"/>mas ex Augustino dicente, extra ecclesiam
+            ca<lb ed="#V" n="92" break="no"/>tholicam non esse locum veri tacrificii, can.
+            su<lb ed="#V" n="93" break="no"/>pra allegato Intra catho. eccle. 1. quaest. 1 &amp; ex
+            <lb ed="#V" n="94"/>sancto Leone Papa ibidem can In ecclesia. vbi
+            <lb ed="#V" n="95"/>ait. Aliter (. S quam in ecclesia, quae corpus
+            <lb ed="#V" n="96"/>Christi est ) nec rata sunt sucerdotia, neque
+            ve<lb ed="#V" n="97" break="no"/>ra sacrificia. Et in concilio Laodicensi can.
+            <lb ed="#V" n="98"/>Non oportet, legitur, quod non oportet
+            haere<lb ed="#V" n="99" break="no"/>ticorum benedictiones accipere: quoniam
+            ma<lb ed="#V" n="100" break="no"/>gis sunt maledictiones quam benedictiones Et
+            <lb ed="#V" n="101"/>multa hu iuscemodi alia adducit testimonia
+            Pe<lb ed="#V" n="102" break="no"/>trus Lombardus in eandem sententiam. Haec
+            <lb ed="#V" n="103"/>autem &amp; similia cuncta, inquit Sanct. Thomas,
+            <lb ed="#V" n="104"/>intelligenda sunt quantum ad hoc, quod extra
+            <lb ed="#V" n="105"/>ecclesiam non recte sacrificium offertur, quare
+            <lb ed="#V" n="106"/>nullum est illic spirituale sacrificium, quod sit
+            <lb ed="#V" n="107"/>verum veritate fructus: est aut em verum
+            veri<lb ed="#V" n="108" break="no"/>tate sacramenti, quemadmodum supra diximus,
+            <lb ed="#V" n="109"/>peccatorem sacramentaliter Christi corpus
+            su<lb ed="#V" n="110" break="no"/>mere, non autem spiritualiter.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3553">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Innocentius (vt can. Aria
+            <lb ed="#V" n="112"/>nos. eadem causa &amp; quaestione legitur ) ait.
+            <lb ed="#V" n="113"/>Arianos, caeterasque ciusmodi pestes
+            detesta<lb ed="#V" n="114" break="no"/>mur: quia licet eorum laicos conuersos ad
+            <lb ed="#V" n="115"/>Deum sub imagine poenitentiae suscipimus
+            ta<lb ed="#V" n="116" break="no"/>men clerici eorum non videntur cum sacerdo
+            <lb ed="#V" n="117"/>tui aut cuiuspiam ministri suscipiendi dign ta
+            <lb ed="#V" n="118"/>te esse, quibus solum baptismum ra um
+            es<lb ed="#V" n="119" break="no"/>se permiteimus: ergo haeretici Lcetdotali
+            di<lb ed="#V" n="120" break="no"/>gnitate non funguntur, atque adeo conse-raro
+            <lb ed="#V" n="121"/>nequeunt. Respondetur, illic pontificem non
+            <lb ed="#V" n="122"/>loqui de potestate quantum ad cousecrandum
+            <lb ed="#V" n="123"/>hoc sacramentum, ceteraque; perficiendum, sed
+            <lb ed="#V" n="124"/>de solo potestutis vsu, videlicet, quod permittitur
+            <lb ed="#V" n="125"/>illis in extrema necessitate baptizare
+            paruu<pb ed="#V" n="230-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>los, vt tunc baptizando non peccent, sed nulla
+            <lb ed="#V" n="2"/>tenus permittitur, vt consecrent aut alia
+            sacra<lb ed="#V" n="3" break="no"/>menta ministrem.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3598">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Ille qui extra ecclesiam est
+            <lb ed="#V" n="5"/>nihil agere posse videtur in persona &amp;
+            potesta<lb ed="#V" n="6" break="no"/>te ecclesiae, sacerdos autem non videtur nisi in
+            <lb ed="#V" n="7"/>tali potestate consecrare posse: quando quidem
+            <lb ed="#V" n="8"/>&amp; ritu &amp; forma ecclesiae id facit: ergo &amp; qui
+            <lb ed="#V" n="9"/>extra ecclesiam est minime consecrat.
+            Respon<lb ed="#V" n="10" break="no"/>detur, quod sacerdos in precibus quidem, &amp;
+            <lb ed="#V" n="11"/>orationibus proferendis in persona ecclesiae
+            lo<lb ed="#V" n="12" break="no"/>quitur, consecrationis vero formam non nisi
+            <lb ed="#V" n="13"/>in persona Christi pronunciat. Ob idque ab
+            <lb ed="#V" n="14"/>ecclesia praecisus per characterem ordinis, qui
+            <lb ed="#V" n="15"/>est Christi potestas, vere consecrat: praeces
+            ta<lb ed="#V" n="16" break="no"/>men eius nullius sunt virtutis, aut efficaciae.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e3632">
+          <head xml:id="ddsliv-a30kqm-Hd1e3634">Articulus 8</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e3636" type="question-title">Utrum sacerdos degradatus possit hoc sacramentum conficere</head>
+          <p xml:id="ddsliv-a30kqm-d1e3639">
+            <lb ed="#V" n="17"/>ARTICVLVS. VIII.
+            <lb ed="#V" n="18"/>Utrum sacerdos degradatus possit hoc
+            satramen<lb ed="#V" n="19" break="no"/>tum conficere.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3648">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="initial"/> via degradationis nomen
+            <lb ed="#V" n="21"/>ablationem sonare videtur
+            <lb ed="#V" n="22"/>gradus sacerdotii, de
+            degra<lb ed="#V" n="23" break="no"/>dato singulariter quaeritur,
+            <lb ed="#V" n="24"/>an possit consecrare. Ad
+            <lb ed="#V" n="25"/>quod hac conclusione
+            re<lb ed="#V" n="26" break="no"/>(bondetur. Sacerdos
+            degra<lb ed="#V" n="27" break="no"/>datus potest hoc conficere
+            <lb ed="#V" n="28"/>sacramentum: ita vt si consecret, licet
+            pecca<lb ed="#V" n="29" break="no"/>tum mortale committat, consecratio tamen
+            te<lb ed="#V" n="30" break="no"/>neat.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3675">
+            Probatur primo authoritate Augustini
+            <lb ed="#V" n="31"/>codem. 2. libro contra Parmenianum, vbi
+            osten<lb ed="#V" n="32" break="no"/>dit apostatas a fide non carere baptismate, per
+            <lb ed="#V" n="33"/>hoc quod per poenitentiam redeuntibus
+            bapti<lb ed="#V" n="34" break="no"/>smus non restituitur, quod signum est, illum
+            <lb ed="#V" n="35"/>nunquam amisisse: quamobrem cum similiter
+            <lb ed="#V" n="36"/>dum degradati reconciliantur, non iterum
+            or<lb ed="#V" n="37" break="no"/>dinentur, signum est sacerdotij gradum non
+            <lb ed="#V" n="38"/>amisisse, atque adeo degradatum consecrare
+            <lb ed="#V" n="39"/>posse. Et ratio id ipsum elucidat. Potestas enim
+            <lb ed="#V" n="40"/>consecrandi eucharistiam ad sacerdotalis
+            cha<lb ed="#V" n="41" break="no"/>racterem ordinis attinet, character vero
+            qui<lb ed="#V" n="42" break="no"/>libee, vt proprio loco dictum est, quia cum
+            con<lb ed="#V" n="43" break="no"/>secratione datur, indelebilis est sicut omnes
+            <lb ed="#V" n="44"/>quarumcunque rerum consecrationes
+            perpe<lb ed="#V" n="45" break="no"/>tuae sunt, neque amitti, neque iterari possunt:
+            er<lb ed="#V" n="46" break="no"/>go in degradato permanet character, atque
+            <lb ed="#V" n="47"/>adeo eius consecratio erit valida. Et
+            confirma<lb ed="#V" n="48" break="no"/>tur authoritate Augustini eodem libr. 2.
+            cita<lb ed="#V" n="49" break="no"/>to contra Parmenianum, vbi ait, vtrumque (
+            seili<lb ed="#V" n="50" break="no"/>cet baptismus &amp; ordo) sacramentum est, &amp;
+            <lb ed="#V" n="51"/>quadam consecratione vtrumque homini
+            da<lb ed="#V" n="52" break="no"/>tur: illud, scilicet, cum baptizatur, istud cum
+            <lb ed="#V" n="53"/>ordinatur: ideoque non licet a catholicis
+            vtrun<lb ed="#V" n="54" break="no"/>que iterari. Ex quo fit, vt character ordinis
+            <lb ed="#V" n="55"/>perinde atque baptismi sit indelebilis. Circa
+            <lb ed="#V" n="56"/>hos duos articulos dubium est non
+            dissimulan<lb ed="#V" n="57" break="no"/>dum. quod ex solutione tertii argumenti
+            arti<lb ed="#V" n="58" break="no"/>culi praecedentis ortum habet: videlicet, vtrum
+            <lb ed="#V" n="59"/>sacrificium istorum qui sunt ab ecclesia
+            praeci<lb ed="#V" n="60" break="no"/>si licet nihil illis prosit, prosit tamen alijs pro
+            <lb ed="#V" n="61"/>quibus offertur. Apparet enim ex verbis Sanct.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>Thomae colligi, vt nihil prorsus proficiat. Ait,
+            <lb ed="#V" n="63"/>inquam, preces nomine ecclesiae in missa fieri,
+            <lb ed="#V" n="64"/>&amp; ideo in haereticis &amp; aliis praecisis nullius esse
+            <lb ed="#V" n="65"/>efficaciae. Secundo id vehementius
+            confirma<lb ed="#V" n="66" break="no"/>tur: quia ecclesia non intendit per illos
+            sacri<lb ed="#V" n="67" break="no"/>ficium offerre, quicquid sit de consecratione
+            sa<lb ed="#V" n="68" break="no"/>cramenti, quae fit in persona Christi: ergo qua
+            <lb ed="#V" n="69"/>ratione est sacrificium nullius valoris est.
+            Ter<lb ed="#V" n="70" break="no"/>tio. Qui sacrificium ab haereticis offetri
+            pe<lb ed="#V" n="71" break="no"/>tunt, aut a degradatis &amp; schismaticis, &amp; qui
+            <lb ed="#V" n="72"/>eorum sacrificiis intersunt, peccant: ergo neqz
+            <lb ed="#V" n="73"/>illis vllo modo est fructuosum. Quarto. Cum
+            <lb ed="#V" n="74"/>Lutherani nostra irrideant sacrificia, ridiculum
+            <lb ed="#V" n="75"/>apparet fateri, quod cum pro nobis offerant
+            <lb ed="#V" n="76"/>quicquam proiit, praesertim illi qui veritatem
+            <lb ed="#V" n="77"/>corporis &amp; sanguinis in sacramento abnepant,
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3783">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Certe res est dubia: nihilominus per has
+            di<lb ed="#V" n="79" break="no"/>stinctiones respondetur. Primum. Certum est
+            <lb ed="#V" n="80"/>ipsis praecisis sacrificium, quia tune peccant nil
+            <lb ed="#V" n="81"/>prodesse. Secundo. Notum quoque est eorum
+            <lb ed="#V" n="82"/>preces quatenus ex eorum deuotione
+            dima<lb ed="#V" n="83" break="no"/>nant, nullius esse efficaciae: quia peccant
+            offe<lb ed="#V" n="84" break="no"/>rendo. Tertio. Et id manifestum est nullum
+            <lb ed="#V" n="85"/>eorum, qui scientes ab eis petunt sacrificium,
+            <lb ed="#V" n="86"/>aut sacrificio intersunt, ellum percipere
+            fru<lb ed="#V" n="87" break="no"/>ctum: quia etiam peccant.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3808">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Dubium ergo huc deuoluitur. Si quis igno-I
+            <lb ed="#V" n="89"/>rans hanc sacerdotem esse Lutheranum,
+            bo<lb ed="#V" n="90" break="no"/>na fide det ei eleemosynam pro sacrificio cui
+            <lb ed="#V" n="91"/>etiam intersit, &amp; haereticus intendens facere,
+            <lb ed="#V" n="92"/>quod ecclesia catholica vere consecret, licet
+            <lb ed="#V" n="93"/>non credat illic esse corpus &amp; sanguinem, vtrum
+            <lb ed="#V" n="94"/>prosit illi, pro quo offertur. Ad quod sub
+            alio<lb ed="#V" n="95" break="no"/>rum censura respondens asseruerim illis pro¬ i
+            <lb ed="#V" n="96"/>desse: nam quicquid sit de precibus:
+            consecra<lb ed="#V" n="97" break="no"/>tio tamen fit in persona Christi, atque ideo in
+            <lb ed="#V" n="98"/>persona ecclesiae: quia cum character sit
+            indele<lb ed="#V" n="99" break="no"/>bilis, quamuis possit ecclesia prohibere vsum,
+            <lb ed="#V" n="100"/>non tamen tollere potestatem, quin quicunqz
+            <lb ed="#V" n="101"/>sacerdotes eius intentione vtantur, in eius
+            po<lb ed="#V" n="102" break="no"/>testate consecrent, lumantque sacramentum: &amp;
+            <lb ed="#V" n="103"/>cum in hoc sacrificii substantia consistat, fit vt
+            <lb ed="#V" n="104"/>sacrificium natura sua prosit aliis pro quibus
+            <lb ed="#V" n="105"/>offertur, si sint in gratia. Eadem ratione
+            con<lb ed="#V" n="106" break="no"/>cedere, quod etiam si haereticus non requisitus,
+            <lb ed="#V" n="107"/>sed sua sponte sacrificet, intendendo quod
+            fa<lb ed="#V" n="108" break="no"/>cit ecclesia, offeratque pro Papa, pro rege, proquam;
+            <lb ed="#V" n="109"/>aliis Dei amicis, proderit illis' sacrificium: nam
+            <lb ed="#V" n="110"/>quod requisitus, vel sua sponte faciat, naturam
+            sa<lb ed="#V" n="111" break="no"/>crificii non mutat. Et quod haec fuerit sententia
+            <lb ed="#V" n="112"/>Sanct. Thom. apparet ex artic. 6. vbi dixit, quod
+            <lb ed="#V" n="113"/>missa mali sacerdotis absque vlla distinctione
+            <lb ed="#V" n="114"/>praecisi, vel non praecisi, est fructuosa. Et in
+            so<lb ed="#V" n="115" break="no"/>lutione tertit dixit, quod non est mala.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3872">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> De praecibus tamen eius est maius dubium,
+            <lb ed="#V" n="117"/>eo quod simpliciter in praedicta solutione in
+            <lb ed="#V" n="118"/>7. artic. ait Sanctus Tho. quod orationes praecisi!
+            <lb ed="#V" n="119"/>nullam habent efficaciam: vbi insinuat quod
+            <lb ed="#V" n="120"/>illas non fundit quatenus minister ecclesiae, eo
+            <lb ed="#V" n="121"/>quod est ab ipsa praecisus. Quare quod dixerat
+            ar<lb ed="#V" n="122" break="no"/>tic. 6. orationes sacerdotis peccatoris in missa,
+            <lb ed="#V" n="123"/>quatenus est minister ecclesiae, esse fructuosas,
+            <lb ed="#V" n="124"/>non videtur praecisos comprehendere. Qui
+            au<lb ed="#V" n="125" break="no"/>tem dicere vellet, quod ecclesia praescindende
+            <pb ed="#V" n="231-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>haereticos, degradatos &amp; alios non potest
+            face<lb ed="#V" n="2" break="no"/>re quin si sacrificent, eius vtantur potestate,
+            <lb ed="#V" n="3"/>etiam in fundendis precibus, quamuis peccent,
+            <lb ed="#V" n="4"/>glossure potest dictum Sancti Thomc, quod
+            eo<lb ed="#V" n="5" break="no"/>rum praeces nullius sunt efficaciae, quatenus ex
+            <lb ed="#V" n="6"/>eorum deuotione promanant, secus quatenus
+            <lb ed="#V" n="7"/>eas in potestate ecclesiae osserunt. Tametsi prior
+            <lb ed="#V" n="8"/>solutio gratius literae S. Thomae arrideat.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3919">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum in praesenti articulo
+            <lb ed="#V" n="10"/>dicit sanctus Thom, ex cano. Quod quidam.
+            <lb ed="#V" n="11"/>paragr. Opponitur. 1. q. 1. cuius veaba sunt.
+            Su<lb ed="#V" n="12" break="no"/>spenso, vel deposito sacerdote nulla ei
+            relin<lb ed="#V" n="13" break="no"/>quitur potestas sacrificandi, sed baptizandi,
+            <lb ed="#V" n="14"/>quae etiam est in laicis, &amp; haereticis. Ad quod
+            <lb ed="#V" n="15"/>respondet, non esse dictum assertiue, sed
+            inqui<lb ed="#V" n="16" break="no"/>sitiue, vt ex circunstantia literae haberi potest.
+            <lb ed="#V" n="17"/>Haud enim illa verba sunt Augustini, cuius est
+            <lb ed="#V" n="18"/>Canon, sed Gratiani verbis Augustini
+            opponen<lb ed="#V" n="19" break="no"/>tis. Ex quo colligitur error glossae Ioannis
+            su<lb ed="#V" n="20" break="no"/>per can. Accedens. distinct. 50. asserentis cleri
+            <lb ed="#V" n="21"/>cum degradatum non retinere ordines, nec
+            con<lb ed="#V" n="22" break="no"/>ficere sacramentum. Glossatores enim isti quo
+            <lb ed="#V" n="23"/>ties in ius diuinum falcem mittunt,
+            cruentan<lb ed="#V" n="24" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3957">
+            Secundo arguitur. Ille qui aliquid dat
+            <lb ed="#V" n="25"/>potest etiam auferre: sed episcopus dat
+            presby<lb ed="#V" n="26" break="no"/>tero potestatem consecrandi ordinando
+            ip<lb ed="#V" n="27" break="no"/>sum: ergo candem ei degradando aufert.
+            Re<lb ed="#V" n="28" break="no"/>spondetur, quod episcopus illam potestatem
+            <lb ed="#V" n="29"/>non confert virtute propria, sed tanquam
+            mi<lb ed="#V" n="30" break="no"/>nister Dei, quam ideo tollere nequit: iuxta
+            ver<lb ed="#V" n="31" break="no"/>bum Christi, Matth. 19. Quos Deus
+            coniun<lb ed="#V" n="32" break="no"/>xir, homo non separet: sicuti neque, qui bapti
+            <lb ed="#V" n="33"/>vat, potest vnquam in baptizato characterem
+            <lb ed="#V" n="34"/>delere.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3981">
+            Tertio arguitur. Sacerdos per
+            degra<lb ed="#V" n="35" break="no"/>dationem, aut amittit potestatem consecrandi,
+            <lb ed="#V" n="36"/>aut solam executionem: non solam
+            executio<lb ed="#V" n="37" break="no"/>nem, quia cum illam etiam excommunicatus
+            <lb ed="#V" n="38"/>amittat, nihil degradatio excommunicationi
+            su<lb ed="#V" n="39" break="no"/>peradderet: ergo amittit ordinem &amp; gradum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e3995">
+            <lb ed="#V" n="40"/>Respondetur, quod per excommunicationem, cum
+            <lb ed="#V" n="41"/>sit medicinalis poena, non priuatur sacerdos
+            <lb ed="#V" n="42"/>executione characteris quasi in perpetuum, sed
+            <lb ed="#V" n="43"/>in tempus correctionis gratia: degradatio
+            ve<lb ed="#V" n="44" break="no"/>ro quae propter enormia facinoram, &amp;
+            potissi<lb ed="#V" n="45" break="no"/>mum propter incorrigibilitatem fit, est
+            priua<lb ed="#V" n="46" break="no"/>tio quaedam executionis ordinum, quasi in
+            per<lb ed="#V" n="47" break="no"/>petuum. Tametsi neque omnino eis
+            occluda<lb ed="#V" n="48" break="no"/>tur regressus, si diguam egerint poenitentiam.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e4018">
+          <head xml:id="ddsliv-a30kqm-Hd1e4020">Articulus 9</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e4022" type="question-title">Utrum liceat ab excommunicatis vel haereticis seu peccatoribus communionem recipere et eorum missam audire</head>
+          <p xml:id="ddsliv-a30kqm-d1e4025">
+            <lb ed="#V" n="49"/>ARTICVLVS. IX.
+            <lb ed="#V" n="50"/>Vtrum liceat ab excommunicatis, vel bareticis ses
+            <lb ed="#V" n="51"/>peccatoribus communionem recipere,
+            <lb ed="#V" n="52"/>&amp; eorum missam audire.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4036">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="initial"/> Est eorum delictum, qui in
+            de<lb ed="#V" n="54" break="no"/>licto missas celebrant, sequitur
+            <lb ed="#V" n="55"/>de alijs, qui cum illis in missa
+            <lb ed="#V" n="56"/>participant, vt exploretur an
+            <lb ed="#V" n="57"/>criam delinquant. Ad quod
+            Di<lb ed="#V" n="58" break="no"/>uus Thom. duabus
+            conclusioni<lb ed="#V" n="59" break="no"/>bus respondet. Prima est. Non licet a
+            praeci<lb ed="#V" n="60" break="no"/>sis communionem accipere, aut eorum
+            mis<lb ed="#V" n="61" break="no"/>sam audire. Probatur, quia illi scilicet
+            haere<cb ed="#V" n="b"/><lb ed="#V" n="62" break="no"/>tici vel schismatiei, aut excommunicati, vel
+            <lb ed="#V" n="63"/>etiam peccatores, quamuis habeant
+            potesta<lb ed="#V" n="64" break="no"/>tem consetrandi eucharistiam, tamen non es
+            <lb ed="#V" n="65"/>recte veuntur, sed, vt proxime dictum est,
+            pec<lb ed="#V" n="66" break="no"/>cant vtentes: quicunque autem communicat
+            <lb ed="#V" n="67"/>alicui in peccato, ipse particeps peccati
+            effici<lb ed="#V" n="68" break="no"/>tur. vnde in 2. canonica Ioannes dicit, quod
+            <lb ed="#V" n="69"/>qui dixerit ei, Aue (scilicet, haeretico)
+            com<lb ed="#V" n="70" break="no"/>municat operibus illius malignis: &amp; ideo non
+            <lb ed="#V" n="71"/>licet a praedictis communionam accipere, aut
+            <lb ed="#V" n="72"/>eorum missam audire. Haec vero verba non
+            <lb ed="#V" n="73"/>intelligas, vt in superficie sonant tanquam
+            <lb ed="#V" n="74"/>assertam conclusionem, sed vt statim
+            expo<lb ed="#V" n="75" break="no"/>nitur: nam cum in priori praemissa inter alios
+            <lb ed="#V" n="76"/>connumerauerit etiam peccatores non
+            prae<lb ed="#V" n="77" break="no"/>cisos, si verbum, praedictis, comprehensum
+            <lb ed="#V" n="78"/>omnes referret, falsa esset conclusio: quia non
+            <lb ed="#V" n="79"/>est peccatum sacramentum a peccatore
+            susci<lb ed="#V" n="80" break="no"/>pere, si non est excommunicatus. Imo
+            colle<lb ed="#V" n="81" break="no"/>ctio non est valida: nempe, ob id, quod ipsi
+            <lb ed="#V" n="82"/>celebrando peccent, peccatum esse eorum, vel
+            <lb ed="#V" n="83"/>missam audire, vel communionem accipere:
+            <lb ed="#V" n="84"/>quia hoc non est participare cum ipsis in
+            cri<lb ed="#V" n="85" break="no"/>mine, quandiu ab ecclesia tolerantur. Voluit
+            <lb ed="#V" n="86"/>tamen S. Tho. illud verbum sic in genere
+            prae<lb ed="#V" n="87" break="no"/>mittere, vt ius naturale insinuaret, &amp; inde ad
+            <lb ed="#V" n="88"/>distinctionem descenderet. Differt enim, inquit,
+            <lb ed="#V" n="89"/>inter praedictos peccatores, quod haeretici, &amp;
+            schi<lb ed="#V" n="90" break="no"/>smatici, &amp; degradati &amp; excommunicati pet
+            <lb ed="#V" n="91"/>sententiam ecclesiae executione consecrandi pri
+            <lb ed="#V" n="92"/>nati sunt, &amp; ideo peccant qui sacramenta ab
+            <lb ed="#V" n="93"/>eis recipiunt, vel eorum missam audiunt.
+            Per<lb ed="#V" n="94" break="no"/>spice quemadmodum ratio conclusionis non
+            <lb ed="#V" n="95"/>est illa generalis, quod quia ipsi peccant
+            celebran<lb ed="#V" n="96" break="no"/>do, peccatum sit eorum sacris interesse, sed haec
+            <lb ed="#V" n="97"/>particularis, quod dum per sententiam ecclesiae
+            <lb ed="#V" n="98"/>executione ordinum priuati sunt, simul inhibi
+            <lb ed="#V" n="99"/>tum est alijs ne eorum missas audiant, aut
+            com<lb ed="#V" n="100" break="no"/>municationem accipiant. Secunda
+            conclu<lb ed="#V" n="101" break="no"/>sio. A peccatoribus missam audire, vel
+            commu<lb ed="#V" n="102" break="no"/>nionem accipere, quandiu per sententiam
+            ec<lb ed="#V" n="103" break="no"/>clesiae non sunt praecisi, licitum est: nam licet
+            <lb ed="#V" n="104"/>sint suspensi quantum ad se ex sententia
+            diui<lb ed="#V" n="105" break="no"/>na, &amp; ideo celebrando peccent, tamen quo ad
+            <lb ed="#V" n="106"/>alios non sunt priuati sententia ecclesiae. Cum
+            <lb ed="#V" n="107"/>enim populi occultas sacerdotum maculas
+            igno<lb ed="#V" n="108" break="no"/>rent, non esset eis prouide consultum, si
+            cohibe<lb ed="#V" n="109" break="no"/>rentur iniquorum sacerdotum sacris
+            commu<lb ed="#V" n="110" break="no"/>nicare, quousque ecclesia a suo gremio illos
+            ex<lb ed="#V" n="111" break="no"/>cluderet. Id enim significat sententia
+            euangeli<lb ed="#V" n="112" break="no"/>ca, quae neminem habet tanquam ethnicum &amp;
+            <lb ed="#V" n="113"/>publicanum quousque ecclesiam non audierit.
+            <lb ed="#V" n="114"/>Vnde super illud. 1. Corinth. 1. Cum
+            huiusmo<lb ed="#V" n="115" break="no"/>di neque cibum sumere, ait glossa Augustini.
+            <lb ed="#V" n="116"/>Hoc dicendo noluit hominem ab homine
+            iudi<lb ed="#V" n="117" break="no"/>cari ex arbitrio suspicionis, vel etiam
+            extraor<lb ed="#V" n="118" break="no"/>dinario vsurpato iudicio, sed potius ex lege
+            <lb ed="#V" n="119"/>Dei, secundum ordinem ecclesiae, siue vltro
+            <lb ed="#V" n="120"/>confessum, siue accusatum &amp; conuictum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4188">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Ad maiorem claritatem huius articuli
+            ad<lb ed="#V" n="122" break="no"/>notandum est, quod euitare peccatores
+            du<lb ed="#V" n="123" break="no"/>plici tenemur iure: scilicet, naturali &amp;
+            positi<lb ed="#V" n="124" break="no"/>uo. Naturali, scilicet, quadruplici de causa.
+            V<lb ed="#V" n="125" break="no"/>no modo ne simus eorum fautores: nam qui alie
+            <pb ed="#V" n="231-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>nis peccatis fauet, consentire eum eis videtur,
+            <lb ed="#V" n="2"/>quod Pau. ad Rom. 1. condemnat dicens.
+            Di<lb ed="#V" n="3" break="no"/>gni sunt morte, non solum qui faciunt, sed qui
+            <lb ed="#V" n="4"/>facientibus consentiunt. Imo ratione quadam
+            <lb ed="#V" n="5"/>ad eorum peccata concurrit. Secundo in
+            ca<lb ed="#V" n="6" break="no"/>su correctionis fraternae, quando scilicet
+            vide<lb ed="#V" n="7" break="no"/>mus, quod separare nos ab eorum consortio
+            <lb ed="#V" n="8"/>prodesse possit, vt corriperentut, vt dum a
+            fa<lb ed="#V" n="9" break="no"/>miliaritate cum publico concubinario, qui alias
+            <lb ed="#V" n="10"/>meus erat amicus, me subtraho. Tertio, ad
+            e<lb ed="#V" n="11" break="no"/>uitandum scandalum: tenetur enim vir
+            hone<lb ed="#V" n="12" break="no"/>stae famae, maxime si est persona publica,
+            no<lb ed="#V" n="13" break="no"/>mini suo &amp; honori consulere, consortia
+            rescin<lb ed="#V" n="14" break="no"/>dendo cum hominibus corruptae vitae. Ac
+            <lb ed="#V" n="15"/>quarto, quando peccatum inserperet, &amp;
+            rempu<lb ed="#V" n="16" break="no"/>blicam inficeret: tunc enim non solum
+            seque<lb ed="#V" n="17" break="no"/>strare nos a criminosis tenemur, verum &amp;
+            il<lb ed="#V" n="18" break="no"/>los accusare. Et fortasse D. Tho uas, haec
+            ge<lb ed="#V" n="19" break="no"/>neralia iura naturae insinuauit in illa generali
+            <lb ed="#V" n="20"/>assertione ante primam conclusionem:
+            scili<lb ed="#V" n="21" break="no"/>cet, quod a praedictis: nempe ab omnibus
+            pec<lb ed="#V" n="22" break="no"/>catoribus, etiam non praecisis tenemur cauere
+            <lb ed="#V" n="23"/>communionem recipere, &amp; mislas audire.
+            At<lb ed="#V" n="24" break="no"/>tamen quia isti casus plurimum sunt occulti,
+            <lb ed="#V" n="25"/>neque facile quis iudicare valet, est alia
+            parti<lb ed="#V" n="26" break="no"/>cularis prohibitto de iure positiuo, vt a
+            sacro<lb ed="#V" n="27" break="no"/>rum communione abstineamus cum praecisis,
+            <lb ed="#V" n="28"/>nihilominus ecclesia tollere non praetendit
+            na<lb ed="#V" n="29" break="no"/>turalia iura, quominus quoties praedidti casus
+            <lb ed="#V" n="30"/>occurrerint, suum teneant obligandi vigorem.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4273">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen primam conclusionem sub illa
+            <lb ed="#V" n="32"/>generalitate, vt vniuersos
+            excommunicatos<lb ed="#V" n="33" break="no"/>euitare teneamur, Diuus Thom. secundum
+            an<lb ed="#V" n="34" break="no"/>tiqua iura asseruit, quae suo tempore in vsu
+            <lb ed="#V" n="35"/>erant: nam paulo post successit Constantiense
+            <lb ed="#V" n="36"/>concilium, &amp; Basiliense, in quibus
+            pacandis<lb ed="#V" n="37" break="no"/>timoratis conscientiis sic consultum est, vt
+            ex<lb ed="#V" n="38" break="no"/>communicatos vitare non teneamur, nisi sint,
+            <lb ed="#V" n="39"/>vel nominatim excommunicati pro
+            quocun<lb ed="#V" n="40" break="no"/>que crimine, vel notorii clericorum
+            percusso<lb ed="#V" n="41" break="no"/>res. Censentur tamen nominatim
+            excommuni<lb ed="#V" n="42" break="no"/>cati, qui de haeresi, schismate, aut apostasia
+            con<lb ed="#V" n="43" break="no"/>demnati sunt, vt Lutherani, Vvitcleffistae &amp;c.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4305">
+            <lb ed="#V" n="44"/>Item illi, qui vel nomine proprio, vel nomine
+            <lb ed="#V" n="45"/>dignitatis propter quancunque inobedientiam
+            <lb ed="#V" n="46"/>excommunicantur, vt si excommunicetur prae
+            <lb ed="#V" n="47"/>tor, aut decanus Salmantinus. Quare publici
+            <lb ed="#V" n="48"/>excommunicati ob alia crimina, vt
+            incendia<lb ed="#V" n="49" break="no"/>rii, nisi nominentur, non sunt vitandi. Et eadem
+            <lb ed="#V" n="50"/>ratione licet excommunicentur participantes
+            <lb ed="#V" n="51"/>cum excommunicato, nisi nominentur, non
+            <lb ed="#V" n="52"/>sunt excommunicati excommunicatione
+            ma<lb ed="#V" n="53" break="no"/>iori. Sed hanc Constantiensem constitutionem
+            <lb ed="#V" n="54"/>supra dist. 1. q. 5. arti. 6. latissime exposuimus.
+            <lb ed="#V" n="55"/>Quod autem ab haereticis nec communionem
+            <lb ed="#V" n="56"/>recipere liceat nec eorum missam audire,
+            habe<lb ed="#V" n="57" break="no"/>tur. 24. q. 1. can. Si quis dederit, nisi in mortis
+            <lb ed="#V" n="58"/>articulo, vt ibidem ex Augustino adijcitur, can.
+            <lb ed="#V" n="59"/>si quem forte. Sententia vero Gregorij. 4. lib.
+            <lb ed="#V" n="60"/>dialogorum, quam de eisdem cauendis
+            haereti<lb ed="#V" n="61" break="no"/>cis hic citat Diuus Thomas, habetur eadem
+            <lb ed="#V" n="62"/>causa. 24. quaest. 1. can. Coepit. &amp; 1. quaest. 1. can.
+            <lb ed="#V" n="63"/>Superueniente. Cauebatur &amp; iure antiquo
+            ne<lb ed="#V" n="64" break="no"/>quis missam sacerdotis qui in publico erat con
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>cubinatu audiret, vt distindtione. 12. can.
+            Nul<lb ed="#V" n="66" break="no"/>lus. habetur, quem hic Diuus Thomas
+            c'tat<lb ed="#V" n="67" break="no"/>Eo quod nunc publici concubinarij
+            excommu<lb ed="#V" n="68" break="no"/>nicati erant: illi scilicet, vt ait in solu, tertii
+            <lb ed="#V" n="69"/>Sanctus Thomas qui aut per sententiam
+            publi<lb ed="#V" n="70" break="no"/>cam erant condemnati, aut conuicti, quos
+            nul<lb ed="#V" n="71" break="no"/>la tergiuersatio celare poterat, Non quod non
+            <lb ed="#V" n="72"/>sint alia peccata fornicatione grauiora, sed tum
+            <lb ed="#V" n="73"/>quod ad illam proniores sunt homines, tum quod
+            <lb ed="#V" n="74"/>peculiari quadam foeditate sacramentorum
+            mi<lb ed="#V" n="75" break="no"/>nistrum commaculat. Iam vero bona causa
+            ri<lb ed="#V" n="76" break="no"/>gor ille cessauit, quia iudicatum est, tum ipsis
+            <lb ed="#V" n="77"/>concubinarijs occasionem perfricandae
+            vere<lb ed="#V" n="78" break="no"/>cundiae, tum &amp; populo laqueum delinquendi
+            <lb ed="#V" n="79"/>inde offerri.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4388">
+            Primum argumentum S. Tho.
+            <lb ed="#V" n="80"/>mae est Ait Augustinus contra Petilianum.
+            Ne<lb ed="#V" n="81" break="no"/>que in homine malo aliquis dei fugiat
+            sacramen<lb ed="#V" n="82" break="no"/>ta: sed sacerdotes quantumcunque sint ab
+            ec<lb ed="#V" n="83" break="no"/>clesia praecisi, verum conficiunt sacramentum:
+            <lb ed="#V" n="84"/>ergo non debemus ab illis fugere.
+            Responde<lb ed="#V" n="85" break="no"/>tur, quod fugientes missas &amp; communionem
+            <lb ed="#V" n="86"/>praecisorum, non fugimus Dei sacramenta, sed
+            <lb ed="#V" n="87"/>ministrorum sordes. Quare hostia consecrata
+            <lb ed="#V" n="88"/>ab haeretico adoranda est, &amp; per alterius
+            ma<lb ed="#V" n="89" break="no"/>nus suscipienda. Secundo arguitur. Verum
+            <lb ed="#V" n="90"/>Christi corpus signum est, vt supra diximus,
+            <lb ed="#V" n="91"/>corporis mystici: sed sacerdos praecisus
+            conse<lb ed="#V" n="92" break="no"/>crat verum corpus: ergo illud a corpore
+            mysti<lb ed="#V" n="93" break="no"/>co sumendum est, vt signatum signo respondeat.
+            <lb ed="#V" n="94"/>Respondetur, vnitatem corporis mystici frudum
+            <lb ed="#V" n="95"/>esse corporis veri percepti: qui vero indigne
+            <lb ed="#V" n="96"/>&amp; contra ecclesiae iussum, vel dant, vel recipiunt
+            <lb ed="#V" n="97"/>sacramentum, fructu eius &amp; gratia priuantur:
+            <lb ed="#V" n="98"/>&amp; ideo illis, qui sunt in vnitate ecclesiae non
+            li<lb ed="#V" n="99" break="no"/>cet illud a praecisis recipere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a30kqm-Dd1e4435">
+          <head xml:id="ddsliv-a30kqm-Hd1e4437">Articulus 10</head>
+          <head xml:id="ddsliv-a30kqm-Hd1e4439" type="question-title">Utrum liceat sacerdoti omnino a consecratione eucharistiae cessare</head>
+          <p xml:id="ddsliv-a30kqm-d1e4442">
+            <lb ed="#V" n="100"/>ARTICVLVS. X.
+            <lb ed="#V" n="101"/>Vtrum liceat sacerdoti omnino a consecratione
+            <lb ed="#V" n="102"/>eucharistia cessare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4451">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="initial"/> Andem in calce
+            quaestioni<lb ed="#V" n="104" break="no"/>quaeritur de sacerdotibus,
+            <lb ed="#V" n="105"/>qua obligatione ad
+            munu<lb ed="#V" n="106" break="no"/>consecrandi teneantur, vtrum
+            <lb ed="#V" n="107"/>liceat eis nunquam in tota
+            <lb ed="#V" n="108"/>vita consecrare. Et
+            respon<lb ed="#V" n="109" break="no"/>det Diuus Thomas duabus
+            <lb ed="#V" n="110"/>conclusionibus. Prima. Non
+            <lb ed="#V" n="111"/>licet sacerdoti omnino, hoc est, per totam
+            vi<lb ed="#V" n="112" break="no"/>tam a celebratione cessare, etiam si nulla ei
+            <lb ed="#V" n="113"/>paroecialis ecclesiae aut alius oblipationis
+            cu<lb ed="#V" n="114" break="no"/>ra incumbat. Hanc asserit contra quosdam
+            <lb ed="#V" n="115"/>contrarium tenentes: videlicet, quod
+            sacer<lb ed="#V" n="116" break="no"/>dos nunquam obligaretur celebrate nisi
+            ra<lb ed="#V" n="117" break="no"/>tione curae, quam habet super fideles.
+            Proba<lb ed="#V" n="118" break="no"/>tur primo, quia vnusquisque vti gratia sibi
+            da<lb ed="#V" n="119" break="no"/>ta tenetur cum fuerit opportunum: secundum
+            <lb ed="#V" n="120"/>illud. 2. Corint. 6. Hortamur ne in vacuum gratia
+            <lb ed="#V" n="121"/>tiam Dei recipiatis: opportuuitas autem
+            sa<lb ed="#V" n="122" break="no"/>crificium offerendi non solum attenditur per
+            <lb ed="#V" n="123"/>comparationem ad fideles Christi, quibus
+            o<lb ed="#V" n="124" break="no"/>portet sacramenta ministrare, sed
+            principali<lb ed="#V" n="125" break="no"/>ter per comparationem ad Deum, cui
+            sacrifi<pb ed="#V" n="232-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cium offertur. Quare seclusa etiam ratione
+            <lb ed="#V" n="2"/>priori, propter posteriorem tenetur celebrare.
+            <lb ed="#V" n="3"/>Vnde Ambrosius in quadam orationc, Graue,
+            <lb ed="#V" n="4"/>inquit, est, quod ad mensam tuam mundo corde
+            <lb ed="#V" n="5"/>&amp; manibus innocentibus non venimus: sed gratia
+            <lb ed="#V" n="6"/>uius est, si dum peccata metuimus, sacrificium
+            <lb ed="#V" n="7"/>non reddamus.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4522">
+            Secunda conclusio. Videtur
+            <lb ed="#V" n="8"/>sacerdos, etiam si nullam habeat animarum
+            <lb ed="#V" n="9"/>curam, teneri in praecipuis festis celebrare, &amp;
+            <lb ed="#V" n="10"/>maxime in illis diebus, in quibus fideles
+            com<lb ed="#V" n="11" break="no"/>municare consueuerunt. Vnde. 2.
+            Machabaeo<lb ed="#V" n="12" break="no"/>rum. 3. aduersus quosdam sacerdotes legitur,
+            <lb ed="#V" n="13"/>quod iam non circa altaris officia dediti erant,
+            <lb ed="#V" n="14"/>contempto templo &amp; lacrificiis neglectis.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4541">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Quaestio praesens, vti huiusmodi aliae, quae
+            <lb ed="#V" n="16"/>vel ex euangelica, vel ecclesiastica lege, vel mo
+            <lb ed="#V" n="17"/>re definiri clare nequeunt, vix potest per
+            cer<lb ed="#V" n="18" break="no"/>tam sententiam terminari. De hac enim re
+            nul<lb ed="#V" n="19" break="no"/>lum extat expressum praeceptum, aut
+            contue<lb ed="#V" n="20" break="no"/>tudo, quae sacerdotes, quibus nulla incumbit
+            <lb ed="#V" n="21"/>animarum cura, palam cogat celebrare. Et
+            con<lb ed="#V" n="22" break="no"/>demnare rem aliquam ad peccatum mortale,
+            <lb ed="#V" n="23"/>vbi non extat praeceptum, nonnthil prae se
+            <lb ed="#V" n="24"/>fert temeritatis. Igitur etsi nemo sit qui neget
+            <lb ed="#V" n="25"/>esse peccatum saltem veniale, tam excellenti
+            <lb ed="#V" n="26"/>potestate conficiendi corpus &amp; sanguinem
+            Do<lb ed="#V" n="27" break="no"/>mini nunquam per totam vitam fungi: tamen
+            <lb ed="#V" n="28"/>de peccato mortali, omissa animarum cura, aut
+            <lb ed="#V" n="29"/>alia obligatione ratione stipendii, existimat
+            <lb ed="#V" n="30"/>Alexander Alensis, vt eius, vtamur verbo. 4.
+            <lb ed="#V" n="31"/>par. q. 51. membr. 3. huiusmodi sacerdotes
+            om<lb ed="#V" n="32" break="no"/>ni alia obligatione liberos, nisi a suis
+            superiori<lb ed="#V" n="33" break="no"/>bus eis iniungatur, non peccare, licet per totam
+            <lb ed="#V" n="34"/>vitam nunquam celebrent. Atque idem in
+            prae<lb ed="#V" n="35" break="no"/>sentiarum Caietanus censet: non alia ratione,
+            <lb ed="#V" n="36"/>nisi quia non extat tale praeceptum.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4592">
+            At vero
+            <lb ed="#V" n="37"/>S. Tho. aperte uidetur contrarium censere,
+            scili<lb ed="#V" n="38" break="no"/>cet, esse peccatum mortale: nam solum propter
+            <lb ed="#V" n="39"/>peccatum veniale, de quo nemo dubitare
+            pote<lb ed="#V" n="40" break="no"/>rat, nunquam tam serio mouisset quaestionem,
+            <lb ed="#V" n="41"/>definissetque adeo quod sacerdos tenetur, saltem
+            <lb ed="#V" n="42"/>in praecipuis festis, celebrare, atque illis
+            maxi<lb ed="#V" n="43" break="no"/>me, quibus populus communicare consueuit,
+            <lb ed="#V" n="44"/>vbi censura peccati mortalis insinuatur.
+            Idem<lb ed="#V" n="45" break="no"/>que tenet Ricardus praesenti distinctione,
+            arti<lb ed="#V" n="46" break="no"/>cu. i. quaestio. 2. &amp; Durandus &amp; Paludanus quae
+            <lb ed="#V" n="47"/>stione itidem. 2. &amp; Syluester verbo Missa. 1. S.
+            <lb ed="#V" n="48"/>7. Atque alii Summistae. Et re vera ratio S. Th.
+            <lb ed="#V" n="49"/>bene perpensa vrgere videtur. Dedit enim
+            Chri<lb ed="#V" n="50" break="no"/>stus potestatem consecrandi sacerdotibus
+            vni<lb ed="#V" n="51" break="no"/>uersis per characterem sacerdotalem, seclusa
+            <lb ed="#V" n="52"/>quacunque iurisdictione &amp; cura animarum vt
+            <lb ed="#V" n="53"/>in memoriam suae pasuonis ea vterentur,
+            di<lb ed="#V" n="54" break="no"/>cens, Hoc facite in meam commemorationem.
+            <lb ed="#V" n="55"/>vbi non tantum consilium, sed praeceptum, vt
+            <lb ed="#V" n="56"/>supra diximus, designatur: ergo ipsa natura
+            <lb ed="#V" n="57"/>rei admonet, vt aliquando teneantur id in eius
+            <lb ed="#V" n="58"/>honorem facere, ne gratiam Dei in vacuum re
+            <lb ed="#V" n="59"/>cepisse videantur. Cui accedit &amp; parabola
+            euan<lb ed="#V" n="60" break="no"/>gelica talentorum Matth. 26. &amp; Luc. 19. qua
+            <lb ed="#V" n="61"/>seruus nequam insimulatur in sudario
+            talentum<lb ed="#V" n="62" break="no"/>reposuisse, &amp; ob id quod nunquam illo vsus
+            fue<lb ed="#V" n="63" break="no"/>rat, iustus fuit mitti in tenebras exteriores.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4653">
+            Item
+            <lb ed="#V" n="64"/>quia vox populi vox Dei &amp; naturae est, &amp;
+            sacer<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>dotes nunquam celebrantes pessime apud
+            to<lb ed="#V" n="66" break="no"/>tam rempublicam audiunt, graueque scandalum
+            <lb ed="#V" n="67"/>dant, &amp; in suspicionem veniunt aliquo teneri!
+            <lb ed="#V" n="68"/>impedimento, quod obex sit gratiae. Nam, vt
+            <lb ed="#V" n="69"/>postremam adhibeamus rationem, vix sacerdos,
+            <lb ed="#V" n="70"/>qui nullum habet impedimentum, cessare per
+            <lb ed="#V" n="71"/>totam vitam potest a sa crificio, qui non
+            censea<lb ed="#V" n="72" break="no"/>tur diuini sui ordinis &amp; facultatis contemptor,
+            <lb ed="#V" n="73"/>dicente Ambrosio, Graue est, si dum peccata
+            <lb ed="#V" n="74"/>metuimus, etiam sacrificium non reddamus.
+            <lb ed="#V" n="75"/>Praesertim cum facultas haec celebrandi tam
+            <lb ed="#V" n="76"/>sit in ecclesia sublimis, &amp; quae tam facili
+            nego<lb ed="#V" n="77" break="no"/>tio &amp; absque vllo dispendio &amp; cum maximo
+            <lb ed="#V" n="78"/>oblectamento &amp; fructu vsui mandari potest.
+            <lb ed="#V" n="79"/>Certe vix mihi aliud persuaderi posset, quam
+            <lb ed="#V" n="80"/>quod sit sacerdoti peccatum mortale nunquam
+            ce<lb ed="#V" n="81" break="no"/>lebrare.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4696">
+            At vero cum sit affirmatiuum
+            prae<lb ed="#V" n="82" break="no"/>ceptum, designandum est tempus, quo
+            obli<lb ed="#V" n="83" break="no"/>gat. Id ergo S. Tho. tantum declarat esse festa
+            <lb ed="#V" n="84"/>praecipua, sed tamen subdens, maxime in illis,
+            <lb ed="#V" n="85"/>in quibus fideles communicare consueuerunt,
+            <lb ed="#V" n="86"/>videtur non obligare nisi in solo festo
+            pascha<lb ed="#V" n="87" break="no"/>tis. Et certe dies illa omnium est rei illi aptissi
+            <lb ed="#V" n="88"/>ma. Attamen hac ratione videtur praeceptum
+            <lb ed="#V" n="89"/>nimium extenuasse, sane cum nihil
+            sacerdoti<lb ed="#V" n="90" break="no"/>bus prae secularibus iniunxerit. Arbitror ergo,
+            <lb ed="#V" n="91"/>quod non allusit ad solum nouum
+            communican<lb ed="#V" n="92" break="no"/>di praeceptum, sed ad priscorum morem
+            quan<lb ed="#V" n="93" break="no"/>do populus in festo Natiuitatis, &amp; Paschatis,
+            <lb ed="#V" n="94"/>&amp; Pentecostes communicabat. Concludendum
+            <lb ed="#V" n="95"/>ergo sub vehementi coniectura est, vt
+            sacerdo<lb ed="#V" n="96" break="no"/>tes, secluso impedimento, tribus saltem hisce
+            <lb ed="#V" n="97"/>diebus teneantur consecrare, vel saltem alijs
+            <lb ed="#V" n="98"/>ter vel quater in anno: dolens enim pontifex
+            <lb ed="#V" n="99"/>cap. Dolentes. de celebra. missa. eos
+            reprehen<lb ed="#V" n="100" break="no"/>dit sacerdotes, qui missarum solennia vix
+            ce<lb ed="#V" n="101" break="no"/>lebrant quater in anno. Quapropter qui
+            ali<lb ed="#V" n="102" break="no"/>quando celebrat, non cogitur sub poena
+            pecca<lb ed="#V" n="103" break="no"/>ti mortalis illi signanter paschalibus festis
+            ce<lb ed="#V" n="104" break="no"/>lebrare: satis enim habet praeceptum ecclesiae
+            <lb ed="#V" n="105"/>seruare de communicando in paschate. Haec
+            <lb ed="#V" n="106"/>aute de praecepti vinculo hactenus dicta sint.
+            <lb ed="#V" n="107"/>Nam sacerdotes non crebro celebrantes, suo non
+            <lb ed="#V" n="108"/>sunt nomine digni.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4757">
+            Primum argumentum
+            <lb ed="#V" n="109"/>S. Thomae est. Ad officium sacerdotis non solum
+            <lb ed="#V" n="110"/>eucharistiam celebrare, verum &amp; alia pertinet
+            <lb ed="#V" n="111"/>ministrare sacramenta: sacerdos autem non
+            te<lb ed="#V" n="112" break="no"/>netur alia ministrare, nisi propter animatum
+            <lb ed="#V" n="113"/>curam: ergo neque consecrare. Negatur
+            con<lb ed="#V" n="114" break="no"/>sequentia propter discrimen: quoniam alia
+            sa<lb ed="#V" n="115" break="no"/>cramenta perficiuntur in vsu fidelium, quae ideo
+            <lb ed="#V" n="116"/>sacerdos, quem eorum cura non tanoit,
+            admini<lb ed="#V" n="117" break="no"/>strare non tenetur, sicut neque hoc ipsum aliis
+            <lb ed="#V" n="118"/>dare. Celebrare vero, consistit in
+            consecratio<lb ed="#V" n="119" break="no"/>ne eucharistiae in qua sacrificium Deo
+            offer<lb ed="#V" n="120" break="no"/>tur, ad quod sacerdos ex sui ordinis officio
+            o<lb ed="#V" n="121" break="no"/>bligatur. Secundo arguitur. Sunt aliqui
+            fa<lb ed="#V" n="122" break="no"/>cerdotes peccati reatu, aut
+            excommunicatio<lb ed="#V" n="123" break="no"/>nis sententia irretiti, qui ideo celebrare non
+            te<lb ed="#V" n="124" break="no"/>nentur, alioqui perplexi essent, cum etiam
+            cele<lb ed="#V" n="125" break="no"/>brando peccent. Respondetur, quod si sunt
+            senten<lb ed="#V" n="126" break="no"/>tia ecclesiae praecisi, &amp; per eos non stat
+            quomi<lb ed="#V" n="127" break="no"/>quominus reconcilientur, cessando non
+            pec<lb ed="#V" n="128" break="no"/>cant: quia legitimo arcentur impedimento. Si
+            <pb ed="#V" n="232-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>vero solum peccatum mortale eos cohibet, non
+            <lb ed="#V" n="2"/>excusantur, si nunquam celebrent. Neque tame
+            <lb ed="#V" n="3"/>sunt perplexi: quoniam poenitentiam agere possunt.
+          </p>
+          <p xml:id="ddsliv-a30kqm-d1e4814">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Sacerdotalis dignitas per
+            <lb ed="#V" n="5"/>subsequentem infirmitatem non perditur, vt
+            <lb ed="#V" n="6"/>est in can. Gelasii, Praecepta. 55. distin. vbi ait.
+            <lb ed="#V" n="7"/>Praecepta canonica sicut non patiuntur
+            veni<lb ed="#V" n="8" break="no"/>re ad sacerdotium debiles corpore, ita siquis
+            <lb ed="#V" n="9"/>in eo fuerit constitutus, ac tunc fuerit
+            saucia<lb ed="#V" n="10" break="no"/>tus, amittere non potest quod tempore suae
+            <lb ed="#V" n="11"/>synceritatis accepit: contingit autem
+            quando<lb ed="#V" n="12" break="no"/>que vt sacerdotes defectus aliquos incurrant,
+            <lb ed="#V" n="13"/>ex quibus a celebratione impediuntur, sicut
+            <lb ed="#V" n="14"/>est lepra, &amp; morbus caducus. &amp;c. ergo illi non
+            <lb ed="#V" n="15"/>tenentur. Respondetur, quod nulla aegritudo, aut
+            <lb ed="#V" n="16"/>plaga sacerdotali ordini superueniens eum tol
+            <lb ed="#V" n="17"/>Iit, sed executionem quandoque inhibet
+            con<lb ed="#V" n="18" break="no"/>secrandi, ut si quis oculis, aut digitis, aut
+            lin<lb ed="#V" n="19" break="no"/>gua priuetur. Intellige, nisi per dispensationem,
+            <lb ed="#V" n="20"/>per quam caeci consecrare possunt, quod, vt
+            <lb ed="#V" n="21"/>supraidi xi, ego vidi. Quandoque item propter
+            <lb ed="#V" n="22"/>periculum, ut si quis cardiam seu morbum
+            <lb ed="#V" n="23"/>caducum, aut mentis alienationem patiatur.
+            <lb ed="#V" n="24"/>quandoque rursum propter abominationem,
+            <lb ed="#V" n="25"/>ut patet de leproso, qui publice non potest con
+            <lb ed="#V" n="26"/>secrate: potest id tamen occulte, nisi lepra eo
+            <lb ed="#V" n="27"/>usque inualuerit, ut per membrorum
+            corrosio<lb ed="#V" n="28" break="no"/>nem eum ineptum reddiderit.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 11, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 11, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="186-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2qowh"><!-- l4d11prae -->
+        <head xml:id="ddsliv-a2qowh-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a2qowh-d1e103">
+          <lb ed="#V" n="103"/>DE FORMA, ET
+          <lb ed="#V" n="104"/>effectibus sacramenti.
+          <lb ed="#V" n="105"/>DISTINC. VNDECIMA.
+        </p>
+        <p xml:id="ddsliv-a2qowh-d1e112">
+          <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="initial"/> Xpedita conuersione
+          ma<lb ed="#V" n="107" break="no"/>terie in corpus, &amp;
+          sangui<lb ed="#V" n="108" break="no"/>nem Christi, quae sub
+          spe<lb ed="#V" n="109" break="no"/>ceibus panis &amp; vini
+          conti<lb ed="#V" n="110" break="no"/>nentur, subsequitur
+          ser<lb ed="#V" n="111" break="no"/>mo tam de forma per quam
+          <lb ed="#V" n="112"/>eiusmodi fit conuersio, quam de effectibus
+          sa<lb ed="#V" n="113" break="no"/>cramenti. Forma autem, vt libr. 4. de
+          sacra<lb ed="#V" n="114" break="no"/>men. ait Ambr. sermo Christi est.
+          Conse<lb ed="#V" n="115" break="no"/>cratio eniminquit, fit verbis &amp; sermonibus
+          <lb ed="#V" n="116"/>Domini Iesu: videlicet, Hac est corpus
+          <lb ed="#V" n="117"/>meum, &amp;, Hic est calix sanguinis mei. E
+          <lb ed="#V" n="118"/>Augu. Credendum est, ait, quod in verbis
+          Do<lb ed="#V" n="119" break="no"/>mini sacramenta conficiantur. Huiusmodi
+          <pb ed="#V" n="186-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>nanque verbis cum Dominus suum
+          consecra<lb ed="#V" n="2" break="no"/>uit corpus, virtutem tribuit, quibus
+          sacer<lb ed="#V" n="3" break="no"/>dotes nomine suo idem sacrosanctum
+          myste<lb ed="#V" n="4" break="no"/>riu p. rficerent. Quocirca idem ibidem
+          Am<lb ed="#V" n="5" break="no"/>br. Si tanta, inquit, est vis in sermone
+          Do<lb ed="#V" n="6" break="no"/>mini lesu, vt inciperet esse, quod non
+          e<lb ed="#V" n="7" break="no"/>rat, quanto magis opcratorius est, vt sint
+          <lb ed="#V" n="8"/>quae erant, &amp; in aliud commutetut?
+          Nihi<lb ed="#V" n="9" break="no"/>lomnus cuncta, quae in forma calicis per
+          <lb ed="#V" n="10"/>eecleliam ex traditione apostolorum adhibita
+          <lb ed="#V" n="11"/>funt in camm sacrae conuersionis concurrunt.
+        </p>
+        <p xml:id="ddsliv-a2qowh-d1e174">
+          <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Effectus aut venerabilis huius
+          sacra<lb ed="#V" n="13" break="no"/>menti est communionis gratia, qua
+          Chri<lb ed="#V" n="14" break="no"/>sti fideles vnum in ipso sumus iuxta
+          ver<lb ed="#V" n="15" break="no"/>bum Pauli, Multi vnum sumus, omnes qui
+          <lb ed="#V" n="16"/>de vno pane, &amp; calice participamus, per
+          <lb ed="#V" n="17"/>quam vtique gratiam, &amp; nostra alitut
+          spiritua<lb ed="#V" n="18" break="no"/>lis vita, &amp; ad beatim illam sempiternam
+          per<lb ed="#V" n="19" break="no"/>ducimur, dicente Domino. Si quis
+          man<lb ed="#V" n="20" break="no"/>ducauerit ex hoc pane, viuet in aeternum.
+          <lb ed="#V" n="21"/>Obstat autem huic assequendo effectui
+          con<lb ed="#V" n="22" break="no"/>scientia lethalis eriminis: nam iuxta
+          ver<lb ed="#V" n="23" break="no"/>bum apostoli, qui manducat &amp; bibit, indigne,
+          <lb ed="#V" n="24"/>iudicium sibi manducat &amp; bibit.
+          Venia<lb ed="#V" n="25" break="no"/>lis aut culpa non item, nisi ex parte,
+          quate<lb ed="#V" n="26" break="no"/>nus eiusmodi culpa actuali deuotioni spi
+          <lb ed="#V" n="27"/>ritualique dulcedini obest. Quinimo cui
+          <lb ed="#V" n="28"/>nullus peccati effectus placet,
+          sacramen<lb ed="#V" n="29" break="no"/>tum ipsum venialia delet.
+        </p>
+        <p xml:id="ddsliv-a2qowh-d1e217">
+          <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Adde, quod cum non tantum sacramentum, ve
+          <lb ed="#V" n="31"/>ru, &amp; sacrificium sit quo Christus
+          immola<lb ed="#V" n="32" break="no"/>tur, &amp; hostia pro peccatis offertur, hac
+          ra<lb ed="#V" n="33" break="no"/>tione non solum sumentibus, led &amp; alijs pro
+          <lb ed="#V" n="34"/>quibus offertur, prodest, iuxta verbum
+          ip<lb ed="#V" n="35" break="no"/>sius Christi. Qui pro vobis (scilicet
+          su<lb ed="#V" n="36" break="no"/>mentibus) &amp; pro multis (scilicet alijs)
+          ef<lb ed="#V" n="37" break="no"/>fundetur in remissionem peccatorum.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

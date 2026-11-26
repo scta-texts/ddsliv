@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 49, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 49, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="231-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3qxhf"><!-- l4d49prae -->
+        <head xml:id="ddsliv-b3qxhf-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3qxhf-d1e103">
+          <lb ed="#V" n="77"/>DE STATV
+          <lb ed="#V" n="78"/>Beatorum.
+          <lb ed="#V" n="79"/>DISTINC. XLIX.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e112">
+          <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="initial"/> OElicitatem nero &amp;
+          glo<lb ed="#V" n="81" break="no"/>riam Beatorum lingua
+          <lb ed="#V" n="82"/>non ualet humana reser
+          <lb ed="#V" n="83"/>re, de quorum
+          nihilomi<lb ed="#V" n="84" break="no"/>nus statu, &amp; habitu non
+          <lb ed="#V" n="85"/>decet omnino silere
+          Bea<lb ed="#V" n="86" break="no"/>titudinem ergo hominis palam constat
+          <lb ed="#V" n="87"/>in assecutione, possesfioncque supremi
+          <lb ed="#V" n="88"/>eius finis sitam esse, tunc si quideus res
+          <lb ed="#V" n="89"/>unaquaeque perficitur, dum ad suum redit
+          <lb ed="#V" n="90"/>principium, est autem Deus, ut est in
+          A<lb ed="#V" n="91" break="no"/>pocalypsi, alpha &amp; omega, principium
+          <lb ed="#V" n="92"/>&amp; finis, Deus uero qui intelsig ibilis
+          sub<lb ed="#V" n="93" break="no"/>stantia est, non nisi mentis oculis
+          perci<lb ed="#V" n="94" break="no"/>pitur, &amp; possidetur. Vnde fit consequens
+          <lb ed="#V" n="95"/>in uisione illa qua Deus facie ad faciem
+          <lb ed="#V" n="96"/>conspicitur, no iram esse beatitudinem
+          <lb ed="#V" n="97"/>collocatam. Vude Ioannes. Vidente
+          qua<lb ed="#V" n="98" break="no"/>lem charitatem dedit nobis pater, ut
+          fi<lb ed="#V" n="99" break="no"/>Ej Dei nominemur &amp; simus. Nono filij
+          <lb ed="#V" n="100"/>Dersumus &amp; nondum apparuit quid
+          <lb ed="#V" n="101"/>crimus. Scimus quoniam cum
+          apparue<lb ed="#V" n="102" break="no"/>rit similes ei crimus, quoniam
+          uidebi<lb ed="#V" n="103" break="no"/>mux eum sicuti est. Et ueritas ipsa.
+          Pa<lb ed="#V" n="104" break="no"/>ter ueni thora, clatifica filium tuum, ut
+          <lb ed="#V" n="105"/>filius tuus clarisicet te &amp;c. vt omne quod
+          <lb ed="#V" n="106"/>dedistr ei, det eis uitam aeterna. Haec est
+          <lb ed="#V" n="107"/>autem uita aeterna, ut cognoscat te Doum
+          <lb ed="#V" n="108"/>uerum, &amp; quem misisti Ietum Christum.
+          <lb ed="#V" n="109"/>Vita enim aeterna una est, quae hic per
+          fi<lb ed="#V" n="110" break="no"/>dem inchoatur, &amp; in caelo per uisionem
+          <lb ed="#V" n="111"/>consimata perficitur. Atque adeo,
+          <lb ed="#V" n="112"/>ur spe &amp; amore in hac seculari militia
+          <lb ed="#V" n="113"/>ad illum conspectum per fidem in euig
+          <pb ed="#V" n="232-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>mate properamus, ita &amp; illic appre.
+          <lb ed="#V" n="2"/>henso obtentoque Deo amore
+          inhaere<lb ed="#V" n="3" break="no"/>mus, atque in illo sic possesso per sum.
+          <lb ed="#V" n="4"/>mum gaudium conquiescimus. illoque per
+          <lb ed="#V" n="5"/>inde fiuimur. Iuxta illud Augustin. 10.
+          <lb ed="#V" n="6"/>confest. Beatitudo est gaudium de ueri
+          <lb ed="#V" n="7"/>tate, quia scilicet, gaudium est
+          beatitu<lb ed="#V" n="8" break="no"/>dinis consummatio. Vbi enim ait
+          Pau<lb ed="#V" n="9" break="no"/>lus. Sic currite ut comprehendatis,
+          in<lb ed="#V" n="10" break="no"/>sinuat, per fidem nos in haae uita spe
+          cur<lb ed="#V" n="11" break="no"/>rere, sed uisionem cum postmodum
+          com<lb ed="#V" n="12" break="no"/>prehendere, ac perinde in iplo, quem
+          ama<lb ed="#V" n="13" break="no"/>mus comprehenso per gaudium
+          conquie<lb ed="#V" n="14" break="no"/>scere. Est enim, utidem ait Augustinus ille
+          <lb ed="#V" n="15"/>beatus qui habet quicquid uult &amp; nihil
+          <lb ed="#V" n="16"/>mali uult.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e228">
+          <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Ad hanc uero foelicissimam
+          beatitu<lb ed="#V" n="18" break="no"/>dinem etsi homines naturali
+          inclinatio<lb ed="#V" n="19" break="no"/>ne ferantur, &amp; pondere, iuxta illud
+          Au<lb ed="#V" n="20" break="no"/>austint, Fecisti nos domine ad te, &amp;
+          in<lb ed="#V" n="21" break="no"/>quietus est cor nostrum donec ueniat ad
+          <lb ed="#V" n="22"/>te, minime tamen per nostras naturae ui
+          <lb ed="#V" n="23"/>res illam consequi sine speciali Dei
+          fa<lb ed="#V" n="24" break="no"/>uere &amp; auxilio ualemus, secundum
+          il<lb ed="#V" n="25" break="no"/>lud apostoli primae ad Corinth. 2.
+          Ocu<lb ed="#V" n="26" break="no"/>lus non uidit, &amp; auris non audiuit, &amp; in
+          <lb ed="#V" n="27"/>cor hominis non ascendit, quae
+          prepara<lb ed="#V" n="28" break="no"/>uit Deus diligentibus se. Quasi diceret.
+          <lb ed="#V" n="29"/>Nulla hominis facultas a natura
+          suppe<lb ed="#V" n="30" break="no"/>tit, illam foelicitatem uel corde
+          cogitan<lb ed="#V" n="31" break="no"/>di. Quinuero nisi lumine gloriae mentis
+          <lb ed="#V" n="32"/>nostrae oculus diuinitus subleueretur, ad
+          <lb ed="#V" n="33"/>uisum illum non sufficeret. Vnde Dauid,
+          <lb ed="#V" n="34"/>"Gratiam inquit, &amp; gloriam dabit
+          domi<lb ed="#V" n="35" break="no"/>nus. Et alibi. In lumine tuo uidebimus
+          <lb ed="#V" n="36"/>lumen. Rationem etenim foelicitatis in
+          <lb ed="#V" n="37"/>genere nemo non appetit. Rem uero
+          il<lb ed="#V" n="38" break="no"/>lam in qua uere consistit naturale lumen
+          <lb ed="#V" n="39"/>ostendere non sufficit. Vnde. 13. de
+          tri<lb ed="#V" n="40" break="no"/>ni. Augusti. Si unus dixisset. Omnes
+          <lb ed="#V" n="41"/>beati esse uultis, miseri esse non uultis,
+          <lb ed="#V" n="42"/>dixisset aliquid quod nullus in sua non
+          <lb ed="#V" n="43"/>cognosceret uoluntate. Ob idque cum
+          <lb ed="#V" n="44"/>capessendae beatitudinis una sir omnium
+          <lb ed="#V" n="45"/>uoluntas, de ipsa tamen beatitudine
+          ma<lb ed="#V" n="46" break="no"/>gna est uoluntatum diuersitas, non quod
+          <lb ed="#V" n="47"/>eam aliquis nolit, sed quod non eam
+          om<lb ed="#V" n="48" break="no"/>nes norint.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e301">
+          <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Igitur cum Deus soelicibus illis
+          caeli<lb ed="#V" n="50" break="no"/>colis speculun sit, non naturale, sed
+          spon<lb ed="#V" n="51" break="no"/>taneum, quamquam omne, iuxta
+          uer<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>bum Pauli eum sic comprehendant, ut
+          <lb ed="#V" n="53"/>uisu teneant, nemo tamen sic ut ipse
+          com<lb ed="#V" n="54" break="no"/>prehendit, sed plura pauciora ue in ipso
+          <lb ed="#V" n="55"/>contuentur, ut secundum singulorum
+          me<lb ed="#V" n="56" break="no"/>rita per eius misericordiam comparata
+          <lb ed="#V" n="57"/>iustitia requiret. Erit ergo cunctis Deus,
+          <lb ed="#V" n="58"/>ut in parabola uinee, ait Dominus
+          dena<lb ed="#V" n="59" break="no"/>rius unus, &amp; ueluti ait Paulus Omnia in.
+          <lb ed="#V" n="60"/>omnibus, quia uniuscuiusque
+          uolunta<lb ed="#V" n="61" break="no"/>tem explebit suam. Sed tamen non
+          om<lb ed="#V" n="62" break="no"/>nes parem gloria sortientur, nam in
+          do<lb ed="#V" n="63" break="no"/>mo patris meis ait redemptor ]
+          mansio<lb ed="#V" n="64" break="no"/>ne multae sunt, quia multo erunt premio
+          <lb ed="#V" n="65"/>rum differentie. Domus ergo una, sed
+          <lb ed="#V" n="66"/>mansiones multo. Sicuti &amp; claritas una,
+          <lb ed="#V" n="67"/>sed tamen, ut ait Apostolus, stella
+          dif<lb ed="#V" n="68" break="no"/>fert a stella in claritate. Post diem uero
+          <lb ed="#V" n="69"/>iudicii amplior erit electis
+          accidentaria<lb ed="#V" n="70" break="no"/>glorias tum propter resumpta corpora,
+          <lb ed="#V" n="71"/>tum &amp; propter amplificatum electorum
+          <lb ed="#V" n="72"/>numerum. Vnde super Oseam Hier. illud
+          <lb ed="#V" n="73"/>explicans uerbum. Viuifica nos post tres
+          <lb ed="#V" n="74"/>dies. Peracto inquit iudicio ampliorem
+          <lb ed="#V" n="75"/>gloriam sue claritatis Deus
+          demonstra<lb ed="#V" n="76" break="no"/>bit electis.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e367">
+          <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum ut animae tribus dotibus,
+          se<lb ed="#V" n="78" break="no"/>cundum numerum Theologarum
+          uirtu<lb ed="#V" n="79" break="no"/>tum ditabuntur, nempe, uisione quae
+          re<lb ed="#V" n="80" break="no"/>spondet fidei, comprehensione firma que
+          <lb ed="#V" n="81"/>per eandem uisionem tentione, quae
+          ter<lb ed="#V" n="82" break="no"/>minus est sperstabilique dilectione quae
+          <lb ed="#V" n="83"/>consummatio est charitatis, ita &amp; in
+          cor<lb ed="#V" n="84" break="no"/>pora quatuor inde esfluent dotes, quae
+          <lb ed="#V" n="85"/>sunt impassibilitas contra corruptionem,
+          <lb ed="#V" n="86"/>subrilitas contra animalem naturam,
+          cor<lb ed="#V" n="87" break="no"/>poris agilitas contra obscuritatem.
+          Iux<lb ed="#V" n="88" break="no"/>ta illud Pauli 1. Coripth. 15. Seminatur
+          <lb ed="#V" n="89"/>in corruptione, surget in incorruptione.
+          <lb ed="#V" n="90"/>Seminatur in ignobilitate, surget in
+          glo<lb ed="#V" n="91" break="no"/>ria. Seminatur in infirmitate, surget in
+          <lb ed="#V" n="92"/>uirtute. Seminatur corpus animale,
+          sur<lb ed="#V" n="93" break="no"/>get corpus spirituale.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e407">
+          <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> His demum aureis beatitudinis
+          coro<lb ed="#V" n="95" break="no"/>nis, quibus per diuinum conspectum
+          bea<lb ed="#V" n="96" break="no"/>ti omnes decorantur iuxta illud Apoca.
+          <lb ed="#V" n="97"/>5. Pecisti nos Deo nostro regnum &amp;
+          sa<lb ed="#V" n="98" break="no"/>cerdotes, adhibentur &amp; Aureolae, illis p
+          <lb ed="#V" n="99"/>positae, qui per quasdam singulares
+          uir<lb ed="#V" n="100" break="no"/>tutes Dei numine adiuti, de nostris
+          ho<lb ed="#V" n="101" break="no"/>stibus, nempe de carne, mundo, &amp; diabo
+          <lb ed="#V" n="102"/>Io triumpharunt. His nanque per
+          quan<pb ed="#V" n="232-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>dam excellentiam illud Pauli de his qui
+          <lb ed="#V" n="2"/>in agone certant accommodatur. Non
+          <lb ed="#V" n="3"/>coronabitur, nisi qui legitime
+          certaue<lb ed="#V" n="4" break="no"/>rit. Virginibus ergo ob insignem
+          aduer<lb ed="#V" n="5" break="no"/>sus carne uictoriam, &amp; martyribus, quia
+          <lb ed="#V" n="6"/>strenue contra mundi turbulentam
+          ra<lb ed="#V" n="7" break="no"/>biem depugnantes morti occubuerunt,
+          <lb ed="#V" n="8"/>atque adeo catholicae ueritatis
+          Docto<lb ed="#V" n="9" break="no"/>ribus, qui succincti gladio spiritus, qui
+          <lb ed="#V" n="10"/>ut ait Apostolus, est uerbum Dei,
+          tenta<lb ed="#V" n="11" break="no"/>menta diaboli, non solum a se ipsis, uerum
+          <lb ed="#V" n="12"/>ab aliis propulsarunt eiusmodi
+          aureolae<lb ed="#V" n="13" break="no"/>decretae sunt.
+          <lb ed="#V" n="14"/>IN QVO BEATI.
+        </p>
+        <p xml:id="ddsliv-b3qxhf-d1e463">
+          <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="centred"/> tudo consistat.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,554 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 30, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 30, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="72-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2at4m"><!-- l4d30q1 -->
+        <head xml:id="ddsliv-b2at4m-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b2at4m-Hd1e103" type="question-title">De errore</head>
+        <p xml:id="ddsliv-b2at4m-d1e106">
+          <lb ed="#V" n="84"/>DE ERRORE.
+          <lb ed="#V" n="85"/>DISTINCTIO XXX.
+          <lb ed="#V" n="86"/>QYAESTIOI.
+        </p>
+        <div xml:id="ddsliv-b2at4m-Dd1e115">
+          <head xml:id="ddsliv-b2at4m-Hd1e117">Articulus 1</head>
+          <head xml:id="ddsliv-b2at4m-Hd1e119" type="question-title">Utrum error matrimonium impediat</head>
+          <p xml:id="ddsliv-b2at4m-d1e122">
+            <lb ed="#V" n="87"/>ARTICVLVS I.
+            <lb ed="#V" n="88"/>Vtrum error matrimonium impediat.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e129">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="initial"/> Vemadmodum uis &amp; metus, ita
+            <lb ed="#V" n="90"/>ignorantia uoluntario obstat,
+            <lb ed="#V" n="91"/>&amp; ideo post uim &amp; metum
+            se<lb ed="#V" n="92" break="no"/>quitur in hac distinctione, ut
+            <lb ed="#V" n="93"/>errore dicamus. Arguit ergo
+            <lb ed="#V" n="94"/>quod error matrimonium non
+            <lb ed="#V" n="95"/>uitiet. Si error aliquis illud
+            im<lb ed="#V" n="96" break="no"/>pediret, maxime errorfut aiunt Juel personae, uel
+            <lb ed="#V" n="97"/>conditionis, sed quod error personae matrimonium
+            <lb ed="#V" n="98"/>non tollat, arguitur. Eadem est sacramentorum
+            <lb ed="#V" n="99"/>omnium, ratio nam onnia debent per
+            cognitio<lb ed="#V" n="100" break="no"/>nem administrari, si quis autem putans se
+            bapri<lb ed="#V" n="101" break="no"/>zare uel confirmare Petrum, baptizaret Paulum,
+            <pb ed="#V" n="72-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>esset uerum sacramentum, ego pariter si quis
+            pu<lb ed="#V" n="2" break="no"/>tans contrahere cum Maria, contraheret cum An
+            <lb ed="#V" n="3"/>na. Et confirmatur. Iacob, licet per errorem
+            con<lb ed="#V" n="4" break="no"/>trahere crederetur cum Rachele, ut legitur
+            Gen<lb ed="#V" n="5" break="no"/>j9. uere contraxit cum Lya, ergo error personae
+            <lb ed="#V" n="6"/>non impedit.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e178">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> secundo. Sicut conditio seruitutis est accidens
+            <lb ed="#V" n="8"/>personae, ita &amp; aliae qualitatis corporis, &amp;
+            ani<lb ed="#V" n="9" break="no"/>mi, ergo sicut error circa libertatem impedit,
+            <lb ed="#V" n="10"/>Ita &amp; error circa alias qualitates &amp; fortunas,
+            <lb ed="#V" n="11"/>ut uirginitatis, nobilitatis, aut diuitiarum, &amp;c.
+            <lb ed="#V" n="12"/>quod tamen iura negant. Et confirmatur. Id quid
+            <lb ed="#V" n="13"/>alicui ex natura sua conuenit, in toto suo
+            ambi<lb ed="#V" n="14" break="no"/>tu conuenit errori autem ex natura sua
+            conue<lb ed="#V" n="15" break="no"/>nit impedire matrimonium, ergo circa
+            quacun<lb ed="#V" n="16" break="no"/>que qualitatem aut conditionem errare
+            contin<lb ed="#V" n="17" break="no"/>gat, nullum erit.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e206">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Alia sunt iuris impedimenta, ut infra
+            <lb ed="#V" n="19"/>dicemus, quibus matrimonium fit nullum, ut
+            <lb ed="#V" n="20"/>disparitas cultus, scilicet, Christiani cum
+            infide<lb ed="#V" n="21" break="no"/>Ii, &amp; impotentia coeundi, &amp; solenne uotum &amp;
+            <lb ed="#V" n="22"/>ergo istorum error potius debuit inter
+            impedien<lb ed="#V" n="23" break="no"/>te sconnumerari, quam error circa libertatem.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e223">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud uerbum ciuilis iuris.
+            <lb ed="#V" n="25"/>Quid tam contrarium est consensui quam
+            er<lb ed="#V" n="26" break="no"/>ror. I. Si per errorem. ff. de iurisdict. omn. iudi.
+            <lb ed="#V" n="27"/>&amp; illud. 3. Ethic. Aristotelis, quod ignorantia tollit
+            <lb ed="#V" n="28"/>uoluntarium, quippe quod secundum Gregorium
+            <lb ed="#V" n="29"/>Nicenum &amp; Damascenum est illud, cuius
+            princi<lb ed="#V" n="30" break="no"/>pium est in aliquo sciente omnia singularia, in
+            <lb ed="#V" n="31"/>quibus est actus.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e244">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Ad dissoluendam praesentem quaestionem
+            pri<lb ed="#V" n="33" break="no"/>mo notandum erroris nomine, quod posset cui
+            <lb ed="#V" n="34"/>plam apparere, dicendum esse ignorantiam
+            po<lb ed="#V" n="35" break="no"/>tius impedire matrimonium quam errorem.
+            Igno<lb ed="#V" n="36" break="no"/>rantia quippe de se nullam ponit cognitionem
+            <lb ed="#V" n="37"/>quae idcirco dicitur purae negationis, error
+            ue<lb ed="#V" n="38" break="no"/>ro, qui dicit ignorantiam prauae dispositionis,
+            <lb ed="#V" n="39"/>ponit iudicium falsum, Error nanque, ut ait
+            Au<lb ed="#V" n="40" break="no"/>gu. in Enchiridio cap. 13. est approbare falsa pro
+            <lb ed="#V" n="41"/>ueris. Omnis autem ignorantia, etiam citra
+            er<lb ed="#V" n="42" break="no"/>rorem, tollit uoluntarium, ergo non tantum
+            er<lb ed="#V" n="43" break="no"/>ror, sed ignorantia in genere debuit poni
+            tan<lb ed="#V" n="44" break="no"/>quam impedimentum. Ad hoc autem dicimus, quod
+            <lb ed="#V" n="45"/>quantum ad impedimentum matrimonii non
+            <lb ed="#V" n="46"/>differt, utrum dicatur ignorantia uel error?,
+            at<lb ed="#V" n="47" break="no"/>tamen cum matrimonium nunquam nisi per ali
+            <lb ed="#V" n="48"/>quod iudicjum contrahatur, necesse est, ut si
+            il<lb ed="#V" n="49" break="no"/>lic ignorantia lateat, error sub inde nascatur,
+            <lb ed="#V" n="50"/>quo unum pro alio iudicatur, quoniam
+            consen<lb ed="#V" n="51" break="no"/>sus in id non dirigitur, quod prorsus ignotum
+            <lb ed="#V" n="52"/>est. I. Cum ab eo. S. Massam. ff. de contra. emptio.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e293">
+            <lb ed="#V" n="53"/>Quocirca quia error, id est, iudicium falsum, est
+            <lb ed="#V" n="54"/>tunc causa proxima contractus, congruentius
+            <lb ed="#V" n="55"/>dicitur error, quam ignorantia. Vnde bene aiunt
+            <lb ed="#V" n="56"/>doctores, quod omnimoda ignorantia circa per
+            <lb ed="#V" n="57"/>- sonam non pernsittit, ut sit proprie error
+            per<lb ed="#V" n="58" break="no"/>sonae, sed illa, quae aliquam aestimationem
+            per<lb ed="#V" n="59" break="no"/>sonae aut conditionis praesupponit. Quae enim
+            <lb ed="#V" n="60"/>nunquam adiuit regem habeit filium, non potest
+            <lb ed="#V" n="61"/>errare in persona nubendo alicui putans esse si
+            <lb ed="#V" n="62"/>lium regis. Mox anima luertendum errore citra
+            <lb ed="#V" n="63"/>matrimontum quadruplicis esse generis, scilicet, p
+            <lb ed="#V" n="64"/>sonz, conditionis, nempe, seruitutis, &amp;
+            qualita<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tis ac fortunae.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e325">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Solutio ergo quaestionis tribus
+            conclusioni<lb ed="#V" n="67" break="no"/>bus continetur. Prima. Error personae impedit
+            <lb ed="#V" n="68"/>matrimonium. Vt si quis putans se contrahere
+            <lb ed="#V" n="69"/>cum Maria, contrahat cum Anna. Decretum est
+            <lb ed="#V" n="70"/>iuris. 29. quaest. 1. Et idem est in aliis
+            contracti<lb ed="#V" n="71" break="no"/>bus ciuilibus. si cnim credens se emere
+            man<lb ed="#V" n="72" break="no"/>cipium masculum emat foeminam contractus
+            te<lb ed="#V" n="73" break="no"/>net, ut ibidem habetur. Quemadmodum si emen
+            <lb ed="#V" n="74"/>ti aurum supponeretur loco eius aurichalcum,
+            <lb ed="#V" n="75"/>aut pro uno acetum. In uenditionious. ft. de con
+            <lb ed="#V" n="76"/>trahen. emptio. Quod si arguas. Cum pro
+            aurco<lb ed="#V" n="77" break="no"/>ducato datur pondus argenti, uel alius
+            metalli<lb ed="#V" n="78" break="no"/>tantundem ualens, commutatio est legitima,
+            er<lb ed="#V" n="79" break="no"/>go si qua nubat uni utro tantae aestimationis,
+            <lb ed="#V" n="80"/>quantae erat ille, quem putabat sibi praesentari,
+            <lb ed="#V" n="81"/>Negatur consequentia, qui a pecunia, imo &amp; res,
+            <lb ed="#V" n="82"/>quae commutantur, pretio aestimantur, quod
+            qui<lb ed="#V" n="83" break="no"/>dem potissimum est in coatractu. Et ideo argen
+            <lb ed="#V" n="84"/>tum pro auro, si eiusdem ualoris est, non uitiat
+            <lb ed="#V" n="85"/>contractum. Consensus autem matrimonii
+            fer<lb ed="#V" n="86" break="no"/>tur in hac personam propter se, &amp; ideo non est
+            <lb ed="#V" n="87"/>simile. Ratio ergo conclusionis est, quain in
+            pre<lb ed="#V" n="88" break="no"/>sentiarum Diuus Tho. adducit. Quicquid tollit
+            <lb ed="#V" n="89"/>causam, tollit effectum, consensus autem
+            matri<lb ed="#V" n="90" break="no"/>monii est causa ipsius, &amp; error tollit
+            consen<lb ed="#V" n="91" break="no"/>sum, quia consensus ex errore profectus non est
+            <lb ed="#V" n="92"/>liber, uoluntatis quippe libertas, cognitionem
+            in<lb ed="#V" n="93" break="no"/>tellectus supponit, illa ergo sublata, nullum est
+            <lb ed="#V" n="94"/>uoluntarium aut liberum, iuxta illud, Errantis
+            <lb ed="#V" n="95"/>uoluntas nulla est. I. Cum testamentum, C. de
+            iu<lb ed="#V" n="96" break="no"/>ris &amp; facti ignoran. Enimuero qui putat se
+            con<lb ed="#V" n="97" break="no"/>sentire in Petrum, nullatenus consentit in
+            Pau<lb ed="#V" n="98" break="no"/>lum. Vt enim author est Augustinus. 10. de ciui
+            <lb ed="#V" n="99"/>tat. capi. 1. Non possunt amari neque eligi nisi
+            <lb ed="#V" n="100"/>cognita, &amp; uinculum matrimonii absque
+            amo<lb ed="#V" n="101" break="no"/>re &amp; uoluntatis electione non potest esset
+            per<lb ed="#V" n="102" break="no"/>petuum. Vnde optime concludit S. Thom. quod
+            <lb ed="#V" n="103"/>error non solum matrimonium euacat, uerum
+            <lb ed="#V" n="104"/>&amp; id iure naturali ei competit ac perinde diuino.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e413">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Error conditionis, nempe
+            <lb ed="#V" n="106"/>seruitutis, impedit matrimonium. Conclusio est
+            <lb ed="#V" n="107"/>iuris, ut patet de coniugio seruorum, cap.
+            Pro<lb ed="#V" n="108" break="no"/>posuit. &amp; reliquis. &amp;. 28. q. 2. cano. Si quis. 1. 4. 3.
+            <lb ed="#V" n="109"/>&amp; cano. Si foemine &amp;c. Et rationem conclusionis
+            <lb ed="#V" n="110"/>subdit eleganter D. Tho. Error enim ea ratione
+            <lb ed="#V" n="111"/>tollit matrimonium, qua excusaret actum a
+            cul<lb ed="#V" n="112" break="no"/>pa, est enim culpa hominem in causa
+            matrimo<lb ed="#V" n="113" break="no"/>niali decipere, error autem non excusaret actum
+            <lb ed="#V" n="114"/>a culpa, nisi sit illius circunstantiae &amp; qualitatis
+            <lb ed="#V" n="115"/>quae apposita differentiam facit illiciti. Verbi gratia
+            <lb ed="#V" n="116"/>tia, si quis percutit patrem in capite gladio,
+            arbi<lb ed="#V" n="117" break="no"/>tratus se non nisi fuste scapulas attingere, licet
+            <lb ed="#V" n="118"/>minuatur culpi, non tamen prorsus excusatur,
+            <lb ed="#V" n="119"/>quia ignorare instrumentum, quo, aut membrum,
+            <lb ed="#V" n="120"/>quod percutiebat, non purgabat rationem
+            illi<lb ed="#V" n="121" break="no"/>citi, quando quidem sciebat patrem serire, quod
+            <lb ed="#V" n="122"/>erat impium. Sed si credens alapa filium
+            corre<lb ed="#V" n="123" break="no"/>Gionis gratia percutere, percuteret patrem,
+            er<lb ed="#V" n="124" break="no"/>ror tolleret culpam, quia ignoratur
+            circuustan<lb ed="#V" n="125" break="no"/>tia patris. Pari ratione error, qui matrimonium
+            <lb ed="#V" n="126"/>impedit, non debet esse qualiscunque, sed ille,
+            <lb ed="#V" n="127"/>quo ignoratur aliquid, quod ad essentiam
+            perti<lb ed="#V" n="128" break="no"/>net matrimonii. Duo autem sunt huiusmodi
+            es<pb ed="#V" n="73-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>seatialia. s&amp; personae, quae coniunguntur, nam
+            <lb ed="#V" n="2"/>ipsae sunt, quam contractum &amp; sacramentum
+            perfi<lb ed="#V" n="3" break="no"/>autem, &amp; ceu proprium subiectum illud suscipiunt.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e478">
+            <lb ed="#V" n="4"/>Praeterea mutua potestas &amp; facultas, quae inter
+            <lb ed="#V" n="5"/>eos debet esse cohabirandi, sibique inuicem ad
+            <lb ed="#V" n="6"/>nutum persoluendi debitum. Primum autem
+            aufer<lb ed="#V" n="7" break="no"/>tur per errorem personae, &amp; secundum per
+            er<lb ed="#V" n="8" break="no"/>rorem conditionis. Qui enim alterius seruus est
+            <lb ed="#V" n="9"/>non est sui iuris, ut possit cum coniuge cohabitare,
+            <lb ed="#V" n="10"/>&amp; quaerere, ut ait Paulus, quomodo ei placeat.
+            <lb ed="#V" n="11"/>Plenaria tamen conclusionis luius
+            intelligen<lb ed="#V" n="12" break="no"/>tia usque ad distinctione trigesimanquintam, ubi
+            <lb ed="#V" n="13"/>de coniugio seruorum habenda est disputatio,
+            <lb ed="#V" n="14"/>expectanda est. Quapropter ne materiam, quae
+            <lb ed="#V" n="15"/>simul luculentius tractabitur, discerpamus,
+            ni<lb ed="#V" n="16" break="no"/>til illius hic praepostere ponemus, led illuc
+            us<lb ed="#V" n="17" break="no"/>que totam reponamus oportet.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e511">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Error qualitatis aut
+            fortu<lb ed="#V" n="19" break="no"/>nae matrimonio contrahendo non obstat. Decretum
+            <lb ed="#V" n="20"/>est supra citat orum canonum. Error qualitatis est
+            <lb ed="#V" n="21"/>dum quis contrahit cum corrupta, putans esse
+            <lb ed="#V" n="22"/>uirgine, aut cum inhonesta putans esse honestam.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e525">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Error fortunae est, cum quis contrahi cum
+            <lb ed="#V" n="24"/>paupere putans contrahere cum diuite.
+            Con<lb ed="#V" n="25" break="no"/>tractus aute cum ignobili aut rustica, quae
+            pu<lb ed="#V" n="26" break="no"/>tatur esse ingenua &amp; nobilis inter errores qua
+            <lb ed="#V" n="27"/>titatis statuitur. Ratio conclusionis huius est
+            su<lb ed="#V" n="28" break="no"/>periori contraria, nam haec omnia extra
+            essen<lb ed="#V" n="29" break="no"/>tiam funt matrimonii. Vude quamuis si in
+            con<lb ed="#V" n="30" break="no"/>ditionem ducerentur, pendentem facerent
+            con<lb ed="#V" n="31" break="no"/>tractum, implerique adeo indigerent, tame dum
+            <lb ed="#V" n="32"/>per modum conditionis non apponunt, illum
+            <lb ed="#V" n="33"/>non uitiant. Praesertim dum matrimonium de
+            <lb ed="#V" n="34"/>praesenti contrahitur, nam si essent sponsalia,
+            <lb ed="#V" n="35"/>profecto non esset ille, qui per errorem
+            graui<lb ed="#V" n="36" break="no"/>ter deceptus est, compellendus, quemadmodum
+            <lb ed="#V" n="37"/>can. Raptor. 27. quest... adnotauit Hu go. Qui
+            <lb ed="#V" n="38"/>enim sponsalia cum corrupta contraxit putans
+            <lb ed="#V" n="39"/>esse uirginem, non est cogendus. Et eadem,
+            arbi<lb ed="#V" n="40" break="no"/>tror, ratione neque illustns qui aliquam sibi
+            infi<lb ed="#V" n="41" break="no"/>mae sortis desponsauit, quam credebat esse illustre.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e570">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Contra hanc temen conclusionem tertiam
+            ar<lb ed="#V" n="43" break="no"/>guitur. Si filia regis aut magnatis, que putat se
+            <lb ed="#V" n="44"/>nubere filio alterius regis aut illustris uiri sibi
+            <lb ed="#V" n="45"/>pari, praesentaretur alius inferioris sortis, quem
+            <lb ed="#V" n="46"/>illa putaret esse illum principem, matrimonium
+            <lb ed="#V" n="47"/>non teneret, &amp; tamen esse filium principis est
+            <lb ed="#V" n="48"/>qualitas personae propter nobilitatem, &amp;
+            am<lb ed="#V" n="49" break="no"/>pla substantia est bonum fortunae, ergo error
+            <lb ed="#V" n="50"/>qualitatis &amp; fortunae tollit matrimonium. Et
+            <lb ed="#V" n="51"/>eadem est ratio de illa quae cogitat se nubere
+            <lb ed="#V" n="52"/>primogenito, cui obuenit primogenitura,
+            nu<lb ed="#V" n="53" break="no"/>bit tamen minori, qui sibi pro alio offertur.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e600">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur, ut probe ait D. Tho. art. 2. in
+            <lb ed="#V" n="55"/>solutione. 5. 9 error nobilitatis aut fortunae p
+            <lb ed="#V" n="56"/>se matrimonium non euacuat. Sed est tamen
+            <lb ed="#V" n="57"/>oculatt attendendum, quod error huiusmodi non
+            <lb ed="#V" n="58"/>nunquam refertur ad errore personae, ut in
+            ca<lb ed="#V" n="59" break="no"/>sibus propositis, &amp; illa ratione matrimonium
+            <lb ed="#V" n="60"/>eneruat. Ad hoc autem deprehendendum
+            discri<lb ed="#V" n="61" break="no"/>men, quod non est facile, considerare oportet,
+            <lb ed="#V" n="62"/>utrum consensus feratur in hanc particularem
+            <lb ed="#V" n="63"/>personam directe, an uero in illum duntaxat, cui illa
+            <lb ed="#V" n="64"/>conditio aut dignitas adest. Priori enim modo
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>est error qualitatis, &amp; posteriori est error
+            per<lb ed="#V" n="66" break="no"/>sonae. Si enim puella huic singulariter nup serit
+            <lb ed="#V" n="67"/>licet id fecerit, quia credebat esse filium regis,
+            <lb ed="#V" n="68"/>uel primogenitum aut diuitem, cui alias
+            ROn<lb ed="#V" n="69" break="no"/>nuosisset, matrimonium nihilominus tenet,
+            <lb ed="#V" n="70"/>quia esse filium regis aut primogenitum, est tunc
+            <lb ed="#V" n="71"/>qualitas huius. Sed si non intendebat
+            contrahe<lb ed="#V" n="72" break="no"/>re nisi cum illo filio regis, aut diuite, quem
+            habe<lb ed="#V" n="73" break="no"/>bat in corde, matrimonium non tenet, quia est
+            <lb ed="#V" n="74"/>error personae. Quo sit, ut quamuis Petrus ille
+            <lb ed="#V" n="75"/>primogenitus, cui illo uolebat nubere, iam esset
+            <lb ed="#V" n="76"/>defuncus, quando nupsit Ioanni fratri eius, qui
+            <lb ed="#V" n="77"/>tom Ioannes iam erat primogeniturae haeres, matri.
+            <lb ed="#V" n="78"/>monium non esset ualidum, quia non intendebat
+            con<lb ed="#V" n="79" break="no"/>trahere cum hoc, sed cum illo. Rursus sequit, quod si
+            <lb ed="#V" n="80"/>puerba de praesenti intendens nub re absenti
+            <lb ed="#V" n="81"/>Petro, nupsit praesenti Ioanni, quem putabat esse
+            <lb ed="#V" n="82"/>Petrum, licet postea gratius habeat matrimonium
+            <lb ed="#V" n="83"/>cum Ioanne, quam cum Petro, non potest uiuente
+            <lb ed="#V" n="84"/>Petro nubere Ioanni, etiam si in illo eriore
+            perma<lb ed="#V" n="85" break="no"/>nens multos eidem Ioanni pepererit filios, quia
+            <lb ed="#V" n="86"/>non fuit illud matrimonium, quamuis per
+            igno<lb ed="#V" n="87" break="no"/>rantiam fuerit a culpa immunis.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e679">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum negatur
+            con<lb ed="#V" n="89" break="no"/>sequentia, nam in baptismo &amp; aliis sacramentis.
+            <lb ed="#V" n="90"/>intentio ministri, ut semel iam dictum est, non
+            <lb ed="#V" n="91"/>est proxima causa effectus sacramentalis,
+            nem<lb ed="#V" n="92" break="no"/>pe, characteris &amp; gratiae, sed materia ipsa
+            ele<lb ed="#V" n="93" break="no"/>mentalis, &amp; uerbum, quod est forma,
+            intentio<lb ed="#V" n="94" break="no"/>enim non est nisi applicans materiam &amp;
+            for<lb ed="#V" n="95" break="no"/>mam ad suum proprium effectum. Et ideo
+            er<lb ed="#V" n="96" break="no"/>ror put antis baptizare alium quam baptizat, non
+            <lb ed="#V" n="97"/>tollit effectum. Consensus autem est de proxima
+            <lb ed="#V" n="98"/>uinculi matrimonii, ille autem, qui fertur in
+            Pe<lb ed="#V" n="99" break="no"/>trum, nem fertur in Paulum, &amp; tom non est simile.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e710">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Ad confirmatione uero negatur, Iacob
+            con<lb ed="#V" n="101" break="no"/>traxisse cum Lya per illum consensum &amp;
+            con<lb ed="#V" n="102" break="no"/>cubitum, quibus arbitrabatur contrahere
+            cum<lb ed="#V" n="103" break="no"/>Rachele, sed per consensum, quem postmodum
+            <lb ed="#V" n="104"/>habuit nouum in Lyam.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e724">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Secundum supra iam solutum est per
+            ratio<lb ed="#V" n="106" break="no"/>nem secundae conclusionis. Non enim eadem est
+            <lb ed="#V" n="107"/>ratio de errore conditionis &amp; de errorib.
+            quali<lb ed="#V" n="108" break="no"/>tatis &amp; fortunae. Quapropter ad confirmationem
+            <lb ed="#V" n="109"/>negatur minor, nempe, quod errori secundum
+            na<lb ed="#V" n="110" break="no"/>turam sui generis conueniat impedire
+            matri<lb ed="#V" n="111" break="no"/>monium, imo id ei conuenit ex natura
+            adiun<lb ed="#V" n="112" break="no"/>cae differentiae, uidelicet, quatenus est error
+            co<lb ed="#V" n="113" break="no"/>rum, quae sunt de essentia matrimonii.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e747">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Quod si solutionem redarguas. Maior
+            perni<lb ed="#V" n="115" break="no"/>ciosiorq. uidet error infidelis hominis aut
+            hae<lb ed="#V" n="116" break="no"/>retici, qui non credit mat imonium esse
+            indisso<lb ed="#V" n="117" break="no"/>Iubile uinculum nec sacramentum, &amp; tamen
+            <lb ed="#V" n="118"/>inter hereticos &amp; infideles est uerum mat
+            rimo<lb ed="#V" n="119" break="no"/>nium, ergo a fortiori neque error conditionis,
+            <lb ed="#V" n="120"/>impedit. Respondetur, quod matrimonium per
+            mu<lb ed="#V" n="121" break="no"/>tuum consensum contrahitur, error autem
+            in<lb ed="#V" n="122" break="no"/>fidelis non adiacet illi consensui, sed est circa
+            <lb ed="#V" n="123"/>ea, quae illum consequuntur, nempe, an sit
+            in<lb ed="#V" n="124" break="no"/>dissolubile sacramentum, quod autem ratione,
+            <lb ed="#V" n="125"/>posterius est, non tollit id, quod prius est. O
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e777">
+            <lb ed="#V" n="126"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod alia
+            impe<lb ed="#V" n="127" break="no"/>dimenta, scilicet, uoti solennis, infidelitatis,
+            fri<lb ed="#V" n="128" break="no"/>giditatis &amp;c. non tollunt matrimonium pro tiam,
+            <pb ed="#V" n="73-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>erroris, sed siue sciantur siue ignorentur, illud
+            <lb ed="#V" n="2"/>tollunt. Et ideo non opus fuit eorum
+            ignoran<lb ed="#V" n="3" break="no"/>tiam inter errores conumerari, sed habebunt
+            <lb ed="#V" n="4"/>inferius suum locum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b2at4m-Dd1e801">
+          <head xml:id="ddsliv-b2at4m-Hd1e803">Articulus 2</head>
+          <head xml:id="ddsliv-b2at4m-Hd1e805" type="question-title">Utrum matrimonium ob turpem causam contractum sit legitimum</head>
+          <p xml:id="ddsliv-b2at4m-d1e808">
+            <lb ed="#V" n="5"/>ARTICVLVS. II.
+            <lb ed="#V" n="6"/>Vtrum matrimonium ob turpem causam
+            con<lb ed="#V" n="7" break="no"/>tractum sit legitimum.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e817">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="initial"/> Actenus de consensu, qui causa ma
+            tri<lb ed="#V" n="9" break="no"/>monii est, tum formalis, ut dictum est
+            <lb ed="#V" n="10"/>tum etiam materialis, ac perinde
+            effi<lb ed="#V" n="11" break="no"/>ciens. O idque causarum series
+            admo<lb ed="#V" n="12" break="no"/>net, ut etiam de finali breue tandem
+            uer<lb ed="#V" n="13" break="no"/>bum addamus. Arguit ergo quod nulla alia de causa
+            <lb ed="#V" n="14"/>liceat matrimonium inire, quae ob illam, ob quam
+            in<lb ed="#V" n="15" break="no"/>stitutum est, nempe, generandae prolis,
+            concupi<lb ed="#V" n="16" break="no"/>scentiaeq. medendae. Cum enim sacramentum
+            <lb ed="#V" n="17"/>hoc diuina sit institutio, iuxta illud Matth. 19.
+            <lb ed="#V" n="18"/>Quos Deus coniunxit, homo non separet,
+            appa<lb ed="#V" n="19" break="no"/>ret nullo alio fine contrahi posse, ab illa, quem
+            <lb ed="#V" n="20"/>illi Deus constituit, praesertim si finis sit
+            inho<lb ed="#V" n="21" break="no"/>nestus, Deus enim causa peccati esse non
+            po<lb ed="#V" n="22" break="no"/>test, atque adeo nec concurrere ad illum
+            con<lb ed="#V" n="23" break="no"/>tractum, qui est peccatum, actio autem
+            sacra<lb ed="#V" n="24" break="no"/>mentalis est a Deo, ergo ubi finis inhonestus
+            <lb ed="#V" n="25"/>interuenit quia uidetur actum deturpare,
+            nul<lb ed="#V" n="26" break="no"/>Ium necti uidetur matrimonti sacramentum.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e862">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Sacramentum, ut dictum est,
+            matri<lb ed="#V" n="28" break="no"/>monii significat onionem Christi cum ecclesia,
+            <lb ed="#V" n="29"/>id autem, quod turpe est, tam excellentem
+            signifi<lb ed="#V" n="30" break="no"/>cationem habere non decet, ergo matrimonium,
+            <lb ed="#V" n="31"/>quod turpi fini uitiatur, nullum est.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e877">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est aliorum sacramentorum
+            <lb ed="#V" n="33"/>exemplum. Qui enim baptizat cum intentione
+            eccle<lb ed="#V" n="34" break="no"/>siae, licet alium finem adiungat, uere baptizat,
+            <lb ed="#V" n="35"/>ergo idem usu uenire potest in matrimonio.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e889">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Quaestiuncula facillima est, ad quam quatuor
+            <lb ed="#V" n="37"/>conclusionibus respondetur. Prima. Dummodo
+            <lb ed="#V" n="38"/>consensus mutuus de praesenti, quo alteruter
+            <lb ed="#V" n="39"/>coniugum se alteri tradit interueniat,
+            quicun<lb ed="#V" n="40" break="no"/>que finis siue gonestus siue turpis adiungatur
+            <lb ed="#V" n="41"/>componit matrimonin. Probatur, quia illic
+            ser<lb ed="#V" n="42" break="no"/>uatur qcquid est de essentia matrimonii,
+            nem<lb ed="#V" n="43" break="no"/>pe, materia &amp; forma &amp; intentio ecclesiae, quae
+            <lb ed="#V" n="44"/>est coniuges in coem cohabitationem per uicanam
+            <lb ed="#V" n="45"/>traditionem corporum in rem uxoriam copulare.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e914">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio, quae ad eius qualitatem
+            <lb ed="#V" n="47"/>attinet, sit. Matrimonium e suo proprio fine
+            sem<lb ed="#V" n="48" break="no"/>per est bonum, quare in se ex nequitia
+            contra<lb ed="#V" n="49" break="no"/>hentium nullam contrahit maculam. Duplex enim
+            <lb ed="#V" n="50"/>consideratur matrimonii finis, alter qui est
+            ei<lb ed="#V" n="51" break="no"/>dem sacramentali contractu innatus, nepe
+            pro<lb ed="#V" n="52" break="no"/>ereatio prolis, &amp; remedium contra carnis
+            illece<lb ed="#V" n="53" break="no"/>bras, iuxta uerbum Pauli, Qui non potest
+            absti<lb ed="#V" n="54" break="no"/>nere, nubat Qui quidem finis in intentione
+            con<lb ed="#V" n="55" break="no"/>trahendi matrimonium ex natura rei includitur.
+            <lb ed="#V" n="56"/>Quare hic suapte natura semper bonus est.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e941">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Possunt autem huic per accidens adhaerere
+            <lb ed="#V" n="58"/>alii fines ex parte contrahent ium. Et ideo si
+            ter<lb ed="#V" n="59" break="no"/>si conclusio. Contrahere matrimonium propter
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="60"/>bonum delectabile uel utile, quod necessario fini
+            <lb ed="#V" n="61"/>impertinens est, nullum est de se peccatum.
+            <lb ed="#V" n="62"/>Vt contrahere propter mulieris
+            pulthritudi<lb ed="#V" n="63" break="no"/>nem, exemplo Ianob, qui propter pulcherrimam
+            <lb ed="#V" n="64"/>Rachelem seruitutem
+            quatuordecimannorum<lb ed="#V" n="65" break="no"/>pertulit. Et Deutero. 21. aiebat Deus. Si uideris
+            <lb ed="#V" n="66"/>in numero captiuorum mulierem pulchram, &amp;
+            <lb ed="#V" n="67"/>adamaueris eam, &amp; uolueris eam habere uxorem
+            <lb ed="#V" n="68"/>introduces eam in domum tuam &amp;c. Item nec
+            <lb ed="#V" n="69"/>propter bonum utile malum de se est
+            matrimo<lb ed="#V" n="70" break="no"/>nium contrahere, uidelicet, locupletem uxore
+            <lb ed="#V" n="71"/>sibi hominem associare, cuius substantia possit
+            <lb ed="#V" n="72"/>familiam sustinere. Verum est tamen, quod ut di.
+            <lb ed="#V" n="73"/>26. dicebamus, mulieris probitas, &amp; honestas
+            <lb ed="#V" n="74"/>quae ad alendam coniugu charitatem confert,
+            <lb ed="#V" n="75"/>est eligenda &amp; pariter uiit. Quare ex iis
+            accidenta<lb ed="#V" n="76" break="no"/>riis finibus creberrime peccat a uenia lia pullulant.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e990">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Matrimonium eo fine
+            con<lb ed="#V" n="78" break="no"/>texere, qui peccatum mortale est, est itidem
+            mor<lb ed="#V" n="79" break="no"/>tale crimen. Vt si uxor aut uir eligitur causa
+            fu<lb ed="#V" n="80" break="no"/>randi, aut occidendi, aut haereses seminandi.
+            Pro<lb ed="#V" n="81" break="no"/>batur, quia, ut. 2. Et hic. autor est Philosophus,
+            <lb ed="#V" n="82"/>actiones ex fine sortiuntur specie. Ex qua
+            igi<lb ed="#V" n="83" break="no"/>tur conclusione subsequitur, quod quamuis
+            huius<lb ed="#V" n="84" break="no"/>modi intentio non obstet quominus
+            sacramen<lb ed="#V" n="85" break="no"/>tum firmum sit &amp; legitimum, est tamen obex
+            <lb ed="#V" n="86"/>suscipiendae sacramentalis gratiae, si dum illud
+            <lb ed="#V" n="87"/>contrahitur, adest. Facillima omnia sunt, in
+            q<lb ed="#V" n="88" break="no"/>bus idcirco non est immorandum.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e1020">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="90" break="no"/>tur, quod Deus per suam institutionem est cauta
+            <lb ed="#V" n="91"/>coniunctionis uiri &amp; uxoris, dummodo
+            consen<lb ed="#V" n="92" break="no"/>tiant in id, quod Deus instituit. Accidentariae
+            <lb ed="#V" n="93"/>autem intentiones contrahentium non mutant
+            <lb ed="#V" n="94"/>matrimonii substantiam, sed si nullam habeant
+            <lb ed="#V" n="95"/>turpitudinem, sunt impertinentes, quod quidem
+            <lb ed="#V" n="96"/>commune est omnibus sacramentis. Quicunque
+            <lb ed="#V" n="97"/>enim cum intentione ecclesiae confert uel
+            susci<lb ed="#V" n="98" break="no"/>pit sacramentum, quancunque aliam adiungat
+            <lb ed="#V" n="99"/>intentionem, uere confert, &amp; suscipit, ut dist. i.
+            <lb ed="#V" n="100"/>q. 5. dictum est. Si autem illa intentio peccatum
+            <lb ed="#V" n="101"/>sit, licet actionem contrahentium maculet,
+            ma<lb ed="#V" n="102" break="no"/>trimonium tamen secundum se quatenus a Deo
+            <lb ed="#V" n="103"/>est, non est nisi bonum, nempe, coniundtio &amp;
+            <lb ed="#V" n="104"/>uinculum matrimonii.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e1059">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Qod si redarguas. Deus non potest
+            concur<lb ed="#V" n="106" break="no"/>rere ad malum, illi autem actus contrahentium
+            <lb ed="#V" n="107"/>sunt mali, ergo non potest concurrere adiillos
+            <lb ed="#V" n="108"/>illi uero sunt causa contunctionis, ergo Deus
+            <lb ed="#V" n="109"/>nou concurrit ad coniunctionem. Et
+            confirma<lb ed="#V" n="110" break="no"/>tur, quia effectus ex causa uitiatur, cuius enim
+            <lb ed="#V" n="111"/>bonus finis est, ut ait Loetius. 2. Ii. Topi. ipsum
+            <lb ed="#V" n="112"/>quoque bonum est, &amp; e conuerso cuius finis me
+            <lb ed="#V" n="113"/>lus est, ipsum est malum. Et eod. quoque lib. ait
+            <lb ed="#V" n="114"/>Philosophus. Quorum generationes malae, &amp;
+            <lb ed="#V" n="115"/>ipsa mala sunt, &amp; uice uersa, quam mala sunt,
+            ma<lb ed="#V" n="116" break="no"/>las habent generationes, mali ergo illi
+            consen<lb ed="#V" n="117" break="no"/>sus malam faciunt coniunctionem, ad quam
+            <lb ed="#V" n="118"/>ergo Deus non cooperatur.
+          </p>
+          <p xml:id="ddsliv-b2at4m-d1e1093">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Ad hoc respondetur nihil obstare quominus
+            <lb ed="#V" n="120"/>Deus ad eundem effectum, in quo diuersae sunt
+            <lb ed="#V" n="121"/>rationes, sub una ratione confluant, &amp; causa,
+            <lb ed="#V" n="122"/>quae peccatum est, an eundem concurrat sub alia
+            <lb ed="#V" n="123"/>ratione. Dum enim proles ex adulterio gigni
+            <pb ed="#V" n="74-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tur, Deus &amp; emissio seminis, quae peccatum est,
+            <lb ed="#V" n="2"/>simul ad generationem concurrunt.
+            Concur<lb ed="#V" n="3" break="no"/>rit, inquam, Deus simul cum illa actione
+            adulte<lb ed="#V" n="4" break="no"/>ri quatenus actio naturalis est. Qua etiam
+            ratio<lb ed="#V" n="5" break="no"/>ne &amp; proles genita bona: scilicet, quatenus
+            effe<lb ed="#V" n="6" break="no"/>ctus naturae. Non autem concurrit cum eadem
+            <lb ed="#V" n="7"/>actione quatenus ex mala intentione hominis
+            <lb ed="#V" n="8"/>procedit, quae gnationem uitiat. Pari modo in
+            <lb ed="#V" n="9"/>proposito concurrit Deus cum sinistris
+            consensibus<lb ed="#V" n="10" break="no"/>contrahentium, nempe, quatenus iure diuino &amp;
+            <lb ed="#V" n="11"/>naturae instituti sunt cau la matrimonii. Qua
+            <lb ed="#V" n="12"/>utique ratione coniunctio matrimonialis bona
+            <lb ed="#V" n="13"/>est. Non tamen cum eisdem concurrit quatenus a
+            <lb ed="#V" n="14"/>uoluntatis prauitate dimanant. Et per hoc
+            <lb ed="#V" n="15"/>solutum restat argumentum secundum principale.
+            <lb ed="#V" n="16"/>Voio enim illa quatenus effectus Dei est &amp;
+            na<lb ed="#V" n="17" break="no"/>turae significat unionem Christi &amp; ecclesiae, non
+            <lb ed="#V" n="18"/>autem quatenus per culpam commaculatur.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

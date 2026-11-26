@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 39, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 39, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="123-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2wam7"><!-- l4d39prae -->
+        <head xml:id="ddsliv-b2wam7-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2wam7-d1e103">
+          <lb ed="#V" n="55"/>DE CVLTVS
+          DISPA<lb ed="#V" n="56" break="no"/>ritate.
+          <lb ed="#V" n="57"/>DISTINCTIO. XXXIX
+        </p>
+        <p xml:id="ddsliv-b2wam7-d1e112">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="initial"/> Est sacros ordines
+          religio<lb ed="#V" n="59" break="no"/>nisque uotum, quibus.
+          connu<lb ed="#V" n="60" break="no"/>bialis contractus
+          impe<lb ed="#V" n="61" break="no"/>ditur, reliquum fit, ut de
+          <lb ed="#V" n="62"/>cultus disparitate
+          explo<lb ed="#V" n="63" break="no"/>retur, quemadmodum
+          e<lb ed="#V" n="64" break="no"/>iusdem sit matrimonu impedimentum.
+          <lb ed="#V" n="65"/>Vbi hoc praeiactum sit fundamentum.
+          In<lb ed="#V" n="66" break="no"/>ter infideles matrimonium constat
+          legi<lb ed="#V" n="67" break="no"/>timum, quippe cum illud Deus &amp; natura
+          <lb ed="#V" n="68"/>ab orbe condito, ut in superioribus dictum
+          <lb ed="#V" n="69"/>reliquimus, in officium generandi
+          con<lb ed="#V" n="70" break="no"/>stituerit, &amp; aduersus concupiscentiam in
+          <lb ed="#V" n="71"/>remedium. Illud uero quamuis nomen
+          <lb ed="#V" n="72"/>sacramenti inde fuerit sortitum, quod
+          <lb ed="#V" n="73"/>ut ait ad Ephes. 5. Paul. mysterium erat
+          <lb ed="#V" n="74"/>in Christo &amp; ecclesia, qua utique
+          ratio<lb ed="#V" n="75" break="no"/>ne Inno. ca. Gaudemus, de diuortiis, ait,
+          <lb ed="#V" n="76"/>sacramentum coniugii apud fideles &amp;
+          <lb ed="#V" n="77"/>infideles existere, non tamen perfectum suit
+          <lb ed="#V" n="78"/>omninoq. ratum sacramentum gratiam
+          con<lb ed="#V" n="79" break="no"/>ferens quousque lege Euangelica hoc ei
+          <lb ed="#V" n="80"/>Christus ornamentum adiunxit.
+        </p>
+        <p xml:id="ddsliv-b2wam7-d1e168">
+          <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Fideli autem cum infideli
+          contrahe<lb ed="#V" n="82" break="no"/>re, quod ecclesia uetat, non modo
+          sacri<lb ed="#V" n="83" break="no"/>legium mortale est, uerum &amp; res nullius
+          <lb ed="#V" n="84"/>momenti, quippe cum eiusmodi
+          ma<lb ed="#V" n="85" break="no"/>trimonium ob cultus disparitatem
+          irri<lb ed="#V" n="86" break="no"/>tum sit &amp; uanum. Nam &amp; propter simile
+          <lb ed="#V" n="87"/>periculum, quod fideli ab infideli
+          coniu<lb ed="#V" n="88" break="no"/>ge offertur, in Deutero cautum erat, ne
+          <lb ed="#V" n="89"/>populus Israel uxores de siliabus alieni
+          <lb ed="#V" n="90"/>genarum acciperet, ne post Deos suos
+          <lb ed="#V" n="91"/>illos traducerent. Quare Esdras, quas
+          <lb ed="#V" n="92"/>Deus accipere uetuit, abiicere ius sit.
+          Vn<lb ed="#V" n="93" break="no"/>de od Pollentium August. Ne nubat,
+          ih<lb ed="#V" n="94" break="no"/>quit, foemina nisi religionis uiro, uel ne
+          <lb ed="#V" n="95"/>uir talem ducat uxorem iubet Dominus
+          <lb ed="#V" n="96"/>monet Apostolus, utrunque praecipit
+          te<lb ed="#V" n="97" break="no"/>stamentum. Et Ambrosius li. de
+          Patriar<lb ed="#V" n="98" break="no"/>chis c. 9 Caue Christiane Gentili uel Iu
+          <lb ed="#V" n="99"/>daeo filiam tuam tradere. Et in concilio
+          <lb ed="#V" n="100"/>Vrbanensi iubetur, quod si quis
+          Iudai<lb ed="#V" n="101" break="no"/>cae prauitati coniugali societate
+          coniun<lb ed="#V" n="102" break="no"/>gatur, a Christiano coetu &amp; conuiuio ac
+          <lb ed="#V" n="103"/>communione ecclesiae protinus segregeim.
+        </p>
+        <p xml:id="ddsliv-b2wam7-d1e221">
+          <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Hoc ueruntamen non obstante si
+          in<lb ed="#V" n="105" break="no"/>fidelium coniugum alter in fidem Chri
+          <lb ed="#V" n="106"/>stiunx samiliae nomen dederit,
+          alter<lb ed="#V" n="107" break="no"/>que cum co abique iniuria fidei &amp;
+          con<lb ed="#V" n="108" break="no"/>tumelia Saluatoris commorari
+          con<lb ed="#V" n="109" break="no"/>senserit, consilium est Pauli, ut eum
+          <pb ed="#V" n="124-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>non abiiciat. Si quis, inquit, frater soro.
+          <lb ed="#V" n="2"/>rem habet infidelem, &amp;haec consentit
+          ha<lb ed="#V" n="3" break="no"/>bitare cum illo, non dimittat illam. Et
+          <lb ed="#V" n="4"/>si qua mulier habet uirum infidelem, &amp;c.
+          <lb ed="#V" n="5"/>Sanctificatus enim est uir per uxorem
+          fide<lb ed="#V" n="6" break="no"/>lem &amp; uxor per uirum. Quae uerba
+          Au<lb ed="#V" n="7" break="no"/>gust. eodem loco enarrans subdit, Aliud
+          <lb ed="#V" n="8"/>esse de matrimonio inter fidelem
+          infi<lb ed="#V" n="9" break="no"/>delemque contrahendo, aliud uero de
+          il<lb ed="#V" n="10" break="no"/>lo, quod ab infidelibus in sua caecitate
+          <lb ed="#V" n="11"/>fuerat contractum. Illud enimnullum est,
+          <lb ed="#V" n="12"/>de hoc uero ait Apostolus quod Deus
+          <lb ed="#V" n="13"/>non iubet, sed tamen ipse dicit, ut
+          fide<lb ed="#V" n="14" break="no"/>Iis infidelem, si lucrandi eum spes fuerit
+          ul<lb ed="#V" n="15" break="no"/>la, non deserat. Iam uero nunc temporis
+          <lb ed="#V" n="16"/>dum infidelis requisitus &amp; monitus, ut
+          <lb ed="#V" n="17"/>Chistianismum cum suo coniuge
+          susci<lb ed="#V" n="18" break="no"/>piat, illum respuit, merito censetur citra
+          <lb ed="#V" n="19"/>contumeliam saluatoris nequire cum
+          con<lb ed="#V" n="20" break="no"/>iuge habitare. Ob idque iuxta tenorem
+          <lb ed="#V" n="21"/>Concilii Toletani, coniuges ea lege
+          di<lb ed="#V" n="22" break="no"/>strahuntur, ut fideli liberum sit aliud
+          <lb ed="#V" n="23"/>inire matrimonium, per cuius
+          contra<lb ed="#V" n="24" break="no"/>ctionem antiquum dissoluitur. Id enim
+          <lb ed="#V" n="25"/>Gregor. attestatur dicens, Contumelia
+          <lb ed="#V" n="26"/>creatoris soluit ius matrimonii circa
+          <lb ed="#V" n="27"/>eum, qui relinquitur. Vnde Augustinus.
+          <lb ed="#V" n="28"/>in sermone, Domini, sic uerbum
+          Chri<lb ed="#V" n="29" break="no"/>sti de uxore fornicationis causa
+          dimit<lb ed="#V" n="30" break="no"/>tenda interpretatur dicens,
+          Idololatri<lb ed="#V" n="31" break="no"/>am, omnemque noxiam
+          superstitio<lb ed="#V" n="32" break="no"/>nem fornicationem esse.
+        </p>
+        <p xml:id="ddsliv-b2wam7-d1e312">
+          Imo uero
+          <lb ed="#V" n="33"/>Apostolus ipse, Ambros. ibidem
+          inter<lb ed="#V" n="34" break="no"/>prete in hoc sensu ait, quod si infidelis
+          <lb ed="#V" n="35"/>discedit, dilcedat: non enim est
+          serui<lb ed="#V" n="36" break="no"/>tuti subiectus frater aut soror in
+          huius<lb ed="#V" n="37" break="no"/>modi.
+        </p>
+        <p xml:id="ddsliv-b2wam7-d1e325">
+          <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Sunt tandem alia crimina, quae licet
+          uin<lb ed="#V" n="39" break="no"/>culum matrimonii non rumpant, ius
+          ta<lb ed="#V" n="40" break="no"/>men tori diuidundi tribuunt: nempe, dum
+          <lb ed="#V" n="41"/>coniux in foedera matrimonii
+          pernicio<lb ed="#V" n="42" break="no"/>sus est, ut si uxor uencfica sit, aut quae
+          li<lb ed="#V" n="43" break="no"/>beros enecat, aut si uir saeuitiam in
+          uxo<lb ed="#V" n="44" break="no"/>rem exercet, aut si alter alterum ad
+          la<lb ed="#V" n="45" break="no"/>trocinia uel lenocinia incitat, aliosue id
+          <lb ed="#V" n="46"/>genus corruptos mores ei impingere mo
+          <lb ed="#V" n="47"/>litut. Id enim nos Christus curauit
+          admoni<lb ed="#V" n="48" break="no"/>tos dicens, Si oculus tuus dexter
+          scan<lb ed="#V" n="49" break="no"/>dalizat te, erue eum, &amp; proiice abs te. Et
+          <lb ed="#V" n="50"/>fi dextera manus tua scandaliz at te,
+          ab<lb ed="#V" n="51" break="no"/>scinde eam &amp; proiice abs te. Expedit enim
+          <lb ed="#V" n="52"/>tibi, ut pereat unum membrorum
+          tuo<cb ed="#V" n="b"/><lb ed="#V" n="53" break="no"/>rum, quam totum corpus tuum eat in
+          <lb ed="#V" n="54"/>gehennam.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

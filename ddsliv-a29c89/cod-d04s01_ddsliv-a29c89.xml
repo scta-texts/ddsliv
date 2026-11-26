@@ -1,0 +1,1651 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 4, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 4, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="87-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a29c89"><!-- l4d4q1 -->
+        <head xml:id="ddsliv-a29c89-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-a29c89-Hd1e103" type="question-title">De ministris baptismi</head>
+        <p xml:id="ddsliv-a29c89-d1e106">
+          <pb ed="#V" n="87-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE MINISTRIS
+          <lb ed="#V" n="2"/>baptismi.
+          <lb ed="#V" n="3"/>Distinctio. 4. Quaest. vnica
+        </p>
+        <p xml:id="ddsliv-a29c89-d1e119">
+          <lb ed="#V" n="4"/>8. Thom. 3. parte, quaest. 67.
+        </p>
+        <div xml:id="ddsliv-a29c89-Dd1e124">
+          <head xml:id="ddsliv-a29c89-Hd1e126">Articulus 1</head>
+          <head xml:id="ddsliv-a29c89-Hd1e128" type="question-title">Utrum ad officium presbyterorum pertineat baptizare</head>
+          <p xml:id="ddsliv-a29c89-d1e131">
+            <lb ed="#V" n="5"/>ARTICVLVS. I.
+            <lb ed="#V" n="6"/>Vtrum ad essicium presbytererum
+            pertin-ae<lb ed="#V" n="7" break="no"/>boetizge.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e140">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="initial"/> E sacramentorum ministris ut
+            <lb ed="#V" n="9"/>in textu habetur multiplex
+            <lb ed="#V" n="10"/>est consideratio: una scilicet
+            pe<lb ed="#V" n="11" break="no"/>neralis de m nistris
+            vniuer<lb ed="#V" n="12" break="no"/>sorum, quam quidem
+            consi<lb ed="#V" n="13" break="no"/>derationem fuse dis. 1. q. 7.
+            <lb ed="#V" n="14"/>tractauimus, vbi cuncta, quae
+            <lb ed="#V" n="15"/>de re illa ventilari solent,
+            <lb ed="#V" n="16"/>pro uirili nostra distussimus. Aliae uero sunt
+            <lb ed="#V" n="17"/>paiticulares de cuiuslibet sacramenti
+            functio<lb ed="#V" n="18" break="no"/>ne. Quare post illum tractatum minime hic de
+            <lb ed="#V" n="19"/>ministris baptismi superfluit. In hac autem
+            <lb ed="#V" n="20"/>distinctione ordinem Magistri Senten. S Thom.
+            <lb ed="#V" n="21"/>secuti-eo deseruimus, quod ipse prius in dis. 4. de
+            <lb ed="#V" n="22"/>effectionibus baptismi disputauit, post vero in
+            <lb ed="#V" n="23"/>5. &amp;. 6 de ministris, &amp; permixtim de
+            suscipien<lb ed="#V" n="24" break="no"/>tibus baptisma. Cum tamen lucidus legitimusque
+            <lb ed="#V" n="25"/>ordo secundum naturam deposcat: ut post
+            consti<lb ed="#V" n="26" break="no"/>tutam bapuisii subllantiam, quae matenia &amp; forma
+            <lb ed="#V" n="27"/>constat, de causa eius, hoc est, de ministris, mox
+            <lb ed="#V" n="28"/>de subiecto, puta de suscipientibus ac denique
+            <lb ed="#V" n="29"/>tertio de eius effectibus disseratur. Attamen
+            quo<lb ed="#V" n="30" break="no"/>niam isti articuli facillimi sunt, aliquos eorum
+            <lb ed="#V" n="31"/>in pauctores redegimus, neque omnino ordine
+            <lb ed="#V" n="32"/>D. Thom. obseruato: nam forsan arti. secundus
+            <lb ed="#V" n="33"/>splendidius priorem locum obtinebit.
+            Quaeri<lb ed="#V" n="34" break="no"/>tur ergo, vtrum baptuare ad offic um proprie
+            <lb ed="#V" n="35"/>pres byterorum pertineat, an vero etiam incumbat
+            <lb ed="#V" n="36"/>diaconis. Et respondetur duabus
+            conclusioni<lb ed="#V" n="37" break="no"/>bus. Prior. Sicut ad sacerdotem pertinet
+            con<lb ed="#V" n="38" break="no"/>secrare eucharistiam (ad quod principaliter
+            sa<lb ed="#V" n="39" break="no"/>cerdotium refertur ) ita &amp; ad proprium offi.
+            <lb ed="#V" n="40"/>cium sacerdotis pertinet baptizare.
+            Determi<lb ed="#V" n="41" break="no"/>natio est canonum, per ectis, d 25. &amp; constat.
+            <lb ed="#V" n="42"/>de consecra. d 4 qui sunt l sidori. &amp; Diacones.
+            <lb ed="#V" n="43"/>93 d. qui est Gelasij. Et ratio est. quia officium
+            <lb ed="#V" n="44"/>proprium sacerdotis est consecrare
+            euchari<lb ed="#V" n="45" break="no"/>stiam, &amp; ideo Christus in coena eos ordinauit.
+            <lb ed="#V" n="46"/>Illud autem sacrosanctum sacramentum est
+            v<lb ed="#V" n="47" break="no"/>nitatis &amp; pacis se undum illud. 1. Cor. 10. vnus
+            <lb ed="#V" n="48"/>panis &amp; vnum corpus multi sumus, omnes qui
+            <lb ed="#V" n="49"/>de vno pane &amp; calice parricipamus: per sacra
+            <lb ed="#V" n="50"/>mentem autem baptesmi fit homo particeps
+            il<lb ed="#V" n="51" break="no"/>lius vnitatis, fitque subinde ei ius accedendi ad
+            <lb ed="#V" n="52"/>mensam Domin: ergo sacerdos, cui incubit
+            por<lb ed="#V" n="53" break="no"/>rigere populo buccellam, osticium habet bapti
+            <lb ed="#V" n="54"/>andi. Erusde enim causae est totum facere, &amp;
+            <lb ed="#V" n="55"/>parzes ad ipsum totum disponere. Posteror
+            <lb ed="#V" n="56"/>conclusio. Ad diaconum non pertinet quasi ex
+            <lb ed="#V" n="57"/>proprio officio tradere sacramentum bapti mi,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="58"/>sed in eius collatione &amp; aliorum sacramentorum
+            as<lb ed="#V" n="59" break="no"/>sistere &amp; ministrare maioribus Conclusio est
+            eius<lb ed="#V" n="60" break="no"/>dem Gelasij papae in praedicto can. Diacones.
+            <lb ed="#V" n="61"/>quem hic citat D. Tho. Diacones enim, inquit,
+            <lb ed="#V" n="62"/>propriam constituimus obseruare mensuram.
+            Abs<lb ed="#V" n="63" break="no"/>que episcopo vel presbytero baptizare non
+            au<lb ed="#V" n="64" break="no"/>deant. Nisi praedictis ordinibus fortassis
+            lon<lb ed="#V" n="65" break="no"/>gius const tutis necessitas extrema compellat:
+            <lb ed="#V" n="66"/>quod etiam laicis Christianis facere plerunq:
+            <lb ed="#V" n="67"/>conceditur. Et probatur ratione ex ipso nomine
+            <lb ed="#V" n="68"/>elicita. Vt enim autor est Dion. c. 7. caelestis
+            hie<lb ed="#V" n="69" break="no"/>rar poteslates caelestium ordinum (ac perinde
+            ec<lb ed="#V" n="70" break="no"/>clesiasticorum officia) ex eorum nominibus
+            acci<lb ed="#V" n="71" break="no"/>piuntur: diacones autem Grece ide est, quod
+            la<lb ed="#V" n="72" break="no"/>tine ministri, a diaconeo, quod est, ministro:
+            er<lb ed="#V" n="73" break="no"/>go eorum offic um non est sacramentum
+            perfice<lb ed="#V" n="74" break="no"/>re sed ministerium praestare tam in sacramento
+            <lb ed="#V" n="75"/>cucharistir, quam in reliquis. Idem
+            confirma<lb ed="#V" n="76" break="no"/>tur autoritate Isido. eod. ca. Constat. vbi ait o
+            <lb ed="#V" n="77"/>baptuima non a diaconibus sed a sacerdotibus
+            <lb ed="#V" n="78"/>est tractandum. 25. d. c. Perfectis. idem Isidorus
+            <lb ed="#V" n="79"/>ait ad diaconum pertinere assistere
+            sacerdou<lb ed="#V" n="80" break="no"/>bus, &amp; ministrare in omnibus, quɇ aguntur in
+            <lb ed="#V" n="81"/>sacramentis Christi, vt in baptismo, chrismate,
+            <lb ed="#V" n="82"/>&amp; patena &amp; calice in altari, &amp;c. Prior
+            con<lb ed="#V" n="83" break="no"/>clusio planissima est. Et pari ratione probatur,
+            <lb ed="#V" n="84"/>officium esse presbyteri absoluere a peccatis, &amp;
+            <lb ed="#V" n="85"/>in extremis ungere infirmos: uim vnum ad
+            susce<lb ed="#V" n="86" break="no"/>ptionem eucharistiae disponit, atque alterum
+            reli<lb ed="#V" n="87" break="no"/>quias expurgat peccatorum, quae m peccatore
+            re<lb ed="#V" n="88" break="no"/>linquuntur. Secus autem de sacramentis
+            confirma<lb ed="#V" n="89" break="no"/>tionis &amp; ordinis, vt suis locis videbimus. Vnum
+            <lb ed="#V" n="90"/>autem adnotandum est, quod solenniter baptizare
+            <lb ed="#V" n="91"/>nemo alius ualet quam plebanus in sua paroecia,
+            ni<lb ed="#V" n="92" break="no"/>si uel ex priuilegio, vel ex plebani facultate.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e330">
+            <lb ed="#V" n="93"/>Neque vero posterior conclusio aliquid offert,
+            <lb ed="#V" n="94"/>quod adnotare debeamus, nisi vnum argumentum,
+            <lb ed="#V" n="95"/>quod ex ordinatione diaconi elicit hic Caieta.
+            <lb ed="#V" n="96"/>In expositione nanque officiorum etus dum
+            ordi<lb ed="#V" n="97" break="no"/>natur, habetur. Diaconum oportet ministrare
+            <lb ed="#V" n="98"/>ad altare, baptizare, &amp; praedicare. Vbi
+            insinua<lb ed="#V" n="99" break="no"/>tur in altari debere diaconos esse sacerdotis
+            <lb ed="#V" n="100"/>ministros, in baptismo vero baptiratores. Ad
+            <lb ed="#V" n="101"/>hoc Caiet. respondet, illis tribui potestatem
+            ba<lb ed="#V" n="102" break="no"/>ptizandi ex commissione episcopi vel
+            presbyte<lb ed="#V" n="103" break="no"/>ri ex qua etiam possunt praedicare Id probat ex
+            <lb ed="#V" n="104"/>cano. Diacones, quem citat tanq Pelagij, de
+            con<lb ed="#V" n="105" break="no"/>secr. d. 4. Non autem est nisi Gelasij in epistola ad
+            <lb ed="#V" n="106"/>Episcopos per Siliciam &amp; Laconiam
+            constitu<lb ed="#V" n="107" break="no"/>tos c. 9. &amp; refertur. 33. dist. Neque illic habetur
+            <lb ed="#V" n="108"/>nisi quod absentibus episcopo &amp; presbytero
+            pos<lb ed="#V" n="109" break="no"/>sint in extrema necessitate baptizaie, quod etiam
+            <lb ed="#V" n="110"/>laicis conceditur. Idque Isidorus. can. Constat.
+            <lb ed="#V" n="111"/>de consecr. dist. 4. Neque S. Thom. cis aliquod
+            <lb ed="#V" n="112"/>aliud singulare priuilegium adscribit, vt patet
+            <lb ed="#V" n="113"/>in solutinne tertij Quod enim de beato
+            Lauren<lb ed="#V" n="114" break="no"/>tio legitur plurimos baptuzrasse, dicit hoc illi
+            <lb ed="#V" n="115"/>fuisse permissum in absentia maiorum yrpem e
+            ne<lb ed="#V" n="116" break="no"/>cessit ate, quod quidem possunt Laici.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e386">
+            At vero
+            <lb ed="#V" n="117"/>quamuis in iure hoc non sit expressum, non tenuis
+            <lb ed="#V" n="118"/>ex eorum ordinatione sumitur coniectur a plus
+            <lb ed="#V" n="119"/>quidpiam prae laicis habere Forte enim in
+            pri<lb ed="#V" n="120" break="no"/>mutrua ecclesia, vbi raritas erat sacerdotum,
+            <lb ed="#V" n="121"/>&amp; multitudo baptizandorum: committebant
+            <pb ed="#V" n="88-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>episcopi, aut etiam presbyteri diaconibus, vt
+            <lb ed="#V" n="2"/>silenniter baptizarent, quod laici non possunt.
+            <lb ed="#V" n="3"/>Iam vero in tanta copia sacerdotum vius ille
+            <lb ed="#V" n="4"/>aboleuit. Quamuis fortan in in ulis, vbi rar
+            fli<lb ed="#V" n="5" break="no"/>mi essent sacerdotes: non esset absurdum
+            idip<lb ed="#V" n="6" break="no"/>sum fieri.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e417">
+            Primum argumentum S. Thomae
+            <lb ed="#V" n="7"/>aduersus priorem conclusionem est hoc. Sub
+            eo<lb ed="#V" n="8" break="no"/>dem praecepto Christus inionxit Apostolis
+            Mat<lb ed="#V" n="9" break="no"/>thae. 28. baptuzare &amp; docere, &amp; praedicare, sed
+            <lb ed="#V" n="10"/>docere quia est perficere ep scopi officium est,
+            <lb ed="#V" n="11"/>Vt tradit Diony. quinto &amp; sexto c. ecclesiasticae
+            <lb ed="#V" n="12"/>hierar. ergo ad episcopos tantum pertinet ex
+            <lb ed="#V" n="13"/>officio baptizare Respondet aum' duo. Primum
+            <lb ed="#V" n="14"/>quod cum vtrumque apostolis commiserit,
+            qui<lb ed="#V" n="15" break="no"/>bus episcopi succedunt (dist. 68. can Quorum
+            <lb ed="#V" n="16"/>vices) vtrumque eis incumbit. Secundum est quod
+            <lb ed="#V" n="17"/>officium praedicandi commisit apostolis tanq
+            <lb ed="#V" n="18"/>per ipsos exercendum, eo quod sit excellentissimum
+            <lb ed="#V" n="19"/>sapientiae munus. Vnde Actuum. 6. ipsi
+            dixe<lb ed="#V" n="20" break="no"/>runt. Non est aequum derelinquere nos verbum
+            <lb ed="#V" n="21"/>Dei, &amp; ministrare mensis: officium autem bapti
+            <lb ed="#V" n="22"/>randi, ad quod non illa e xipitur sapientia,
+            com<lb ed="#V" n="23" break="no"/>misit eis. vt per alios exercerent, unde Apost. 1.
+            <lb ed="#V" n="24"/>Cor1. Non misit me Christus baptizare, sed
+            <lb ed="#V" n="25"/>euangel zare In cuius signum, vt loan. 4.
+            legi<lb ed="#V" n="26" break="no"/>tur, Christus non baptiz abat: sed discipuli eius.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e463">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Caue autem ne hoc sic mtelligas, vt
+            presby<lb ed="#V" n="28" break="no"/>ter noua commissione episcopi indigeat ad
+            ba<lb ed="#V" n="29" break="no"/>ptizandum, postquam est sacerdos, sed
+            dicun<lb ed="#V" n="30" break="no"/>tur episcopi per presbyteros baptizare, quia
+            <lb ed="#V" n="31"/>presbyteri sunt eorum adiutores, quibus proin
+            <lb ed="#V" n="32"/>de tum ordines recipiunt, tum etiam
+            paroeciarum<lb ed="#V" n="33" break="no"/>iurisdictiones. Nota actum praedicandi ob id
+            <lb ed="#V" n="34"/>conuenire episcopis, quod praedicare est perficere:
+            <lb ed="#V" n="35"/>quare supponit personam iam perfectam: status
+            <lb ed="#V" n="36"/>autem episcoporum est status perfectionis. i.
+            co<lb ed="#V" n="37" break="no"/>rum, qui iam sunt perfecti. Vnde sicut ignis,
+            <lb ed="#V" n="38"/>quia perfecte calidus, virtutem habet propriam
+            <lb ed="#V" n="39"/>calfaciendi, sic episcopi praedicandi, religiosi
+            <lb ed="#V" n="40"/>autem sunt in statu perfectionis tanquam tendentes
+            <lb ed="#V" n="41"/>in perfectionem. Quibus potius idcirco competit
+            <lb ed="#V" n="42"/>perfici, quae perficere. Attamen iam non modo omnes
+            <lb ed="#V" n="43"/>presbyteri curati in suis dioecesibus, uerum
+            re<lb ed="#V" n="44" break="no"/>ligiosi ex indulto apoltolico praedicare possunt,
+            <lb ed="#V" n="45"/>vt patet in Cle. Dudum de sepultur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e508">
+            Secun<lb ed="#V" n="46" break="no"/>dum argumentum est Ad principes, quales sunt
+            <lb ed="#V" n="47"/>in ecclesia episcopi, pertinet quemque in rem
+            pu<lb ed="#V" n="48" break="no"/>blicam admittere sed per baptismum homines
+            ad<lb ed="#V" n="49" break="no"/>scribuntur Christianae reipublicae: ergo solis
+            <lb ed="#V" n="50"/>episcopis congruit ex officio baptizare.
+            So<lb ed="#V" n="51" break="no"/>lutio autem est, quod ad principes maiora attinent
+            <lb ed="#V" n="52"/>in republica, vt creare auratos equites,
+            comi<lb ed="#V" n="53" break="no"/>tes &amp; duces: ad eorum autem praetores, qui
+            <lb ed="#V" n="54"/>sunt eis auxiliares, creare minora officia: &amp;
+            <lb ed="#V" n="55"/>ideo episcopis incumbit sacerdotes ordinare.
+            <lb ed="#V" n="56"/>Per sacramentum autem baptismi non
+            admit<lb ed="#V" n="57" break="no"/>tuntur homines nisi ad infimum gradum in
+            po<lb ed="#V" n="58" break="no"/>pulo Christiano, quos ideo sacer det bus
+            con<lb ed="#V" n="59" break="no"/>pruit baptizare.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e541">
+            Tertium argumentum
+            nul<lb ed="#V" n="60" break="no"/>sius est momenti. Primum autem contra
+            secun<lb ed="#V" n="61" break="no"/>dam conclusionem est hoc. Simul Dominus
+            <lb ed="#V" n="62"/>Matth. 28. mniuxit officium docendi Euangelium,
+            <lb ed="#V" n="63"/>hoc est praedicandi &amp; bapti' andi: sed ad otficium
+            <lb ed="#V" n="64"/>diaconi spectat praedicare, vt constat ex eius
+            or<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>dinatione, ergo baptizare. Respondetur ad
+            di<lb ed="#V" n="66" break="no"/>conum non pertinere ex officio aliter
+            euange<lb ed="#V" n="67" break="no"/>lizare, quam catechizando catechumenos, hoe
+            <lb ed="#V" n="68"/>est, docendo articulos fidei, &amp; alia quae ad Chri
+            <lb ed="#V" n="69"/>stian smum sunt neceslatia. Praedicare ucro,
+            <lb ed="#V" n="70"/>hoc est, euacgelium docere, &amp; interpretari est
+            <lb ed="#V" n="71"/>ofncium proprium episcopi, quod &amp; curatis
+            <lb ed="#V" n="72"/>etiam praesbyteris competit in suis paroecijs.
+            <lb ed="#V" n="73"/>Quod etiam, vt recte ait Caietanus diaconibus,
+            <lb ed="#V" n="74"/>dummodo egregiae sint eruditionis &amp;
+            authori<lb ed="#V" n="75" break="no"/>tatis committi potest: vt Vincentio martyri
+            le<lb ed="#V" n="76" break="no"/>gimus a Valerio commissum. Secundo
+            argui<lb ed="#V" n="77" break="no"/>tur. Ad officium diaconi pertinet purgare, vt 5.
+            <lb ed="#V" n="78"/>cap. caelestis hierar. author est Diony. purgatio
+            <lb ed="#V" n="79"/>autem effectus poussimum est baptismi,
+            secun<lb ed="#V" n="80" break="no"/>dum illud ad Ephes. 5. Mundans eam lauacro
+            <lb ed="#V" n="81"/>aquae in verbo vitae: ergo Diaconi est
+            baptiza<lb ed="#V" n="82" break="no"/>re. Respondetur ad minorem, quod baptismi
+            <lb ed="#V" n="83"/>non solum est purgare, sed etiam illuminare, ve
+            <lb ed="#V" n="84"/>idem Dionys. ait illic cap 2. &amp; ideo non
+            compe<lb ed="#V" n="85" break="no"/>tit nisi sacerdoti cuius est illuminare. Diaconi
+            <lb ed="#V" n="86"/>autem munus est purgare: tam praeparando
+            ca<lb ed="#V" n="87" break="no"/>techumenos ad baptismum, quam immundos
+            <lb ed="#V" n="88"/>a sacris repel endos.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a29c89-Dd1e610">
+          <head xml:id="ddsliv-a29c89-Hd1e612">Articulus 2</head>
+          <head xml:id="ddsliv-a29c89-Hd1e614" type="question-title">Utrum laicus possit baptizare</head>
+          <p xml:id="ddsliv-a29c89-d1e617">
+            <lb ed="#V" n="89"/>ARTICVLVS. II.
+            <lb ed="#V" n="90"/>Vt ruu laicus possit baptizgre.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e624">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="initial"/> Vm aliorum sacramentoram
+            <lb ed="#V" n="92"/>laicus non permittatur
+            es<lb ed="#V" n="93" break="no"/>se minister, merito
+            dubi<lb ed="#V" n="94" break="no"/>tatur an sit in baptismo
+            <lb ed="#V" n="95"/>admittendus. Et
+            respon<lb ed="#V" n="96" break="no"/>detur quatuor conclusio
+            <lb ed="#V" n="97"/>nibus. Prima, Laicus
+            po<lb ed="#V" n="98" break="no"/>test baptizare. Quae
+            qui<lb ed="#V" n="99" break="no"/>dem conclusio
+            canoni<lb ed="#V" n="100" break="no"/>bus supra citatis Gelasij &amp; Isidori definita
+            <lb ed="#V" n="101"/>est. Cuius vtique ratio ex suprema necessitate
+            <lb ed="#V" n="102"/>ducitur: spectat enim ad misericordiam Dei,
+            <lb ed="#V" n="103"/>qui vult omnes homines saluos fieri, vt in in,
+            <lb ed="#V" n="104"/>quae sunt maxime ad salutem necessaria,
+            prom<lb ed="#V" n="105" break="no"/>ptissima prouideat remedia: inter omnia autem
+            <lb ed="#V" n="106"/>sacramenta baptismus est maxime necessarius:
+            <lb ed="#V" n="107"/>nam neque paruuli aliud prorsus habere
+            pos<lb ed="#V" n="108" break="no"/>sunt remedium sux salutis: neque adulti
+            pos<lb ed="#V" n="109" break="no"/>sunt aliter quam per ipsum plenam
+            remissio<lb ed="#V" n="110" break="no"/>nem consequi quantum ad culpae m &amp; poenam:
+            <lb ed="#V" n="111"/>ergo condecens fuit, vt quemadmodum
+            mate<lb ed="#V" n="112" break="no"/>ria eius est aqua, cuius vsus vbique haberi
+            po<lb ed="#V" n="113" break="no"/>test facillime, sic &amp; minister esset quicunque
+            ho<lb ed="#V" n="114" break="no"/>minum, quamuis nullis ordinibus initiatus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e680">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Sicut masculus laicus
+            <lb ed="#V" n="116"/>tanquam minister Christi, ita &amp; foemina in
+            <lb ed="#V" n="117"/>necessitate baptizare potest, vt habet
+            decre<lb ed="#V" n="118" break="no"/>tum Vrbani papae. 20. quaestio. 3 canon.
+            Su<lb ed="#V" n="119" break="no"/>per quibus. vbi ait, vt baptismus sit, li
+            nstan<lb ed="#V" n="120" break="no"/>ta necessitate foemina puerum in nomine
+            lan<lb ed="#V" n="121" break="no"/>ctae trinitatis baptizauerit, hoc est, patris &amp;
+            <lb ed="#V" n="122"/>filij &amp; spiritus sancti. Et idem decernitur
+            ca<lb ed="#V" n="123" break="no"/>no. Mulier de consecratio. distinct. 4. Ratio
+            <lb ed="#V" n="124"/>autem est quia Christus est, qui
+            principali<pb ed="#V" n="88-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ver pet ministros baptirat, secundum illud
+            Ioan<lb ed="#V" n="2" break="no"/>nis. 1. Super quem videris spiritum
+            descenden<lb ed="#V" n="3" break="no"/>tem, &amp;c. hic est, qui baptizat in Christo autem,
+            <lb ed="#V" n="4"/>vt habetur ad Coloss q. non est distinctio
+            ma<lb ed="#V" n="5" break="no"/>sculi &amp; soeminae, ergo vtrumque sexum potuit
+            <lb ed="#V" n="6"/>Christus in ministrum eligere.
+            <lb ed="#V" n="7"/>C.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e724">
+            Tertia conclusio. Non debet mulier
+            baptiza<lb ed="#V" n="8" break="no"/>re si adsit copia vir, sicut nec laicus praesente
+            <lb ed="#V" n="9"/>clerico in sacris, nec alius clericus praesente
+            <lb ed="#V" n="10"/>sacerdote, quia (vt i. Corinth. 11. legitur) caput
+            <lb ed="#V" n="11"/>mulieris est vir, &amp; caput viri Christus: quem
+            <lb ed="#V" n="12"/>clericus &amp; maxime sacerdos representat.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e737">
+            <lb ed="#V" n="13"/>Quarta conclusio. Sacerdos vero putest in
+            <lb ed="#V" n="14"/>praesentia episcopi baptizare: eo quod sibi ex
+            <lb ed="#V" n="15"/>officio incumbit. Conclusio prima facillima
+            <lb ed="#V" n="16"/>est more &amp; vsu compertissima. Quod autem
+            <lb ed="#V" n="17"/>ait D. Thom non aliter adultos quam per
+            ba<lb ed="#V" n="18" break="no"/>ptismum posse obtinere veniam quoad culpam
+            <lb ed="#V" n="19"/>&amp; poenam, sane intelligito. Apparet enim
+            fal<lb ed="#V" n="20" break="no"/>sum, cun non solum per martyrium eadem
+            ple<lb ed="#V" n="21" break="no"/>na fiat remissio, verum &amp; nonnunquam per
+            ba<lb ed="#V" n="22" break="no"/>ptismum flaminis, quando est enregre
+            inten<lb ed="#V" n="23" break="no"/>sus, qualem habuit latro in cruce pendens, &amp;
+            <lb ed="#V" n="24"/>Magdalena. Cateta. ergo respondet, intelligi
+            <lb ed="#V" n="25"/>de mtegro baptismi effectu, qui includit
+            chara<lb ed="#V" n="26" break="no"/>cterem, hunc enim alia baptismata non
+            impri<lb ed="#V" n="27" break="no"/>munt.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e772">
+            At vero S. Thom. non videtur ad
+            chara<lb ed="#V" n="28" break="no"/>cterem annuere: quoniam duntaxat loquitur
+            <lb ed="#V" n="29"/>de plena remissione culpɇ &amp; poenae. Ob idque
+            <lb ed="#V" n="30"/>fortassis nihil aliud dicere voluit, quam quod
+            <lb ed="#V" n="31"/>etsi per martyrium idem effectus obtineri pot
+            <lb ed="#V" n="32"/>sit, illud est quando facultas baptismi haberi
+            <lb ed="#V" n="33"/>non potest, quare ex hoc etiam capite
+            concludi<lb ed="#V" n="34" break="no"/>tur, materiam eius &amp; ministrum debere esse vbi
+            <lb ed="#V" n="35"/>que in promptu. Praeterquam quod opportunitas
+            <lb ed="#V" n="36"/>martyrij quam rarissime vsu venit, sicut &amp;
+            ba<lb ed="#V" n="37" break="no"/>ptismus flaminis, qui vt culpam &amp; omnem
+            poe<lb ed="#V" n="38" break="no"/>nam remittere queat debet esse tam excellenter
+            <lb ed="#V" n="39"/>intensus, vt vix vnquam contingat.
+            Baptis<lb ed="#V" n="40" break="no"/>mus autem sola intentione ecclesiae susceptus
+            <lb ed="#V" n="41"/>id praestat. Nihil ergo restat adnotandum, ni
+            <lb ed="#V" n="42"/>o si quod quemadmodum dist. praecedenti artic.
+            <lb ed="#V" n="43"/>1 9. admonuimus rem laico neutiquam licet, nisi
+            <lb ed="#V" n="44"/>in extrema necessitate baptizare, vt in canon.
+            <lb ed="#V" n="45"/>Diacones. dist 4. cautum est.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e814">
+            <lb ed="#V" n="46"/>Primum argumentum S. Thomae contra
+            <lb ed="#V" n="47"/>hanc primam conclusionem est. Baptizare
+            <lb ed="#V" n="48"/>(vt proxime dicebamus) est officium
+            sacerdo<lb ed="#V" n="49" break="no"/>tis, ea autem, quae sunt ordinis committi
+            ne<lb ed="#V" n="50" break="no"/>queunt non ordinato. Respondetur, baptizare
+            <lb ed="#V" n="51"/>solenniter esse proprium sacerdotum, quod
+            lai<lb ed="#V" n="52" break="no"/>co permittendum non est: secus sine
+            solemnita<lb ed="#V" n="53" break="no"/>te, quia non est de necessitate sacramenti. Quo
+            <lb ed="#V" n="54"/>fit, vt distinct. praecedenti admonuimus, quod
+            <lb ed="#V" n="55"/>si laicus extra necessitatem baptiret, nih
+            ilomi<lb ed="#V" n="56" break="no"/>nus tenet sacramentum: neque est iterandum,
+            <lb ed="#V" n="57"/>quamuis laicus ille peccet quidem vt hene
+            ad<lb ed="#V" n="58" break="no"/>monet S. Thomas. Quod si scisciteris quantum
+            <lb ed="#V" n="59"/>esset peccatum, mortale scilicet an veniale,
+            re<lb ed="#V" n="60" break="no"/>Iponsum vsque ad articulum proximum
+            expe<lb ed="#V" n="61" break="no"/>cta.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e851">
+            Secundum argumentum. Maius est
+            ba<lb ed="#V" n="62" break="no"/>ptizare, quam exorciz are &amp; catechizare: haec
+            <lb ed="#V" n="63"/>autem laicus facere non potest: ergo nec
+            ba<lb ed="#V" n="64" break="no"/>ptuare. Negatur consequentia, quia
+            baptiza<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>re non conceditur laico quia minus, sed qui
+            <lb ed="#V" n="66"/>est magis necessarium. Reliqua vero pertinent
+            <lb ed="#V" n="67"/>ad solennitatem, quae non spectat ad laicum.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e868">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Circa secundam conclusionem notato
+            om<lb ed="#V" n="69" break="no"/>nem vtriusque sexus ac perinde
+            hermaphro<lb ed="#V" n="70" break="no"/>ditum &amp; quemcunque posse baptismi esse
+            mi<lb ed="#V" n="71" break="no"/>nistrum, vt articulo subsequenti iterum
+            repete<lb ed="#V" n="72" break="no"/>mus. Circa tertiam vero dubitare quis post
+            <lb ed="#V" n="73"/>set, quanta esset culpa ordinem illum
+            peruerte<lb ed="#V" n="74" break="no"/>re, vt inferior in praesentia maioris sese
+            ingere<lb ed="#V" n="75" break="no"/>ret ad baptizandum. Respondetur, quod
+            mulie<lb ed="#V" n="76" break="no"/>rem in presentia laici viri baptirare, nunquam
+            <lb ed="#V" n="77"/>est mortale. Quoniam cum laicus minime
+            ha<lb ed="#V" n="78" break="no"/>beat ex officio, id non vsurpatur eius munus,
+            <lb ed="#V" n="79"/>se i est quaedam indecentia venialis, eademque
+            <lb ed="#V" n="80"/>leuissima, imo aliquando nulla, vt si
+            obstetrix<lb ed="#V" n="81" break="no"/>pericor sit baptizandi quam rusticus, qui forte
+            <lb ed="#V" n="82"/>adest. Pati ratione non erit mortale, si laicus
+            <lb ed="#V" n="83"/>praesente diacono baptizet, quoniam nec
+            dia<lb ed="#V" n="84" break="no"/>cono illud ex officio incumbit, sed est veniale.
+            <lb ed="#V" n="85"/>In praesentia autem sacerdotis grauius esset
+            <lb ed="#V" n="86"/>dubium, eo quod vsurpatut id quod ad eius
+            ot<lb ed="#V" n="87" break="no"/>ficium attinet. Et ideo profecto saltem
+            renuen<lb ed="#V" n="88" break="no"/>te sacerdote censeretut peruicacia mortalis,
+            ta<lb ed="#V" n="89" break="no"/>metsi cum baptiz atio non fiat solemniter, non
+            <lb ed="#V" n="90"/>est admodum grauis.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e922">
+            Primum argumentum i
+            <lb ed="#V" n="91"/>Sancti Thomae est. Mulieri non permittitur
+            do<lb ed="#V" n="92" break="no"/>cere secundum illud primae ad Corinthios
+            de<lb ed="#V" n="93" break="no"/>cimoquarto, Turpe est mulieni in ecclesia
+            lo<lb ed="#V" n="94" break="no"/>qui. Et secundum aliud primae ad Timotheu.
+            <lb ed="#V" n="95"/>2. iam citatum. Quod etiam decernitur in
+            con<lb ed="#V" n="96" break="no"/>cilio Carthaginensi, &amp; refertur de consecr. di.
+            <lb ed="#V" n="97"/>4. cano. Mulier. sed pariter Christus dixit.
+            Do<lb ed="#V" n="98" break="no"/>cete &amp; baptizate: ergo neque soeminis
+            permit<lb ed="#V" n="99" break="no"/>titur baptizare. Respondetur autem, quod
+            si<lb ed="#V" n="100" break="no"/>cut mulieri non permittitur solemniter
+            do<lb ed="#V" n="101" break="no"/>cere, ita nec solenniter baptivare. Sed sicut in
+            <lb ed="#V" n="102"/>necessitate ei conceditur priuata monitione
+            ali<lb ed="#V" n="103" break="no"/>quos instituere, sic &amp; priuatim baptizare. Atque
+            <lb ed="#V" n="104"/>ad idem ferme pertinet secundum
+            argumen<lb ed="#V" n="105" break="no"/>tum cum sua solutione.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e957">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Tertium vero est. In baptismo aqua se habet!
+            <lb ed="#V" n="107"/>vt maternus vterus generationis ( vt Augustinus S
+            <lb ed="#V" n="108"/>ait super illud loan. 3. Nonquid potest homo
+            <lb ed="#V" n="109"/>in ventrem matris iterato introire &amp; tenasci?)
+            <lb ed="#V" n="110"/>baptizans vero gerit viri vicem, quod soeminae
+            <lb ed="#V" n="111"/>competere nequit. Respondetur, quod in
+            genera<lb ed="#V" n="112" break="no"/>tione carnali, quia uterque sexus operatur
+            secun<lb ed="#V" n="113" break="no"/>dum propriam naturam, non potest foemina vi
+            <lb ed="#V" n="114"/>ces supplere viriles: in generatione uero
+            spiri<lb ed="#V" n="115" break="no"/>tuali baptizans non utitur virtute propria, sed
+            <lb ed="#V" n="116"/>Christi, quae vtrique sexui communis est. Subdit
+            <lb ed="#V" n="117"/>autem id quod praecedenti artic. de laico
+            dixe<lb ed="#V" n="118" break="no"/>rat, nempe, quod etiam si extra necessitatem
+            bapti<lb ed="#V" n="119" break="no"/>zaret foemina, sacramentum valet, nec est
+            ite<lb ed="#V" n="120" break="no"/>randum. Peccaret tamen non solum ipsa
+            ba<lb ed="#V" n="121" break="no"/>puzans, uerum &amp; omne,, qui ad hoc
+            operaren<lb ed="#V" n="122" break="no"/>tur, &amp; baptismum ab ea suscipiendo si essent
+            <lb ed="#V" n="123"/>adulti, &amp; qui lem mortaliter si solenniter
+            bapti<lb ed="#V" n="124" break="no"/>zarent, &amp; sane impudentius quamn si esset vir.
+            <lb ed="#V" n="125"/>Imo citra solennitatem peccatum esset morta
+            <lb ed="#V" n="126"/>tale, ut art. statim subsequenti monstrabimus.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a29c89-Dd1e1007">
+          <head xml:id="ddsliv-a29c89-Hd1e1009">Articulus 3</head>
+          <head xml:id="ddsliv-a29c89-Hd1e1011" type="question-title">Utrum non baptizatus possit sacramentum baptismi conferre</head>
+          <p xml:id="ddsliv-a29c89-d1e1014">
+            <pb ed="#V" n="89-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS. III.
+            <lb ed="#V" n="2"/>Vtrure non baptiz qui possit sacrament
+            *¬<lb ed="#V" n="3" break="no"/>baptism conferre.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1027">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> MERGIT autem ex supra
+            <lb ed="#V" n="5"/>dictis grauiusculum dubium:
+            <lb ed="#V" n="6"/>vtrum non baptizatus possit
+            <lb ed="#V" n="7"/>baptizare. Quod quidem D.
+            <lb ed="#V" n="8"/>Augustinus. 2. libr. contra
+            epi<lb ed="#V" n="9" break="no"/>stolam Parmeniani cap. 13.
+            <lb ed="#V" n="10"/>indecisum reliquit. Cum enim
+            <lb ed="#V" n="11"/>in cunctis libris contra
+            Dona<lb ed="#V" n="12" break="no"/>tistas com endisset baptismum ab haereticis
+            col<lb ed="#V" n="13" break="no"/>latum esse vere sacramentum, neque esse
+            iteran<lb ed="#V" n="14" break="no"/>dum: nthilominus dixit. Haec quidem alia
+            quae<lb ed="#V" n="15" break="no"/>stio est, vtrum ab ijs, qui nunquam fuerunt
+            Chri<lb ed="#V" n="16" break="no"/>stiani, possit baptismus dari: nec al quid teme
+            <lb ed="#V" n="17"/>re inde affirmandum est, sine autoritate tanti
+            <lb ed="#V" n="18"/>consilij, (nisi legendum sit concilip) quantum
+            <lb ed="#V" n="19"/>tantae rei sufficit. Nihilominus affirmatiua
+            con<lb ed="#V" n="20" break="no"/>clusione respondetur, cui altera adhibetur.
+            <lb ed="#V" n="21"/>Ell, inquam, prior conclusio. Potest etiam non
+            <lb ed="#V" n="22"/>baptizatus baptuzare. Post seculum enim
+            Aupu<lb ed="#V" n="23" break="no"/>stni ecclesia hanc decreuit, suscepitque; dubio
+            <lb ed="#V" n="24"/>procul tanquam necessariam, &amp; indubitabilem
+            <lb ed="#V" n="25"/>veritatem. Suscepit enim primum sententiam
+            <lb ed="#V" n="26"/>Isidori. canon. Romanus. de consecra dist. 4. vbi
+            <lb ed="#V" n="27"/>ait. Romanus pontifex non hominem iudicat
+            <lb ed="#V" n="28"/>qui baptuzat, sed spiritum Dei subministrare
+            <lb ed="#V" n="29"/>gratiam baptismi, licet paganus sit 'qui
+            bapti<lb ed="#V" n="30" break="no"/>zat. Extat &amp; sententia Nicolai Papae ad
+            con<lb ed="#V" n="31" break="no"/>sulta Bulga rorum. cano. statim proximo. A quo
+            <lb ed="#V" n="32"/>dam ludaeo. Vbi decernitur quod qui
+            nomi<lb ed="#V" n="33" break="no"/>ne sanctae Trinitatis: videlicet, patris &amp; filij &amp;
+            <lb ed="#V" n="34"/>spiritus sancti baptizati sunt ab illo, qui
+            ne<lb ed="#V" n="35" break="no"/>sciebatur ludaeus ne esset, an Christianus, non
+            <lb ed="#V" n="36"/>essent rebaptizandi. Idemque in concilio
+            Flo<lb ed="#V" n="37" break="no"/>rentino. Et ratio conclusionis est, necessitas
+            su<lb ed="#V" n="38" break="no"/>prema baptismi, quae sicut vulgatissimam
+            ma<lb ed="#V" n="39" break="no"/>teriam,, ita &amp; quemuis mortalium, si sit mentis
+            <lb ed="#V" n="40"/>compos, in ministrum admittit. Quo fit, vt
+            <lb ed="#V" n="41"/>sententia Gregorij canon. Quos a paganis.
+            ca<lb ed="#V" n="42" break="no"/>dem distinctio. vbi ait. Quos a paganis
+            bapti<lb ed="#V" n="43" break="no"/>zatos esse asseruisti, si ita habetur, vt denuo
+            ba<lb ed="#V" n="44" break="no"/>ptizes in nomine Trinitatis mandamus,
+            intelli<lb ed="#V" n="45" break="no"/>genda sit, eo quod non erant baptizati in
+            nomi<lb ed="#V" n="46" break="no"/>ne Trinitatis, vt suo ipse verbo denotat.
+            Subse<lb ed="#V" n="47" break="no"/>quitur eiusdem conclusionis appendix, quod
+            <lb ed="#V" n="48"/>duo se possunt pagani mutuo baptizare.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1128">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Posterior conclusio. Si vero extra
+            articu<lb ed="#V" n="50" break="no"/>lum necessitatis id facerent, vterque peccaret
+            <lb ed="#V" n="51"/>grauiter: scilicet tam baptizans quam
+            bapu<lb ed="#V" n="52" break="no"/>ratus, ob idq, impediretur effectus
+            sacramen<lb ed="#V" n="53" break="no"/>ti, qui est gratia, quippe cuius obex est
+            pec<lb ed="#V" n="54" break="no"/>catum mortale. Esset nihilominus verum
+            sa<lb ed="#V" n="55" break="no"/>cramentum characerem imprimens.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1148">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Prior conclusio disputatione non eget. Sed
+            <lb ed="#V" n="57"/>hoc tantum ex istis articulis est eliciendum: quod
+            <lb ed="#V" n="58"/>dist. 1. art. 5. constituimus. Omnem scilicet
+            ho<lb ed="#V" n="59" break="no"/>minem, nemine ex vniuersitate humana
+            exce<lb ed="#V" n="60" break="no"/>pto, posse baptizare: dummodo sit sanae
+            men<lb ed="#V" n="61" break="no"/>us, vt intentionem habeat ecclesiae, &amp;
+            mem<lb ed="#V" n="62" break="no"/>bris polleat, quibus &amp; formam proferat, &amp;
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="63"/>opus exerceat: nempe, linguam &amp; manum.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1171">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Circa secundam vero disputandum illud
+            du<lb ed="#V" n="65" break="no"/>bium est, quod ex duobus articulis
+            praecedenti<lb ed="#V" n="66" break="no"/>bus huc vsque reiecimus, scilicet vtrum lajeuz
+            <lb ed="#V" n="67"/>baptizans extra necessitatem peccet mortaliter:
+            <lb ed="#V" n="68"/>atque adeo qui a laicis baptizantur, &amp; eis
+            ccope<lb ed="#V" n="69" break="no"/>rantur. Ac pennde circa praesentem
+            conclusio<lb ed="#V" n="70" break="no"/>nem idem disputandum de baptizato a Pagazo
+            <lb ed="#V" n="71"/>extra eandem necessitate. Caieta. enim hic, quia
+            <lb ed="#V" n="72"/>multa dubia in vnum consarcinat, minus
+            luci<lb ed="#V" n="73" break="no"/>de ad singula respondet. Ait quippe laicum
+            <lb ed="#V" n="74"/>quandocunque:, siue in necessitate, siue extra
+            so<lb ed="#V" n="75" break="no"/>lenniter baptiret, peccare quidem mortaliter:
+            <lb ed="#V" n="76"/>sed tamen absque, solennitate extra necessitatem
+            <lb ed="#V" n="77"/>baptizando dummodo citra contemptum id sa
+            <lb ed="#V" n="78"/>ciat &amp; praesumptionem, sed credens se benc
+            fa<lb ed="#V" n="79" break="no"/>cere, non peccare mortaliter. Probat, quia
+            gratia<lb ed="#V" n="80" break="no"/>uius est quempiam seipsum baptizare, quam
+            ba<lb ed="#V" n="81" break="no"/>ptizare alium extra necessitatem. Nihilominus
+            <lb ed="#V" n="82"/>Innoc. in ca. Debitum de baptis. eum, qui
+            seip<lb ed="#V" n="83" break="no"/>sum baptirauit adeo excusat, vt dicat ipsum
+            <lb ed="#V" n="84"/>euolasse ad coelos: ergo a fortiori laicus
+            excusa<lb ed="#V" n="85" break="no"/>tur baptizans sine necessitate. Quin etiam cos,
+            qui<lb ed="#V" n="86" break="no"/>a Pagano extra necessitatem baptizantur,
+            excu<lb ed="#V" n="87" break="no"/>sat a peccato mortali, si bono corde id faciant.
+            <lb ed="#V" n="88"/>Glossatque; subinde assertum D. Thom. (quo ait
+            <lb ed="#V" n="89"/>impediri effectum baptismi) quod intelligatur
+            <lb ed="#V" n="90"/>de plenissimo effectu quoa l culpam &amp; poenam,
+            <lb ed="#V" n="91"/>qui quidem per venialem etiam culpam impeditur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1235">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> At vero haec sententia Caieta. vel sane
+            intel<lb ed="#V" n="93" break="no"/>ligenda est, vel non est toleranda. Igitur vt
+            <lb ed="#V" n="94"/>perspicua fiat responsio, membratim per has
+            <lb ed="#V" n="95"/>conclusiones respondendum arbitror:
+            suppo<lb ed="#V" n="96" break="no"/>sita prius tamen distinctione, quod aliud est
+            <lb ed="#V" n="97"/>opus aliquod per se esse peccatum, aliud
+            ve<lb ed="#V" n="98" break="no"/>ro posse ignorantia inuincibili excusari.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1254">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Sit ergo prima conclusio. Laicum solenniter
+            <lb ed="#V" n="100"/>baptizare, siue in necessitate, siue citra, semper
+            <lb ed="#V" n="101"/>est mortale sacrilegium. Est enim vsurpatio
+            sacer<lb ed="#V" n="102" break="no"/>dotalis muneris. Imo eiusmodi baptizator
+            fie<lb ed="#V" n="103" break="no"/>ret itrepularis, vt habetur de clerico non
+            ordi<lb ed="#V" n="104" break="no"/>nato, cap. Siquis. De hac autem condlusione nemo
+            <lb ed="#V" n="105"/>est qui dubitet.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1273">
+            Secunda conclusio. Laicum,
+            <lb ed="#V" n="106"/>vbi nulla imminet extrema necessitas etiam
+            <lb ed="#V" n="107"/>absque solennitate baptizare, genere suo est
+            pec<lb ed="#V" n="108" break="no"/>catum mortale, licet minus graue. Sententia est
+            <lb ed="#V" n="109"/>Ricardi. in. 4. d. 5. art. 4. q. 1. Quin vero Palud.
+            <lb ed="#V" n="110"/>dist. 5. quaest. 1. &amp; Svluest. verbo. Baptismus. 3.
+            ar<lb ed="#V" n="111" break="no"/>bitratur tunc quoque baptizante incurrere
+            irre<lb ed="#V" n="112" break="no"/>gularitate, quod &amp; ego ipse vehementer opinor,
+            <lb ed="#V" n="113"/>quoniam cap. citato nihil meminit de solenitate.
+            <lb ed="#V" n="114"/>Quare glos-dicit, quod quicunque baptiz auerit quasi
+            <lb ed="#V" n="115"/>ex officio est irregularis. Vnde neminem
+            exci<lb ed="#V" n="116" break="no"/>pit nesi baptiz autem in extrema necessitate.
+            <lb ed="#V" n="117"/>Nam qui baptizat extra necessitatem: baptizat
+            <lb ed="#V" n="118"/>qua ex officio. Enimuero cum baptizare sit
+            pro<lb ed="#V" n="119" break="no"/>prium officium sacerdotis, quod quidem ius sola
+            <lb ed="#V" n="120"/>summa necessitas tribuit laico,, vbi illa non
+            in<lb ed="#V" n="121" break="no"/>tercedit, ille baptizat quasi ex officio. At
+            quic<lb ed="#V" n="122" break="no"/>quid de irregularitate sentias, confirmatur
+            conclu<lb ed="#V" n="123" break="no"/>sio qu ad peccatum mortale. Si religiosus, aut
+            <lb ed="#V" n="124"/>quiuis sacerdos in aliena ecclesia sacramentum
+            <lb ed="#V" n="125"/>aliquod administraret sine licentia episcopi vel
+            <lb ed="#V" n="126"/>parochi, peccaret mortaliter, vt patet in can.
+            <pb ed="#V" n="89-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Iterdicimus. 16. 'q. 1. Quin vero qui id
+            praesu<lb ed="#V" n="2" break="no"/>munt sunt excommunicati, vt apparet in Cle. 1.
+            <lb ed="#V" n="3"/>de priuilegijs. quae quidem poena nisi ob
+            pecca<lb ed="#V" n="4" break="no"/>tum mortale non imponitur: ergo &amp; qui sine
+            <lb ed="#V" n="5"/>necessitate baptizat, praelato non consentiente
+            <lb ed="#V" n="6"/>(vt consentire non debet) pariter peccat
+            morta<lb ed="#V" n="7" break="no"/>liter. Ad haec baptizare in domo priuata est
+            pec<lb ed="#V" n="8" break="no"/>catum mortale, vt palam fit in clem. vnica. de
+            <lb ed="#V" n="9"/>Bapt. vbi sic baptirantes iubentur ab episcopo
+            <lb ed="#V" n="10"/>castigari, etiam si sacerdos baptizaret: ergo a
+            <lb ed="#V" n="11"/>fortiori peccat laicus. In summa baptizare sine
+            <lb ed="#V" n="12"/>solennitate ( sicut celebrare sine vestibus
+            sa<lb ed="#V" n="13" break="no"/>cris) est peccatum mortale: ergo vbi extrema
+            <lb ed="#V" n="14"/>necessitas celerem baptismum non exigit, etiam
+            sa<lb ed="#V" n="15" break="no"/>cerdos peccaret sic baptizando: nedum laicus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1358">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Si quis laicus inuincibiliter
+            <lb ed="#V" n="17"/>ignoraret posse citra extremam necessitatem
+            ba<lb ed="#V" n="18" break="no"/>ptizare, excusaretur a culpa. Quod si hoc
+            vo<lb ed="#V" n="19" break="no"/>luit dicere Caiet. nihil peculiare attulit: nam
+            <lb ed="#V" n="20"/>hoc generale est in omni culpa, in quam cadere
+            <lb ed="#V" n="21"/>potest ignorantia inuincibilis. Pari enim
+            mo<lb ed="#V" n="22" break="no"/>do si accidere illic posset ignorantia
+            inuincibi<lb ed="#V" n="23" break="no"/>lis, quod liceat laicis baptizare solenniter,
+            excusa<lb ed="#V" n="24" break="no"/>rentur a culpa. Quocirca neque illa restrictione
+            <lb ed="#V" n="25"/>opus erat, quod tunc non peccatur mortaliter,
+            quo<lb ed="#V" n="26" break="no"/>niam tanta esse potest ignorantia, quod nec
+            pecca<lb ed="#V" n="27" break="no"/>retur venialiter: imo exurgeret meritum. Hac
+            <lb ed="#V" n="28"/>enim de causa Innocen, eum excusat qui se
+            ip<lb ed="#V" n="29" break="no"/>sum zeli ardore baptizare conatus est, quem
+            id<lb ed="#V" n="30" break="no"/>circo dignum censuit, qui in caelum euolaret.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1395">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Qui baptizanti laico
+            ex<lb ed="#V" n="32" break="no"/>tra necessitatem extremam cooperatur, peccat
+            <lb ed="#V" n="33"/>mortaliter, vt si pater infantem suum illi
+            trade<lb ed="#V" n="34" break="no"/>ret baptizandum. Tunc autem non
+            impedire<lb ed="#V" n="35" break="no"/>tur baptismalis gratia: quoniam infans ante
+            v<lb ed="#V" n="36" break="no"/>sum rationis non peccat, atque adeo non
+            oppo<lb ed="#V" n="37" break="no"/>nit obicem. Sed si adultus sese laico subderet
+            <lb ed="#V" n="38"/>baptizandum, nisi ignorantia inuincibili
+            excu<lb ed="#V" n="39" break="no"/>saretur, mortaliter delinqueret, atque adeo
+            gratia<lb ed="#V" n="40" break="no"/>tiam non reciperet, sed solum sacramenti
+            cha<lb ed="#V" n="41" break="no"/>ractetem. Et multo id certius accideret, si quis
+            <lb ed="#V" n="42"/>extra necessitatem exhiberet se pagano, a quo
+            <lb ed="#V" n="43"/>baptiz aretur vt hic asserit D. Th. Non, inquam,
+            <lb ed="#V" n="44"/>reciperet effectum sacramenti. Quapropter
+            <lb ed="#V" n="45"/>glossa Caietani nihil ad rem facit, scilicet, quod
+            <lb ed="#V" n="46"/>non reciperet totum cius effectum: quoniam li
+            <lb ed="#V" n="47"/>non interesset ignorant a inuincibilis, citra
+            du<lb ed="#V" n="48" break="no"/>bium esset peccatum mortale, quare nec gratiam
+            <lb ed="#V" n="49"/>susciperet: &amp; de hoc D. Tho. loquitur. Si autem
+            <lb ed="#V" n="50"/>talis adesset ignorantia-omnino excusans totus
+            <lb ed="#V" n="51"/>reciperetur effectus. Hic de illo ministro. qui
+            <lb ed="#V" n="52"/>non nisi per simoniam baptismum
+            administra<lb ed="#V" n="53" break="no"/>re vellet, disputatio se offerebat, vtrum liceret
+            <lb ed="#V" n="54"/>in extrema necessitate paruuli sacramentum ab
+            <lb ed="#V" n="55"/>illo pretio redimere.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1453">
+            At vero quaestio haec ad
+            <lb ed="#V" n="56"/>materiam simoniae pertinet. De qua re D. Tho.
+            <lb ed="#V" n="57"/>2. 2. q. 1 oo. artic. 2. respondet, &amp; nos lib. 6. de
+            <lb ed="#V" n="58"/>Iustitia &amp; iure quaest. 6. art. 1. satis diximus.
+            <lb ed="#V" n="59"/>Argumenta D. Thom. facillimae sunt
+            solutio<lb ed="#V" n="60" break="no"/>nis. Primum est. Nemo dat quod non habet: non
+            <lb ed="#V" n="61"/>baptizatus non habet sacramentum ergo nec
+            <lb ed="#V" n="62"/>dare illud potest.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1471">
+            Respondetur, quod cum
+            ba<lb ed="#V" n="63" break="no"/>ptizans non adferat nisi exterius mmnisterium:
+            <lb ed="#V" n="64"/>Christus autem sit qui interius baptizat, potest
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>baptizatus baptismum administrare: quia
+            ba<lb ed="#V" n="66" break="no"/>ptismus non est illorum (scilicet ministrorum)
+            <lb ed="#V" n="67"/>sed eius, nempe Christi: Quod quidem verbum
+            <lb ed="#V" n="68"/>D. Thom. citat tanquam Nicolai papae, sed
+            ta<lb ed="#V" n="69" break="no"/>men non est nisi Augu. Contra Crescentium. &amp;
+            <lb ed="#V" n="70"/>refertur de consecr. d. 3. can. Si inter.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1493">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Et similiter respondetur ad secundum, quod
+            <lb ed="#V" n="72"/>est: non baptizatum, cum ad ecclesiam non
+            per<lb ed="#V" n="73" break="no"/>tineat, non posse tanquam eius ministrum
+            ba<lb ed="#V" n="74" break="no"/>ptizare. Respondetur, inquam, quod quamuis ad
+            <lb ed="#V" n="75"/>ecclesiam non pertineat re ( scilicet fide) neque
+            <lb ed="#V" n="76"/>fidei sacramento, pertinet tamen intentione &amp;
+            <lb ed="#V" n="77"/>similitudine, quatenus intendens facere quod
+            <lb ed="#V" n="78"/>facit ecclesia vtitur eius forma, atque hoc
+            pa<lb ed="#V" n="79" break="no"/>co dicitur eius minister.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1516">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Tertium argumentum est. Maius est
+            sacra<lb ed="#V" n="81" break="no"/>mentum conferre quam suscipere: non baptiza,
+            <lb ed="#V" n="82"/>tus vero nequit alia sacramenta suscipere: ergo
+            <lb ed="#V" n="83"/>nec vllum conferre. Re pondetur, quod reliqua
+            sa<lb ed="#V" n="84" break="no"/>cramenta sicut nec recipere potest, ita nec
+            con<lb ed="#V" n="85" break="no"/>setre: baptismum autem propter eius
+            necessita<lb ed="#V" n="86" break="no"/>tem permittitur vt conferat. Vnde licet conser
+            <lb ed="#V" n="87"/>re sacramenta solenniter, quia praesupponit
+            po<lb ed="#V" n="88" break="no"/>testatem ordinis, sit maius quam suscipere,
+            ta<lb ed="#V" n="89" break="no"/>men conferre baptismum tanquam ministrum
+            extre<lb ed="#V" n="90" break="no"/>mae necessitatis, minus est quam ipsum suscipere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a29c89-Dd1e1544">
+          <head xml:id="ddsliv-a29c89-Hd1e1546">Articulus 4</head>
+          <head xml:id="ddsliv-a29c89-Hd1e1548" type="question-title">Utrum plures possint unum baptizare</head>
+          <p xml:id="ddsliv-a29c89-d1e1551">
+            <lb ed="#V" n="91"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="92"/>Vtrum plures possint vnum baptiz gre.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1558">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="initial"/> Actenus in hac quaestione
+            di<lb ed="#V" n="94" break="no"/>ctum est simpliciter de
+            mi<lb ed="#V" n="95" break="no"/>nistris, qui nam esle possint
+            <lb ed="#V" n="96"/>baptismi. Quaertur ergo: an
+            <lb ed="#V" n="97"/>plures possint simul
+            concurre<lb ed="#V" n="98" break="no"/>re ad vnum baptisa a. Et
+            <lb ed="#V" n="99"/>S. Th. supposito vno
+            funda<lb ed="#V" n="100" break="no"/>mento distinguit tres modos, quibus id possit
+            con<lb ed="#V" n="101" break="no"/>tingere, ac subinde tribus conclusionibus
+            respon<lb ed="#V" n="102" break="no"/>det. Fundamentum est, quod cum sacramentum hapuismi
+            <lb ed="#V" n="103"/>virtutem habeat a forma, quam ideo Apostolus ad
+            <lb ed="#V" n="104"/>Ephes. scilicet appellat yerbum vitae, ex forma ipsa
+            per<lb ed="#V" n="105" break="no"/>pendendum est an baptismus a pluribus collatus
+            <lb ed="#V" n="106"/>sit validus. Possent erge plures vnum baptizare,
+            <lb ed="#V" n="107"/>dicendo simul omnes. Nos te baptizamus in
+            no<lb ed="#V" n="108" break="no"/>mine patris. &amp;c. Et sic dicunt quidam baptismum
+            <lb ed="#V" n="109"/>non valere, propterea quod mutatur forma ecc lesic,
+            <lb ed="#V" n="110"/>quae est. Ego te baptizo. Ratio vero istorum
+            nul<lb ed="#V" n="111" break="no"/>lius est ponderis: quoniam mutatio formae de se
+            <lb ed="#V" n="112"/>substantiam non tollit sacramenti, quandoquidem
+            <lb ed="#V" n="113"/>Graeci vere baptizant, &amp; nihilominus plus
+            mu<lb ed="#V" n="114" break="no"/>tant formam nostram dicentes, baptizet seruus
+            Chri<lb ed="#V" n="115" break="no"/>sti, quam mutetur quando singulare, baptizo:
+            ver<lb ed="#V" n="116" break="no"/>titur in plurale baptiramus. Nihilominus
+            <lb ed="#V" n="117"/>propter aliam rationem ponitur prima conclusio.
+            <lb ed="#V" n="118"/>Baptismus sub illa forma a pluribus col atus,
+            <lb ed="#V" n="119"/>Nos te baptizamus, videtur non esse sacramene
+            <lb ed="#V" n="120"/>tum. Probatur. Homo non propria
+            authorita<lb ed="#V" n="121" break="no"/>te baptizat, sed vt minister Christi, cius
+            viees<lb ed="#V" n="122" break="no"/>gerens. Christus autem, qui principalis est causa
+            <lb ed="#V" n="123"/>baptismi, vnus est: ergo &amp; minister vnius
+            ba<lb ed="#V" n="124" break="no"/>ptismi debet esse vnus. Quod quidem apostolus
+            <lb ed="#V" n="125"/>ad Ephes. 4. significauit, dum de enbus asseruit
+            <pb ed="#V" n="90-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>vnumquodlibet debere esse vnum: scilicet, vnus
+            <lb ed="#V" n="2"/>Dominus, vna fides, vnum baptisma. Si ergo
+            <lb ed="#V" n="3"/>vaus Dominus est vnius baptismi, vnus debet
+            <lb ed="#V" n="4"/>esse minister. Quando autem plures dicunt. Nos
+            <lb ed="#V" n="5"/>te baptizamus, singuli asserunt se ministros,
+            <lb ed="#V" n="6"/>quod quidem videtur esse contra rationem huius
+            <lb ed="#V" n="7"/>mysterij, atque adeo talis contraria intentio
+            vide<lb ed="#V" n="8" break="no"/>tur excludere substantiam sacramenti, Secundo
+            <lb ed="#V" n="9"/>modo possunt simul duo ad vnum baptismum
+            <lb ed="#V" n="10"/>concurrere, non sub forma pluralis numeri, sed
+            <lb ed="#V" n="11"/>singularis, vt vterque: dicat. Ego te baptizo in
+            <lb ed="#V" n="12"/>nomine patris, &amp; c. Quod fieri contingeret,
+            quan<lb ed="#V" n="13" break="no"/>do duobus de possessione beneficij curati
+            liti<lb ed="#V" n="14" break="no"/>gantibus vterque vellet munus baptizandi sibi
+            <lb ed="#V" n="15"/>vendicare. Et casus hic subdistinguitur. Nam
+            <lb ed="#V" n="16"/>si alter alterum prolatione formae praeueniret, ait
+            <lb ed="#V" n="17"/>5 secunda conclusio. Qui prius formam profert,
+            <lb ed="#V" n="18"/>ille solus baptizat, idque; inde manifestum fit, quod
+            <lb ed="#V" n="19"/>ponit omnia quae sunt de essentia sacramenti.
+            <lb ed="#V" n="20"/>Quare licet ille non haberet ius baptizandi, sed
+            <lb ed="#V" n="21"/>alter qui posse rius prosert verba, secundus ille
+            <lb ed="#V" n="22"/>esset sa crilegij reus, &amp; tanquam rebaptiz ator
+            pu<lb ed="#V" n="23" break="no"/>niendus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1687">
+            Tertia conclusio. Si aute simul
+            om<lb ed="#V" n="24" break="no"/>nino verba proferrent, &amp; simul puerum
+            merge<lb ed="#V" n="25" break="no"/>rent, vel vterque illum aspergeret, vterque
+            bapriza<lb ed="#V" n="26" break="no"/>ret, quare verus esset baptismus. Illi tamen
+            pu<lb ed="#V" n="27" break="no"/>niendi essent, non tanquam rebaptizatores, sed
+            <lb ed="#V" n="28"/>de contentione illa, quɇ ordini baptizandi
+            iniu<lb ed="#V" n="29" break="no"/>riosa est. Quaestio praesens non est tam facilis
+            <lb ed="#V" n="30"/>quam apparet. Primo propter
+            perplexitatem<lb ed="#V" n="31" break="no"/>contextus, quam profecto Caiet. in praesentiarum
+            <lb ed="#V" n="32"/>tam multa verborum congerie extricare
+            con<lb ed="#V" n="33" break="no"/>tendit, vt intricatiorem relinquat: Dein
+            pro<lb ed="#V" n="34" break="no"/>pter rem ipsam. Quod ergo plures vnum possint
+            <lb ed="#V" n="35"/>baptizare bisariam contingit. Vno modo si sic
+            <lb ed="#V" n="36"/>concurrant tanquam partiales ministri, vt cum
+            <lb ed="#V" n="37"/>in sacramento duo sint actus, aquam Icilicet
+            ap<lb ed="#V" n="38" break="no"/>plicare &amp; verba proferre, neuter totum faciat,
+            <lb ed="#V" n="39"/>sed alter mergat, alter vero verba proferat, vt si
+            <lb ed="#V" n="40"/>muto puerum mergente, mancus verba proferret.
+            <lb ed="#V" n="41"/>Et de hac baptismi forma respondet S. Thom.
+            <lb ed="#V" n="42"/>in solutione arg. 3. negando illud esse
+            sacramen<lb ed="#V" n="43" break="no"/>tum, quod ideo illic protinus disputabimus,
+            <lb ed="#V" n="44"/>Atio modo possunt concurrere non prorsus vt
+            <lb ed="#V" n="45"/>partiales causae, sed sic vt quilibet res ambas
+            sa<lb ed="#V" n="46" break="no"/>ciat. Et vt ab ijs, quae certiora sent,
+            exordia<lb ed="#V" n="47" break="no"/>mur, potest vno modo continpere secundum
+            <lb ed="#V" n="48"/>tenorem secundae conclusionis: vt scilicet vterque
+            <lb ed="#V" n="49"/>simul aspergat, proferatque; totam formam, sed
+            <lb ed="#V" n="50"/>alter alterum tantillo tempore praeueniat. Et de
+            <lb ed="#V" n="51"/>hoe baptismo nulla est controuersia. Totus
+            <lb ed="#V" n="52"/>enim confertur a priori: &amp; alter rebaptizat.
+            <lb ed="#V" n="53"/>Aut potest esse vt simul, iuxta tenorem tertiae
+            <lb ed="#V" n="54"/>conclusionis concurrant. Et tunc dicit Sanctus Thomas.
+            <lb ed="#V" n="55"/>baptismum valere, si vterque in singulari
+            nume<lb ed="#V" n="56" break="no"/>ro proferat veram formam, &amp; vterque aspergat.
+            <lb ed="#V" n="57"/>Atqui conclusio haec adeo est certa, vt non
+            mul<lb ed="#V" n="58" break="no"/>tum habeat difficultatis. Enimuero yterque tunc
+            <lb ed="#V" n="59"/>applicat omnia, quae necessaria sunt ad
+            sacra<lb ed="#V" n="60" break="no"/>mentum: scilicet, materiam, &amp; formam, &amp;
+            inten<lb ed="#V" n="61" break="no"/>tionem per se ipsum absolute baptizandi
+            inde<lb ed="#V" n="62" break="no"/>pendenter ab altero, &amp; vterque inuenit materiam
+            <lb ed="#V" n="63"/>legitimam: nempe, catechumenum non
+            baptiza<lb ed="#V" n="64" break="no"/>tum: ergo vterque baptizat, Et confirmatur, quia
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>aut neuter baptizat, aut solus alter, aut vtero;.
+            <lb ed="#V" n="66"/>Primum defendi non potest, cum illic sint
+            om<lb ed="#V" n="67" break="no"/>nia requisita ad sacramentum: neque vero
+            secun<lb ed="#V" n="68" break="no"/>dum, cum vterque eodem momento concurrat:
+            <lb ed="#V" n="69"/>ergo vterque pariter baptizat, atque adeo neuter
+            <lb ed="#V" n="70"/>rebaptizat, sed vtriusque forma verissima est. —
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1795">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Quocirca non opus est hic tot verba consu
+            <lb ed="#V" n="72"/>mere, quod Caieta. inculcat ad explorandum,
+            <lb ed="#V" n="73"/>an quia sunt duo agentes, duae sint actiones, ac
+            <lb ed="#V" n="74"/>subinde duo baptismata. Haud enim
+            dubita<lb ed="#V" n="75" break="no"/>mus, quin sint dux prolationes verborum
+            to<lb ed="#V" n="76" break="no"/>tales &amp; duae asperslones, quarum vtraque per se
+            <lb ed="#V" n="77"/>sufficeret, si aspergendo baptizent, etsi simul
+            <lb ed="#V" n="78"/>mergant, quamuis sit vna mersio, nihil refert:
+            <lb ed="#V" n="79"/>nam vterque mergit. At vero licet sint dux
+            actio<lb ed="#V" n="80" break="no"/>nes, vnum tamen simpliciter resultat
+            sacramen<lb ed="#V" n="81" break="no"/>tum ab vnitate subiecti: quia vnus baptizatur,
+            <lb ed="#V" n="82"/>atque vnus Christus vna interna actione gratiam
+            <lb ed="#V" n="83"/>infundit. Diximus enim dist. 1. quaest. 1.
+            ablu<lb ed="#V" n="84" break="no"/>tionem passiue esse sacramentum: quare non
+            multi<lb ed="#V" n="85" break="no"/>plicatur nisi ex multiplicatione subiecti.
+            Simi<lb ed="#V" n="86" break="no"/>Ie est peruium de duobus simul vnam candem
+            <lb ed="#V" n="87"/>hostiam consecrantibus, quos D. Tho. quaestione
+            <lb ed="#V" n="88"/>ocuagesima secunda art. 2. concedit, idem
+            am<lb ed="#V" n="89" break="no"/>bos sacramentum perficere. Quae sententia
+            vni<lb ed="#V" n="90" break="no"/>uersalis est omnium authorum. Quoniam illic, vt
+            <lb ed="#V" n="91"/>patet in ordinatione sacerdotum, singuli totam
+            <lb ed="#V" n="92"/>formam super legitimam materiam proferunt.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1846">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Arguitur autem contra hoc. Illic sunt duae
+            <lb ed="#V" n="94"/>actiones, quarum quaelibet per se sufficeret ad
+            ba<lb ed="#V" n="95" break="no"/>ptismum: etgo gratia baptismalis virtute
+            baptis<lb ed="#V" n="96" break="no"/>mi collata esset duplo maior, quam si ab vnico
+            <lb ed="#V" n="97"/>ministro fuisset exhibitus, vt exemplo patet
+            re<lb ed="#V" n="98" break="no"/>rum naturalium: vbi enim duo paria calida eidem
+            <lb ed="#V" n="99"/>susceptibiti admouentur, duplus calor
+            produci<lb ed="#V" n="100" break="no"/>tut, ergo baptisma duplicatur. Ad hoc negatur
+            <lb ed="#V" n="101"/>primo haec postrema consequentia: nam etsi
+            gratia<lb ed="#V" n="102" break="no"/>tia cumulatior esset, non ideo sacramentum esset
+            <lb ed="#V" n="103"/>nisi vnum, qua vnus baptizatur. Secundo
+            nega<lb ed="#V" n="104" break="no"/>tur illic gratiam auctiorem dari, neque recte
+            simi<lb ed="#V" n="105" break="no"/>litudo a naturalibus trahitur, vtpote quae
+            secun<lb ed="#V" n="106" break="no"/>dum vltimum potentiae agunt. In actionibus
+            <lb ed="#V" n="107"/>nanque liberis id non est necessarium. Possent
+            siqui<lb ed="#V" n="108" break="no"/>dem duo eandem simul nauem non velocius
+            moue<lb ed="#V" n="109" break="no"/>re, quam si vnus eam trahere t. Pari ergo modo
+            <lb ed="#V" n="110"/>Christus tunc amborum actionibus vtitur pro
+            <lb ed="#V" n="111"/>vna, vt tanquam per vnum sacramentum vnicam
+            opere<lb ed="#V" n="112" break="no"/>tur remissionem peccatorum aequali gratiae gradu.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1893">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Arguit vero Durand. in. 4. dist-3. quaest. 3.
+            so<lb ed="#V" n="114" break="no"/>lutionem hanc secundum illam tantum opinionem
+            <lb ed="#V" n="115"/>valere, quae nullam asserit in sacramento inesse
+            <lb ed="#V" n="116"/>virtute, sed tantum ex pacto Dei ipsum conferre
+            <lb ed="#V" n="117"/>gratiam, tunc enim non maiorem per ambas actiones
+            <lb ed="#V" n="118"/>confert. Secus secundum illam, quae eiusmodi
+            vir<lb ed="#V" n="119" break="no"/>tutem attribuit sacramentisenam tunc illa per
+            <lb ed="#V" n="120"/>duas actiones multiplicatur. Attamen distinctio
+            <lb ed="#V" n="121"/>haec nullius est roboris: nam virtus sacramenti
+            <lb ed="#V" n="122"/>non est naturalis, sed, vt dist. 1. q. 3. diximus,
+            sol<lb ed="#V" n="123" break="no"/>moto diuina, per modum transeuntis, qua Deux
+            <lb ed="#V" n="124"/>actio ne ministri ad illum sacramentalem effectum
+            <lb ed="#V" n="125"/>vtitur. Quapropter in illo casu vtraque actione
+            <lb ed="#V" n="126"/>vtitur tanquam vna, eo quod vnicum sit sacramentum.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1927">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Marfilius autem in Quarto quaest. 4. artic. 4.
+            <lb ed="#V" n="128"/>dubio. 12. aliter arguit. Sequeretur enim,
+            in<pb ed="#V" n="90-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>quit, ex hoc casu, quod si duo caeci codem modo
+            <lb ed="#V" n="2"/>amul baptizarent, at quia neuter alterum
+            vi<lb ed="#V" n="3" break="no"/>derct, vt rebaptnare cauerent, sub conditione
+            <lb ed="#V" n="4"/>vterque baptnaret, dicens. Si nullus te alius
+            mo<lb ed="#V" n="5" break="no"/>do baptuat, ego te bapuizo: alias non.
+            Sequere<lb ed="#V" n="6" break="no"/>tur scilicet quod ambo simul baptuzarent. Nam de
+            <lb ed="#V" n="7"/>neutro militat plus ratio quam de altero: quare
+            <lb ed="#V" n="8"/>vtriusque videtur conditio impleta.
+            Responde<lb ed="#V" n="9" break="no"/>tur autem, vt ipse bene respondet, argumentum
+            <lb ed="#V" n="10"/>esse ex his, quae dialectici insolubilia vocant.
+            <lb ed="#V" n="11"/>Nam si admiseris, Petrum illo casu baptizare,
+            <lb ed="#V" n="12"/>protinus sub'equitur loannem non baptizare:
+            <lb ed="#V" n="13"/>quia non implerur eius conditio: &amp; pari ratione
+            <lb ed="#V" n="14"/>ad affirmationem in Ioanne prius datam
+            conse<lb ed="#V" n="15" break="no"/>quitur negatio in Petro. Quare censendum est
+            <lb ed="#V" n="16"/>neutrum baptizare: quia vtraque pars alteram
+            <lb ed="#V" n="17"/>perimit. Sunt ergo eiusmodi conditionales
+            in<lb ed="#V" n="18" break="no"/>tentiones sacrilegae: praeterquam in solo casu per
+            <lb ed="#V" n="19"/>ecclesiam concesso, quo scilicet ambigitur, an
+            <lb ed="#V" n="20"/>qui baptizatur, fuerit antea baptizatus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e1980">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> At quoniam diximus baptismum valere si
+            <lb ed="#V" n="22"/>vterque per se absolute intendat baptizare, quid
+            <lb ed="#V" n="23"/>si neuter id intendat nisi simul cum altero:
+            vi<lb ed="#V" n="24" break="no"/>delicet, vt quanquam vterque dicat, Ego te baptuo
+            <lb ed="#V" n="25"/>in nomine patris, &amp;c. intelligat tamen, non
+            to<lb ed="#V" n="26" break="no"/>Ius, sed partialiter simul cum altero.
+            Existima<lb ed="#V" n="27" break="no"/>ri enim profecto posset legitimum sacramentum.
+            <lb ed="#V" n="28"/>Nam sicut duae actiones illae perinde ac vna sa
+            <lb ed="#V" n="29"/>ciunt sacramentum, ita duae ille intentiones vnam
+            <lb ed="#V" n="30"/>integrare videntur: atque adeo nihil ad
+            substan<lb ed="#V" n="31" break="no"/>tiam sacramenti deesse censetur. Nihilominus
+            <lb ed="#V" n="32"/>secus censendum atbitror: nam forma illa
+            singu<lb ed="#V" n="33" break="no"/>laris numeri, Ego te baptizo, ex institutione
+            <lb ed="#V" n="34"/>ecclesiae significat id fieri tanquam a totali
+            mini<lb ed="#V" n="35" break="no"/>stro, &amp; cum intentio non illi pariter respondeat,
+            <lb ed="#V" n="36"/>vt sit totalis, fit vt forma sit falsa. Praeterquam quod
+            <lb ed="#V" n="37"/>ipsa intentio illegitima videtur. Nam quando
+            <lb ed="#V" n="38"/>quis &amp; materiam simul &amp; formam applicat,
+            ec<lb ed="#V" n="39" break="no"/>clesia non sinit intentionem esse ab alio
+            pen<lb ed="#V" n="40" break="no"/>dentem, sed praecipit, vt sicut materia &amp; forma
+            <lb ed="#V" n="41"/>sunt totalia instrumenta, quae possunt totum
+            <lb ed="#V" n="42"/>effectum perficere, talis etiam sit intentio.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2031">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Dubium autem potissimum restat de prima
+            <lb ed="#V" n="44"/>conclusione. Ait enim D. Thom. quod si ambo
+            pa<lb ed="#V" n="45" break="no"/>riter pluraliter dicant, Nos te bapuz amus,
+            nul<lb ed="#V" n="46" break="no"/>lum esset sacramentum. Et intelligit quando
+            <lb ed="#V" n="47"/>vterque &amp; materiam applicat &amp; totam formam
+            <lb ed="#V" n="48"/>profert. Et re vera hoc difficultate nou caret.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2049">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Vnde Durand. loco citato distinct. 3. quaest. 3.
+            <lb ed="#V" n="50"/>cum de reliquis conclusionibus huius articuli
+            <lb ed="#V" n="51"/>cum D. Thoma consentiat, hanc tamen plane
+            <lb ed="#V" n="52"/>negat. Et arguit quidem' ad hominem:
+            pu<lb ed="#V" n="53" break="no"/>ta ex concessis ex D. Thoma sic primo
+            con<lb ed="#V" n="54" break="no"/>tra eius rationem, quae est, quod sicut vnius
+            <lb ed="#V" n="55"/>baptismi vnus est Dominus, ita vnus debet
+            <lb ed="#V" n="56"/>esse minister. Aut enim, inquit, requiritur vt
+            re<lb ed="#V" n="57" break="no"/>vera sit vnicus minister, aut quod quilibet
+            ex<lb ed="#V" n="58" break="no"/>primat se vt vnum. Si primum, tunc D. Thom.
+            <lb ed="#V" n="59"/>tibi contradicit: nam in tertia conclusione
+            di<lb ed="#V" n="60" break="no"/>cit, quod duo possunt concurrere ad vnum
+            <lb ed="#V" n="61"/>baptismum. Si autem id tantum requiri
+            di<lb ed="#V" n="62" break="no"/>xeris, vt quilibet singulariter se explicet, vt
+            <lb ed="#V" n="63"/>in tertia fertur conclutione. Arguitur
+            contra<lb ed="#V" n="64" break="no"/>Explicatio ministri non est necessaria, vt q. 66.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>artic. 5. D. Thom. concedit, praesertim quod
+            <lb ed="#V" n="66"/>Graeci dicentes, Baptizetur seruus Christi, non
+            <lb ed="#V" n="67"/>exprimunt ministrum. Deinde arguit
+            secun<lb ed="#V" n="68" break="no"/>do quod enam si requiratur illa expressio,
+            me<lb ed="#V" n="69" break="no"/>lius fia: pluraliter, primum quia inde
+            resul<lb ed="#V" n="70" break="no"/>tat assimilatio quaedam ad tres personas
+            Trini<lb ed="#V" n="71" break="no"/>tatis, in quarum potestate datur baptisius.
+            <lb ed="#V" n="72"/>Secundo quia Christus pluraliter dixit,
+            ba<lb ed="#V" n="73" break="no"/>ptizantes. Tertio quia illo modo
+            congruen<lb ed="#V" n="74" break="no"/>tius exprimitur vaus consensus omnium, quam
+            <lb ed="#V" n="75"/>si quibibet dicat. Ego te baptiro. Quarto
+            de<lb ed="#V" n="76" break="no"/>mum sic arguitur quod sit expressio
+            singu<lb ed="#V" n="77" break="no"/>laris vel pluralis nihil ad sacramenti
+            sobstan<lb ed="#V" n="78" break="no"/>tiam refert, dummodo Trinitas, in cuius
+            vir<lb ed="#V" n="79" break="no"/>tute sacramentum confertur, exprimatur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2122">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Quinuero ante Durand. Petrus de Palud.
+            <lb ed="#V" n="81"/>in. 4. dist. 3. quaest. 2. de hac conclusione
+            mul<lb ed="#V" n="82" break="no"/>tum hrsitauit. Imo licet pro &amp; contra
+            fuc<lb ed="#V" n="83" break="no"/>rit multis argumentatus, tamen nisi honor
+            <lb ed="#V" n="84"/>D. Thomae illi obstitisset, in contrariam partem
+            <lb ed="#V" n="85"/>videtur declinate. Arguit enim praeterea, quod
+            <lb ed="#V" n="86"/>quando in veteri lege licebat plures vxores
+            <lb ed="#V" n="87"/>vni viro nubere, poterant ambae simul dicere.
+            <lb ed="#V" n="88"/>Nos te in virum accipimus: ergo pariter, nos te
+            <lb ed="#V" n="89"/>baptizamus. Accedit quod plurale aequipollet
+            sin<lb ed="#V" n="90" break="no"/>gulari geminato. Idem enim est, nos haec
+            affir<lb ed="#V" n="91" break="no"/>mamus, ac si dicas, ego &amp; ego. Si ergo
+            dicenti<lb ed="#V" n="92" break="no"/>bus singulis, ego te baptizo, valet
+            sacramen<lb ed="#V" n="93" break="no"/>tum, eadem ratione valet dicendo. Nos te
+            ba<lb ed="#V" n="94" break="no"/>ptizamus. In summa, in concilio Florentino
+            <lb ed="#V" n="95"/>nihil aliud sacramento necessarium requiritur,
+            <lb ed="#V" n="96"/>quam materia &amp; forma &amp; persona ministri cum
+            <lb ed="#V" n="97"/>intentione ecclesiae. Quod autem vnius
+            sacta<lb ed="#V" n="98" break="no"/>menti nequeant plures esse ministri in sacra
+            pa<lb ed="#V" n="99" break="no"/>gina neque inter sacros canones habetur: illud
+            <lb ed="#V" n="100"/>autem in hoc fundare, quod sicut vnus est Christus, ita
+            <lb ed="#V" n="101"/>vnus debet esse minister, exilis coniectura est.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2173">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Propter haec ergo argumenta conclusio haeci
+            <lb ed="#V" n="103"/>etiam nostris dura est, tum ad intelligendum, tum
+            <lb ed="#V" n="104"/>ad credendum, nihilominus forte est vera.
+            <lb ed="#V" n="105"/>Primum igitur plurale illud, baptizamus, non est
+            <lb ed="#V" n="106"/>intelligendum loco singularis, ac si episcopus
+            <lb ed="#V" n="107"/>baptizaret: nam tunc idem esset ac si vterque
+            di<lb ed="#V" n="108" break="no"/>ceret. Ego te baptizo, vt in tertia conclusione:
+            <lb ed="#V" n="109"/>sed intelligitur complexim, vt de duobus
+            trahen<lb ed="#V" n="110" break="no"/>tibus nauem. Secundo notandum, &amp; cum candem
+            <lb ed="#V" n="111"/>conclusionem D. Tho. in. 4. dist. 6. q. 2. art. 1.
+            ablo<lb ed="#V" n="112" break="no"/>lute asseruerit, hic tamen cam non tam asserte
+            <lb ed="#V" n="113"/>ponit, sed ait, videtur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2203">
+            Item ne fibi D. Thom. in!
+            <lb ed="#V" n="114"/>hac &amp; in tertia conclusione videatur contradice s
+            <lb ed="#V" n="115"/>re, notanda est latistima differentia, quam neque
+            <lb ed="#V" n="116"/>aduersarios, neque nostros video satis
+            perspexis<lb ed="#V" n="117" break="no"/>se. Quando enim vterque dicit singulariter. Ego
+            <lb ed="#V" n="118"/>te baptizo cum sua propria intentione &amp; forma,
+            <lb ed="#V" n="119"/>vterque est totalis minister ab altero non
+            depeu<lb ed="#V" n="120" break="no"/>dens, ob idque vterque sine altero eisdem verbis
+            <lb ed="#V" n="121"/>sufficeret: quare vnus alteri accidentarie
+            adiun<lb ed="#V" n="122" break="no"/>gitur, &amp; alter alteri: quoniam neque iuuat neque
+            <lb ed="#V" n="123"/>obstat, ideoque vterque baptizat. Quando vero
+            <lb ed="#V" n="124"/>complexim dicunt, Baptiz amus, videntur non per
+            <lb ed="#V" n="125"/>se vterque, sed complexim ambo intendere
+            ba<lb ed="#V" n="126" break="no"/>ptizare. Itaque ambarum intentionum vtraque ab
+            <lb ed="#V" n="127"/>altera per se pendet, quasi per se vterque
+            adiu<lb ed="#V" n="128" break="no"/>torium alterius ezpostulet. Et hoc est, quod
+            <pb ed="#V" n="91-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ait Sanctus Thomas esse duos ministros. I. partiales.
+            <lb ed="#V" n="2"/>Quare bene in hoc suam fundat intentione, quod
+            <lb ed="#V" n="3"/>sicut Christus est vnus, deberet esse vnus
+            mini<lb ed="#V" n="4" break="no"/>ster, &amp; non complexim duo. Quod si Paluda. &amp;
+            <lb ed="#V" n="5"/>Durand. inspexissent, forsan aliquid de rigore
+            <lb ed="#V" n="6"/>arguendi remisissent. Eo praesertim quod D. Tho.
+            <lb ed="#V" n="7"/>hoc non asserit, nisi tanquam probabile dicens, quod
+            <lb ed="#V" n="8"/>ista complexa intentio videtur contraria
+            intentio<lb ed="#V" n="9" break="no"/>ni Christi, atque adeo excludere substantiam
+            sa<lb ed="#V" n="10" break="no"/>cramenti. Et certe est quam maxime probabile.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2264">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Vnde ad primum argu. Durandi praetermissis
+            <lb ed="#V" n="12"/>Caie. responsis, quae rem magis offuscant,
+            conce<lb ed="#V" n="13" break="no"/>dimus re vera exigi vnum per se ministrum vnius
+            <lb ed="#V" n="14"/>sacramenti. Neque vero hoc repugnat tertiae
+            con<lb ed="#V" n="15" break="no"/>clusioni: nam illic per se vterque est vnus
+            inde<lb ed="#V" n="16" break="no"/>pendens ab altero, &amp; vterque per se facit totum
+            effe<lb ed="#V" n="17" break="no"/>ctum sacramenti, &amp; facerent duo sacramenta, si
+            <lb ed="#V" n="18"/>duae subessent materiae, sed accidit quod duorum
+            <lb ed="#V" n="19"/>vterque faciat: sicuti cum duo ad eandem hostiam
+            <lb ed="#V" n="20"/>consecrandam conueniunt. In proposito autem:
+            <lb ed="#V" n="21"/>quia neuter totum facit, sed ambo intendunt id
+            <lb ed="#V" n="22"/>facere, nihil fit. Ad aliud, conceditur non
+            re<lb ed="#V" n="23" break="no"/>quiri expressionem ministri, sed tamen
+            requiri<lb ed="#V" n="24" break="no"/>tur, vt non sic exprimatur, vt denotentur duo
+            <lb ed="#V" n="25"/>complexim ministri. Quod quidem seruatur
+            <lb ed="#V" n="26"/>In forma Graecorum: dicentes nanque,
+            Baptize<lb ed="#V" n="27" break="no"/>tur seruus Christi, non exprimunt a pluribus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2304">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc soluitur aliud, quo arguebatur,
+            <lb ed="#V" n="29"/>melius exprimi pluraliter: quia per hoc quod
+            <lb ed="#V" n="30"/>dicunt baptizamus, non solum intelligunt
+            in<lb ed="#V" n="31" break="no"/>tentionum concordiam, sed complexionem, vt
+            <lb ed="#V" n="32"/>ambo simul faciant, non vterque, &amp; ideo
+            vitia<lb ed="#V" n="33" break="no"/>tur sacramentum. Et quod illic represententur
+            <lb ed="#V" n="34"/>tres personae, nihil ad rem: nam illae non
+            con<lb ed="#V" n="35" break="no"/>currunt vt plures, sed vt vnus Deus, &amp; ideo
+            di<lb ed="#V" n="36" break="no"/>citur in nomine, &amp; non in nominibus. Et
+            quan<lb ed="#V" n="37" break="no"/>do Christus dixit baptizantes, intellexit, quia
+            <lb ed="#V" n="38"/>loquebatur pluribus, vt vnus quilibet
+            baptiza<lb ed="#V" n="39" break="no"/>ret. Ad aliud vero Paludani argumentum, quod
+            <lb ed="#V" n="40"/>plurale idem valet, quod singulare
+            gemina<lb ed="#V" n="41" break="no"/>tum, respondetur fallacissimam esse regulam,
+            <lb ed="#V" n="42"/>nisi secundum sanam dialecticam intelligatur.
+            <lb ed="#V" n="43"/>Si enim dicas Petrus &amp; Paulus sunt apostoli,
+            <lb ed="#V" n="44"/>quia illic plurale accipitur diuisiue, recte sic
+            <lb ed="#V" n="45"/>resoluitur, Petrus est apostolus, &amp; Paulus est
+            <lb ed="#V" n="46"/>apostolus. Si tamen dicas corpus &amp; anima
+            inte<lb ed="#V" n="47" break="no"/>gre componunt seu integrant hominem, quia
+            <lb ed="#V" n="48"/>hoc accipitur complexiue, non bene sic fiet
+            re<lb ed="#V" n="49" break="no"/>solutio, corpus integrat, &amp; anima integrat, nisi
+            <lb ed="#V" n="50"/>integrare partialiter (quod dicunt) acciperetur.
+            <lb ed="#V" n="51"/>Atque si duo, qui non insolidum, sed vtroque
+            <lb ed="#V" n="52"/>ab altero pendente essent iudices, dicerent.
+            <lb ed="#V" n="53"/>Nos iubemus, non bene resolueretur, ego
+            iu<lb ed="#V" n="54" break="no"/>beo &amp; iste iubet, sed ego &amp; iste iubemus, vt
+            <lb ed="#V" n="55"/>vnus actus ambobus coniunctim tribuatur.
+            <lb ed="#V" n="56"/>Pari forma in proposito, nos baptizamus, non
+            <lb ed="#V" n="57"/>valet tantum, sicut ego baptizo &amp; iste baptizat,
+            <lb ed="#V" n="58"/>sed sicut ego &amp; iste baptiz amus, &amp; sicut ego
+            ba<lb ed="#V" n="59" break="no"/>ptizo partialiter, &amp; iste partialiter, quod certe
+            <lb ed="#V" n="60"/>vnitati sacramenti repugnat Quare nullum est
+            <lb ed="#V" n="61"/>simile, quod de duobus sumitur, foeminis, quae
+            <lb ed="#V" n="62"/>nubentes vni viro dicunt. Nos te in virum
+            acci<lb ed="#V" n="63" break="no"/>pimus. Tum quod matrimonio non est certa
+            ver<lb ed="#V" n="64" break="no"/>vorum forma necessuria, tum quod verbum illic
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>diuisiue vsurpant, hoc est, Ego te accipio, &amp;
+            <lb ed="#V" n="66"/>ista te accipit. Ob quod vtraque verum dicit.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2395">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Ad concilium autem Florentinum
+            respon<lb ed="#V" n="68" break="no"/>detur, quod sufficit persona ministri,
+            dummo<lb ed="#V" n="69" break="no"/>do rectam adferat intentionem agendi tanquam
+            <lb ed="#V" n="70"/>minister. Et quamuis de hoc non extet
+            testi<lb ed="#V" n="71" break="no"/>monium vel scripturae vel canonici iuris,
+            pro<lb ed="#V" n="72" break="no"/>fecto optima est ratio, quod cum minister non
+            <lb ed="#V" n="73"/>in nominibus, sed in nomine Dei baptiz et, ac
+            <lb ed="#V" n="74"/>perinde inuocatione vnius domini Iesu
+            Chri<lb ed="#V" n="75" break="no"/>sti, vnicus esse debeat minister. Ex his autem
+            <lb ed="#V" n="76"/>emergit dubium, quid si dicentes baptizamus,
+            <lb ed="#V" n="77"/>vterque per se intenderet totaliter baptizare,
+            <lb ed="#V" n="78"/>sicuti si vterque diceret. Ego te baptizo.
+            Appa<lb ed="#V" n="79" break="no"/>ret enim tunc legitimum esse baptismum, sicut
+            <lb ed="#V" n="80"/>tertia asserit conclusio: quoniam &amp; forma
+            <lb ed="#V" n="81"/>&amp; intentio similiter in vtroque reperitur,
+            <lb ed="#V" n="82"/>Respondetur in primis, hunc non esse casum
+            <lb ed="#V" n="83"/>D. Thomae, propterea enim dixit, videtur: quia
+            <lb ed="#V" n="84"/>illud verbum plurale complexiuam
+            intentio<lb ed="#V" n="85" break="no"/>nem significat. Quasi dicat, si aliunde
+            consta<lb ed="#V" n="86" break="no"/>ret seorsum quemlibet intendere baptizare,
+            <lb ed="#V" n="87"/>aliud est iudicium. Nihilominus profecto neque
+            <lb ed="#V" n="88"/>illo modo certum esset baptismum valere: nam
+            <lb ed="#V" n="89"/>neque omnino perinde est, ac si vterque
+            prae<lb ed="#V" n="90" break="no"/>cise diceret, baptizo. Nam per verbum
+            plu<lb ed="#V" n="91" break="no"/>rale vterque vnam copulatiuam profert,
+            scili<lb ed="#V" n="92" break="no"/>cet, ego baptizo &amp; iste baptizat. Quare licet
+            <lb ed="#V" n="93"/>prima pars sit legitima forma, adiungitur
+            ta<lb ed="#V" n="94" break="no"/>men altera impertinens: ac si dixisset. Ego te
+            <lb ed="#V" n="95"/>baptizo, &amp; iste tenet librum. Quare si illud
+            <lb ed="#V" n="96"/>tanquam necessarnim adiungeret, vitiaretur
+            for<lb ed="#V" n="97" break="no"/>ma, si autem adiungeretur tanquam
+            imperti<lb ed="#V" n="98" break="no"/>nens, verus esset baptismus. Et ideo re vera
+            <lb ed="#V" n="99"/>sic bapti are, periculosum esset, atque adeo
+            pec<lb ed="#V" n="100" break="no"/>catum: &amp; idcirco qui sic baptizaretur, in
+            du<lb ed="#V" n="101" break="no"/>bio esset sub conditione baptizandus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2474">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum S. Thomae contra
+            pri<lb ed="#V" n="103" break="no"/>mam conclusionem est. Cum in
+            multitudi<lb ed="#V" n="104" break="no"/>ne vnus includatur, apparet vt quicquid vnus
+            <lb ed="#V" n="105"/>possit facere, possint &amp; multi, licet non e
+            con<lb ed="#V" n="106" break="no"/>uerso: cum ergo vnus possit baptizare,
+            ap<lb ed="#V" n="107" break="no"/>paret &amp; simul plures idem posse.
+            Respon<lb ed="#V" n="108" break="no"/>det, priorem praemissam intelligi, in his, quae
+            <lb ed="#V" n="109"/>virtute naturali agunt, secus in sacramentis,
+            <lb ed="#V" n="110"/>vbi ministri agunt voluntate Dei, qui
+            con<lb ed="#V" n="111" break="no"/>stituit, vt cum baptisma sit vnum
+            ministe<lb ed="#V" n="112" break="no"/>rium, non diuidatur in plures, ad sensum
+            ex<lb ed="#V" n="113" break="no"/>positum, vt complexim plures operentur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2504">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Difficilius est vnum agens
+            <lb ed="#V" n="115"/>agere in plura, quam plura agere in vnum?
+            <lb ed="#V" n="116"/>vnus autem potest simul plures baptizare,
+            er<lb ed="#V" n="117" break="no"/>go &amp; plures vnum. Respondetur itidem ad
+            ma<lb ed="#V" n="118" break="no"/>iorem id intelligi in naturalibus: in ministerio
+            <lb ed="#V" n="119"/>autem baptismi potest quidem vnus
+            seruata<lb ed="#V" n="120" break="no"/>materia &amp; forma &amp; intentione plures simul
+            <lb ed="#V" n="121"/>baptizate in necessitate, ve vsu venisse
+            conijci<lb ed="#V" n="122" break="no"/>tur, quaedo, vt Actuum. 2. legitur, ter mille
+            ba<lb ed="#V" n="123" break="no"/>ptiz ati sunt, &amp; quoties periculum aliquod
+            mo<lb ed="#V" n="124" break="no"/>ram non ferret. Forma autem tunc apta esset.
+            <lb ed="#V" n="125"/>Ego bapt zo vos in nomine patris &amp;c.
+            asper<lb ed="#V" n="126" break="no"/>gendo omnes. Tunc enim vos, diuisiue
+            acci<lb ed="#V" n="127" break="no"/>pitur, atque adeo tantum valet quantum
+            sin<lb ed="#V" n="128" break="no"/>gulare geminatum te &amp; te. Et quamuis actio,
+            <pb ed="#V" n="91-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>vt puta aspersio, esset vna, sormaque; vna,
+            nihilo<lb ed="#V" n="2" break="no"/>minus tor sunt baptismata, quot ex intentione
+            <lb ed="#V" n="3"/>asperguntur. Quoniam, vt dist. 1. quaest. 1.
+            di<lb ed="#V" n="4" break="no"/>ctum est, ablutio bapt smi accipitur passiue, &amp;
+            <lb ed="#V" n="5"/>ideo ad multiolicationem subiecti, dum
+            plu<lb ed="#V" n="6" break="no"/>res baptizantur, mult plicantur bapt smata.
+            <lb ed="#V" n="7"/>Sic aut vnum plures baptirare extra casum
+            ne<lb ed="#V" n="8" break="no"/>cessitatis peccatum esset, &amp; quidem, vt ait Scotus.
+            <lb ed="#V" n="9"/>dist. 6. quaest. 2. mortale: quia non seruatur forma
+            <lb ed="#V" n="10"/>ecclesiae. At vero si citra scandalum secreto id
+            <lb ed="#V" n="11"/>fieret, non est cur tam graue peccatum censeatur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2568">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> fertium argumentum est. Baptismus est
+            sa<lb ed="#V" n="13" break="no"/>cramentum maxime necessitatis: sed potest casus
+            <lb ed="#V" n="14"/>contingere vbi duo simul debeant baptizare,
+            <lb ed="#V" n="15"/>vtpote si infantulo periclitanti adessent tantum
+            <lb ed="#V" n="16"/>duo, vbi alter truncatus esset vtroque brachio,
+            al<lb ed="#V" n="17" break="no"/>ter vero mutus, tunc enim mutus deberet
+            infan<lb ed="#V" n="18" break="no"/>tem aspergere, mancus vero proferre formam
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2587">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Missam hic primum facimus opinionem,
+            <lb ed="#V" n="20"/>quam Paluda. in. 4 dist 2 &amp; Durand. quaest. 3.
+            <lb ed="#V" n="21"/>arguendo referunt: nempe, quod mutus pe sset
+            nu<lb ed="#V" n="22" break="no"/>tibus baptizire, est enim haereticus error, ait
+            <lb ed="#V" n="23"/>quippe Christus, Baptizantes cos in nomine
+            pa<lb ed="#V" n="24" break="no"/>tris, &amp;c. Et Paul. Mundans cam lauacro aquae
+            <lb ed="#V" n="25"/>in verbo vitae. Et cano. In synodo. de consec.
+            <lb ed="#V" n="26"/>dist. 4. ait Zacharias Papa, Qui vel vnam de
+            <lb ed="#V" n="27"/>Trinitate personam in baptismo non
+            nomina<lb ed="#V" n="28" break="no"/>ret, illud baptisma esse verum non posset:
+            nu<lb ed="#V" n="29" break="no"/>tus autem non sunt nomina. Debet enim, vt
+            <lb ed="#V" n="30"/>ait Augustinus accedere verbum ad elementum, vt
+            <lb ed="#V" n="31"/>fiat sacramentum. Caieta. autem ait mancum
+            <lb ed="#V" n="32"/>illum posse capite baptizare; si mutus
+            alli<lb ed="#V" n="33" break="no"/>garet illi vasculum aquae quod ille flectendo
+            <lb ed="#V" n="34"/>caput versaret super puerum proferendo
+            for<lb ed="#V" n="35" break="no"/>mam. Sed rem in eas angustias perstringamus,
+            <lb ed="#V" n="36"/>vt nullum praesto sit vas, nec aspergendi
+            mo<lb ed="#V" n="37" break="no"/>dus nisi manibus. S ergo Thom. negat tunc esse
+            <lb ed="#V" n="38"/>baptismum: quoniam ille qui verba profert,
+            <lb ed="#V" n="39"/>dicere vere nequit, ego te baptizo: cum ipse
+            <lb ed="#V" n="40"/>non mergat: atque adeo neque, nos te
+            baptiza<lb ed="#V" n="41" break="no"/>mus: nam plurale hoc debet resolui in hanc:
+            <lb ed="#V" n="42"/>y ego baptizo &amp; iste baptizat. Marsilius autem
+            <lb ed="#V" n="43"/>in. 4. quaest. 4. artic. 4. dubio. 1Lait verum esse
+            <lb ed="#V" n="44"/>baptisma, &amp; sic in tali casu fieri debere.
+            Addu<lb ed="#V" n="45" break="no"/>cit simile de duobus consecrantibus vnam
+            ho<lb ed="#V" n="46" break="no"/>stiam. Et Caieta. post longam disputatione m
+            <lb ed="#V" n="47"/>deserit hic D. Thomam, dicens, ingenio suo
+            ma<lb ed="#V" n="48" break="no"/>gis apparere baptismum. Nihilominus opinio
+            <lb ed="#V" n="49"/>D. Thomae est fere omnium, vt Alexandri. 4.
+            <lb ed="#V" n="50"/>part. quaest. 16. mem. 6. &amp; Scot. dist. 6. quaest. 2.
+            <lb ed="#V" n="51"/>Paluda. autem lubrice loquitur, &amp; tandem non
+            <lb ed="#V" n="52"/>audet D. Thomam descrere. Sed ait illum
+            ba<lb ed="#V" n="53" break="no"/>ptismum non valere quamuis dicat, hoc magis
+            <lb ed="#V" n="54"/>esse verum ex determinatione ecclesiae, quam
+            <lb ed="#V" n="55"/>ex ratione. Et forte alludit ad capit. Qu
+            run<lb ed="#V" n="56" break="no"/>dam. dist. 23. de episcopo imponente manus &amp;
+            <lb ed="#V" n="57"/>presbytero legente benedictionem, sed illico
+            <lb ed="#V" n="58"/>nos videbimus nullam illic haberi
+            determi<lb ed="#V" n="59" break="no"/>nationem, led recurrendum est ad naturam
+            <lb ed="#V" n="60"/>sacramenti, &amp; formae an sit vera.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2682">
+            Atqui
+            pro<lb ed="#V" n="61" break="no"/>secto multo videtur conclusio in hoc casu
+            ve<lb ed="#V" n="62" break="no"/>rior: scilicet, sacramentum non valere, quam
+            <lb ed="#V" n="63"/>in casu primae conclusionis, quando vterque
+            <lb ed="#V" n="64"/>&amp; materiam &amp; formam applicat. Nam latine
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>falsa est illa forma, nos te baptizamus, cum
+            <lb ed="#V" n="66"/>re vera ille, qui prosert, non baptizet. Quare
+            <lb ed="#V" n="67"/>neque si forma Graecorum ille vteretur dicent,
+            <lb ed="#V" n="68"/>Baptizetur seruus Christi, baptismus valeret:
+            <lb ed="#V" n="69"/>nam debet eundem reddere sensum, vt qui
+            ver<lb ed="#V" n="70" break="no"/>ba profert, materiam applicet, vi scilicet
+            deno<lb ed="#V" n="71" break="no"/>tetur illic actus ministri. Nam re vera
+            quan<lb ed="#V" n="72" break="no"/>tumuis isti subterfugiant, planus sensus
+            euan<lb ed="#V" n="73" break="no"/>gelij baptizantes in nomine patris &amp;c. est, vt
+            <lb ed="#V" n="74"/>diximus, diuisiuus, vt quisque dum baptizat
+            di<lb ed="#V" n="75" break="no"/>cat, totum, qui facit. Suffugium autem Caietani
+            <lb ed="#V" n="76"/>est, quod baptizo, potest idem valere, quod abluo,
+            <lb ed="#V" n="77"/>&amp; isto modo falsum, inquit diceret lle mancus,
+            <lb ed="#V" n="78"/>quia ille non abluit. Alio vero modo
+            accipi<lb ed="#V" n="79" break="no"/>tur pro integro sacramento: &amp; sic verum ait
+            <lb ed="#V" n="80"/>dicens, nos te baptizamus: nam baptizo
+            in<lb ed="#V" n="81" break="no"/>cludit materiam &amp; formam, quas ambo simul
+            <lb ed="#V" n="82"/>applicant. Quare verbum, inquit, noa sic est
+            <lb ed="#V" n="83"/>resoluendum, vt ait Sanctus Thomas Ego baptizo, &amp;
+            <lb ed="#V" n="84"/>iste baptizat: sed ego, &amp; iste complexim
+            ba<lb ed="#V" n="85" break="no"/>ptizamus, sicuti cum duo illi iudices, qui nos
+            <lb ed="#V" n="86"/>sunt insolidum, sed connexi, dicunt, mandamus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2744">
+            <lb ed="#V" n="87"/>At vero profecto distinctio illa commentitia
+            <lb ed="#V" n="88"/>est: &amp; suo se gladio iugulat. Nam bapti o, io
+            <lb ed="#V" n="89"/>forma sacramenti nihil aliud significat, quam
+            <lb ed="#V" n="90"/>abluo, nisi quod fit cum certa intentione, &amp;
+            <lb ed="#V" n="91"/>forma. Fac enim eos baptizare per verbum
+            <lb ed="#V" n="92"/>abluo. Quare si mancus non abluit, re vera
+            <lb ed="#V" n="93"/>neque baptizat. Atque adeo non est simile illud
+            <lb ed="#V" n="94"/>de duobus iudicibus, nam ibi illorum vterque
+            <lb ed="#V" n="95"/>partialiter mandat. Mancus tamen neqs
+            par<lb ed="#V" n="96" break="no"/>tialiter baptizat: bptismus enim pro
+            ablutio<lb ed="#V" n="97" break="no"/>ne supponit, cuius ille nec partem facit, fit ergo
+            <lb ed="#V" n="98"/>vt etiam si complexim dicat, Ego &amp; iste
+            comple<lb ed="#V" n="99" break="no"/>xim baptizamus, falsa sit forma. Secus autem
+            <lb ed="#V" n="100"/>est vbi multi simul consecrant, nam singuli
+            to<lb ed="#V" n="101" break="no"/>tum faciunt perinde ac si vnus solus consecraret.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2779">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Praeterea contra istos arguitur. Sequeretur
+            <lb ed="#V" n="103"/>eadem ratione valere baptismum, quem
+            plu<lb ed="#V" n="104" break="no"/>res sic celebrarent, vt vnus mergeret, &amp; alius
+            <lb ed="#V" n="105"/>diceret, nos te baptizamus, aliusque apponeret
+            <lb ed="#V" n="106"/>in nomine patris, atque alius in nomine filij,
+            <lb ed="#V" n="107"/>aliusque in nomine spiritus sancti. Profccio
+            <lb ed="#V" n="108"/>discrimen nullum apparet, &amp; tamen nefas
+            <lb ed="#V" n="109"/>esset hoc concedere esse bapuisma.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2800">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Adducitur aliud argumentum in fauorem
+            <lb ed="#V" n="111"/>Diui Thom. ex dist. 23. cap. Quorundam. cuius
+            <lb ed="#V" n="112"/>casus est, quod dum caecus episcopus ordines
+            <lb ed="#V" n="113"/>ministraret, ip'o superponente manus,
+            presby<lb ed="#V" n="114" break="no"/>ter benedictionem legebat, quod quidem
+            fa<lb ed="#V" n="115" break="no"/>ctum illic condemnatur. Attamen caput illud
+            <lb ed="#V" n="116"/>re vera directius contra nos militat, quam pro
+            <lb ed="#V" n="117"/>nobis: quippe cum illic sacramentum illud
+            va<lb ed="#V" n="118" break="no"/>luisse in sinuctur. Ait siquidem Toletanum
+            con<lb ed="#V" n="119" break="no"/>cilium, vt illi, qui gradum peruerse adepti sunt,
+            <lb ed="#V" n="120"/>ipsum amittant. Nos ergo respondere tenemur:
+            <lb ed="#V" n="121"/>nam si illic duo simul perfecerunt
+            sacramen<lb ed="#V" n="122" break="no"/>tum, fit, vt &amp; duo simul baptismum conferant,
+            <lb ed="#V" n="123"/>vnus materiam, atque alter applicando formam,
+            <lb ed="#V" n="124"/>Adhuc autem duo respondemus. Primum, &amp;
+            <lb ed="#V" n="125"/>illic non refertur, in ipsa actione, qua
+            imprimi<lb ed="#V" n="126" break="no"/>tut character, concutrisse presbyterum cum
+            epi<lb ed="#V" n="127" break="no"/>scopo. Alias nullum fuisset sacramentum: non
+            <lb ed="#V" n="128"/>solum ob hanc causam, verum etiam, quia
+            sim<pb ed="#V" n="92-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>plex sacerdos non potest conferre ordines,
+            <lb ed="#V" n="2"/>Character enim non imprimitur per
+            impositio<lb ed="#V" n="3" break="no"/>nem manus, sed per traditionem materiae, &amp;
+            po<lb ed="#V" n="4" break="no"/>testatis. Secundo neque est idem in collatione
+            or<lb ed="#V" n="5" break="no"/>dinum, quod in baptismo: nam illic non
+            expri<lb ed="#V" n="6" break="no"/>mitur actus pontificis, scilicet, Ego te ordine, vel
+            <lb ed="#V" n="7"/>ordineris a me. Quare non esset tantum
+            pericu<lb ed="#V" n="8" break="no"/>lum, quod alter applicaret materiam, al terque
+            for<lb ed="#V" n="9" break="no"/>mam. Tametsi neque illud admitterem.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a29c89-Dd1e2867">
+          <head xml:id="ddsliv-a29c89-Hd1e2869">Articulus 5</head>
+          <head xml:id="ddsliv-a29c89-Hd1e2871" type="question-title">Utrum in baptismo requiratur aliquis qui baptizatum levet de sacro fonte</head>
+          <p xml:id="ddsliv-a29c89-d1e2874">
+            <lb ed="#V" n="10"/>ARTICVLVS. V.
+            <lb ed="#V" n="11"/>Vtrum in baptismo requiratur aliquis, qui
+            bapti<lb ed="#V" n="12" break="no"/>zatum leuet de sacrae faute.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2883">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="initial"/> NTER ministros suo etiam
+            <lb ed="#V" n="14"/>ordine, &amp; gradu accedunt
+            su<lb ed="#V" n="15" break="no"/>sceptores, quos vulgus
+            pa<lb ed="#V" n="16" break="no"/>trinos appellat, de quibus
+            er<lb ed="#V" n="17" break="no"/>go interrogatur, au sint
+            ne<lb ed="#V" n="18" break="no"/>cessarij. Et respondetur
+            dua<lb ed="#V" n="19" break="no"/>bus conclusionibus.
+            Requi<lb ed="#V" n="20" break="no"/>ritur aliquis in baptismo,
+            <lb ed="#V" n="21"/>qui baptizatum de sacro fonte, quasi in suam
+            <lb ed="#V" n="22"/>instructionem &amp; tutelam suscipiat. Probatur
+            <lb ed="#V" n="23"/>autoritate Diony. 2. libr. Eccle siast. hierar. vbi
+            <lb ed="#V" n="24"/>ait, quod sacerdotes assumentes baptizatum tradunt
+            <lb ed="#V" n="25"/>eum adductionis susceptori &amp; duci. Et
+            proba<lb ed="#V" n="26" break="no"/>tur similitudinis ratione. Spiritualis enim
+            re<lb ed="#V" n="27" break="no"/>generatio, quae per baptismum fit, carnali
+            assi<lb ed="#V" n="28" break="no"/>milatur, iuxta illud. 1. Petr. 2. Sicut modo
+            geni<lb ed="#V" n="29" break="no"/>ti infantes rationabiles, &amp; sine dolo lac
+            concu<lb ed="#V" n="30" break="no"/>piscite: in generatione autem carnali paruulus
+            <lb ed="#V" n="31"/>nuper natus nu rite indiget, &amp; paedagogo:
+            <lb ed="#V" n="32"/>fit ergo, vt &amp; nuper baptizatus adscribendus
+            <lb ed="#V" n="33"/>sit aliquis, qui eorum vice fungatur, eos de his
+            in<lb ed="#V" n="34" break="no"/>struendo, &amp; informando, quae ad fidem, christia
+            <lb ed="#V" n="35"/>namque vitam attinent. Et praesertim, quod
+            presby<lb ed="#V" n="36" break="no"/>teri publicae administrationi paroeciae
+            attenden<lb ed="#V" n="37" break="no"/>tes, nequeunt specialem illam curam paruulorum
+            <lb ed="#V" n="38"/>gerere, qua illi indigent. Id quod Diony. vl. ca.
+            <lb ed="#V" n="39"/>eccle. hierar. hisce verbis admonet. Diuinis
+            no<lb ed="#V" n="40" break="no"/>stris ducibus (idest apostolis ) ad mentem venit
+            <lb ed="#V" n="41"/>&amp; vsum est suscipere infantes secundum istum
+            san<lb ed="#V" n="42" break="no"/>ctum modum, quod naturales pueri parentes
+            tra<lb ed="#V" n="43" break="no"/>derent puerum cuidam docto in diuinis
+            paedago<lb ed="#V" n="44" break="no"/>go, &amp; reliquum sub ipso puer ageret, sicut, sub
+            <lb ed="#V" n="45"/>diuino patre &amp; saluationis sanctae susceptore.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e2958">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Eiusmodi susceptor
+            obli<lb ed="#V" n="47" break="no"/>gatur ad habendam curam illius, quem in suam
+            <lb ed="#V" n="48"/>tutelam suscepit si modo necessitas immineat.
+            <lb ed="#V" n="49"/>Probatur primo authoritate Augustini in illo
+            ser<lb ed="#V" n="50" break="no"/>mone paschali, qui iam in textu relatus est. Vos
+            <lb ed="#V" n="51"/>ante omnia, tam viros, quam multeres qui filios
+            <lb ed="#V" n="52"/>in baptismate suscepistis, moneo, vt vos
+            cogno<lb ed="#V" n="53" break="no"/>scatis fideiussores apud Deum extitisse pro illis,
+            <lb ed="#V" n="54"/>quos visi estis de sacro fonte suscipere. Ratio
+            au<lb ed="#V" n="55" break="no"/>tem in proxima conclusione satis explicita est.
+            <lb ed="#V" n="56"/>Vnusquisque enim ad illud officium exequendum
+            <lb ed="#V" n="57"/>obligatur, quod suscepit: qui ergo paedagogiam
+            <lb ed="#V" n="58"/>alterius suscepit, paedagogum eius agere in
+            ne<lb ed="#V" n="59" break="no"/>cessitate tenetur. Necessitas autem pro tempore &amp;
+            <lb ed="#V" n="60"/>loco perpendenda est. Si enim quis inter
+            infide<lb ed="#V" n="61" break="no"/>les beneficium baptismatis susciperet, qui illius
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>tunc esset susceptor teneretur illum eru dirc, ee
+            <lb ed="#V" n="63"/>quod parentibus naturalibus, &amp; fidelibus magistris
+            <lb ed="#V" n="64"/>esset destitutus. Sed vbi neophytus inter
+            Chri<lb ed="#V" n="65" break="no"/>stianos nutritur, possunt susceptores excusari,
+            <lb ed="#V" n="66"/>praesumentes, quod a parentibus vel ab alijs idem
+            <lb ed="#V" n="67"/>praestatur officiom. Nihilominus tamen si
+            contra<lb ed="#V" n="68" break="no"/>rium praesentiscerent, tunc iam necessitas ingrueret,
+            <lb ed="#V" n="69"/>vt suum exequerentur munus: eo praesertim si
+            sen<lb ed="#V" n="70" break="no"/>tirent corruptis contra fidem moribus illos imbui.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3019">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Conclusiones praesentes praeter Dionysij
+            au<lb ed="#V" n="72" break="no"/>thoritatem celeberrimo ecclesiae more iureque
+            <lb ed="#V" n="73"/>adeo pontificio sunt receptissimae, eademque
+            ca<lb ed="#V" n="74" break="no"/>nonibus multis, vt. 3° q. 1. &amp; de consec. d. 4. cam.
+            <lb ed="#V" n="75"/>In catechismo. &amp; cano. Non plures. &amp; ca. vos
+            <lb ed="#V" n="76"/>autem. qui est hic citatus Augustini. Attamen
+            <lb ed="#V" n="77"/>susceptor non est de substantia sacramenti: quare
+            <lb ed="#V" n="78"/>in necessitate vnicus solitarte potest baptizare,
+            <lb ed="#V" n="79"/>vt in solutione. 2. ait Sanctus Thomas Quae autem filios
+            <lb ed="#V" n="80"/>spirituales docere debent, admonet Augu. eodem
+            <lb ed="#V" n="81"/>citato can. dicens, quod debent semper cos
+            admone<lb ed="#V" n="82" break="no"/>re, vt castitatem custodiant, iustitiam diligent,
+            chari<lb ed="#V" n="83" break="no"/>tatem teneant. Et ante omnid symbolum, &amp; orationem
+            <lb ed="#V" n="84"/>dominicam eos doceant. Haec ille. Adde &amp;
+            decalo<lb ed="#V" n="85" break="no"/>gum, &amp; ea, quae prima sunt Christiani rudimenta.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3055">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="indent"/> Atqui in eiusmodi spirituali genitura
+            affini<lb ed="#V" n="87" break="no"/>tas contrahitur triplex inter baptizantem,
+            ca<lb ed="#V" n="88" break="no"/>demque ratione inter susceptorem, &amp; eum qui
+            ba<lb ed="#V" n="89" break="no"/>ptizatur: scilicet, paternitas, compaternitas,
+            <lb ed="#V" n="90"/>&amp; fraternitas. Paternitas quidem inter
+            bapti<lb ed="#V" n="91" break="no"/>zantem &amp; baptiratum, &amp; pariter inter
+            suscipien<lb ed="#V" n="92" break="no"/>tem &amp; eundem baptizatum, non autem ad
+            ba<lb ed="#V" n="93" break="no"/>ptiz ati filios protrahitur. Et compaternitas
+            intes<lb ed="#V" n="94" break="no"/>baptizantem &amp; parentes baptizati, &amp; pariter
+            <lb ed="#V" n="95"/>inter suscipientem &amp; eosdem: nam inter
+            bapti<lb ed="#V" n="96" break="no"/>zantem &amp; suscipientem nulla contrahitur
+            affi<lb ed="#V" n="97" break="no"/>nitas. Fraternitas autem contrahitur 'inter
+            fi<lb ed="#V" n="98" break="no"/>lios &amp; filias baptizantis seu suscipientis, &amp;
+            ip<lb ed="#V" n="99" break="no"/>sum baptizatum. Et huiusmodi triplex
+            spiri<lb ed="#V" n="100" break="no"/>tualis affinitas impedit matrimonium
+            contrahen<lb ed="#V" n="101" break="no"/>dum, &amp; dirimit si post contrahatur contractum.
+            <lb ed="#V" n="102"/>De his cognationibus habetur loco
+            allega<lb ed="#V" n="103" break="no"/>to. 30. qua st. 1. can. Si quis. &amp; can. Nosse. &amp; causa.
+            <lb ed="#V" n="104"/>De eo. &amp; de cognatio. spirituali. ca. fin. Et eo. ti.
+            <lb ed="#V" n="105"/>lib. 6. ca. nedum. &amp; cap. quamuis. vbi habetur quod
+            <lb ed="#V" n="106"/>quamuis non debeat esse nisi vnus susceptor: si
+            ta<lb ed="#V" n="107" break="no"/>men sint plures, omnes candem affinitatem
+            con<lb ed="#V" n="108" break="no"/>trahunt. Tractatque late Sy luest. verb.
+            Matrimo<lb ed="#V" n="109" break="no"/>nium. 8. paragr. 7. &amp; nos videbimus proprio loco.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3111">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Argumenta vero D. Thom. contra primam
+            <lb ed="#V" n="111"/>conclusionem nullius sunt momenti. Primum
+            <lb ed="#V" n="112"/>est. Christus, quando baptizatus est a Ioanne,
+            <lb ed="#V" n="113"/>non habuit susceptorem, ergo nec alij debent
+            <lb ed="#V" n="114"/>habere. Consequentia autem nulla est, tum quod
+            <lb ed="#V" n="115"/>illud non erat sacramentum, tum quod dominus
+            <lb ed="#V" n="116"/>non baptizabatur vt regeneraretur, sed vt rege
+            <lb ed="#V" n="117"/>neratet. Secundum est, quod cum in generatione
+            <lb ed="#V" n="118"/>sufficiat pater &amp; mater: in baptismo autem, vt
+            <lb ed="#V" n="119"/>August. ait mn quodam sermone ep iphaniae,
+            ba<lb ed="#V" n="120" break="no"/>ptizans est sicut vir generans, &amp; aqua sicut
+            ma<lb ed="#V" n="121" break="no"/>ter patiens: non est opus alio. Respondetur
+            au<lb ed="#V" n="122" break="no"/>tem ad maiorem, quod licet ad genituram &amp; partum
+            <lb ed="#V" n="123"/>sofficiant pater &amp; mater, nihilominus ad
+            educa<lb ed="#V" n="124" break="no"/>tionem &amp; nutritionem requiruntur alij, nisi vbi
+            <lb ed="#V" n="125"/>imminente necessitate fit lolitarie baptismus.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3149">
+            <pb ed="#V" n="92-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Tertium argumentum est de adulto, qui non
+            <lb ed="#V" n="2"/>videtur indigere paedagogo. Respondetur
+            au<lb ed="#V" n="3" break="no"/>tem necessarium illi esse, non propter
+            imbecilli<lb ed="#V" n="4" break="no"/>tate corporalem, sed propter spiritualem.
+            Con<lb ed="#V" n="5" break="no"/>tra secundam vero est primum argumentum.
+            <lb ed="#V" n="6"/>Non instructus instruere non potest, sed
+            non<lb ed="#V" n="7" break="no"/>nunquam admittuntur imperiti &amp; rustici, vt sint
+            <lb ed="#V" n="8"/>susceptores: ergo illi spirituales filios erudire
+            <lb ed="#V" n="9"/>non obligantur. respondetur autem, quod vbi esset
+            ne<lb ed="#V" n="10" break="no"/>cessitas, puta, dum aliquis adultus ex
+            Sarrace<lb ed="#V" n="11" break="no"/>nis, vel ex alijs infidelibus ad fidem
+            conuertere<lb ed="#V" n="12" break="no"/>tur, necesse esset illi virum doctum in suscepto
+            <lb ed="#V" n="13"/>sem adhibere, qui illum probe erudiret, vt loco
+            ci<lb ed="#V" n="14" break="no"/>rato Dionysius admonet. Vbi vero haec
+            necessi<lb ed="#V" n="15" break="no"/>tas non ingruit, omnes promiscue admittuntur.
+            <lb ed="#V" n="16"/>At vero hac de causa infidelis non permittitur
+            <lb ed="#V" n="17"/>esse susceptor, vt in concilio Moguntino cautum
+            <lb ed="#V" n="18"/>est, quod refertur de consecratione. d. 4. can. In
+            <lb ed="#V" n="19"/>baptismate. Quapropter licet in iure non sit
+            <lb ed="#V" n="20"/>expressum, tamen neque haereticus esset in
+            susce<lb ed="#V" n="21" break="no"/>ptorem admittendus. Tametsi odiosa iura non sunt
+            <lb ed="#V" n="22"/>amplianda, &amp; textus non excludit nisi non bapti
+            <lb ed="#V" n="23"/>xatum. Neque valet consequentia, si infidelis potest
+            <lb ed="#V" n="24"/>baptizare, quod possit esse susceptor. Nam
+            bapti<lb ed="#V" n="25" break="no"/>zare est de necessitate, non autem, vt susceptor
+            in<lb ed="#V" n="26" break="no"/>terueniat. Quocirca, vt illic ait glossa, si
+            infide<lb ed="#V" n="27" break="no"/>lis baptizat, contrahit subinde afhnitatem, non
+            <lb ed="#V" n="28"/>autem li sit susceptor: quia duntaxat est facto, non
+            <lb ed="#V" n="29"/>iure. Secus aant haereticus, qui iure permittitur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3219">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Secundum argumentum est. Filius magis potest a
+            pa<lb ed="#V" n="31" break="no"/>tre instrui, quam ab ext ranco: nam a quo quis re
+            <lb ed="#V" n="32"/>cepit esse, debet &amp; discip linam suscipere, vt. 8. Et
+            <lb ed="#V" n="33"/>hic. author est Philosophus: ergo congruentius
+            <lb ed="#V" n="34"/>pater naturalis cent susceptor, quam alius
+            extra<lb ed="#V" n="35" break="no"/>neus. Respondetur, quod cum generatio spiritualis
+            <lb ed="#V" n="36"/>alia sit a carnali, abium debet sortiri patrem. Quare
+            <lb ed="#V" n="37"/>pater naturalis non admittitur susceptot, nisi in
+            <lb ed="#V" n="38"/>extrema necessitate, vbi alius non posset haberi,
+            <lb ed="#V" n="39"/>vt colligitur ex capit. Peruenit. 30. quaest. 1. Et
+            <lb ed="#V" n="40"/>quidem ratio S. Th. non est adeo efficax, sed
+            ad<lb ed="#V" n="41" break="no"/>ducta est tanquam congruentia prohibitionis
+            ec<lb ed="#V" n="42" break="no"/>clesiae. Non enim est decvns, vt qui operam
+            carna<lb ed="#V" n="43" break="no"/>lem dedit generando filio, generationi spiritua
+            <lb ed="#V" n="44"/>Ii minister assistat, nisi id necessitas, quae legem
+            <lb ed="#V" n="45"/>non habet, efflagitet. Quinuero, &amp; abbates,
+            <lb ed="#V" n="46"/>&amp; monachi ab hoc munere arcentur, vt patet
+            <lb ed="#V" n="47"/>can. Placuit. 2. q. 1. &amp; can. Non licet. 1. de
+            conse<lb ed="#V" n="48" break="no"/>cra. d. 4. Adeo enim monachus, vt nomen eius
+            ad<lb ed="#V" n="49" break="no"/>monet, debet esse inclusus, vt huiusmodi
+            commer<lb ed="#V" n="50" break="no"/>cijs non se immiscere liceat. Imo adeo eos
+            Gre<lb ed="#V" n="51" break="no"/>gori us. 18. q. 2. can. puenit. cohibet compatres
+            fie<lb ed="#V" n="52" break="no"/>ri, vt sortasse peccatum esset non minus, quam mortale.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3272">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Tertium argumentum est plures melius
+            pos<lb ed="#V" n="54" break="no"/>sent neophytum instruere, quam vnus; ergo
+            con<lb ed="#V" n="55" break="no"/>gruentius essent susceptores, quam vnus, quod
+            <lb ed="#V" n="56"/>tamen Leonis papae decreto prohibitum est, vt
+            <lb ed="#V" n="57"/>patet de consecr. d. 4. can. Non plures.
+            Respon<lb ed="#V" n="58" break="no"/>det S. Th. rationem eius prohibitionis esse: quia
+            <lb ed="#V" n="59"/>vbi est multitudo, ibi est disciplinae confusio, &amp;
+            <lb ed="#V" n="60"/>ideo decretum est, vt sit vnus tantum susceptor.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3294">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Hic in primis ad ignorantium eruditionem
+            <lb ed="#V" n="62"/>adnotandum, quod affinitas spiritualis non
+            con<lb ed="#V" n="63" break="no"/>trahitur nisi a baprizante, vt ab illo duntaxat,
+            <lb ed="#V" n="64"/>qui puerum leuat de fonte. Et fortasse causa
+            pro<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>hibitionis ne essent plures, fuit, ne plures
+            ebtra<lb ed="#V" n="66" break="no"/>herent affinitatem, quae impedit matrimonium.
+            <lb ed="#V" n="67"/>Quare neque ille, qui defert in templum infantem,
+            <lb ed="#V" n="68"/>neque mulier, quae illum a susceptore recipit, vt
+            <lb ed="#V" n="69"/>pannis inuoluat, neque vllos eorum, qui in
+            comi<lb ed="#V" n="70" break="no"/>tatu procedunt, afsinitatem contrahit. Hoc
+            pa<lb ed="#V" n="71" break="no"/>tet: quia omnia iura, quae de patrinis (vt dicunt)
+            <lb ed="#V" n="72"/>loquuntur, sub his verbis id exprimunt, quae
+            <lb ed="#V" n="73"/>sunt suscipere, &amp; tenere, vt patet canonibus
+            cita<lb ed="#V" n="74" break="no"/>tis, de consecra. dist. 4. can. In catechismo. &amp;
+            <lb ed="#V" n="75"/>quinque continuo sublequentibus. Et 30. quaest.
+            <lb ed="#V" n="76"/>1. can. Peruenit. &amp; can. Nosse. Quapropter
+            ne<lb ed="#V" n="77" break="no"/>que ille, qui catechumenum super fontem ante
+            ba<lb ed="#V" n="78" break="no"/>ptismum teneret, nisi postea baptizatum
+            susci<lb ed="#V" n="79" break="no"/>peret, aut eum, dum aspergeretur, teneret,
+            contra<lb ed="#V" n="80" break="no"/>heret affinitatem, quia non esset susceptor. Imo
+            <lb ed="#V" n="81"/>vbi ille, qui baptizatur, adultus est, non indiget
+            <lb ed="#V" n="82"/>in cathechismo ab aliquo teneri, sed baptiz
+            a<lb ed="#V" n="83" break="no"/>tum in suam tutelam suscipere. Et hoc
+            speculan<lb ed="#V" n="84" break="no"/>dum est in verbis Dionysij citatis: scilicet.
+            Sacer<lb ed="#V" n="85" break="no"/>dotes baptizatum tradunt eum susceptori &amp;
+            <lb ed="#V" n="86"/>duci.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3355">
+            Ex quo fit consequens munus proprium
+            <lb ed="#V" n="87"/>susceptoris non esse respondere nomen
+            infan<lb ed="#V" n="88" break="no"/>tis, &amp; quando quaeritur an credat in Deum
+            pa<lb ed="#V" n="89" break="no"/>trem &amp;c. respondere, Credo. Alij enim id facere
+            <lb ed="#V" n="90"/>possunt, &amp; faciunt. Tametsi congruum sit, &amp;
+            de<lb ed="#V" n="91" break="no"/>cens, vt ipse idem, qui susceptor institutus est,
+            <lb ed="#V" n="92"/>puerum ad catechismum teneat, illamque; fidei
+            <lb ed="#V" n="93"/>professionem nomine pueri faciat. Vt epim
+            Isido<lb ed="#V" n="94" break="no"/>rus lib. 2. de officijs ait. referturo; de consecra.
+            <lb ed="#V" n="95"/>d. 4 can. Paruuli. 1. Paruuli alio profitente
+            ba<lb ed="#V" n="96" break="no"/>ptizantur: quia adhuc loqui vel credere nesciunt.
+            <lb ed="#V" n="97"/>Et Aug. in enchiridio: quod refertur can.
+            Par<lb ed="#V" n="98" break="no"/>uuli. 3 ead. d. Paruuli, fideles recte vocantur, quia
+            <lb ed="#V" n="99"/>fidem per verha gestantium quodammodo
+            profi<lb ed="#V" n="100" break="no"/>tentur. At quando nullus esset susceptor, mater
+            <lb ed="#V" n="101"/>ecclesia (vt can. statim proximo docetur)os ma
+            <lb ed="#V" n="102"/>ternum paruulis praebet vt sacris misterijs
+            im<lb ed="#V" n="103" break="no"/>buantur.
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3394">
+            Atqui ex his rursus consequitur, quod
+            <lb ed="#V" n="104"/>quoniam baptismus fit priuatim in necessitate,
+            <lb ed="#V" n="105"/>illic contrahitur affinitas: non autem postmodum
+            <lb ed="#V" n="106"/>in catechismo, qui fit in ecclesia. Nam vt ait
+            glos<lb ed="#V" n="107" break="no"/>sa super can. In catechismo. de consec. dist. 4. &amp;
+            <lb ed="#V" n="108"/>D. Th. in 4 dist. 42. q. 1. arti. 2. compaternitas
+            <lb ed="#V" n="109"/>in catechismo contracta licet impediat
+            matri<lb ed="#V" n="110" break="no"/>monium contrahendum, quia nonnulla esset
+            cul<lb ed="#V" n="111" break="no"/>pa cum filia contrahere, non tamen dirimit
+            con<lb ed="#V" n="112" break="no"/>tractum. Quod si arguas. Sequeretur quod aliquis
+            <lb ed="#V" n="113"/>necessitate compulsus contra suam voluntatem
+            <lb ed="#V" n="114"/>contraheret affinitatem, vt fi pater pueri, vel
+            <lb ed="#V" n="115"/>alius in necessitate mortis baptizaret puerum,
+            <lb ed="#V" n="116"/>quod quidem ei non licet non facere. Consequens
+            <lb ed="#V" n="117"/>tamen videtur absurdum. Ad hoc respondet. S. Th.
+            <lb ed="#V" n="118"/>loco citato in a. ar. 1. 9 si baptismus antecedat
+            <lb ed="#V" n="119"/>matrimonium, contrahitur affinitas
+            omnimo<lb ed="#V" n="120" break="no"/>da, vt nec liceat contrahere, &amp; si contrahatur,
+            <lb ed="#V" n="121"/>sit dirimendum. Sed tamen fi matrimonium iam
+            <lb ed="#V" n="122"/>contractum est, tum quantum ad eius vsum
+            <lb ed="#V" n="123"/>nullum contrahitur impedimentum. Quare si
+            <lb ed="#V" n="124"/>pater vel mater baptizat in tali casu, reddere
+            <lb ed="#V" n="125"/>nihilominus potest, &amp; petere debitum. Et idem
+            <lb ed="#V" n="126"/>est, si ex ignorantia inuincibili fiat, vt si
+            mu<lb ed="#V" n="127" break="no"/>lier baptizaret filium, quem ignorat esse sui
+          </p>
+          <p xml:id="ddsliv-a29c89-d1e3449">
+            <lb ed="#V" n="128"/>coniugis
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,1675 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 29, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 29, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="66-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b28qgy"><!-- l4d29q2 -->
+        <head xml:id="ddsliv-b28qgy-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b28qgy-Hd1e103" type="question-title">De consensu conditionato</head>
+        <p xml:id="ddsliv-b28qgy-d1e106">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="60"/>DE
+          CONSENS<lb ed="#V" n="61" break="no"/>conditionato.
+          <lb ed="#V" n="62"/>QVAESTIO II.
+        </p>
+        <div xml:id="ddsliv-b28qgy-Dd1e117">
+          <head xml:id="ddsliv-b28qgy-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b28qgy-Hd1e121" type="question-title">Utrum consensus conditionatus sit ad matrimonium per se sufficiens</head>
+          <p xml:id="ddsliv-b28qgy-d1e124">
+            <lb ed="#V" n="63"/>A RTICVLVS I.
+            <lb ed="#V" n="64"/>Vtrum consensus conditionatus sit ad
+            matri<lb ed="#V" n="65" break="no"/>monium per se sufficiens.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e133">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="initial"/> Rope ad coactum consensum
+            <lb ed="#V" n="67"/>accedit conditionatus: &amp; ideo
+            <lb ed="#V" n="68"/>similiter quaeritur, utrum
+            ali<lb ed="#V" n="69" break="no"/>quando per se sufficiat. Et
+            ar<lb ed="#V" n="70" break="no"/>guitur a parte negatiua.
+            Ma<lb ed="#V" n="71" break="no"/>trimonium exigit uerba
+            sim<lb ed="#V" n="72" break="no"/>pliciter consensum
+            exprimen<lb ed="#V" n="73" break="no"/>tia, quod autem sub conditione enunciatur, non
+            <lb ed="#V" n="74"/>simpliciter asseritur: ergo nunquam eiusmodi
+            <lb ed="#V" n="75"/>consensus sufficit. Secundo, quia uerba,
+            qui<lb ed="#V" n="76" break="no"/>bus matrimonium conciliatur, debent esse
+            cer<lb ed="#V" n="77" break="no"/>ta &amp; firma: adiecta uero conditio
+            incertitudi<lb ed="#V" n="78" break="no"/>nem quandam prae se fert.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e165">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium tamen est, quod cum alii
+            con<lb ed="#V" n="80" break="no"/>tractus sub conditione celebrati impleta
+            con<lb ed="#V" n="81" break="no"/>ditione sint puri &amp; firmi: nil obstat quominus
+            <lb ed="#V" n="82"/>simili consensu contrahatur matrimonium.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e178">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Conditio impraesentiarum non usurpat pro
+            <lb ed="#V" n="84"/>rei qualitate quemadmodum dicimus alique
+            <lb ed="#V" n="85"/>esse seruilis liberae ve conditionis, sed pro illa,
+            <lb ed="#V" n="86"/>quae contractui apponi consueuit. Vnde
+            con<lb ed="#V" n="87" break="no"/>ditio i hoc signihcato est dispositionis:
+            sci<lb ed="#V" n="88" break="no"/>licet, actus uel contractus ex euentu incerto
+            <lb ed="#V" n="89"/>suspensio: ut si dicam, Ducam te in uxorem si
+            <lb ed="#V" n="90"/>tantum mihi aeris pondus in dotem
+            numera<lb ed="#V" n="91" break="no"/>ueris. Et solent iuris periti quatuor
+            contractuum<lb ed="#V" n="92" break="no"/>moderamina distinguere, quae sunt,
+            Demon<lb ed="#V" n="93" break="no"/>stratio, modus, causa, &amp; conditio. Quorum
+            fin<lb ed="#V" n="94" break="no"/>gula suas habent notulas. Demonstratio enim
+            <lb ed="#V" n="95"/>fit per relatiuum aut per nomen exprimens
+            <lb ed="#V" n="96"/>qualitatem, ut Duco Mariam, quae libera est,
+            <lb ed="#V" n="97"/>aut Duco istam uirginem. Sed modus
+            expri<lb ed="#V" n="98" break="no"/>mitur per coniunctionem, ut, Duco ducis
+            fi<lb ed="#V" n="99" break="no"/>liam, ut honoris mihi acces sio inde fiat. Et ad
+            <lb ed="#V" n="100"/>modum reducitur determinatio temporis, ut
+            <lb ed="#V" n="101"/>contraham tecum Dominica in albis, quando
+            <lb ed="#V" n="102"/>per ecclesiam licet nuptias celebrare. Causa
+            au<lb ed="#V" n="103" break="no"/>tem exprimitur per, quie, ut duco Cras si filiam:
+            <lb ed="#V" n="104"/>quia praediues est. Conditio uero exprimitur
+            <lb ed="#V" n="105"/>per, si, nisi, aut, cum, &amp; similia, ut
+            Contraham<lb ed="#V" n="106" break="no"/>tecum si dederis, uel cum dederis centum, uel,
+            <lb ed="#V" n="107"/>nisi pater renuerit. His praemissis ad
+            quaestio<lb ed="#V" n="108" break="no"/>nem tribus conclusionibus respondetur.
+            Pri<lb ed="#V" n="109" break="no"/>ma est. Tria reliqua moderamina, siue uera
+            <lb ed="#V" n="110"/>sint siue falsa, siue turpia siue honesta, aut
+            cu<lb ed="#V" n="111" break="no"/>iuscunque qualitatis, nihil ad matrimonisi
+            con<lb ed="#V" n="112" break="no"/>firmandum, uel infirmandum referunt, magis quam
+            <lb ed="#V" n="113"/>si non apponerentur, nisi formam conditionis
+            <lb ed="#V" n="114"/>induant. Exemplum. Si quis dicat, Accipio te,
+            <lb ed="#V" n="115"/>quae, uel, quia uenenum sterilitatis potasti,
+            ma<lb ed="#V" n="116" break="no"/>trimonium contrahit, siue potauerit illa siue
+            se<pb ed="#V" n="66-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cus, licet ejusmodi potatio fini matrimonii ob
+            <lb ed="#V" n="2"/>stet, quia non apponitur ut conditio. Imo
+            quan<lb ed="#V" n="3" break="no"/>uis dicat, quia scio te sterilitate procuraturam,
+            <lb ed="#V" n="4"/>uel pretio amicos recepturam. Et ratio est, quia
+            <lb ed="#V" n="5"/>illa non ceu conditione apponit, sed quia
+            uxo<lb ed="#V" n="6" break="no"/>rem sterilem, solum ut illecebris carnis accurrat,
+            <lb ed="#V" n="7"/>quaerit, uel quae illum quomodocunque
+            susten<lb ed="#V" n="8" break="no"/>tet, etiam turpi lutro.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e275">
+            Si autem diceret de
+            futu<lb ed="#V" n="9" break="no"/>ro, Contraho tecum, quae datura mihi es tantum
+            <lb ed="#V" n="10"/>dotis, illa iam uim habet conditionis, &amp; ideo
+            con<lb ed="#V" n="11" break="no"/>tractum suspendit quousque per implet ionem
+            <lb ed="#V" n="12"/>purificet. Et pariter si diceret, Accipio te, quae
+            <lb ed="#V" n="13"/>uenenum sterilitatis potabis, non esset securum
+            <lb ed="#V" n="14"/>matrimonium, quoniam uidetur habere formam
+            <lb ed="#V" n="15"/>conditionis contra eius finemtid est, si
+            potaue<lb ed="#V" n="16" break="no"/>ris. Quoniam si diceret quia dabis mihi tantam
+            <lb ed="#V" n="17"/>dotem, conditione uideretur apponere.
+            Quam<lb ed="#V" n="18" break="no"/>uis causales istae de suturo ambigux sint,
+            pos<lb ed="#V" n="19" break="no"/>sunt enim teterre uel conditionem uel
+            dunta<lb ed="#V" n="20" break="no"/>xat credulitatem proferentis. Et isto secundo
+            <lb ed="#V" n="21"/>modo nulla enus contractum uitiant
+            matri<lb ed="#V" n="22" break="no"/>monii-Et idem de demonstrationibus
+            sentien<lb ed="#V" n="23" break="no"/>dum. Eademque, ratione si diceret, Cont raho te
+            <lb ed="#V" n="24"/>cum, ut impedimenta generationis procures,
+            <lb ed="#V" n="25"/>anceps esset oratio.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e314">
+            Nam etsi coniunctio, ut,
+            <lb ed="#V" n="26"/>modum suapte significat one designet,
+            creber<lb ed="#V" n="27" break="no"/>rime tamen u im habet conditionis. Siniiliter fi
+            <lb ed="#V" n="28"/>quis dicat. Contraho tecum, quae libera es, uel
+            <lb ed="#V" n="29"/>quia libera es, illa non est mera demonstra-io,
+            <lb ed="#V" n="30"/>sed uim gerit erroris cauendi. Et ideo si erat
+            il<lb ed="#V" n="31" break="no"/>la mancipium, &amp; illud ille praesciuerat,
+            matri<lb ed="#V" n="32" break="no"/>monium tenet, si aute crediderat esse liberam,
+            <lb ed="#V" n="33"/>aullum est, non propter defectum
+            demonstra<lb ed="#V" n="34" break="no"/>tionis, sed propter errorem circa personam, qui
+            <lb ed="#V" n="35"/>matrimonium uitiat. Quare illa
+            demonstra<lb ed="#V" n="36" break="no"/>tionis adiectio suftragabitur proferenti, ut
+            cre<lb ed="#V" n="37" break="no"/>datur existimasse eam liberam, &amp; onus
+            proba<lb ed="#V" n="38" break="no"/>tionis transferetur in foeminam, quae probare
+            <lb ed="#V" n="39"/>tunc tenetur, eum sciuisse se esse ancillam.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e347">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio haec facili ratione probatur,
+            quo<lb ed="#V" n="41" break="no"/>niam illa, quae matrimonium uariant uel uitiant,
+            <lb ed="#V" n="42"/>debent ad substantiam seu uim contractus spe
+            <lb ed="#V" n="43"/>care: demonstratio autem &amp; modus &amp; causa
+            <lb ed="#V" n="44"/>ad uim contractus non spectant, sed ad causas,
+            <lb ed="#V" n="45"/>que contrahentes mouebant, uel ad opiniones
+            <lb ed="#V" n="46"/>rerum, quas conceperant.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e366">
+            Quocirca quamuis
+            <lb ed="#V" n="47"/>demonstratio aut causa sit falsa, nihil refert,
+            <lb ed="#V" n="48"/>ut quispiam dicat, Contraho tecum, quam pater
+            <lb ed="#V" n="49"/>mihi desponsauit, aut, quia parentobus nostris
+            <lb ed="#V" n="50"/>per placet, tunc quamuis falsum illud sit,
+            nihil<lb ed="#V" n="51" break="no"/>ominus matrimonium tenet. Falsa enim
+            demon<lb ed="#V" n="52" break="no"/>stratio minime legatum aut contractum uitiat.
+            <lb ed="#V" n="53"/>Lralsa fde condi. &amp; demonst. Ante
+            secun<lb ed="#V" n="54" break="no"/>dam uero conclusionem praenosse oportet
+            pluri<lb ed="#V" n="55" break="no"/>ma esse conditionum genera. Quaedam cnim
+            <lb ed="#V" n="56"/>sunt conditiones generales, quae licet non
+            ap<lb ed="#V" n="57" break="no"/>ponantur, intelliguntur: Vt Contraham tecum,
+            <lb ed="#V" n="58"/>si Deus uoluerit, aut si nos uiuos seruaueri.
+            <lb ed="#V" n="59"/>Aliae sunt particulares, sed tamen
+            contractui<lb ed="#V" n="60" break="no"/>matrimonu necessariae, ut si uir diceret
+            herma<lb ed="#V" n="61" break="no"/>phrodito, Contraham tecum si se xum
+            elege<lb ed="#V" n="62" break="no"/>ris foemininum, aut si mihi non fueris
+            consangui<lb ed="#V" n="63" break="no"/>nea: aut si diceret sarracenae. Contraham tecum
+            <lb ed="#V" n="64"/>a fidem Christi profiteri decreueris. Et
+            huius<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>modi omnes conditiones nil refert seu
+            appo<lb ed="#V" n="66" break="no"/>nantur seu taceantur, nam ex natura rei
+            cen<lb ed="#V" n="67" break="no"/>sentur apposit ae. Ex alios uero particularibus
+            <lb ed="#V" n="68"/>quaedam sunt aut necestariz in se, aut simplict
+            <lb ed="#V" n="69"/>ter impossibiles, ut si sol oriatur cras, aut si cae
+            <lb ed="#V" n="70"/>Ium digito tetigeris. Aliae uero sunt
+            continpen<lb ed="#V" n="71" break="no"/>tes. Atque iste sunt rursus bipertitae: quaedann.
+            <lb ed="#V" n="72"/>sunt contra substantiam matrimonii aut eius
+            <lb ed="#V" n="73"/>finem aut fidem, ut, Contraho tecum quousque
+            <lb ed="#V" n="74"/>aliam inuenero melioribus moribus praeditam,
+            <lb ed="#V" n="75"/>quod est contra matrimonii perperuitatem.
+            <lb ed="#V" n="76"/>Vel, Contraho tecu si sterilitatis causas
+            procu<lb ed="#V" n="77" break="no"/>raueris, quod est contra eius finem. Aut si
+            ali<lb ed="#V" n="78" break="no"/>quem admiseris, qui tecum adulteretut, quod est
+            <lb ed="#V" n="79"/>contra eius fide. Aliae uero sunt, quae mat
+            rimo<lb ed="#V" n="80" break="no"/>nio minime aduersantur: &amp; istarum quaedam sunt
+            <lb ed="#V" n="81"/>honeste, ut Contraho tecum si pater cousenserit,
+            <lb ed="#V" n="82"/>aut si dotem mihi dederis, uel si fueris uirgo.
+            <lb ed="#V" n="83"/>Aliae autem turpes, ut Contraho tecum si mihi
+            <lb ed="#V" n="84"/>fueris in furto uel homicidio perpetrando
+            ad<lb ed="#V" n="85" break="no"/>iutrix. At qui omnes istae apponi possunt aut
+            <lb ed="#V" n="86"/>uerbo de praesenti, contraho, duco, nubo: aut de
+            <lb ed="#V" n="87"/>futuro, contraham kc. Rursus
+            animaduer<lb ed="#V" n="88" break="no"/>tendum, qui matrimonium ipsum conditionem
+            <lb ed="#V" n="89"/>non admittit, ed eius consensus. Quod est
+            dice<lb ed="#V" n="90" break="no"/>re, quod consensus potest quidem ex conditione
+            <lb ed="#V" n="91"/>pendere, sed quandiu ille pendet, matrimonium
+            <lb ed="#V" n="92"/>nullom est, quippe cum absolutus purusque
+            de<lb ed="#V" n="93" break="no"/>beat esse contractus, atque adeo quousque
+            con<lb ed="#V" n="94" break="no"/>ditio purificetur, &amp; consensus fiat de praesenti
+            <lb ed="#V" n="95"/>purus, aut maritalis accedat copula: uigorem
+            <lb ed="#V" n="96"/>coniugii non habet. In calce demum
+            antmad<lb ed="#V" n="97" break="no"/>uertendum, quod nulla istarum conditionum,
+            ac<lb ed="#V" n="98" break="no"/>quam adfert momenti ad matrimomum
+            on<lb ed="#V" n="99" break="no"/>firmandum, uel infirmandum, nisi ambo
+            contra<lb ed="#V" n="100" break="no"/>hentes in illam conditionem consentiant, ita ut
+            <lb ed="#V" n="101"/>quam unus obrulit, alter accipiat. Sit ergo
+            se<lb ed="#V" n="102" break="no"/>cunda conclusio. Consensus de praesenti sub
+            con<lb ed="#V" n="103" break="no"/>ditione de praesenti, si illa tunc uel impleta ast
+            <lb ed="#V" n="104"/>uel adimpletur, per se absque alio consensu su fli
+            <lb ed="#V" n="105"/>cit ad matrimonium, quod ideo eodem momento
+            <lb ed="#V" n="106"/>perficitur: ut si Petrus dicat Mariae secum consen
+            <lb ed="#V" n="107"/>tienti, Contraho tecum si patri meo placuerit: id
+            <lb ed="#V" n="108"/>est: si iam modo placet. Conclusio est nemini
+            <lb ed="#V" n="109"/>dubia, quippe cuius ratio est liquida. Nil enim
+            <lb ed="#V" n="110"/>hinc, quod substantiam sacramenti attingat,
+            de<lb ed="#V" n="111" break="no"/>est, si modo personae sint legitimae, cum
+            inter<lb ed="#V" n="112" break="no"/>ueniat assensus mutuus de praesenti nullatenus
+            <lb ed="#V" n="113"/>ex futuro dependens, qui ideo eodem momento,
+            <lb ed="#V" n="114"/>quo exprimitur, uim suam obcinet: nam &amp; in aliis
+            <lb ed="#V" n="115"/>ciuilibus contract bus ita res habet. I. Institutio
+            <lb ed="#V" n="116"/>talis. H. de cond. insti. &amp;. l. cum ad praesens. ft. si cer.
+            <lb ed="#V" n="117"/>pet. ubi habet, quod si conditio est de praesentui aut
+            <lb ed="#V" n="118"/>de praeterito non su spendit contractum.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e526">
+            Vnde. I.
+            <lb ed="#V" n="119"/>Itaque. ff. eod. t cluditur, quod tunc potestate
+            con<lb ed="#V" n="120" break="no"/>ditionis obtinet cum in futurum confertur. Siue
+            <lb ed="#V" n="121"/>ro conditio non esset adimpleta, aut esset
+            matri<lb ed="#V" n="122" break="no"/>monio contraria, consensum irritaret. Et
+            intelligi<lb ed="#V" n="123" break="no"/>tur sic conclusio, quod etiam si contrahentes
+            assen<lb ed="#V" n="124" break="no"/>sionem parentum ignorent, imo quamuis credant
+            <lb ed="#V" n="125"/>eis displicere, si postmodum constiterit
+            paren<lb ed="#V" n="126" break="no"/>tibus tunc fuisse gratum, non opus est alio
+            con<lb ed="#V" n="127" break="no"/>sensu, sed matrimonium habendum est pro rato.
+            <lb ed="#V" n="128"/>Quinetiam satis est in uirtute eis placuisst: nem
+            <pb ed="#V" n="67-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>pe, si licet tunc essent dormientes cogitauerant
+            <lb ed="#V" n="2"/>tamen de illo matrimonio, &amp; placuerat eis.
+            <lb ed="#V" n="3"/>Quinimo fortasse licet de hoc nunquam cogitas
+            <lb ed="#V" n="4"/>sent si postea interrogati matrimonium
+            appro<lb ed="#V" n="5" break="no"/>baret, approbatio illa esset interpres uirtualis
+            <lb ed="#V" n="6"/>consensus praeteriti, uel saltem non displicuisse.
+            <lb ed="#V" n="7"/>Cum enim dicitur, si patri placueric, sensus
+            ui<lb ed="#V" n="8" break="no"/>detur si non fuerit dissentitus, &amp; sciens gratum
+            <lb ed="#V" n="9"/>habuerit. Attamen si tunc parentibus
+            displice<lb ed="#V" n="10" break="no"/>bat, quamuis postmodum scientibus placeat,
+            <lb ed="#V" n="11"/>matrimonium aullum est absque nouo
+            consen<lb ed="#V" n="12" break="no"/>su Nam conditio ad illud momentum
+            referen<lb ed="#V" n="13" break="no"/>da est, quo consensus de praesenti exprimitur.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e584">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Hinc colligitur, quod quamuis conditio uerbis
+            <lb ed="#V" n="15"/>de praesenti adiecta sit de futuro, si tamen est
+            ne<lb ed="#V" n="16" break="no"/>cessaria in se, ut si sol. oriatur cras, perinde sit
+            <lb ed="#V" n="17"/>solidum matrimonium, acsi conditio esset de
+            prae<lb ed="#V" n="18" break="no"/>senti. Assertio est S. Thomae dist. praesenti, arti.
+            <lb ed="#V" n="19"/>7quaestiuncula. j. quamuis glossa super cap. Per
+            <lb ed="#V" n="20"/>tuas, de cond apposi. contrarium sentiat dicens,
+            <lb ed="#V" n="21"/>»etiam huiusmodi necessaria conditio
+            suspen<lb ed="#V" n="22" break="no"/>dit contractum, &amp; ideo si iste antequam sol oriat
+            <lb ed="#V" n="23"/>cras aliud matrimonium contraxerit de
+            praesen<lb ed="#V" n="24" break="no"/>ti, illud, inquit, est ualidum. Sed re uera glossa
+            <lb ed="#V" n="25"/>haec nulli est rationi cousentanea. Nam cum illa
+            <lb ed="#V" n="26"/>conditio sit iam in suis causis naturalibus
+            neces<lb ed="#V" n="27" break="no"/>saria, impleta censetur. Ad quod facit expresse
+            <lb ed="#V" n="28"/>1. Si pupillus. S. Qui sub conditione. ff. de noua
+            <lb ed="#V" n="29"/>tionibus Qui sub conditione stipulatur, quae
+            om<lb ed="#V" n="30" break="no"/>nino extitura est, pure uidet ltipulari. Et inst.
+            <lb ed="#V" n="31"/>de inutilib stipula. S. si impossibile. Et l.
+            Impes<lb ed="#V" n="32" break="no"/>sibilis. ff. de uerb. oblig. Si quis sub illa
+            condi<lb ed="#V" n="33" break="no"/>tione aliquid spondet, Si coelum digito non at
+            <lb ed="#V" n="34"/>tigero, pure facta obligatio intelligitur, quia
+            <lb ed="#V" n="35"/>conditio est necessaria. Secus si conditio
+            pone<lb ed="#V" n="36" break="no"/>retur ut modus, scilicet, contraho tecum inddiem
+            <lb ed="#V" n="37"/>uel pro die crastina sub solis ortum, tunc em
+            <lb ed="#V" n="38"/>conditio trahit consensum ad futurum, &amp; facit
+            <lb ed="#V" n="39"/>tantum sponsalia. Si uero talis perse necessaria
+            <lb ed="#V" n="40"/>conditio addatur uerbis de futuro, ut
+            contra<lb ed="#V" n="41" break="no"/>ham tecum si sol oriatur cras, aut si coelum circun
+            <lb ed="#V" n="42"/>feratur, eadem ratione ualebit pro sponsalibus
+            <lb ed="#V" n="43"/>acsi nulla esset adiecta conditio. Sed tamen non
+            <lb ed="#V" n="44"/>restringit ad contrahendum cras, quia non
+            appo<lb ed="#V" n="45" break="no"/>nitur tanquam determinat io teporis. Si autem
+            dice<lb ed="#V" n="46" break="no"/>re. Contraham tecum si pater meus moriatur,
+            <lb ed="#V" n="47"/>quamuis conditio sit necessaria, uidetur tamen
+            adie<lb ed="#V" n="48" break="no"/>cta, ut modus tanquam temporis determinatio, &amp;
+            <lb ed="#V" n="49"/>ideo non teneris contrahere usque ad patris
+            obi<lb ed="#V" n="50" break="no"/>tum. Sed si dicas de praesenti, Contraho tecum
+            <lb ed="#V" n="51"/>si pater meus sit moriturus, continuo tenet
+            ma<lb ed="#V" n="52" break="no"/>trimonium, quia conditio est necessaria, &amp; non
+            <lb ed="#V" n="53"/>ponitur ut designatio temporis. In his ergo &amp;
+            <lb ed="#V" n="54"/>similibus discernendis prudentia opus est.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e676">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Dum autem uerbis de praesenti adhibetur
+            ho<lb ed="#V" n="56" break="no"/>nesta conditio de futuro, dissidium est inter
+            iu<lb ed="#V" n="57" break="no"/>ris peritos &amp; theologos, utrum conditione ad
+            <lb ed="#V" n="58"/>impleta opus sit nouo consensu ad
+            confirman<lb ed="#V" n="59" break="no"/>dum matrimonium, an uero sufficiat ille
+            prae<lb ed="#V" n="60" break="no"/>cedens. Panor. siquidem cap. De illis. de conditio.
+            <lb ed="#V" n="61"/>apposi. &amp; Inno. 4. ac pene omnes tenent non
+            <lb ed="#V" n="62"/>opus esse consensu nouo, sed solo impletae
+            con<lb ed="#V" n="63" break="no"/>ditionis accessu;, nisi conditio substantiae
+            ma<lb ed="#V" n="64" break="no"/>trimonii sit contraria. Vt si quis alicui dicat,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Contraho tecum si pater consenserit, aut si
+            mi<lb ed="#V" n="66" break="no"/>hi talem dotem dederis, aiunt, impleta condi.
+            <lb ed="#V" n="67"/>tione sine nouo consensu matrimonium esse
+            <lb ed="#V" n="68"/>solidum, quia consensus est purificatus, ita ut
+            <lb ed="#V" n="69"/>si ad alia uota ille transierit, nulla sint prsus.
+            <lb ed="#V" n="70"/>Adstipulatur eis. Paluda. distin. praesenti. q. 2.
+            <lb ed="#V" n="71"/>art. 5. Est hic tamen per distinctionem cauendum,
+            <lb ed="#V" n="72"/>quod huiusmodi conditio de futuro adhibita
+            uer<lb ed="#V" n="73" break="no"/>bis de praesenti potest dupliciter apponi. Vno
+            <lb ed="#V" n="74"/>modo super illegitimam prohibitamq,
+            mate<lb ed="#V" n="75" break="no"/>riam, ut si cognati intra quartum gradum
+            contra<lb ed="#V" n="76" break="no"/>hant sub conditione, si papa dispensauerit. Et
+            <lb ed="#V" n="77"/>tunc alii est diuersa ratio.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e732">
+            Quare non omnes
+            prae<lb ed="#V" n="78" break="no"/>dicti canonum doctores de ista loquunt, ut
+            pau<lb ed="#V" n="79" break="no"/>lo post uidebimus. Sed dum super legitimam
+            ma<lb ed="#V" n="80" break="no"/>teriam cadit, ut in exemplo posito, si dotem
+            dede<lb ed="#V" n="81" break="no"/>ris, aut si pater consenserit. De quo ergo nobis
+            <lb ed="#V" n="82"/>primum agendum. Potissimum igitur
+            argumen<lb ed="#V" n="83" break="no"/>tum canonistae a similitudine aliorum contra
+            <lb ed="#V" n="84"/>tuum ciuilium ducunt. Dum enim quis aedes
+            <lb ed="#V" n="85"/>suas alteri sub hac conditione uendit, si alias ipse
+            <lb ed="#V" n="86"/>emerit, uel si rex consenserit, impleta
+            conditio<lb ed="#V" n="87" break="no"/>ne, non opus est alio contractu nec consensu, ut
+            <lb ed="#V" n="88"/>uenditio teneat, idem ergo de matrimonio
+            sen<lb ed="#V" n="89" break="no"/>tiendum. Sed nihilominus subiungitur tertia
+            <lb ed="#V" n="90"/>conclusio. Conditio de futuro adiecta uerbis de
+            <lb ed="#V" n="91"/>praesenti facit consensum in uirtute esse de
+            fu<lb ed="#V" n="92" break="no"/>turo ceu sponsaliorum, &amp; ideo adueniente
+            con<lb ed="#V" n="93" break="no"/>ditione non fit matrimonium nisi nouus
+            con<lb ed="#V" n="94" break="no"/>sensus de praesenti accedat. Conclusio est. S.
+            Tho<lb ed="#V" n="95" break="no"/>mae dist. praesenti. ar. 3. quaestiuncula. 3. &amp;
+            om<lb ed="#V" n="96" break="no"/>nium theologorum. Et re uera perspecta ratione
+            <lb ed="#V" n="97"/>nullatenus esse potest dubia. Ratio quippe est,
+            <lb ed="#V" n="98"/>quod conditio de futuro, facit consensum
+            expret<lb ed="#V" n="99" break="no"/>sum per uerba de praesenti esse pendentem de
+            <lb ed="#V" n="100"/>futuro, &amp; ideo ante complet am conditionem
+            <lb ed="#V" n="101"/>non est sufficiens, consensum autem pendere
+            <lb ed="#V" n="102"/>infuturum, in uirtute est esse de futuro, &amp; ideo
+            <lb ed="#V" n="103"/>optime ait s. Tho. quod conditio de futuro, licet
+            <lb ed="#V" n="104"/>adhibeatur uerbis de praesenti, perinde habet
+            <lb ed="#V" n="105"/>acsi adhibeatur uerbis de futuro, cum ergo ma
+            <lb ed="#V" n="106"/>trimoaium nullatenus nisi per consensum de
+            <lb ed="#V" n="107"/>praesenti, uel copula superueniente carnali
+            con<lb ed="#V" n="108" break="no"/>trahatur, lit ut per talem consensum, nec quando
+            <lb ed="#V" n="109"/>exprimitur conditio, nec quando impletur fiat
+            <lb ed="#V" n="110"/>matrimonium, atq. adeo opus sit alio nouo de
+            <lb ed="#V" n="111"/>praesenti. E- confirmatur ratio maxime
+            quate<lb ed="#V" n="112" break="no"/>nus matrimonium sacramentum est aliorum
+            sa<lb ed="#V" n="113" break="no"/>cramentorum exemplo, nullum enim sub
+            con<lb ed="#V" n="114" break="no"/>ditione quippiam ualet, ut si quis diceret, Ego te
+            <lb ed="#V" n="115"/>baptizo, aut confirmo, aut absoluo si
+            ieiunaue<lb ed="#V" n="116" break="no"/>ris, aut psalmos recuaueris, aut si praelatus ra
+            <lb ed="#V" n="117"/>tum habuerit, neque uero ualere incipit dum
+            <lb ed="#V" n="118"/>conditio impletur, nam in sacramentis locum
+            <lb ed="#V" n="119"/>non habet ratihabitio. Quod si contra
+            ar<lb ed="#V" n="120" break="no"/>guas. Si quis dicat foeminae. Contraho tecum
+            <lb ed="#V" n="121"/>si tu consenseris, ille consensus pendet de
+            futu<lb ed="#V" n="122" break="no"/>ro consensu alterius, &amp; tamen ipsa
+            consentien<lb ed="#V" n="123" break="no"/>te non est necessarius in uiro alius nouus.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e834">
+            Re<lb ed="#V" n="124" break="no"/>spondetur, quod consensus ille in uirtute
+            continua<lb ed="#V" n="125" break="no"/>tur, donec hat mutuus adueniente alterius
+            con<lb ed="#V" n="126" break="no"/>sensu. Et ideo non est simile illi, qui pendet de
+            <lb ed="#V" n="127"/>futura conditione, aut de consensus alius tertii,
+            <lb ed="#V" n="128"/>puta, parentis &amp;c. Imbecille ergo &amp; nullus us
+            <pb ed="#V" n="67-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>goris est argumentum, quod ex aliis ciuilibus
+            <lb ed="#V" n="2"/>contractibus ad matrimonium a canonistis
+            ac<lb ed="#V" n="3" break="no"/>cersitur, nam in aliis iure praesunutur
+            consen<lb ed="#V" n="4" break="no"/>sum semper in uirtute durare, quousque
+            condi<lb ed="#V" n="5" break="no"/>tio superueniat. Et ideo licet ille fuerit de
+            futu<lb ed="#V" n="6" break="no"/>ro, implet a conditio confirmat contractum. Se
+            <lb ed="#V" n="7"/>cus uero in matrimonio, ubi necessarius est
+            con<lb ed="#V" n="8" break="no"/>sensus de praesenti.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e869">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Sed ecce aliud argumentum Paludani, Vbi
+            <lb ed="#V" n="10"/>D. Tho. ait, conditionem de futuro ad ectam
+            uer<lb ed="#V" n="11" break="no"/>bis de praetenti perinde habere acsi
+            apponere<lb ed="#V" n="12" break="no"/>tur uerbis de futuro, aut intelligit nunc quando
+            <lb ed="#V" n="13"/>profertur consensus, aut tunc quando
+            imple<lb ed="#V" n="14" break="no"/>tur conditio, non nunc, quia non sunt sponsalia,
+            <lb ed="#V" n="15"/>nam conditio in [futurum pendens ut impedit
+            <lb ed="#V" n="16"/>nunc matrimonium, ita &amp; sponsalia, nec tunc
+            <lb ed="#V" n="17"/>quando conditio impletur, nam tunc fit quidem
+            <lb ed="#V" n="18"/>matrimonium, ut in reliquis contractibus
+            con<lb ed="#V" n="19" break="no"/>tingit. Merito tamen Adrianus. q. 2. de
+            matrimo<lb ed="#V" n="20" break="no"/>nio reprehendit Paludanum, qui tam infirma
+            ra<lb ed="#V" n="21" break="no"/>tione suum Magistrum deseruit, Respondetur em
+            <lb ed="#V" n="22"/>ei, eiusmodi contractum uim habere sponsaliorum
+            <lb ed="#V" n="23"/>ab illo puncto, quo fuit consensus prolatus.
+            Si<lb ed="#V" n="24" break="no"/>militer enim ipse debet respondere in uerbis de
+            <lb ed="#V" n="25"/>futuro. Si enim quis dicat, Accipiam te si
+            dede<lb ed="#V" n="26" break="no"/>ris mihi talem dotem, quis neget oriri sponsalia?
+            <lb ed="#V" n="27"/>ergo conditio illa licet impediat tunc esse
+            ma<lb ed="#V" n="28" break="no"/>trimonium, non impedit esse sponsalia. Pari
+            mo<lb ed="#V" n="29" break="no"/>do quando dico, Accipio, si conditio sit de
+            futu<lb ed="#V" n="30" break="no"/>ro. Et simili ratione impletio conditionis non
+            <lb ed="#V" n="31"/>sufficit ad matrimonium sine consensu nouo
+            <lb ed="#V" n="32"/>de praesenti. Et confirmat urgentissime eadem
+            <lb ed="#V" n="33"/>sententia. Iste contractus, Accipio te si hoc
+            de<lb ed="#V" n="34" break="no"/>deris, uim illico habet obligandi sub conditione,
+            <lb ed="#V" n="35"/>&amp; non in ratione matrimonii, ut contraria
+            opi<lb ed="#V" n="36" break="no"/>nio fatetur, nam si ante completam conditionem, ille
+            <lb ed="#V" n="37"/>uoluerit a contractu reslire &amp; aliam ducere, ille
+            <lb ed="#V" n="38"/>secundus contractus erit uerum matrimonium,
+            <lb ed="#V" n="39"/>ergo obligat in uirtute duntaxat sponsaliorum,
+            <lb ed="#V" n="40"/>atque adeo adueniente conditione non erit
+            am<lb ed="#V" n="41" break="no"/>plius quam ceu sponsalia obligatorius. Et
+            corrobo<lb ed="#V" n="42" break="no"/>ratur ratio. Si eo iplo, quod conditio adimpletur,
+            <lb ed="#V" n="43"/>esset matrimonium, non opus esset ecclesiae
+            coa<lb ed="#V" n="44" break="no"/>ctione, ut qui sic pepigerunt, contraherent,
+            com<lb ed="#V" n="45" break="no"/>pellit autem eos ut contrahant, ergo non erat
+            <lb ed="#V" n="46"/>nisi sponsalia sub conditione obligantia. Sed
+            ar<lb ed="#V" n="47" break="no"/>guitur ad id praeterea ex cap. De illis, de condit.
+            <lb ed="#V" n="48"/>apposit. ubi ait Alexander, quod qui mulieri sic
+            <lb ed="#V" n="49"/>iurauit, Ego te in uxorem accipiam si tm mihi
+            <lb ed="#V" n="50"/>donaueris, non est postmodum reus periurii si
+            <lb ed="#V" n="51"/>nolentem soluere accipere renuerit, nisi uel
+            con<lb ed="#V" n="52" break="no"/>sensus de praesenti uel copula interuenerit,
+            er<lb ed="#V" n="53" break="no"/>go nisi ubi consensus de praesenti absolutus
+            in<lb ed="#V" n="54" break="no"/>teruenerit, matrimonium non est ualidum. Et est
+            ex<lb ed="#V" n="55" break="no"/>plicatio Vibani tertii in capit. Super co.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e974">
+            Qua<lb ed="#V" n="56" break="no"/>re mirandum est quomodo Canonistae hoc
+            <lb ed="#V" n="57"/>caput Vrbani sibi arbitrentur suffragari, cum
+            <lb ed="#V" n="58"/>significantius eis refragetur &amp; patrocinetur
+            <lb ed="#V" n="59"/>nobis, ut bene ait loco citato Adrianus. Cum
+            <lb ed="#V" n="60"/>enim illic Vrbanus decreuisser, eu, qui in
+            quan<lb ed="#V" n="61" break="no"/>dam mulierem consenserat, si pater suum
+            prae<lb ed="#V" n="62" break="no"/>staret assensum, antequam uoluntas patris ac
+            <lb ed="#V" n="63"/>cederet non esse cogendum, obiicit uerba
+            Ale<lb ed="#V" n="64" break="no"/>xandri, nisi consensus de praesenti intercedat,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>&amp; ait, illud non esse suae definit ioni aduertum
+            <lb ed="#V" n="66"/>quia iste, inquit, consensus [scilicet,
+            contraho<lb ed="#V" n="67" break="no"/>tecum, si pater meus consen serit ] non est de
+            prae<lb ed="#V" n="68" break="no"/>senti habendus, licet euidentius per uerba de
+            <lb ed="#V" n="69"/>praesenti exprimatur, quia in alieno arbitrio
+            <lb ed="#V" n="70"/>non habito, sed habendo consistit. Tam clare
+            <lb ed="#V" n="71"/>Papa quam nos loquitur. Et ca per tuas
+            liqui<lb ed="#V" n="72" break="no"/>do id etiam docet Innocen. 3. in illis, qui in
+            ma<lb ed="#V" n="73" break="no"/>trimonium consenserant si pater uel patruus
+            <lb ed="#V" n="74"/>in ipsum quoque consentirent, pronunciati
+            <lb ed="#V" n="75"/>enim fuissent tanquam non coniuges, nisi quia
+            <lb ed="#V" n="76"/>antea quam pater consentiret copulam
+            con<lb ed="#V" n="77" break="no"/>summarunt, per quam uisi sunt a conditione
+            <lb ed="#V" n="78"/>recessisse. Concluditur ergo, conditionem de
+            <lb ed="#V" n="79"/>futuro ueibis etiam de praesenti adiectam non
+            <lb ed="#V" n="80"/>facere, dum adimpletur matrimonium, sed
+            con<lb ed="#V" n="81" break="no"/>firmare sponsalia.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1036">
+            Quare si alter illorum ad
+            a<lb ed="#V" n="82" break="no"/>Iiud matrimonium transierit, illud erit ualidum.
+            <lb ed="#V" n="83"/>Certe nescio cur hutusmodi opiniones
+            circun<lb ed="#V" n="84" break="no"/>ferantur tanquam Canonistarum aut
+            Theolo<lb ed="#V" n="85" break="no"/>gorum. Deberent enim pensata ratione
+            per<lb ed="#V" n="86" break="no"/>pendi, &amp; non simplici assertione doctorum
+            <lb ed="#V" n="87"/>sustentari. Nouam autem dubitandi
+            ratio<lb ed="#V" n="88" break="no"/>nem nobis offert, quando conditio de futuro
+            <lb ed="#V" n="89"/>super illegitimam materiam fertur. Vt si quit
+            <lb ed="#V" n="90"/>cognato suo intra gradum prohibitum dicat,
+            <lb ed="#V" n="91"/>Contraho tecum si Papa dispensauerit.
+            Liqui<lb ed="#V" n="92" break="no"/>dum enim est ante dispensationem nullum
+            es<lb ed="#V" n="93" break="no"/>se matrimonium, sed tamen dispensatione
+            <lb ed="#V" n="94"/>concessa, non desunt qui autument absque
+            <lb ed="#V" n="95"/>nouo consensu esse matrimonium, ut Calderi.
+            <lb ed="#V" n="96"/>&amp; alii, quos Syluester, uerbo. Matrimonium
+            <lb ed="#V" n="97"/>3S. 9. inducit. Isti eodem argumento utuntur,
+            <lb ed="#V" n="98"/>quo superiores. Sed multo habet minus
+            ener<lb ed="#V" n="99" break="no"/>giae in ista materia, quam in alia.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1078">
+            Vnde idem
+            <lb ed="#V" n="100"/>Panor. &amp; Innoc. in cap. Super eo, licet in cap.
+            <lb ed="#V" n="101"/>De illis, ubi legitima est materia, censeant
+            ma<lb ed="#V" n="102" break="no"/>trimonium abique nouo consensu tenere, tamen
+            <lb ed="#V" n="103"/>ubi est illegitima, id negant. Et re uera non est
+            <lb ed="#V" n="104"/>cur haec pars negatiua sub opinione tenenda
+            <lb ed="#V" n="105"/>sit, cum sit prorsus certa. Nam praeter ratione
+            <lb ed="#V" n="106"/>nuperrime factam, quae sutsiciens est, existit
+            <lb ed="#V" n="107"/>alia hic noua eademque urgentior. Ad cuius
+            <lb ed="#V" n="108"/>intellectum notandum est documentum D.
+            <lb ed="#V" n="109"/>Thomae in 4. distin. 40. artic. 4. quod leges
+            Pon<lb ed="#V" n="110" break="no"/>tificum non referuntur ad praeterita, ut
+            senten<lb ed="#V" n="111" break="no"/>tia, sed ad futura. Si enim dum lex uigebat
+            pro<lb ed="#V" n="112" break="no"/>hibens matrimonia in quinto gradu, aliqui in
+            <lb ed="#V" n="113"/>in illo contraxissent, &amp; postmodum dum lex alia
+            <lb ed="#V" n="114"/>quɇ permisit contrahere in quinto,
+            superueni<lb ed="#V" n="115" break="no"/>ret, non ideo eorum matrimonium
+            confirma<lb ed="#V" n="116" break="no"/>tum censetur, nisi nouo contensu utentes
+            dispe<lb ed="#V" n="117" break="no"/>satione contraxissent, quia lex non
+            loqueba<lb ed="#V" n="118" break="no"/>tur nisi in posteru. Et uice uersa. Si modo
+            aede<lb ed="#V" n="119" break="no"/>retur lex prohibens quintum gradum,
+            matri<lb ed="#V" n="120" break="no"/>monium eorum, qui in illo contraxerunt, non
+            <lb ed="#V" n="121"/>dissoluitur. Regula est omnium doctorum
+            v<lb ed="#V" n="122" break="no"/>triusque scholae, scilicet, &amp; Thologorum &amp; Ie
+            <lb ed="#V" n="123"/>risconsultorum communi consensu
+            receptissi<lb ed="#V" n="124" break="no"/>ma. A fortiori ergo sic intelligendae sunt
+            dispem<lb ed="#V" n="125" break="no"/>fationes. Cum ergo Papa super matrimonio
+            <lb ed="#V" n="126"/>dispensat in gradu prohibito, solum intelligit
+            <lb ed="#V" n="127"/>Cid quod nonen ipsum dispensationis sonat)
+            <lb ed="#V" n="128"/>facultatem illis facere contrahendi, non autem
+            <pb ed="#V" n="68-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ratum habere quod sactum est: ergo si contra.
+            <lb ed="#V" n="2"/>here uolunt, nouo opus nabent
+            consensa-Con<lb ed="#V" n="3" break="no"/>sequentia quidem liquida est, sed minor e
+            iam<lb ed="#V" n="4" break="no"/>num confirmatur. Nam quod in se nullum fuit,
+            <lb ed="#V" n="5"/>fieri nequit ut ualidum tuerit: imo neque ex illo
+            <lb ed="#V" n="6"/>ulla potest oriri obligatio. l. Cum lex. ff. de
+            fi<lb ed="#V" n="7" break="no"/>deinssoribus. ut loco citato bene adnotauit Pa
+            <lb ed="#V" n="8"/>nor. consensus autem ille inter illegitimas
+            per<lb ed="#V" n="9" break="no"/>sonas nullus tuit: quia erat iure prohibitus:
+            er<lb ed="#V" n="10" break="no"/>go non potest pro raco haberi, ut ad
+            matrimo<lb ed="#V" n="11" break="no"/>uium sufficiat. Et arguitur explicatius.
+            Mite<lb ed="#V" n="12" break="no"/>ria legitima quemadmodum &amp; in aedificiis, ita
+            <lb ed="#V" n="13"/>&amp; in contrastibus praesupponitur formae:
+            er<lb ed="#V" n="14" break="no"/>go consentus super materiam illegitimam aut
+            <lb ed="#V" n="15"/>lus est, sed postquam fuerit per Papam
+            legiti<lb ed="#V" n="16" break="no"/>ma, opus est nouo consensu. Et tandem
+            argui<lb ed="#V" n="17" break="no"/>tur. Si sine nouo consensu uirtute prioris
+            fie<lb ed="#V" n="18" break="no"/>ret matrimonium, equeretur quod illi, si
+            Pa<lb ed="#V" n="19" break="no"/>pa illis inuitis dispensare uellet [ quod certe
+            <lb ed="#V" n="20"/>bona occurrente causa potest ] nequirent a
+            prio<lb ed="#V" n="21" break="no"/>ri pacto resilire, atque adeo posset Papa inter
+            <lb ed="#V" n="22"/>inuitos matrimonium constituere, quod nulla
+            <lb ed="#V" n="23"/>potest opinione aftirmari. Certe res est constan.
+            <lb ed="#V" n="24"/>tissima necessarium esse nouum com sensum post
+            <lb ed="#V" n="25"/>dispensationem.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1202">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit, quod quamuis ante
+            dispensatio<lb ed="#V" n="27" break="no"/>nem cognati sponsi per uerba de praesenti &amp; p
+            <lb ed="#V" n="28"/>copulam carnalem affectu marit ali
+            matrimo<lb ed="#V" n="29" break="no"/>nium consummauerint, &amp; proles susceperint,
+            <lb ed="#V" n="30"/>nullum est matrimonium, sed omnes sunt
+            for<lb ed="#V" n="31" break="no"/>nicationes, quousque post dispensationem
+            de<lb ed="#V" n="32" break="no"/>nuo de praesenti consenserint.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1221">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Quod autem maiorem offert ambiguit atem
+            <lb ed="#V" n="34"/>est, utri saltem eiusmodi contradus inter
+            co<lb ed="#V" n="35" break="no"/>gnatos sub conditione, si Papa dispensauerit,
+            <lb ed="#V" n="36"/>uim habeat sponsalioru, ita ut superueniente
+            <lb ed="#V" n="37"/>dispensatione teneantur contrahere. Est enim
+            <lb ed="#V" n="38"/>casus frequentis simo usu occurrens. Hoc
+            du<lb ed="#V" n="39" break="no"/>bium late disputat Adrianus in materia de
+            ma<lb ed="#V" n="40" break="no"/>trimonio quaest. 10. Et pluribus a parte
+            nega<lb ed="#V" n="41" break="no"/>tiua praemissis sustinet affirmatiuam.
+            Contra<lb ed="#V" n="42" break="no"/>rium uero: scilicet, nullam inde nasci
+            sponsa<lb ed="#V" n="43" break="no"/>liorum obligationem communis opinio
+            do<lb ed="#V" n="44" break="no"/>dorum asserit, in cap. citato. Super eo, ut Adria.
+            <lb ed="#V" n="45"/>iple fatetur. Quae quidem opinio plurimum
+            <lb ed="#V" n="46"/>ciuilibus legibus fulcitur, ut. I. Inter
+            stipulan<lb ed="#V" n="47" break="no"/>cem S. sacram. ff. de uerb. obliga. ubi stipulatio,
+            <lb ed="#V" n="48"/>quae fit de re sacra uel publica, uana reputat,
+            <lb ed="#V" n="49"/>etiam si profana fieri poesit &amp; priuata: quia
+            <lb ed="#V" n="50"/>dum fiebat stipu latio, res erat usibus sacris de
+            <lb ed="#V" n="51"/>dicata. Et idem habetur. l. continuus. S. cum quis.
+            <lb ed="#V" n="52"/>Ec. I. stipu ler. ff. eo. tit. habetur, quod si quis
+            sti<lb ed="#V" n="53" break="no"/>pulatur, ut id fiat, quod natura fieri non
+            conce<lb ed="#V" n="54" break="no"/>dit, obligatio non consistit. Et subditur ad
+            pro<lb ed="#V" n="55" break="no"/>positum, quod fi quis stipuletur de eo, quod leges
+            <lb ed="#V" n="56"/>fieri prohibent, cessat obligatio, ueluti si quis
+            <lb ed="#V" n="57"/>nupti arum sororem sibi aliquis stipuletur. Et
+            <lb ed="#V" n="58"/>additur, quanquam etiam si non sit perpetua cau
+            <lb ed="#V" n="59"/>so mmpedimenti, ut accidit in sorore adoptiua,
+            <lb ed="#V" n="60"/>quae licet fieri posset non adoptiua, tamen si quis sti
+            <lb ed="#V" n="61"/>putet ur cum illa dum est adoptiua, st ipulatio
+            <lb ed="#V" n="62"/>est nulla. Proxime certe ad rem nostram
+            atti<lb ed="#V" n="63" break="no"/>net haec lex. &amp; in. l. Idem Iulianus. S. fi. ff. de
+            le<lb ed="#V" n="64" break="no"/>gat. 1. scribitur, quod illa conditio, quae pendet
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ex uoluntate principis, censetur
+            impossibi<lb ed="#V" n="66" break="no"/>lis. &amp; Innoc. in cap. Pastoralis. de cau. poss. &amp;
+            <lb ed="#V" n="67"/>proprie. notat, quod quae sine dispensatione fieri
+            <lb ed="#V" n="68"/>non possunt, impossibilia a iure reputantur. Quo
+            <lb ed="#V" n="69"/>fit, ut conditio illa, si Papa dispensau erit,
+            impos<lb ed="#V" n="70" break="no"/>sibilis censeatur, quae hanetur pro non adiecta.
+            <lb ed="#V" n="71"/>Vnde cum sine illa contractus sponsaliorum
+            <lb ed="#V" n="72"/>nullus esset, fit ut nec ualeat cum illa.
+            Adria<lb ed="#V" n="73" break="no"/>nus uero censet conditione illam esse pos
+            sibi<lb ed="#V" n="74" break="no"/>lem. nam Papa non solum dispensare potest super
+            <lb ed="#V" n="75"/>matrimonio, uerum aliquando debet, ut si
+            pro<lb ed="#V" n="76" break="no"/>misit, uel in bonum publicum aliquid
+            retule<lb ed="#V" n="77" break="no"/>rit. Et ad iura allegata, ait, illas
+            stipulationes<lb ed="#V" n="78" break="no"/>rerumn sacrarum, proh bitarum &amp;
+            publicarum<lb ed="#V" n="79" break="no"/>quassare quando in ipso contractu
+            stipulatio<lb ed="#V" n="80" break="no"/>nis non exprimitur conditio uoluntatis
+            prin<lb ed="#V" n="81" break="no"/>cipis, qui potest super his dispensare. Quando
+            <lb ed="#V" n="82"/>uero totum ad eius uoluntatem refertur, tenet
+            <lb ed="#V" n="83"/>obligatio.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1337">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="indent"/> Re uera fateor rem esse ancipitem, &amp;
+            utrin<lb ed="#V" n="85" break="no"/>que ambiguam, facilius tamen in sententiam
+            <lb ed="#V" n="86"/>opinionis communis descenderim, quod nulla
+            <lb ed="#V" n="87"/>scilicet inde sponsaliorum obligatio oriatur.
+            <lb ed="#V" n="88"/>Et ratio una est illa, quam Panormit. inducit,
+            <lb ed="#V" n="89"/>ex. l. Cum lex. ff. de fideiussor. scilicet, quod ex
+            <lb ed="#V" n="90"/>facto iure improbato nulla nascatur
+            obliga<lb ed="#V" n="91" break="no"/>tio Aegra enim essent solutio dicentis, quod
+            le<lb ed="#V" n="92" break="no"/>ge solum improbatur matrimonium inter
+            co<lb ed="#V" n="93" break="no"/>gnaros, non tamen sponsaliorum
+            contractu<lb ed="#V" n="94" break="no"/>sub illa dispensationis conditione. Quoniam
+            <lb ed="#V" n="95"/>cum cognati lege sint exclusi a matrimonio
+            <lb ed="#V" n="96"/>tanquam indebit a materia, &amp; sponsalia sint
+            uin<lb ed="#V" n="97" break="no"/>culum &amp; obligatio matrimonii contrahendi,
+            <lb ed="#V" n="98"/>eadem ratione est inhabilis materia sponsalio
+            <lb ed="#V" n="99"/>rum, quousque materia fit legitima, iuxta. I.
+            <lb ed="#V" n="100"/>Oratio. f. de spon salib ubi habetur, quod lex,
+            <lb ed="#V" n="101"/>quae prohibet matrimonium, subin le prohibet
+            <lb ed="#V" n="102"/>sponsalia.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1382">
+            Et confirmatur ratio. Si sponsalia
+            <lb ed="#V" n="103"/>inter cognatos con raheretur sine
+            expressio<lb ed="#V" n="104" break="no"/>ne conditionis dispensationis, nullius uigoris
+            <lb ed="#V" n="105"/>esset contractus, ut Adrianus ipse fateturiergo
+            <lb ed="#V" n="106"/>quamuis apponatur ipsa conditto, nihil ualet.
+            <lb ed="#V" n="107"/>Probatur consequentia: quoniam licet in
+            prio<lb ed="#V" n="108" break="no"/>ri contractu nou explicetur conditio,
+            implici<lb ed="#V" n="109" break="no"/>te tamen iure ipso intelligieur: etusdem autem
+            <lb ed="#V" n="110"/>uigoris est implicita iuris conditio &amp;
+            explici<lb ed="#V" n="111" break="no"/>ta per contrahentem: ergo si posterior ualeret,
+            <lb ed="#V" n="112"/>prior ualeret: prior autem non ualet: ergo nec
+            <lb ed="#V" n="113"/>posterior.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1409">
+            Praeterea, certe conditio
+            dispensatio<lb ed="#V" n="114" break="no"/>nis in moralibus impo. sibilis reputatur: nam
+            <lb ed="#V" n="115"/>regula est, ut nunquam dispensatio fiat, &amp;
+            ra<lb ed="#V" n="116" break="no"/>tissima exceptio, ut non nisi urgentis sima de
+            <lb ed="#V" n="117"/>causa fiat: quare cum natura contractus, non
+            <lb ed="#V" n="118"/>debeat ex accidentibus, sed ex ipsis, quae per
+            <lb ed="#V" n="119"/>se insunt, iudicari, non debet talis contractus
+            <lb ed="#V" n="120"/>censeri sponsalia.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1427">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec demum arguitur. Affinitas
+            sponsa<lb ed="#V" n="122" break="no"/>libus superueniens illa dissoluit, ut cap. Veniens.
+            <lb ed="#V" n="123"/>de eo qui cogno. consang. uxor. &amp; cap. Super
+            <lb ed="#V" n="124"/>eo. de consang. &amp; aftinit. ut si sponsus cum
+            to<lb ed="#V" n="125" break="no"/>rore sponsae rem haberet: facilius autem est rei
+            <lb ed="#V" n="126"/>ortum impedire, quam existentem rescindere:
+            <lb ed="#V" n="127"/>ergo eadem afhnitas &amp; a fortiori
+            consangui<lb ed="#V" n="128" break="no"/>nitas praecedens sponsalia irrita facit, quacunque
+            <pb ed="#V" n="68-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>illa conditione fiant. Quod si cum
+            Adriano<lb ed="#V" n="2" break="no"/>responderis, aliquem subsequentem euentum
+            <lb ed="#V" n="3"/>uitare sponsalia praeterita, quae si praecederet,
+            <lb ed="#V" n="4"/>non impediret futura, ut si pote sponsalia
+            spon<lb ed="#V" n="5" break="no"/>sa fornicetur, aut lepram conttaxerit:
+            responde<lb ed="#V" n="6" break="no"/>tur, id contingere propterea quod si illi euctus
+            p<lb ed="#V" n="7" break="no"/>ces sissent, sponsus sua sponte illas maculas non
+            <lb ed="#V" n="8"/>repudiasset, quia non sunt iuris impedimenta,
+            <lb ed="#V" n="9"/>cognitionis uero impedimenta sunt iure
+            posi<lb ed="#V" n="10" break="no"/>ta, &amp; ideo si irritant sponsalia praeterita, certe
+            <lb ed="#V" n="11"/>a fortiori impediunt futura. Hanc ergo
+            opinio<lb ed="#V" n="12" break="no"/>nem licet non ni cessariam, multo tamen
+            pro<lb ed="#V" n="13" break="no"/>babiliorem existimauerim.
+            <lb ed="#V" n="14"/>Quo fit, ut non modo ante dispensationem
+            <lb ed="#V" n="15"/>obtentam [de hoc enim nulla est ambiguitas)
+            <lb ed="#V" n="16"/>uerum &amp; post, uterque possit a pacto illo
+            rece<lb ed="#V" n="17" break="no"/>dere.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1489">
+            Neque uero id tantum de consensu
+            alte<lb ed="#V" n="18" break="no"/>rius quia &amp; id certissimum est, sed altero etiam
+            <lb ed="#V" n="19"/>inuito &amp; reclamante. Imo quamuis contractus
+            <lb ed="#V" n="20"/>ille iuratus esset, si haec nostra communis opinio
+            ue<lb ed="#V" n="21" break="no"/>ra est, iuramentum non ligat, neque dispensat
+            io<lb ed="#V" n="22" break="no"/>ne indiget: quia super illicit am materiam latum
+            <lb ed="#V" n="23"/>est. Hoc tamen addider im temperamentum, quod
+            <lb ed="#V" n="24"/>licet eiusmodi contractus uim non obtineat
+            <lb ed="#V" n="25"/>sponsaliorum, qunque tamen ex quadam
+            hone<lb ed="#V" n="26" break="no"/>state oritur inde obligatio: nempe, dum
+            matrimo<lb ed="#V" n="27" break="no"/>nium illud inter cognatos ob aliquem bonum
+            <lb ed="#V" n="28"/>finem expediens est: &amp; dum expensae in
+            expe<lb ed="#V" n="29" break="no"/>ditione dispensationis amplae factae sunt.
+            Prae<lb ed="#V" n="30" break="no"/>sertim si sponsa se se permiserit spe illa
+            deflo<lb ed="#V" n="31" break="no"/>rari. Tametsi non solum talis concubitus
+            pec<lb ed="#V" n="32" break="no"/>catum sit graue, uerum &amp; oscula &amp; tactus, qui
+            <lb ed="#V" n="33"/>alias inter sponsos de praesenti licent: quia
+            o<lb ed="#V" n="34" break="no"/>mnia teruntur super indebitam materiam.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1528">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguis. Ergo sic pacisci inter cognatos
+            <lb ed="#V" n="36"/>semper peccatum erit? Respondetur, quod si
+            <lb ed="#V" n="37"/>paciscantur intendentes facere sponsalia,
+            pro<lb ed="#V" n="38" break="no"/>fecto ita secundum hanc opinionem
+            conceden<lb ed="#V" n="39" break="no"/>dum est: &amp; grauius peccatum erit si
+            iuramen<lb ed="#V" n="40" break="no"/>tum adhibeant: quia fertur in materiam
+            ueti<lb ed="#V" n="41" break="no"/>tam. Quanquam excommunicationem non
+            incur<lb ed="#V" n="42" break="no"/>rant, quoniam poenae sunt restringendae, &amp;
+            ex<lb ed="#V" n="43" break="no"/>communicatio iure non fertur, nisi in cos, qui
+            <lb ed="#V" n="44"/>en gradu prohibito matrimonin de facto
+            con<lb ed="#V" n="45" break="no"/>trahunt, cap. De muliere. de matri. contra.
+            con<lb ed="#V" n="46" break="no"/>tra interdi. ecclesiae. &amp; Clemen. unica. de
+            consan<lb ed="#V" n="47" break="no"/>gui. &amp; affinit. ubi nulla fit sponsaliorum mentio.
+            <lb ed="#V" n="48"/>Si uero non cogitent sponsalia facere, sed
+            obli<lb ed="#V" n="49" break="no"/>gare le ex honestate ne expensae incassum fiant,
+            <lb ed="#V" n="50"/>uel alia bona de causa, tunc nullum peccatum
+            <lb ed="#V" n="51"/>erit, etiam id iutare. Et in hoc sensa debent eius
+            <lb ed="#V" n="52"/>modi pacta semper iniri, ut euitentur peccata.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1571">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Postremum tame hic dubium sit reliquum,
+            <lb ed="#V" n="54"/>utrum si huiusmodi cognati post concessam a
+            <lb ed="#V" n="55"/>pontifice dispensutionem affectu coniugali
+            com<lb ed="#V" n="56" break="no"/>misceantur corporaliter, illud sit habendum pro
+            <lb ed="#V" n="57"/>matrimonio absque alio consensu, siue
+            dispen<lb ed="#V" n="58" break="no"/>sationis conces sionem ignorent, siue sciant.
+            Vi<lb ed="#V" n="59" break="no"/>detur enim matrimonium non conualescere:
+            <lb ed="#V" n="60"/>quoniam carnalis copula illud non perficit
+            ni<lb ed="#V" n="61" break="no"/>si sponsalia praecesserint: &amp; contractus ille, ut
+            <lb ed="#V" n="62"/>dictum est, non habebat sponsaliorum
+            uigo<lb ed="#V" n="63" break="no"/>rem. Nihilominus respondetur, illud esse
+            ma<lb ed="#V" n="64" break="no"/>crimonium, siue scientes siue ignorantes
+            dispen<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>sationem affectu coniugali coeant: quia
+            con<lb ed="#V" n="66" break="no"/>summata copula post sponfalia non ob id
+            tan<lb ed="#V" n="67" break="no"/>tum matrimonium componit quod sponsalia
+            <lb ed="#V" n="68"/>suerant, sed eo quod sponsalia testimonium sunt,
+            <lb ed="#V" n="69"/>quod affe cu maritali coierint. Et ideo quamuis
+            im<lb ed="#V" n="70" break="no"/>prae sentiat um ille contractus non fuerit
+            spon<lb ed="#V" n="71" break="no"/>falierum, nihilominus quia in animo habebant
+            <lb ed="#V" n="72"/>matrimonium, in illudque, licet uetitum,
+            consen<lb ed="#V" n="73" break="no"/>serant, quando postea sublato impedimento
+            <lb ed="#V" n="74"/>illo se afsectu commiscent, affectus ipse
+            habe<lb ed="#V" n="75" break="no"/>tur pro consensu. Igitur cognati, quale inierunt
+            <lb ed="#V" n="76"/>pactum, caueant se se mutuo cognoscere
+            tem<lb ed="#V" n="77" break="no"/>pore, quo speratur dispensatio: nam si
+            compet<lb ed="#V" n="78" break="no"/>tum sit post tempus conces sionis affectu
+            ma<lb ed="#V" n="79" break="no"/>ritali conuenisse, matrimonium retractare
+            ne<lb ed="#V" n="80" break="no"/>queunt.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1636">
+            Ad argumenta igitur in capite
+            quae<lb ed="#V" n="81" break="no"/>stionis proposita respondetur, optime
+            conclu<lb ed="#V" n="82" break="no"/>dere consensum ex conditione de suturo
+            pen<lb ed="#V" n="83" break="no"/>dentem neutiquam ad matrimonium
+            suffice<lb ed="#V" n="84" break="no"/>re. Si uero sit de praesenti, &amp; conditio de
+            tutu<lb ed="#V" n="85" break="no"/>ro nulla adhibeatur, quae illum pendentem
+            te<lb ed="#V" n="86" break="no"/>neat, ille certis simus est, &amp; simpliciter de
+            prae<lb ed="#V" n="87" break="no"/>senti, ac perinde ad matrimonium sufficiens,
+            <lb ed="#V" n="88"/>ut late monstrat um est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b28qgy-Dd1e1657">
+          <head xml:id="ddsliv-b28qgy-Hd1e1659">Articulus 2</head>
+          <head xml:id="ddsliv-b28qgy-Hd1e1661" type="question-title">Utrum conditio impossibilis matrimonium tollat</head>
+          <p xml:id="ddsliv-b28qgy-d1e1664">
+            <lb ed="#V" n="89"/>ARTICVLVS. II.
+            <lb ed="#V" n="90"/>Vtrum conditio imporsibilis matrimonium
+            <lb ed="#V" n="91"/>tollat.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1673">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="initial"/> E conditionibus generalibus,
+            <lb ed="#V" n="93"/>deque illis particularibus, quae
+            <lb ed="#V" n="94"/>licet non apponantur, uerbis
+            <lb ed="#V" n="95"/>ipsis contrahentium
+            subintel<lb ed="#V" n="96" break="no"/>liguntur, atque adeo de
+            neces<lb ed="#V" n="97" break="no"/>saria, per se satis dictum est.
+            <lb ed="#V" n="98"/>Ex raliquis autem alie sunt
+            <lb ed="#V" n="99"/>impossibiles, atque aliae contingentes. Arguit ergo
+            <lb ed="#V" n="100"/>de imposbili, quod matrimonium tollat.
+            Con<lb ed="#V" n="101" break="no"/>sensus per uerba exprimitur: qui autem dicit?
+            <lb ed="#V" n="102"/>Contraho uel contraham tecum, si digito
+            cae<lb ed="#V" n="103" break="no"/>Ium attigeris, nullum uidetur habere
+            consen<lb ed="#V" n="104" break="no"/>sum nisi sub illa conditione: ergo est
+            conditio<lb ed="#V" n="105" break="no"/>nalis, &amp; non de praesenti, atque adeo
+            matrimo<lb ed="#V" n="106" break="no"/>nium nec ligat nec ligare potest, cum conditio
+            im<lb ed="#V" n="107" break="no"/>pleri nequeat. Secundo arguitur. Qui uerba
+            <lb ed="#V" n="108"/>illa affirmando protert, uel ridiculus est, uel ri
+            <lb ed="#V" n="109"/>dens illa &amp; ioco profert: atque adeo non est ce
+            <lb ed="#V" n="110"/>sendus habere consensum magis quam si dolo
+            <lb ed="#V" n="111"/>ea proferret: ergo per illa, nullum matrimonium
+            <lb ed="#V" n="112"/>nectit, sicut neque ullum aliud sacramentum
+            su<lb ed="#V" n="113" break="no"/>stiperet. Tertio. Reliqui omnes contractus
+            ciui<lb ed="#V" n="114" break="no"/>les sub huiusmodi conditione initi quasi iure
+            <lb ed="#V" n="115"/>sunt irriti, Institu. de inut ilib. stipula. S. Si
+            im<lb ed="#V" n="116" break="no"/>possibilis. &amp;.!. Impossibilis. ff. de uerb.
+            obliga<lb ed="#V" n="117" break="no"/>sed maior libertas exigitur ad coniugium: ergo
+            <lb ed="#V" n="118"/>nec coniugalis contractus tenet.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1735">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est Greg. 9. cap. fina. de condit.
+            <lb ed="#V" n="120"/>apposit. dicens, impoosibiles conditiones in
+            fa<lb ed="#V" n="121" break="no"/>uorem matrimonii pro non adiectis haberi.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1746">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio est profecto iutel lectu non tacilis,
+            <lb ed="#V" n="123"/>ad cuius igitur enucleationem primum omnium
+            <lb ed="#V" n="124"/>illud perse pe supra positum hic etiam suppo
+            <pb ed="#V" n="69-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>nondum, quod in foro conscientiae apud Deum,
+            <lb ed="#V" n="2"/>upi non sit uerus consensus de praesenti, nullum
+            <lb ed="#V" n="3"/>coniungitur matrimonium, siue conditio
+            im<lb ed="#V" n="4" break="no"/>possibilis addatur, siue nulla, quamuis ecclesia in
+            <lb ed="#V" n="5"/>suo tribunali possit illud ex psumptione pro.
+            <lb ed="#V" n="6"/>aunciare ualidum. Hoc supposito ait Paluda.
+            <lb ed="#V" n="7"/>dist praesenti. q. 2. ar. 5. con. 5. hoc Gregorii de
+            <lb ed="#V" n="8"/>cretum satis esse mirabile, cum ille, qui talem
+            <lb ed="#V" n="9"/>conditionem apposuerit, deridere potius
+            uiden<lb ed="#V" n="10" break="no"/>tur, quam consentire, &amp; ideo non est consensisse
+            <lb ed="#V" n="11"/>prae sumendus, nam in toro conscientiae si
+            dice<lb ed="#V" n="12" break="no"/>ret confessario non consensisse, non
+            iudicare<lb ed="#V" n="13" break="no"/>tur matrimonium. Atque hoc quidem certiss i
+            <lb ed="#V" n="14"/>mum est, ut modo supposuimus. Sed hoc in
+            <lb ed="#V" n="15"/>Paludano mirabilius est, quod subdit, id non
+            <lb ed="#V" n="16"/>prae sumi matrimonium, sed esse contrahendum
+            <lb ed="#V" n="17"/>propter praeceptum ecclesiae. Ecclesia nanque
+            <lb ed="#V" n="18"/>nullum tale praeceptum illic ponit matrimonii
+            <lb ed="#V" n="19"/>contrahendi, quia, ut supra diximus, neminem,
+            <lb ed="#V" n="20"/>qui sus sponte non contrahit, cogere ad
+            con<lb ed="#V" n="21" break="no"/>trahendum iure ualet.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1806">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem ergo unica conclusione
+            re<lb ed="#V" n="23" break="no"/>spondetur. Matrimonium sub conditione
+            im<lb ed="#V" n="24" break="no"/>possibili contractum iudicio ecclesiae
+            praesu<lb ed="#V" n="25" break="no"/>mitur tale acsi nulla esset conditio apposita.
+            <lb ed="#V" n="26"/>Conclusio est praedicti decreti. Dicens enim
+            <lb ed="#V" n="27"/>Pontifex eiusniodi conditionem in fauorem
+            <lb ed="#V" n="28"/>matrimonii pro non adiecta haberi, prae lumen
+            <lb ed="#V" n="29"/>dum matrimonium iubet, acsi illa non esset
+            ap<lb ed="#V" n="30" break="no"/>posita conditio. Et pari ratione si conditio
+            il<lb ed="#V" n="31" break="no"/>la addatur uerbis de futuro. Contraham tecum,
+            <lb ed="#V" n="32"/>erunt sponsalia. Non autem est intelligendum
+            <lb ed="#V" n="33"/>quod condito impossibilis faciat matrimonium
+            <lb ed="#V" n="34"/>illud, quod sine illa nullum esset, sed quod ma
+            <lb ed="#V" n="35"/>set contractus in sua natura. Quare si quis
+            di<lb ed="#V" n="36" break="no"/>cat. Contraham tecus cras, si sol de caelo
+            ceci<lb ed="#V" n="37" break="no"/>derit, aut si digito caelum attiger is, tenetur
+            con<lb ed="#V" n="38" break="no"/>trahere cras. Vtimur enim nunc uerbi gratia
+            <lb ed="#V" n="39"/>exemplis communibus, quicquid de eorum sit
+            <lb ed="#V" n="40"/>ueritate quae iam examinabitur.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1851">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Sed profecto indigere conclusio uidetur ex
+            <lb ed="#V" n="42"/>positione, ne sit mirabilis, nam in re uera, ut
+            ia<lb ed="#V" n="43" break="no"/>cet, dura prima fronte apparet. Si enim quispiam
+            <lb ed="#V" n="44"/>Philosophus mulieri, quɇ ceu philosophiam se
+            <lb ed="#V" n="45"/>uane iactaret, astereret lunam esse in infimo orbe,
+            <lb ed="#V" n="46"/>&amp; illa contradente non esse nisi in secundo uel
+            <lb ed="#V" n="47"/>tertio, ille subinde diceret. Ego contraho tecum si
+            <lb ed="#V" n="48"/>Luna non fuerit in mfimo orbe. Profecto nemo
+            <lb ed="#V" n="49"/>posset praesumere, illum uoluisse matrimonium
+            <lb ed="#V" n="50"/>cum illa contrahere, quamuis conditio illa sit
+            <lb ed="#V" n="51"/>impossibilis, imo censeret quisque stupidam po
+            <lb ed="#V" n="52"/>rius inscitiam mulieris irridere uoluisse. An
+            <lb ed="#V" n="53"/>si contendenti astra esse animalia uiuentia,
+            dice<lb ed="#V" n="54" break="no"/>ret. Contraho tecum si astrum uixerit animali
+            <lb ed="#V" n="55"/>aut rationali uita. Et pari ratione si magicae
+            di<lb ed="#V" n="56" break="no"/>centi, se posse uolare, quis diceret. Contraho te
+            <lb ed="#V" n="57"/>cum si in turrim uel in caelum euolaueris,
+            re<lb ed="#V" n="58" break="no"/>uera non est cur prae sumeretur uoluisse contra
+            <lb ed="#V" n="59"/>gere, sed potius tam uoluisse subsannare.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1896">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Propterea nonnulli suspicantur in his
+            casi<lb ed="#V" n="61" break="no"/>bus posse ecclesiam de non matrimonto
+            matri<lb ed="#V" n="62" break="no"/>monium facere, sed profecto nullatenus opinio
+            <lb ed="#V" n="63"/>est audienda. Potest enim materiam inhabuem
+            <lb ed="#V" n="64"/>reddere matrimonio contrahendo, ut inter
+            co<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>gnatos, potest que in suo' tribunali secundum al
+            <lb ed="#V" n="66"/>Iegata &amp; probata hoc aut illud pronunciare
+            <lb ed="#V" n="67"/>esse matrimonium, aut esse tale. Ac uero illud,
+            <lb ed="#V" n="68"/>quod re uera matrimonium fuit facere ut non
+            <lb ed="#V" n="69"/>sit, aut quod matrimonium non fuit facere
+            <lb ed="#V" n="70"/>ut sit, re uera non ualet. Adria. in tracta. de ma
+            <lb ed="#V" n="71"/>uimonio. dubio. 7. alia uia incedit, nempe, que
+            <lb ed="#V" n="72"/>ubi contrahentes sciunt conditionem esse
+            im<lb ed="#V" n="73" break="no"/>possibilem, tunc non debet haberi pro non
+            <lb ed="#V" n="74"/>adiecta, quia cessat, inquit, causa prae sumendr
+            <lb ed="#V" n="75"/>uoluisse contrahere, imo censendi' sunt
+            tan<lb ed="#V" n="76" break="no"/>quam impossibile matrimon' um reputasse,
+            se<lb ed="#V" n="77" break="no"/>cus si putabant esse poss bilem, quia tunc pre
+            su<lb ed="#V" n="78" break="no"/>muntur se illaqueare uoluisse. Attamen
+            distin<lb ed="#V" n="79" break="no"/>ctio haec textui Gregorii minime consonat,
+            eo<lb ed="#V" n="80" break="no"/>dem enim tenore sit conditionem turpem haberi
+            <lb ed="#V" n="81"/>pro non adiecta, &amp; impossibilem, turpis
+            au<lb ed="#V" n="82" break="no"/>tem, etiam si sciatur esse turpis, habetur pro
+            <lb ed="#V" n="83"/>non adiecta, ergo &amp; impossibilis. Item quia
+            <lb ed="#V" n="84"/>quamuis existimarent conditionem esse
+            possi<lb ed="#V" n="85" break="no"/>bilem, non inde sumitur argumentum prae sum
+            <lb ed="#V" n="86"/>ptionis, quod habuerint absolutum con sensum,
+            <lb ed="#V" n="87"/>imo pendent em ex illa conditione, quam putabant
+            <lb ed="#V" n="88"/>esse possibilem, &amp; tamen Papa iubet habendam
+            <lb ed="#V" n="89"/>pro non adiecta.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e1966">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Profecto res sic in cortice aspecta
+            perple<lb ed="#V" n="91" break="no"/>xissima est, de qua fateor hactenus nihil me
+            <lb ed="#V" n="92"/>certi compertum legisse. Atque ob id Durand.
+            <lb ed="#V" n="93"/>in 3. senten dist. 39. q. 4. dicit, se non uidere
+            quo<lb ed="#V" n="94" break="no"/>modo contrahens sub conditione
+            impossibi<lb ed="#V" n="95" break="no"/>li praesumatur contraxisse, &amp; ideo relinquit
+            <lb ed="#V" n="96"/>peritioribus iudicandum. Et quod mirum mihi est,
+            <lb ed="#V" n="97"/>D. Tho. nec dist. praesenti, nec. 27. q. 2. de
+            sponsa<lb ed="#V" n="98" break="no"/>libus, de ista conditione impossibili meminit.
+            <lb ed="#V" n="99"/>Quare intellexisse uidetur nullam facul-atem hic
+            <lb ed="#V" n="100"/>re penitius inspecta latitare. Et quod etiam
+            no<lb ed="#V" n="101" break="no"/>tandum est. Pontifex, non subiecit exemplum de
+            il<lb ed="#V" n="102" break="no"/>la conditione impossibilis, si caelum digito
+            atti<lb ed="#V" n="103" break="no"/>geris, aut de aliis generis. Sed doctores ex iure
+            <lb ed="#V" n="104"/>ciuili legibus citatis &amp; aliis eade exempla
+            accer<lb ed="#V" n="105" break="no"/>sunt. Mens ergo Pontificis Maximi I si
+            pun<lb ed="#V" n="106" break="no"/>ctum forsan attigerim] per haec asserta
+            explica<lb ed="#V" n="107" break="no"/>tur. Primum, supponatur quod in conscientia ad
+            con<lb ed="#V" n="108" break="no"/>sensum intrinsecum spectandum est, nam si
+            fue<lb ed="#V" n="109" break="no"/>rit uere de praesenti. matrimonium, facit
+            siue<lb ed="#V" n="110" break="no"/>ro de futuro, sponsalia, sin minus, neutrum. At
+            <lb ed="#V" n="111"/>quantum ad prae sumptionem ecclesiae hoc
+            ma<lb ed="#V" n="112" break="no"/>xime notandum est, quod ex conditione
+            impossi<lb ed="#V" n="113" break="no"/>bili ecclesia non contendit sufficiens sumere
+            <lb ed="#V" n="114"/>praesumptionis indicium, sed aliunde. Et
+            mul<lb ed="#V" n="115" break="no"/>to minus intendit conditionem huiusmodi
+            ali<lb ed="#V" n="116" break="no"/>quid uariare circa matrimonium aut
+            sponsa<lb ed="#V" n="117" break="no"/>lia, id enim illa particula sonat, habeatur pro
+            <lb ed="#V" n="118"/>non adiecta. Hoc ergo duntaxat sapienter
+            Pa<lb ed="#V" n="119" break="no"/>pa definiuit, quod ubi per alias coniecturas
+            prae<lb ed="#V" n="120" break="no"/>lumitur adfuisse consensum uel de praesenti uel
+            <lb ed="#V" n="121"/>de futuro, perinde pronuncietur illud fuisse ma
+            <lb ed="#V" n="122"/>rrimoxium, aut sponsalia, acsi nulla fuisset
+            ad<lb ed="#V" n="123" break="no"/>iecta conditio, id est, neuter coniugum
+            tenea<lb ed="#V" n="124" break="no"/>tur illam implere, quia ad impossibile nemo
+            <lb ed="#V" n="125"/>obligatur. Quamuis nonnunquam etiam ex
+            na<lb ed="#V" n="126" break="no"/>tura ipsius impossibilis conditionis nat psum
+            <lb ed="#V" n="127"/>ptio, qualis tuerit ipse conseasus Neq. uero hoc
+            <lb ed="#V" n="128"/>quod conditio impossibilis habeatur per non ad.
+            <pb ed="#V" n="69-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>iecta, est singulare matrimonio, nam &amp; in
+            testa<lb ed="#V" n="2" break="no"/>mentorum legatis id mos obtinuit, ut habetur
+            <lb ed="#V" n="3"/>LObtinuit. ff. de condi. &amp; demonst. &amp; Instit. eo.
+            <lb ed="#V" n="4"/>tit. &amp; Instit. de haere. insti. 6. Impossibilis.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2067">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> secundo ad huius maiorem
+            elucidationem<lb ed="#V" n="6" break="no"/>animaduertendum, huiusmodi impossibiles
+            con<lb ed="#V" n="7" break="no"/>ditiones esse in duplici genere, quaedam enim
+            <lb ed="#V" n="8"/>sunt ex se &amp; ratione obiecti impossibiles, nihil
+            <lb ed="#V" n="9"/>ad mores aut matrimonium attinetes, quae ideo
+            <lb ed="#V" n="10"/>nec appositz tanquam per alterum contrahentium
+            <lb ed="#V" n="11"/>adimplendx existimantur, ut illa, si coelum digito
+            <lb ed="#V" n="12"/>attigeris, &amp; aliae in exemplis positae. Aliae uero
+            <lb ed="#V" n="13"/>sunt ad mores lpectantes, &amp; tanquam
+            adimplen<lb ed="#V" n="14" break="no"/>dae positae, ut si quis diceret paunerculae
+            mulie<lb ed="#V" n="15" break="no"/>si. Contraham tecum si decem millia aureorum
+            <lb ed="#V" n="16"/>mihi in dotem numeraueris.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2098">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Ad propositum ergo ut descem damus, si quis
+            <lb ed="#V" n="18"/>in iudicium delatus tateatur se consensiste sub illa
+            <lb ed="#V" n="19"/>sonditione impossibili, de qua discept abatur, an
+            <lb ed="#V" n="20"/>esset uera, scilicet, si luna non est in infimo orbe,
+            <lb ed="#V" n="21"/>aut si uiuit uita animali, profecto non est
+            praesu<lb ed="#V" n="22" break="no"/>mendus matrimonium contraxisse, sed
+            dispu<lb ed="#V" n="23" break="no"/>tanti mulierculae illusisse. Si autem confiteatur
+            <lb ed="#V" n="24"/>dixisse. Contraho tecum si caelum digito
+            teti<lb ed="#V" n="25" break="no"/>geris, perpendendum aliunde est, uerum ne
+            ha<lb ed="#V" n="26" break="no"/>buerit consensum, nempe, quia per alia uerba
+            <lb ed="#V" n="27"/>aut facta illud coniicitur, &amp; tunc prae sumetur
+            <lb ed="#V" n="28"/>ioco conditionem adiecisse, atque adeo
+            matri<lb ed="#V" n="29" break="no"/>monium manere solidum. Et eodem modo si
+            <lb ed="#V" n="30"/>coniiciatur adiecisse conditionem per sraudem,
+            <lb ed="#V" n="31"/>ut si pollicebatur quis puellr matrimonium,
+            <lb ed="#V" n="32"/>si secum in rem ueneream consent iret, sed ut illa
+            <lb ed="#V" n="33"/>deciperet, adiecit, si caelum digito tetigeris, pro
+            <lb ed="#V" n="34"/>fecto tunc ad repellendam fraudem merito con
+            <lb ed="#V" n="35"/>pelletur in matrimonio perdonare. At uero si
+            <lb ed="#V" n="36"/>ex coniectucis perpendatur, aut ioco totum
+            <lb ed="#V" n="37"/>dixisse. Contraho tecum si caelum tetigeris, aut
+            <lb ed="#V" n="38"/>tanquam unum impossibile, profecto non est
+            <lb ed="#V" n="39"/>cur magis prae sumatur matrimonium
+            contra<lb ed="#V" n="40" break="no"/>xisse, quam si dixisset, si angelus fuerit, quod
+            <lb ed="#V" n="41"/>est contra substantiam matrimonii, aut quam
+            <lb ed="#V" n="42"/>si aliis contractibus dixisset, si tu mihi oculos,
+            <lb ed="#V" n="43"/>quos euulsos habeo, restitueris, dabo tibi
+            cen<lb ed="#V" n="44" break="no"/>tum millia aureorum, aut si caelum attigeris.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2162">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Per haec iudicandum in aliis moralibus
+            con<lb ed="#V" n="46" break="no"/>ditionibus, si puella, quae pauper uidetur, dicat
+            <lb ed="#V" n="47"/>se habere decem aut uiginti millia ducatorum
+            <lb ed="#V" n="48"/>&amp; iuuenis dicat. Contraho uel contraham
+            te<lb ed="#V" n="49" break="no"/>cum si tantum mihi dederis, &amp; non alias. Aut si
+            <lb ed="#V" n="50"/>mentita diceret, se trui maximo apud regem fa
+            <lb ed="#V" n="51"/>uere, &amp; iuuenis ei responderet. Contraham te
+            <lb ed="#V" n="52"/>cum si mihi feceris donari illustre castrum, aut
+            <lb ed="#V" n="53"/>marchionatum. Quamuis istae conditiones sint
+            <lb ed="#V" n="54"/>illi puellae impossibiles, tamen quia poterant,
+            <lb ed="#V" n="55"/>neque prorsus absque prudentia, credi possibiles,
+            <lb ed="#V" n="56"/>profecto non sunt habendo tanquam non
+            adie<lb ed="#V" n="57" break="no"/>cae, imo faciunt contractum pendulum, &amp; ideo
+            <lb ed="#V" n="58"/>si non adimplentur, non obligat. Si uero esset al
+            <lb ed="#V" n="59"/>chimica mulier, quae diceret se scire uerum
+            au<lb ed="#V" n="60" break="no"/>rum conflare ex cupro, &amp; alius dicat. Contra
+            <lb ed="#V" n="61"/>ho tecum si hoc cuprum fuerit a te in aurum
+            <lb ed="#V" n="62"/>uersum, te uera illa conditio sic erat
+            impossibi<lb ed="#V" n="63" break="no"/>lis, ut nisi ab ignarissimo homine non posset
+            <lb ed="#V" n="64"/>credi possibilis, &amp; ideo tunc ad alias
+            coniectu<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ras recurrendum est ut iudicetur interfuerit ne
+            <lb ed="#V" n="66"/>consensus, nec ne ut reputetur illud
+            matrimo<lb ed="#V" n="67" break="no"/>nium. Per haec exempla quisque poterit de
+            <lb ed="#V" n="68"/>aliis iudicare. Et in summa nos nihil aliud
+            con<lb ed="#V" n="69" break="no"/>stituere uolumus, quam quod sensus Pontiutis
+            <lb ed="#V" n="70"/>de conditione impossibili habenda pro non
+            adie<lb ed="#V" n="71" break="no"/>cta, non sit, quod eo pso sit iudicandum uerum
+            es<lb ed="#V" n="72" break="no"/>se matrimomu aut sponsalia, sed intentio eius
+            <lb ed="#V" n="73"/>fuit nudare contrastum ea conditione, ut si
+            <lb ed="#V" n="74"/>uel ex ipsa uel aliunde presumatur habuisse
+            uer<lb ed="#V" n="75" break="no"/>bum consensum, matcimonium habeatur pro
+            <lb ed="#V" n="76"/>rato, &amp; illa conditio neutrum obliget
+            contra<lb ed="#V" n="77" break="no"/>hentium. Hoc enim sonat, habeatur pro non
+            <lb ed="#V" n="78"/>adiecta, hoc est, perinde acsi apposita non esset,
+            <lb ed="#V" n="79"/>de sponsalibus aut matrimonio, iudicetur, nam
+            <lb ed="#V" n="80"/>idem est sensus de conditione turpi, quae non
+            <lb ed="#V" n="81"/>est contra substantiam matrimonii. Sensum enim
+            <lb ed="#V" n="82"/>hunc cterissimum ficta doctorum myfleria in
+            <lb ed="#V" n="83"/>angustias perplexitatis coniecerunt. Arg unen
+            <lb ed="#V" n="84"/>ta ergo per haec facile soluuntur. Qui enim
+            con<lb ed="#V" n="85" break="no"/>traxit sub conditione, si caelum digito attige.
+            <lb ed="#V" n="86"/>ris, nec prae sumendus est contraxisse, neque
+            ue<lb ed="#V" n="87" break="no"/>ro non contraxisie, sed altunde id iudicandum
+            <lb ed="#V" n="88"/>est. Quamuis &amp; ipsa conditto possit prae
+            sum<lb ed="#V" n="89" break="no"/>ptionem facere totum itrisorie dixisse. Et per
+            <lb ed="#V" n="90"/>haec ipsa secundum etiam argumentum solutum
+            <lb ed="#V" n="91"/>restat.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2269">
+            Ad tertium respondetur, quod sicut nec
+            con<lb ed="#V" n="92" break="no"/>tractus ciuiles per impossibilem coudition em
+            <lb ed="#V" n="93"/>nulli fiunt, ita nec matrimonium, ut ex positum
+            <lb ed="#V" n="94"/>est, nisi alius consensus prae sumatur, quam qui
+            <lb ed="#V" n="95"/>per conditionem exprimitur. Discrimen autem
+            <lb ed="#V" n="96"/>quod in fauore matrimonii subiicitur eo
+            per<lb ed="#V" n="97" break="no"/>tinet, ut si aliunde, &amp; etiam per ipsam
+            condi<lb ed="#V" n="98" break="no"/>tionem pr ae sumptio fiat ueri consensus,
+            condi<lb ed="#V" n="99" break="no"/>tio ipsa non magis obstet, quam si non fuisset
+            <lb ed="#V" n="100"/>adiecta, neque uero ad sui impletionem obliget.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b28qgy-Dd1e2293">
+          <head xml:id="ddsliv-b28qgy-Hd1e2295">Articulus 3</head>
+          <head xml:id="ddsliv-b28qgy-Hd1e2297" type="question-title">Utrum omnis et sola turpis conditio quae contraria est matrimonio ipsum tollat, honesta vero semper obliget</head>
+          <p xml:id="ddsliv-b28qgy-d1e2300">
+            <lb ed="#V" n="101"/>ARTICVLVS III.
+            <lb ed="#V" n="102"/>Vt omnis &amp; sola turpis conditio, quae
+            con<lb ed="#V" n="103" break="no"/>traria est matrimonio, ipsum tollat,
+            hone<lb ed="#V" n="104" break="no"/>sta uero semper obliget.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2311">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="initial"/> Nter contingentes conditiones
+            <lb ed="#V" n="106"/>aliae sunt turpes, alie uero
+            he<lb ed="#V" n="107" break="no"/>nestae. Et turpium aliquae sunt
+            <lb ed="#V" n="108"/>contra substantiam matrimonii
+            <lb ed="#V" n="109"/>ut contraho tecum si adulterium
+            <lb ed="#V" n="110"/>commiseris, atque aliae
+            imper<lb ed="#V" n="111" break="no"/>tes, ut Contraho tecum si furtum
+            <lb ed="#V" n="112"/>feceris, aut homicidium. Quarum priores
+            matrimo<lb ed="#V" n="113" break="no"/>nium tollere censentur, posteriorus uero
+            ha<lb ed="#V" n="114" break="no"/>beri pro non adiectis. Arguitur ergo quod non
+            om<lb ed="#V" n="115" break="no"/>nis illa, quae est prioris genens tollat
+            matri<lb ed="#V" n="116" break="no"/>monium. Maxime enim illa tolleret, quae in
+            exem<lb ed="#V" n="117" break="no"/>plo posita est, si adulterium commiseris, illa
+            ue<lb ed="#V" n="118" break="no"/>ro non uidetur substantiae matrimonii contra
+            <lb ed="#V" n="119"/>ria, nam ad eius finem &amp; fidem satis est, quod
+            de<lb ed="#V" n="120" break="no"/>bitum uiro reddat, quoties ab eo fuerit exactum,
+            <lb ed="#V" n="121"/>cui non repugnat, ut quando que commisceatut
+            <lb ed="#V" n="122"/>alteri, quare habenda esset pro non adiecta,
+            si<lb ed="#V" n="123" break="no"/>cut illa, ti furtum feceris, atque adeo non tolli
+            <lb ed="#V" n="124"/>matrimonium.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2358">
+            <pb ed="#V" n="70-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Si quis alteri dicat, Con
+            <lb ed="#V" n="2"/>traham tecum si mecum concubueris, illa est
+            <lb ed="#V" n="3"/>conditio turpis, quae non est contra substantiam
+            <lb ed="#V" n="4"/>matrimonui, &amp; tamen uidetur matrimontum
+            <lb ed="#V" n="5"/>tollere, ergo non sola illa, quae est contra
+            <lb ed="#V" n="6"/>substantiam matrimonii, illud tollit.
+            Proba<lb ed="#V" n="7" break="no"/>tur minor, quia si illud non auferret,
+            maxi<lb ed="#V" n="8" break="no"/>me quia haberetur pro non adiecta, hoc
+            ta<lb ed="#V" n="9" break="no"/>men uidetur falsum, nam s'aepe homines se sub
+            <lb ed="#V" n="10"/>illa conditione obligat, &amp; non al ter, nempe ut
+            <lb ed="#V" n="11"/>florem puellae explorent, quae est honesta
+            con<lb ed="#V" n="12" break="no"/>ditio, ergo uel contracturu suspendit quosque,
+            <lb ed="#V" n="13"/>ipsa impleat conditionem, vel quia illa non
+            te<lb ed="#V" n="14" break="no"/>netur implere contractum reddit nullum.
+            Ter<lb ed="#V" n="15" break="no"/>tio arguitur. Si quis cum al qua sub ista
+            condi<lb ed="#V" n="16" break="no"/>tione contrahat, si es virgo, est honesta
+            condi<lb ed="#V" n="17" break="no"/>tio, &amp; tamen non videtur obligare, quia est
+            im<lb ed="#V" n="18" break="no"/>possibile, nam corruptae impossibile est esse
+            vir<lb ed="#V" n="19" break="no"/>ginem, ergo non omnis honesta habenda est pro
+            <lb ed="#V" n="20"/>adiecta &amp; obligatoria.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2410">
+            In contrarium est
+            praedi<lb ed="#V" n="21" break="no"/>cta decretalis Gregorii noni capit. fina. de
+            con<lb ed="#V" n="22" break="no"/>dit. appos. ubi habetur quod conditiones, quae
+            <lb ed="#V" n="23"/>sunt contra substantiam matrimonii, illud tol
+            <lb ed="#V" n="24"/>Iunt, si uero sunt impertinentes, &amp; turpes vel
+            im<lb ed="#V" n="25" break="no"/>possibiles habentur pro non adiectis, &amp; contra
+            <lb ed="#V" n="26"/>qus matrimonii manet firmus, vt. capitulo de
+            <lb ed="#V" n="27"/>illis. approbantur conditiones honestae. Ad quae
+            <lb ed="#V" n="28"/>stionem tribus facillimis conclusionibus
+            respon<lb ed="#V" n="29" break="no"/>detur. Prima. Omnis conditio matrimonio con
+            <lb ed="#V" n="30"/>tratia ipsum tollit. Secunda autem, Si sit
+            imper<lb ed="#V" n="31" break="no"/>tinens, &amp; turpis vel impossibilis, habetur pro
+            <lb ed="#V" n="32"/>non adiecta. ambae sunt assertionis
+            praeallega<lb ed="#V" n="33" break="no"/>ti capitulo. Et quia tria sunt in matrimonio,
+            sci<lb ed="#V" n="34" break="no"/>licet, perpetuitas, finis, &amp; fides, cuicunque istorum
+            <lb ed="#V" n="35"/>obiiciatur conditio, matrimonium uitiat. Vc
+            <lb ed="#V" n="36"/>si quis dicat, Cont raho tecum usque ad mortem
+            <lb ed="#V" n="37"/>patris mei, nam tunc propter adempta
+            haere<lb ed="#V" n="38" break="no"/>dit atem aliam illustnorem inueniam, hic enim
+            <lb ed="#V" n="39"/>concubinatus potius, esset, ut cano. Solet. 32. qu.
+            <lb ed="#V" n="40"/>2. ait August. quam matrimonium. Aut,
+            contra<lb ed="#V" n="41" break="no"/>ho recum hac lege ut sterilitatis les operam, ut
+            <lb ed="#V" n="42"/>nunquam concipias, aut si adulteriorum lucris
+            <lb ed="#V" n="43"/>domum sustentauer it. Et ratio primae
+            conclusio<lb ed="#V" n="44" break="no"/>nis est claram, nam unumquodque per suum
+            <lb ed="#V" n="45"/>contrarium corrumpitur, cum ergo natura
+            con<lb ed="#V" n="46" break="no"/>sensus matrimonialis perpetuitate includat,
+            ge<lb ed="#V" n="47" break="no"/>nerationem &amp; fidem, qui sub contrariis
+            condi<lb ed="#V" n="48" break="no"/>tionibus ait se consentire, re uera non
+            consen<lb ed="#V" n="49" break="no"/>tit, imo suis ipse uerbis suum perimit extinguit
+            <lb ed="#V" n="50"/>que consensum. Ratio uero secundae est, quod
+            <lb ed="#V" n="51"/>cum nemo ad id, quod turpe est, obligetur, imo
+            <lb ed="#V" n="52"/>minus multo minus quam ad impossibile, vbi
+            <lb ed="#V" n="53"/>conditio turpis consensum matrimonialem non
+            <lb ed="#V" n="54"/>aufert, ille relinquitur solidus, &amp; ipsa fit uana &amp;
+            <lb ed="#V" n="55"/>futilis nullam uim habens obligandi.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2488">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Hanc tamen secundam conclusionem semper
+            <lb ed="#V" n="57"/>intelligito in publico ecclesiae foro, vbi
+            proce<lb ed="#V" n="58" break="no"/>ditur ex praesumptione. Nam si qui dixit,
+            Con<lb ed="#V" n="59" break="no"/>traho tecum si mihi ad furandum fueris socia,
+            <lb ed="#V" n="60"/>nullum alium habuit consensum nisi sub tali
+            <lb ed="#V" n="61"/>conditione, neque intellexit se aliter obligare
+            <lb ed="#V" n="62"/>re uera non fecit matrimonium, quamuis id prae
+            <lb ed="#V" n="63"/>sumatur fecisse. Quare uel debet plane postea
+            con<lb ed="#V" n="64" break="no"/>sentire, uel alium locum fugere, vbi non
+            com<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>pellatur. Si uero aftectu maritali postea
+            copuli<lb ed="#V" n="66" break="no"/>consummauerit, tunc tiet matrimomum.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2517">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> In prima autem conclusione generaliter
+            di<lb ed="#V" n="68" break="no"/>ximus conditionem contra subitantiam
+            matri<lb ed="#V" n="69" break="no"/>moniis absque restrictione ad turpes ] illud
+            tol<lb ed="#V" n="70" break="no"/>lere, nam etiam honesta, si contraria est, ipsum
+            <lb ed="#V" n="71"/>impedit secundum opinionem, quae communis
+            <lb ed="#V" n="72"/>doctorem est &amp; uera, quamuis Paludani aliter
+            <lb ed="#V" n="73"/>sentiat. Est enim dubtum, si quidam sub hac
+            <lb ed="#V" n="74"/>conditione &amp; lege contrahant, ut neuter alteri
+            <lb ed="#V" n="75"/>debitum unquam reddat, neque se carnaliter
+            co<lb ed="#V" n="76" break="no"/>gnoscant, uel si dicat uterque alteri, ontraho te
+            <lb ed="#V" n="77"/>cum si uoto te prius castitatis sic obstrinxeris,
+            <lb ed="#V" n="78"/>vt nunquam a me petas, neque mhi debitum
+            red<lb ed="#V" n="79" break="no"/>das, utrum matrimonium teneat. Apparet
+            <lb ed="#V" n="80"/>enim ex una parte matiimonium esse ualidum,
+            <lb ed="#V" n="81"/>quia conditio est honesta, &amp; possent forsan illi
+            <lb ed="#V" n="82"/>uere contrahere solum prop er
+            cohabitatio<lb ed="#V" n="83" break="no"/>nem &amp; alias neces situdines domesticas, a re
+            ta<lb ed="#V" n="84" break="no"/>men uxoria adhorrentes.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2560">
+            Item quia quod
+            con<lb ed="#V" n="85" break="no"/>tracto matrimonio accidere potest, non est illi
+            <lb ed="#V" n="86"/>contrarium, ut contrahatur, possunt autem
+            con<lb ed="#V" n="87" break="no"/>iuges antequain lecto conueniant, uotum
+            casti<lb ed="#V" n="88" break="no"/>tatis emittere, non obstante matrimonii
+            sub<lb ed="#V" n="89" break="no"/>stantia, vt Maria &amp; Ioseph fecerunt, ergo illa
+            <lb ed="#V" n="90"/>conditio apposita contractui quando fit', non
+            <lb ed="#V" n="91"/>censetur illi contraria, atque adeo nec
+            matrimo<lb ed="#V" n="92" break="no"/>nium uitiat. Hac ratione Paludanus
+            communi<lb ed="#V" n="93" break="no"/>tus distinctio. j0. q. 2. op: natur matrimonium sub
+            <lb ed="#V" n="94"/>illa conditione coatractum non uitiati, vbi non
+            <lb ed="#V" n="95"/>prorsus uidetur absque vlla probab. lit ate
+            locu<lb ed="#V" n="96" break="no"/>tus. Nihilominus contraria opinio est
+            commu<lb ed="#V" n="97" break="no"/>nis eademque vero similior, censens conditionem
+            <lb ed="#V" n="98"/>illam esse contrariam fini &amp; fidei matrimonii,
+            <lb ed="#V" n="99"/>fini, scilicet generationis, &amp; fidei, sibi inuicem
+            <lb ed="#V" n="100"/>debitum persolue idi. Ec ita ait Adria-in trac.
+            <lb ed="#V" n="101"/>de sponsalib. quaestio. 9. Imo &amp; D. Tho. dist. 28.
+            <lb ed="#V" n="102"/>art. 4. ad. j. dicit quod fi mulier dicat uiro,
+            Con<lb ed="#V" n="103" break="no"/>sensus matrimonialis, quia illa conditio nou
+            so<lb ed="#V" n="104" break="no"/>lum actui, uerum &amp; potestati contrariatur
+            car<lb ed="#V" n="105" break="no"/>nalis copulae. Et Ricardus ea. distin. ar. 2. quae. 4.
+            <lb ed="#V" n="106"/>idem ait nempe, quod per talem conditionem
+            nun<lb ed="#V" n="107" break="no"/>quam reddendi debitum, non solum
+            excludi<lb ed="#V" n="108" break="no"/>tur carnalis copula, uerum trans lat io corporum
+            <lb ed="#V" n="109"/>in alterius potestatem contra uinculum
+            coniu<lb ed="#V" n="110" break="no"/>gale. Quibus adtt ipulatur Bonauentura eadem
+            <lb ed="#V" n="111"/>18. distin. quaest. vltima.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2621">
+            Imo uero si tenorem
+            <lb ed="#V" n="112"/>citati cap. fina. de condit. apposit. inspicias,
+            con<lb ed="#V" n="113" break="no"/>sulto Pontifex dixit, conditiones contra
+            substan<lb ed="#V" n="114" break="no"/>tiam coniugii, ipsum priuare suo est ectu, non
+            re<lb ed="#V" n="115" break="no"/>stringendo ad turpes, quoniam &amp; honestae
+            pos<lb ed="#V" n="116" break="no"/>sunt esse contrariae. Adde quod si conditiom
+            il<lb ed="#V" n="117" break="no"/>la, si sterilitatem procuraueris, censetur
+            matri<lb ed="#V" n="118" break="no"/>monio contraria, eadem ratione matrimonio
+            <lb ed="#V" n="119"/>aduersatur &amp;c. haec, si nullo nos vnquam
+            am<lb ed="#V" n="120" break="no"/>plexu inuicem contungamus. Videtur enim illi
+            <lb ed="#V" n="121"/>naturae mat rimonu contraria, per quod fiunt duo
+            <lb ed="#V" n="122"/>in carne una.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2647">
+            <lb ed="#V" n="123"/><milestone ed="#V" unit="p" rend="indent"/> Verum est tamen fauores alterius
+            opinio<lb ed="#V" n="124" break="no"/>nis dicere posse, quod si mulier sic contraheret,
+            <lb ed="#V" n="125"/>Contraho tecum non tamen tradendo tibi
+            po<lb ed="#V" n="126" break="no"/>testatem mei corporis, aut ius vllum in metum
+            <lb ed="#V" n="127"/>corpus, non esset matrimonium, quia hoc est
+            <lb ed="#V" n="128"/>contrarium substantiae cius. Sed si dicat,
+            Con<pb ed="#V" n="70-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>traho tecum tradendo facultatem mei
+            corpo<lb ed="#V" n="2" break="no"/>ris tibi, hac tamen lege, ut iuri tuo per uotum
+            <lb ed="#V" n="3"/>castitatis renuncies, non esset contra
+            substan<lb ed="#V" n="4" break="no"/>tiam, nam potest quisque sicut post, ita &amp;
+            aute<lb ed="#V" n="5" break="no"/>renunciare iuri suo. Nihilominus quia facultas
+            <lb ed="#V" n="6"/>est propter usum, consonantius rationi est, ut
+            <lb ed="#V" n="7"/>qui alterum priuat usu, non ei simpliciter
+            facul<lb ed="#V" n="8" break="no"/>tatem conferat.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2684">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum respondetur
+            <lb ed="#V" n="10"/>quod licet conditio sit honesta, est tamen
+            sub<lb ed="#V" n="11" break="no"/>stantiae matrimonii aduersa, quia matrimonium
+            <lb ed="#V" n="12"/>non est uinculum cohabitationis cuiuscunque
+            <lb ed="#V" n="13"/>sed utendi se inuicem.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2698">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod licet illud uotum
+            <lb ed="#V" n="15"/>possit emitti post matrimonium contractum,
+            <lb ed="#V" n="16"/>trans lata scilicet potestate unius in alterum,
+            <lb ed="#V" n="17"/>quia possunt se sponte priuare usu matrimonii,
+            <lb ed="#V" n="18"/>nihilominus idem uotum est contrarium pactio
+            <lb ed="#V" n="19"/>ni contractus dum fit, si talis conditio exprima
+            <lb ed="#V" n="20"/>cur. Et ideo si beata uirgo illam Ioseph in
+            con<lb ed="#V" n="21" break="no"/>tractu matrimonii expressistet, non fuisset
+            ma<lb ed="#V" n="22" break="no"/>trimonium uerum, consensit enim explicite in
+            <lb ed="#V" n="23"/>matrimonium, sed implicite in copulam, ut
+            su<lb ed="#V" n="24" break="no"/>pra diximus &amp; dist. proxima repetemus.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2725">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Conditio honesta de
+            futu<lb ed="#V" n="26" break="no"/>ro, quae non est substantiae matrimonii
+            contra<lb ed="#V" n="27" break="no"/>ria, suspendit contractum, hoc est, facit illum
+            <lb ed="#V" n="28"/>obligatorium sub illa conditione, &amp; non alitec.
+            <lb ed="#V" n="29"/>Vt si quis dicat, Contraho tecum si hanc aut
+            <lb ed="#V" n="30"/>illam mihi dotem numeraue-is, aut si pater non
+            <lb ed="#V" n="31"/>senserit. Decreta sunt Alexandri capitu. De illis,
+            <lb ed="#V" n="32"/>&amp; Vrbani cap. Super eo, &amp; Innocentii capit. Per
+            <lb ed="#V" n="33"/>tuas, de conditionibus apposit. Et ratio est, quia
+            <lb ed="#V" n="34"/>consensus non aliter est iudicandus, quam
+            <lb ed="#V" n="35"/>exprimitur, cum ergo sub conditione
+            expri<lb ed="#V" n="36" break="no"/>matur, non obligat nisi sub illa, id uod
+            om<lb ed="#V" n="37" break="no"/>nibus etiam contractibus ciuilibus est
+            commu<lb ed="#V" n="38" break="no"/>ne. Dixerim, conditio de futuro, nam si est de
+            <lb ed="#V" n="39"/>praesenti &amp; adimpleta, contractum non
+            suspen<lb ed="#V" n="40" break="no"/>dit. Sed si est de futuro quamuis addatur uerbis
+            <lb ed="#V" n="41"/>de praesenti, perinde eum suspendit, acsi
+            addere<lb ed="#V" n="42" break="no"/>tur uerbis de futuro. Quare contractus nunquam
+            <lb ed="#V" n="43"/>erit nisi sponsaliorum. Haec enm omnia arti. 1.
+            <lb ed="#V" n="44"/>explicat a sunt.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2772">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Rogas autem. Quid si post quam filius
+            con<lb ed="#V" n="46" break="no"/>traxit sub illa conditione, si pater consenserit,
+            <lb ed="#V" n="47"/>pater prius dissentiat, &amp; postea conscientia, aut
+            <lb ed="#V" n="48"/>uice uersa. Facile respondetur, standum esse
+            prio<lb ed="#V" n="49" break="no"/>ri eius uoluntati. Si enim prius consenserit, satis
+            <lb ed="#V" n="50"/>est ad confirmandum sponsalia, licet postea
+            adis<lb ed="#V" n="51" break="no"/>serit. Et si prius dissenserit, satis est ad illa
+            diri<lb ed="#V" n="52" break="no"/>menda, licet postea consenserit, nisi nonus de in
+            <lb ed="#V" n="53"/>ceps adhibeatur sponsorum consensus.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2795">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Sed rursus sciendum, quod si post huiusmodi
+            <lb ed="#V" n="55"/>conditionales contractus sponsi consumment
+            co<lb ed="#V" n="56" break="no"/>pulam, tunc, perficitur matrimonium, licet non
+            <lb ed="#V" n="57"/>impleatur conditio, quia per illum
+            consumma<lb ed="#V" n="58" break="no"/>tionem uidentur a conditione disces sise. Casus.
+            <lb ed="#V" n="59"/>est praedictorum ca. De illis, &amp; Per tuas, ubi
+            mu<lb ed="#V" n="60" break="no"/>lier quae contraxerat dicens, Si pater
+            consense<lb ed="#V" n="61" break="no"/>rit, quia ante dissensum patris eommista est
+            ui<lb ed="#V" n="62" break="no"/>ro, compulsa est manere, secus si non
+            conuenis<lb ed="#V" n="63" break="no"/>sent nisi post dissensum patris, nam tunc iam et
+            <lb ed="#V" n="64"/>sent dirempta sponsalia. Intelligitur autem
+            ca<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>pitulum, matrimonium esse tunc praesumptum
+            <lb ed="#V" n="66"/>in foro ecclesiae, nam in foro conscientiae, si qui
+            <lb ed="#V" n="67"/>sub conditione contraxerat, non accedit
+            afle<lb ed="#V" n="68" break="no"/>ctu marit ali, sed fornicario, non discedit a
+            con<lb ed="#V" n="69" break="no"/>ditione, nec perficit matrimonium. Et idem est
+            <lb ed="#V" n="70"/>de dotis conditione in cap. De illis.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2837">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Contra hoc autem est argumentum, nam quam
+            <lb ed="#V" n="72"/>saepissime spousi ante solutam do tem
+            congre<lb ed="#V" n="73" break="no"/>diuntur, ergo tunc puella esset a dotis solutione
+            <lb ed="#V" n="74"/>absoluta. Sed respondetur, quod hoc fere semper
+            fie<lb ed="#V" n="75" break="no"/>ri solet post consensum de praesenti. Et quamuis
+            <lb ed="#V" n="76"/>sit de futuro, &amp; per copulam fiat de praesenti
+            <lb ed="#V" n="77"/>nihilominus mulier manet obligata per
+            publi<lb ed="#V" n="78" break="no"/>ca instrumenta, quae uim suam obtinent, &amp; quam
+            <lb ed="#V" n="79"/>quam nulla essent instrumenta, uerbalis
+            prons<lb ed="#V" n="80" break="no"/>sio eam obligat, neque uir matrimonium
+            consum<lb ed="#V" n="81" break="no"/>mat, nisi intellegens eam manere obligatam,
+            ni<lb ed="#V" n="82" break="no"/>si sponsus illam abfoluat.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2868">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Dubium autem ex his oritur non facile, utrum
+            <lb ed="#V" n="84"/>si quis sponsalia, cum puella conttaxerit sub
+            il<lb ed="#V" n="85" break="no"/>la conditione si fueris uirgo, illa conditio uim
+            <lb ed="#V" n="86"/>habeat suspendendi contractum, ut aliter non
+            <lb ed="#V" n="87"/>obliget, quam conditione impleta. Cum enim
+            <lb ed="#V" n="88"/>sit honesta obligatoria uidetur. Hostiensis
+            exi<lb ed="#V" n="89" break="no"/>stimat, illam haberi pro non adiacta, li
+            inuenia<lb ed="#V" n="90" break="no"/>tur corrupta, eo quod sit impossibilis, dicente
+            <lb ed="#V" n="91"/>Hieronymo, Non potest Deus suscitare
+            uirgi<lb ed="#V" n="92" break="no"/>nem post ruinam, id est, facere ut sit uirgo. At
+            <lb ed="#V" n="93"/>uero sententia haec bene uidetur non esse
+            phi<lb ed="#V" n="94" break="no"/>Iosophi, neque ullius est probabilitatis, ut bene
+            <lb ed="#V" n="95"/>ait Adria. de sponsalib q. 6. Nam conditio
+            im<lb ed="#V" n="96" break="no"/>possibilis, quae habetur pro non adiecta
+            intel<lb ed="#V" n="97" break="no"/>ligitur illa, quae genere suo ex obiecto est
+            im<lb ed="#V" n="98" break="no"/>possibilis, non tamen illa, quae in se possibile est
+            <lb ed="#V" n="99"/>sed per accidens, quia ad praeteritum non est
+            po<lb ed="#V" n="100" break="no"/>tentia facta est impossibilis. Si enim nunc quis
+            <lb ed="#V" n="101"/>mulier donaret centum ea conditione, si non
+            <lb ed="#V" n="102"/>fuerit fornicata, &amp; non aliter, certe si esset
+            forni<lb ed="#V" n="103" break="no"/>cata, non posset in conscientia donationem
+            reci<lb ed="#V" n="104" break="no"/>pere. Sic enim ciuiliter &amp; moraliter illud putatur
+            <lb ed="#V" n="105"/>possibile quos esie solet, licet per accidens sit
+            fa<lb ed="#V" n="106" break="no"/>ctum impossibile.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2924">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Sed aliter nihilominus ipse Hostien. arguit,
+            <lb ed="#V" n="108"/>quod habenda sit non adiecta, &amp; contractus
+            ma<lb ed="#V" n="109" break="no"/>neat purus, ex. l. Alio qui. ff. de contrahend.
+            em<lb ed="#V" n="110" break="no"/>ptione. ubi habetur, quod si quis emit
+            corrup<lb ed="#V" n="111" break="no"/>tam putans esse uirginem, emptio tenet, quia
+            er<lb ed="#V" n="112" break="no"/>ror non contingit in sexu, sed in qualitate. Et
+            <lb ed="#V" n="113"/>idem habetur. 29 q. 1. S. ad hoc. &amp;c. S Item, quod
+            <lb ed="#V" n="114"/>si quis duxit corruptam putans esse uirginem,
+            <lb ed="#V" n="115"/>matrimonium tenet.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e2947">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> His nihilominus non obstantibus notandum
+            <lb ed="#V" n="117"/>quod dupliciter potest apponi ista conditio.
+            <lb ed="#V" n="118"/>Vuo modo turpiter, id est, contraho tecum si
+            <lb ed="#V" n="119"/>tecum congressus te inuenero uirginem. Alio
+            <lb ed="#V" n="120"/>modo honeste, id est, si modo fueris uirgo, quod
+            <lb ed="#V" n="121"/>potest explorare per matronas. Et isto
+            secun<lb ed="#V" n="122" break="no"/>do modo crediderim conditionem esse
+            obliga<lb ed="#V" n="123" break="no"/>toriam, &amp; ideo nisi conditio sit impleta,
+            matri<lb ed="#V" n="124" break="no"/>monium non tenet. Sententia tuit ante nos
+            Pa<lb ed="#V" n="125" break="no"/>ludani praesente dist. q. 2. ar. 5. con. 4. &amp;
+            Adria<lb ed="#V" n="126" break="no"/>ni dubio. 6. de sponsalibus. Et ratio mea est,
+            <lb ed="#V" n="127"/>quia conditio est honestis sima. Et sunt quia
+            co<lb ed="#V" n="128" break="no"/>piosissima etiam dote numerata non contra
+            <pb ed="#V" n="71-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>herent cum corrupta. Imo posset uoto se uel
+            <lb ed="#V" n="2"/>iureiuran do ubstrinxisse non ducere corruptam,
+            <lb ed="#V" n="3"/>&amp; ideo si illa ipsum de hac re deciperet,
+            maxi<lb ed="#V" n="4" break="no"/>mam el miuriam irrogarct. Quin uero
+            addide<lb ed="#V" n="5" break="no"/>mm, quod licet cont raherent sponsalia per
+            con<lb ed="#V" n="6" break="no"/>ditionem de futuro, si te in toro incorruptam in
+            <lb ed="#V" n="7"/>uenero, &amp; tunc accederent ad illam non animo.
+            <lb ed="#V" n="8"/>maritali, sed fornicario ad explorandam
+            ueri<lb ed="#V" n="9" break="no"/>tatem, non teneretur in conscientia sponsalio
+            <lb ed="#V" n="10"/>rum cont ractui stare, quia conditio non fertur
+            <lb ed="#V" n="11"/>super turpem actum coeundi, sed super
+            hone<lb ed="#V" n="12" break="no"/>stam utrginitatis qualitatem. Et hoc doctore
+            <lb ed="#V" n="13"/>deberent animaduertere antequam dicerent,
+            <lb ed="#V" n="14"/>conditionem, si te inuenero uirginem, esse
+            tur<lb ed="#V" n="15" break="no"/>pem, nam potest res indagari alia uia quam per
+            <lb ed="#V" n="16"/>turpitudinem. Quare de per se conditio non
+            <lb ed="#V" n="17"/>est turpis. Sed accidit postes ut per turpem
+            con<lb ed="#V" n="18" break="no"/>gressum deprehendatur non esse uirgo. Fateor
+            <lb ed="#V" n="19"/>quidem quod in foro ecclesiae illud haberetur
+            <lb ed="#V" n="20"/>pro matrimonio, quia prae sumeretur ille a
+            con<lb ed="#V" n="21" break="no"/>ditione discessisse, secundum dist. c. Per tu¬s, &amp; il
+            <lb ed="#V" n="22"/>Iud consummasse. Sed secus est in conscientia.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3031">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Ad illad igitur argumentum Hostiensis, quod
+            <lb ed="#V" n="24"/>ex illis textibus induxit, respondetur, quod
+            debuis<lb ed="#V" n="25" break="no"/>set anmmaduertere quam longe error a
+            conditio<lb ed="#V" n="26" break="no"/>ne distet. Error enim est in intellectu, qui non
+            <lb ed="#V" n="27"/>apponitur contradui, &amp; ideo, ut dist. proxima
+            <lb ed="#V" n="28"/>uisur sonus, si non sit de substantia, sed de qua
+            <lb ed="#V" n="29"/>litate personae, matrimonium non uitiat.
+            Qua<lb ed="#V" n="30" break="no"/>re sicut contrahens cum aliqua putans patri
+            <lb ed="#V" n="31"/>suo placere, quamuis displiceat, uere contrahit,
+            <lb ed="#V" n="32"/>si quis contrahat cum muliere, quam putat
+            es<lb ed="#V" n="33" break="no"/>se uirginem, licet sit corrupta, ueluti si putasset
+            <lb ed="#V" n="34"/>esse pulchram, &amp; esset foedissima. At uero sicut
+            <lb ed="#V" n="35"/>dum quis contrahit sub conditione, ti patri
+            pla<lb ed="#V" n="36" break="no"/>cuerit, matrimonium non tenet nisi per
+            impletio<lb ed="#V" n="37" break="no"/>nem conditionis purificetur, ita si sua
+            conditio<lb ed="#V" n="38" break="no"/>ne uirginitatis contrahat, non erit purum &amp; ua
+            <lb ed="#V" n="39"/>Iidum nisi sit uirgo.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3071">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Subsequitur autem de conditione turpi.
+            Con<lb ed="#V" n="41" break="no"/>traho ecum si mecum concubueris. Nihil enim
+            <lb ed="#V" n="42"/>refert, post quam conditio iam est turpis, si
+            addi<lb ed="#V" n="43" break="no"/>derit, causa explorandae uirginitatis, aut
+            libidi<lb ed="#V" n="44" break="no"/>nis explendae. Et quidem doctores Canoniste
+            <lb ed="#V" n="45"/>non dubitant, sit ne contractus ualidus, quia hoc
+            <lb ed="#V" n="46"/>non dubitant, sed utrum sit statim
+            matrimo<lb ed="#V" n="47" break="no"/>nium, eo quod conditio habetur pro non
+            adie<lb ed="#V" n="48" break="no"/>cta, uel fit tantum contractus purus sponsaliorum.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3094">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Censent enim, ut Adrianus dub. 8. de
+            matri<lb ed="#V" n="50" break="no"/>monio refert, esse puta sponsalia acsi non esset
+            <lb ed="#V" n="51"/>appolit a conditio. Nam si intelligatur de
+            for<lb ed="#V" n="52" break="no"/>nicario coitu, habetur pro non adiecta, ut pro
+            <lb ed="#V" n="53"/>barum est. Suero de legitimo coniugali,
+            mul<lb ed="#V" n="54" break="no"/>to fortius sunt pura sponsali,, quia conditio illa
+            <lb ed="#V" n="55"/>est necessar la, id est, ex natura matrimonit
+            ex<lb ed="#V" n="56" break="no"/>titura. Quare neutro modo illa sponsalia sunt
+            <lb ed="#V" n="57"/>in futurum pendentia, sed illico sunt absoluta,
+            <lb ed="#V" n="58"/>&amp; per subsequentem copulam fiunt
+            matrimo<lb ed="#V" n="59" break="no"/>nium. Sententia est glossae capitu. 1. de sponsa
+            <lb ed="#V" n="60"/>duorum, &amp; quidem uera. Haec autem semper
+            <lb ed="#V" n="61"/>intelligenda sunt in foro contetioso, quod
+            pro<lb ed="#V" n="62" break="no"/>cedit ex praesumptione, &amp; quando ex aluis
+            con<lb ed="#V" n="63" break="no"/>iecturis intell gitur uoluisse contrahere
+            sponsa<lb ed="#V" n="64" break="no"/>lia, ut diximus de conditione impossibili, nam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>in conscientia si ille non habuit intentionem
+            <lb ed="#V" n="66"/>ullum faciendi matrimonialem contractum, sed
+            <lb ed="#V" n="67"/>potiundi puella, eamque tallendi, contractus ipse
+            <lb ed="#V" n="68"/>nullus est. Quin uero si erat lata disparitas,
+            <lb ed="#V" n="69"/>quia ipse erat illustris, &amp; foemina pauper,
+            non<lb ed="#V" n="70" break="no"/>est cur praesumantur sponsalia, mmo quod ille
+            tan<lb ed="#V" n="71" break="no"/>tum uolebat. Veneri satis facere. Conditio
+            enu<lb ed="#V" n="72" break="no"/>turpis ob id iudicatur non adiecta, quia nihil
+            <lb ed="#V" n="73"/>mutat de natura contractus. Quare aliunde
+            su<lb ed="#V" n="74" break="no"/>menda est praetumptio. Imo ex hac, si mecum
+            <lb ed="#V" n="75"/>coieris, potius sumitur coniectura, quod non
+            h<lb ed="#V" n="76" break="no"/>buerit contrahendi animum, sed potius
+            puellam<lb ed="#V" n="77" break="no"/>seducendi.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3164">
+            Item neque si conditio
+            intelligeba<lb ed="#V" n="78" break="no"/>tur coniummandi copulam maritalem, idcirco
+            <lb ed="#V" n="79"/>sequitur contractum illum fuisse purum
+            spon<lb ed="#V" n="80" break="no"/>saliorum, praesertim si additum esset, si statim
+            <lb ed="#V" n="81"/>mecum in coitum consenseris, nam legitimae
+            <lb ed="#V" n="82"/>sponsae etiam de praesenti inducie dantur
+            duo<lb ed="#V" n="83" break="no"/>rum mensium ad confummandam copulam,
+            <lb ed="#V" n="84"/>ut cap. Ex publico, de conuer s: coniunpa. Et ideo
+            <lb ed="#V" n="85"/>sponsus potuit deducere in pactum, ut illa re
+            <lb ed="#V" n="86"/>nunciaret illi iuri suo, atque adeo sponsalia erant
+            <lb ed="#V" n="87"/>pendentia, itaque si illa statim non implet
+            con<lb ed="#V" n="88" break="no"/>ditionem ille non manet obligatus. Igitur si
+            hu<lb ed="#V" n="89" break="no"/>iusmodi contractus superueniete copula
+            iudican<lb ed="#V" n="90" break="no"/>tur ab ecclesia uera matrimonia, causa est qui a
+            <lb ed="#V" n="91"/>prae sumuntur tunc sponsi ab illa conditione
+            di<lb ed="#V" n="92" break="no"/>scessisse secundum iura supra citat a. De illis,
+            <lb ed="#V" n="93"/>&amp; per tuas. Tandem, quod de uirginitatis
+            con<lb ed="#V" n="94" break="no"/>ditione diximus, quando honeste apponitur,
+            sci<lb ed="#V" n="95" break="no"/>licet, quod luspendit contractum, de aliis etiam
+            ho<lb ed="#V" n="96" break="no"/>nestis conditionibus quodammodo ad
+            perpe<lb ed="#V" n="97" break="no"/>tuitatem matrimonii pertinentibus &amp; ad
+            amo<lb ed="#V" n="98" break="no"/>rem iater coniuges conglutinandum, censendum
+            <lb ed="#V" n="99"/>est. Nempe si quis contraxit cum aliqua, quam
+            <lb ed="#V" n="100"/>non uidit, sub illa conditione, si non fuerit cae
+            <lb ed="#V" n="101"/>ca, aut muta, aut cocles, aut leprosa, uel aliqua
+            <lb ed="#V" n="102"/>insigni turpitudine deformata, profecto si
+            se<lb ed="#V" n="103" break="no"/>cus fit, matrimonium non tenet, etiam si fiat
+            <lb ed="#V" n="104"/>per uerbum de praesenti. Contraho. E- par ius
+            <lb ed="#V" n="105"/>est de sponsa respectu sponsi. Quare eadem est
+            <lb ed="#V" n="106"/>ratio si dixerit. Nubo tali si hanc aut illam de
+            <lb ed="#V" n="107"/>ctus est autem ad alendam uitam, aut si est
+            in<lb ed="#V" n="108" break="no"/>genuus uel ingenua, ut alia similia. Nam &amp;si
+            <lb ed="#V" n="109"/>conditiones illae iure expressr, si pater
+            consen<lb ed="#V" n="110" break="no"/>serit, aut si dotem dederis, propinquius ad
+            ni<lb ed="#V" n="111" break="no"/>turam matrimonii specteat, &amp; ideo iure
+            admit<lb ed="#V" n="112" break="no"/>tantur, nihilominus stae sunt etiam
+            conditio<lb ed="#V" n="113" break="no"/>nes cum honestae, tum ad perpetuitatem
+            co<lb ed="#V" n="114" break="no"/>habitationis &amp; generandi permultum
+            referen<lb ed="#V" n="115" break="no"/>tes, &amp; ideo nulla est causa cur non pariter
+            co<lb ed="#V" n="116" break="no"/>dem iure approbentur tanquam necessario
+            im<lb ed="#V" n="117" break="no"/>plendae. Secus si essent conditiones ad
+            matri<lb ed="#V" n="118" break="no"/>monii finem minus reterentes. Si enim quis
+            con<lb ed="#V" n="119" break="no"/>traheret cum aliqua absente hac conditione, si
+            <lb ed="#V" n="120"/>esset pulchra, aut bene morigeratas, quia istae
+            <lb ed="#V" n="121"/>qualitatis recipiunt magis &amp; minus, non sunt
+            <lb ed="#V" n="122"/>in foro ecclesiae admittendae tanquam
+            matrimo<lb ed="#V" n="123" break="no"/>nium uitiantes, maxime si de praesenti fuerit
+            <lb ed="#V" n="124"/>contradum, quia de sponsalibus non tantum
+            <lb ed="#V" n="125"/>imminet periculi si dissoluantur. At prudentia
+            <lb ed="#V" n="126"/>est prius per inquisitionem illas
+            deprehende<lb ed="#V" n="127" break="no"/>re, quae prudentia si defuerit, sponso
+            impute<lb ed="#V" n="128" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3277">
+            Imo uero dum contrahitur matrimoni
+            <pb ed="#V" n="71-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>de praesenti, nunquam est contrahendum cum
+            <lb ed="#V" n="2"/>conditione de praesenti praeter illam forsan, fi
+            <lb ed="#V" n="3"/>praeter conseuserit, nam multi inde scrupuli ob
+            <lb ed="#V" n="4"/>orirentur, qui conscientiam pungerent. Semper aut illud
+            <lb ed="#V" n="5"/>mente obseruetur qu diximus de foro
+            conscien<lb ed="#V" n="6" break="no"/>tiae, in quo sub quacunque futura conditione
+            con<lb ed="#V" n="7" break="no"/>sensus exprimatur, nunquam facit matrimonium
+            <lb ed="#V" n="8"/>quousque consensus sit de praesenti. Imo neq. eius
+            <lb ed="#V" n="9"/>impletio sat est, quousque talis habeat consensus.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3303">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> De hac autem negatiue contrahendi forma.
+            <lb ed="#V" n="11"/>Non aliam nisi te duca, &amp; similibus, nimium inter
+            <lb ed="#V" n="12"/>doctores nonnulos fit contentionis, ut est
+            uide<lb ed="#V" n="13" break="no"/>re apud Paluda. dist. 27. q. 1. &amp; apud Adrianum
+            <lb ed="#V" n="14"/>dubio. 12. de matrimonio, ubi multos iuris pe,
+            <lb ed="#V" n="15"/>ritos allegat. Sed res non est tanta disceptatione
+            <lb ed="#V" n="16"/>digna. Statuenda enim est hic regula, quod
+            nun<lb ed="#V" n="17" break="no"/>quam per putam negationem contractus
+            matrimo<lb ed="#V" n="18" break="no"/>nii uel sponsaliorum uim obtinet, sed per afarma
+            <lb ed="#V" n="19"/>tionem explicitam uel implicitam, eo quod ad
+            matri<lb ed="#V" n="20" break="no"/>monium requiritur consensus. Hoc supposito
+            ali<lb ed="#V" n="21" break="no"/>quae sunt formae manifestae, &amp; aliquae
+            ancipi<lb ed="#V" n="22" break="no"/>tes. Certum enim est per hanc orationem.
+            Nun<lb ed="#V" n="23" break="no"/>quam aliam a te uxorem ducam, nullum contractum
+            <lb ed="#V" n="24"/>fieri, neque obligationem oriri ducendi, hanc, quo
+            <lb ed="#V" n="25"/>uiam est mera negatio. Per oppositum, certum
+            <lb ed="#V" n="26"/>est per hanc orationem. Nou aliam, sed te ducam,
+            <lb ed="#V" n="27"/>fieri sponsaliorum contractum, quia, sed te, ex ce
+            <lb ed="#V" n="28"/>ptio est affirmatoria ducendi illam. Eade
+            ratio<lb ed="#V" n="29" break="no"/>ne si dicas. Nullam mulierem ducam praer er te, nam
+            <lb ed="#V" n="30"/>secundum dial. Nicos sensus est, non aliam
+            mu<lb ed="#V" n="31" break="no"/>lierem ducam te. Haec autem oratio. Nullam
+            mu<lb ed="#V" n="32" break="no"/>lierem ducam, nisi te, aequiuoca censetur, nam
+            po<lb ed="#V" n="33" break="no"/>test facere sensum exceptiuu, ut idem sit quod
+            <lb ed="#V" n="34"/>praeter te, qui ideo obligationem parit
+            contra<lb ed="#V" n="35" break="no"/>hendi. Sed nescio quid mysterii comminiscitur
+            <lb ed="#V" n="36"/>hic Adrianus de nomine, alia nempe, ut qui
+            di<lb ed="#V" n="37" break="no"/>xerit, non ducam mulierem nisi te, obligetur illam
+            du<lb ed="#V" n="38" break="no"/>cere ratione iam dicta. Sed si dicat, non ducam aliam
+            <lb ed="#V" n="39"/>mulierem nisi te, non obligetur propter
+            falsita<lb ed="#V" n="40" break="no"/>tem set undae exponentis. Exponitur enim,
+            in<lb ed="#V" n="41" break="no"/>quit, sic Non duce aliam mulierem a te, &amp; tu es
+            <lb ed="#V" n="42"/>alia mulier a te, &amp; ducam te. Sed profecto com
+            <lb ed="#V" n="43"/>mentit a est illa secunda exponens, satis enim est
+            <lb ed="#V" n="44"/>ueram esse, tu es mulier.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3382">
+            Quare idem est. Non du
+            <lb ed="#V" n="45"/>camaliam nisi te, &amp; non ducam mulierem, nisi te,
+            <lb ed="#V" n="46"/>Potest etiam, nisi, facere sensum conditionale, ut
+            <lb ed="#V" n="47"/>ide sit, quod si non duxero te, nullam ducim. Et haec
+            <lb ed="#V" n="48"/>1 certe mere negatiua est. Et ideo quando ponit,
+            <lb ed="#V" n="49"/>nisi, consulenda est in foro conscientiae intentio co
+            <lb ed="#V" n="50"/>trahetis quale habuerit. Et in foro contentioso
+            <lb ed="#V" n="51"/>aliunde est exploranda. Idem est de parncula,
+            <lb ed="#V" n="52"/>quam, ut nullam quam te ducam, aut non
+            contra<lb ed="#V" n="53" break="no"/>ham cum alia quam tecum, potest enim facere sen
+            <lb ed="#V" n="54"/>sumexceptiuum, &amp; plurimum condit ionalem.
+            Qua<lb ed="#V" n="55" break="no"/>re siquis dicat. Non uendam mea aedes, alii quam tibi,
+            <lb ed="#V" n="56"/>non obligatur uendere illi. Imo forsan facit
+            <lb ed="#V" n="57"/>hunc sensum. Non contraham cum alia a te, quae
+            <lb ed="#V" n="58"/>met a negatiua est. In huiusmodi autem
+            ambi<lb ed="#V" n="59" break="no"/>guitatibus si communis uerborum
+            intelligen<lb ed="#V" n="60" break="no"/>tia non liquet, iuxta tenorem capi. Ex literis.
+            <lb ed="#V" n="61"/>el. 1. de sponsali. tunc ex causis &amp; appendibus
+            <lb ed="#V" n="62"/>ueritas indaganda est, ut ait Hilarius, cap.
+            Intel<lb ed="#V" n="63" break="no"/>ligentia. de regu. tur. Primo argumento in
+            capi<lb ed="#V" n="64" break="no"/>te posito adducitur Angelus in summa, ut
+            ne<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>get conditionem illam, si adulterium
+            commise<lb ed="#V" n="66" break="no"/>ris, obitare fini matrimonii nisi addatur, &amp;
+            mi<lb ed="#V" n="67" break="no"/>hi non debitum non solueris. Haud tame satis
+            <lb ed="#V" n="68"/>inspexit coniugalem fidem utrunque includere,
+            <lb ed="#V" n="69"/>scilicet, &amp; coniugi debitum reddere, &amp; cum
+            nul<lb ed="#V" n="70" break="no"/>lo alio commisceri. Vtrumque enim ambit
+            admoni<lb ed="#V" n="71" break="no"/>tio Pauli. Vir non habet potestatem corporis
+            <lb ed="#V" n="72"/>sui, sed uxor, neque uxor sui, sed uir. Et ideo illa
+            <lb ed="#V" n="73"/>sola conditio, si adulcer ium commiseris, a
+            duers<lb ed="#V" n="74" break="no"/>est fidei matrimonii, atque adeo illud tollit.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3451">
+            <lb ed="#V" n="75"/>Ad secundum, de illa conditione, si mecum
+            <lb ed="#V" n="76"/>concubueris, satis dictum est, &amp; sub compendio
+            <lb ed="#V" n="77"/>&amp; dicitur, quod si quis non habuit consensum
+            <lb ed="#V" n="78"/>nisi sub illa conditione, in conscientia non fit
+            <lb ed="#V" n="79"/>matrimonium nec sponsalia. Imo uero in foro
+            <lb ed="#V" n="80"/>exteriori si non esset alia coniectura ad
+            praesu<lb ed="#V" n="81" break="no"/>mendum consensum, profecto illa conditio
+            po<lb ed="#V" n="82" break="no"/>tius admonet nullum fuisse consensum
+            contra<lb ed="#V" n="83" break="no"/>hendi, sed decipiendi. Quare sensus canonis,
+            <lb ed="#V" n="84"/>quod illa est habenda pro non adiecta, non est
+            <lb ed="#V" n="85"/>quod per illam iudicandum sit fuisse
+            matrimo<lb ed="#V" n="86" break="no"/>nium, sed quod illa sec lu sa ac si no fuisset
+            posi<lb ed="#V" n="87" break="no"/>ta, aliunde praesumatur praecess isse contensum,
+            <lb ed="#V" n="88"/>habeatur pro non adiecta, id est, iudicetur
+            con<lb ed="#V" n="89" break="no"/>tractus sponsaliorum purus &amp; ualidus ante
+            im<lb ed="#V" n="90" break="no"/>pletionem conditionis, ut pote quam sponsa
+            <lb ed="#V" n="91"/>non tenetur adimplere nisi ad consummandum
+            <lb ed="#V" n="92"/>matrimonio.
+          </p>
+          <p xml:id="ddsliv-b28qgy-d1e3493">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique iam responsum est
+            con<lb ed="#V" n="94" break="no"/>tra Hostiensem, illam conditionem non cense.
+            <lb ed="#V" n="95"/>ri impossibilem in moralibus, imo est honesta
+            <lb ed="#V" n="96"/>&amp; contingens, atque adeo si honeste apponatur
+            <lb ed="#V" n="97"/>ut dictum est, contractum suspendit, &amp;
+            purifica<lb ed="#V" n="98" break="no"/>ri debet.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

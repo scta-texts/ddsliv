@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 21, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 21, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="377-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3sas1"><!-- l4d21prae -->
+        <head xml:id="ddsliv-a3sas1-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3sas1-d1e103">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="60"/>DE INDVLGENTIIS.
+          <lb ed="#V" n="61"/>DISTINCTIO XXI.
+        </p>
+        <p xml:id="ddsliv-a3sas1-d1e112">
+          <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="initial"/> Acultas haec clauium
+          com<lb ed="#V" n="63" break="no"/>memora ta, praeter vsu,
+          <lb ed="#V" n="64"/>quem in sacramentis
+          ha<lb ed="#V" n="65" break="no"/>bet, &amp; potissimum in
+          sa<lb ed="#V" n="66" break="no"/>cramento poenitentiae sol
+          <lb ed="#V" n="67"/>uendi, &amp; ligandi, latius
+          <lb ed="#V" n="68"/>patet, etiam extra sacramenta. Nam
+          ea<lb ed="#V" n="69" break="no"/>dem facultate pontifices tum maximus,
+          <lb ed="#V" n="70"/>tum suo ordine reliqui, &amp; a culparum
+          <lb ed="#V" n="71"/>poenis, quae remissae sunt, per
+          indulgen<lb ed="#V" n="72" break="no"/>tiis absoluere iure solent, &amp; ab eorum
+          <lb ed="#V" n="73"/>obedientia rebellantes
+          excommunicatio<lb ed="#V" n="74" break="no"/>nis sententia, alijsque censuris ligare. Est
+          <lb ed="#V" n="75"/>eroo indulgentia ecclesiastica, vt sua de i
+          <lb ed="#V" n="76"/>finitione patescat, relaxatio poenae
+          pec<lb ed="#V" n="77" break="no"/>cato debite, quae extra sacramentum fit.
+          <lb ed="#V" n="78"/>Enimuero cum merita, pijque labores tum
+          <lb ed="#V" n="79"/>in primis Christi seruatoris nostri, tum
+          <lb ed="#V" n="80"/>subinde saerolanctae virginis aliorumo;
+          <lb ed="#V" n="81"/>diuorum in thesauro sint ecclesiae
+          recon<lb ed="#V" n="82" break="no"/>dita, nil mirum si ijdem pontifices, &amp;
+          <lb ed="#V" n="83"/>praecipue Summus, quem sibi Christum:
+          <lb ed="#V" n="84"/>vicarium substituit, dum bonum
+          publi<lb ed="#V" n="85" break="no"/>cum ecclesiae ad id exposcit, virtute
+          eius<lb ed="#V" n="86" break="no"/>dem thesauri eiusmodi relaxationes
+          fa<lb ed="#V" n="87" break="no"/>ciant. Eadem enim facultas m illa plena
+          <lb ed="#V" n="88"/>ria fundatur Matth. 16. Quodcunque sol. I
+          <lb ed="#V" n="89"/>ueris super terram, erit solutum, &amp; in
+          cae<lb ed="#V" n="90" break="no"/>lo. Et Io. 20. Quorum remiseritis
+          pecca<lb ed="#V" n="91" break="no"/>ta, remissa erunt: siquidem hoc relaxatio
+          <lb ed="#V" n="92"/>num genus ad remissionem attinet
+          pec<lb ed="#V" n="93" break="no"/>catorum.
+        </p>
+        <p xml:id="ddsliv-a3sas1-d1e185">
+          Quocirca indulgentiarum
+          v<lb ed="#V" n="94" break="no"/>sus nou est res noua, vt haeretici
+          autu<lb ed="#V" n="95" break="no"/>mant, sed a tempore apostolorum
+          anti<lb ed="#V" n="96" break="no"/>quissima. Quod vel ex loco satis constat.
+          <lb ed="#V" n="97"/>2. Cor. 2. vbi Apostolus poenitentiam in
+          <lb ed="#V" n="98"/>cestuoso illi relaxauit. Vnde ait. Cui
+          au<lb ed="#V" n="99" break="no"/>tem aliquid donastis, &amp; ego. Nam &amp; ego
+          <lb ed="#V" n="100"/>quod donaui, siquid donaut, propter
+          vo<lb ed="#V" n="101" break="no"/>in persona Christi.
+        </p>
+        <p xml:id="ddsliv-a3sas1-d1e205">
+          <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Vnde eum huiusmodi facultatis vsus
+          <lb ed="#V" n="103"/>vera sit absolutio eadenque extra
+          sacramen<lb ed="#V" n="104" break="no"/>ta fiat, consequitur, vt iurisdictionem in
+          <lb ed="#V" n="105"/>foro exteriori exigat, vt pontificio
+          Alexan<lb ed="#V" n="106" break="no"/>dri decreto admonitum nobis est. Atque
+          <lb ed="#V" n="107"/>adeo penes pontificem maximum, &amp; penes
+          <lb ed="#V" n="108"/>oecumenicam synodum plenissime, ac
+          <pb ed="#V" n="377-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>subinde penes episcopos sita sit, qui
+          tan<lb ed="#V" n="2" break="no"/>quam ecclesiae principes ecclesiasticum
+          <lb ed="#V" n="3"/>thesaurum suis subditis dispertiri valent.
+          <lb ed="#V" n="4"/>Parochialibus nanque presbyteris, quia
+          <lb ed="#V" n="5"/>ciusmodi iurisdictione carent, eiusdem
+          <lb ed="#V" n="6"/>indulgentias concedere non
+          permitti<lb ed="#V" n="7" break="no"/>tur. Sunt enim duntaxat antistites,
+          ec<lb ed="#V" n="8" break="no"/>clesiae praelati ac proprie sponsi, in cuius
+          <lb ed="#V" n="9"/>testimonium, dum ordinantur, annuli
+          in<lb ed="#V" n="10" break="no"/>signe recipiunt, quos papa proinde solos
+          <lb ed="#V" n="11"/>fratrum nomine dignatur.
+        </p>
+        <p xml:id="ddsliv-a3sas1-d1e253">
+          <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> At vero, quoniam autore ad
+          Corin<lb ed="#V" n="13" break="no"/>thio. Paulo praedicti praelati non sunt
+          <lb ed="#V" n="14"/>disfipatores, led dispensatores
+          mysterio<lb ed="#V" n="15" break="no"/>rum Dei, nequeunt fine pia causa
+          eius<lb ed="#V" n="16" break="no"/>modi indulgentias impertiri. Si autem
+          <lb ed="#V" n="17"/>illa intercurrat causa, quae in eccletiae
+          <lb ed="#V" n="18"/>commodum, &amp; Dei honorem
+          getera<lb ed="#V" n="19" break="no"/>tur, tantum valent, quantum sonant,
+          <lb ed="#V" n="20"/>&amp; praedicantur. Ecclesia enim, quae
+          nu<lb ed="#V" n="21" break="no"/>tu spiritus sancti regitur, permitti nequit
+          <lb ed="#V" n="22"/>vt autoritate publica falsa praedicet.
+          <lb ed="#V" n="23"/>Nam vt ait ad Corinthio. Apostolus,
+          <lb ed="#V" n="24"/>Si inanis est praedicatio nostra, inanis
+          <lb ed="#V" n="25"/>est fides nostra: quod quidem licet de
+          <lb ed="#V" n="26"/>praedicatione fidei, in qua summa est
+          <lb ed="#V" n="27"/>certitudo, enunciatum sit, suo etiam
+          <lb ed="#V" n="28"/>pradu ad ea, quae autoritate summi
+          <lb ed="#V" n="29"/>Pontificis praedicantur, spectat.
+          Qua<lb ed="#V" n="30" break="no"/>propter nisi indulgentiarum forma ad
+          <lb ed="#V" n="31"/>iniunctas, vel non iniunctas poeniten.
+          <lb ed="#V" n="32"/>tias coarctetur, vniuersum de
+          omni<lb ed="#V" n="33" break="no"/>bus intelligitur, idque quantum ad
+          <lb ed="#V" n="34"/>poenas, quae in purgatorio nobis
+          de<lb ed="#V" n="35" break="no"/>cretae
+          sunt<lb ed="#V" n="36" break="no"/>Ad haec cum indulgentiarum
+          benc<lb ed="#V" n="37" break="no"/>ficium opus sit gratiae diuinae nihil
+          ni<lb ed="#V" n="38" break="no"/>si Dei amicis valere potest. Quare
+          <lb ed="#V" n="39"/>qui in peccato mortali existit, ceu
+          mem<lb ed="#V" n="40" break="no"/>brum mortuum nihil eiusmodi
+          infla<lb ed="#V" n="41" break="no"/>xus diuini participare valet.
+          Necessa<lb ed="#V" n="42" break="no"/>ria ergo tria sunt, vt indulgentiae
+          va<lb ed="#V" n="43" break="no"/>leant: nempe, in conferente
+          autori<lb ed="#V" n="44" break="no"/>tac, in recipiente charitas, &amp; in
+          cau<lb ed="#V" n="45" break="no"/>sa pietas
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

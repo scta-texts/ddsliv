@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 19, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 19, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="346-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3kiip"><!-- l4d19prae -->
+        <head xml:id="ddsliv-a3kiip-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3kiip-d1e103">
+          <lb ed="#V" n="49"/>DE SATISFACTIONE,
+          <lb ed="#V" n="50"/>&amp; de purgatorio.
+          <lb ed="#V" n="51"/>DISTINCTIO XIX.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e112">
+          <lb ed="#V" n="52"/><milestone ed="#V" unit="p" rend="initial"/> Ertia demum pars poenitentic
+          <lb ed="#V" n="53"/>est satufactio, quae proinde
+          <lb ed="#V" n="54"/>virtus est iustitiae. Est enim
+          <lb ed="#V" n="55"/>satistactio iniuriae Deo
+          illa<lb ed="#V" n="56" break="no"/>tae cum proposito cauendi in futurum,
+          <lb ed="#V" n="57"/>ad quandam aequalitatem iustitiae
+          com<cb ed="#V" n="b"/><lb ed="#V" n="58" break="no"/>pensatio. Nam etsi, vt. 8. Ethicor. autor
+          <lb ed="#V" n="59"/>est Philosophus, diis &amp; parentibus aqua
+          <lb ed="#V" n="60"/>le reddere nequeamus, possumus id
+          tu<lb ed="#V" n="61" break="no"/>men secundum aequalitatis proportione
+          <lb ed="#V" n="62"/>praestare, vt sicut Deus nobis, quae suam
+          <lb ed="#V" n="63"/>immensam bonitatem docent, beneficia
+          <lb ed="#V" n="64"/>confert: ita &amp; nos, quas pro ratione
+          no<lb ed="#V" n="65" break="no"/>strae tenuitatis possumus, tum gratiarum
+          <lb ed="#V" n="66"/>actiones, tum ctiam satisfactiones
+          repen<lb ed="#V" n="67" break="no"/>damus. Vnde Anselm. in lib. Cur Deus 4
+          <lb ed="#V" n="68"/>homo satis facere, inquit, est Deo
+          hono<lb ed="#V" n="69" break="no"/>rem debitum impendere. Et in de Eccle.
+          <lb ed="#V" n="70"/>dogmat. legitur Satisfactio est peccatorum
+          <lb ed="#V" n="71"/>causas excidere, &amp; earum
+          suggestioni<lb ed="#V" n="72" break="no"/>bus aditum non indulgere.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e162">
+          <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Pestilens ergo est haereticorum nequi
+          <lb ed="#V" n="74"/>tia eo fuco satisfactionem Christi
+          extol<lb ed="#V" n="75" break="no"/>lere, vt nostram necessariam esse
+          abue<lb ed="#V" n="76" break="no"/>gent. Nam etsi eius saluifica passio
+          suffi<lb ed="#V" n="77" break="no"/>crentiam nobis attulerit expiandis
+          pec<lb ed="#V" n="78" break="no"/>catis non solum nostris, vt Ioann,
+          sed<lb ed="#V" n="79" break="no"/>etiam totius mundi, tamen efficaciam
+          <lb ed="#V" n="80"/>in nobis habere noluit, nisi secundum
+          <lb ed="#V" n="81"/>illum gradum, &amp; modum, quo per eius
+          <lb ed="#V" n="82"/>sacramenta, &amp; opera nostra auxilio suo,
+          <lb ed="#V" n="83"/>subnixa nobis applicatur. Quare saepe
+          <lb ed="#V" n="84"/>remissa culpa poenarum nonnihil
+          reli<lb ed="#V" n="85" break="no"/>quum fit, per eius opem, &amp; nostram
+          <lb ed="#V" n="86"/>diligentiam exoluendum. Vnde Ioanp. A
+          <lb ed="#V" n="87"/>non solum, vt homines poenitentiam
+          <lb ed="#V" n="88"/>agerent praedicabat, verum, Facite,
+          aic<lb ed="#V" n="89" break="no"/>bat, fructus dignos poenitentiae. Qua
+          <lb ed="#V" n="90"/>utique ratione virtus in nos Christi
+          ex<lb ed="#V" n="91" break="no"/>cellentius commendatur, qui nobis non
+          <lb ed="#V" n="92"/>solum culpas per suam operantem
+          gratia<lb ed="#V" n="93" break="no"/>tiam remittit, uerum &amp; cooperantem
+          <lb ed="#V" n="94"/>gratiam tribuit, qua possimus cius
+          prae<lb ed="#V" n="95" break="no"/>uenientes iudicium poenas eorundem
+          de<lb ed="#V" n="96" break="no"/>lictorum nostrorum pendere, iuxta
+          uer<lb ed="#V" n="97" break="no"/>bum Pauli, Si nosmetipsos dijudicare. I
+          <lb ed="#V" n="98"/>mus, non vtique iudicaremur.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e222">
+          <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Atqui quamuis omne opus per gratiam
+          <lb ed="#V" n="100"/>Dei exhibitum, qua generali ratione ad
+          <lb ed="#V" n="101"/>meritum ei gratum est eadem sit, &amp; ad
+          <lb ed="#V" n="102"/>satisfactionem acceptum, peculiari
+          ta<lb ed="#V" n="103" break="no"/>men ratione, &amp; per antonomasiam solum
+          <lb ed="#V" n="104"/>illud, quod poenam habet annexam est
+          <lb ed="#V" n="105"/>in poenitentiam iniungendum.
+          Quapro<lb ed="#V" n="106" break="no"/>pter sancti patres satisfactionis opera in
+          <lb ed="#V" n="107"/>tria partienda duxerunt, quae sunt
+          ieiu<lb ed="#V" n="108" break="no"/>nia, orationes, &amp; eleemosinae Nam
+          si<pb ed="#V" n="346-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>out tria sunt in nobis bona, nempe
+          cor<lb ed="#V" n="2" break="no"/>pus, anima, &amp; externa bona, ita &amp; omne,
+          <lb ed="#V" n="3"/>quod est in mundo ait Ioan. scilicet
+          pec<lb ed="#V" n="4" break="no"/>cacum, aut concupiscentia oculorum, aut
+          <lb ed="#V" n="5"/>superbia vitae. Ac perinde contra primum
+          <lb ed="#V" n="6"/>institutum est ieiunium, iuxta verbum
+          <lb ed="#V" n="7"/>Ioel. Conuertimini ad me in toto corde
+          <lb ed="#V" n="8"/>vestro, in ielunio fletu &amp; planctu. Et
+          con<lb ed="#V" n="9" break="no"/>tra secundum eleemosyna, iuxta illud
+          <lb ed="#V" n="10"/>Danielis. Peccata tua eleemosynis
+          redi<lb ed="#V" n="11" break="no"/>me. Et contra tertium oratio, qua nos
+          <lb ed="#V" n="12"/>Christus petere patrem docuit, vt nobis
+          <lb ed="#V" n="13"/>peccata dimittat, quorum initium &amp;
+          ra<lb ed="#V" n="14" break="no"/>dix, vt est apud Sapientem, Superbia
+          <lb ed="#V" n="15"/>est. Vnde Hieron. oratione, inquit, sanan
+          <lb ed="#V" n="16"/>tur pestes corporis Quinimo &amp;
+          flagel<lb ed="#V" n="17" break="no"/>la, quibus Deus peculiari prouidentia
+          <lb ed="#V" n="18"/>homines castigat, ut orbis inundatio. &amp;
+          <lb ed="#V" n="19"/>Sodomorum conflagratio si illas
+          homi<lb ed="#V" n="20" break="no"/>nes acceptantes emendentur, &amp;
+          corrigan<lb ed="#V" n="21" break="no"/>tur, ad satisfactionis rationem
+          apponun<lb ed="#V" n="22" break="no"/>tur, quoniam non consurget duplex
+          tri<lb ed="#V" n="23" break="no"/>bulatio, nec vindicabit Deus bis in
+          idip<lb ed="#V" n="24" break="no"/>sum in tribulatione. At si obstinati
+          pe<lb ed="#V" n="25" break="no"/>reant, cruciatus in hoc seculo pati
+          inci<lb ed="#V" n="26" break="no"/>piunt, quos aeternum sunt in inferno per
+          <lb ed="#V" n="27"/>pessuri, ut Augustinus super illud Deuter. 32.
+          <lb ed="#V" n="28"/>Ignis succensus est in furore meo, &amp;
+          ar<lb ed="#V" n="29" break="no"/>debit usque ad inferni nouissima,
+          adnota<lb ed="#V" n="30" break="no"/>uit dicens, Vindicta hic incipiet, &amp;
+          arde<lb ed="#V" n="31" break="no"/>bit vsque ad extremam damnationem.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e318">
+          <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum sacerdos in poenitentijs
+          in<lb ed="#V" n="33" break="no"/>iungendis prudentia opus habet: ut mul
+          <lb ed="#V" n="34"/>talcircunspiciat: nimirum, non solum
+          grauita<lb ed="#V" n="35" break="no"/>tem scelerum, uerum, &amp; personarum
+          qualita<lb ed="#V" n="36" break="no"/>tes. De qua quidem re distinct. proxima
+          <lb ed="#V" n="37"/>redibit sermo. Atqui cum autore Paul. 1.
+          <lb ed="#V" n="38"/>Cor. 12. Omnes fimus eiusdem corporis
+          <lb ed="#V" n="39"/>membra, debeamusque subinde, vt ait ad
+          <lb ed="#V" n="40"/>Galat. Alter alterius onera portare, fit,
+          <lb ed="#V" n="41"/>ut unusquisque possit particip'um suorum
+          <lb ed="#V" n="42"/>operum alteri impendere, ut alter pro
+          al<lb ed="#V" n="43" break="no"/>tero satisfaciat.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e348">
+          <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Toenitentiae vero publicae, &amp; solennes
+          <lb ed="#V" n="45"/>in primordijs ecclesiae, ae deinceps
+          fre<lb ed="#V" n="46" break="no"/>quentes erant, vt can. in cap. 50. di. &amp; alij
+          <lb ed="#V" n="47"/>poenitentiales testimonio nobis sunt: iam
+          <lb ed="#V" n="48"/>vero per quam raro sunt in vsu. Ijs vero
+          <lb ed="#V" n="49"/>qui in fine poenitent. satisfactio non
+          iniun<lb ed="#V" n="50" break="no"/>gitur, quorum quidem poenitentiam
+          Au<lb ed="#V" n="51" break="no"/>gust. vt male fidam metuit, dicens, Fateor
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="52"/>vobis, quodalle, qui in vltima necessitate
+          <lb ed="#V" n="53"/>aegritudinis suae positus poenitentiam
+          pe<lb ed="#V" n="54" break="no"/>tit, non negamus quod petit, sed non prae
+          <lb ed="#V" n="55"/>sumimus, quod bene hinc exit. Et subdit,
+          <lb ed="#V" n="56"/>si securus hinc exit, ego non sum securus.
+        </p>
+        <p xml:id="ddsliv-a3kiip-d1e382">
+          <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ex his demum facile est colligere eos,
+          <lb ed="#V" n="58"/>qui in hoc seculo pro ratione suorum
+          cri<lb ed="#V" n="59" break="no"/>minu plenam non fecerint satisfactionem,
+          <lb ed="#V" n="60"/>loco purgatorij, esse perpurgandos. Nam
+          <lb ed="#V" n="61"/>vti ait Paulus Christus ecclesiam suam
+          <lb ed="#V" n="62"/>non praesentabit patri quousque sit sine
+          ma<lb ed="#V" n="63" break="no"/>cula, &amp; sine ruga. Vnde 2. Macha. 12.
+          legi<lb ed="#V" n="64" break="no"/>tur, sancta &amp; salubris est cogitatio pro
+          de<lb ed="#V" n="65" break="no"/>functis exorare, ut a peccatis soluantur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

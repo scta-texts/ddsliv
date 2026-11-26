@@ -1,0 +1,2250 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 24, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 24, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="2-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b1p14g"><!-- l4d24q1 -->
+        <head xml:id="ddsliv-b1p14g-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b1p14g-Hd1e103" type="question-title">De substantia sacramenti ordinis et eius qualitatibus</head>
+        <p xml:id="ddsliv-b1p14g-d1e106">
+          <lb ed="#V" n="16"/>DISTINCTIONIS
+          <lb ed="#V" n="17"/>24 Quaest. 1. De
+          substan<lb ed="#V" n="18" break="no"/>tia Sacramenti
+          ordi<lb ed="#V" n="19" break="no"/>nis &amp; eius
+          qua<lb ed="#V" n="20" break="no"/>lit atibus.
+        </p>
+        <p xml:id="ddsliv-b1p14g-d1e119">
+          <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="initial"/> ECVNDVS
+          to<lb ed="#V" n="22" break="no"/>mus nostri huius
+          in<lb ed="#V" n="23" break="no"/>stituti operis tribus
+          <lb ed="#V" n="24"/>erit partibus
+          distri<lb ed="#V" n="25" break="no"/>butus. Nam cum
+          pri<lb ed="#V" n="26" break="no"/>mus quinque nobis
+          <lb ed="#V" n="27"/>Sacramentorum
+          di<lb ed="#V" n="28" break="no"/>sputationem
+          praesti<lb ed="#V" n="29" break="no"/>terit, quae singulis
+          <lb ed="#V" n="30"/>personis coaptatur,
+          <lb ed="#V" n="31"/>in hoc praesenti
+          reli<lb ed="#V" n="32" break="no"/>qua duo tractanda super sunt, quae non
+          singu<lb ed="#V" n="33" break="no"/>lis membris, sed toti reipublicae, &amp; ecclesiae in
+          <lb ed="#V" n="34"/>commune bonam sunt necessaria. Ea uero sunt
+          <lb ed="#V" n="35"/>ordo x matrimonium, quorum prius ad
+          pro<lb ed="#V" n="36" break="no"/>creationem filiorum spiritualium attinet,
+          poste<lb ed="#V" n="37" break="no"/>rius uero ad pro pagatione filiorum secundum
+          <lb ed="#V" n="38"/>carnem. Quibus denique tertium est membrum
+          <lb ed="#V" n="39"/>adhibendum de statu resurgentium. Atqui tra
+          <lb ed="#V" n="40"/>dtatus zacramenti ordinis duas occupabit
+          di<lb ed="#V" n="41" break="no"/>stinctiones, quarum haec uigesimaquarta circa
+          <lb ed="#V" n="42"/>eius substantiam, partes &amp; qualitates
+          aersabi<lb ed="#V" n="43" break="no"/>tur. Secunda uero de iis, qui ordinare quique
+          <lb ed="#V" n="44"/>ordinari possunt, continebit sermonem.
+          Quo<lb ed="#V" n="45" break="no"/>circa distinctionis praesentis dux erunt
+          quz<lb ed="#V" n="46" break="no"/>niones, prima de substantie &amp; partibus
+          sacra<lb ed="#V" n="47" break="no"/>menti ordinis, &amp; secunda de quibusdam, quae
+          <lb ed="#V" n="48"/>fidem sunt sacramento conneza.
+        </p>
+        <div xml:id="ddsliv-b1p14g-Dd1e183">
+          <head xml:id="ddsliv-b1p14g-Hd1e185">Articulus 1</head>
+          <head xml:id="ddsliv-b1p14g-Hd1e187" type="question-title">Utrum ordo in ecclesia esse debeat</head>
+          <p xml:id="ddsliv-b1p14g-d1e190">
+            <lb ed="#V" n="49"/>ARTICVLVS I
+            <lb ed="#V" n="50"/>Ftrτo ordo in ecclesia esse debeat
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e197">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="initial"/> Gitur quaestionis primae
+            arti<lb ed="#V" n="52" break="no"/>culus primus est, an sit, hoc
+            <lb ed="#V" n="53"/>est, an esse debuerit ordo in
+            ec<lb ed="#V" n="54" break="no"/>clesia. Et arguitur id hon
+            de<lb ed="#V" n="55" break="no"/>cere. Primo. Ordo dicit
+            praela<lb ed="#V" n="56" break="no"/>tionem eorum, qui subdit os
+            <lb ed="#V" n="57"/>habent, ecclesiam uero id non
+            <lb ed="#V" n="58"/>decet, quia uidetur libertati repugnare, qua
+            <lb ed="#V" n="59"/>nos Christus donauit, iuxta uerbum Ioan. 8. Si
+            <lb ed="#V" n="60"/>filius uos liberauerit, uere liber ireritis.
+            Secun<lb ed="#V" n="61" break="no"/>do. Christus Matt. 10. uidetur huiusmodi
+            ordi<lb ed="#V" n="62" break="no"/>nes condemnare dicens, Principes gentium
+            do<lb ed="#V" n="63" break="no"/>nunantur eorum, uos auteu non sic, sed
+            qui<lb ed="#V" n="64" break="no"/>cunque uoluerit inter uos maior fieri, sit
+            ue<lb ed="#V" n="65" break="no"/>ster minister, sicut filius hominis non uenit
+            mi<lb ed="#V" n="66" break="no"/>nistrari, sed ministrare. Et ad Ephe. 2.
+            Aposto<lb ed="#V" n="67" break="no"/>lus, Inferiores, inquit inuicem arbitrantes.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e240">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium autem est illud eiusdem
+            apo<lb ed="#V" n="69" break="no"/>stoli ad Rom. 13. Quae a Deo sunt, ordinata
+            <lb ed="#V" n="70"/>sunt. Vnde colligitur quod in ecclesia, quae a
+            <lb ed="#V" n="71"/>Deo est, quippe quam ipse suo sanguine
+            aedifi<lb ed="#V" n="72" break="no"/>cauit, ordo esse debeat. Primum omnium hic
+            <lb ed="#V" n="73"/>de nomine ordinis fortasse quispiam haesitet,
+            <lb ed="#V" n="74"/>cur isti ecclesiae gradus &amp; magistratus sic
+            ap<lb ed="#V" n="75" break="no"/>pellentur, nam ordinis nomen latius multo
+            pa<lb ed="#V" n="76" break="no"/>tet ad res uniuersas. Ordo enim autore
+            Augu<lb ed="#V" n="77" break="no"/>sti. 19. de ciuita. cap. 13. est pario dispariumque
+            <lb ed="#V" n="78"/>rerum sua cuique loca tribuens dispositio.
+            Di<lb ed="#V" n="79" break="no"/>cuntur nanque &amp; religiosorum ordines, &amp;
+            con<lb ed="#V" n="80" break="no"/>iugatorum, atque uirginum. Quin uero in
+            repu<lb ed="#V" n="81" break="no"/>blica ciuili sunt ordines. Vnde Cicero &amp; alii,
+            <lb ed="#V" n="82"/>senatum, ordinem ampliss imum appellant. Erant
+            <lb ed="#V" n="83"/>enim tres ordines, scilicet, senatorius,
+            eque<lb ed="#V" n="84" break="no"/>stris, &amp; plebeius. Et modo in republica est
+            or<lb ed="#V" n="85" break="no"/>do opificun &amp; nob illum, ut comitum, ducum
+            <lb ed="#V" n="86"/>&amp; in militia ordo peditum &amp; equitum. Quin
+            <lb ed="#V" n="87"/>uero uulgatum dictum est, tum rem publicam
+            <lb ed="#V" n="88"/>bene habere, cum unusquisque suum seruat
+            or<lb ed="#V" n="89" break="no"/>dinem, ut Homil. 2. super lib. Numer. ait
+            Orige<lb ed="#V" n="90" break="no"/>nes, ubi hos diuersi generis ordines
+            connume<lb ed="#V" n="91" break="no"/>rat. Ad hoc respondetur, nomen latissime
+            si<lb ed="#V" n="92" break="no"/>gnificationis sanctos patres per antonomasiam
+            <lb ed="#V" n="93"/>gradibus minist orum ecclesiae, accommodasse,
+            <lb ed="#V" n="94"/>unt docerent quod quamuis ad omnes alios
+            ma<lb ed="#V" n="95" break="no"/>gistratus ciuilis reipublicae, ad aliosque
+            uirtu<lb ed="#V" n="96" break="no"/>tum gradus diffundacur, tamen inter
+            Christia<lb ed="#V" n="97" break="no"/>nos per excellentiam ministris ecclesiae
+            secun<lb ed="#V" n="98" break="no"/>dum diuersas eorum dignitates competeret.
+            <lb ed="#V" n="99"/>At qui ordo secundum proprium significatum
+            <lb ed="#V" n="100"/>relationem &amp; habitudinem inter superiores &amp;
+            <lb ed="#V" n="101"/>inferiores significat uel personas ipsas &amp; status
+            <lb ed="#V" n="102"/>diuersos. Quam ob rem Thomas
+            VValdenfis<lb ed="#V" n="103" break="no"/>tomo. 2. De sacramentis ca. 116. Ordo, inquit,
+            <lb ed="#V" n="104"/>est sacramenta minist rantium habitudo
+            legiti<lb ed="#V" n="105" break="no"/>ma, cuique ratione ministeni conueniens. Inde
+            ta<lb ed="#V" n="106" break="no"/>men tractum est ad significandum illud
+            sacra<lb ed="#V" n="107" break="no"/>ment um, quo iidem ministri initiantur, &amp; per
+            <lb ed="#V" n="108"/>gratiam ad rite administrandum sacrameta
+            con<lb ed="#V" n="109" break="no"/>secrantur. Vnde, ut Petrus Lombardus definit.
+            <lb ed="#V" n="110"/>ordo est signaculum ecclesiae, per quod
+            spiri<lb ed="#V" n="111" break="no"/>tualis potestas traditur ordinato, puta, ut in
+            <lb ed="#V" n="112"/>textu dicebamus, est sacramentum, que
+            pote<lb ed="#V" n="113" break="no"/>stas spiritualis significatur &amp; traditur in
+            ordi<lb ed="#V" n="114" break="no"/>ne ad sacrosanctum corpus Christi
+            consecran<pb ed="#V" n="2-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>dum. Itaque sign culum non accipitur pro
+            <lb ed="#V" n="2"/>charactere ordinis, sed pro sacramento, quo
+            <lb ed="#V" n="3"/>character imprimitur, qui est potestas illa
+            spi<lb ed="#V" n="4" break="no"/>ritualis.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e357">
+            Quocirca ordo idem est in
+            praesen<lb ed="#V" n="5" break="no"/>tiarum quod ordinatio. Atque adeo non est
+            <lb ed="#V" n="6"/>tam exacta definitio illa Scoti, quod
+            sacramen<lb ed="#V" n="7" break="no"/>tum ordinis sit potestas spiritualis, nam
+            po<lb ed="#V" n="8" break="no"/>tius est ordinatio, per quam eadem potestas
+            <lb ed="#V" n="9"/>acquiritur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e370">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Hoc ergo sanctum ordinis sacramentum de
+            <lb ed="#V" n="11"/>medio tollere conantur haeretici. VVitcleff
+            si<lb ed="#V" n="12" break="no"/>quidem, ut est uidere apud VValdensem tomo
+            <lb ed="#V" n="13"/>2. De sacramen. cap. 7. &amp; 28. sacramentum
+            ordi<lb ed="#V" n="14" break="no"/>nis abnegat, quamuis postmodum idem
+            VVal<lb ed="#V" n="15" break="no"/>densis cap. 116. referat eundem concessisse, in
+            <lb ed="#V" n="16"/>primitiua ecclesia fuisse praesbyterum &amp;
+            diaco<lb ed="#V" n="17" break="no"/>num, non tamen sacrameto sensibili initiatos,
+            <lb ed="#V" n="18"/>sed per internam Christi inspirationem, ut
+            ca<lb ed="#V" n="19" break="no"/>postea. 123. commeniorat. De qua re dist.
+            se<lb ed="#V" n="20" break="no"/>quenti nobis resumendus est sermo. Eandem
+            <lb ed="#V" n="21"/>haeresim ab orco suscitauit Lutherus, qui in
+            <lb ed="#V" n="22"/>suo illo pestilenti libro de abroganda missa
+            <lb ed="#V" n="23"/>priuata, omnes istos ordines eccleliasticos
+            pro<lb ed="#V" n="24" break="no"/>sternit, pessundatque dicens, hierarchiam
+            eccle<lb ed="#V" n="25" break="no"/>siasticam, in qua constituitur summus
+            sacer<lb ed="#V" n="26" break="no"/>dos, deinde episcopi &amp; sacerdotes, esse similem
+            <lb ed="#V" n="27"/>gentilitiae constitutioni de sacerdotibus Iouis,
+            <lb ed="#V" n="28"/>Veneris, &amp; Saturni. Christianus enim, inquit,
+            <lb ed="#V" n="29"/>populus debet esse omni no simplex, in quo
+            <lb ed="#V" n="30"/>prorsus nulla secta, nulla differentia
+            persona<lb ed="#V" n="31" break="no"/>rum, nullus laicus, nullus clericus, nullus
+            mo<lb ed="#V" n="32" break="no"/>nachus esse debet, sed tantum praedicatores.
+            Ec<lb ed="#V" n="33" break="no"/>ce monstrificam Lutheri ecclesiam sine capite
+            <lb ed="#V" n="34"/>&amp; membrorum uarietate. Contra hanc autem
+            <lb ed="#V" n="35"/>haeresim satis superque dist. 13. q. 1. art. 1.
+            locu<lb ed="#V" n="36" break="no"/>ti, sumus, ad demonstrandam ecclesiae
+            hierar<lb ed="#V" n="37" break="no"/>chiam episcopis, presbyteris atque aliis
+            mini<lb ed="#V" n="38" break="no"/>stris distinctam, quasi teginam, ut est in Psalm.
+            <lb ed="#V" n="39"/>44. circundat am uarietate a dextris Christi se
+            <lb ed="#V" n="40"/>dere. Et ideo nihil est reliquum, quod hic
+            pos<lb ed="#V" n="41" break="no"/>simus adhibere, sed satis est duas
+            conclusio<lb ed="#V" n="42" break="no"/>nes simpliciter ponere. Prima. Decentiss imum
+            <lb ed="#V" n="43"/>fuit, imo necessarium, ordines in ecclesia
+            existe<lb ed="#V" n="44" break="no"/>re. Potissima huius ratio est, quod Christus
+            <lb ed="#V" n="45"/>omnia sua opera tam naturae quam gratiae ad
+            <lb ed="#V" n="46"/>similitudmem uirtutis suae produxit, ut per
+            ip<lb ed="#V" n="47" break="no"/>sa eadem opera cognosceretur, iuxta uerbum
+            <lb ed="#V" n="48"/>apostoli ad Rom. 1. Inuisibilia Dei per ea, quae
+            <lb ed="#V" n="49"/>facta sunt, intellecta conspiciuntur, in Deo
+            au<lb ed="#V" n="50" break="no"/>tem sicut intus inter persor as ordo est
+            origi<lb ed="#V" n="51" break="no"/>nis, ut pater a nullo procedat, &amp; filius a
+            pa<lb ed="#V" n="52" break="no"/>tre, &amp; spiritus sanctus ab utroque, ita &amp; in
+            uir<lb ed="#V" n="53" break="no"/>tute, qua cuncta procreat, ordinis
+            pulchritu<lb ed="#V" n="54" break="no"/>do lucet, ut per superna infima gubernet,
+            di<lb ed="#V" n="55" break="no"/>sponat &amp; administret. Quare in supra
+            coelesti<lb ed="#V" n="56" break="no"/>bus spiritibus idem est ordo, ut per superiores
+            <lb ed="#V" n="57"/>inferiores illuminet, praeter beantem uisione,
+            <lb ed="#V" n="58"/>qua cuncti essentiam contuentur. Et in
+            operi<lb ed="#V" n="59" break="no"/>bus nataralibus elementa coelestibus
+            orbibus<lb ed="#V" n="60" break="no"/>subdidit, quorum terra infimo loco
+            subside<lb ed="#V" n="61" break="no"/>ret, ut omnis inferiorum uirtus, ut ait
+            Me<lb ed="#V" n="62" break="no"/>teor. Aristo. a coelestibus lationibus
+            guberna<lb ed="#V" n="63" break="no"/>retur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e491">
+            Quocirca &amp; omnem ciuilem
+            rempubli<lb ed="#V" n="64" break="no"/>cam lumine naturali docuit, ut caput sibi
+            in<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>stitueret &amp; digniora membra, per quae inferior
+            <lb ed="#V" n="66"/>populus iustitiam reciperet. Barbari ergo sunt
+            <lb ed="#V" n="67"/>&amp; humano nomine indigni, qui hoc
+            ordini<lb ed="#V" n="68" break="no"/>micante luce &amp; pulchritudine ecclesiam
+            Chri<lb ed="#V" n="69" break="no"/>sti, quae inter mundi politias optima est,
+            de<lb ed="#V" n="70" break="no"/>nudare contendunt. Sane cum non solum ia
+            <lb ed="#V" n="71"/>lege ueteri Deus summum sacerdotem, ac sub
+            <lb ed="#V" n="72"/>ipso alios, &amp; praeterea Leuitas instituerit, qui
+            <lb ed="#V" n="73"/>diuino cultui essent mancipati, uerum &amp;
+            gen<lb ed="#V" n="74" break="no"/>tes naturae radio docuit, nullum, siue Dei
+            <lb ed="#V" n="75"/>ueri, siue Deorum cisltum sine sacrisiciis &amp;
+            <lb ed="#V" n="76"/>sacerdotibus uigere posse. Quapropter
+            Diony<lb ed="#V" n="77" break="no"/>sius ecclesiasticam hierarchiam instar coelestis
+            <lb ed="#V" n="78"/>depinxit, episcopis, praeibyteris &amp;
+            diaconibus<lb ed="#V" n="79" break="no"/>distributam. Accedit autem particularis ratio
+            <lb ed="#V" n="80"/>in ecclesia, quod cum sacramenta sint
+            instru<lb ed="#V" n="81" break="no"/>menta passionis Christi, quae ab ipso
+            uirtu<lb ed="#V" n="82" break="no"/>tem habent supranaturalem conferendi
+            gratia<lb ed="#V" n="83" break="no"/>tiam, ratio subsequenter postulabat, ut
+            eo<lb ed="#V" n="84" break="no"/>rum ministri in ordine sanctitatis
+            constitue<lb ed="#V" n="85" break="no"/>rentur, &amp; quo eadem sacramenta idonee
+            ad<lb ed="#V" n="86" break="no"/>ministrarent, gratia suffunderentur. Quam
+            <lb ed="#V" n="87"/>ob rem nisi haeretici prius uirtutem
+            sacramen<lb ed="#V" n="88" break="no"/>torum supranaturalem negassent, nunquam
+            <lb ed="#V" n="89"/>ordines sacros inficiarentur, sunt enim
+            uirtu<lb ed="#V" n="90" break="no"/>tes sacramentorum &amp; ministrorum connexae,
+            <lb ed="#V" n="91"/>sed quia omnia deturbant, indigni sunt cum
+            <lb ed="#V" n="92"/>quibus disputemus. Paulus enim ad Ephes.
+            <lb ed="#V" n="93"/>4. ordinem eundem ecclesiae depingens ait,
+            <lb ed="#V" n="94"/>Christum quosdam dedisse apostolos,
+            quos<lb ed="#V" n="95" break="no"/>dam prophetas, alios uero euangeliitas, alios
+            <lb ed="#V" n="96"/>autem pastores &amp; Doctores. Sed aiunt
+            Luthe<lb ed="#V" n="97" break="no"/>rani non nominasse illic sacerdotes, quare
+            ip<lb ed="#V" n="98" break="no"/>sos plebanos appellant pastores ob solum
+            of<lb ed="#V" n="99" break="no"/>ficium praedicandi, quos quidem inter eos
+            ci<lb ed="#V" n="100" break="no"/>uilis respublica creat. Attamen eorum
+            calum<lb ed="#V" n="101" break="no"/>nia eo retunditur, quod nomine
+            apostolo<lb ed="#V" n="102" break="no"/>rum, episcopi eorum successores,
+            intelligun<lb ed="#V" n="103" break="no"/>tur, &amp; pastorum appellatione sacerdotes, qui
+            <lb ed="#V" n="104"/>sacramentorum pabulo, quod potissimum est
+            <lb ed="#V" n="105"/>in ecclesia, populum pascunt, &amp; ideo
+            subiun<lb ed="#V" n="106" break="no"/>git paltores &amp; Doctores, hoc est,
+            sacramen<lb ed="#V" n="107" break="no"/>torum administratione, &amp; uerbo doctrinae
+            ple<lb ed="#V" n="108" break="no"/>bem imbuentes. Quare cum respublica ciuilit
+            <lb ed="#V" n="109"/>nulla polleat supranaturali potestate,
+            deri<lb ed="#V" n="110" break="no"/>diculum est dicere, quod ipsa possit
+            spiritua<lb ed="#V" n="111" break="no"/>les pastores instituere. Idem ex illo Pauli 1.
+            <lb ed="#V" n="112"/>Corin. 12.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e601">
+            confirmatur, ubi ait, quod
+            dinisio<lb ed="#V" n="113" break="no"/>nes gratiarum sunt, idem autem spiritus, &amp;
+            di<lb ed="#V" n="114" break="no"/>uisiones ministrationum, idem uero Dominus,
+            <lb ed="#V" n="115"/>&amp; diuisiones operationum, idem autem Deus,
+            <lb ed="#V" n="116"/>qui operatur omnia in omnibus. Et subnectit
+            <lb ed="#V" n="117"/>analogiam corporis, quod sicut in uno corpore
+            <lb ed="#V" n="118"/>multa sunt mebra, ita &amp; in una ecclesia multi
+            <lb ed="#V" n="119"/>sunt ordines. Vnde 1. Timoth. 3. postquam
+            epl<lb ed="#V" n="120" break="no"/>scopi mores delineauit, quos in cunctis
+            sacer<lb ed="#V" n="121" break="no"/>dotibus requirebat, de diaconibus uerbum
+            subiun<lb ed="#V" n="122" break="no"/>xit. Ac subinde. c. 4. Noli, inquit, negligere
+            gratia<lb ed="#V" n="123" break="no"/>tiam, quae in te est, quae data est tibi per
+            prophe<lb ed="#V" n="124" break="no"/>tiam, per impositionem manuum praesbyteri.
+            <lb ed="#V" n="125"/>Et cap. 5. Aduersus praes biterum, inquit,
+            accu<lb ed="#V" n="126" break="no"/>sationem noli recipere, nisi sub duobus aut
+            <lb ed="#V" n="127"/>tribus testibus. Et infra. Manus cito nemini im
+            <lb ed="#V" n="128"/>posueris. Et episto. 2. ad cundem. cap..
+            Ad<pb ed="#V" n="3-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>moneo, inquit, te, ut resuscites gratiam Dei, quae
+            <lb ed="#V" n="2"/>est in te per impositionem manuum mearum. Et
+            <lb ed="#V" n="3"/>ad Timot. 1. Huius, inquit, causa reliqui te
+            Cte<lb ed="#V" n="4" break="no"/>tae, ut ea, quae desunt, corrigas, &amp; constituas p
+            <lb ed="#V" n="5"/>ciuitates presbyteros, sicut &amp; ego disposui
+            ti<lb ed="#V" n="6" break="no"/>bi. Ac demum Act. 14. expresse habetur, quod
+            apo<lb ed="#V" n="7" break="no"/>stoli constituebant per singulas ciuitates
+            pres<lb ed="#V" n="8" break="no"/>byteros. Canones autem immensum esset
+            <lb ed="#V" n="9"/>opus, hic omnes hac de re citare. Satis autem sit
+            <lb ed="#V" n="10"/>unus pro omnibus Anacleti Papae discipuli
+            bea<lb ed="#V" n="11" break="no"/>ti Petri. In nouo. d. 21. ubi ait quod post Christum
+            <lb ed="#V" n="12"/>dominum in Petro sacerdotalis coepit ordo, cui
+            <lb ed="#V" n="13"/>Christus poatificatum in ecclesia dedit dices,
+            <lb ed="#V" n="14"/>Tu es Petrus, &amp; super hanc petram aedificabo
+            <lb ed="#V" n="15"/>ecclesiam meam. Apostoli nanque, cum eodem
+            <lb ed="#V" n="16"/>pari consortio honorem &amp; potestatem
+            accepe<lb ed="#V" n="17" break="no"/>runt, scilicet apostolicam, quorum loco
+            suc<lb ed="#V" n="18" break="no"/>cesserunt episcopi, sed postmodum dominus
+            <lb ed="#V" n="19"/>alios septuaginta duos discipulos elegit,
+            quo<lb ed="#V" n="20" break="no"/>rum typum gerunt presbyteri Caetera loco
+            ci<lb ed="#V" n="21" break="no"/>tuto latius disseruimus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e686">
+            Secunda conclusio.
+            <lb ed="#V" n="22"/>Ordo ecclesiasticus est sacramentum.
+            Proba<lb ed="#V" n="23" break="no"/>tur. Sacramentum, ut d. 1. dictum est, nihil aliud
+            <lb ed="#V" n="24"/>est quam sacrae rei signum, hoc est, signum gratia
+            <lb ed="#V" n="25"/>tiae hominem sanctificantis, sed ordo est
+            eius<lb ed="#V" n="26" break="no"/>modi, non enim accipitur, pro ea habitudine
+            <lb ed="#V" n="27"/>&amp; relatione, quae est inter superiores &amp;
+            infe<lb ed="#V" n="28" break="no"/>riores, sed pro ipsa ordinatione, quae est
+            sensi<lb ed="#V" n="29" break="no"/>bile signum spiritualis potestatis, quae illic
+            <lb ed="#V" n="30"/>confertur, ut cum episcopus oblato calice cu
+            <lb ed="#V" n="31"/>hostia ait, Accipe potestatem offerendi
+            sacri<lb ed="#V" n="32" break="no"/>ficium &amp;c. Per illa enim uerba &amp; traditionem
+            <lb ed="#V" n="33"/>materiae confert potestatem, nempe,
+            characte<lb ed="#V" n="34" break="no"/>rem ad consecrandum, ac subinile, nisi obex
+            ob<lb ed="#V" n="35" break="no"/>stiterit, gratiam ad rite &amp; recte idem
+            obeun<lb ed="#V" n="36" break="no"/>dum munus. Ex quo fit, gratis Scotum
+            praesen<lb ed="#V" n="37" break="no"/>ti dist. negasse hoc esse proprie sacramentum,
+            <lb ed="#V" n="38"/>eo quod non est uisibile signum, sed solum,
+            in<lb ed="#V" n="39" break="no"/>quit est sacramentum accipiendo pro signo in
+            <lb ed="#V" n="40"/>uisibili, nempe pro charactere. Quod enim hoc
+            <lb ed="#V" n="41"/>gratis dicatur, patet, nam materia illa, que
+            ex<lb ed="#V" n="42" break="no"/>hibetur ab episcopo, &amp; forna, qua traditur, ut
+            <lb ed="#V" n="43"/>arti. proximo notius fiet, signum sensibile est
+            <lb ed="#V" n="44"/>potestatis, quae confertur, &amp; gratiae. In
+            sub<lb ed="#V" n="45" break="no"/>sequentibus uero de isto effectu gratiae iterum
+            <lb ed="#V" n="46"/>dicendum est. Deinde ex aminandum an
+            singu<lb ed="#V" n="47" break="no"/>li ordines sint sacramenta, atque adeo utrum
+            <lb ed="#V" n="48"/>omnes simul sint unum sacramentum, &amp;
+            v<lb ed="#V" n="49" break="no"/>trum omnes sint de iure diuino a Christo
+            in<lb ed="#V" n="50" break="no"/>stituti. Fit ergo ex his consequens, quod
+            ne<lb ed="#V" n="51" break="no"/>que ordo, qui est inter angelos, sit
+            sacramen<lb ed="#V" n="52" break="no"/>tum, neque uero unctiones, quibus reges
+            un<lb ed="#V" n="53" break="no"/>guntur, uel abbates, quia per illas non
+            con<lb ed="#V" n="54" break="no"/>fertur potestas supra corpus Christi uerum.
+            <lb ed="#V" n="55"/>De ordinatione uero episcopi infra fiet ermo.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e762">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Ad utrumque igitur argumentum in capit e
+            <lb ed="#V" n="57"/>propositum respondetur, quod ordo
+            subiectio<lb ed="#V" n="58" break="no"/>nis, qua quis ut seruus alteri subditur, libere
+            a<lb ed="#V" n="59" break="no"/>ti repugnat, sed tamen ille non est
+            ecclesiasti<lb ed="#V" n="60" break="no"/>cus ordo, imo qui in ecclesia praesunt, non debent
+            <lb ed="#V" n="61"/>dominari tanquam domini seruis, sed tanquam
+            <lb ed="#V" n="62"/>subditorum ministri, non enim potestatem
+            ha<lb ed="#V" n="63" break="no"/>bent in bonum proprium, sed in bonum
+            Chti<lb ed="#V" n="64" break="no"/>stianz reipublicae. Et hoc est, quod Christus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>admonebat apostolos. Paulus uero
+            persuade<lb ed="#V" n="66" break="no"/>bat, ut licet praelati sint otficio superiores,
+            exi<lb ed="#V" n="67" break="no"/>stiment tamen se meritis inferiores.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1p14g-Dd1e796">
+          <head xml:id="ddsliv-b1p14g-Hd1e798">Articulus 2</head>
+          <head xml:id="ddsliv-b1p14g-Hd1e800" type="question-title">Utrum in hoc sacramento materia et forma congrue designentur</head>
+          <p xml:id="ddsliv-b1p14g-d1e803">
+            <lb ed="#V" n="68"/>ARTICVLVS II.
+            <lb ed="#V" n="69"/>Vtrum in hoc sacramento materia &amp;
+            form<lb ed="#V" n="70" break="no"/>congrue de signentur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e812">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="initial"/> Vaeritur secundo de partibus
+            <lb ed="#V" n="72"/>huius sacramenti, quibus
+            con<lb ed="#V" n="73" break="no"/>stat. Et arguitur quod
+            for<lb ed="#V" n="74" break="no"/>ma eius non sit conueniens.
+            <lb ed="#V" n="75"/>Sacramenta ordinantur ad
+            san<lb ed="#V" n="76" break="no"/>ctificationem illius, cui
+            appli<lb ed="#V" n="77" break="no"/>cantur, quae quidem
+            applica<lb ed="#V" n="78" break="no"/>tio fit uirtute diuina, ergo debet in forma
+            ex<lb ed="#V" n="79" break="no"/>primi eadem sanctificatio &amp; uirtus, per quam
+            <lb ed="#V" n="80"/>fit, sicut in baptismo cum dicitur, Ego te
+            ba<lb ed="#V" n="81" break="no"/>ptizo in nomine patris &amp;c. &amp; in
+            consirmatio<lb ed="#V" n="82" break="no"/>ne, Ego te confirmo &amp;c. &amp; in extrema
+            un<lb ed="#V" n="83" break="no"/>ctione, Indulgeat tibi Deus &amp;c. in forma
+            ue<lb ed="#V" n="84" break="no"/>ro huius sacramenti dum dicitur, Accipe
+            po<lb ed="#V" n="85" break="no"/>testatem &amp;c nec sanctificatio suscipientis,
+            ne<lb ed="#V" n="86" break="no"/>que uirtus, qua sanctificatur, exprimitur,
+            er<lb ed="#V" n="87" break="no"/>go non est apta. Secundo de materia
+            argui<lb ed="#V" n="88" break="no"/>tur. In materia sacramenti debet esse uirtus
+            <lb ed="#V" n="89"/>sanctificandi per applicationem eius, ut 1.
+            di<lb ed="#V" n="90" break="no"/>stinct. diximus, per ablutionem enim
+            baptis<lb ed="#V" n="91" break="no"/>mi instrumentaliter abluitur anima, unde
+            Hu<lb ed="#V" n="92" break="no"/>go ait, quod sacramentum est elementum
+            ex<lb ed="#V" n="93" break="no"/>terius internam sanctitatem significans, led in
+            <lb ed="#V" n="94"/>illis, quae traduntur eis, qui ordinibus
+            initian<lb ed="#V" n="95" break="no"/>tur, ut in calice cum hostia non consecrata,
+            <lb ed="#V" n="96"/>&amp; in libro Euangeliorum, qui traditur
+            diaco<lb ed="#V" n="97" break="no"/>no, nulla inest uirtus, quae effectum sortiat
+            <lb ed="#V" n="98"/>sanctitatis internae, ergo illud non est legitima
+            <lb ed="#V" n="99"/>materia.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e878">
+            In contrarium tamen est, quod
+            om<lb ed="#V" n="100" break="no"/>ne sacramentum debet constare ex uerbis &amp;
+            <lb ed="#V" n="101"/>rebus, &amp; usus habet uniuersalis ecclesiae, per
+            <lb ed="#V" n="102"/>huiusmodi uerba, &amp; traditionem rerum
+            sacra<lb ed="#V" n="103" break="no"/>mentum hoc administrare.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e890">
+            <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem duabus conclusionibus
+            re<lb ed="#V" n="105" break="no"/>spondetur. Prima. Forma sacramenti ordinis
+            <lb ed="#V" n="106"/>optime exprimitur per uerbum imperatiui
+            <lb ed="#V" n="107"/>modi. Conclusio est concilii Florentini in
+            in<lb ed="#V" n="108" break="no"/>structione Armenorum, ubi forma
+            sacerdo'<lb ed="#V" n="109" break="no"/>tii ponitur haec, Accipe potestatem offerendi
+            <lb ed="#V" n="110"/>sacrificium in ecclesia pro uiuis &amp; mortuis in
+            <lb ed="#V" n="111"/>nomine patris &amp; filii &amp; spiritus sancti. Et
+            simi<lb ed="#V" n="112" break="no"/>liter aliorum ordinum formɇ, prout in
+            Pon<lb ed="#V" n="113" break="no"/>tificali Romano late continetur. Ratio autem
+            <lb ed="#V" n="114"/>sumitur ex discrimine inter haec atque alia
+            sa<lb ed="#V" n="115" break="no"/>cramenta, nam quia gratia cuiusque
+            sacramen<lb ed="#V" n="116" break="no"/>ti ad effectum eiusdem proprium retertur,
+            ma<lb ed="#V" n="117" break="no"/>teria &amp; forma debent eundem effectum
+            subno<lb ed="#V" n="118" break="no"/>tare, effectus autem proprius aliorum
+            sacra<lb ed="#V" n="119" break="no"/>mentorum, quae consistunt in usu, est
+            sanctisi<lb ed="#V" n="120" break="no"/>care hominem secundum se ipsum inquantum
+            <lb ed="#V" n="121"/>est priuat a persona, quemadmodum de
+            quin<lb ed="#V" n="122" break="no"/>que praecedentibus dictum est, ut quia
+            effe<lb ed="#V" n="123" break="no"/>ctus baptismi est abluere animam, eamque re
+            <lb ed="#V" n="124"/>generare, fit ut per illam ablutionem &amp; uerba,
+            <pb ed="#V" n="3-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Ezo te baptizo, illa regeneratio significetur.
+            <lb ed="#V" n="2"/>Et idem tn Eucharistia &amp; confirmatione,
+            reli<lb ed="#V" n="3" break="no"/>quisque sacramentis ostenditur. Institutio
+            au<lb ed="#V" n="4" break="no"/>tem huius sacramenti non fuit per se ordinata
+            <lb ed="#V" n="5"/>ad sancificatione hominis, cui adihbetur,
+            qua<lb ed="#V" n="6" break="no"/>tenus est quaedam priuata persona, sed in
+            or<lb ed="#V" n="7" break="no"/>dine ad populum, qua ratione ipse est pars
+            <lb ed="#V" n="8"/>Christianae Reipublicae, in qua constituitur
+            mi<lb ed="#V" n="9" break="no"/>nister &amp; persona publica. Et ideo sicut creatio
+            <lb ed="#V" n="10"/>regis aliusque cuiusque magistratus fit per
+            uer<lb ed="#V" n="11" break="no"/>bum imperatorium, Accipe potestatem,
+            tra<lb ed="#V" n="12" break="no"/>dendo illi sceptrum, uel pileum, uel claues, uel
+            <lb ed="#V" n="13"/>quodpiam ahu d insigne reipublicae, sic dum
+            <lb ed="#V" n="14"/>oi dinatur ecclesiae minister, forma ordinandi
+            <lb ed="#V" n="15"/>esse debet, Accipe potestatem, tradita materia
+            <lb ed="#V" n="16"/>circa quam usus eiusdem potestatis uersatur.
+            <lb ed="#V" n="17"/>Et quia potestas per usum eius designat,
+            opri<lb ed="#V" n="18" break="no"/>me dicitur in forma, Accipe potestatem
+            offe<lb ed="#V" n="19" break="no"/>reudi sacrificium, nam ille est facnltatis usus. Et
+            <lb ed="#V" n="20"/>similiter in caeteris ordinibus. ut suis cuiusque
+            <lb ed="#V" n="21"/>locis uidebitur. Quod si contra arguas.
+            Im<lb ed="#V" n="22" break="no"/>perare est actus habentis autoritate, sed
+            auto<lb ed="#V" n="23" break="no"/>ritas effectus sacramentalis non est, nisi iDeo,
+            <lb ed="#V" n="24"/>ut distinct. 1. dictum est, in ministro nanque
+            <lb ed="#V" n="25"/>non est nisi ministerium, ergo episcopo
+            ordi<lb ed="#V" n="26" break="no"/>nanti non congruit dicere, Accipite
+            potesta<lb ed="#V" n="27" break="no"/>tem, sicut Christus dixit, Accipite spiritum
+            san<lb ed="#V" n="28" break="no"/>ctum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1004">
+            Respondetur quod quamuis in Episcopo non
+            <lb ed="#V" n="29"/>resideat prima autoritas, quia est tantum
+            Chri<lb ed="#V" n="30" break="no"/>sti minister, habet nihilominus potestatem, hoc
+            <lb ed="#V" n="31"/>est, ordinis characterem similem illi, quem
+            con<lb ed="#V" n="32" break="no"/>fert. Differt tamen hoc a reliquis sacramentis,
+            <lb ed="#V" n="33"/>quod nullum aliorum ad hoc conditum est,
+            <lb ed="#V" n="34"/>ut minister similem facultatem ei, quam
+            ha<lb ed="#V" n="35" break="no"/>bet, conferat suscipienti, led hoc huic
+            sacramen<lb ed="#V" n="36" break="no"/>to est peculiare, quod per ipsum similis
+            pore<lb ed="#V" n="37" break="no"/>stas ipsi, quae est in ministro, traducitur in
+            su<lb ed="#V" n="38" break="no"/>scipientem, sicut ignis in subiecto similem sui
+            <lb ed="#V" n="39"/>formam producit. Itaque effectus aliorum
+            sa<lb ed="#V" n="40" break="no"/>cramentorum est suscipientem per gratiam
+            as<lb ed="#V" n="41" break="no"/>fimilare Deo, non autem ministro, qui saepe
+            <lb ed="#V" n="42"/>assolet illa carere, eftectus autem huius
+            sacra<lb ed="#V" n="43" break="no"/>menti est, ut ordinans per characterem
+            assimi<lb ed="#V" n="44" break="no"/>let sibi suscipientem, &amp; ideo congruentissime
+            <lb ed="#V" n="45"/>dicit, Accipe potestatem, uidelicet, qua ego
+            <lb ed="#V" n="46"/>polleo. Hoc enim non profert nisi tanquam
+            <lb ed="#V" n="47"/>Christi min ster, sicut in baptismo baptizans
+            <lb ed="#V" n="48"/>ait, Ego te baptizo.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1050">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Valentius autem argumentum est, quod cum
+            <lb ed="#V" n="50"/>inter effectus sacramenti gratia sit
+            praeltautior<lb ed="#V" n="51" break="no"/>charadere, apparet quod potius forma
+            debe<lb ed="#V" n="52" break="no"/>ret designare grattam, quani characterem, &amp;
+            <lb ed="#V" n="53"/>tamen illa facukas, quae per formam expruni
+            <lb ed="#V" n="54"/>tur, non est nisi character. Huius aute
+            respon<lb ed="#V" n="55" break="no"/>sum ex tis, qua modo dicebamus colligitur,
+            <lb ed="#V" n="56"/>uidelicet, quod quamuis gratia secundum se sit
+            <lb ed="#V" n="57"/>excellentior, ut pote per quam suscipiens iusti
+            <lb ed="#V" n="58"/>ficator, nihilominus finis huius sacramenti non
+            <lb ed="#V" n="59"/>fuit sanctificare suscipientemn, quatenus est
+            <lb ed="#V" n="60"/>persona priuata, nam ad hoc alia sacramenta
+            <lb ed="#V" n="61"/>fufficiebant, sed dare ei pablicam potestatem,
+            <lb ed="#V" n="62"/>&amp; ideo illam potius debuit formam explicare.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1084">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Aliud hic dubium tractat soluendum, utrum
+            <lb ed="#V" n="64"/>inpositio manuum sit pars forma huius
+            sacra<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>menti. Sed huius examen artic. 4. inter
+            tractan<lb ed="#V" n="66" break="no"/>dum de finguiis ordinibus commodius fiet.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1097">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Quod autem in praefato concilio additur
+            <lb ed="#V" n="68"/>formae, In nomine patris &amp; filii &amp; spiritus san
+            <lb ed="#V" n="69"/>di, non est de essentia eiusdem formɇ, sed de
+            <lb ed="#V" n="70"/>decentia. Nam ut distinct. 7. artic. 4. dictum est,
+            <lb ed="#V" n="71"/>sola sacramenta baptismi &amp; confirmationis,
+            <lb ed="#V" n="72"/>quia in illis sit professio fidei, inuocationem
+            <lb ed="#V" n="73"/>trinitatis tanquam de essentia requirunt.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1116">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Ex his colligitur de materia, secunda
+            con<lb ed="#V" n="75" break="no"/>clusio priori similis. Materia huius
+            sacramen<lb ed="#V" n="76" break="no"/>ti est, res illa, quae suscipienti ordines
+            tradi<lb ed="#V" n="77" break="no"/>tur, ut calix cum hostia, uel enangeliorum
+            li<lb ed="#V" n="78" break="no"/>ber, &amp; urceoli &amp; claues ecclesiae, ut on aliis
+            <lb ed="#V" n="79"/>ordinationibus dicturi sumus. Conclusio,
+            <lb ed="#V" n="80"/>ueluti praecedens, est assentio eiusdem
+            Eloren<lb ed="#V" n="81" break="no"/>tinae synodi, cui &amp; rato haec suffragatur, quid
+            <lb ed="#V" n="82"/>materia debet esse formae o ptata, cum ergo
+            <lb ed="#V" n="83"/>forma sic imperatoria, Accipe potestatem,
+            <lb ed="#V" n="84"/>applicatio materiae debet esse traditio
+            uaso<lb ed="#V" n="85" break="no"/>rum, &amp; instrumentorum, quibus usus eiusdem
+            <lb ed="#V" n="86"/>potestatis designatur. Penitius uero eandem
+            <lb ed="#V" n="87"/>rationem speculatus Sanct. Thom. ex eodem
+            <lb ed="#V" n="88"/>principio prioris conclusionis &amp; hanc
+            quo<lb ed="#V" n="89" break="no"/>que elicuit. Enimuero sacramentorum, quae
+            <lb ed="#V" n="90"/>in usu materiae consistunt, materia debet
+            fi<lb ed="#V" n="91" break="no"/>gnificare effectum sacramenti extrinsecus
+            ad<lb ed="#V" n="92" break="no"/>uenire, sicut ablutione baptismi significatur,
+            <lb ed="#V" n="93"/>per illam, adiuncta forma, animam ablui.
+            Se<lb ed="#V" n="94" break="no"/>cus in sacramento Poenitentiae, ubi materia
+            <lb ed="#V" n="95"/>sunt intrinseci actus ipsius poenitentis, qui
+            <lb ed="#V" n="96"/>ideo ab intrinseco ad eius sanctificationem
+            <lb ed="#V" n="97"/>concurrunt. Riusmodi autem materiam,
+            qu<lb ed="#V" n="98" break="no"/>forinsecus admouentur, diuersa est ratio.
+            <lb ed="#V" n="99"/>Nam cum alia sacramenta ordinentur ad
+            san<lb ed="#V" n="100" break="no"/>ctificandum suscipientem per gratiam, quae
+            <lb ed="#V" n="101"/>quidem gratis a Deo ipso deriuatur, &amp; non
+            <lb ed="#V" n="102"/>a gratia, quae est in ministro, siquidem
+            exi<lb ed="#V" n="103" break="no"/>stens in peccato uirtute sacramenti, quod
+            <lb ed="#V" n="104"/>confert, sanctificat hominem, necesse eit ut
+            <lb ed="#V" n="105"/>materia per sui applicationem uirtutem
+            ha<lb ed="#V" n="106" break="no"/>beat sanctificandi, sicut aqua in baptismo
+            <lb ed="#V" n="107"/>per ablutionem, &amp; chrisma in confirmatione
+            <lb ed="#V" n="108"/>per unctionem, ad denotandum, quod
+            mi<lb ed="#V" n="109" break="no"/>nister non sandtisicat nisi per uirtutem Dei,
+            <lb ed="#V" n="110"/>quae est in materia. In isto autem quia per
+            <lb ed="#V" n="111"/>se primo non ordinatur nisi ad conturendam
+            <lb ed="#V" n="112"/>potestatem, quae est character, quae quidem
+            <lb ed="#V" n="113"/>deriuatur a Deo per ministrum habentem
+            si<lb ed="#V" n="114" break="no"/>milem characterem, tota uirtus
+            sacramenta<lb ed="#V" n="115" break="no"/>Iis est in ministro &amp; in forma, quam protert.
+            <lb ed="#V" n="116"/>Quate materia non applicatur sicut habens
+            <lb ed="#V" n="117"/>uirtutem, ueluti aqua in baptitmo, &amp;
+            chiit<lb ed="#V" n="118" break="no"/>ma in confirmatione, sed ad determinandum
+            <lb ed="#V" n="119"/>intentionem ministri, &amp; ad designandam ex
+            <lb ed="#V" n="120"/>plicandamque facultatem illam, quam
+            elar<lb ed="#V" n="121" break="no"/>gitur, quare materia potius significat u sum
+            <lb ed="#V" n="122"/>potestatis exhibit ae a ministro, quam
+            ip<lb ed="#V" n="123" break="no"/>sam potestatem. Idque deinde luculentius
+            <lb ed="#V" n="124"/>confirmatur ex diuerso modo ad alicendi
+            ma<lb ed="#V" n="125" break="no"/>teriam, nam in caeteris sacramentis debet
+            <lb ed="#V" n="126"/>materia tangere suscipientem per modum
+            cau<lb ed="#V" n="127" break="no"/>sae efficientis, ut abluendo, ungendo &amp;c.
+            <lb ed="#V" n="128"/>ut Iuscipiens patiatur ab illa, in hoc uero
+            sa<pb ed="#V" n="4-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cramento potius suscipiens agit tangendo &amp;
+            <lb ed="#V" n="2"/>accipiendo materiam.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1246">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> Cauendus est hic tamen error, ne quis putet
+            <lb ed="#V" n="4"/>traditionem illam materiae non concurrere ad
+            <lb ed="#V" n="5"/>utrumque sacramentt effectum, scilicet, gratiam
+            <lb ed="#V" n="6"/>&amp; characterem, imo concurrit simul cum
+            for<lb ed="#V" n="7" break="no"/>ma, quia est pars sacramenti. Sed solum ait S.
+            <lb ed="#V" n="8"/>Thom. quod non concurrit per modum rei,
+            <lb ed="#V" n="9"/>in qua tit uirtus, sed ad determinandam &amp; de
+            <lb ed="#V" n="10"/>signandam potestatem, quae confertur. Quod
+            <lb ed="#V" n="11"/>quidem discrimen ide praeterea patescit, quod
+            <lb ed="#V" n="12"/>materia aliorum sacramentorum, ut chrisma
+            <lb ed="#V" n="13"/>in confrmatione, &amp; oleum in extrema
+            un<lb ed="#V" n="14" break="no"/>ctione, &amp; aqua baptismi, dum solenniter fit,
+            <lb ed="#V" n="15"/>benedicuntur &amp; cousecrantur, &amp; prae
+            omni<lb ed="#V" n="16" break="no"/>bus materia eucharistiae, materia uero huius
+            <lb ed="#V" n="17"/>sacramenti minime. Vnum autem hic
+            subori<lb ed="#V" n="18" break="no"/>tur dubium, utrum materia debeat tangere
+            <lb ed="#V" n="19"/>suscipientem, sicut in reliquis sacramentis,
+            <lb ed="#V" n="20"/>seu potius suscipiens debeat eam tangere, cum
+            <lb ed="#V" n="21"/>et ab episcopo porrigitur. Sanct. Thom. in
+            <lb ed="#V" n="22"/>praesentiarum refert duas opmniones, arguit
+            <lb ed="#V" n="23"/>entm sic tertio loco. In quolibet sacramento
+            <lb ed="#V" n="24"/>habente materiam nec siarius est contactus
+            <lb ed="#V" n="25"/>materiae ad eum, qui suscipit tacramentum,
+            <lb ed="#V" n="26"/>sed, ut a quibusdam dicirar, contactus
+            mate<lb ed="#V" n="27" break="no"/>riarum ia noc sacramento ab eo, qui illud
+            su<lb ed="#V" n="28" break="no"/>scipit, non est de necessitate sacramenti, sed
+            eo<lb ed="#V" n="29" break="no"/>rum porrectio, ergo in hoc f. cramento nulla
+            <lb ed="#V" n="30"/>reperitur materia. Etc tamen litera
+            responsio<lb ed="#V" n="31" break="no"/>nis mendosissima, &amp; uix mtelligibilis, debet
+            er<lb ed="#V" n="32" break="no"/>ge hoc pacto uel legi, uet intelhgi, quod
+            sulti<lb ed="#V" n="33" break="no"/>nendo dictum illud, nempe, illorum opinione,
+            <lb ed="#V" n="34"/>scilicet contactum non esse ueceflarium, ratio
+            <lb ed="#V" n="35"/>erus potest ex dictis colligi, uidelicet, y cum
+            <lb ed="#V" n="36"/>in reliquis sacramentis effectus, ut dicum est,
+            <lb ed="#V" n="37"/>qui est gratia, non acciptatur a ministro, qui ea
+            <lb ed="#V" n="38"/>potest carere, sed a materia, necesse est, ut
+            mate<lb ed="#V" n="39" break="no"/>ria tangat suscipientem. In sacramento uero
+            <lb ed="#V" n="40"/>ordinis, effectus, nempe, character non
+            suscipi<lb ed="#V" n="41" break="no"/>tur a materia, sed a mmnistro habente
+            characte<lb ed="#V" n="42" break="no"/>rem, ut expositum est, &amp; ideo porrectio
+            mate<lb ed="#V" n="43" break="no"/>riae ab episcopo magis est de essentia
+            sacramen<lb ed="#V" n="44" break="no"/>ti, quam suscipientis contactus. At ueros.
+            <lb ed="#V" n="45"/>Tho. propensius inclinat in alteram opinionem,
+            <lb ed="#V" n="46"/>appat et enim, inquit, quod contactus materiae
+            <lb ed="#V" n="47"/>sit de essentia sac amenti, nam uidetur forma
+            <lb ed="#V" n="48"/>ipsa, Accipe potestatem, id exigere. Et
+            confir<lb ed="#V" n="49" break="no"/>matur. Accipere est correlatiuum huius, quod
+            <lb ed="#V" n="50"/>est dare, cum ergo episcopus det potestatem,
+            <lb ed="#V" n="51"/>&amp; iubeat, ut alter accipiat, uidetur
+            necessa<lb ed="#V" n="52" break="no"/>rium, ut manibus tangat. Fatemur ergo hanc
+            <lb ed="#V" n="53"/>opintonem multo probabiliorem altera, nam
+            <lb ed="#V" n="54"/>cum episcopus non tradat potestatem solo
+            uer<lb ed="#V" n="55" break="no"/>bo, sed offetendo materiam, certe
+            probabilissi<lb ed="#V" n="56" break="no"/>num est, quod suscipiens debeat eam tangere.
+            <lb ed="#V" n="57"/>Imo Ca ctanus quodlibet, quaest. 16. duo
+            asse<lb ed="#V" n="58" break="no"/>uerat. Primum, quod non opinatiue, sed
+            asser<lb ed="#V" n="59" break="no"/>tiue ducendum eit requiri contactum.
+            Secun<lb ed="#V" n="60" break="no"/>dem, quod neccllarium cit illum contactum
+            <lb ed="#V" n="61"/>simul fieri dum episcopus formam profert,
+            <lb ed="#V" n="62"/>sicut in caeteris sacramentis, in quibus
+            requi<lb ed="#V" n="63" break="no"/>ritut simul concursus materiae &amp; formae.
+            Ve<lb ed="#V" n="64" break="no"/>ruutamen m summa. uerb. Ozdinandi,
+            scip<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>sum uidetur ietractasse, dicens, son esse
+            ne<lb ed="#V" n="66" break="no"/>cessatium uidetur retractasse, dicens, non esse
+            <lb ed="#V" n="67"/>necessarium contactum, quia neque in
+            conci<lb ed="#V" n="68" break="no"/>lio Florentino, neque in Pontificali ponitur
+            <lb ed="#V" n="69"/>tanquam necessarius. Et re uera non usque
+            a<lb ed="#V" n="70" break="no"/>deo uidetur opinio S. Thomae necessaria, naui
+            <lb ed="#V" n="71"/>hoc discrimen, quod pro altera opinione
+            atru<lb ed="#V" n="72" break="no"/>lit in er materiam huius sacrauienti &amp; aliorum,
+            <lb ed="#V" n="73"/>multum eidem opinioni taciet. Materia
+            siqui<lb ed="#V" n="74" break="no"/>dem huius sacramenti non habet uirtutem co
+            <lb ed="#V" n="75"/>modo, que materia aliorom ad aliquam actionem
+            <lb ed="#V" n="76"/>erga suscipientem, puta, ad abluendum, ungeu
+            <lb ed="#V" n="77"/>dum &amp;c. Sed solum ad deternunandam
+            inten<lb ed="#V" n="78" break="no"/>tionem agentis, illa autem determinatio
+            pos<lb ed="#V" n="79" break="no"/>set siguincari per id, quod episcopus ostendat
+            <lb ed="#V" n="80"/>praesentem materiam, nempe, calicem &amp;
+            ho<lb ed="#V" n="81" break="no"/>stiam, ut suscipiens usum illius potestatis
+            in<lb ed="#V" n="82" break="no"/>telligat. Et tunc dicendum esset quod materia per
+            <lb ed="#V" n="83"/>ostensionem concurreree ad effectum
+            sacta<lb ed="#V" n="84" break="no"/>menti.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1428">
+            Item quia in sermonibus fa miliaribus
+            <lb ed="#V" n="85"/>cum quis donat aequum alteri, alter solo nutu
+            <lb ed="#V" n="86"/>uel uerbo potest accipere illum, licet non
+            tan<lb ed="#V" n="87" break="no"/>gat. Et sic certe non uidetur omnino
+            necessa<lb ed="#V" n="88" break="no"/>rius coutadus. Quod si quis contra arguat.
+            <lb ed="#V" n="89"/>Sequeretur ex hoc, quod sine oblatione
+            mate<lb ed="#V" n="90" break="no"/>riae posset episcopus sole uerbo dicere, Accipe
+            <lb ed="#V" n="91"/>potestatem offerendi sacrificium &amp;c. Negatur
+            <lb ed="#V" n="92"/>consequentia, nam cum in omui sacramento
+            <lb ed="#V" n="93"/>fit necessaria materia &amp; forma, non sufacit,
+            <lb ed="#V" n="94"/>quod Pontifex suam intentionem solo uerbo
+            <lb ed="#V" n="95"/>patefaciat, sed ostendendo p: ae sentem
+            mate<lb ed="#V" n="96" break="no"/>riam, ut actu intelligatur tunc potestas
+            tradu<lb ed="#V" n="97" break="no"/>ct. Haec dixerim, non quod negare
+            contende<lb ed="#V" n="98" break="no"/>rim contactum requiri, imo requiri
+            compro<lb ed="#V" n="99" break="no"/>bo, sed ad tollendos eorum scrupulos, qui
+            ar<lb ed="#V" n="100" break="no"/>bitrantur nisi tetigerint calicem &amp; simul
+            ho<lb ed="#V" n="101" break="no"/>stiam nullatenus esse ordinatos. Nam cum con
+            <lb ed="#V" n="102"/>tactus ille non sit nisi caeremonia,
+            quomodo<lb ed="#V" n="103" break="no"/>cunque tangant sufficit. Imo fortasse licet non
+            <lb ed="#V" n="104"/>attingant hostiam, sed solum calicem tangant,
+            <lb ed="#V" n="105"/>illic censentur totum, quod ibi dator,
+            pertmn<lb ed="#V" n="106" break="no"/>gere, nam sicuti qui tangit calicem censetur
+            <lb ed="#V" n="107"/>tangere mnum, quod est meus, uta &amp; hostiam,
+            <lb ed="#V" n="108"/>quae est supra patenam. Tametti non
+            negaue<lb ed="#V" n="109" break="no"/>rim, quin lit adhiben da diligent a
+            contingen<lb ed="#V" n="110" break="no"/>di ettam hostiam ad modum in Pontificali
+            Ro<lb ed="#V" n="111" break="no"/>mano praescriptum. Quod autt Catetanus ait,
+            <lb ed="#V" n="112"/>requiri simul concurrere contactum cum
+            for<lb ed="#V" n="113" break="no"/>ma, non intelligitur matematice, ut non
+            finia<lb ed="#V" n="114" break="no"/>tur uerborum prolatio antequam tactus fiat,
+            <lb ed="#V" n="115"/>ut in materia baptismi diximus, sed satis est quod
+            <lb ed="#V" n="116"/>sint simul more loquendi humano. Nam qui
+            <lb ed="#V" n="117"/>dicit. Ego te baptizo, ti statim baptizet, simul
+            <lb ed="#V" n="118"/>censetur dicere &amp; facere. Quin uero imprae
+            len<lb ed="#V" n="119" break="no"/>tiarum forma multo minus requirit, ut
+            conta<lb ed="#V" n="120" break="no"/>cus simul niat, nam ad uerificandum illud
+            uer<lb ed="#V" n="121" break="no"/>bum accipe, non exigitur ex ui significationis,
+            <lb ed="#V" n="122"/>ut antequam praecipiens mandatum proferat,
+            <lb ed="#V" n="123"/>alter adimpleat, sed quod statim accipiat. Ad
+            <lb ed="#V" n="124"/>primum igitur argumetum iam responsum est
+            <lb ed="#V" n="125"/>per discrimen inter hoc sacramentum &amp;
+            reli<lb ed="#V" n="126" break="no"/>qua, nempe, quod per alia assimilatur suscipiens
+            <lb ed="#V" n="127"/>per gratiam Deo, &amp; ideo necesse est, ut materia
+            <lb ed="#V" n="128"/>ipsorum per applicatione habeat illam uirtutem d
+            <pb ed="#V" n="4-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>uinam, que explicatur in forma, Ego te
+            ba<lb ed="#V" n="2" break="no"/>ptizo, idest, applico uirtutem diuinam.
+            Effe<lb ed="#V" n="3" break="no"/>ctus autem huius est, ut ordinans assimilet
+            si<lb ed="#V" n="4" break="no"/>bi suscipientem per uirtutem, quae est in ipso,
+            <lb ed="#V" n="5"/>nempe, per characterem, &amp; ideo est actio
+            uni<lb ed="#V" n="6" break="no"/>uoca, qua agens assimilat sibi passum. Atque
+            <lb ed="#V" n="7"/>adeo non requiritur, ut forma explicet aliquam
+            <lb ed="#V" n="8"/>uirtutem, quɇ est in materia, sed traditionem
+            <lb ed="#V" n="9"/>uirtutis, quae est in ministro per uerbum
+            impe<lb ed="#V" n="10" break="no"/>randi. Accipe potestatem &amp;c. Et per hoc ipsum
+            <lb ed="#V" n="11"/>dilutum restat secundum argumentum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1p14g-Dd1e1555">
+          <head xml:id="ddsliv-b1p14g-Hd1e1557">Articulus 3</head>
+          <head xml:id="ddsliv-b1p14g-Hd1e1559" type="question-title">Utrum convenienter sint in ecclesia septem ordines distincti</head>
+          <p xml:id="ddsliv-b1p14g-d1e1562">
+            <lb ed="#V" n="12"/>ARTICVLVS III.
+            <lb ed="#V" n="13"/>Vtrum conuenienter sint in ecclesia
+            <lb ed="#V" n="14"/>septem ordines distincti.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1571">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="initial"/> Eries legitima exposcere
+            uide<lb ed="#V" n="16" break="no"/>batur, ut post considerationem
+            <lb ed="#V" n="17"/>substantiae &amp; partium
+            sacra<lb ed="#V" n="18" break="no"/>menti, de eius effectibus
+            dice<lb ed="#V" n="19" break="no"/>remus. At quoniam non eadem
+            <lb ed="#V" n="20"/>apparet ratio in omnibus
+            or<lb ed="#V" n="21" break="no"/>dinibus eosdem proferendi
+            ef<lb ed="#V" n="22" break="no"/>fectus, ne sit opus eadem pluries resumere,
+            con<lb ed="#V" n="23" break="no"/>gruentius est, ut de ordinum distinctione &amp;
+            nu<lb ed="#V" n="24" break="no"/>mero praemittatur sermo. Arguitur ergo quod
+            <lb ed="#V" n="25"/>ordinum multiplicatio non erat decens. Virtus
+            <lb ed="#V" n="26"/>enim quanto maior, tanto minus est
+            multipli<lb ed="#V" n="27" break="no"/>cata, &amp; ideo non est nisi unicus Deus, unicus
+            <lb ed="#V" n="28"/>Dei uicarius, ac in republica rex unus, qua de
+            <lb ed="#V" n="29"/>causa Aristo. 8. Ethic. regiam potestatem praetu
+            <lb ed="#V" n="30"/>lit omnibus aliis, in quibus plures gubernant,
+            <lb ed="#V" n="31"/>ordo autem ea ratione, qua homines constituit
+            <lb ed="#V" n="32"/>in altiori gradu, quam sit reliquus populus,
+            di<lb ed="#V" n="33" break="no"/>gnior est reliquis sacramentis, quae non
+            multi<lb ed="#V" n="34" break="no"/>plicantur, non enim est nisi unicus baptismus,
+            <lb ed="#V" n="35"/>unica confirmatio &amp;c. ergo multo minus
+            de<lb ed="#V" n="36" break="no"/>cuit in plures diuidi.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1622">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si plures essent ordines, aut
+            diui<lb ed="#V" n="38" break="no"/>sio sacramenti ordinis in plures, esset ueluti
+            <lb ed="#V" n="39"/>totius in partes integrales, sicut homo
+            diuidi<lb ed="#V" n="40" break="no"/>tur in caput, manus &amp; pedes, aut totius
+            uniuer<lb ed="#V" n="41" break="no"/>salis in partes subiectiuas, scilicet, generis in
+            <lb ed="#V" n="42"/>species, ut animalis in hominem &amp; equum. Si
+            <lb ed="#V" n="43"/>primum dederis, tunc sequitur quod sacramentum
+            <lb ed="#V" n="44"/>non uerificatur de aliquo in speciali, totum
+            <lb ed="#V" n="45"/>enim non praedicatur de parte integrali, quia
+            <lb ed="#V" n="46"/>nec caput nec manus est homo, si secundum ad
+            <lb ed="#V" n="47"/>miseris, tunc singuli per se ordines sunt
+            sacra<lb ed="#V" n="48" break="no"/>menta, atque adeo omnes simul sunt septem sa
+            <lb ed="#V" n="49"/>xramenta, nam genus pluraliter praedicatur de
+            <lb ed="#V" n="50"/>speciebus simul iunctis, siquidem homo &amp;
+            e<lb ed="#V" n="51" break="no"/>quus sunt plura animalia. Quod si uerum esset,
+            <lb ed="#V" n="52"/>plura essent quam septem sacramenta, nam
+            prae<lb ed="#V" n="53" break="no"/>ter haec sunt sex alia, baptismus confirmatio. &amp;c.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1663">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Esto plures deberent esse ordines,
+            ap<lb ed="#V" n="55" break="no"/>paret non congruere, ut essent numero septem, nam
+            <lb ed="#V" n="56"/>ordinn numerus secundum actiones
+            hierarchi<lb ed="#V" n="57" break="no"/>cas multiplicandus est, secundum aute Dionysium
+            <lb ed="#V" n="58"/>de ecclesis. hierarch. tres sunt tantum hierarchiae
+            <lb ed="#V" n="59"/>actiones, scilicet, purgare, illuminare, &amp;
+            perfi<cb ed="#V" n="b"/><lb ed="#V" n="60" break="no"/>cere, quare tres duntaxat ordines distinguit,
+            <lb ed="#V" n="61"/>diaconatus, presbyteratus, &amp; episcopatus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1685">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Quarto ab aduersa parte arguitur, quod
+            de<lb ed="#V" n="63" break="no"/>berent esse plures, scilicet saltem nouem. Virtus,
+            <lb ed="#V" n="64"/>ut modo dicebamus, quo altior est, minus est
+            <lb ed="#V" n="65"/>multiplicabilis, sed hierarchiae angelorum, quae
+            <lb ed="#V" n="66"/>sublimiores sunt quam hierarchiae ecclesiae
+            mi<lb ed="#V" n="67" break="no"/>litantis, sunt nouem, ergo in ecclesia deberent
+            <lb ed="#V" n="68"/>esse nouem. In contrarium est usus
+            orthodox<lb ed="#V" n="69" break="no"/>ecclesiz, quae ordines in septem diuidit.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1706">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem praesentem duabus
+            conclu<lb ed="#V" n="71" break="no"/>sionibus respondetur. Prima.
+            Congruentissi<lb ed="#V" n="72" break="no"/>mum fuit, ut ordines ecclesiastici plures essent
+            <lb ed="#V" n="73"/>triplici ex causa. Prima fuit, ut pulchritudo
+            di<lb ed="#V" n="74" break="no"/>uinae sapientiae in ecclesiastico cultu
+            fulgen<lb ed="#V" n="75" break="no"/>tius splendesceret. Sapientia enim Dei licet in
+            <lb ed="#V" n="76"/>se una sit maxime, eademque simplicissima,
+            <lb ed="#V" n="77"/>extra se tamen multiiuga effectuum uarietate
+            <lb ed="#V" n="78"/>promicat, ut patet in orbium coelestium,
+            astro<lb ed="#V" n="79" break="no"/>rumque concinnentissima multitudine, &amp; in
+            <lb ed="#V" n="80"/>elementorum compositione, &amp; in
+            numerosissi<lb ed="#V" n="81" break="no"/>ma fructuum, animalium, aliarumque rerum
+            <lb ed="#V" n="82"/>copia. Eodem ergo modo ecclesia diuersis gratia
+            <lb ed="#V" n="83"/>dibus, ordinibus, &amp; hierarchiis diuinam refert
+            <lb ed="#V" n="84"/>sapientiam. Inde enim regina Saba, ut 3. Reg.
+            <lb ed="#V" n="85"/>10. legitur, admirata est Salomonis sapientiam,
+            <lb ed="#V" n="86"/>quod domum Dei tanta ministrorum
+            uarieta<lb ed="#V" n="87" break="no"/>te extructam decorasset. Et Dauid psalmo 44.
+            <lb ed="#V" n="88"/>ecclesiam contemplatus est tanquam reginam a
+            de<lb ed="#V" n="89" break="no"/>xtris sedentem circundatam uarietate. Secunda
+            ra<lb ed="#V" n="90" break="no"/>tio sumitur ex subuentione humanae
+            infirmita<lb ed="#V" n="91" break="no"/>tis. Nequiuerant enim omnia, quae ad diuinum cul.
+            <lb ed="#V" n="92"/>tum attinent, per unum ministrorum genus
+            com<lb ed="#V" n="93" break="no"/>mode expleri, ob idque plura adhibita sunt.
+            <lb ed="#V" n="94"/>Quam ob rem &amp; antiquitus, ut Numeri 11.
+            legi<lb ed="#V" n="95" break="no"/>tur, Moysi dominus leptuaginta senes in
+            adiu<lb ed="#V" n="96" break="no"/>tdrium adhibuit, &amp; Christus in Euangelio
+            se<lb ed="#V" n="97" break="no"/>ptuaginta duos discipulos adiunxit apoitolis.
+            <lb ed="#V" n="98"/>Tertia denique ratio fuit secundum Dionysium
+            <lb ed="#V" n="99"/>loco citato, ut multiplicatis ministris diuini
+            <lb ed="#V" n="100"/>cultus, amplior hominibus panderetur uia
+            eo<lb ed="#V" n="101" break="no"/>dem modo proficiendi.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1779">
+            Secunda conclusio.
+            Se<lb ed="#V" n="102" break="no"/>ptenarius ordinum numerus fuit congruentissi
+            <lb ed="#V" n="103"/>mus, qui sunt, praesbyter, diaconus,
+            lubdiaco<lb ed="#V" n="104" break="no"/>nus, acolytus, seu acoluthus, exorcista, lector,
+            <lb ed="#V" n="105"/>&amp; ostiarius. Hanc conclusione negauit
+            VVit<lb ed="#V" n="106" break="no"/>cleff, ut est uidere apud VValdensem tomo. 2.
+            <lb ed="#V" n="107"/>de lacrament. cap. 116. dicens, Christum non
+            in<lb ed="#V" n="108" break="no"/>stituisie nisi duos ordines, scilicet, apostolorum,
+            <lb ed="#V" n="109"/>qui erant sacerdotes, &amp; septuaginta duorum
+            <lb ed="#V" n="110"/>discipulorum, Lucae 1o. qui erant sicut diaconi,
+            <lb ed="#V" n="111"/>hoc est, ministri apostolorum. Redarguitur autem
+            <lb ed="#V" n="112"/>eius error testimoniis multis sanctorum, quos
+            <lb ed="#V" n="113"/>illic VValdensis in testes accersit. Extat enim
+            <lb ed="#V" n="114"/>inter canones apostolorum cap. 42. &amp; 4 3.
+            Sep<lb ed="#V" n="115" break="no"/>tenarius iste numerus ministrorum altaris, qu'
+            <lb ed="#V" n="116"/>quidem canon semper fuit habitus in
+            uenera<lb ed="#V" n="117" break="no"/>tione, ut autor imperfecti Homil. 53. super
+            <lb ed="#V" n="118"/>Matt. edocet. Et Clemens apostolis proximus,
+            <lb ed="#V" n="119"/>imo coaetaneus in Epistol. 3. ad uniuersos
+            eos<lb ed="#V" n="120" break="no"/>dem septem ministros racenset. Et Anacletus
+            <lb ed="#V" n="121"/>sub id fere temporis etiam Pontifex ca. 2.
+            suo<lb ed="#V" n="122" break="no"/>rum decretorum in solennibus diebus
+            diaco<lb ed="#V" n="123" break="no"/>nos iubet episcopo assistere, &amp; subdiaconos
+            <pb ed="#V" n="5-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>atque reliquos ministros. Et Ignatius
+            aposto<lb ed="#V" n="2" break="no"/>lorum quoque coaeuus in quadam epistola ad
+            <lb ed="#V" n="3"/>suos Antiochenos, Salute, inquit, sanctum
+            pre<lb ed="#V" n="4" break="no"/>sbyterum uestrum, salute sanctos diaconos,
+            <lb ed="#V" n="5"/>subdiaconos, lectores, cantores, ostiarios,
+            exor<lb ed="#V" n="6" break="no"/>cistas &amp;c. Et Cornelius papa in Epist. ad
+            Fabia<lb ed="#V" n="7" break="no"/>num Antiochenum eosdem prorsus ordines se
+            <lb ed="#V" n="8"/>ptem commemorat.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1851">
+            Atqui &amp; Eusebius lib. 6.
+            hi<lb ed="#V" n="9" break="no"/>storiae Ecclesiast. cap. 33 refert epistolam
+            Cor<lb ed="#V" n="10" break="no"/>nelii, qui tuit ducentis annis a Christo, ubi
+            eos<lb ed="#V" n="11" break="no"/>dem septem ordines commemorat. Et Ambros.
+            <lb ed="#V" n="12"/>super illud ad Ephet. 4. Dedit quosdam
+            Apo<lb ed="#V" n="13" break="no"/>stolos &amp;c. officia istorum ordinum septem de
+            <lb ed="#V" n="14"/>narrat. Et Hieronym. in prologo episto. Pauli
+            <lb ed="#V" n="15"/>ad Thessa. ait illas Apostolum misisse ab
+            Athe<lb ed="#V" n="16" break="no"/>nis per Titum &amp; Onesimum acolytum.
+            Mitti<lb ed="#V" n="17" break="no"/>mus Isidorum atque Rabanum, qui in suis
+            li<lb ed="#V" n="18" break="no"/>bris de offic. ecclesia, istorum septem ordinum
+            <lb ed="#V" n="19"/>&amp; numerum &amp; rationem satis explicant. Ec
+            <lb ed="#V" n="20"/>idem Isidorus in Epistola ad Ladriferum
+            sin<lb ed="#V" n="21" break="no"/>gulorum ordinum officia describit, &amp; refertur
+            <lb ed="#V" n="22"/>d. 25. can. Perfectis. Et di. 2j. cau. Presbyter, &amp;
+            <lb ed="#V" n="23"/>pluribus subsequentibus ex Concilio
+            Carthagi<lb ed="#V" n="24" break="no"/>nensi. 4. de singulorum septem ordinum
+            pro<lb ed="#V" n="25" break="no"/>motione amplior fit sermo. Et tandem Hugo
+            <lb ed="#V" n="26"/>lib. 2. de sacrament. par. 3. c. 5. que Magist. sentem.
+            <lb ed="#V" n="27"/>imitatur, eosdem septem ordines quasi per
+            ec<lb ed="#V" n="28" break="no"/>clesiam receptis simos enumerat. Est ergo
+            con<lb ed="#V" n="29" break="no"/>clusio nostra catholica qua affirmatur, hos se
+            <lb ed="#V" n="30"/>ptem ordines antiquis simos: nempe, a
+            tempo<lb ed="#V" n="31" break="no"/>re apostolorum semper in ecclesia fuisse
+            cele<lb ed="#V" n="32" break="no"/>bres. Error ergo est dicere septuaginta duos
+            di<lb ed="#V" n="33" break="no"/>scipulos fuisse diaconos: quippe cum
+            presby<lb ed="#V" n="34" break="no"/>teri fuerint, quos dominus in adiutorium
+            apo<lb ed="#V" n="35" break="no"/>stolorum, ac subinde episcoporum! cooptauit:
+            <lb ed="#V" n="36"/>nam de institutione diaconorum art, sequenti
+            <lb ed="#V" n="37"/>dicemus. Rationem aute huius numeri sent
+            <lb ed="#V" n="38"/>qui uelint ex adaptione ad gratias gratis
+            da<lb ed="#V" n="39" break="no"/>ras uenari, quas Apostolus. 1. Corin. 17.
+            connu<lb ed="#V" n="40" break="no"/>merat, dicentes sermonem sapientiae conuenire
+            <lb ed="#V" n="41"/>episcopo, qui est aliorum ordinator: ordinare
+            <lb ed="#V" n="42"/>enim, actus sapientiae est. Sermonem uero
+            scien<lb ed="#V" n="43" break="no"/>tis sacerdoti competere, qui claui scientiae in
+            <lb ed="#V" n="44"/>sacramento poenitentiae utitur: sed fidem
+            com<lb ed="#V" n="45" break="no"/>petere diacono, qui legit euangelium fidei. Vir
+            <lb ed="#V" n="46"/>rurum autem opera tribuunt subdiacono, in
+            <lb ed="#V" n="47"/>quo incipit continentiae uotum, quae omnium
+            <lb ed="#V" n="48"/>est uirtutum genitrix. Interpretationem
+            ser<lb ed="#V" n="49" break="no"/>monum acolyto, qui lumine, quod defert,
+            iu<lb ed="#V" n="50" break="no"/>terpret ationem scripturae significat. Et gratiam
+            <lb ed="#V" n="51"/>sanitatum exorcistɇ, qui daemones expellunt.
+            <lb ed="#V" n="52"/>Et genera linguarum psalmistx, &amp; prophetiam
+            <lb ed="#V" n="53"/>lectori, &amp; discretionem spirituum ostiario, qui
+            <lb ed="#V" n="54"/>quosdam repellit, &amp; quosdam admittit.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1953">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Attamen adaptatio haec non est apta.
+            Pri<lb ed="#V" n="56" break="no"/>mum, quia gratiae gratis datae secundum
+            apo<lb ed="#V" n="57" break="no"/>stolum non dantur eidem, sed diuersis, &amp; tame
+            <lb ed="#V" n="58"/>ordines eidem conferuntur. Item quia
+            episco<lb ed="#V" n="59" break="no"/>patus, ut uidebimus, non est ordo: neque uero
+            <lb ed="#V" n="60"/>psalmistae officium. Sed quae praecipue
+            aduer<lb ed="#V" n="61" break="no"/>sus istos ratio pugnat, est, quod ordinum
+            fun<lb ed="#V" n="62" break="no"/>ciones nullis indigent gratiis gratis datis.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e1975">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Propterea alii aliam rationem
+            comminiscun<lb ed="#V" n="64" break="no"/>tur, ut numerum ordinum instar coelestis
+            hie<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>rarchiae conditum uelint. Officia quippe
+            ange<lb ed="#V" n="66" break="no"/>lorum sunt purgare, illuminare, &amp; perficere.
+            <lb ed="#V" n="67"/>Aiunt igitur, quod ostiarius purgat exterius,
+            <lb ed="#V" n="68"/>arcendo malos ab ingressu ecclesiae, &amp;
+            admit<lb ed="#V" n="69" break="no"/>tendo bonos: interius uero purgat acolytus:
+            <lb ed="#V" n="70"/>quippe qui lumine cerei, quem defert,
+            expul<lb ed="#V" n="71" break="no"/>sionem mentis tenebrarum designat.
+            Exorci<lb ed="#V" n="72" break="no"/>sta uero utroque modo purgat pellendo
+            dae<lb ed="#V" n="73" break="no"/>monem, quintus &amp; foris conturbat hominem.
+            <lb ed="#V" n="74"/>Sed illuminatio, quae fit per doctrinam,
+            quan<lb ed="#V" n="75" break="no"/>tum ad propheticam fit per Lectores, quantum
+            <lb ed="#V" n="76"/>ad euangelicam per diaconum, &amp; quantum
+            <lb ed="#V" n="77"/>ad apostolicam per subdiaconum. Perfectio
+            <lb ed="#V" n="78"/>autem communis, quae fit per sacramentum
+            <lb ed="#V" n="79"/>baptismi, poenitentiae, extremae unctionis &amp;
+            <lb ed="#V" n="80"/>eucharistiae, pertinet ad presbyterum. Alia
+            ue<lb ed="#V" n="81" break="no"/>ro excellentior per confirmationem plebis, &amp;
+            <lb ed="#V" n="82"/>ordinationem sacerdotum, &amp; consecrationem
+            <lb ed="#V" n="83"/>uirginum, incumbit episcopis. Ac demum
+            su<lb ed="#V" n="84" break="no"/>prema, quae est episcopos creare, attinet ad
+            Pa<lb ed="#V" n="85" break="no"/>pam, in quo plenitudo residet potestatis. At
+            <lb ed="#V" n="86"/>uero neque speculatio ista, legitima est. Primum,
+            <lb ed="#V" n="87"/>quia ordines coelestis hierarchiae non
+            distin<lb ed="#V" n="88" break="no"/>guuntur per illas actiones: nam cuilibet
+            hierar<lb ed="#V" n="89" break="no"/>chiae in suo gradu conueniunt omnes, ut in
+            ma<lb ed="#V" n="90" break="no"/>teria de angelis disputatur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2040">
+            Praeterea quia
+            per<lb ed="#V" n="91" break="no"/>ficere solis episcopis secundum Dionysium
+            con<lb ed="#V" n="92" break="no"/>uenit, eo, quod chrismate in confirmatione &amp;
+            <lb ed="#V" n="93"/>ordinibus utuntur, quae quidem sacrameta
+            exu<lb ed="#V" n="94" break="no"/>berantem copiam fragrantis gratiae conferunt,
+            <lb ed="#V" n="95"/>quae in balsamo designatur. Illuminare autem
+            <lb ed="#V" n="96"/>conuenit presbyteris per alia quatuor
+            sacra<lb ed="#V" n="97" break="no"/>menta: nam matrimonium non competit ad
+            <lb ed="#V" n="98"/>hierarchiam. Sed purgare conuenit diaconibus
+            <lb ed="#V" n="99"/>&amp; aliis inferioribus ordinibus, quatenus
+            ple<lb ed="#V" n="100" break="no"/>bem ad Eucharistiae functionem praeparant.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2064">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ob idque alii ordinum seriem septem donis
+            <lb ed="#V" n="102"/>spiritus sancti assimilare contendunt. ut
+            do<lb ed="#V" n="103" break="no"/>num sapientiae, quod supremum est,
+            sacerdoti<lb ed="#V" n="104" break="no"/>bus adicribatur: illud quippe donum pane
+            ui<lb ed="#V" n="105" break="no"/>tae &amp; intellectus homines cibat, quos perinde
+            <lb ed="#V" n="106"/>sacerdos eucharistia reficit. Donum uero
+            cimo<lb ed="#V" n="107" break="no"/>ris, quod est infimum, attribuunt ostiario, qui
+            <lb ed="#V" n="108"/>in ingressu ecclesiae bonos per timorem a
+            ma<lb ed="#V" n="109" break="no"/>lis separat. Ac subinde alia media dona aliis
+            <lb ed="#V" n="110"/>intermediis ordinibus accommodare
+            pergunt<lb ed="#V" n="111" break="no"/>Sed re uera neque ista distributio est
+            germa<lb ed="#V" n="112" break="no"/>na: nam in quocunque ordine, qui est
+            sacramen<lb ed="#V" n="113" break="no"/>tum, septiformis gratia confertur. Legitima
+            <lb ed="#V" n="114"/>ergo ratio distinctionis ordinum ex ordine
+            <lb ed="#V" n="115"/>&amp; respectu ad sacrosanctam Eucharistiam, ad
+            <lb ed="#V" n="116"/>quam oinnes referuntur, sumenda est. Enim
+            <lb ed="#V" n="117"/>uero, ut loco citato autor est Dionysius, ut te
+            <lb ed="#V" n="118"/>pla &amp; altaiis uasa, ministrorumque ornamenta
+            <lb ed="#V" n="119"/>propter dignitatem eucharistiae cousecrantur.
+            <lb ed="#V" n="120"/>ita &amp; omnes ministri ratione eiusdem
+            sacramen<lb ed="#V" n="121" break="no"/>ti initiantur. Vnde quo quisque istorum
+            ordi<lb ed="#V" n="122" break="no"/>num propinquius ad eandem eucharistiam
+            ac<lb ed="#V" n="123" break="no"/>cedit, eo praestantior est &amp; sublimior. Quo fit,
+            <lb ed="#V" n="124"/>ut sacerdotum ordo, quorum munus est
+            eu<lb ed="#V" n="125" break="no"/>charistiam ipsam consecrare, sit omnium
+            di<lb ed="#V" n="126" break="no"/>gnisfimus. Quapropter dum ordinantur,
+            tan<lb ed="#V" n="127" break="no"/>quam materiam, accioiunt calicem cum uino, &amp;
+            <lb ed="#V" n="128"/>patenam cum pane, ubi, ut forma ipsa
+            signifi<pb ed="#V" n="5-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>caquepotestitem secipiunt consecrandi
+            ofteren<lb ed="#V" n="2" break="no"/>dique altaris sacrisicium. Reliqui uero ordines
+            <lb ed="#V" n="3"/>hanc airtutem non attingunt, sed omnes sunt
+            <lb ed="#V" n="4"/>imministerium sacerdotis, cui cooperantut,
+            insti<lb ed="#V" n="5" break="no"/>tuti. Eorum autem ministeria aut sumuntur in
+            <lb ed="#V" n="6"/>ordine ad eandem eucharistiam, aut in ordine
+            <lb ed="#V" n="7"/>ad populum, qui ad ip sani apparatur. Prior
+            or<lb ed="#V" n="8" break="no"/>do est tripertitus, in quo diaconi sunt
+            supre<lb ed="#V" n="9" break="no"/>mi: quia sunt sacerdotis proximi
+            cooperato<lb ed="#V" n="10" break="no"/>res, &amp; ideo tenent Seu'earum locum, qui
+            anti<lb ed="#V" n="11" break="no"/>quitus erant diuino cultui mancipati, ceu
+            sacer<lb ed="#V" n="12" break="no"/>dotum ministri. Ministrant enim ei in suis
+            ma<lb ed="#V" n="13" break="no"/>nibus consecrandam materiam. Et in primi tua
+            <lb ed="#V" n="14"/>ecclesia, quando mos uigebat ministrandi
+            san<lb ed="#V" n="15" break="no"/>gume populo, diaconus id exequebatur.
+            Qua<lb ed="#V" n="16" break="no"/>propter per antone masiam dicuntur diaconi:
+            <lb ed="#V" n="17"/>id est, ministri: id enim Graecum nomen sonat.
+            <lb ed="#V" n="18"/>Ob idque Paul. 1. ad Timoth. 3. post mores
+            epi<lb ed="#V" n="19" break="no"/>scoporum, quo nomine omnes presbyteros
+            com<lb ed="#V" n="20" break="no"/>prehendit, subdit, &amp; quibus debent esse
+            uirtu<lb ed="#V" n="21" break="no"/>tibaus diaconi imburi: eo quod tam prope ad
+            <lb ed="#V" n="22"/>sacra mysteria accedunt.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2178">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Per quam tamen episcopi caeremoniam
+            or<lb ed="#V" n="24" break="no"/>dinatio eorum hat, &amp; characteris impressio, in
+            <lb ed="#V" n="25"/>ter Doctores controuersatur. Scotus nanque
+            <lb ed="#V" n="26"/>dist. praesenti arti. 2. ait, proprium actum
+            diaco<lb ed="#V" n="27" break="no"/>ni non esse legere euangelium, neque
+            subdiaco<lb ed="#V" n="28" break="no"/>ni legere epistolam. Vbi insinuat eius
+            ordina<lb ed="#V" n="29" break="no"/>tionem non consistere in acceptione libri
+            euan<lb ed="#V" n="30" break="no"/>geliorum, neque illic imprimi characterem.
+            Si<lb ed="#V" n="31" break="no"/>militer Duran. ead. distin. q. j. ait non imprimi
+            <lb ed="#V" n="32"/>characterem in traditione libri, sed cum
+            episco<lb ed="#V" n="33" break="no"/>pus manum ei imponens ait, Accipe spiritum
+            <lb ed="#V" n="34"/>sanctum ad robur xc. eo quod tunc ad
+            mini<lb ed="#V" n="35" break="no"/>sterium applicatur, ut dist. 23. can. Diaconus.
+            <lb ed="#V" n="36"/>decernitur. Probatque id praeterea, quia non est
+            <lb ed="#V" n="37"/>usus uniuersalis ecclesiae tradere ei librum. Imo
+            <lb ed="#V" n="38"/>ait, in ecclesia Aniciensi, cuius ipse fuit
+            ponti<lb ed="#V" n="39" break="no"/>fex, non fuisse in more tradere diacono librum,
+            <lb ed="#V" n="40"/>sed ipsum illum statuisse Ricardus uero ead.
+            <lb ed="#V" n="41"/>distin. arti. a. q.. contrarium censetescilicet, in
+            <lb ed="#V" n="42"/>traditione libri imprimi characterem. Sed
+            li<lb ed="#V" n="43" break="no"/>tem concilium Florentinum in instructione
+            <lb ed="#V" n="44"/>Armenorum diremit, atfirmans, diaconatum
+            <lb ed="#V" n="45"/>per libri euangeliorum dationem conferri:
+            ob<lb ed="#V" n="46" break="no"/>idque tunc character imprimitur, &amp; infunditur
+            <lb ed="#V" n="47"/>gratia. Idque adeo inde confirmatur, quod cap.
+            <lb ed="#V" n="48"/>Presbyter. de sacramen, non iterand. manuum
+            <lb ed="#V" n="49"/>impositio asseritur non esse de essentia. Vnde
+            <lb ed="#V" n="50"/>episcopus, sicuti presbytero ait, Accipe
+            pote<lb ed="#V" n="51" break="no"/>itatem offerendi sacrificium pro uiuis &amp;
+            defun<lb ed="#V" n="52" break="no"/>cis, ita ait diacono, Accipe potestatem legendi
+            <lb ed="#V" n="53"/>euangel um pro uiuis &amp; defunctis, quɇ ideo
+            <lb ed="#V" n="54"/>est eius ordinationis forma, qua infunditur
+            <lb ed="#V" n="55"/>gratis, &amp; character imprimitur, quod est in.
+            <lb ed="#V" n="56"/>dictum illum esse praecipuum eius actum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2255">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Quod autem in sus ordinatione diaconi ad
+            <lb ed="#V" n="58"/>mouentur eorum officium esse baptizare &amp;
+            p<lb ed="#V" n="59" break="no"/>dicare, in superioribus expositum' reliquimus.
+            <lb ed="#V" n="60"/>Nam. d 4. ar. 1. secundum Sanctum Thomam 3. par. q. 67.
+            ar<lb ed="#V" n="61" break="no"/>tic rostendimus baptizare ex proprio officio
+            <lb ed="#V" n="62"/>non incumbere nisi sacerdotibus, ut can.
+            Dia<lb ed="#V" n="63" break="no"/>conus. d. 9 j. ait Gelasius &amp; causa Constat, de
+            con<lb ed="#V" n="64" break="no"/>secra distin. 4. Isidorus. Diacono cuim, ut
+            no<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>men eius sonat, &amp; ut idem Isidorus can.
+            Perle<lb ed="#V" n="66" break="no"/>cis. d. 25. admonet non, incumbit nisi
+            sacerdo<lb ed="#V" n="67" break="no"/>tibus assistere &amp; min strare. In primitiua
+            au<lb ed="#V" n="68" break="no"/>tem ecclesia, ubi raritas erat sacerdotum, ex
+            com<lb ed="#V" n="69" break="no"/>missione poterant baptizare, ut eod. can.
+            Dia<lb ed="#V" n="70" break="no"/>conos. habetur. Et fortasse cum aliqua
+            catechis<lb ed="#V" n="71" break="no"/>morum &amp; exorcismorum solemnitate. Et tunc
+            <lb ed="#V" n="72"/>quoque propter eandem ministrorum inopiam
+            <lb ed="#V" n="73"/>permittebatur eis praedicare, ut Amaro. super.
+            <lb ed="#V" n="74"/>4. cad Ephe. autor est Veruntamen ex ofhcio,
+            <lb ed="#V" n="75"/>ut eodem loco ait Sanctus Thomas non conuenit
+            diato<lb ed="#V" n="76" break="no"/>no nisi recitare euangelium. &amp; per modum
+            ca<lb ed="#V" n="77" break="no"/>techismi articulos fidet &amp; decalogum
+            expone<lb ed="#V" n="78" break="no"/>re. Et ita intelligendus est Isidorus in dict causa.
+            <lb ed="#V" n="79"/>Perfectis. &amp; Gre. in can. In sancta. d. 92. officium
+            <lb ed="#V" n="80"/>praedicandi diacono tribuentes: nam ex officio
+            <lb ed="#V" n="81"/>praedicare docendo exponendoque euangelium
+            <lb ed="#V" n="82"/>solis episcopis incumbit: quia praedicare est p
+            <lb ed="#V" n="83"/>ficere, quod officium episcoporum est, ut
+            Dia<lb ed="#V" n="84" break="no"/>nysius ca 5. de eccle. hierar. autor est, quid &amp; nos
+            <lb ed="#V" n="85"/>latius. d. 1. q-5. ar. 4 commonstrauimus. Quare
+            ne<lb ed="#V" n="86" break="no"/>que sacerdotibus hoc conurnit ex offico, ob
+            <lb ed="#V" n="87"/>idque in eorum ordinatione hoc illis munus non
+            <lb ed="#V" n="88"/>adscribitur. Vnde euidens est arpumentum
+            mul<lb ed="#V" n="89" break="no"/>to minus debere diaconibus attribui: sed solum
+            <lb ed="#V" n="90"/>catechirare sine solennitate concionis. Et ideo
+            <lb ed="#V" n="91"/>16. q. 1. can. Adiicimus. prohibentur alii
+            praedi<lb ed="#V" n="92" break="no"/>care quam presbyter i. Nam plebanis in sua
+            pa<lb ed="#V" n="93" break="no"/>roecia id conceditur, atque aliis etiam committi
+            <lb ed="#V" n="94"/>potest. Quinuero &amp; diacones, si sint idonei,
+            fa<lb ed="#V" n="95" break="no"/>cultate suorum prae latorum possunt id
+            mune<lb ed="#V" n="96" break="no"/>ris quandoque etiam solenniter exercere.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2346">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Post diaconum est subdiaconus, graece
+            hy<lb ed="#V" n="98" break="no"/>podiaconus: hoc est, submiuister: quia est
+            mi<lb ed="#V" n="99" break="no"/>nister diaconi: offert enim ei nomine popali
+            ma<lb ed="#V" n="100" break="no"/>teriam consecrandam, quam diaconus de
+            ma<lb ed="#V" n="101" break="no"/>nu eius accipiens porrigit sacerdoti.
+            Quapro<lb ed="#V" n="102" break="no"/>pter, ut aut Hugo, subdiaconi sunt sicut in
+            ue<lb ed="#V" n="103" break="no"/>teri lege Nathinaei, qui, ut legitur lib. 1. Esdrae
+            <lb ed="#V" n="104"/>capit. 2. &amp; lib j. cap. S. erant Leuit arum ministri
+            <lb ed="#V" n="105"/>ducenti uiginti. Quocirca eis traditur calix
+            <lb ed="#V" n="106"/>uacuus cum patena superposita, &amp; per
+            ar<lb ed="#V" n="107" break="no"/>chidiaconum traduntur subinde urceoli cam
+            <lb ed="#V" n="108"/>uino &amp; aqua, ac bacile cum manutergio: nam
+            <lb ed="#V" n="109"/>iptius munus est lotionem manuum pres
+            by<lb ed="#V" n="110" break="no"/>teri habere paratam, uinumque &amp; aquam cali
+            <lb ed="#V" n="111"/>ci infuindere.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2383">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Hecere tamen hic dubius quispiam posset,
+            <lb ed="#V" n="113"/>utrum in illa calicis &amp; patenx traditione, an
+            <lb ed="#V" n="114"/>uero in traditione libri epistolarum
+            subdiaco<lb ed="#V" n="115" break="no"/>ni ordinatio contistat, per quam &amp; character
+            <lb ed="#V" n="116"/>imprimatur. Nam si exemplum a diacono
+            du<lb ed="#V" n="117" break="no"/>xeris, per traditionem libri epistolarum eadem
+            <lb ed="#V" n="118"/>fieri uid atur ordinatio: similiter enim tunc
+            di<lb ed="#V" n="119" break="no"/>cit episcopus. Accipe librum epistolarum, &amp;
+            <lb ed="#V" n="120"/>habeco potestitem tegendi, &amp;c. Atque idem de
+            <lb ed="#V" n="121"/>lectoribus &amp; exorcistis dicturi sumus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2408">
+            At uero
+            <lb ed="#V" n="122"/>D. Thom ditin. 25. quaestio. 1. ad. 2. ait
+            subdia<lb ed="#V" n="123" break="no"/>conum characte em non suscipere nisi dum
+            <lb ed="#V" n="124"/>calicem cum parena recipit. Atque eiusdem sen
+            <lb ed="#V" n="125"/>tentix author est loco citato Richardus, &amp;
+            Pa<lb ed="#V" n="126" break="no"/>lud. distinct praesenti, &amp; omnes sane docentes.
+            <lb ed="#V" n="127"/>Nam eodem Florentino concilio sic definit um
+            <lb ed="#V" n="128"/>est. Et ideo argumentum oppositum respon.
+            <pb ed="#V" n="6-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>detur, quod quemadmodum ordinatio presby.
+            <lb ed="#V" n="2"/>ten in traditione materiae consecrandɇ
+            consi<lb ed="#V" n="3" break="no"/>stit, ita &amp; ordinatio cuiusque ministri in actu
+            <lb ed="#V" n="4"/>eius principali. Est autem ille principalis, qui
+            <lb ed="#V" n="5"/>ministerio eucharistiae propinquius accedit,
+            <lb ed="#V" n="6"/>propinquius autem ei ministrat subdiaconus
+            <lb ed="#V" n="7"/>cum materiam consecrandam diacono
+            porri<lb ed="#V" n="8" break="no"/>git. Diacqno uero non potuit similis materia
+            <lb ed="#V" n="9"/>in eius ordinatione tradi, nam cum
+            presbyte<lb ed="#V" n="10" break="no"/>ro calix cum uino, &amp; patena cum hostia
+            trada<lb ed="#V" n="11" break="no"/>tuc, fubdiacono uero eade uasa uacua, modus
+            <lb ed="#V" n="12"/>non restabat medius, quo posset tradi
+            diaco<lb ed="#V" n="13" break="no"/>no. Quam ob causam &amp; propter
+            euangeliorum<lb ed="#V" n="14" break="no"/>dignitatenr per eorum traditionem susc
+            ipitur<lb ed="#V" n="15" break="no"/>disconatus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2463">
+            Tertio loco ordinatur acolytus,
+            <lb ed="#V" n="16"/>seu acolnthus, nam utrunque nomen rei
+            con<lb ed="#V" n="17" break="no"/>gruit. Acolytus nanque graece idem est, quod
+            <lb ed="#V" n="18"/>non prohibitus, id est, qui a sacris non
+            cohibe<lb ed="#V" n="19" break="no"/>tur, sed permittitur ignem, aut quid aliud
+            mi<lb ed="#V" n="20" break="no"/>nistrare. Acoluthus uero idem quod famulus
+            <lb ed="#V" n="21"/>&amp; min strans, uti est pedissequa, nam licet cum
+            <lb ed="#V" n="22"/>c reo antecedat presbytero prodeunti ad
+            alta<lb ed="#V" n="23" break="no"/>re, ministrat nihilominus postmodum
+            subdia<lb ed="#V" n="24" break="no"/>cono, cui debet ampullas cum uino &amp; aqua
+            of<lb ed="#V" n="25" break="no"/>ferre. Et idco quamuis primo acoluthis
+            tra<lb ed="#V" n="26" break="no"/>dantur cerei, quia sunt etiam ceroferarii, quasi
+            <lb ed="#V" n="27"/>Lumen fidei ad illuminandam plebem
+            deferen<lb ed="#V" n="28" break="no"/>tes, postmodum tamen traduntur urceoli
+            ua<lb ed="#V" n="29" break="no"/>cui. Et in illa traditione cum illa forma,
+            Acci<lb ed="#V" n="30" break="no"/>pe urceolum ad suggerendum uinum &amp; aquam
+            <lb ed="#V" n="31"/>in eucharistiam sanguinis Christi, consistit
+            co<lb ed="#V" n="32" break="no"/>rum ordinatio. Et uiguit olim usus, ut
+            archi<lb ed="#V" n="33" break="no"/>diaconus tam subdiacono quam diacono
+            ma<lb ed="#V" n="34" break="no"/>teriam praeberet, &amp; episcopus proferret formam,
+            <lb ed="#V" n="35"/>ut loco citato d. 2 z. ait Sanctus Thomas Iam uero in
+            Pon<lb ed="#V" n="36" break="no"/>tificali Romano scriptum est ut episcopus
+            il<lb ed="#V" n="37" break="no"/>i lam tradat. Alii uero tres ordines samuntur
+            <lb ed="#V" n="38"/>ex ordme ad populum, quem ad eucharistiam
+            <lb ed="#V" n="39"/>praparant Haec autem praeparatio est
+            immun<lb ed="#V" n="40" break="no"/>dorum cmundato, ut eucharistiae
+            suscipiendx<lb ed="#V" n="41" break="no"/>idonei fiant. Est autem immundorum, ut
+            Dio<lb ed="#V" n="42" break="no"/>nyfius loco citato edocet, triplex ordo,
+            infi<lb ed="#V" n="43" break="no"/>mus, scilicet, in fidelium, credere, renuentium, qui
+            <lb ed="#V" n="44"/>ideo omnmo sunt a sacris cohibendi, quod
+            qui<lb ed="#V" n="45" break="no"/>dem munus ostiarii conuenit, quorum ordo
+            <lb ed="#V" n="46"/>infimus omnium est. Tamedi, ut ait loco
+            cita<lb ed="#V" n="47" break="no"/>to Hugo lib 2 par. 3. cap. 6. hoc officium
+            do<lb ed="#V" n="48" break="no"/>minus in sua persona susceperic quando
+            flagel<lb ed="#V" n="49" break="no"/>lo ex funiculis facto enentes &amp; uendentes de
+            <lb ed="#V" n="50"/>templo ciecit. Marci. 11. Ad quos ideo
+            oftia<lb ed="#V" n="51" break="no"/>rios specat cymibalum ad conuocandum
+            po<lb ed="#V" n="52" break="no"/>pulum pulsare, &amp; aperire ecclesiam,
+            cobibere<lb ed="#V" n="53" break="no"/>que infideles, ne ad sacra irridenda
+            iagredian<lb ed="#V" n="54" break="no"/>tut.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2550">
+            Et ideo traditur eis cymbalum cum
+            claui<lb ed="#V" n="55" break="no"/>bus. Secundum immundorum genus est
+            co<lb ed="#V" n="56" break="no"/>rum, qui fidem utique suscipere annuunt, sed
+            <lb ed="#V" n="57"/>nondum sunt satis instructi, ut catechumeni,
+            <lb ed="#V" n="58"/>quorum emundatio &amp; instructio officium est
+            <lb ed="#V" n="59"/>lectoratus, nempe, prima fidei rudimenta cos
+            <lb ed="#V" n="60"/>docere, praesertim aliquid ex ueteri
+            testamen<lb ed="#V" n="61" break="no"/>to, quod est uelut inductio ad legem nouam.
+            <lb ed="#V" n="62"/>Quod quidem munus dominus usurpasse
+            ui<lb ed="#V" n="63" break="no"/>detur, ut illic etiam adnotauit Hugo, quando
+            <lb ed="#V" n="64"/>in medio seniorum librum Esaiz aperiens
+            di<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>stindte ad intelligendum legit. Lucae. 4
+            qua<lb ed="#V" n="66" break="no"/>propter lectoribus, etiam si non sint
+            subdia<lb ed="#V" n="67" break="no"/>coni, ex ofticio competit cantare in ecclesia
+            <lb ed="#V" n="68"/>prophetias &amp; lectiones, qur canuntur in
+            heb<lb ed="#V" n="69" break="no"/>domada sancta, &amp; maxime in sabbato.
+            Quar<lb ed="#V" n="70" break="no"/>non est necesse ut qui illas canunt sint
+            dalma<lb ed="#V" n="71" break="no"/>ticis induti, sed satis eis sunt superpellicia. Qy
+            <lb ed="#V" n="72"/>si quis arguit psalmistatum ea lem rauone
+            de<lb ed="#V" n="73" break="no"/>bere institui diuersum ordinem, negatur
+            con<lb ed="#V" n="74" break="no"/>s quentia. Psalmi enim pars sunt ueteris
+            testa<lb ed="#V" n="75" break="no"/>menti, quare psalmistatus non addit rem, led
+            <lb ed="#V" n="76"/>modum, scilicet, psallere, quod est cauere.
+            Le<lb ed="#V" n="77" break="no"/>dtosum igitur ordinatio consistit in
+            rraditio<lb ed="#V" n="78" break="no"/>ne lectionarii, &amp; illa forma, Accipite &amp; estore
+            <lb ed="#V" n="79"/>uerbi dei relatores. Tertium denique genus
+            <lb ed="#V" n="80"/>immundorum est eorum, qui quamuis fidem lu
+            sce<lb ed="#V" n="81" break="no"/>perint, sunt tame energumeni, hoc est, a
+            daemo<lb ed="#V" n="82" break="no"/>nibus obessi, quos exorciste, easdem daemones
+            <lb ed="#V" n="83"/>pellendo, emundant, quibus traditur liber, quo
+            <lb ed="#V" n="84"/>scripti sunt exorcismi sub illa forma, Accipite,
+            <lb ed="#V" n="85"/>&amp; habere potestatem imponendi manum super
+            <lb ed="#V" n="86"/>energumenos. Quo i quidem beneficium
+            con<lb ed="#V" n="87" break="no"/>tulic Christus ut Ma. ci. 7. legitur, quando
+            sa<lb ed="#V" n="88" break="no"/>liua sua tetigit aures surdi &amp; muti dicens,
+            <lb ed="#V" n="89"/>Epheta, quod est, aperire. Et quando de
+            Magda<lb ed="#V" n="90" break="no"/>lena septem eiecit daemonia. Est enim officium
+            <lb ed="#V" n="91"/>exorcistae daemones pellere, ne aures
+            ob<lb ed="#V" n="92" break="no"/>struant baptizando, ne audiat fidem, neue
+            lin<lb ed="#V" n="93" break="no"/>guam alligent ad eandem confitendam
+            Om<lb ed="#V" n="94" break="no"/>nes ergo a minimo connumerando sunt,
+            ostia<lb ed="#V" n="95" break="no"/>rius, lector, exorcista, acolytus, subdiaconus,
+            <lb ed="#V" n="96"/>diaconus, &amp; presbyter.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2645">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum negatur
+            <lb ed="#V" n="98"/>consequentia, quoniam reliqua sacramenta
+            <lb ed="#V" n="99"/>non sunt instituta, nisi ad recipiendum unicum
+            <lb ed="#V" n="100"/>effestum sacramenti. hoc autem est collatiuum
+            <lb ed="#V" n="101"/>potestatem ad agendum, &amp; ideo quia sunt
+            di<lb ed="#V" n="102" break="no"/>uersae potestates ministeriales, scilicet, legendi
+            <lb ed="#V" n="103"/>apostolicam doctrinam, uel euangelicam, uel
+            <lb ed="#V" n="104"/>consecrandi, sunt diuersi ordines.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2666">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Secundum argumentum praesupponit
+            dif<lb ed="#V" n="106" break="no"/>ficultatis examen, utrum singuli ordinum sint
+            <lb ed="#V" n="107"/>sacramenta. De qua articu. proximo. Interim
+            <lb ed="#V" n="108"/>tamen supposita, disputationis gratia, parte
+            <lb ed="#V" n="109"/>affirmatiua saltem quantum ad tres ordines
+            <lb ed="#V" n="110"/>maiores, respondetur prae dictam diuisionem
+            <lb ed="#V" n="111"/>ordinum non esse in partes integrales, sicut
+            di<lb ed="#V" n="112" break="no"/>uiditur sacramentum eucharistiae in
+            consecra<lb ed="#V" n="113" break="no"/>tionem panis &amp; sanguinis, quae sunt duae
+            par<lb ed="#V" n="114" break="no"/>tes integrales eiusdem conuiuii, &amp; ideo
+            natu<lb ed="#V" n="115" break="no"/>ra per se est totum sacramentum, sed ambo
+            si<lb ed="#V" n="116" break="no"/>mul, sicuti nulla pars hominis, sed omnes
+            si<lb ed="#V" n="117" break="no"/>mul, sunt homo. In praesentiarum namque non
+            <lb ed="#V" n="118"/>iolum omnes simul, uerum &amp; sacerdotium
+            ip<lb ed="#V" n="119" break="no"/>sum est sacramentum, &amp; diaconatus &amp;
+            subdia<lb ed="#V" n="120" break="no"/>conatus. At neque est diuisio generis in
+            spe<lb ed="#V" n="121" break="no"/>cies, nam tunc, ut argumentum concludit,
+            om<lb ed="#V" n="122" break="no"/>nes simul ordines essent plura simpliciter
+            sa<lb ed="#V" n="123" break="no"/>cramenta. Sed est, inquit Sanctus Thomas diuisio
+            to<lb ed="#V" n="124" break="no"/>tius porestatiui in suas partes, cuius nonnullum
+            <lb ed="#V" n="125"/>exemplum lucet in anima &amp; eius potentiis,
+            <lb ed="#V" n="126"/>scilicet, intellectu &amp; uoluntate, quae quidem
+            po<lb ed="#V" n="127" break="no"/>tentiae dicuntur quodammodo partes animae,
+            <lb ed="#V" n="128"/>quamuis sint eius accidentia propria. Natura
+            <pb ed="#V" n="6-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>autem huiusmodi diuisionis est, quod totum
+            <lb ed="#V" n="2"/>secundum completam rationem sit in uno,
+            ta<lb ed="#V" n="3" break="no"/>men participatiue in reliquis, sicut tota uirtus
+            <lb ed="#V" n="4"/>secundum essentiam est in animo, cuius
+            poten<lb ed="#V" n="5" break="no"/>tiae sunt participes. Eodem, n enim modo tota ra
+            <lb ed="#V" n="6"/>rio sacramenti ordinis est in sacerdotio, in
+            re<lb ed="#V" n="7" break="no"/>Iiquis uero ordinibus est quaedam
+            participa<lb ed="#V" n="8" break="no"/>tio, quatenus ad ipsum omnes referuntur. Atque
+            <lb ed="#V" n="9"/>hac ratione non dicuntur simpliciter plura
+            sa<lb ed="#V" n="10" break="no"/>cramenta, sicut si esset diuisio generis in
+            spe<lb ed="#V" n="11" break="no"/>cies, sed omnes sunt unum, non tanquam
+            par<lb ed="#V" n="12" break="no"/>ces integrales, ut in sacramento eucharistiae,
+            <lb ed="#V" n="13"/>sed quia reliqui sunt supremi saterdotii
+            parti<lb ed="#V" n="14" break="no"/>cipationes.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2757">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Ex hac autem sententia S. Thomae Durandus
+            <lb ed="#V" n="16"/>distinct. praesenti quaest. 2. colligit contra
+            ip<lb ed="#V" n="17" break="no"/>sum, reliquos ordines, praeter sacerdotium, non
+            <lb ed="#V" n="18"/>esse sacramenta, sed sacramentalia quaedam,
+            si<lb ed="#V" n="19" break="no"/>cut exorcismi sunt dispositiones quaedam ad
+            <lb ed="#V" n="20"/>baptismum, at que adeo per illa nullam
+            confer<lb ed="#V" n="21" break="no"/>ri gratiam. Sed certe illatio nulla est, ut artic.
+            <lb ed="#V" n="22"/>proximo uidebimus. Imo uero ex hoc quod
+            ra<lb ed="#V" n="23" break="no"/>tio sacerdotit participatur ab aliis, colligitur,
+            <lb ed="#V" n="24"/>quod quidpiam gratiae in illis conteratur,
+            sal<lb ed="#V" n="25" break="no"/>tem in diaconat u, &amp; subdiaconatu, ut latius il
+            <lb ed="#V" n="26"/>lit commonst rabimus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2787">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur, quod Dionysius
+            <lb ed="#V" n="28"/>non loquebatur illic de ordinibus secundum
+            <lb ed="#V" n="29"/>quod sunt sacramenta, sed secundum quod ad
+            <lb ed="#V" n="30"/>hierarchicas actiones attinent. Et ideo omnes
+            <lb ed="#V" n="31"/>tres actiones attribuit episcopo, licet
+            episcopa<lb ed="#V" n="32" break="no"/>tus non sit sacramentum. Nam solus ipse
+            chris<lb ed="#V" n="33" break="no"/>mare in confirmatione utitur, &amp; ordines
+            con<lb ed="#V" n="34" break="no"/>Iert, ad significandum gratiae copiam, quod est
+            <lb ed="#V" n="35"/>perficere. Illuminare uero &amp; purgare ad scribit
+            <lb ed="#V" n="36"/>sacerdotibus, qui per administrationem
+            baptis<lb ed="#V" n="37" break="no"/>mi illuminant, nam unus effectus gratiae
+            bap<lb ed="#V" n="38" break="no"/>tismalis est illuminare lumine fidei, &amp; per
+            gratia<lb ed="#V" n="39" break="no"/>tiam poenitentiae, &amp; extremae unctionis
+            pur<lb ed="#V" n="40" break="no"/>gant animam, ac demum per eucharistiam
+            pa<lb ed="#V" n="41" break="no"/>scunt. Id autem, quod est purgare tantum,
+            ad<lb ed="#V" n="42" break="no"/>scribit diaconis, quia eis ex officio non
+            incum<lb ed="#V" n="43" break="no"/>bit sacramenta administrare, sed populum ad
+            <lb ed="#V" n="44"/>eucharistiam disponere, quod est quoddam
+            pur<lb ed="#V" n="45" break="no"/>gationis genus. Sed tamen nomine diaconi,
+            <lb ed="#V" n="46"/>hoc est, ministri, omnes mferiores intelligit.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2834">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc soluitur aliud argumentum, quod
+            <lb ed="#V" n="48"/>est huiusmodi. Diuersorum ordinum diuersa
+            <lb ed="#V" n="49"/>debent esse officia, sacerdotibus autem
+            compe<lb ed="#V" n="50" break="no"/>tit populum ad eucharistiam per sacramentum
+            <lb ed="#V" n="51"/>prnitentiae disponere, eum scilicet
+            emundan<lb ed="#V" n="52" break="no"/>do, ergo praeter hoc officium non opus erat
+            <lb ed="#V" n="53"/>alios interiores ministros ad disponendum
+            po<lb ed="#V" n="54" break="no"/>pulum adhibere. Respondetur quod populum
+            <lb ed="#V" n="55"/>emundare &amp; disponere contingit dupliciter.
+            <lb ed="#V" n="56"/>Vno modo dispositione remota, ut in
+            mino<lb ed="#V" n="57" break="no"/>ribus ordinibus explicatum etc. Et pariter
+            dia<lb ed="#V" n="58" break="no"/>conus &amp; lubdiaconus plebem disponunt &amp;
+            <lb ed="#V" n="59"/>praeparant legendo illi doctrinam euangelicam
+            <lb ed="#V" n="60"/>&amp; apostolicam. Sed alia dispositio &amp;
+            emunda<lb ed="#V" n="61" break="no"/>tio proxima, qua quis fit idoneus ad
+            suscipien<lb ed="#V" n="62" break="no"/>dam illico eucharistiam, quae est remissio
+            pec<lb ed="#V" n="63" break="no"/>catorum. Et haec per sacramentorum gratiam
+            <lb ed="#V" n="64"/>baptismi &amp; poenitentiae incumbit sacer dotibus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quibus competit eucharistiam consecrire &amp;
+            <lb ed="#V" n="66"/>ministrare, nam &amp; in rerum natura eidem
+            agen<lb ed="#V" n="67" break="no"/>ti, cui conuenit principalem formam
+            ingenera<lb ed="#V" n="68" break="no"/>re, subinde congruit &amp; proximam
+            dispositio<lb ed="#V" n="69" break="no"/>nem inducere.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2890">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Ad quartum denique respondetur, quod
+            or<lb ed="#V" n="71" break="no"/>dinum hierarchiae in angelis sumuntur
+            secun<lb ed="#V" n="72" break="no"/>dum diuersam eorum naturam, in hominibus
+            <lb ed="#V" n="73"/>uero non nisi secundum ministeria gratiae,
+            qu<lb ed="#V" n="74" break="no"/>ad unam consecrationem corporis &amp;
+            sangui<lb ed="#V" n="75" break="no"/>nis Christi referuntur, &amp; ideo non opus est
+            <lb ed="#V" n="76"/>utrobique parem esse numerum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b1p14g-Dd1e2910">
+          <head xml:id="ddsliv-b1p14g-Hd1e2912">Articulus 4</head>
+          <head xml:id="ddsliv-b1p14g-Hd1e2914" type="question-title">Utrum omnes ordines sint vere sacramenta quae gratiam conferant et characterem imprimant</head>
+          <p xml:id="ddsliv-b1p14g-d1e2917">
+            <lb ed="#V" n="77"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="78"/>Vtrum omnes ordines sint uere
+            sacramen<lb ed="#V" n="79" break="no"/>ta, quae gratiam conferant, &amp; characterem
+            <lb ed="#V" n="80"/>imprimant.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2928">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="initial"/> Rdinum distinctione praeuisa,
+            <lb ed="#V" n="82"/>duplex eorum effectus
+            subse<lb ed="#V" n="83" break="no"/>quitur explorandus.
+            Argui<lb ed="#V" n="84" break="no"/>tur ergo quod ordinis
+            effe<lb ed="#V" n="85" break="no"/>ctus non sit gratia gratuu sa
+            <lb ed="#V" n="86"/>ciens. Etenim si ordmatio gratia
+            <lb ed="#V" n="87"/>uam conferret, maxime ut
+            or<lb ed="#V" n="88" break="no"/>dinatus ad ordinum executionem idoneus
+            fie<lb ed="#V" n="89" break="no"/>ret, sed nemo ad suscipiendos ordines est
+            ad<lb ed="#V" n="90" break="no"/>mittendus antequam eandem probitatem &amp;
+            <lb ed="#V" n="91"/>idoneitatem habere censeatur, quae quidem
+            pro<lb ed="#V" n="92" break="no"/>bitas non nisi per gratiam obtinetur, ergo illa
+            <lb ed="#V" n="93"/>gratia non contertur per sacramentum
+            ordi<lb ed="#V" n="94" break="no"/>nis, alioqui causa suum praesupponeret effectum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2962">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur, quod omnis ordo
+            impri<lb ed="#V" n="96" break="no"/>mat characterem. Character non imprimitur,
+            <lb ed="#V" n="97"/>nisi ut homo idoneus fiat ad sacramenta uel
+            <lb ed="#V" n="98"/>suscipienda uel conferenda, per characterem
+            <lb ed="#V" n="99"/>aut baptitmalem homo fit potens suscipiendi
+            <lb ed="#V" n="100"/>omnia sacramenta, &amp; per characterem lacerdo
+            <lb ed="#V" n="101"/>talem fit idoneus ad omnia conferendum,
+            er<lb ed="#V" n="102" break="no"/>go per aliquos ordines nullus imprimitur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e2984">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si sacramentum ordinis characterem
+            <lb ed="#V" n="104"/>imprimeret, sequeretur, quod praesupponeret
+            <lb ed="#V" n="105"/>sacramentum baptismi, quia qui non est
+            Chri<lb ed="#V" n="106" break="no"/>stianus, nullius est sacramenti capax, consequens
+            <lb ed="#V" n="107"/>tamen inde apparet falsum, quod alias si quis
+            <lb ed="#V" n="108"/>non baptizatus, licet bona fide crederet esse
+            <lb ed="#V" n="109"/>baptizatum, ordinibus initiaretur, nullum
+            cha<lb ed="#V" n="110" break="no"/>racterem susciperet, atque adeo quicquid in
+            <lb ed="#V" n="111"/>executione ordinum uel consecrando uel
+            ab<lb ed="#V" n="112" break="no"/>soluendo attentaret, cassum esset &amp; uanum, quod
+            <lb ed="#V" n="113"/>quidem graue periculum &amp; nocumentum
+            af<lb ed="#V" n="114" break="no"/>ferret ecclesiae.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3014">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium tamen est, quod ordo, ut
+            di<lb ed="#V" n="116" break="no"/>Aum est, censetur sacramentum, &amp; omnium
+            sa<lb ed="#V" n="117" break="no"/>cramentorum proprium est gratiam conterre,
+            <lb ed="#V" n="118"/>atqui cum omnia sacramenta, quae characterem
+            <lb ed="#V" n="119"/>non imprimunt, sint iterabilia, si hoc
+            characte<lb ed="#V" n="120" break="no"/>rem non imprimeret, esset iterabile, quod est
+            <lb ed="#V" n="121"/>falsum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3033">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Huic quaestioni tres aliae connectuntur, ut
+            <lb ed="#V" n="123"/>sint numero quatuor, scilicet, utrum omnis
+            or<lb ed="#V" n="124" break="no"/>do sit iure diuino sacramentum a Christo
+            in<pb ed="#V" n="7-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>titulum, gratiam conferens, &amp; characterem
+            im<lb ed="#V" n="2" break="no"/>primens. Omne enim sacramentum iure
+            diui<lb ed="#V" n="3" break="no"/>no, ac perinde ex Christi institutione, id
+            ha<lb ed="#V" n="4" break="no"/>bet, qui solus potuit sacramenta instituere.
+            At<lb ed="#V" n="5" break="no"/>que adeo si est sacramentum, gratiam con fert,
+            <lb ed="#V" n="6"/>&amp; si est sacramentum ordinis, characterem
+            im<lb ed="#V" n="7" break="no"/>primit.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3060">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem ergo octo conclusionibus
+            <lb ed="#V" n="9"/>respondetur. Atqui ut a primo omnium
+            fun<lb ed="#V" n="10" break="no"/>damento exordiamur, quod citra ullam
+            con<lb ed="#V" n="11" break="no"/>trouersiam catholicis omnibus est in confesso,
+            <lb ed="#V" n="12"/>prima sit. Ordo sacerdotalis ad sacramentum.
+            <lb ed="#V" n="13"/>Enimuero cum omnes fateantur ordinem
+            es<lb ed="#V" n="14" break="no"/>se sacramentum, &amp; sacerdotalis sit omnium
+            ca<lb ed="#V" n="15" break="no"/>put &amp; finis, quo omnia referuntur, certum est
+            <lb ed="#V" n="16"/>illum esse proprie &amp; potissimum sacramentum,
+            <lb ed="#V" n="17"/>eui maxime definitio supra posita adaptatur.
+            <lb ed="#V" n="18"/>Est enim signum rei sacrae, nempe,
+            spiritua<lb ed="#V" n="19" break="no"/>lis diuinaeque potestatis, in quo sacerdos
+            con<lb ed="#V" n="20" break="no"/>stituitur ad conficiendum corpus Christi
+            ue<lb ed="#V" n="21" break="no"/>rum, qui quidem effectus opus est
+            superna<lb ed="#V" n="22" break="no"/>turale.
+            <lb ed="#V" n="23"/>Hinc continuo consequitur secunda
+            con<lb ed="#V" n="24" break="no"/>clusio. Sacerdotium est de iure diuino, atque
+            <lb ed="#V" n="25"/>adeo institutione Christi constabilitum,
+            quip<lb ed="#V" n="26" break="no"/>pe qui solus potuit sacramenta insti uere.
+            Insti<lb ed="#V" n="27" break="no"/>tuit autem ipsum quantum ad potestatem
+            con<lb ed="#V" n="28" break="no"/>secrandi in coena, ubi tradens proprium
+            cor<lb ed="#V" n="29" break="no"/>pus &amp; sanguinem consecratum subiunxit.
+            <lb ed="#V" n="30"/>Haec facite in meam commemorationem. Pote
+            <lb ed="#V" n="31"/>itatem autem priori annexam remittendi
+            pec<lb ed="#V" n="32" break="no"/>cata tradidit Ioan, ulti. dicens. Accipite
+            spiri<lb ed="#V" n="33" break="no"/>tum sanctum. Quorum remiseritis peccata &amp;c.
+            <lb ed="#V" n="34"/>quae omnia copiosius d. 20. exposita sunt.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3122">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Subsequitur deinde conclusio tertia nempe,
+            <lb ed="#V" n="36"/>quod per sacramentum sacerdotalis ordinis
+            <lb ed="#V" n="37"/>confertur gratia gratum faciens. Etenim cum
+            <lb ed="#V" n="38"/>Dei opera, ut Deu. 31. legitur, perfecta sint,
+            cui<lb ed="#V" n="39" break="no"/>cunque potentiam tribuit ad aliquid agendum,
+            <lb ed="#V" n="40"/>auxilium subinde speciale fert, ut digne
+            huius<lb ed="#V" n="41" break="no"/>modi potestatis munus exequatur. Nam in
+            na<lb ed="#V" n="42" break="no"/>turalibus, quibus natura dat potentiam, dat
+            <lb ed="#V" n="43"/>&amp; membra, quae ad eius usum sunt necessaria.
+            <lb ed="#V" n="44"/>Animalibus nanque, quibus potentias tribuit
+            <lb ed="#V" n="45"/>sensitiuas, consequentia membra &amp; organa
+            ac<lb ed="#V" n="46" break="no"/>commodat necessaria. At uero sicut ad digne
+            <lb ed="#V" n="47"/>&amp; recte suscipiendum sacramenta requiritur
+            <lb ed="#V" n="48"/>gratia, ita &amp; ad eadem dispensanda, ergo sicut
+            <lb ed="#V" n="49"/>per baptismum confertur gratia ad digne
+            reli<lb ed="#V" n="50" break="no"/>qua sacramenta suscipiendum, ita per
+            sacramen<lb ed="#V" n="51" break="no"/>tum sacerdotalis ordinis ifunditur gratia gratia
+            <lb ed="#V" n="52"/>tum faciens ad sacramenta administranda.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3165">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Ex his denique colligitur quarta conclusio,
+            <lb ed="#V" n="54"/>uidelicet, quod per idem ipsum sacramentum
+            <lb ed="#V" n="55"/>imprimitur character. Enimuero ut distinct. 1.
+            <lb ed="#V" n="56"/>quaest. 4 dictum est, character nihil aliud est,
+            <lb ed="#V" n="57"/>quam potestas protestandi fidem per
+            susceptio<lb ed="#V" n="58" break="no"/>nem uel collationem sacramentorum, cum
+            er<lb ed="#V" n="59" break="no"/>go hoc sacramentum sit signaculum
+            potesta<lb ed="#V" n="60" break="no"/>uis supranaturalis conficiendi eucharistiam,
+            <lb ed="#V" n="61"/>aliaque sacramenta dispensandi, fit ut per
+            ip<lb ed="#V" n="62" break="no"/>sum imprimatur character, qui signum eiusdem
+            <lb ed="#V" n="63"/>potestatis est, quin uero ipsa potestas, per que
+            <lb ed="#V" n="64"/>ideo ordinati a reliquo uulgo Christiano prae
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>eminenter secernuntur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3200">
+            Et confirmatur
+            con<lb ed="#V" n="66" break="no"/>clusio authoritate concilii Florentini, ubi tria
+            <lb ed="#V" n="67"/>decernitur sacramenta characterem imprimere,
+            <lb ed="#V" n="68"/>quorum unum est hoc. Quod ai
+            scistitando<lb ed="#V" n="69" break="no"/>arguas. Nonne satis esset gratia ad
+            sacerdota<lb ed="#V" n="70" break="no"/>lem functionem absque charactere? Respondet,
+            <lb ed="#V" n="71"/>non satis esse, nam in naturalibus prius
+            consi<lb ed="#V" n="72" break="no"/>deratur potentia nuda, quae est animae cozua,
+            <lb ed="#V" n="73"/>ut intellectus, &amp; uoluntas, &amp; deinde
+            accidenta<lb ed="#V" n="74" break="no"/>rie adhibentur ei habitus ad rite &amp; recte
+            ope<lb ed="#V" n="75" break="no"/>randum. Pari ergo modo character est
+            pote<lb ed="#V" n="76" break="no"/>stas ad operandum simpliciter, siue bene siue
+            <lb ed="#V" n="77"/>male, nam sacerdos extra gratiam uere
+            conse<lb ed="#V" n="78" break="no"/>crat, &amp; uera sacramenta administrat, sed
+            gratia<lb ed="#V" n="79" break="no"/>tia facit, ut sit administratio idonea. Quinta
+            con<lb ed="#V" n="80" break="no"/>clu sio. Eodem puncto, quo infunditur gratia,
+            <lb ed="#V" n="81"/>impiimitur character, &amp; quo imprimitur
+            cha<lb ed="#V" n="82" break="no"/>racter, infunditur gratia, nisi obex opponat.
+            <lb ed="#V" n="83"/>Momentum autem illud est, quando
+            sacramen<lb ed="#V" n="84" break="no"/>tum perficitur, perficitur autem quando
+            mate<lb ed="#V" n="85" break="no"/>ria &amp; forma applicantur, uidelicet, ubi
+            episco<lb ed="#V" n="86" break="no"/>pus calicem tradens &amp; hostiam, ait, Accipe
+            po<lb ed="#V" n="87" break="no"/>testatem consecrandi &amp; c. Quapropter illo
+            mo<lb ed="#V" n="88" break="no"/>mento uti ait s. Tho. distin. praesenti quaest. 2.
+            <lb ed="#V" n="89"/>artic. 3. &amp; docorum caetus, uteriue
+            subsequi<lb ed="#V" n="90" break="no"/>tur effectus. Ex quo fit, ut unctiones, que oleo
+            <lb ed="#V" n="91"/>fiunt in manibus &amp; capite non sunt
+            sacramen<lb ed="#V" n="92" break="no"/>tum, sed sacramen talia quaedam, quare per
+            il<lb ed="#V" n="93" break="no"/>las nec gratia confertur, nec character
+            imprimi<lb ed="#V" n="94" break="no"/>tur. Ridiculum enim esset dicere charactereni
+            <lb ed="#V" n="95"/>sacerdotalem in manibus uel in capite, dum
+            con<lb ed="#V" n="96" break="no"/>secrantur, imprimi, est enim in intellectu, ut
+            di<lb ed="#V" n="97" break="no"/>stin. 1. q. 4 monstrauimus, ubi est fides, ad
+            cu<lb ed="#V" n="98" break="no"/>ius protestationem imprimitur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3274">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Argumentum autem nec parum molestum
+            <lb ed="#V" n="100"/>contra hanc conclusionem est, quod apparet
+            <lb ed="#V" n="101"/>impositionem manuum cum illis uerbis,
+            Acci<lb ed="#V" n="102" break="no"/>pe potestatem remittendi peccata, ad formam
+            <lb ed="#V" n="103"/>tanquam eius partem pertinere, quoniam
+            cha<lb ed="#V" n="104" break="no"/>racter ordinis duplex est potestas, scilicet,
+            con<lb ed="#V" n="105" break="no"/>secrandi, &amp; remittendi peccat a, quarum prior
+            <lb ed="#V" n="106"/>exprimitur in traditione calicis &amp; hostiae,
+            po<lb ed="#V" n="107" break="no"/>sterior uero in manuum impositione,
+            quocir<lb ed="#V" n="108" break="no"/>cr apparet illuc usque nea gratiam infundi, nec
+            <lb ed="#V" n="109"/>characterem impt imi. Et confirmatur, quia
+            Chri<lb ed="#V" n="110" break="no"/>stus, ut modo dicebamus, diuersis temporibus
+            <lb ed="#V" n="111"/>has duas potestates apostolis impartitus
+            est<lb ed="#V" n="112" break="no"/>Et accedit praeterea argumentum poriss imum.
+            <lb ed="#V" n="113"/>quod tempore apostolorum non legitur
+            for<lb ed="#V" n="114" break="no"/>ma alia consecrandi sacerdotes, quam per
+            ma<lb ed="#V" n="115" break="no"/>nuum impositionem. Vnde Paulus... ad
+            Timo<lb ed="#V" n="116" break="no"/>4-Noli, inquit, negligere gratiam, quae
+            dat<lb ed="#V" n="117" break="no"/>est tibi per prophetiam cum impositione
+            ma<lb ed="#V" n="118" break="no"/>nuum presbytarii. Et ca. 5. Manus cito nemini
+            <lb ed="#V" n="119"/>imposueris. Et in Epistola. 2. C. 1. Admoneo te
+            <lb ed="#V" n="120"/>ut resuscites gratiam Dei, que est in te per
+            im<lb ed="#V" n="121" break="no"/>positionem manuum mearumi.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3327">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Argumenta sunt minime infirma, immo non
+            <lb ed="#V" n="123"/>desunt, quos ln talem sententiam cogant,
+            scili<lb ed="#V" n="124" break="no"/>cet, quod usque ad manuum impositionem non
+            <lb ed="#V" n="125"/>pe: ficitur sacramentum. Quinetiam nec S.
+            Tho<lb ed="#V" n="126" break="no"/>loco proxime citato sententiam suam satis
+            de<lb ed="#V" n="127" break="no"/>clarat. Arguit enim, quod non imprimitur
+            chara<lb ed="#V" n="128" break="no"/>cter usque ad manuum impositionem,
+            propte<pb ed="#V" n="7-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>res quod tunc dedit Christus apostolis
+            sacer<lb ed="#V" n="2" break="no"/>dotalem potestttem dum dixit. Accipite
+            spi<lb ed="#V" n="3" break="no"/>ritum sanctum. &amp;c. Et respondet nihil aliud,
+            <lb ed="#V" n="4"/>quam quod Christus dedit illam potestatem
+            <lb ed="#V" n="5"/>quantum ad principalem actum, scilicet, conse
+            <lb ed="#V" n="6"/>crendi in caena, &amp; quantum ad serundarium,
+            ui<lb ed="#V" n="7" break="no"/>delicet, remittendi peccata. Ioan. 20. Et
+            infe<lb ed="#V" n="8" break="no"/>nus dist. prima q. 1. arti. 1. ad primum argume
+            <lb ed="#V" n="9"/>rum ait, quod in impofitione manuum non da
+            <lb ed="#V" n="10"/>cur character sacerdotalis ordinis, sed gratia,
+            <lb ed="#V" n="11"/>qua ad exequendum oadinem sint idonei.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3372">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> As uero his non obstantibus respondetur
+            sa<lb ed="#V" n="13" break="no"/>cramentum perfici in traditione calicis &amp;
+            ho<lb ed="#V" n="14" break="no"/>stiae cum forma tradendi potestatem
+            consecran<lb ed="#V" n="15" break="no"/>di, atque adeo &amp; illic charactere sacerdotem
+            <lb ed="#V" n="16"/>insigniri, &amp; gratia donari. Primum, quia haec
+            <lb ed="#V" n="17"/>est opinio communis, a qua non est temere
+            re<lb ed="#V" n="18" break="no"/>cedendum. Secundo, quia Florentina bynodus
+            <lb ed="#V" n="19"/>has duntaxat esse decernit materiam &amp;
+            sor<lb ed="#V" n="20" break="no"/>mam nulla alius formae mentione fada.
+            Idem<lb ed="#V" n="21" break="no"/>que hic prorsus S. Thom. docet. Tertio, quia
+            <lb ed="#V" n="22"/>characteri sacerdotali annexa est indiuiduaque
+            <lb ed="#V" n="23"/>potestas remittendi peccata si adsit iurisdictio,
+            <lb ed="#V" n="24"/>cum ergo tunc homo fiat sacerdos cum et
+            tra<lb ed="#V" n="25" break="no"/>ditur potestas consecrandi corpus Christi
+            ue<lb ed="#V" n="26" break="no"/>rum &amp; sanguinem, illic imprimitur character,
+            <lb ed="#V" n="27"/>qui est consecrandi potestas, ac subinde
+            remit<lb ed="#V" n="28" break="no"/>tendi peccata. Alioqui dicendum esset, aut quod
+            <lb ed="#V" n="29"/>potestas consecrandi non conceditur usque ad
+            <lb ed="#V" n="30"/>manuum impositionem, quod est contra
+            ueri<lb ed="#V" n="31" break="no"/>tatem formae. Accipe potestatem ofserendi, &amp;c.
+            <lb ed="#V" n="32"/>quae pro eodem instanti debet esse uera, aut
+            <lb ed="#V" n="33"/>quod prius impi imitur character unus ad
+            con<lb ed="#V" n="34" break="no"/>secrandum, &amp; postea al'er ad remit tendum
+            pec<lb ed="#V" n="35" break="no"/>cata, quod esset ad euitandam Charebdim, in
+            <lb ed="#V" n="36"/>Scyl lam incidere. Est enim praeter omnium
+            opi<lb ed="#V" n="37" break="no"/>nionem duos characteres ad illas duas
+            facul<lb ed="#V" n="38" break="no"/>tates fingere. Scio posse quempiam opinari
+            <lb ed="#V" n="39"/>characterem prius impressum applicari
+            exten<lb ed="#V" n="40" break="no"/>dique post ad munus absoluendi, sicuti
+            sacer<lb ed="#V" n="41" break="no"/>dotalem characterem dicturi sumus extendi,
+            <lb ed="#V" n="42"/>dum consecratur episcopus, ad con ferenda
+            sa<lb ed="#V" n="43" break="no"/>cramesta confirmationis &amp; ordinis. Attamen
+            <lb ed="#V" n="44"/>similitudo non est legitima, quoniam
+            episco<lb ed="#V" n="45" break="no"/>pus suscipit potestatem illa conf-rendi
+            sacra<lb ed="#V" n="46" break="no"/>menta, quam non habebat dum erat simplex
+            <lb ed="#V" n="47"/>sacerdos, quod in praesentiarum dici non
+            po<lb ed="#V" n="48" break="no"/>test de potestate absoluendi. Alioqui fieret
+            con<lb ed="#V" n="49" break="no"/>sequens, quod si tradit a priori consecrandi po
+            <lb ed="#V" n="50"/>restate moreretur episcopus, nec esset alius qui
+            <lb ed="#V" n="51"/>posset manus postmodum imponere, ordinatus
+            <lb ed="#V" n="52"/>ille non esset simpliciter sacerdos, atque adeo
+            <lb ed="#V" n="53"/>neque (quamuis haberet iurisdictionem) posset
+            <lb ed="#V" n="54"/>subditos a peccatis absoluere. Paludan. distin
+            <lb ed="#V" n="55"/>cio. 25. quaestio. prima. concedit, quod posset
+            <lb ed="#V" n="56"/>absoluere ex commissione, non tamen ex
+            pro<lb ed="#V" n="57" break="no"/>pria potestate. Sed nescio quo fundamento
+            <lb ed="#V" n="58"/>hoc possit fulciri, nam certe si non habet
+            po<lb ed="#V" n="59" break="no"/>testatem ordinis ad absoluendum, per
+            nul<lb ed="#V" n="60" break="no"/>lam commissionem id posset facere. Adde
+            <lb ed="#V" n="61"/>de quod, ut capitul. Presbyter. de sacrament.
+            <lb ed="#V" n="62"/>« non iteran definitur, manuum impositio non
+            <lb ed="#V" n="63"/>est de essentia sacramenti, sicut neque in sub.
+            <lb ed="#V" n="64"/>d acono, quare licet omittatur, non est
+            iteran<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>dum sacramentum, sed postmodum illa
+            caere<lb ed="#V" n="66" break="no"/>monia supplenda.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3496">
+            Atqui D. Thomas hanc
+            im<lb ed="#V" n="67" break="no"/>prae sentiarum insiauat sententiam. Dicens enim
+            <lb ed="#V" n="68"/>quod Christus in caena tradidit potestatem
+            <lb ed="#V" n="69"/>sacerdotalem quo ad principalem actum,
+            sen<lb ed="#V" n="70" break="no"/>sit quod tunc qui ordinatur, simpliciter sit
+            sa<lb ed="#V" n="71" break="no"/>cerdos, atque adeo utrunque potestatem
+            su<lb ed="#V" n="72" break="no"/>scipit. Nam ut postremum adhibeamus
+            ar<lb ed="#V" n="73" break="no"/>gumentum, Christus per potestatis
+            excellen<lb ed="#V" n="74" break="no"/>tiam potuit illas facustates diuisim apostolis
+            <lb ed="#V" n="75"/>tradere, quod re uera eius ministris
+            episcopi<lb ed="#V" n="76" break="no"/>non est concessum. Quod autem D. Thom.
+            <lb ed="#V" n="77"/>ait, prius characterem imprimi, &amp;
+            poitmo<lb ed="#V" n="78" break="no"/>dum gratiam conferri, intelligere non ualeo.
+            <lb ed="#V" n="79"/>Neque suspicor quod in samma si hucusque
+            <lb ed="#V" n="80"/>pet uenisset, illud affirmasset, nam gratia non
+            <lb ed="#V" n="81"/>infunditua sacramentalis nisi dum applicatur
+            <lb ed="#V" n="82"/>materia &amp; forma sacramenti, ubi character
+            <lb ed="#V" n="83"/>imprimitur. Praesertim quod tam est
+            necessa<lb ed="#V" n="84" break="no"/>ria ad idoneae consecrandum, quam ad digne
+            <lb ed="#V" n="85"/>absoluendum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3540">
+            Quod si quis dixerit, in ti
+            adi<lb ed="#V" n="86" break="no"/>tione materiae consecrand conferri unum gratia
+            <lb ed="#V" n="87"/>dum gratiae, &amp; in impositione alterum (ut qui
+            <lb ed="#V" n="88"/>dan de sump ione corporis &amp; de sumptione
+            <lb ed="#V" n="89"/>sanguinis opinantur (redarguitur primo illam
+            <lb ed="#V" n="90"/>opinionem de gratia in sumptione sanguinis
+            <lb ed="#V" n="91"/>non esle tam probabilem, quam quod unus
+            tan<lb ed="#V" n="92" break="no"/>tum, idemque in sumptione corporis
+            confera<lb ed="#V" n="93" break="no"/>tur. Et secundo non esse simile, quoniam
+            sum<lb ed="#V" n="94" break="no"/>ptio sanguinis uere est sacramentum, essetque
+            <lb ed="#V" n="95"/>adeo quamuis sumptio corporis non
+            ptaecelsis<lb ed="#V" n="96" break="no"/>set, &amp; tamen impositio manuum nullum est
+            <lb ed="#V" n="97"/>per se sacramentum. Adde quod similiter
+            impo<lb ed="#V" n="98" break="no"/>sita manu diacono ait episcopus, Accipe
+            spi<lb ed="#V" n="99" break="no"/>ritum sanctum, &amp; c &amp; tamen illic nemo censet
+            <lb ed="#V" n="100"/>infundi gratiam.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3576">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ad argumentum ergo supra factum
+            respon<lb ed="#V" n="102" break="no"/>detur, quod per manuum impositionem &amp;
+            il<lb ed="#V" n="103" break="no"/>lam formam, Accipe potestatem remittendi
+            <lb ed="#V" n="104"/>peccata, nulla traditur noua potestas, sed
+            ex<lb ed="#V" n="105" break="no"/>plicatur illa, quae prius collata fuerat. Nam
+            <lb ed="#V" n="106"/>quia simul non potuit decenter utraque
+            for<lb ed="#V" n="107" break="no"/>ma coniungi, &amp; decebat Christi uerba
+            refer<lb ed="#V" n="108" break="no"/>re, institutum est, ut seorsum proferrentur. Sed
+            <lb ed="#V" n="109"/>tamen secunda torma referenda est ad illud
+            <lb ed="#V" n="110"/>monumentum, quo prima fuerat prolata.
+            Ne<lb ed="#V" n="111" break="no"/>que uero ad essentiam sacramenti necessaria
+            <lb ed="#V" n="112"/>etc, sed tamen est de necessitate praecepti.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3606">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud, quo argutum est, apostolos per
+            ma<lb ed="#V" n="114" break="no"/>nuum impositionem ordinasse presbyteros,
+            re<lb ed="#V" n="115" break="no"/>spondetur, quod licet certum fit manuum
+            im<lb ed="#V" n="116" break="no"/>positione tuiste usos, non solum in
+            ordinatio<lb ed="#V" n="117" break="no"/>ne presbyterorum, uerum &amp; diaconorum,
+            ta<lb ed="#V" n="118" break="no"/>men neque ambigere licet, quin formam, qua
+            <lb ed="#V" n="119"/>ecclesia utitur, per tradit ionem eorundem
+            apo<lb ed="#V" n="120" break="no"/>stolorum didicerit, qui a Christo eandem
+            edo<lb ed="#V" n="121" break="no"/>cti fuere. Quapropter illa manuum impositio
+            <lb ed="#V" n="122"/>non erat sacramentum, sed sacramentale quod
+            <lb ed="#V" n="123"/>dam, sicut &amp; hec, quae modo ecclesiae in mo: e
+            <lb ed="#V" n="124"/>est, ut ait in prae sentiarum S. Tho. Simile enim
+            <lb ed="#V" n="125"/>argumentum fit de confirmatione, nam &amp; tunc,
+            <lb ed="#V" n="126"/>ut Actuum e. &amp; 19. legitur, manus apostoli
+            im<lb ed="#V" n="127" break="no"/>ponebant, &amp; tamen sacramenti materia non est
+            <lb ed="#V" n="128"/>nisi chrismatio
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3644">
+            <pb ed="#V" n="8-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Hinc fit, solam traditionem calicis &amp; hostiae
+            <lb ed="#V" n="2"/>esse de essentia sacramenti: impositio uero
+            ma<lb ed="#V" n="3" break="no"/>nuum episcopi, &amp; unctio manuum sacerdons
+            <lb ed="#V" n="4"/>non sunt de essentia, sed de praecepto. Et ideo
+            <lb ed="#V" n="5"/>licet absque illis imprimeretur charadter,
+            ni<lb ed="#V" n="6" break="no"/>hilominus si omit tantur, supplenda sunt post
+            <lb ed="#V" n="7"/>nodum. Esset enim, ut ait Sy luest. uerb.
+            Irregu<lb ed="#V" n="8" break="no"/>latitas. q. 12. peccatum mortale ministrare in
+            <lb ed="#V" n="9"/>ordine suscepto antequam illud suppleretur,
+            <lb ed="#V" n="10"/>quamuis non inde contraheretur
+            irregulari<lb ed="#V" n="11" break="no"/>tas. Intelligitur autem quando illud
+            omis<lb ed="#V" n="12" break="no"/>sum res est praecipua, ut impositio manuum &amp;
+            <lb ed="#V" n="13"/>unctio, ut cap. 1. &amp; h. de sacramen. non
+            iteran<lb ed="#V" n="14" break="no"/>secus si esset res parui momenti, ut si quis
+            for<lb ed="#V" n="15" break="no"/>tan canonem cum episcopo non legerit, licet
+            <lb ed="#V" n="16"/>peccauerit, non tamen necessarium eit suppleri:
+            <lb ed="#V" n="17"/>quia neque est res magni momenti, neque
+            epi<lb ed="#V" n="18" break="no"/>scopus illud omisit, sed ordinatus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3691">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> His de sacerdotio constitutis dubium de aliis
+            <lb ed="#V" n="20"/>ordinibus emergit, an omnes sint uere
+            sacra<lb ed="#V" n="21" break="no"/>menta. Voi septem ordines in tres gradus
+            di<lb ed="#V" n="22" break="no"/>stinguere oportet, quorum primus sit
+            sacerdo<lb ed="#V" n="23" break="no"/>tium, &amp; in secundo collocentur diaconatus &amp;
+            <lb ed="#V" n="24"/>subdiaconatus, qui sunt etiam ordines sacri:
+            <lb ed="#V" n="25"/>&amp; in tertio quatuor minores: qui non
+            censen<lb ed="#V" n="26" break="no"/>tur pari ratione sacri. Vnde ut D. Thom. distin.
+            <lb ed="#V" n="27"/>praesenti. q. 1. artic. 2. refert, tres fuerunt
+            opi<lb ed="#V" n="28" break="no"/>niones. Vna scilicet quorundam, qui dixerunt
+            <lb ed="#V" n="29"/>in solo sacerdotio characterem imprimi, atque
+            <lb ed="#V" n="30"/>adeo solum esse proprie sacramentum
+            ordi<lb ed="#V" n="31" break="no"/>nis. Atque hanc opinionem, ceu probabiliorem
+            <lb ed="#V" n="32"/>sustinet Durandus ead. distin. q. 2. Sed alii
+            di<lb ed="#V" n="33" break="no"/>xerunt omnes solosque tres ordines sacros
+            im<lb ed="#V" n="34" break="no"/>primere characterem, ac perinde esse
+            sacramen<lb ed="#V" n="35" break="no"/>ta. Quorum opinio ueritati propius accedit.
+            <lb ed="#V" n="36"/>Tertii dixerunt omnes septem ordines uere esse
+            <lb ed="#V" n="37"/>sacramenta, characterem imprimentia. Et haec
+            <lb ed="#V" n="38"/>fuisse uidetur sententia in hac distin. Magustri
+            <lb ed="#V" n="39"/>sententiarum, quam proinde plerique cius
+            in<lb ed="#V" n="40" break="no"/>terpretes complexi sunt, ut Sanctus Thomas D.
+            Bona<lb ed="#V" n="41" break="no"/>uentura, Ricardus, &amp; complures alii. Quamuis
+            <lb ed="#V" n="42"/>Magister pugnantia dixisse uideatur, dicens
+            <lb ed="#V" n="43"/>quod subdiaconatum &amp; reliquos ordines post
+            <lb ed="#V" n="44"/>tempora apostolorum ecclesia instituit: &amp;
+            ta<lb ed="#V" n="45" break="no"/>men quod omnes conferunt gratiam, ut uera
+            <lb ed="#V" n="46"/>sacramenta, &amp; characterem imprimunt: nam
+            ec<lb ed="#V" n="47" break="no"/>clesia non potest instituere sacramentum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3757">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> At qui rationes Durandi adeo profecto non
+            <lb ed="#V" n="49"/>Iunt despicabiles, ut plurimum habere
+            ui<lb ed="#V" n="50" break="no"/>deantur energiae. Arguit enim sic primo.
+            Quan<lb ed="#V" n="51" break="no"/>do plures actiones ad unum referuntur
+            spiri<lb ed="#V" n="52" break="no"/>tualem ettectum, quarum non nisi una
+            cun<lb ed="#V" n="53" break="no"/>dem eftectum attingit, reliquae non
+            uiden<lb ed="#V" n="54" break="no"/>tur sacramenta, sed sacramentalia: nam
+            sacra<lb ed="#V" n="55" break="no"/>menta ab spirituali supranaturalique effectu
+            <lb ed="#V" n="56"/>rationem sacramenti so tiuntur. Exemplum
+            <lb ed="#V" n="57"/>est in baptismo, ubi catechismi &amp; exorcismi
+            <lb ed="#V" n="58"/>ad deletionem peccati referuntur: sed quia il
+            <lb ed="#V" n="59"/>Ium effectum solus baptismus attingit,
+            reli<lb ed="#V" n="60" break="no"/>quae actiones non sunt sacramenta, sed
+            sacra<lb ed="#V" n="61" break="no"/>mentalia quaedam. Ordines autem omnes
+            gratia<lb ed="#V" n="62" break="no"/>tia eucharistiae consecrandae &amp; remittendi
+            pec<lb ed="#V" n="63" break="no"/>cata instituti sunt: cum ergo illos spirituales
+            <lb ed="#V" n="64"/>effectus solus sacerdotalis ordo attingat, fit
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>consequent, at reliqui non sint sacramenta.
+            <lb ed="#V" n="66"/>secundo. Sacramenta, &amp; potissimum quae
+            cha<lb ed="#V" n="67" break="no"/>racterem imprimunt, non sunt inttituta nisi
+            <lb ed="#V" n="68"/>ad aliquem supranaturalem effectum uel
+            con<lb ed="#V" n="69" break="no"/>ferendum uel suscipiendum, ut in baptismo
+            <lb ed="#V" n="70"/>imprimitur character ad reliqua sacramenta
+            <lb ed="#V" n="71"/>suscipienda, &amp; in ordine ad conferenda, sed per
+            <lb ed="#V" n="72"/>solum ordinem sacerdotale tribuitur
+            potesta<lb ed="#V" n="73" break="no"/>conferendi sacramenta, nam diaconus, qui
+            <lb ed="#V" n="74"/>est aliorum ministrorum supremus, non
+            ba<lb ed="#V" n="75" break="no"/>bet ex officio sacramenta consecrare uel ad
+            <lb ed="#V" n="76"/>ministrare, ergo ad functiones ministrorum
+            <lb ed="#V" n="77"/>sub sacerdote nullo opus est sacramento, que
+            <lb ed="#V" n="78"/>ministri gratiam, &amp; characerem su scipiant,
+            <lb ed="#V" n="79"/>tanquam supranaturalem potestatem
+            suscipien<lb ed="#V" n="80" break="no"/>tes.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3834">
+            Porro argumentum non est patrum urges.
+            <lb ed="#V" n="81"/>Tertio. Per sacramenta accipitur potestas ad
+            <lb ed="#V" n="82"/>simpliciter aliquid suscipiendum uel
+            admini<lb ed="#V" n="83" break="no"/>strandum, itaque sine illa potestate si illud artem
+            <lb ed="#V" n="84"/>taretur suscipi uel administrari, totum esse cas
+            <lb ed="#V" n="85"/>sum &amp; irritum, etenim per baptismum sic
+            acci<lb ed="#V" n="86" break="no"/>pitur potestas suscipiendi alia sacramenta, ut si
+            <lb ed="#V" n="87"/>quis ante ipsum aliqua actentaret suscipere,
+            ni<lb ed="#V" n="88" break="no"/>hil susciperet, &amp; per sacerdotium sic sit
+            conse<lb ed="#V" n="89" break="no"/>crandi facultas, ut si abique illo quis consecra
+            <lb ed="#V" n="90"/>re praesumeret, nihil faceret, led tamen ordines
+            <lb ed="#V" n="91"/>inferiores non sunt huiusmodi, nam diaconus
+            <lb ed="#V" n="92"/>per suum ordinem solum accipit potestatem
+            <lb ed="#V" n="93"/>rite legendi euangelium, non tamen
+            fimplici<lb ed="#V" n="94" break="no"/>ter legedi, nam siquis sine suscepto
+            diaconatu<lb ed="#V" n="95" break="no"/>ordine illum 1 solenniter caneret, quanquam
+            pec<lb ed="#V" n="96" break="no"/>caret, nihilominus uera esset lectio. Et quarto,
+            <lb ed="#V" n="97"/>ut supra diximus, accedit argumentum, quod
+            <lb ed="#V" n="98"/>ex concessione S. Thomae sumitur, ubi ait, &amp;
+            <lb ed="#V" n="99"/>sacramentum ordinis secundum completam
+            ra<lb ed="#V" n="100" break="no"/>tionem est in sacerdotio, in aliis autem est que
+            <lb ed="#V" n="101"/>dam participatio ipsius. Vnde colle stio fieri
+            ui<lb ed="#V" n="102" break="no"/>detur, nou opus esse tot caracteribus.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3885">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Prxterea, ut eidem opinioni nos quoque Pa
+            <lb ed="#V" n="104"/>trocinemur, a guitur fic. si aliquis ordinum
+            <lb ed="#V" n="105"/>sub sacerdotio esset sacramentum, maxime
+            <lb ed="#V" n="106"/>diaconatus, propterea quod in actus
+            aposto<lb ed="#V" n="107" break="no"/>Iorum &amp; apud Paulum mentio fit crebro
+            hu<lb ed="#V" n="108" break="no"/>ins ordinis, attamen hoc non inde satis
+            colli<lb ed="#V" n="109" break="no"/>gitur, nam diaconi nomen nihil aliud sonat,
+            <lb ed="#V" n="110"/>quam ministrum, &amp; tempore apostolorum
+            <lb ed="#V" n="111"/>apparet diaconos non fuisse nisi pauperum
+            mi<lb ed="#V" n="112" break="no"/>nisterio addictos, iuxta illud Adtuum. 6. Non
+            <lb ed="#V" n="113"/>est aequum nos derelinquere uerbum Dei &amp;
+            <lb ed="#V" n="114"/>ministrare mensis, quare constituti suut septem
+            <lb ed="#V" n="115"/>uiri boni testimonii qui illi fant muneri
+            man<lb ed="#V" n="116" break="no"/>cipati, quorum Stephanus tuit primicerius.
+            <lb ed="#V" n="117"/>Atque his accedit maxime argumentum, quod
+            <lb ed="#V" n="118"/>materia &amp; torma in ordinandis diaconibus &amp;
+            <lb ed="#V" n="119"/>subdiaconibus per traditionem libri non
+            uide<lb ed="#V" n="120" break="no"/>tur a Christo instituta, nec tempore
+            aposto<lb ed="#V" n="121" break="no"/>lorum in morte fuisse, sed sola manum
+            impo<lb ed="#V" n="122" break="no"/>fitio, ut apparet Actuum. 6. quia tunc non
+            <lb ed="#V" n="123"/>erant libri euangeliorum, aut epistolarum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e3934">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Re uera qui opinionem Durandi sustina re
+            <lb ed="#V" n="125"/>uellet, non esset magna reprehenfionem dignus.
+            <lb ed="#V" n="126"/>Nihilominus non est tam facile a commune
+            an<lb ed="#V" n="127" break="no"/>tiquorum opinione deflecteudum, esse
+            enim<lb ed="#V" n="128" break="no"/>nonnulla temeritatis nota. Ob idque subiungi
+            <pb ed="#V" n="8-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>cur serta conclusio. Diaconatus &amp;
+            subbdiaco<lb ed="#V" n="2" break="no"/>natus sint uere iure diuino sacramenta,
+            chara<lb ed="#V" n="3" break="no"/>ceris subinde &amp; gratir efficacia. Probatur, de
+            <lb ed="#V" n="4"/>diacono primum, antiquissimi authoritate
+            <lb ed="#V" n="5"/>Dionysii, qui de diaconibus ceu de altaris
+            mi<lb ed="#V" n="6" break="no"/>nistris idetidem meminit. Et, quod urgentius
+            <lb ed="#V" n="7"/>mouet, Paul. 1. ad Timot. 3. depicta suis
+            mori<lb ed="#V" n="8" break="no"/>bus episcoporum imagine (quo nemine
+            om<lb ed="#V" n="9" break="no"/>nes presbyteros comprehendit) de diaconibus
+            <lb ed="#V" n="10"/>ex templo subiungit, dicens, Diacenos
+            simili<lb ed="#V" n="11" break="no"/>ter oportet esse pudicos, non bilingues, non
+            ui<lb ed="#V" n="12" break="no"/>no deditos, non turpe lucrum sectantes,
+            haben<lb ed="#V" n="13" break="no"/>tes ministerium fidei in conscientia pura: ubi
+            <lb ed="#V" n="14"/>illos ceu altaris ministros egregiis uirtutibus
+            <lb ed="#V" n="15"/>praeditos requirit. Ex quo subsequitur, quod uero
+            <lb ed="#V" n="16"/>sacramento initiari debent, ubi gratia ad id
+            <lb ed="#V" n="17"/>muneris perfundantur, ac subinde charactere
+            <lb ed="#V" n="18"/>exornentur. Id quod praecipue Actuum. 6.
+            con<lb ed="#V" n="19" break="no"/>firmatur: nam apostoli septem illis diaconi.
+            <lb ed="#V" n="20"/>bus in suo conspectu constitutis orantes
+            ma<lb ed="#V" n="21" break="no"/>nus impo fuerunt, quod erat sacramenti signum.
+            <lb ed="#V" n="22"/>Quare ad munus altaris instituti sunt. Atque
+            <lb ed="#V" n="23"/>inde in more habet ecclesia manus imponere
+            <lb ed="#V" n="24"/>diaconis, &amp; non hypodiaconis.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4005">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Et quamuis de subdiaconibus non adeo
+            ha<lb ed="#V" n="26" break="no"/>beatur in antiquis memoria expressa, tamen
+            <lb ed="#V" n="27"/>nomine diaconorum re uera intelliguntur: tum
+            <lb ed="#V" n="28"/>quia ut ait D. Thomas, cum in primitiua
+            eccle<lb ed="#V" n="29" break="no"/>sia non esset tanta ministrorum copia, diaconi
+            <lb ed="#V" n="30"/>persaepe &amp; euangelium &amp; epistolas legebant,
+            <lb ed="#V" n="31"/>ut modo crebro propter inopiam fieri assolet:
+            <lb ed="#V" n="32"/>tum etiam, quod cum diaconus idem sit, quod
+            <lb ed="#V" n="33"/>minister, nominis amplitudine intelligitur &amp;
+            <lb ed="#V" n="34"/>subdiaconus. Accedit ecclesiae authoritas &amp;
+            <lb ed="#V" n="35"/>usus, quae subdiaconatum connumerat inter
+            <lb ed="#V" n="36"/>ordines sacros, quos ad recitanda soluendaque
+            <lb ed="#V" n="37"/>diuina officia compellit, qui ceu ministri adeo
+            <lb ed="#V" n="38"/>altari mancipantur, &amp; ( quod uehementer
+            ur<lb ed="#V" n="39" break="no"/>get) a laicorum statu separantur, ut sint
+            ma<lb ed="#V" n="40" break="no"/>trimonio contrahendo prohibiti: &amp; ideo Dat
+            <lb ed="#V" n="41"/>matica &amp; manipulo utuntur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4045">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Septima conclusio. Reliquos quatuor
+            ordi<lb ed="#V" n="43" break="no"/>nes minores absque erroris periculo sustineri
+            <lb ed="#V" n="44"/>potest non esse proprie sacramenta, quibus uel
+            <lb ed="#V" n="45"/>gratia infundatur, uel imprimatur character.
+            <lb ed="#V" n="46"/>Hanc opinionem insinuat Magister sentent.
+            di<lb ed="#V" n="47" break="no"/>cens, hos ordines fuisse institutos ab ecclesia.
+            <lb ed="#V" n="48"/>Quin uero de subdiaconatu idem censere
+            uide<lb ed="#V" n="49" break="no"/>tur. Quam subinde opinionem Caietanus in il
+            <lb ed="#V" n="50"/>Ia quaest. de ritu suscipiendi ordines, in
+            addi<lb ed="#V" n="51" break="no"/>tio. ad. 3. partem approbat. De subdiaconatu
+            <lb ed="#V" n="52"/>uero, ut modo ostendebamus, alia est ratio.
+            <lb ed="#V" n="53"/>Sed de aliis quatuor ordinibus minoribus
+            pro<lb ed="#V" n="54" break="no"/>batur conclusio: quoniam de illis in ecclesiae
+            <lb ed="#V" n="55"/>primordiis non ita expresse reperitur mentio
+            <lb ed="#V" n="56"/>facta, neque illi ministri eis officiis
+            dedican<lb ed="#V" n="57" break="no"/>tur, quae ad dignitatem consecraudi euchari.
+            <lb ed="#V" n="58"/>stiam attinent, sed ad disponendum populum.
+            <lb ed="#V" n="59"/>Atque adeo licet in peccato usum suorum
+            or<lb ed="#V" n="60" break="no"/>dinum exerceant, nullatenus peccare censentur:
+            <lb ed="#V" n="61"/>quare neque opus est, ut gratia ad id muneris
+            <lb ed="#V" n="62"/>suscipiant, ac perinde nec characterem. Quod
+            <lb ed="#V" n="63"/>inde praesertim confirmatur, quod a
+            seculari<lb ed="#V" n="64" break="no"/>coetu non eatenus abdicantur, quin absque ulla
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>dispensatione possint matrimonia contrahere.
+            <lb ed="#V" n="66"/>Et quod urgentissime mouet, ad nullas
+            obligan<lb ed="#V" n="67" break="no"/>tur horas recitandas, ut subdiaconi, neque
+            ce<lb ed="#V" n="68" break="no"/>ro ad canticum graduum, quod nonnulli
+            abi<lb ed="#V" n="69" break="no"/>que ullo fundamento fingunt. Neque arbitrot
+            <lb ed="#V" n="70"/>profecto, quod si S. Thom. ad hunc locum
+            <lb ed="#V" n="71"/>in summa peruenisset, in contraria
+            perstitis<lb ed="#V" n="72" break="no"/>set opinione, quam in Quarto, uulgus secutus,
+            <lb ed="#V" n="73"/>tenuit.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4120">
+            Et confirmatur per id conclusio, quod
+            <lb ed="#V" n="74"/>subdiaconatus &amp; ordines superiores dicuntur
+            <lb ed="#V" n="75"/>sacri, inferiores uero non sacri, nam etsi San.
+            <lb ed="#V" n="76"/>Thomas respondeat omnes secundum se
+            es<lb ed="#V" n="77" break="no"/>se sacros, quia omnia sunt sacramenta, sed
+            su<lb ed="#V" n="78" break="no"/>periores dici sacros ratione materiae sacrae
+            cir<lb ed="#V" n="79" break="no"/>ca quam exercentur, gratior tamen solutio est,
+            <lb ed="#V" n="80"/>quod superiores dicuntur sacri, quia uere sunt
+            <lb ed="#V" n="81"/>sacramenta, reliqui uero non nisi
+            iacramen<lb ed="#V" n="82" break="no"/>talia quaedam. Atque hac de causa, ut inferius
+            <lb ed="#V" n="83"/>uisuri sumus, simplex presbyter potest est
+            com<lb ed="#V" n="84" break="no"/>missione minores ordines conferre, non tamea
+            <lb ed="#V" n="85"/>maiores. Et per hoc soluitur argumentum
+            Bo<lb ed="#V" n="86" break="no"/>nauenturae, quo sic arguit. Illi ordines
+            mino<lb ed="#V" n="87" break="no"/>res non sunt iterabile, ergo imprimunt
+            chara<lb ed="#V" n="88" break="no"/>cterem. Consequentia quippe haec nulla est, sed
+            <lb ed="#V" n="89"/>si sic argueretur. Sacramentum hoc non est
+            ite<lb ed="#V" n="90" break="no"/>rabile, ergo imprimit characterem. Concedimus
+            <lb ed="#V" n="91"/>nanque illos quidem esse uere ordines, non tamen
+            <lb ed="#V" n="92"/>proprie sacramenta ordinis, sed sacramentalia
+            <lb ed="#V" n="93"/>ad sacramentum disponentia, &amp; ideo non sunt
+            <lb ed="#V" n="94"/>iterabiles, non quia sacramenta sunt, sed quia
+            <lb ed="#V" n="95"/>per quandam consecrationem celebrantur, ut
+            <lb ed="#V" n="96"/>consecrationis altaris, &amp; uasorum, ac
+            ornamen<lb ed="#V" n="97" break="no"/>torum, quae eidem sunt deputa a.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4175">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Et eodem modo soluuntur argumenta
+            Pa<lb ed="#V" n="99" break="no"/>ludani asseuerantis omnes istos ordines esse
+            ue<lb ed="#V" n="100" break="no"/>re sacramenta. Arguit enim contra Durandum
+            <lb ed="#V" n="101"/>quod si non essent sacramenta, sed
+            sacramen<lb ed="#V" n="102" break="no"/>talia, non deberent diuersi temporibus
+            confer<lb ed="#V" n="103" break="no"/>ri, sed simul omnia eum presbyteratu, sicut
+            <lb ed="#V" n="104"/>exorcismi in baptismo. Item sequeretur, quod
+            <lb ed="#V" n="105"/>si quando presbyter ordinatur, error cont
+            inge<lb ed="#V" n="106" break="no"/>ret, ut sacramentum esset nullum, postmodum
+            <lb ed="#V" n="107"/>quando iteraretur, deberent iterari omnia.
+            Re<lb ed="#V" n="108" break="no"/>spondetur, in quam, eiusmodi ordines non esse
+            <lb ed="#V" n="109"/>sacramentalia instar omnino exorcismorum &amp;
+            <lb ed="#V" n="110"/>catechismorum, sed sunt consecrationes &amp; dedi
+            <lb ed="#V" n="111"/>cationes ministrorum ad aliqua officia, quare
+            <lb ed="#V" n="112"/>&amp; longe ante presbyteratum conferri possunt,
+            <lb ed="#V" n="113"/>&amp; nunquam sunt iterandi.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4214">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Argumenta uero Durandi quatenus
+            pro<lb ed="#V" n="115" break="no"/>bant, quatuor ordines non esse sacramenta,
+            <lb ed="#V" n="116"/>admittuntur, sed quatenus contendunt
+            dia<lb ed="#V" n="117" break="no"/>conatum, &amp; suddiaconatum a
+            sacramento<lb ed="#V" n="118" break="no"/>rum ratione excludere, non necessario
+            con<lb ed="#V" n="119" break="no"/>cludunt. Et ideo ad primum respondetur
+            <lb ed="#V" n="120"/>quod etsi illi ordines ad eucharistiam
+            conse<lb ed="#V" n="121" break="no"/>crandam referantur, quem quidem effectum
+            <lb ed="#V" n="122"/>solus presbyteratus attingit, non tamen
+            in<lb ed="#V" n="123" break="no"/>de tublequitur, non esse sacramenta, quia non
+            <lb ed="#V" n="124"/>sunt sicut exorcismi, sed consecrationes &amp;
+            de<lb ed="#V" n="125" break="no"/>dicationes ad certa officia. Et quanquam illa
+            <lb ed="#V" n="126"/>officia legendi Euangelium uel epistolam,
+            e<lb ed="#V" n="127" break="no"/>tiam si non ordinatus exequeretur, re uera
+            es<lb ed="#V" n="128" break="no"/>sent lectiones, nihilominus ad eadem officis
+            <pb ed="#V" n="9-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>cum idoneltate exercendum &amp; dignitate
+            or<lb ed="#V" n="2" break="no"/>dinantur, per sacramentum ministri. Quare non
+            <lb ed="#V" n="3"/>opus est, ut per quodlibet sacramentum
+            acci<lb ed="#V" n="4" break="no"/>piatur potestas ad simpliciter agendum, sed ad
+            <lb ed="#V" n="5"/>digne agendum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4265">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Et ad autoritatem S. Thomae dicentis, quod
+            <lb ed="#V" n="7"/>Sacramentum ordinis totum secundun
+            com<lb ed="#V" n="8" break="no"/>pletam rationem est in sacerdotio, in aliis
+            ue<lb ed="#V" n="9" break="no"/>ro secundum participationem, respondetur,
+            <lb ed="#V" n="10"/>non esse sensum, quod gratia &amp; character
+            so<lb ed="#V" n="11" break="no"/>Ium sit in Sacerdote, sed quod gratia &amp;
+            chara<lb ed="#V" n="12" break="no"/>cteres aliorum sint participationes eorundem
+            <lb ed="#V" n="13"/>effectuum, qui sunt in Sacerdotio. Non quod
+            <lb ed="#V" n="14"/>eadem gratia diuidatur, ut una pars siɇ sn
+            sa<lb ed="#V" n="15" break="no"/>cerdote, &amp; alia in diacono, sed quod gratiae
+            in<lb ed="#V" n="16" break="no"/>feriorum referuntur ad ministerium
+            superio<lb ed="#V" n="17" break="no"/>ns iuxta illud Numero. 11. ubi dominus
+            di<lb ed="#V" n="18" break="no"/>xit Moysi'ut septuaginta uiros congregaret,
+            <lb ed="#V" n="19"/>qui ei essent auxiliares, &amp; subdit, Auferam de
+            <lb ed="#V" n="20"/>spiritu tuo, &amp; tradam eis, ut sustentent tecum
+            <lb ed="#V" n="21"/>opus popoli. Non enim mtellexit quod
+            par<lb ed="#V" n="22" break="no"/>tem spiritus, quem Moysi aspirauerat, esset
+            <lb ed="#V" n="23"/>ei adempturus, sed quod similem aliis spiritum
+            <lb ed="#V" n="24"/>traderet, licet non tam egregium.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4310">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud uero, quod nos fecimus, iam
+            re<lb ed="#V" n="26" break="no"/>ponsum est, diaconos non solum in
+            ministe<lb ed="#V" n="27" break="no"/>rium mensarum secularium, uerum etiam
+            sa<lb ed="#V" n="28" break="no"/>cri altaris tuisse institutos. Ec quamuis in mi
+            <lb ed="#V" n="29"/>tio statim non essent libri epistolarum &amp;
+            euan<lb ed="#V" n="30" break="no"/>geliorum, nihilominus tradebatur eis
+            pote<lb ed="#V" n="31" break="no"/>sas ad legendum, &amp; forte scripta charta. Et
+            <lb ed="#V" n="32"/>ita apostoli docuerunt ecclesiam, ut sub
+            utra<lb ed="#V" n="33" break="no"/>que forma &amp; materia illam traderet.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4333">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Duo autem restant argumenta soluenda.
+            <lb ed="#V" n="35"/>Primum, quod cum omnia sacramenta ex
+            in<lb ed="#V" n="36" break="no"/>stitutione Christi habeant etficaciam, &amp;
+            Sacra<lb ed="#V" n="37" break="no"/>mentum ordines quantum ad omnes cius
+            par<lb ed="#V" n="38" break="no"/>tes non inueniatur a Christo institutum, non
+            <lb ed="#V" n="39"/>est Sacramentum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4350">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Secundum. Si in diaconatu &amp; lubdiaconatu
+            <lb ed="#V" n="41"/>confertur gratia, consequitur ut
+            quotiescun<lb ed="#V" n="42" break="no"/>que solenniter suis ordmnibus funguntur legem
+            <lb ed="#V" n="43"/>do euangelium uel epistolam extra gratiam
+            pec<lb ed="#V" n="44" break="no"/>cent mortaliter, quod creditu duru censetur.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4364">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum autem respondetur, quod
+            pres<lb ed="#V" n="46" break="no"/>byteratum, iam dictum est, a Christo fuisse in
+            <lb ed="#V" n="47"/>coena institutum, atqui &amp; diaconatum
+            post<lb ed="#V" n="48" break="no"/>duam apostoli expressam de illo fecerunt
+            men<lb ed="#V" n="49" break="no"/>tionem, certum est ex institutione. Christi id
+            <lb ed="#V" n="50"/>habuisse, licet non ille, sed ipsi ordinem
+            pro<lb ed="#V" n="51" break="no"/>mulgauerint, ut de extrema unctiune didum
+            <lb ed="#V" n="52"/>est. Subdiaconos uero &amp; alios inferiores
+            mi<lb ed="#V" n="53" break="no"/>nistros ait impresentiarum sentent. Magister
+            <lb ed="#V" n="54"/>ecclesiam pro tempore instituisse. At uero
+            <lb ed="#V" n="55"/>de subdiaconatu, si est, ut diximus, uerum
+            Sa<lb ed="#V" n="56" break="no"/>cramentum, non est ambigeudum, quin
+            apo<lb ed="#V" n="57" break="no"/>stoli ex Christi institutione illum susceperint
+            <lb ed="#V" n="58"/>diuidentes diaconum, hoc est, ministrum in
+            <lb ed="#V" n="59"/>duos. Sed minores ordines credendum est
+            ec<lb ed="#V" n="60" break="no"/>clesiam postmodum instituisse, &amp; hoc est nouum
+            <lb ed="#V" n="61"/>argumentum nou esse sacramenta, sed lacramen
+            <lb ed="#V" n="62"/>talia.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4408">
+            Ad secundum distinct. 1. quaeit. 5. artic. 6.
+            <lb ed="#V" n="63"/>diximus, nonnullos ita sustinere, quod sit
+            pec<lb ed="#V" n="64" break="no"/>catum mortale diacono &amp; Subdiacono
+            solen<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>niter altari in peccoto ministrare. Sed re uera
+            <lb ed="#V" n="66"/>oppositum est ualde probabile, &amp; forsan
+            pro<lb ed="#V" n="67" break="no"/>babilius, quia ad conc ludendum peccatum
+            mor<lb ed="#V" n="68" break="no"/>tale, habendus est respectus ad obiectum &amp;
+            mate<lb ed="#V" n="69" break="no"/>riam operis. Quod ex s. Thom. 3. part.
+            qu<lb ed="#V" n="70" break="no"/>stio. 64. articul. 6. ad 1. si bene intelligatur,
+            col<lb ed="#V" n="71" break="no"/>ligitur. Non enim constituit regulam, quod
+            <lb ed="#V" n="72"/>quando minister est consecratus per gratiam
+            <lb ed="#V" n="73"/>ad aliquam actionem, tunc exercendo illam
+            <lb ed="#V" n="74"/>extra gratiam peccet mortaliter, sed quando
+            <lb ed="#V" n="75"/>est dedicatus ad aliquam actionem, quae in se
+            <lb ed="#V" n="76"/>ipsa habet sanctificationem, qualia sunt
+            sacra<lb ed="#V" n="77" break="no"/>menta. Voi duntaxat sentit, quod
+            admini<lb ed="#V" n="78" break="no"/>strare sacramenta in peccato mortali, sit
+            pec<lb ed="#V" n="79" break="no"/>catum. Et ita est intelligendus illic Caietanus,
+            <lb ed="#V" n="80"/>si est auscultandus. Vnde cum legere
+            euange<lb ed="#V" n="81" break="no"/>lium uel epistolam non sit astio habens in se
+            <lb ed="#V" n="82"/>sanctitatem, quia non est administrare
+            Sacra<lb ed="#V" n="83" break="no"/>mentum, per quod populus sanctificetur, fit
+            <lb ed="#V" n="84"/>ut quaquis illi ministri gratiam ad id muneris
+            <lb ed="#V" n="85"/>suscepetint, non inde eliciatur peccare
+            morta<lb ed="#V" n="86" break="no"/>liter. Satis enim est quod sit ueniale. In
+            mi<lb ed="#V" n="87" break="no"/>noribus autem ordinibus, quia functiones
+            il<lb ed="#V" n="88" break="no"/>lae multo sunt minoris momenti, non est
+            gratia<lb ed="#V" n="89" break="no"/>tia necessaria, &amp; ideo eorum administratio
+            ex<lb ed="#V" n="90" break="no"/>tra gratiam nullum est peccatum.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4472">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Ad pedem tandem istorum subnectitur
+            octa<lb ed="#V" n="92" break="no"/>ua conclusio. Ordines ecclestastici sunt
+            peculia<lb ed="#V" n="93" break="no"/>rii sacramenta legis euangel cae. Nam etsi apud
+            <lb ed="#V" n="94"/>Ethnicos lege naturae tuertut. Poutifices &amp;
+            Sa<lb ed="#V" n="95" break="no"/>cerdotes suorum Deorum, nunquam tamen
+            <lb ed="#V" n="96"/>erant proprie Sacerdotes, nam ubi idola
+            cole<lb ed="#V" n="97" break="no"/>bautur, non erat uera, led falsa religio. Et
+            sicu<lb ed="#V" n="98" break="no"/>bi uerus colebatur Deus, non tamen illi
+            Sacer<lb ed="#V" n="99" break="no"/>dotes per sua sacrificia conferebant gratiam,
+            <lb ed="#V" n="100"/>quia neque illa, ut distinct. 1. dictum est, erant
+            <lb ed="#V" n="101"/>sacramenta. At qui in lege ueteri erant quidem,
+            <lb ed="#V" n="102"/>ut illic diximus, uere sacramenta, non tamen
+            <lb ed="#V" n="103"/>eius muneris efucacia, cuius nostra, quia non
+            <lb ed="#V" n="104"/>conferebant gratiam. Ob idque Sacerdotes
+            il<lb ed="#V" n="105" break="no"/>li nullo initiabantur Sacramento ordinis, quo
+            <lb ed="#V" n="106"/>gratiam characteremve reciperent, quia cum
+            <lb ed="#V" n="107"/>neque ipsi per sua sacrificia animam per gratia-iam
+            <lb ed="#V" n="108"/>emundarent, nulla pollebant potestate, quae
+            <lb ed="#V" n="109"/>uere esset spicitualis. Erant aut figura &amp;
+            um<lb ed="#V" n="110" break="no"/>bra nostrorum ordinum prognoltica.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4519">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum ex
+            capita<lb ed="#V" n="112" break="no"/>libus respondetur, quod ante susceptionem,
+            <lb ed="#V" n="113"/>ordinum requiritur illa gratia in suscipiente,
+            <lb ed="#V" n="114"/>quae toti plebi est communis, qua scilicet homo
+            <lb ed="#V" n="115"/>fic iustusi, sed per Sacramentum ordinis
+            con<lb ed="#V" n="116" break="no"/>fertur gradus excellentior, quo sacerdos aliis
+            <lb ed="#V" n="117"/>emineat.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4538">
+            Ad secundum uero respondetur, quod
+            <lb ed="#V" n="118"/>licet solus sacerdos habeat administrare
+            Sacra<lb ed="#V" n="119" break="no"/>menta, diaconus nihilominus &amp; Subdiaconus,
+            <lb ed="#V" n="120"/>quia ei administrant, suis quoque characteribus
+            <lb ed="#V" n="121"/>indigent.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4549">
+            Ad tertium tandem respondetur,
+            <lb ed="#V" n="122"/>ut expresse docemur capit. Aeniens, de
+            pres<lb ed="#V" n="123" break="no"/>byt. non baptiza quod absque baptismo, qui
+            <lb ed="#V" n="124"/>ianua etc Sacramentorum, nullius est homo
+            sa<lb ed="#V" n="125" break="no"/>cramenti capax. Acque adeo si quis inuentus
+            <lb ed="#V" n="126"/>fuerit ante baptismum ordinatus, baptizandus
+            <lb ed="#V" n="127"/>est, &amp; iterum omnibus ordinibus initiandus.
+            <lb ed="#V" n="128"/>Et hoc ipsum hic D. Tho, fatetur. Addit tamen
+            <pb ed="#V" n="9-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quod licet eiusmodi Sacerdos non baptizatus
+            <lb ed="#V" n="2"/>nec conficere possit sacramentum, nec
+            absol<lb ed="#V" n="3" break="no"/>uere in in foro poenitentiali, &amp; si in Episcopum
+            <lb ed="#V" n="4"/>promoueatur, &amp; ordinare alios attentauerit,
+            <lb ed="#V" n="5"/>uerun Sacramentum non conferat, tame pie,
+            <lb ed="#V" n="6"/>inquit, credi potest, quod quantum ad ultimos
+            <lb ed="#V" n="7"/>effectus Sacramentorum summus Sacerdos
+            <lb ed="#V" n="8"/>Deus suppleret defectum, neque permitteret
+            <lb ed="#V" n="9"/>hoc ita latere [scilicet, non esse baptizatum, ]
+            <lb ed="#V" n="10"/>ut periculum ecclesiae immineret.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4593">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Hoc autem, uod de. supplemento Dei hic
+            <lb ed="#V" n="12"/>adhibet S. Tho. supra dist cs. art. 2. gener
+            aluter<lb ed="#V" n="13" break="no"/>tradauimus de omnibus afibus, quibus
+            do<lb ed="#V" n="14" break="no"/>cores nonnulli Deum supplere
+            sacramento<lb ed="#V" n="15" break="no"/>rum defectum opinantur. Est enim res ex quadam
+            <lb ed="#V" n="16"/>potius piorum existimatione orta, quam ex legis
+            <lb ed="#V" n="17"/>illius certitudine. Nam uel ex euangelio, uel
+            <lb ed="#V" n="18"/>ex ullo loco sacrae paginae illic nequit ullus
+            <lb ed="#V" n="19"/>modus obtinendae augendae ve gratiae Dei, quam
+            <lb ed="#V" n="20"/>uel per sacramentum, uel per contrit tonem,
+            <lb ed="#V" n="21"/>auc alium actum meritorium. Quare si
+            sacer<lb ed="#V" n="22" break="no"/>dos non uere absoluit, &amp; poenitens non est
+            <lb ed="#V" n="23"/>contritus, credere quod tunc Deus supplebit
+            <lb ed="#V" n="24"/>defectum, &amp; conferet gratiam, cum sit omnino
+            <lb ed="#V" n="25"/>praeter legem, nullum habet fun dament um.
+          </p>
+          <p xml:id="ddsliv-b1p14g-d1e4630">
+            <lb ed="#V" n="26"/>Quocirca non dubito, quin S. Tho. in summa
+            <lb ed="#V" n="27"/>nunquam tale uerbum dixisset. Est enim
+            dice<lb ed="#V" n="28" break="no"/>re, quod Deus peccatorem sine sacramento,
+            <lb ed="#V" n="29"/>&amp; contritione iustificat, quod esset
+            manifesta<lb ed="#V" n="30" break="no"/>rius error. Alia est aliorum magis lepida
+            re<lb ed="#V" n="31" break="no"/>sponsio, quod quando quis attritus accedit
+            <lb ed="#V" n="32"/>au sacramentum, si minister, uel non est
+            sacer<lb ed="#V" n="33" break="no"/>dos, uel non habet rectam intentionem
+            confe<lb ed="#V" n="34" break="no"/>rendi sacramentum, tunc Deus specialius
+            opitu<lb ed="#V" n="35" break="no"/>labitur attrito, ur eius actus obiectum mutet,
+            <lb ed="#V" n="36"/>ut qui erat dolunr probter poenas inferni, fiat
+            <lb ed="#V" n="37"/>uera contritio, scilicet, dolor propter Deum.
+            <lb ed="#V" n="38"/>Est enim somnium absque ullo prorsus
+            funda<lb ed="#V" n="39" break="no"/>mento. Deus siquidem semper est promptus
+            <lb ed="#V" n="40"/>concurrere ad ueram contritionem, sed si
+            poe<lb ed="#V" n="41" break="no"/>nitens prius illo auxilio non utitur, figmentum
+            <lb ed="#V" n="42"/>est dicere, quod solum defectus ministri sit in
+            <lb ed="#V" n="43"/>causa, ut uel poenitens eodem auxilio
+            mouea<lb ed="#V" n="44" break="no"/>tur, uel Deus specialius concurrat. De alio
+            de<lb ed="#V" n="45" break="no"/>nique dictu S. Thomae, scilicet, quod Deus non
+            <lb ed="#V" n="46"/>permittet diu latere errorem illum, ut qui non
+            <lb ed="#V" n="47"/>est uere sacerdos permittatur sacramenta
+            ad<lb ed="#V" n="48" break="no"/>ministraie, nulla est lex certa, quod id non per
+            <lb ed="#V" n="49"/>mittet, alia enim maiora mala permittit.
+            <lb ed="#V" n="50"/>Quod si interroges, utrum sacramentum
+            or<lb ed="#V" n="51" break="no"/>dinis praesupponat characterem
+            confirmatio<lb ed="#V" n="52" break="no"/>nis, respondetur, illum non praesupponere de
+            <lb ed="#V" n="53"/>necessitate, sed de congruitate. Qua poter sine
+            <lb ed="#V" n="54"/>confirmatione esset uerum sacramentum
+            ordi<lb ed="#V" n="55" break="no"/>nis, nihilominus nonnullum peccatum esset,
+            <lb ed="#V" n="56"/>si quis scienter non confirmatus ordinaretur,
+            <lb ed="#V" n="57"/>ctiam in episcopo, si eum ordimnaret, quamuis nulla
+            <lb ed="#V" n="58"/>ratio cogat, ut credatur esse mortale. Vtrum
+            ue<lb ed="#V" n="59" break="no"/>ro character superioris ordinis inferiores
+            prae<lb ed="#V" n="60" break="no"/>supponat, titulus de clerico per saltum promoto
+            <lb ed="#V" n="61"/>respondet, quantum ad necessitatem negatiue, mam
+            <lb ed="#V" n="62"/>datur enim illic, ut ille, qui sine suscepto ordine
+            <lb ed="#V" n="63"/>diaconatus in sacerdotem est ordmnatus, non
+            ite<lb ed="#V" n="64" break="no"/>rum ordinem sacerdotale suscipiat, quie sacra
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>mentum fuit ualidum. Sed ordinetur in
+            diaco<lb ed="#V" n="66" break="no"/>num. Imo, ut ait Sanctus Thomas in primitiua
+            eccle<lb ed="#V" n="67" break="no"/>sia multi, antequam reliquos lusciperent
+            or<lb ed="#V" n="68" break="no"/>dines, Sacramento Sacerdotali mitiabatur, quia
+            <lb ed="#V" n="69"/>suntper se pocestates distinctr, quarum
+            Sacer<lb ed="#V" n="70" break="no"/>dotalis reliquas omnes includit. Quouirca
+            Sa<lb ed="#V" n="71" break="no"/>cerdos, licet alios ordines non susceperit,
+            po<lb ed="#V" n="72" break="no"/>test omnium functionem exercere. Sed
+            institu<lb ed="#V" n="73" break="no"/>tum ecclesiae fuit, ut gradatim ordines
+            suscipe<lb ed="#V" n="74" break="no"/>rencur, neque licerez s'uperiores absque
+            infe<lb ed="#V" n="75" break="no"/>rioribus conferse.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

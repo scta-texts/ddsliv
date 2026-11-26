@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 13, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 13, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="224-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2zqs3"><!-- l4d13prae -->
+        <head xml:id="ddsliv-a2zqs3-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a2zqs3-d1e103">
+          <lb ed="#V" n="86"/>DE MINISTRO HVIVS
+          <lb ed="#V" n="87"/>sacramenti, &amp; de ratione
+          <lb ed="#V" n="88"/>qua est sacrificium.
+          <lb ed="#V" n="89"/>DISTINCTIO XIII.
+        </p>
+        <p xml:id="ddsliv-a2zqs3-d1e114">
+          <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="initial"/> Actenus de sacrosancta
+          <lb ed="#V" n="91"/>eucharistia quatenus
+          sa<lb ed="#V" n="92" break="no"/>cramentum est. Nunc
+          <lb ed="#V" n="93"/>ergo de eadem dicere
+          <lb ed="#V" n="94"/>superest qua ratione est
+          <lb ed="#V" n="95"/>sacrificium. Cuius
+          pri<lb ed="#V" n="96" break="no"/>ma consideratio est de ministris. Est
+          au<lb ed="#V" n="97" break="no"/>tem huius sacramenti minister non alius,
+          <lb ed="#V" n="98"/>quin sacerdos, qui solus Christum
+          re<lb ed="#V" n="99" break="no"/>praesentat, in cuius persona consecratur.
+          <lb ed="#V" n="100"/>Vnde in quadam epistola Isidorus, ad
+          <lb ed="#V" n="101"/>presbyterum, inquit, pertinet
+          sacramen<lb ed="#V" n="102" break="no"/>tum corporis, &amp; sanguinis Domini in
+          <lb ed="#V" n="103"/>altario Der perficere. Cui vtique illud
+          <lb ed="#V" n="104"/>consecrare nesas est, nisi utranque
+          con<lb ed="#V" n="105" break="no"/>secratam materiam suscipiat? alioqui
+          im<lb ed="#V" n="106" break="no"/>perfectum relinqueret sacrificium. Qua I
+          <lb ed="#V" n="107"/>Ie enim sacrificium est, vt in concilio
+          To<lb ed="#V" n="108" break="no"/>letano legitur, cui nec ipse sacrificans
+          par<lb ed="#V" n="109" break="no"/>ticeps esse dignoscitut.
+        </p>
+        <p xml:id="ddsliv-a2zqs3-d1e161">
+          <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Vniuersi ergo sacerdotes, quamuis
+          <lb ed="#V" n="111"/>peccatis sordeant, haereticique adeo,
+          schis<lb ed="#V" n="112" break="no"/>matici, excommunicati, ac degradati
+          <lb ed="#V" n="113"/>sint: quia characterem sacerdotalem
+          a<lb ed="#V" n="114" break="no"/>mittere nequeunt, vbicunque consecra
+          <pb ed="#V" n="224-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>re tentauerint, vere consecrant. Nam vt
+          <lb ed="#V" n="2"/>in lib. de corpore Domini autor est
+          Au<lb ed="#V" n="3" break="no"/>gust. intra ecclesiam Saluatoris in
+          my<lb ed="#V" n="4" break="no"/>sterio corporis &amp; sanguinis Domini nil
+          <lb ed="#V" n="5"/>a bono maius, nihil a malo minus
+          perfi<lb ed="#V" n="6" break="no"/>citur sacerdote: quia non in merito
+          con<lb ed="#V" n="7" break="no"/>secrantis, sed in verbo perficitur creatoris
+          <lb ed="#V" n="8"/>&amp; virtute spiritus sancti. Imo nisi vel
+          <lb ed="#V" n="9"/>nominatim excommunicati sint, vel
+          pu<lb ed="#V" n="10" break="no"/>blici clericorum percussotes, vt in
+          con<lb ed="#V" n="11" break="no"/>cilio Constantiensi cautum est, nulla est
+          <lb ed="#V" n="12"/>culpa eorum sactificijs interesse, deque
+          co<lb ed="#V" n="13" break="no"/>rum manibus sacramentum sumere.
+        </p>
+        <p xml:id="ddsliv-a2zqs3-d1e208">
+          <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Quod autem sacramentum hoc,
+          sacri<lb ed="#V" n="15" break="no"/>ficium ctiam sit, qua vtique dignitate
+          re<lb ed="#V" n="16" break="no"/>liquis praestat sacramentis, Christus
+          do<lb ed="#V" n="17" break="no"/>cuit apud Lucam dicens. Hoc est corpus
+          <lb ed="#V" n="18"/>meum, quod pro vobis datur, hoc facite
+          <lb ed="#V" n="19"/>in meam commemorationem. Et hic est
+          <lb ed="#V" n="20"/>calix noui testamenti in meo sanguine,
+          <lb ed="#V" n="21"/>qui pro vobis effundetur. Si enim
+          Do<lb ed="#V" n="22" break="no"/>minus m ara crucis hostiam viuam se
+          ot<lb ed="#V" n="23" break="no"/>tulit Deo patri, fit vt haec eius
+          memc<lb ed="#V" n="24" break="no"/>ria, sacrificium sit, quo eius immolatio
+          <lb ed="#V" n="25"/>refertur. Vnde Augustinus in lib. Sentent.
+        </p>
+        <p xml:id="ddsliv-a2zqs3-d1e239">
+          <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Prosperi, semel, inquit, immolatus est in
+          <lb ed="#V" n="27"/>se ipso Christus: &amp; tamen quotidie
+          im<lb ed="#V" n="28" break="no"/>molatur in sacramento. Et super Epist.
+          <lb ed="#V" n="29"/>i ad Hebrae. Ambrosius, In Christo semel
+          <lb ed="#V" n="30"/>loblata est hostia, sed nos per singulos
+          <lb ed="#V" n="31"/>dies offerimus ad recordationem
+          mor<lb ed="#V" n="32" break="no"/>tis eius.
+          <lb ed="#V" n="33"/>Ad hoc autem sacrificium
+          celebran<lb ed="#V" n="34" break="no"/>dum &amp; tempus requiritur idoneum, vt
+          <lb ed="#V" n="35"/>quotidie a Solis autora vsque ad
+          meri<lb ed="#V" n="36" break="no"/>diem celebretur. Et locus condecens,
+          <lb ed="#V" n="37"/>vt templum &amp; altare. Deinde vestes
+          se<lb ed="#V" n="38" break="no"/>cundum ecclesiae morem. Ac subinde
+          <lb ed="#V" n="39"/>psalmi, oblationes &amp; preces atque aliae
+          <lb ed="#V" n="40"/>caeremoniae, quas ecclesia spiritu sancto
+          <lb ed="#V" n="41"/>instructa a temporibus Apostolorum
+          <lb ed="#V" n="42"/>perpetuo more &amp; vsu seruat. Vt enim
+          <lb ed="#V" n="43"/>in sexta synodo Constantinopolitana
+          le<lb ed="#V" n="44" break="no"/>gitur iacobus frater Domini secundum
+          <lb ed="#V" n="45"/>carnem, &amp; Basilius Caesariensis
+          episco<lb ed="#V" n="46" break="no"/>pus ediderunt missae cele bratione. Quin
+          <lb ed="#V" n="47"/>vero Apostoli, qui vt in eorum actis
+          legi<lb ed="#V" n="48" break="no"/>tur, erant perseuerantes in oratione &amp;
+          <lb ed="#V" n="49"/>fractione panis, ante suam ipsorum
+          di<lb ed="#V" n="50" break="no"/>spersionem creduntur plurima, quae in
+          <lb ed="#V" n="51"/>missa fiunt, ordinasse, quae postea
+          ec<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>clesia, sicut aurori cousurgens,
+          Spi<lb ed="#V" n="53" break="no"/>ritus sancti nomine magis ac
+          magi<lb ed="#V" n="54" break="no"/>locupletatur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

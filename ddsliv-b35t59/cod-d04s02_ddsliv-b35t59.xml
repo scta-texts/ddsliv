@@ -1,0 +1,503 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 42, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 42, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="156-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b35t59"><!-- l4d42q2 -->
+        <head xml:id="ddsliv-b35t59-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b35t59-Hd1e103" type="question-title">De cognatione legali</head>
+        <p xml:id="ddsliv-b35t59-d1e106">
+          <pb ed="#V" n="156-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE
+          COGNATIONE<lb ed="#V" n="2" break="no"/>legali.
+          <lb ed="#V" n="3"/>QVAESTIO. II.
+        </p>
+        <div xml:id="ddsliv-b35t59-Dd1e119">
+          <head xml:id="ddsliv-b35t59-Hd1e121">Articulus 1</head>
+          <head xml:id="ddsliv-b35t59-Hd1e123" type="question-title">Utrum adoptio sit iure apposite definita</head>
+          <p xml:id="ddsliv-b35t59-d1e126">
+            <lb ed="#V" n="4"/>ARTICVLVS I.
+            <lb ed="#V" n="5"/>Vtrum adoptio sit iure
+            appe<lb ed="#V" n="6" break="no"/>site definita,
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e135">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="initial"/> D spiritualem adhibetur
+            co<lb ed="#V" n="8" break="no"/>gnatio legalis quae fit per
+            a<lb ed="#V" n="9" break="no"/>doptionem. Quaeritur ergo
+            <lb ed="#V" n="10"/>primum, utrum definitio
+            ado<lb ed="#V" n="11" break="no"/>ptionis iure posita sit rei
+            ap<lb ed="#V" n="12" break="no"/>ta, quae est haec. Adoptio est
+            <lb ed="#V" n="13"/>extraneae personae in filium
+            <lb ed="#V" n="14"/>uel nepote uel deinceps legitima assumptio. Et
+            <lb ed="#V" n="15"/>arguitur a parte negatiua. Filius debet esse
+            pa<lb ed="#V" n="16" break="no"/>tri subiectus, &amp; in eius haereditate succedere,
+            <lb ed="#V" n="17"/>iuxta uerbum Paul. 1. Corinth. 12. Parentes
+            de<lb ed="#V" n="18" break="no"/>bent filii thesaurizare: sed aliquando
+            adopta<lb ed="#V" n="19" break="no"/>tus neque est subditus patri, neque eius
+            necessa<lb ed="#V" n="20" break="no"/>rius heres: ergo adoptio non est assumptio in
+            <lb ed="#V" n="21"/>filium &amp;c. Secundo. Adoptio, per quam quispiam
+            <lb ed="#V" n="22"/>in filium assumitur, naturali generationi debet
+            <lb ed="#V" n="23"/>assimilari, in cuius utique defectum instituta est:
+            <lb ed="#V" n="24"/>ergo nulli debent iure adoptandi excludi,
+            ex<lb ed="#V" n="25" break="no"/>cluduntur autem &amp; defectu generandi, ut
+            eu<lb ed="#V" n="26" break="no"/>nuchi, &amp; detectu sexus, ut foeminae, &amp; defectu
+            <lb ed="#V" n="27"/>aetatis, ut minores uiginti quinque annis, ergo
+            <lb ed="#V" n="28"/>adoptio non est res legitima, atque adeo nec
+            <lb ed="#V" n="29"/>eius definitio.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e188">
+            In contrarium est ius ciuile
+            <lb ed="#V" n="30"/>Instit. &amp; ff. de adoptio. quibus eiusmodi
+            ado<lb ed="#V" n="31" break="no"/>ptio constituta legitur. Optare idem est in
+            prae<lb ed="#V" n="32" break="no"/>sentia quod eligere, unde adoptare idem est,
+            <lb ed="#V" n="33"/>quod adsciscere, ut dum quis alium per
+            electio<lb ed="#V" n="34" break="no"/>nem ad se adiungit. sed usu iuris usurpatur pro
+            <lb ed="#V" n="35"/>eo, quod est quepiam in filium uel filiam
+            assu<lb ed="#V" n="36" break="no"/>mere, ut quod natura non suppetit, electio
+            super<lb ed="#V" n="37" break="no"/>pleat. Vnde filius adoptiuus naturali
+            opponi<lb ed="#V" n="38" break="no"/>tur, unus enim per naturam gignitur, sed alter per
+            <lb ed="#V" n="39"/>gratiam substituitur. Tanta enimest a natura
+            mor<lb ed="#V" n="40" break="no"/>talibus insita cupido suam perpetuandi
+            succes<lb ed="#V" n="41" break="no"/>sionem &amp; sobolem, ut fuerit iure gentium
+            introdu<lb ed="#V" n="42" break="no"/>ctum, ut qui naturalibus filiis orbati sunt, dese
+            <lb ed="#V" n="43"/>cui illi per aliorum adoptionem mederentur.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e222">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Quam ob rem inde amplius charitas erga nos
+            <lb ed="#V" n="45"/>dei commendatur, quod cum filium haberet
+            natura<lb ed="#V" n="46" break="no"/>lem sibi coaeternum, jcui per naturam enm sua
+            sub<lb ed="#V" n="47" break="no"/>stantia cuncta bona conicauerat, nos ettam per gratia
+            <lb ed="#V" n="48"/>tiam in filios adoprauit, haeredes quidem eius,
+            <lb ed="#V" n="49"/>cohaeredes autem eiusdem eius filii, ut ait ad Ro.
+            <lb ed="#V" n="50"/>Paul. Vnde ad Ephesios. 1. Benedictus, inquit,
+            <lb ed="#V" n="51"/>Deus &amp; pater Domini nostri Iusti Christi, qui
+            ele<lb ed="#V" n="52" break="no"/>git nos ante nundi constitutionem, &amp;
+            praede<lb ed="#V" n="53" break="no"/>itinauit nos in adoptionem filiorum per
+            le<lb ed="#V" n="54" break="no"/>sum Christum &amp;. Atqui &amp; Christus ipse adeo
+            <lb ed="#V" n="55"/>nobis non inuidit, ut quod per naturam ipse erat,
+            <lb ed="#V" n="56"/>nos quoque per gratiam nominaremur &amp; esse
+            <lb ed="#V" n="57"/>mus, ut quo hoc nobis beneficium praestaret,
+            <lb ed="#V" n="58"/>&amp; nostram carnem assumpserit, &amp; suam
+            insum<cb ed="#V" n="b"/><lb ed="#V" n="59" break="no"/>pserit uitam. De adoptione ergo, qua
+            ratio<lb ed="#V" n="60" break="no"/>ne ad haereditatis successionem attinet, iure
+            ci<lb ed="#V" n="61" break="no"/>uili constituta est, sed qua parte matrimonium
+            <lb ed="#V" n="62"/>impedit, ecclesiae authoritate &amp; decreto uim
+            <lb ed="#V" n="63"/>illam obtinuit. Duabus ergo conclusionibus
+            <lb ed="#V" n="64"/>ad quaestionem respondetur. Prima. Illa
+            defi<lb ed="#V" n="65" break="no"/>nitio in capite proposita est optima.
+            Ftenim<lb ed="#V" n="66" break="no"/>adoptio iuridica actione fit &amp; respectum
+            habi<lb ed="#V" n="67" break="no"/>tudinemque dicit. Iurisconsulti ergo eam
+            descri<lb ed="#V" n="68" break="no"/>bunt ratione actionis, qua fit, dicentes, quod
+            <lb ed="#V" n="69"/>adoptio est legitimus actus, per quem fit quis si
+            <lb ed="#V" n="70"/>lius, qui non cst, aut nepos pene naturam
+            imi<lb ed="#V" n="71" break="no"/>tans. Et quo finit eius exprimatur, dicunt alii,
+            <lb ed="#V" n="72"/>quod sit legalis actio sd folatium eorum, qui
+            libe<lb ed="#V" n="73" break="no"/>ros non habent. Instit de adoptio. in glo. Et
+            pa<lb ed="#V" n="74" break="no"/>ri ratione theologi aiunt, quod adoptio est extra
+            <lb ed="#V" n="75"/>neae personae in filium uel nepotem uel
+            dein<lb ed="#V" n="76" break="no"/>ceps legitima assumptio. Atque omnes in ide
+            reci<lb ed="#V" n="77" break="no"/>dunt. Nam adoptare &amp; adoptio actio legalis est.
+            <lb ed="#V" n="78"/>Nisi qui haec theologa causas omnes si gnificantius
+            <lb ed="#V" n="79"/>exponit. Etenim quia ars naturam imitatur,
+            <lb ed="#V" n="80"/>eiusque defectum supplet: &amp; ius est ars aequi &amp;
+            bo<lb ed="#V" n="81" break="no"/>ni, excogitauerunt iuris conditores, ut
+            quemad<lb ed="#V" n="82" break="no"/>modum per naturalem generationem quispiam
+            <lb ed="#V" n="83"/>producitur, ita ubi natura deficeret: scilicet,
+            fi<lb ed="#V" n="84" break="no"/>Iios non produceret, posset quispiam per suam
+            <lb ed="#V" n="85"/>uoluntatem &amp; spontaneam electionem quempiam
+            <lb ed="#V" n="86"/>extraneum instar naturalis in filium assumere,
+            <lb ed="#V" n="87"/>quo defectum illum supplens solatium acciperet.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e322">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> Vnde sicut in generatione naturali duplex
+            <lb ed="#V" n="89"/>est terminus scilicet a quo, &amp; ad quem, qui quidem sunt
+            <lb ed="#V" n="90"/>formae contrariae, ut ex non homine fiat homo,
+            <lb ed="#V" n="91"/>&amp; ex non albo album, ita per adoptionem
+            le<lb ed="#V" n="92" break="no"/>galem fit ex non filio filius, &amp; ex non
+            nepote<lb ed="#V" n="93" break="no"/>nepos. Quapropter in praedicta definitione
+            uer<lb ed="#V" n="94" break="no"/>bum illud, assu. nptio, locum generis obtinet:
+            <lb ed="#V" n="95"/>sed cum dicitur, legitima, distinguitur a
+            natu<lb ed="#V" n="96" break="no"/>rali, nam sicut per naturam, ita &amp; per legem
+            <lb ed="#V" n="97"/>suscipitur &amp; assumitur filius. Sed ubi additur,
+            <lb ed="#V" n="98"/>extraneae personae, explicator terminus a quo,
+            <lb ed="#V" n="99"/>&amp; cum subditur, in filium uel nepotem,
+            con<lb ed="#V" n="100" break="no"/>cluditur terminus ad quem. Haec omnia
+            colli<lb ed="#V" n="101" break="no"/>guntur ex Instit. de adop-io. &amp;. ff. eodem titulo.
+            <lb ed="#V" n="102"/>Verbo autem, extraneae, non excluditur, quin
+            <lb ed="#V" n="103"/>possit etiam adoptari consanguineus, ut
+            ha<lb ed="#V" n="104" break="no"/>betur Inst de adoptio. S. sed hodie. Et ut
+            legi<lb ed="#V" n="105" break="no"/>tur Hester. 2 Mardochaeus adoptauit Hester, quam
+            <lb ed="#V" n="106"/>erat filia fratris sui. Sed extraneus intelligitur
+            <lb ed="#V" n="107"/>ille, qui non trat sub potestate apoptantis, &amp;
+            <lb ed="#V" n="108"/>per adoptionem manet sub eius potestate. Ex A
+            <lb ed="#V" n="109"/>quo fit, quod adoptio, non est idem quod fi. 8
+            <lb ed="#V" n="110"/>liatio legalis, sed habent se sicut generatio &amp;
+            <lb ed="#V" n="111"/>cousanguinitast. Etenim sicut consangumitas
+            <lb ed="#V" n="112"/>est relatio &amp; habitudo inter personas aliquas
+            <lb ed="#V" n="113"/>ex generatione resultans, ita &amp; filiatio legalis
+            <lb ed="#V" n="114"/>est habitudo sili ad patrem ex legali adoptio
+            <lb ed="#V" n="115"/>ne pullulans.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e386">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Ad maiorem autem explicationem
+            subne<lb ed="#V" n="117" break="no"/>citur secunda conclusio. Adoptio generalis
+            <lb ed="#V" n="118"/>duplex est, scilicet, imperfecta &amp; perfecta l.
+            <lb ed="#V" n="119"/>Generalis. fi. tod. pit. &amp; Instit. S. A doptio.
+            Eius<lb ed="#V" n="120" break="no"/>modi autem adoptiones quatuor quinqueve
+            <lb ed="#V" n="121"/>modis, qui ex eadem lege colliguntur,
+            diffe<lb ed="#V" n="122" break="no"/>runt. Primo in nomine, nam imperfecta
+            dici<pb ed="#V" n="156-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tur simplex adoptio: perfecta uero dicitur
+            ad<lb ed="#V" n="2" break="no"/>rogatio. Secundo differunt effectu: nam per
+            <lb ed="#V" n="3"/>simplicem adoptionem filius non transit
+            om<lb ed="#V" n="4" break="no"/>nino in potestatem adoptantis, neque habet
+            ne<lb ed="#V" n="5" break="no"/>cessario legitimam in oonis adoptantis, neque
+            <lb ed="#V" n="6"/>pater tenetur ei quotam assis legare: succedit
+            <lb ed="#V" n="7"/>autem ab intestato. Adrogatus uero transit in
+            <lb ed="#V" n="8"/>potestatem adrogantis, sicut filius est in
+            pote<lb ed="#V" n="9" break="no"/>state patris, sortiturque subinde necessario
+            legi<lb ed="#V" n="10" break="no"/>timam, saltem quartam partem, a qua non
+            po<lb ed="#V" n="11" break="no"/>test testator eum excludere, praeterquam quod etiam
+            <lb ed="#V" n="12"/>succedit ab intestato. Tertio differunt, quia
+            ad<lb ed="#V" n="13" break="no"/>optari etiam simpliciter potest ille qui non est
+            <lb ed="#V" n="14"/>sui iuris: puta ille, qui est sub potestate patris
+            <lb ed="#V" n="15"/>naturalis: adrogari uero nequit nisi ille, qui sit
+            <lb ed="#V" n="16"/>sui iuris: ne pe, emancipatus a patre, sitque liber
+            <lb ed="#V" n="17"/>homo, alioqui non posset in potestatem
+            adro<lb ed="#V" n="18" break="no"/>gantis transire. Vnde Inst. eod. tit. S. Apud
+            Ca<lb ed="#V" n="19" break="no"/>tonem. habet, quod si quis filium suum alteri
+            ad<lb ed="#V" n="20" break="no"/>optat, eadem ratione libertate donat. Quarto
+            diffe<lb ed="#V" n="21" break="no"/>runt in forma: nam ad adoptandum simpliciter non
+            <lb ed="#V" n="22"/>sunt uerba expressa iure constituta, sed ad
+            adro<lb ed="#V" n="23" break="no"/>gandum requiritur, ut qui adrogandus est,
+            inter<lb ed="#V" n="24" break="no"/>rogetur, an uelit esse adrogantis filius aut
+            ne<lb ed="#V" n="25" break="no"/>pos. Atque inde, ut ait lex, deriuatum est nomen
+            <lb ed="#V" n="26"/>ut dicatur adrog tio. Tametsi adrogare profe
+            <lb ed="#V" n="27"/>co in praesentia non est nisi ad se aduocare &amp;
+            <lb ed="#V" n="28"/>assumere &amp; ad se applicare. Quinto denique dif.
+            <lb ed="#V" n="29"/>terunt, qui adoptatio fieri potest sola
+            authori<lb ed="#V" n="30" break="no"/>tate magistratus, adrogare uero non nisi
+            impe<lb ed="#V" n="31" break="no"/>rio principis, Atque ex his composita sunt
+            car<lb ed="#V" n="32" break="no"/>mina. Adrogo qui suus est, &amp; habet meus esse
+            <lb ed="#V" n="33"/>necesserid est, adrogo eum, qui sui iuris est, &amp;
+            <lb ed="#V" n="34"/>debet fieri meus: hoc est, sub mea potestate.
+            Pa<lb ed="#V" n="35" break="no"/>tris adopto suum, nec patris desinit esse: hoc
+            <lb ed="#V" n="36"/>est, possum adoptare eum, qui non est sui iuris,
+            <lb ed="#V" n="37"/>sed patris, nec per adoptione desint esse suus.
+            <lb ed="#V" n="38"/>Est haeres primus firmanteque principe firmus.
+            <lb ed="#V" n="39"/>Atqui discrimen hoc adoptionis &amp; adrogatio
+            <lb ed="#V" n="40"/>nis exprimitur, Inst. eod titu. S. Sed hodie. quod si
+            <lb ed="#V" n="41"/>pater naturalis filium extraneae personae in
+            ad<lb ed="#V" n="42" break="no"/>optionem dederit, non propterea eum a sua
+            <lb ed="#V" n="43"/>potestate emancipat: quare nec transi in
+            pote<lb ed="#V" n="44" break="no"/>statem alterius. Si uero eum in adoptione tra
+            <lb ed="#V" n="45"/>dat socero suo: scilicet, auo eiusdem filii, aut
+            al<lb ed="#V" n="46" break="no"/>teri sanguine propinquo, tunc quia iura
+            natu<lb ed="#V" n="47" break="no"/>ralis &amp; legalis cognationis concurrunt, potest
+            <lb ed="#V" n="48"/>ille transire in potestatem illius, cui in
+            adoptio<lb ed="#V" n="49" break="no"/>nem datur. Haec autem &amp; similia ad
+            professio<lb ed="#V" n="50" break="no"/>nem ciuilis iuris attinent.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e515">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="52" break="no"/>tur, priorem praemissam habere uerum solum
+            <lb ed="#V" n="53"/>de adrogato: posteriorem uero in simplici
+            ad<lb ed="#V" n="54" break="no"/>optato.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e527">
+            Ad secundum respondetur, quod cum
+            <lb ed="#V" n="55"/>adoptio ordinetur tum ad supplendum
+            filio<lb ed="#V" n="56" break="no"/>rum defectum, tum &amp; ad haereditatis
+            succes<lb ed="#V" n="57" break="no"/>fionem, fit, ut illi tantum possint
+            adopta<lb ed="#V" n="58" break="no"/>re, qui per naturam gignere possunt, uel
+            sal<lb ed="#V" n="59" break="no"/>tem coire, dum tamen de suis bonis
+            dispone<lb ed="#V" n="60" break="no"/>re ualeant. Vnde lex. f. eod. titu. Adoptio,
+            in<lb ed="#V" n="61" break="no"/>quit, in his personis locum habet, in quibus
+            <lb ed="#V" n="62"/>etiam natura potest habere. Atque adeo Instit.
+            <lb ed="#V" n="63"/>cod. tit. S. sed illud Castrati omnino
+            excludun<lb ed="#V" n="64" break="no"/>tur ne adoptare possint, quoniam neque
+            gene<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>rare neque coire ualent. Et non oportet, ut
+            qui<lb ed="#V" n="66" break="no"/>bus natura suffragata non est, ius
+            patrocine<lb ed="#V" n="67" break="no"/>tur. Spadones uero non excluduntur, quo
+            no<lb ed="#V" n="68" break="no"/>mine illi designantur qui obstrictos habet
+            te<lb ed="#V" n="69" break="no"/>sticulos, qui scilicet quamuis coire possint, &amp;
+            <lb ed="#V" n="70"/>matrimonium consummare, non tamen
+            gigne<lb ed="#V" n="71" break="no"/>re. Quapropter frigidi adoptare non possunt,
+            <lb ed="#V" n="72"/>sed bene illi, qui st eriles sunt. Imo in
+            supple<lb ed="#V" n="73" break="no"/>mentum sterilitatis adoptio filiorum
+            substitu<lb ed="#V" n="74" break="no"/>ta est. Atque eadem ratione foeminae, ut illic
+            <lb ed="#V" n="75"/>habetur. S. Foeminz. quia nec naturales liberos
+            <lb ed="#V" n="76"/>in sua potestate habent. Tametsi beneficio
+            prin<lb ed="#V" n="77" break="no"/>cipis possunt illo solatio trui, ut adoptare
+            p<lb ed="#V" n="78" break="no"/>mittantur. Similiter &amp; minores uiginti quinque
+            <lb ed="#V" n="79"/>annis, quia illuc usque sua bona administrare
+            <lb ed="#V" n="80"/>non possunt, adoptare quoque prohibentur.
+            <lb ed="#V" n="81"/>Neque minor natu potest maiorem adrogare,
+            <lb ed="#V" n="82"/>ut habetur illic. S. Minorem. quoniam ratio
+            <lb ed="#V" n="83"/>non fert, ut maior sit sub potestate minoris,
+            <lb ed="#V" n="84"/>tanquam filius sub patre.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e596">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Quod si rursus arguas. In hac cognatione
+            le<lb ed="#V" n="86" break="no"/>gali non sunt gradus, nec plus distat in hac
+            co<lb ed="#V" n="87" break="no"/>gnatione nepos ab auo, quam filius a patre.
+            <lb ed="#V" n="88"/>Respondetur, quod qui a contingit &amp; filios as
+            <lb ed="#V" n="89"/>amittere &amp; nepotes &amp; pnepotes, indulsit lex,
+            <lb ed="#V" n="90"/>ut tam in nepotem possit quis sibi quempiam,
+            <lb ed="#V" n="91"/>quam in filium adoptare. Quanquam possit &amp;
+            <lb ed="#V" n="92"/>ille in nepotem aliquem sibi adoptare qui
+            fi<lb ed="#V" n="93" break="no"/>lio caret. S. licet Inst. eod. Itaque adoptare in
+            <lb ed="#V" n="94"/>nepotem est, sic recipere, acsi esset filius proprii
+            <lb ed="#V" n="95"/>filii-l. Adoptiones. ff. eo. tit. siue filium habeat,
+            <lb ed="#V" n="96"/>siue filiis careat.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b35t59-Dd1e627">
+          <head xml:id="ddsliv-b35t59-Hd1e629">Articulus 2</head>
+          <head xml:id="ddsliv-b35t59-Hd1e631" type="question-title">Utrum legalis cognatio matrimonium impediat</head>
+          <p xml:id="ddsliv-b35t59-d1e634">
+            <lb ed="#V" n="97"/>ARTICVLVS. II.
+            <lb ed="#V" n="98"/>Vtrum legalis cognatio matrimonium
+            im<lb ed="#V" n="99" break="no"/>pediat.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e643">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="initial"/> Vaeritur ergo subinde utrum
+            <lb ed="#V" n="101"/>eiusmodi cognatio legalis
+            im<lb ed="#V" n="102" break="no"/>pedimentum sit matrimonit. Et
+            <lb ed="#V" n="103"/>arguitur a parte negatiua. Ad
+            <lb ed="#V" n="104"/>1optio nihil aliud est, ut
+            proxi<lb ed="#V" n="105" break="no"/>me dicebamus, quam assumptio
+            <lb ed="#V" n="106"/>alicuius in propriam ptantem;
+            <lb ed="#V" n="107"/>scilicet, ad eum nutriendum &amp; educandum: sed
+            <lb ed="#V" n="108"/>tum neces situdo haec nullum uidetur
+            impedime<lb ed="#V" n="109" break="no"/>tum afferre matrimonio, alioqui praelatus
+            con<lb ed="#V" n="110" break="no"/>traheret cognationem cum suis subditis, que
+            <lb ed="#V" n="111"/>matrimonium impediret, &amp; paterfamilias cum
+            <lb ed="#V" n="112"/>omnibus suae domus, &amp; nutrices &amp; paedagogi
+            <lb ed="#V" n="113"/>cum suis clientulis, quod est falsum.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e677">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Adoptio legalis iure ciuili &amp;
+            gen<lb ed="#V" n="115" break="no"/>tium introducta est: sed ius ciuile sine aurontate
+            <lb ed="#V" n="116"/>ecclesiae non potest impedimentum mrimonio
+            obil<lb ed="#V" n="117" break="no"/>cert: ergo talis cognatio non est impedimentum.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e690">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si eiusmodi cognatio matrimonium
+            <lb ed="#V" n="119"/>impediret, descenderet per suos gradus, sicut
+            <lb ed="#V" n="120"/>dictum est de cognatione carnali, aut
+            transmit<lb ed="#V" n="121" break="no"/>teretur ad coniunctas personas, sicut dictum est
+            <lb ed="#V" n="122"/>de spirituali: sed neutium istorum huic
+            cognatio<lb ed="#V" n="123" break="no"/>ni accidere uidetur, quia neque inter adoptati
+            <lb ed="#V" n="124"/>&amp; neptem adoptartis neque inter adopta
+            <pb ed="#V" n="157-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>&amp; matrem naturalem adoptati ullum
+            interpo<lb ed="#V" n="2" break="no"/>situm est impedlimentum.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e717">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est decretum Nicolaica. unico de
+            <lb ed="#V" n="4"/>cognat. legali, ubi tale impedimentum constituitur.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e725">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem quatuor conclusionibus
+            re<lb ed="#V" n="6" break="no"/>spondetur. Prima. Cognatio legalis, ux ex
+            <lb ed="#V" n="7"/>adoptione resultat, impedimentum est mat
+            ti<lb ed="#V" n="8" break="no"/>monii. Probatur. Omnis cognat io
+            impedimen<lb ed="#V" n="9" break="no"/>tum est matrimonti, sed cognatio legalis est
+            <lb ed="#V" n="10"/>cogpatio quaedam instas naturalis mnitituta,
+            <lb ed="#V" n="11"/>ergo debet esse impedimentum, non quidem
+            na<lb ed="#V" n="12" break="no"/>turale, postquam ipsa non est natut alis, sed ex
+            <lb ed="#V" n="13"/>ecclesiae instituto, sicuti de cognatione spinitua
+            <lb ed="#V" n="14"/>li dictum est. Et secundo eadem conclusio
+            pro<lb ed="#V" n="15" break="no"/>batur. Rationes, quibus supra probatum est,
+            <lb ed="#V" n="16"/>cognationem carnale esse impedimentum
+            ma<lb ed="#V" n="17" break="no"/>trimonit, suo modo &amp; de hac cognitione
+            lega<lb ed="#V" n="18" break="no"/>li militant, nam post quam adoptio ad conciliam
+            <lb ed="#V" n="19"/>da amicitiae tura sufficiens est uinculum,
+            conde<lb ed="#V" n="20" break="no"/>cens fuit, ut ad eadem iura propaganda inter
+            ta<lb ed="#V" n="21" break="no"/>les cognatos nuptiae prohiberentur. Item quia
+            <lb ed="#V" n="22"/>ciusmnodi cognati eadem domo perpetuo
+            tan<lb ed="#V" n="23" break="no"/>quam patres filii &amp; fratres commorantur, ergo
+            <lb ed="#V" n="24"/>si inter illos matrimonia permitterentur,
+            occa<lb ed="#V" n="25" break="no"/>sio offerretur, ut inter se mutuo amore
+            confla<lb ed="#V" n="26" break="no"/>grarent, unde periculum iniquae libidinis crearet.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e776">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Triplex est legalis
+            cogna<lb ed="#V" n="28" break="no"/>tio, prima quasi ascendentium, quae
+            contrahi<lb ed="#V" n="29" break="no"/>tur inter patrem adoptantem &amp; filium, &amp; filia
+            <lb ed="#V" n="30"/>adoptatos, &amp; filium eiusdem filii, &amp; nepotem
+            <lb ed="#V" n="31"/>eius, &amp; deinceps usque in quartum giadum.
+            Se<lb ed="#V" n="32" break="no"/>cunda inter filium adoptatum &amp; filium
+            natu<lb ed="#V" n="33" break="no"/>ralem eiusdem adoptantis. Tertia ucro per
+            mo<lb ed="#V" n="34" break="no"/>dum cuiusdam affinitatis resultat inter patrem
+            <lb ed="#V" n="35"/>adoptantem, &amp; uxorem filii adoptati, &amp; e
+            con<lb ed="#V" n="36" break="no"/>uerso inter filium adoptatum &amp; uxorem patris
+            <lb ed="#V" n="37"/>adoptantis.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e803">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Prima &amp; tertia cognatio
+            <lb ed="#V" n="39"/>perpetuum impedimentum sunt matrimonii,
+            <lb ed="#V" n="40"/>quia eiusmodi cognationes postquam
+            contra<lb ed="#V" n="41" break="no"/>ctae sunt dessolui non possunt.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e815">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Secunda cognatio est
+            im<lb ed="#V" n="43" break="no"/>pedimentum matrimonii non perpetuum, sed
+            <lb ed="#V" n="44"/>quandiu filius adoptantis sub potestate patris
+            <lb ed="#V" n="45"/>perstiterit, unde uel eodem patre mortuo, uel
+            fi<lb ed="#V" n="46" break="no"/>Iio emancipato potest inter eundem filium naturalem
+            <lb ed="#V" n="47"/>&amp; filiam adoptatam matrimonium constare.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e833">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Haec autem omnia quia iure &amp; usu
+            ecclesia<lb ed="#V" n="49" break="no"/>stico constituta sunt, non nisi humanis legibus
+            <lb ed="#V" n="50"/>que, ut dictum est, a naturalibus honestatem
+            <lb ed="#V" n="51"/>dicunt, probari possunt. Prima ergo &amp; tertia
+            <lb ed="#V" n="52"/>cognatio in iure Pontificio non sunt plane, tanquam
+            <lb ed="#V" n="53"/>impedimentum matrimonii expressae, se l sunt
+            <lb ed="#V" n="54"/>Instir. de nuptiis. S. ergo, ubi habetur, quod quae
+            <lb ed="#V" n="55"/>per adoptionem filiam uel neptis est, non potest
+            <lb ed="#V" n="56"/>per matrimonium adoptanti adiungi. Ec. l.
+            Ad<lb ed="#V" n="57" break="no"/>optiuus. ff. de ritu nuptiarum, habetur, quod nec
+            <lb ed="#V" n="58"/>potest adoptans cum uxore adoptati, quia est
+            <lb ed="#V" n="59"/>sicuti eius nutus, neque adoptacus cum uxore
+            ad<lb ed="#V" n="60" break="no"/>optantis, quia est uelut nouerca eius. Vbi &amp;
+            <lb ed="#V" n="61"/>perpetuitas huius impedimenti sic
+            exprimi<lb ed="#V" n="62" break="no"/>tur, ut quamuis filius ille adoptatus emancipe
+            <lb ed="#V" n="63"/>tur, perpetuo impedimentum dures. Has
+            igi<lb ed="#V" n="64" break="no"/>tur duas cognationis species ecclesia tanquam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>notissima impedimenta more &amp; usu suscepit.
+            <lb ed="#V" n="66"/>Et ratio huius perpetui impedimentum est
+            reue<lb ed="#V" n="67" break="no"/>rentia, quam filius &amp; filia, qui adoptantur, de
+            <lb ed="#V" n="68"/>bent adoptanti seu patri seu matri. Attamen
+            <lb ed="#V" n="69"/>de secunda cognatione inter fratres, quia illic
+            <lb ed="#V" n="70"/>minor ratio apparebat matrimonium
+            uetan<lb ed="#V" n="71" break="no"/>di, ius Pontificum legem expressit, ut
+            Nico<lb ed="#V" n="72" break="no"/>laus Papa can. Ita diligere. 30. q. 1. sed
+            expres<lb ed="#V" n="73" break="no"/>sius cap. unico. de cognatio, legali. Et Paschalis
+            <lb ed="#V" n="74"/>can. Per adotionem. ead. cau. &amp; q. qui ad
+            lite<lb ed="#V" n="75" break="no"/>ram extat ut lex ff. de ritu nuptiarum. Illic enim
+            <lb ed="#V" n="76"/>habetur, qui per adoptionem quaesita fraternitas
+            <lb ed="#V" n="77"/>eo usque. prohibet nuptias donec manet ad optio
+            <lb ed="#V" n="78"/>atque adeo non est perpetua,
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e906">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> Vnica hic tamen superest dubitatio soluenda,
+            <lb ed="#V" n="80"/>utrum haec legalis cognatio sit impedimentum
+            <lb ed="#V" n="81"/>non solum impediens contrahendum, uerum &amp;
+            <lb ed="#V" n="82"/>dirim ns contractum. Ioannes Andr. &amp;
+            Specu<lb ed="#V" n="83" break="no"/>Iator tenent duntaxat impedire contrahendum,
+            <lb ed="#V" n="84"/>non tamen dirimere contractum. Et poterant
+            <lb ed="#V" n="85"/>non absque probabilitatis colore moueri, eo quod
+            <lb ed="#V" n="86"/>non tantum haec cognatio referre uidetur, ut si
+            <lb ed="#V" n="87"/>post illam matrimonium contrahatur, fit dirimen
+            <lb ed="#V" n="88"/>dum. Attamen quamuis fortasse iam nunc ecclesia
+            <lb ed="#V" n="89"/>nihil aliud quam operaepretium faceret si id
+            de<lb ed="#V" n="90" break="no"/>cerneret, potissimum quia homini cognationis
+            <lb ed="#V" n="91"/>per quam rarus iam usus uiget, nihilominus
+            inte<lb ed="#V" n="92" break="no"/>rim non est negandum quinetiam matrimonium
+            diri<lb ed="#V" n="93" break="no"/>mat, ut ait Syluester uerb. Matrimo. 8. q. 8. quia
+            <lb ed="#V" n="94"/>ita tenet hic S. Tho. Ricardus &amp; Theologi, eam
+            <lb ed="#V" n="95"/>demque propemodum ratione afferunt quae de
+            <lb ed="#V" n="96"/>consanguinate &amp; affinitate misit abat, eo quod
+            <lb ed="#V" n="97"/>isti patres &amp; filii &amp; fratres in eadem domo
+            habi<lb ed="#V" n="98" break="no"/>tant. Idque uerbo Nicolai decerni uidetur in dict.
+            <lb ed="#V" n="99"/>ca unico, quo ait. Quandiu durat adoptio inter
+            <lb ed="#V" n="100"/>me &amp; filiam a patre meo adoptatam, nuptiae
+            <lb ed="#V" n="101"/>consistere non possunt. Nam certe non consistere,
+            <lb ed="#V" n="102"/>idem est, quod dissoluendas esse. Et ita illic glossa
+            <lb ed="#V" n="103"/>tenet. Idque uidetur confirmari ex uerbis
+            cano<lb ed="#V" n="104" break="no"/>nis. Ita dis gere. bene perpensis. Quamuis tale
+            <lb ed="#V" n="105"/>impedimentum dirimens fortasse non sit nisi in
+            <lb ed="#V" n="106"/>adoptione perfecta, que est adrogatio, nam non
+            <lb ed="#V" n="107"/>oportet haec impedimenta dirimentia tam late
+            <lb ed="#V" n="108"/>extendere. Presertium quod quando adop io est
+            <lb ed="#V" n="109"/>imperfecta, non habitant in eadlem domo, nec
+            tan<lb ed="#V" n="110" break="no"/>ta conglutinatur amicitia. Quando ergo
+            dici<lb ed="#V" n="111" break="no"/>tur inter fratres non esse matrimonium perpetuum,
+            <lb ed="#V" n="112"/>sic sentito. quod dum filius naturalis non
+            emanci<lb ed="#V" n="113" break="no"/>patur, si contrahat cum filio adoptato
+            matri<lb ed="#V" n="114" break="no"/>moniu dirimitur, sed si illo prius
+            emancipato<lb ed="#V" n="115" break="no"/>contrahatur, matrimonium consistit. Et ideo si
+            <lb ed="#V" n="116"/>quis habens naturalem filium uult adoptare
+            ali<lb ed="#V" n="117" break="no"/>quam, quae sibi sit nutus, debet emancipare filium.
+            <lb ed="#V" n="118"/>Et eadem ratione si uult adoptare aliquem, quem
+            <lb ed="#V" n="119"/>sibi esse generum cupit, debet emancipare filiam,
+            <lb ed="#V" n="120"/>ut habetur eod can. Per adoprionem.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e1001">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Si autem inuenirentur eiusmodi cognati
+            ma<lb ed="#V" n="122" break="no"/>trimonium contraxisse, &amp; facillimus non
+            pate<lb ed="#V" n="123" break="no"/>ret ad Maximum aditus, non omnino negarem,
+            <lb ed="#V" n="124"/>quin episcopus ordinarius posset dispensare.
+          </p>
+          <p xml:id="ddsliv-b35t59-d1e1013">
+            <lb ed="#V" n="125"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum negatur
+            con<lb ed="#V" n="126" break="no"/>sequetia, quoniam sacerdos paroecialis aut
+            epi<lb ed="#V" n="127" break="no"/>scopus docens aut praedicans non dicitur pater
+            <lb ed="#V" n="128"/>nisi per metaphoram, neq. omnes subditi habitant
+            <pb ed="#V" n="157-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>cum illo in eadem domo. Secundum uero per
+            <lb ed="#V" n="2"/>primam conclusionem solutum est. Nam &amp;si
+            co<lb ed="#V" n="3" break="no"/>gnatio haec iure gentium &amp; ciuili sit
+            introdu<lb ed="#V" n="4" break="no"/>cta, quod tamen sit matrimonium
+            impedimen<lb ed="#V" n="5" break="no"/>tum ecclesiasticas authoritas tacit.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

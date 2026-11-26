@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 27, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 27, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="39-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b1z4ec"><!-- l4d27prae -->
+        <head xml:id="ddsliv-b1z4ec-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b1z4ec-d1e103">
+          <lb ed="#V" n="94"/>DE MATRIMONII
+          <lb ed="#V" n="95"/>essentia, deque sponsalibus
+          <lb ed="#V" n="96"/>&amp; bigamia.
+          <lb ed="#V" n="97"/>DISTINCTIO. XXVII.
+        </p>
+        <p xml:id="ddsliv-b1z4ec-d1e114">
+          <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="initial"/> Aeterum quo huius
+          sacramen<lb ed="#V" n="99" break="no"/>ti naturam penitius
+          specu<lb ed="#V" n="100" break="no"/>lemur, matrimonium dicit
+          <lb ed="#V" n="101"/>qua si matris munium
+          Pri<lb ed="#V" n="102" break="no"/>mum enim fetus in utero, &amp;
+          de<lb ed="#V" n="103" break="no"/>inceps tenera ples
+          mater<lb ed="#V" n="104" break="no"/>no subsidio potius fouetur, quam paterno,
+          <lb ed="#V" n="105"/>a quo ideo, ut Gregorius 9 autor, est
+          matrimo<lb ed="#V" n="106" break="no"/>nii contractus nomen sortitur. Deinde
+          ue<lb ed="#V" n="107" break="no"/>ro paterna potitur haereditate, quae ob
+          <lb ed="#V" n="108"/>id patrimonium nuncupatur. Sed nuptiae
+          <lb ed="#V" n="109"/>dicuntur a nubendo, quod proprium est fe
+          <lb ed="#V" n="110"/>mine, sicuti uxorem ducere, proprium uiri.
+        </p>
+        <p xml:id="ddsliv-b1z4ec-d1e146">
+          <lb ed="#V" n="111"/>At uero coniugium ab utroque
+          denomina<lb ed="#V" n="112" break="no"/>tur, quorum est uinculum. Matrimonium ergo
+          <lb ed="#V" n="113"/>ut Alexan. 3. ait, est uiri mulierisque
+          ma<lb ed="#V" n="114" break="no"/>ritalis coniunctio, indiuiduam uitae
+          consue<lb ed="#V" n="115" break="no"/>tudine retinens. Hoc igitur matrimonii
+          <lb ed="#V" n="116"/>foedus &amp; nexus Jut de eius causa
+          dica<lb ed="#V" n="117" break="no"/>mus ] solo contrahentium mutuoque
+          con<lb ed="#V" n="118" break="no"/>sensu de praesenti connectitur
+          uerbi<pb ed="#V" n="39-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>aut autibus expresso, alioqui esse
+          ne<lb ed="#V" n="2" break="no"/>quit mutuus. Est enim nuptialis contra
+          <lb ed="#V" n="3"/>ctus, non quidem simplex donatio aut
+          <lb ed="#V" n="4"/>traditio, sed permutatio, Do, ut des,
+          <lb ed="#V" n="5"/>quae ideo suapte natura de poscit, ut
+          utri<lb ed="#V" n="6" break="no"/>que contrahentium mutua eorum uoluntas
+          <lb ed="#V" n="7"/>innotescat. Vnde Nicolaus Papa,
+          consen<lb ed="#V" n="8" break="no"/>lus, inquit, cont rahentium sufficit, quo
+          <lb ed="#V" n="9"/>deficiente nihil fit. Id quod Armenorum
+          <lb ed="#V" n="10"/>instructiones Florentina Synod.
+          decer<lb ed="#V" n="11" break="no"/>nendo reperiit. Nam praeterquam quod
+          om<lb ed="#V" n="12" break="no"/>nibus sacramentis generale est, ut
+          inten<lb ed="#V" n="13" break="no"/>tio suscipientis in adultis requiratur, hoc
+          <lb ed="#V" n="14"/>huic, quatenus contractus existit
+          perpe<lb ed="#V" n="15" break="no"/>tui uinculi est quodammodo peculiare.
+          <lb ed="#V" n="16"/>Quod enim quis non eligit, nec optat,
+          <lb ed="#V" n="17"/>ut ait Sanctus ille pontifex, minime
+          di<lb ed="#V" n="18" break="no"/>ligit, quod autem non diligit, facile
+          con<lb ed="#V" n="19" break="no"/>temnit, atque adeo matrimonium nisi
+          <lb ed="#V" n="20"/>animi affensione confirmaretur,
+          perpe<lb ed="#V" n="21" break="no"/>tuo durare nequiret, neque uero procream
+          <lb ed="#V" n="22"/>dis prolibus satis esset aliter consultum.
+          <lb ed="#V" n="23"/>Consensus autem huiusmodi non est
+          neces<lb ed="#V" n="24" break="no"/>sarium ut in carnalem copulam
+          formali<lb ed="#V" n="25" break="no"/>ter feratur, quandoquidem illa essentiam
+          <lb ed="#V" n="26"/>matrimonii non ingreditur, sed satis est
+          <lb ed="#V" n="27"/>ut sit in perpetuam indiuiduamque
+          consue<lb ed="#V" n="28" break="no"/>tudine &amp; consortium, in quo, ut idem ait
+          <lb ed="#V" n="29"/>Nicolaus, essentia matrimonii consistit,
+          <lb ed="#V" n="30"/>ubi in uirtute facultas illa implicatur,
+          <lb ed="#V" n="31"/>quam sibi inuicum coniuges suorum corporum
+          <lb ed="#V" n="32"/>faciunt in rem uxoriam. Quod in
+          matri<lb ed="#V" n="33" break="no"/>monio beatae Virginis, de quo inferius
+          <lb ed="#V" n="34"/>recurret sermo, pspectum est. Vnde Chrysostomus.
+          <lb ed="#V" n="35"/>Matrimonium non facit coitus, sed
+          uolun<lb ed="#V" n="36" break="no"/>tas. Et Amb. Cum intiatur coniugium, co
+          <lb ed="#V" n="37"/>iugii nomen nascitur, nam defloratio
+          uir<lb ed="#V" n="38" break="no"/>ginitatis non facit matrimonium, sed
+          pa<lb ed="#V" n="39" break="no"/>ctio coniugalis. Atqui praefatus iste
+          con<lb ed="#V" n="40" break="no"/>sensus non est necesse ut eodem
+          tempo<lb ed="#V" n="41" break="no"/>ris art. ab ambobus proferatur, quippe cum
+          <lb ed="#V" n="42"/>nihil obstet, quin per literas &amp;
+          internun<lb ed="#V" n="43" break="no"/>cios matrimonialia soedera concilientur.
+        </p>
+        <p xml:id="ddsliv-b1z4ec-d1e261">
+          <lb ed="#V" n="44"/>Quocirca cum Christus matrimonium
+          sim<lb ed="#V" n="45" break="no"/>pliciter in sacramentum erexit, eas non
+          <lb ed="#V" n="46"/>uidetur, ullum, quod uere sit
+          matrimo<lb ed="#V" n="47" break="no"/>nium, quamuis inter absentes, a ratione
+          sa<lb ed="#V" n="48" break="no"/>cramenti excipere. Vinculum huius
+          sacra<lb ed="#V" n="49" break="no"/>mentalis contractus adeo est, postquam per
+          <lb ed="#V" n="50"/>dopulam consummatum fuerit, diuino
+          na<lb ed="#V" n="51" break="no"/>turalique iure firmum &amp; solidum, ut nisi per
+          <lb ed="#V" n="52"/>mortem, sicut ad Rom. ait Paulus sit
+          pror<cb ed="#V" n="b"/><lb ed="#V" n="53" break="no"/>sus indissolubile. Illud uero quod ratum,
+          <lb ed="#V" n="54"/>minime tamen consummatum fuerit, p
+          <lb ed="#V" n="55"/>religionis professionem eodem diuino
+          <lb ed="#V" n="56"/>iure distrahitur, quo religionis status
+          <lb ed="#V" n="57"/>tanquam auctioris charitatis uinculum
+          in<lb ed="#V" n="58" break="no"/>stitutus est, ut per Augustinum 33 quaest. 5.
+          per<lb ed="#V" n="59" break="no"/>que Alex. de conuer. coniug. &amp; per
+          Nico<lb ed="#V" n="60" break="no"/>lai, aliorumque Pontificum decreta. 27.
+          <lb ed="#V" n="61"/>quaest. 2. definitum est. Nam tunc, eodem
+          <lb ed="#V" n="62"/>interprete Nicolao, quos Deus
+          coniun<lb ed="#V" n="63" break="no"/>xit, non homo, sed Deus ipse sanct suo
+          <lb ed="#V" n="64"/>flamine separat. Qua propter ei, qui in
+          <lb ed="#V" n="65"/>seculo permanet [ quo utique inuito
+          al<lb ed="#V" n="66" break="no"/>ter potuit statum foelicioris frugis
+          opta<lb ed="#V" n="67" break="no"/>relliberum est aliud inire coniugium. At
+          <lb ed="#V" n="68"/>tamen cum per susceptionem sacrorum
+          <lb ed="#V" n="69"/>ordinum matrimonium non dirimatur,
+          <lb ed="#V" n="70"/>ut Ioann. 22. in sua extrauaganti
+          decre<lb ed="#V" n="71" break="no"/>uit, nequit uir post matrimonium, nisi de
+          <lb ed="#V" n="72"/>consensu uxori, illis initiari. Imo neque
+          <lb ed="#V" n="73"/>antequam religionem fuerit professa,
+          ni<lb ed="#V" n="74" break="no"/>si sexagenariam aetatem attigerit.
+        </p>
+        <p xml:id="ddsliv-b1z4ec-d1e333">
+          <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Hinc fit, ut sponsaliorum consensum,
+          <lb ed="#V" n="76"/>quae mutuam in futurum sponsionem de
+          <lb ed="#V" n="77"/>signant, matrimonium non
+          contraha<lb ed="#V" n="78" break="no"/>tur, etiam si sponsionem fides
+          iureiuran<lb ed="#V" n="79" break="no"/>do fuerit stabilita, ut nos Alexan. Papa
+          <lb ed="#V" n="80"/>docuit, nisi ubi fuerit carnalis corpula
+          <lb ed="#V" n="81"/>affectu maritali sublecuta. Quae quidem
+          <lb ed="#V" n="82"/>tunc copula perfecti consensus interpres
+          <lb ed="#V" n="83"/>est, ut Gregorius nonus suo nos commo. uit
+          <lb ed="#V" n="84"/>decreto.
+        </p>
+        <p xml:id="ddsliv-b1z4ec-d1e358">
+          <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec &amp; de bigamis hoc
+          adhiben<lb ed="#V" n="86" break="no"/>dum, quod quamuis polygamiam Lamech
+          <lb ed="#V" n="87"/>primus sub legem naturae introduxerit,
+          <lb ed="#V" n="88"/>lexque subinde Mosayca usu &amp; more
+          ad<lb ed="#V" n="89" break="no"/>miserit. tn cum ante euangelicam legem nullum
+          <lb ed="#V" n="90"/>fuerit uerum ordinis sacramentum, sub
+          ip<lb ed="#V" n="91" break="no"/>sa primum irregularitas est ei adnexa, ea
+          <lb ed="#V" n="92"/>demque non iure diuino, sed Pontificio,
+          <lb ed="#V" n="93"/>quo omnis irregularitas inuenta est. Ad
+          <lb ed="#V" n="94"/>monitionem enim Pauli, ut episcopus,
+          <lb ed="#V" n="95"/>hoc est, omnis sacerdos, sit unius uxoris
+          <lb ed="#V" n="96"/>non ceu Apostolus quasi ius diuinum pro
+          <lb ed="#V" n="97"/>mulgans fecit, sed ceu pastor &amp; antistes
+          <lb ed="#V" n="98"/>ecclesiae. Quam igitur ob rem, ubi causa
+          <lb ed="#V" n="99"/>occurrerit legitima, id facultate summi
+          <lb ed="#V" n="100"/>Pontificis est super omnem
+          irregularita<lb ed="#V" n="101" break="no"/>tem dispensare, ut decreto Martini dist.
+          <lb ed="#V" n="102"/>34. docti sumus. Quin uero &amp; ad
+          mino<lb ed="#V" n="103" break="no"/>res ordines suscipiendos eade quoque
+          <lb ed="#V" n="104"/>episcopi uiget dispensandi facultas.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

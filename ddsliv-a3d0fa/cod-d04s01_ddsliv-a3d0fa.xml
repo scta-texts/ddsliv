@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 17, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 17, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="295-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3d0fa"><!-- l4d17q1 -->
+        <head xml:id="ddsliv-a3d0fa-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-a3d0fa-Hd1e103" type="question-title">De partibus poenitentiae in genere</head>
+        <p xml:id="ddsliv-a3d0fa-d1e106">
+          <lb ed="#V" n="31"/>DE PARTIBVS
+          <lb ed="#V" n="32"/>poenitentiae in
+          <lb ed="#V" n="33"/>genere.
+          <lb ed="#V" n="34"/>Distinctionis decimae septimae,
+          <lb ed="#V" n="35"/>Quaestio prima.
+        </p>
+        <p xml:id="ddsliv-a3d0fa-d1e119">
+          <lb ed="#V" n="36"/>S. Thom. 3. part. quaest. 90.
+        </p>
+        <div xml:id="ddsliv-a3d0fa-Dd1e124">
+          <head xml:id="ddsliv-a3d0fa-Hd1e126">Articulus 1</head>
+          <head xml:id="ddsliv-a3d0fa-Hd1e128" type="question-title">Utrum poenitentiae debeant partes assignari</head>
+          <p xml:id="ddsliv-a3d0fa-d1e131">
+            <lb ed="#V" n="37"/>ARTICVLVS. I.
+            <lb ed="#V" n="38"/>Vtrum poenitentia debeant partes assignari.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e138">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="initial"/> N secundo membro
+            tracta<lb ed="#V" n="40" break="no"/>tus poenitentiae, hoc est, in
+            <lb ed="#V" n="41"/>tribus subsequentibus
+            di<lb ed="#V" n="42" break="no"/>stinctionibus, de tribus
+            e<lb ed="#V" n="43" break="no"/>ius partibus proposuimus
+            <lb ed="#V" n="44"/>disputare. Atque adeo
+            hu<lb ed="#V" n="45" break="no"/>ius quaestio prima est de
+            ip<lb ed="#V" n="46" break="no"/>sis in genere: cuius perinde primus
+            articu<lb ed="#V" n="47" break="no"/>lus est, vtrum poenitentiae debeant partes
+            as<lb ed="#V" n="48" break="no"/>signari. Ad quod vnica conclusione
+            respon<cb ed="#V" n="b"/><lb ed="#V" n="49" break="no"/>detur. Sacramentum poenitentiae habet partes.
+            <lb ed="#V" n="50"/>Probatur, quoniam partes rei sunt, in quas
+            ma<lb ed="#V" n="51" break="no"/>terialiter totum diuiditur: habent enim se
+            par<lb ed="#V" n="52" break="no"/>tes ad totum sicut materia ad formam, vt 22
+            <lb ed="#V" n="53"/>Physic. author est Aristot. partes enim
+            ponun<lb ed="#V" n="54" break="no"/>tur in genere causae materialis, &amp; totum in
+            <lb ed="#V" n="55"/>genere causae formalis: vbicunque igitur
+            ra<lb ed="#V" n="56" break="no"/>tione materiae inuenitur ratio plurium, ibi est
+            <lb ed="#V" n="57"/>&amp; ratio partium. Dictum est autem supra, quod
+            <lb ed="#V" n="58"/>in sacramento poenitentiae actus humani se
+            ha<lb ed="#V" n="59" break="no"/>bent per modum materiae: igitur cum plures
+            <lb ed="#V" n="60"/>actus requirantur ad perfectionem
+            poeniten<lb ed="#V" n="61" break="no"/>tiae, scilicet contritio, confessio &amp; satis factio,
+            il<lb ed="#V" n="62" break="no"/>lae sunt partes: nam partes sunt ex quibus
+            to<lb ed="#V" n="63" break="no"/>tius perfectio integratur.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e197">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Vt autem ambos simul articulos
+            perspectius<lb ed="#V" n="65" break="no"/>interpretemur, subiungamus secundum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3d0fa-Dd1e207">
+          <head xml:id="ddsliv-a3d0fa-Hd1e209">Articulus 2</head>
+          <head xml:id="ddsliv-a3d0fa-Hd1e211" type="question-title">Utrum convenienter assignentur partes poenitentiae: contritio, confessio et satisfactio</head>
+          <p xml:id="ddsliv-a3d0fa-d1e214">
+            <lb ed="#V" n="66"/>ARTICVLVS. II.
+            <lb ed="#V" n="67"/>Vtrum conuenienter assignentur partes poenitentia,
+            <lb ed="#V" n="68"/>contritio, confessio, &amp; satisfactio.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e223">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="initial"/> I sacramenti poenitentiae sunt
+            <lb ed="#V" n="70"/>partes, merito de earum
+            nu<lb ed="#V" n="71" break="no"/>mero quaeritur, an sint tres,
+            <lb ed="#V" n="72"/>nec plures, nec pauciores:
+            <lb ed="#V" n="73"/>scilicet, contritio, confessio,
+            <lb ed="#V" n="74"/>&amp; satisfactio. Ad quod
+            prae<lb ed="#V" n="75" break="no"/>missa distinctione duabus
+            <lb ed="#V" n="76"/>respondetur conclusionibus.
+            <lb ed="#V" n="77"/>Duplex enim est pars rei, vt. 5. Metaphy.
+            au<lb ed="#V" n="78" break="no"/>thor est Philos. scilicet, pars quantitatis. Et
+            par<lb ed="#V" n="79" break="no"/>tes rei materialis, Physicae quidem, &amp; naturales
+            <lb ed="#V" n="80"/>sunt materia &amp; forma: logicae autem, &amp; per
+            <lb ed="#V" n="81"/>Metaphysicam abstractionem sunt genus &amp;
+            <lb ed="#V" n="82"/>differentia. Constat enu homo ex corpore &amp;
+            <lb ed="#V" n="83"/>anima, &amp; logice ex animali &amp; rationali. Et
+            <lb ed="#V" n="84"/>de ijs ponitur prima conclusio. Sacramentum
+            <lb ed="#V" n="85"/>constat ex duabus partibus: scilicet ex rebus
+            <lb ed="#V" n="86"/>&amp; verbis, &amp; baptismus ex ablutione &amp; pariter
+            <lb ed="#V" n="87"/>ex genere &amp; differentia, sicut baptismus est
+            sa<lb ed="#V" n="88" break="no"/>cramentum regenerationis ex aqua &amp; Spiritu
+            san<lb ed="#V" n="89" break="no"/>cto. Attamen isto modo non quaeritur, an
+            sacra<lb ed="#V" n="90" break="no"/>mentum poenitentiae has habeat partes: quia
+            <lb ed="#V" n="91"/>neque in dubium vertitur. At quia in sacramento
+            <lb ed="#V" n="92"/>poenitentiae, vt dictum est, materia sunt actus
+            pe<lb ed="#V" n="93" break="no"/>nitentis, quaeritur an haec materia sacramenti
+            <lb ed="#V" n="94"/>diuidatur in partes, sicut quantitas corporis
+            di<lb ed="#V" n="95" break="no"/>uiditur in partes. Atque in hoc sensu
+            respon<lb ed="#V" n="96" break="no"/>detur per secundam conclusionem. Contritio,
+            <lb ed="#V" n="97"/>confessio, &amp; satisfactio sunt partes poenitentiae.
+            <lb ed="#V" n="98"/>Probatur. Poenitentia est compensatio offensae,
+            <lb ed="#V" n="99"/>non, quae fit instar vindicatiuae iustitiae: nam
+            <lb ed="#V" n="100"/>in vindicatiua iustitia fit compensatio secundum
+            <lb ed="#V" n="101"/>arbitrium iudicis, &amp; non ad libitum
+            offenden<lb ed="#V" n="102" break="no"/>tis, vel offensi: sed in poenitentia fit
+            recompensa<lb ed="#V" n="103" break="no"/>tio, &amp; secundum spontane am voluntatem
+            pec<lb ed="#V" n="104" break="no"/>cantis, &amp; secundum arbitrium Dei, in quem
+            pec<lb ed="#V" n="105" break="no"/>catur: quia hic non quaeritur sola
+            reintegra<lb ed="#V" n="106" break="no"/>tio aequalitatis iustitiae, sicut in iustitia
+            vindi<lb ed="#V" n="107" break="no"/>catiua, sed magis reconciliatio amicitiae, quae fit
+            <lb ed="#V" n="108"/>dum offendens offenso secundum eius
+            volun<lb ed="#V" n="109" break="no"/>tatem recompensat. Hac igitur ratione
+            requi<pb ed="#V" n="296-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ruur ex parte poenitentis: primo quidem
+            vo<lb ed="#V" n="2" break="no"/>luntas compensandi, quod fit per
+            contritio<lb ed="#V" n="3" break="no"/>nem: secunda, quod se sacerdotis arbitrio subijciat
+            <lb ed="#V" n="4"/>tanquam Dei vices gerentis, quod fit in
+            con<lb ed="#V" n="5" break="no"/>fessione.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e328">
+            Tertio, quod recompenset
+            secun<lb ed="#V" n="6" break="no"/>dum arbitrium eiusdem, diuini ministri, quod
+            <lb ed="#V" n="7"/>fit in satisfactione. Fit ergo, vt partes
+            poe<lb ed="#V" n="8" break="no"/>nitentiae, nec plures sint, nec pauciores his
+            <lb ed="#V" n="9"/>tribus. De hac re &amp; haeretici nobis litem
+            <lb ed="#V" n="10"/>contestantur, &amp; catholici nonnihil
+            dubieta<lb ed="#V" n="11" break="no"/>tis offendunt. Lutherus enim (qui quintus
+            <lb ed="#V" n="12"/>articulus, est a Leone condemnatus) tres has
+            <lb ed="#V" n="13"/>negat esse partes poenitentiae dicens,
+            fundamen<lb ed="#V" n="14" break="no"/>tum, neque in sacra scriptura, neque in
+            san<lb ed="#V" n="15" break="no"/>ctis doctoribus habere. Et quanquam
+            vatri<lb ed="#V" n="16" break="no"/>cie se subinde corrigens dixerit non negare
+            <lb ed="#V" n="17"/>nisi satisfactionem, illico tamen art. 6.
+            contri<lb ed="#V" n="18" break="no"/>tionem impudentissime infamat dicens,
+            discus<lb ed="#V" n="19" break="no"/>sionem detestationemque peccatorum
+            homi<lb ed="#V" n="20" break="no"/>nem facere hypocritam, &amp; magis peccatorem.
+            <lb ed="#V" n="21"/>Ac demum artic. 8. &amp; 9. versute de auriculari
+            <lb ed="#V" n="22"/>confessione pronunciat.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e368">
+            At vero
+            contritio<lb ed="#V" n="23" break="no"/>nem esse necessariam satis superque. dist. 14. &amp;
+            <lb ed="#V" n="24"/>15. apertissimis restimonijs sacrae scripturae modo
+            <lb ed="#V" n="25"/>Brauimus. Quorum aliqua quaest. seq. ctiam
+            <lb ed="#V" n="26"/>repetemus. Id quod &amp; de confessione distin.
+            <lb ed="#V" n="27"/>18. &amp; de satisfactione in subsequenti similibus
+            <lb ed="#V" n="28"/>testimonijs confirmabimus. Interim tamen in
+            <lb ed="#V" n="29"/>genere satis illa loca sunt Matth. 16. &amp; loann.
+            <lb ed="#V" n="30"/>vlt quibus Christus, cuius prothema dum
+            mun<lb ed="#V" n="31" break="no"/>dum ingrede retur fuit, vt poenitentiam agerent,
+            <lb ed="#V" n="32"/>euangelicum modum poenitentiae praescripsit,
+            <lb ed="#V" n="33"/>Petro, X Apostolis potestatem tribuens, vt
+            <lb ed="#V" n="34"/>quicquid absoluerent super terram, esset
+            solu<lb ed="#V" n="35" break="no"/>tum &amp; in coelo, &amp; quicquid ligarent, esset
+            liga<lb ed="#V" n="36" break="no"/>tum: &amp; quorum peccata remitterent, remissa
+            <lb ed="#V" n="37"/>essent: Y quorum retinerent, retenta. Illic
+            <lb ed="#V" n="38"/>enim iudices apostolos corumque; posteros
+            insti<lb ed="#V" n="39" break="no"/>tuit peccatorum, quorum adeo iudicio
+            pecca<lb ed="#V" n="40" break="no"/>tores subiecit, ad quorum tribunal sua peccata
+            <lb ed="#V" n="41"/>deferrent. Nemo autem accusator sui esse
+            po<lb ed="#V" n="42" break="no"/>test, nisi quem erratorum poeuiteat, quibus
+            <lb ed="#V" n="43"/>Deum offendit, &amp; qui legitime confessus
+            para<lb ed="#V" n="44" break="no"/>tistimum se iudici subdat, vt secundum eius
+            at<lb ed="#V" n="45" break="no"/>bitrium satisfacturum se offerat. Ecce ergo trium
+            <lb ed="#V" n="46"/>partium poenitentir euangelicum
+            fundamen<lb ed="#V" n="47" break="no"/>tum. Vnde Chrysost. can. Perfecta. de
+            poeni<lb ed="#V" n="48" break="no"/>tentia. dist. 3. Perfecta inquit, poenitentia
+            co<lb ed="#V" n="49" break="no"/>git peccatorem omnia libenter sufferre. In
+            <lb ed="#V" n="50"/>corde eius contritio, in ore confessio, in opere
+            <lb ed="#V" n="51"/>tota humilitas: haec est fructifera poenitentia.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e433">
+            <lb ed="#V" n="52"/>Quocirca vt tria sant peccatorum genera:
+            <lb ed="#V" n="53"/>scilicet, in corde, ore, &amp; opere: tot sunt
+            poeni<lb ed="#V" n="54" break="no"/>tentiz partes, quae ad singulorum
+            remissio<lb ed="#V" n="55" break="no"/>nem sunt necessariae. Sed latius, dum sigillatim
+            <lb ed="#V" n="56"/>de singulis detur dicendi locus.
+            <lb ed="#V" n="57"/>Inter catholicos vero Scotus, d. 16. q. 1. ait
+            <lb ed="#V" n="58"/>ista tria non esse partes poenitentiae, neque vt est
+            <lb ed="#V" n="59"/>virtus, neque vt est sacramentum: nam virtus
+            poe<lb ed="#V" n="60" break="no"/>nitentiae est, quidam habitus permanens non
+            ha<lb ed="#V" n="61" break="no"/>bens partes: isti autem sunt actus transicorij:
+            <lb ed="#V" n="62"/>neque vero sunt partes poenitentiae, vt est
+            sacra<lb ed="#V" n="63" break="no"/>mentum. Dixerat enim distin 14. quaest. 4. 9
+            <lb ed="#V" n="64"/>sacramentum u poeuitentix non est, uisi sola
+            sa<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>cerdotis absolutio, qua virtus clauium ad
+            con<lb ed="#V" n="66" break="no"/>ferendam gratiam applicatur. Ex quo distinct.
+            <lb ed="#V" n="67"/>16. infert huiusmodi actus poenitentis non
+            es<lb ed="#V" n="68" break="no"/>se partes poenitentiae, sed potius dispositionem
+            <lb ed="#V" n="69"/>praeuiam, vt digne suscipiatur sacramentum.
+            <lb ed="#V" n="70"/>Hanc autem opinionem supra dist. 14. q. 1. art.
+            <lb ed="#V" n="71"/>1. compluribus concussimus, &amp; forsan
+            excussi<lb ed="#V" n="72" break="no"/>mus argumentis. Sed caeteris praetermissis, pro
+            <lb ed="#V" n="73"/>fecto negare, quod tres istae sint partes poenitentie.
+            <lb ed="#V" n="74"/>est nepare non solum Magist, sent. cuius
+            exposi<lb ed="#V" n="75" break="no"/>tor ipse est, verum &amp; vniuersam theologorum
+            <lb ed="#V" n="76"/>scholam ipsum praecedentium, qui vno ore
+            pat<lb ed="#V" n="77" break="no"/>tes poenitentiae appellant. Q uinetiam hoc est
+            <lb ed="#V" n="78"/>negare autoritatem sanctorum patrum, vnde
+            <lb ed="#V" n="79"/>hic sermo deriuatus fuit, ae subinde generale
+            <lb ed="#V" n="80"/>sacerdotum idioma, qui ita in tota ecclesia
+            lo<lb ed="#V" n="81" break="no"/>quuntur. Sunt ergo partes, non quidem
+            poeni<lb ed="#V" n="82" break="no"/>tentiae virtutis vt statim ait Sanct. Thom. sed
+            <lb ed="#V" n="83"/>sacramenti. Nam cum omne
+            sacramen<lb ed="#V" n="84" break="no"/>tum constet ex materia &amp; forma, sustineri
+            <lb ed="#V" n="85"/>non potest, quod sola absolutio sit
+            poeniten<lb ed="#V" n="86" break="no"/>tia, vt ibidem fusius monstrauimus: ficque
+            <lb ed="#V" n="87"/>inde vt actus isti sint materia sacramenti pro
+            <lb ed="#V" n="88"/>qua supponit sacramenti nomen
+            connotan<lb ed="#V" n="89" break="no"/>do formam: sicuti baptismus supponit pro
+            <lb ed="#V" n="90"/>ablutione. Et ideo istae sunt tres partes
+            ma<lb ed="#V" n="91" break="no"/>teriales sacramenti: sicuti carnes &amp; ossa sunt
+            <lb ed="#V" n="92"/>partes materiales hominis.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e526">
+            At vero Durand.
+            <lb ed="#V" n="93"/>distinct. 16. quaest. 1. aliter hunc partium
+            nume<lb ed="#V" n="94" break="no"/>rum inficiatur, &amp; detruncat dicens, quod sola
+            <lb ed="#V" n="95"/>confessio est materia sacramenti, eo quod est
+            <lb ed="#V" n="96"/>materia proxima: nam contritio non est nisi
+            di<lb ed="#V" n="97" break="no"/>spositio: quia esse potest sine sacramento.
+            Prae<lb ed="#V" n="98" break="no"/>terquam, quod cum sit intus in mente, non est
+            <lb ed="#V" n="99"/>sensibile signum. Et quod satisfactio non sit
+            <lb ed="#V" n="100"/>pars sacramenti, sed fructus eius probat, tum
+            <lb ed="#V" n="101"/>quia sequitur sacramentalem formam, tum
+            prae<lb ed="#V" n="102" break="no"/>sertim, quia non est de essentia, vt patet in
+            con<lb ed="#V" n="103" break="no"/>festione, quae fit sub articulum mortis, vbi
+            <lb ed="#V" n="104"/>nulla imponitur satisfactio. Et ideo distin. 14.
+            <lb ed="#V" n="105"/>dixerat hoc sacramentum vocandum esse
+            sa<lb ed="#V" n="106" break="no"/>cramentum, non quidem poenitentiae, sed
+            <lb ed="#V" n="107"/>confessionis.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e561">
+            At vero, &amp; hoc illic
+            impugnaui<lb ed="#V" n="108" break="no"/>mus: nam peccata ipsa confessa contritionem
+            <lb ed="#V" n="109"/>includunt, &amp; propositum satisfaciendi, super
+            <lb ed="#V" n="110"/>quae fertur absolutio. Quare omnes tres actus
+            <lb ed="#V" n="111"/>sunt materia ad gratiam sacramentalem
+            par<lb ed="#V" n="112" break="no"/>tialiter concurrens cum forma. Et haec est
+            le<lb ed="#V" n="113" break="no"/>gitima theologia, cui vera philosophia
+            ancil<lb ed="#V" n="114" break="no"/>latur: imo qua ecclesse vsus, &amp; expresse
+            Floren<lb ed="#V" n="115" break="no"/>tina Synodus sanxit. Verba enim Synodi sunt.
+            <lb ed="#V" n="116"/>Quartum sacramentum est poenitentia, vbi
+            doce<lb ed="#V" n="117" break="no"/>tur sacramentum supponere pro actibus
+            poeniten<lb ed="#V" n="118" break="no"/>tis. Et subditur. Cuius quasi materia sunt actus
+            <lb ed="#V" n="119"/>poenitentis, qui in tres distinguuntur partes.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e590">
+            <lb ed="#V" n="120"/>Neque vero ait, quasi, ac si non sint vera
+            mate<lb ed="#V" n="121" break="no"/>ria, led quia non sunt materia extrinsecus
+            ap<lb ed="#V" n="122" break="no"/>posita, vt ablutio &amp; chrismatio. Quorum
+            pri<lb ed="#V" n="123" break="no"/>mi, inquit, est cordis contritio, secunda est
+            <lb ed="#V" n="124"/>oris confessio, &amp; tertia est satisfactio pro
+            pecca<lb ed="#V" n="125" break="no"/>tis secuadum arbitrium sacerdotis.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e606">
+            Praeterea
+            con<lb ed="#V" n="126" break="no"/>trarius error dainnatus fuit primo a Leone
+            pon<lb ed="#V" n="127" break="no"/>tifice decimo, deinde in concilio Tridentino
+            <lb ed="#V" n="128"/>sessione. 6, can. 14. vbi poenitentia affirmatut
+            <pb ed="#V" n="296-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>has tres partes continere. Post hos igitur
+            sa<lb ed="#V" n="2" break="no"/>cros canones est fas negare tres esse partes
+            poe<lb ed="#V" n="3" break="no"/>nitentiae, sed veritas haec tanquam orthodoxa
+            <lb ed="#V" n="4"/>est veneranter amplectenda.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e629">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Ad argumenta vero Duran. respondebit
+            illi<lb ed="#V" n="6" break="no"/>co S. Tho. At sunt praeterea quaedam alia
+            ar<lb ed="#V" n="7" break="no"/>gumenta: quia nonnunquam homo confitetur
+            <lb ed="#V" n="8"/>sine contritione, cum sola attritione, quae
+            suffi<lb ed="#V" n="9" break="no"/>cit ad sacramentum. Secundo Alexander. 3.
+            <lb ed="#V" n="10"/>c. Quod quidam. de poenitentijs &amp; remissio. iubet,
+            <lb ed="#V" n="11"/>vt illi qui non habent propositum abstinendi
+            <lb ed="#V" n="12"/>in futurum, nihilominus confiteantur: &amp; tamen
+            <lb ed="#V" n="13"/>si confessio esset pars sacramenti, esset quidem
+            <lb ed="#V" n="14"/>peccatum sacrilegij contra sacramentum: quia
+            <lb ed="#V" n="15"/>cum illa sit ficta, sacramentum vitiaret. Ad
+            pri<lb ed="#V" n="16" break="no"/>mum respondetur, quod attritio existimata
+            contri<lb ed="#V" n="17" break="no"/>tio dum forma sacramentali informatur, fit etiam
+            <lb ed="#V" n="18"/>pars sacramenti.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e663">
+            Ad secundum negatur
+            confes<lb ed="#V" n="19" break="no"/>sionem illius qui non habet firmum
+            proposi<lb ed="#V" n="20" break="no"/>tum emendandi vitam esse fictam: si tamen
+            pe<lb ed="#V" n="21" break="no"/>nitens defectum popositi confiteatur, quia ficta
+            <lb ed="#V" n="22"/>confessio non est nisi vbi aliquod celatur
+            cri<lb ed="#V" n="23" break="no"/>men. Vnde licet confessio illa mualida sit ad
+            <lb ed="#V" n="24"/>gratiam, nihilominus valet ad obedientiam
+            <lb ed="#V" n="25"/>praestandam praelato, qui illum possit
+            salutari<lb ed="#V" n="26" break="no"/>bus documentis admonere.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e683">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum. S. Tho. in ar. 1. est.
+            Sa<lb ed="#V" n="28" break="no"/>cramenta sunt, in quibus diuina virtus
+            secre<lb ed="#V" n="29" break="no"/>tius operatur salutem: diuina autem virtus
+            sim<lb ed="#V" n="30" break="no"/>plex &amp; vna est: non ergo huic sacramento decet
+            <lb ed="#V" n="31"/>partes assignari.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e697">
+            Negatur consequentia: nam et si
+            <lb ed="#V" n="32"/>sacramentum ratione diuinae virtutis quandam
+            <lb ed="#V" n="33"/>habeat simplicitatem, tamen diuina virtus
+            pro<lb ed="#V" n="34" break="no"/>pter sui amplitudinem operari potest multis
+            <lb ed="#V" n="35"/>tam instrumentis, quam eorum partibus.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e708">
+            <lb ed="#V" n="36"/>Secundo arguitur. Poenitentia &amp; est virtus,
+            <lb ed="#V" n="37"/>&amp; est sacramentum, quatenus vero est virtus
+            <lb ed="#V" n="38"/>non assignantur ei partes, cum virtus sit
+            habi<lb ed="#V" n="39" break="no"/>tus quidam qui est simplex qualitas mentis:
+            ne<lb ed="#V" n="40" break="no"/>que vero sacramento huic videntur partes
+            assignan<lb ed="#V" n="41" break="no"/>dae ex parte materiae, quandoquidem, neque
+            <lb ed="#V" n="42"/>baptismo, neque alijs sacramentis assignantur,
+            <lb ed="#V" n="43"/>nisi simplex materia &amp; forma. Primum
+            mem<lb ed="#V" n="44" break="no"/>brum argumenti est Scoti, quo concludit
+            vir<lb ed="#V" n="45" break="no"/>tutis poenitentiae nullas esse partes. Qua vtique
+            <lb ed="#V" n="46"/>ratione &amp; D. Thom. id ipsum concedit: nam
+            a<lb ed="#V" n="47" break="no"/>ctus isti non sunt nisi effectus virtutis, qui est
+            <lb ed="#V" n="48"/>simplex habitus. Assignantur nihilominus ei
+            <lb ed="#V" n="49"/>partes materiales, quatenus est sacramentum,
+            <lb ed="#V" n="50"/>eo quod huiusmodi actus sunt eiusdem
+            sacra<lb ed="#V" n="51" break="no"/>menti materia. Quae quidem ratio non habet
+            <lb ed="#V" n="52"/>locum in reliquis sacramentis: quippe quorum
+            <lb ed="#V" n="53"/>materia est res exterior eademque simplex, vt
+            <lb ed="#V" n="54"/>aqua vel oleum, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e752">
+            Tertio arguitur.
+            Poeniten<lb ed="#V" n="55" break="no"/>tiae materia sunt peccata, vt dictum est:
+            pecca<lb ed="#V" n="56" break="no"/>ti autem non sunt partes. Responsum autem
+            <lb ed="#V" n="57"/>est supra, quod non sunt materia nisi remota:
+            <lb ed="#V" n="58"/>quia sunt obiecta humanorum actuum, qui
+            <lb ed="#V" n="59"/>sunt materia proxima.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e766">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Mox primum argumentum articuli
+            secun<lb ed="#V" n="61" break="no"/>di est. Contritio est in corde, confessio in ore,
+            <lb ed="#V" n="62"/>satisfactio in opere, quorum ideo primum ad
+            <lb ed="#V" n="63"/>interiorem pertinet poenitentiam, &amp; duo
+            dun<lb ed="#V" n="64" break="no"/>uxat ad exteriorem: poenitentia vero interior
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non est sacramentum: quia non est signum
+            sena<lb ed="#V" n="66" break="no"/>sibile: ergo tantum sunt duae partes.
+            Respon<lb ed="#V" n="67" break="no"/>detur, quod quamuis contritio, quantum au
+            es<lb ed="#V" n="68" break="no"/>sent iam sit in corde, tamen quatenus
+            propo<lb ed="#V" n="69" break="no"/>situm continet confitendi &amp; satisfaciendi, ad
+            <lb ed="#V" n="70"/>exteriorem pertinet poenitentiam.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e796">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> At forsan quis contra hanc solutionem
+            in<lb ed="#V" n="72" break="no"/>surgat. Si contritio secundum suam essentiam
+            <lb ed="#V" n="73"/>non est pars sacramenti, sed quatenus includit
+            <lb ed="#V" n="74"/>confessionem, fit vt per se non sit pars, atque
+            <lb ed="#V" n="75"/>adeo non sint nisi duae partes.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e810">
+            Respondetur,
+            <lb ed="#V" n="76"/>quod S. Thom. non dicit secundum essentiam
+            <lb ed="#V" n="77"/>non esse partem, sed quod secundum essentiam
+            <lb ed="#V" n="78"/>est in corde. Nihilominus secundum suam
+            es<lb ed="#V" n="79" break="no"/>sentiam est pars, scilicet, quatenus est dolor, &amp;
+            <lb ed="#V" n="80"/>detestatio peccatorum cum proposito ea
+            tol<lb ed="#V" n="81" break="no"/>Iendi: sed quia peccatum non tollitur, nisi per
+            <lb ed="#V" n="82"/>propositum confessionis, &amp; satisfactionis, in sua
+            <lb ed="#V" n="83"/>essentia includit idem propositum cenfitendi
+            <lb ed="#V" n="84"/>&amp; satisfaciendi. Et ideo sunt tres partes
+            haben<lb ed="#V" n="85" break="no"/>tes diuersas rationes, inter quas con ritio est
+            <lb ed="#V" n="86"/>aliarum initium. Nam cum confessio, &amp;
+            vindi<lb ed="#V" n="87" break="no"/>catio peccati fieri ab homine possit vel inuito,
+            <lb ed="#V" n="88"/>cum punitur a iudice, &amp; solum ad
+            recompen<lb ed="#V" n="89" break="no"/>sandam iniuriam sine intentione amicitiae, vel
+            <lb ed="#V" n="90"/>ab spontaneo ad reconciliandam amicitiam,
+            <lb ed="#V" n="91"/>contritio illa, quae hoc postremum propositum
+            <lb ed="#V" n="92"/>habet, distincta pars est a confessione, &amp;
+            satisfa<lb ed="#V" n="93" break="no"/>ctione secundum se consideratis. Itaque
+            contri<lb ed="#V" n="94" break="no"/>tio est per se pars sacramenti, sed non est per
+            <lb ed="#V" n="95"/>sensibile signum, nisi quatenus per confessione
+            <lb ed="#V" n="96"/>&amp; satisfactionem innotescit: sicut consensus
+            <lb ed="#V" n="97"/>interni contrahentium matrimonium.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e860">
+            Secun<lb ed="#V" n="98" break="no"/>do arguitur. In sacramentis nouae legis conser
+            <lb ed="#V" n="99"/>tur gratia, sed per satisfactionem nulla conser
+            <lb ed="#V" n="100"/>tur, quippe quae absolutionem subsequatur, imo
+            <lb ed="#V" n="101"/>vero quandoque non est necessaria, vt dum quis
+            <lb ed="#V" n="102"/>sub articulum mortis confitetur: ergo non est
+            <lb ed="#V" n="103"/>pars. Respondetur, quod satisfactio confert
+            gratia<lb ed="#V" n="104" break="no"/>tiam prout in proposito, &amp; auget cam in exerci
+            <lb ed="#V" n="105"/>ratione, sicut baptismus
+            adultorumtacciden<lb ed="#V" n="106" break="no"/>tium in gratia, eam illis auget.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e882">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Considerate audienda est ista solutio: nam
+            <lb ed="#V" n="108"/>satisfactio, quando vi clauium est iniuncta a
+            <lb ed="#V" n="109"/>confestario, peculiarem quendam modum
+            ha<lb ed="#V" n="110" break="no"/>bet augendi gratiam, tanquam pars
+            sacramen<lb ed="#V" n="111" break="no"/>ti, prae satisfactione illa, quam quis sua sponte
+            <lb ed="#V" n="112"/>faceret, vt distin. 19. videbimus. Quapropter
+            <lb ed="#V" n="113"/>sacerdotes non bene poenitentibus consulunt
+            <lb ed="#V" n="114"/>satisfacere paratis non iniungendo eis
+            digna<lb ed="#V" n="115" break="no"/>poenitent ias.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e905">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Ad argumentum supra factum Durandi, &amp;
+            <lb ed="#V" n="117"/>cum sine satisfactione possit esse legitimum
+            sa<lb ed="#V" n="118" break="no"/>cramentum, sequatur, non esse partem.
+            Nega<lb ed="#V" n="119" break="no"/>tur consequentia: sine parte enim essentiali non
+            <lb ed="#V" n="120"/>potest res consistere, sed tamen sine parte
+            inte<lb ed="#V" n="121" break="no"/>grali, qualem nos ponimus satisfactionem, esse
+            <lb ed="#V" n="122"/>potest. Homo nanque, quamuis non sine anima,
+            <lb ed="#V" n="123"/>tamen sine manu existere valet.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e927">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Non est idem pars rei &amp;
+            <lb ed="#V" n="125"/>eius fructus: sed sati factio est fructus
+            poeni<lb ed="#V" n="126" break="no"/>tentiae secundum illud Ioann. 3. Facite fructus
+            <lb ed="#V" n="127"/>dignos poenitentiae: ergo non est pars.
+            Respon<lb ed="#V" n="128" break="no"/>detur, nihil vetare quominus satisfactio sit
+            <pb ed="#V" n="297-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fructus poenitentiae virtutis, &amp; pars
+            poeniten<lb ed="#V" n="2" break="no"/>tiae sacramenti.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e950">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> Quarto arguitur. Poenitentia ordinatur
+            con<lb ed="#V" n="4" break="no"/>tra peccatum, sed peccatum potest solum in
+            <lb ed="#V" n="5"/>corde consummari per consensum: ergo &amp;
+            poe<lb ed="#V" n="6" break="no"/>nitentia absque alijs exterioribus partibus.
+            Ne<lb ed="#V" n="7" break="no"/>gatur consequentia: nam cum, vt ait
+            Diony<lb ed="#V" n="8" break="no"/>sius. 4. cap. de diuinis nominibus, bonum sit
+            <lb ed="#V" n="9"/>ex integra causa, malum autem ex
+            singulari<lb ed="#V" n="10" break="no"/>bus defectibus, plura requiruntur ad bonum
+            <lb ed="#V" n="11"/>quam ad malum. Et ideo quamuis peccatum in
+            so<lb ed="#V" n="12" break="no"/>lo corde possit consumati, nihilominus perfectio
+            <lb ed="#V" n="13"/>sacramenti poenitentiae exigit eiusdem
+            culp<lb ed="#V" n="14" break="no"/>confessionem, &amp; satisfactionem.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e980">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Postremo arguitur, quod sint plures partes quam
+            <lb ed="#V" n="16"/>tres: nam in homine non solum sunt partes
+            ma<lb ed="#V" n="17" break="no"/>terales quantitatis corporis, verum &amp; anima,
+            <lb ed="#V" n="18"/>quae est forma. Respondetur, non negari, quin
+            <lb ed="#V" n="19"/>pars poenitentiae praecipua sit forma
+            absolutio<lb ed="#V" n="20" break="no"/>nis, quod in prima conclusione assertum est. Sed
+            <lb ed="#V" n="21"/>hic non loquimur nisi de partibus materialibus
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3d0fa-Dd1e1000">
+          <head xml:id="ddsliv-a3d0fa-Hd1e1002">Articulus 3</head>
+          <head xml:id="ddsliv-a3d0fa-Hd1e1004" type="question-title">Utrum praedicta tria sint partes integrales poenitentiae</head>
+          <p xml:id="ddsliv-a3d0fa-d1e1007">
+            <lb ed="#V" n="22"/>ARTICVLVS. III.
+            <lb ed="#V" n="23"/>Vtrum pradicta tria sint partes integrales
+            <lb ed="#V" n="24"/>poenitentia.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1016">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="initial"/> x dictis constat huiusmodi
+            <lb ed="#V" n="26"/>partes esse materiales atque
+            <lb ed="#V" n="27"/>adeo integrales. Sed
+            pro<lb ed="#V" n="28" break="no"/>pter quosdam id negantes
+            <lb ed="#V" n="29"/>quaeritur, an sit verum. Et
+            <lb ed="#V" n="30"/>respondetur haec tria esse
+            <lb ed="#V" n="31"/>partes integrales
+            poeniten<lb ed="#V" n="32" break="no"/>tiae. Tria enim sunt partium
+            ge<lb ed="#V" n="33" break="no"/>nera, vt ad propositum spectat. t. essentialium,
+            <lb ed="#V" n="34"/>vt materia &amp; forma: &amp; subiect iuarum, vt species
+            <lb ed="#V" n="35"/>generis scilicet homo &amp; equus, animalis: &amp; potentia
+            <lb ed="#V" n="36"/>les, vt potentiae animae scilicet intellectus &amp;
+            volun<lb ed="#V" n="37" break="no"/>tas, quae dicuntur eius partes. Has ergo
+            con<lb ed="#V" n="38" break="no"/>stat non esse partes compon entes essentiam
+            la<lb ed="#V" n="39" break="no"/>cramenti, vt forma &amp; materia, sed quidam
+            di<lb ed="#V" n="40" break="no"/>xerunt, quod essent partes subiectiuae: ita vt
+            ist<lb ed="#V" n="41" break="no"/>sint praedicationes generis, Contritio est
+            poe<lb ed="#V" n="42" break="no"/>nitentia, Confessio est poenitentia, &amp;c. sed hoc
+            <lb ed="#V" n="43"/>inde patet esse falsum, quod in singulis partium
+            <lb ed="#V" n="44"/>subiectiuarum est tota substantia generis, &amp;
+            <lb ed="#V" n="45"/>ideo verum est, quod homo est animal, &amp; equus
+            <lb ed="#V" n="46"/>etiam animal: contritio vero non est
+            sacramen<lb ed="#V" n="47" break="no"/>tum poenitentiae neque confessio, sed omnes
+            si<lb ed="#V" n="48" break="no"/>mul tres partes sub connotatione
+            superuenien<lb ed="#V" n="49" break="no"/>tis formae absolutionis, vt supra ex positum est,
+            <lb ed="#V" n="50"/>Alii vero dixerunt, quod essent partes
+            potentia<lb ed="#V" n="51" break="no"/>les, ita quod sicut anima per potentias, sic
+            sacra<lb ed="#V" n="52" break="no"/>mentum per has partes operatur. Sed neque
+            <lb ed="#V" n="53"/>hoc est verum: quia partibus potentias ibus
+            ad<lb ed="#V" n="54" break="no"/>est subiectum secundum totam suam essentiam:
+            <lb ed="#V" n="55"/>non quod intellectus sit anima, imo est eius
+            <lb ed="#V" n="56"/>proprium accidens, ut ait Aristoteles, sed quod
+            <lb ed="#V" n="57"/>sit in tota essentia animae: tota enim essentia
+            <lb ed="#V" n="58"/>adest intellectui, &amp; tota voluntati: sacramentum
+            <lb ed="#V" n="59"/>uero poenitentiae non totum confestioni, vt
+            pu<lb ed="#V" n="60" break="no"/>tat Durandus, sed totum. s: forma sacramenti
+            <lb ed="#V" n="61"/>adest omnibus simul, sicut anima informat
+            om<cb ed="#V" n="b"/><lb ed="#V" n="62" break="no"/>nes partes corporis. Et haec est propria ratio
+            <lb ed="#V" n="63"/>partium integralium: videlicet vt simul
+            sum<lb ed="#V" n="64" break="no"/>ptae recipiant formam. Illae enim sunt partes
+            <lb ed="#V" n="65"/>integrales ex quibus totius perfectio
+            integra<lb ed="#V" n="66" break="no"/>tur &amp; ex his tribus gerentibus vicem materiae,
+            <lb ed="#V" n="67"/>informatae per absolutionis formam,
+            integra<lb ed="#V" n="68" break="no"/>tur sacramentum poenitentiae.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1116">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="indent"/> Arguit autem primo loco Sancti Thomae
+            Peeca<lb ed="#V" n="70" break="no"/>tum cordis, oris, &amp; operis sunt partes subiecti
+            <lb ed="#V" n="71"/>uae, hoc est, species, imo genera peccatorum:
+            <lb ed="#V" n="72"/>nam quodlibet est per se peccatum: ergo etiam
+            <lb ed="#V" n="73"/>poenitentia cordis, oris, &amp; operis erunt partes
+            <lb ed="#V" n="74"/>subiectiuae poenitentiae. Negatur
+            consequen<lb ed="#V" n="75" break="no"/>tiae, Ad cuiue intellectum animaduertendum
+            <lb ed="#V" n="76"/>est, quod peccata cordis, oris, &amp; operis possunt
+            <lb ed="#V" n="77"/>considerari duobus modis. Vno quidem per
+            <lb ed="#V" n="78"/>se absolute secundum propriam rationem que
+            <lb ed="#V" n="79"/>in aliqua harum potentiarum consummatur.
+            <lb ed="#V" n="80"/>Et isto modo sunt species, imo genera
+            pecca<lb ed="#V" n="81" break="no"/>ti. Exempli gra. Haeresis, quae in intellectu
+            con<lb ed="#V" n="82" break="no"/>summatur: est per se peccatum cordis, &amp;
+            pa<lb ed="#V" n="83" break="no"/>riter consensus in delectatione venerea sine
+            or<lb ed="#V" n="84" break="no"/>dine ad opus, contumelia vero est per se
+            pec<lb ed="#V" n="85" break="no"/>catum, quod consummatur in ore: &amp;
+            homici<lb ed="#V" n="86" break="no"/>dium seu adulterium, quod consummatur in
+            <lb ed="#V" n="87"/>opere. Et isto modo non est simile de
+            poeniten<lb ed="#V" n="88" break="no"/>tia, eo quod malum ex singulis desectibus con
+            <lb ed="#V" n="89"/>summatur, bonum vero non nisi ex integra
+            <lb ed="#V" n="90"/>causa. Sed alio modo distinguntur illa
+            pec<lb ed="#V" n="91" break="no"/>cata non tanquam genera, sed tanquam
+            gratia<lb ed="#V" n="92" break="no"/>dus eiusdem peccati, ut siquis consentiat in
+            ho<lb ed="#V" n="93" break="no"/>micidium, &amp; dicat se perpetratum, &amp; tandem
+            <lb ed="#V" n="94"/>perpetret: vnum quidem est peccatum habens
+            <lb ed="#V" n="95"/>gradus in corde, ore, &amp; opere quare satis est
+            <lb ed="#V" n="96"/>tunc confiteri homicidium: &amp; tunc illi gradus
+            <lb ed="#V" n="97"/>se habent, sicut partes integrales, atque huius
+            <lb ed="#V" n="98"/>instar se habent hae tres partes poenitentiae,
+            <lb ed="#V" n="99"/>quae sunt contr tio, confessio, &amp; satisfactio.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1188">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Nulla pars integralis
+            con<lb ed="#V" n="101" break="no"/>tinet in se aliam sibi condiuisam, sed continet
+            <lb ed="#V" n="102"/>in proposito, &amp; virtute confessionem &amp;
+            satis<lb ed="#V" n="103" break="no"/>factionem: ergo non condiuiditur ab illis.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1200">
+            Re<lb ed="#V" n="104" break="no"/>spondetur ad matorem, quod vna pars non
+            po<lb ed="#V" n="105" break="no"/>test continere aliam formaliter, vt caro non
+            <lb ed="#V" n="106"/>continet os, neque caput pedem in virtute,
+            ta<lb ed="#V" n="107" break="no"/>men potest vna aliam continere vt
+            fundamen<lb ed="#V" n="108" break="no"/>tum continet parieres, &amp; tecta: &amp; hoc modo
+            <lb ed="#V" n="109"/>contritio continet reliquas.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1216">
+            Tertio arguitur.
+            <lb ed="#V" n="110"/>Ex partibus integral bus simul, &amp; aequaliter
+            <lb ed="#V" n="111"/>conttituitur totum sicut linea ex suis partibus
+            <lb ed="#V" n="112"/>sed hoc non contingit hic: ergo non sunt partes
+            <lb ed="#V" n="113"/>integrales.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1227">
+            Respondetur ad maiorem, quod in
+            <lb ed="#V" n="114"/>ter partes quascunque integrales est ordo ad
+            in<lb ed="#V" n="115" break="no"/>uicem, diuersimode tamen: nam quaedam
+            ha<lb ed="#V" n="116" break="no"/>bent ordinem tantum in situ, siue
+            consequen<lb ed="#V" n="117" break="no"/>ter se habeant, vt partes exercitus, siue se
+            tan<lb ed="#V" n="118" break="no"/>gant sicut partes acerui, siue etiam colligentur
+            <lb ed="#V" n="119"/>sicut partes domus, siue etiam continentur
+            si<lb ed="#V" n="120" break="no"/>cut partes lineae. Et hae partes, quia non sunt
+            <lb ed="#V" n="121"/>entia succestua, neque habent diuersas virtutes
+            <lb ed="#V" n="122"/>simul &amp; aequaliter constituunt totum. Quaedam
+            <lb ed="#V" n="123"/>vero habent insuper ordinem temporis, vt ma
+            <lb ed="#V" n="124"/>ne, meridies &amp; uesper, &amp; istae, quia sunt
+            successi<lb ed="#V" n="125" break="no"/>uae, non eodem momento constituunt, sed
+            suc<pb ed="#V" n="297-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cessione. Aliae vero partes praeterea habent
+            <lb ed="#V" n="2"/>ordinem virtutis, sicut partes animalis,
+            qua<lb ed="#V" n="3" break="no"/>rum prima virtute est cor, a qua reliquae
+            pen<lb ed="#V" n="4" break="no"/>dent, &amp; inter reliquas aliae ab alijs, &amp; isto
+            <lb ed="#V" n="5"/>modo habent partes poenitentiae, quarum
+            re<lb ed="#V" n="6" break="no"/>liquiae, vt legitimae sint, ex contritione
+            pen<lb ed="#V" n="7" break="no"/>dent, &amp; successu temporis vnam integrant
+            ma<lb ed="#V" n="8" break="no"/>seriam sacramenti.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3d0fa-Dd1e1276">
+          <head xml:id="ddsliv-a3d0fa-Hd1e1278">Articulus 4</head>
+          <head xml:id="ddsliv-a3d0fa-Hd1e1280" type="question-title">Utrum convenienter dividatur poenitentia in poenitentiam ante baptismum et poenitentiam mortalium et poenitentiam venialium</head>
+          <p xml:id="ddsliv-a3d0fa-d1e1283">
+            <lb ed="#V" n="9"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="10"/>Vtrum conuenienter diuidatur poenitentia in
+            poe<lb ed="#V" n="11" break="no"/>nitentiam ante baptismum, &amp;
+            poe<lb ed="#V" n="12" break="no"/>nitentiam mortalium, e
+            pae<lb ed="#V" n="13" break="no"/>nitentian venalium.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1296">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="initial"/> Andem propter autoritatem libri
+            <lb ed="#V" n="15"/>de vera, &amp; falsa poenitentia, vbi
+            <lb ed="#V" n="16"/>distinguitur poenitentia in
+            poe<lb ed="#V" n="17" break="no"/>nitentiam ante baptismum, &amp;
+            <lb ed="#V" n="18"/>poenitentiam mortalium, a
+            pae<lb ed="#V" n="19" break="no"/>nitentiam venialium, quaeritur,
+            <lb ed="#V" n="20"/>vtrum illa distinctio sit legitima. Et
+            responde<lb ed="#V" n="21" break="no"/>tur, esse legitimam distinctionem
+            poenitenti<lb ed="#V" n="22" break="no"/>virtutis, non autem sacramenti. Est enim
+            con<lb ed="#V" n="23" break="no"/>siderandum vnamquamlibet virtutem
+            opera<lb ed="#V" n="24" break="no"/>ri secundum temporis congruentiam veluti
+            se<lb ed="#V" n="25" break="no"/>cundum alias debitas circunstantias, vnde
+            ali<lb ed="#V" n="26" break="no"/>ter operatur virtus poenitentiae post orbem
+            re<lb ed="#V" n="27" break="no"/>demptum, quam in lege naturae. Pertinet autem
+            <lb ed="#V" n="28"/>ad poenitentiam: vt detestetur peccata
+            praete<lb ed="#V" n="29" break="no"/>rita cum proposito emendandi vitam in
+            me<lb ed="#V" n="30" break="no"/>lius, qui est quasi poenitentiae finit. Et quia
+            <lb ed="#V" n="31"/>mortales actiones accipiunt speciem a fine, vt
+            <lb ed="#V" n="32"/>1. 2. q. 1. art. 3. dictum est, consequens fit vt
+            secun<lb ed="#V" n="33" break="no"/>dum diuersas mutationes, quas poenitens per
+            <lb ed="#V" n="34"/>poenitentiam intendit, diuersae species
+            poeni<lb ed="#V" n="35" break="no"/>tentiae distinguantur. Est autem triplex
+            im<lb ed="#V" n="36" break="no"/>mutatio a poenitente intenta. Prima quidem
+            <lb ed="#V" n="37"/>per regenerationem in nouam vitam, &amp; haec
+            <lb ed="#V" n="38"/>pertinet ad poenitentiam ante baptismum.
+            Se<lb ed="#V" n="39" break="no"/>cunda vero est immutatio per reformationem
+            <lb ed="#V" n="40"/>vitae praeteritae iam corruptae, &amp; haec pertinet
+            <lb ed="#V" n="41"/>ad poenitentiam mortalium post baptismum.
+            <lb ed="#V" n="42"/>Sed tertia est immutatio in perfectiorem
+            ope<lb ed="#V" n="43" break="no"/>rationem vitae, &amp; haec pertinet ad poenitentiam
+            <lb ed="#V" n="44"/>venialium, quae remittuntur per aliquem
+            fer<lb ed="#V" n="45" break="no"/>uentem actum charitatis, vt supra dictum est.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1369">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Hic nihil prorsus est annotatione dignum:
+            <lb ed="#V" n="47"/>sed facillimae sunt argumentorum solutiones.
+            <lb ed="#V" n="48"/>Primum est. Poenitentia est secunda tabula
+            <lb ed="#V" n="49"/>post naufragium, sed baptismus est prima,
+            er<lb ed="#V" n="50" break="no"/>go ante ipsum aulla est poenitentia. Sed respon
+            <lb ed="#V" n="51"/>detur, quod poenitentia, est secunda tabula qua
+            ra<lb ed="#V" n="52" break="no"/>tione est sacramentum, &amp; quae praecedit
+            bapti<lb ed="#V" n="53" break="no"/>tmum non est sacramentum.
+          </p>
+          <p xml:id="ddsliv-a3d0fa-d1e1391">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Quod potest destruere
+            <lb ed="#V" n="55"/>maius, quale est mortale, potest destruere
+            mi<lb ed="#V" n="56" break="no"/>nus, quale est veniale: illa ergo poenitentia, quae
+            <lb ed="#V" n="57"/>est mortalium est venialium, atque adeo non
+            <lb ed="#V" n="58"/>sunt dux. Respondetur, quod etsi poenitentia
+            mor<lb ed="#V" n="59" break="no"/>talium per se sit venialibus sufficiens, tamen
+            <lb ed="#V" n="60"/>non conuertitur: quia ille, qui est in gratia,
+            <lb ed="#V" n="61"/>potest habere poenitentiam venialium absque
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>poenitentia mortalium. Tertio denique
+            ar<lb ed="#V" n="63" break="no"/>guitur. Sicut homo post baptismum potest
+            <lb ed="#V" n="64"/>peccare venialiter &amp; mortaliter, ita &amp; ante
+            ba<lb ed="#V" n="65" break="no"/>ptilmum: ergo sicut post baptismum
+            distingui<lb ed="#V" n="66" break="no"/>tur duplex poenitentia, ita &amp; ante ipsum.
+            Ne<lb ed="#V" n="67" break="no"/>gatur consequentia, quia post baptismum
+            po<lb ed="#V" n="68" break="no"/>test esse veniale sine mortali, atque adeo
+            remis<lb ed="#V" n="69" break="no"/>sio venialium sine mortalibus: sed ante
+            ba<lb ed="#V" n="70" break="no"/>ptismum non potest esse veniale sine mortali.
+            <lb ed="#V" n="71"/>Tenet enim Sanctus Thomas quod primum
+            pecca<lb ed="#V" n="72" break="no"/>tum venientis ad vsum rationis non potest
+            es<lb ed="#V" n="73" break="no"/>se nisi mortale. Et ideo ante baptismum in
+            <lb ed="#V" n="74"/>adulto non potest esse veniale sine mortali,
+            at<lb ed="#V" n="75" break="no"/>que adeo neque absque illo remitti. Quare in
+            <lb ed="#V" n="76"/>illo non distinguitur poenitentia mortalium a
+            <lb ed="#V" n="77"/>poenitentia venialium.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

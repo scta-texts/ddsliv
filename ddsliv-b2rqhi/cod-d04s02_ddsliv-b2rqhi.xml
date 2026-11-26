@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 37, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 37, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="111-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2rqhi"><!-- l4d37prae -->
+        <head xml:id="ddsliv-b2rqhi-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2rqhi-d1e103">
+          <pb ed="#V" n="111-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE ALIIS CRIMINIBVS,
+          <lb ed="#V" n="2"/>quae sunt matrimonij
+          <lb ed="#V" n="3"/>impedimenta.
+          <lb ed="#V" n="4"/>DISTINCTIO XXXVII.
+        </p>
+        <p xml:id="ddsliv-b2rqhi-d1e119">
+          <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="initial"/> OSTHAEC alia sunt
+          cri<lb ed="#V" n="6" break="no"/>minis impedimenta, quae
+          <lb ed="#V" n="7"/>matrimonto obfnt con
+          <lb ed="#V" n="8"/>trahendo contractum
+          ue<lb ed="#V" n="9" break="no"/>ro minime dirimunt,
+          at<lb ed="#V" n="10" break="no"/>que alia, que ettam
+          con<lb ed="#V" n="11" break="no"/>tractum dissoluunt. Prioris generis
+          <lb ed="#V" n="12"/>sunt incestus post matrimonium
+          com<lb ed="#V" n="13" break="no"/>missus, raptus alienae sponsae,
+          homici<lb ed="#V" n="14" break="no"/>dium simplex propriae uxoris,
+          baptiza<lb ed="#V" n="15" break="no"/>tio proprij filij, interfectio presbyteri,
+          <lb ed="#V" n="16"/>sacrile gum matrimonium cum
+          monia<lb ed="#V" n="17" break="no"/>li, quibus &amp; solennis poenitentia
+          adiun<lb ed="#V" n="18" break="no"/>gitur. Posterioris uero sunt incestus
+          <lb ed="#V" n="19"/>matrimonio antecedens, adulterium cum
+          <lb ed="#V" n="20"/>homicidio coniunctum, adulterium fide
+          <lb ed="#V" n="21"/>adulteratae data post obitum coniugis
+          <lb ed="#V" n="22"/>contrahendi cum illa, ac denique
+          ma<lb ed="#V" n="23" break="no"/>trimonium inter coniugatos de facto
+          con<lb ed="#V" n="24" break="no"/>tractum. Igitur, si quis cum aliqua
+          fue<lb ed="#V" n="25" break="no"/>rit fornicatus, &amp; cum eius postea
+          consan<lb ed="#V" n="26" break="no"/>guinea contraxerit, matrimonium iure
+          <lb ed="#V" n="27"/>propter incestum dirimitur: qui uero post
+          <lb ed="#V" n="28"/>matrimonium cum consanguinea uxoris
+          <lb ed="#V" n="29"/>incestuosum adulterium commiserit, sic
+          <lb ed="#V" n="30"/>iure petendi debitum nudatur, ut tamen
+          <lb ed="#V" n="31"/>teneatur reddere. Vnde concilium apud
+          <lb ed="#V" n="32"/>Miciam, Si quis cum filiastra sua scienter
+          <lb ed="#V" n="33"/>fornicatus fuerit, neque a matre unquam
+          <lb ed="#V" n="34"/>debitum petere, neque filiam unquam
+          ha<lb ed="#V" n="35" break="no"/>bere potest uxorem. Et in concil. Anrclian.
+          <lb ed="#V" n="36"/>Qui dormierit cum duabus sororibus &amp;
+          <lb ed="#V" n="37"/>una antea uxor fuerit, neutram ex ipsis
+          <lb ed="#V" n="38"/>habeat, neque ipsi adulteri unquam in
+          con<lb ed="#V" n="39" break="no"/>iugio copulentur. Quod autem ait,
+          neu<lb ed="#V" n="40" break="no"/>tram ex ipsis habeat, non sic intelligitur,
+          <lb ed="#V" n="41"/>quod uxorem debeat dimittere, sed quod
+          debi<lb ed="#V" n="42" break="no"/>tum ab ea petere nequeat. Et pariter id
+          <lb ed="#V" n="43"/>intelligitur Zachariae, Concubuisti cum
+          <lb ed="#V" n="44"/>sorore uxoris tuae, si fecisti, neutram
+          ha<lb ed="#V" n="45" break="no"/>beas. Quod autem subdit. It si illa, quae
+          u<lb ed="#V" n="46" break="no"/>xor tua fuerit, conscia sceleris non fuit,
+          <lb ed="#V" n="47"/>si se continere non uult, nubat in
+          Domi<lb ed="#V" n="48" break="no"/>no cui uelit, intelligitur, uiro uita
+          de<lb ed="#V" n="49" break="no"/>luncto.
+        </p>
+        <p xml:id="ddsliv-b2rqhi-d1e220">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Interfectores autem suarum
+          coniu<lb ed="#V" n="51" break="no"/>gum Nicolaus Papa ceu homicidas
+          con<lb ed="#V" n="52" break="no"/>demnat can. Interfectores. Id quod si
+          <lb ed="#V" n="53"/>absque publica autoritate perpetrent,
+          <lb ed="#V" n="54"/>interpetrandum est. Nam Caesarea iura
+          <lb ed="#V" n="55"/>id sane bona causa permirtunt, quanuis
+          <lb ed="#V" n="56"/>ecclesia huiusmodi gladio temporali non
+          <lb ed="#V" n="57"/>utatur, ut idem Pontifex can. Inter haec,
+          <lb ed="#V" n="58"/>illic admonet. Ob idque ea quaest. Pius
+          pa<lb ed="#V" n="59" break="no"/>pa, Quicunque, inquit, propriam uxorem
+          <lb ed="#V" n="60"/>absque lege &amp; sine causa interfecerit,
+          a<lb ed="#V" n="61" break="no"/>liamque duxerit, publicam agat poenitentiam,
+        </p>
+        <p xml:id="ddsliv-b2rqhi-d1e252">
+          <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec &amp; ligaminis impedimentum
+          <lb ed="#V" n="63"/>accedit. Qui enim uno matrimonio
+          de<lb ed="#V" n="64" break="no"/>uinctus est, aliud uiuente coniuge inire
+          <lb ed="#V" n="65"/>non uolet, quod si inierit, distra hendum
+          <lb ed="#V" n="66"/>est. Quocirca coniugata, quae ab sentem
+          <lb ed="#V" n="67"/>suum coniugem defunctum arbitratur,
+          <lb ed="#V" n="68"/>quousque uel per certum nuncium, uel alia
+          <lb ed="#V" n="69"/>legitima uia certior facta sit, alium sibi
+          <lb ed="#V" n="70"/>coniugem adsciscere non ualet, ut
+          Cle<lb ed="#V" n="71" break="no"/>mens papa. c. In praesentia, &amp; Lucius. cap.
+          <lb ed="#V" n="72"/>Dominus admonent. Quod fi illud con
+          <lb ed="#V" n="73"/>traxerint, priorq coniux post
+          comparue<lb ed="#V" n="74" break="no"/>rit, prius est matrimonium obseruandum,
+          <lb ed="#V" n="75"/>ut Leo, atque Ionoc. 33. q z. iubent.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

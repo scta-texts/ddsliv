@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 36, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 36, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="104-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2qa06"><!-- l4d36prae -->
+        <head xml:id="ddsliv-b2qa06-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2qa06-d1e103">
+          <lb ed="#V" n="57"/>DE IMPEDIMENTO
+          <lb ed="#V" n="58"/>criminis, quo tori fit
+          <lb ed="#V" n="59"/>diuortium.
+          <lb ed="#V" n="60"/>DISTINCTIO XXXVI.
+        </p>
+        <p xml:id="ddsliv-b2qa06-d1e114">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="initial"/> Est impedimenta
+          frigidi<lb ed="#V" n="62" break="no"/>tatis, &amp; maleficii, quae uel
+          <lb ed="#V" n="63"/>naturae uitio, uel
+          demo<lb ed="#V" n="64" break="no"/>nis astu accidunt,
+          sequun<lb ed="#V" n="65" break="no"/>tur impedimenta
+          crimi<lb ed="#V" n="66" break="no"/>nis, que de uoluntatis
+          ne<lb ed="#V" n="67" break="no"/>quitia prodeunt. Inter haec primum se
+          <lb ed="#V" n="68"/>offert adulterium cuius causa eius sit
+          in<lb ed="#V" n="69" break="no"/>nocenti ab adultero diuertendi, iuxta
+          <lb ed="#V" n="70"/>uerbum Redemptoris, Quicunque
+          dimi<lb ed="#V" n="71" break="no"/>serit uxorem suam, nisi ob
+          fornicatio<lb ed="#V" n="72" break="no"/>nem &amp; aliam duxerit, moechatur. Ratio
+          <lb ed="#V" n="73"/>enim legis sinit, ut fides ei frangatur, qui
+          <lb ed="#V" n="74"/>fidem fre git. Septem uero casus
+          sacrosan<lb ed="#V" n="75" break="no"/>cti canones diuino iure &amp; naturali
+          sub<lb ed="#V" n="76" break="no"/>nixi exceperunt, quibus legem illam mo
+          <lb ed="#V" n="77"/>derandam curarunt, nempe, si uir
+          quo<lb ed="#V" n="78" break="no"/>que eodem flagitio, quo uxor,
+          implica<lb ed="#V" n="79" break="no"/>tur, paria etiam delicta, ut lex ait, mutua
+          <lb ed="#V" n="80"/>compensatione tolluntur, &amp; ideo lege,
+          <lb ed="#V" n="81"/>quam ambo contempserunt, neuter est
+          <lb ed="#V" n="82"/>uindicandus.
+        </p>
+        <p xml:id="ddsliv-b2qa06-d1e167">
+          <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Quare nihil iniquius est authore
+          Au<lb ed="#V" n="84" break="no"/>gu. quam causa fornicationis uxorem
+          di<lb ed="#V" n="85" break="no"/>mittere, si ipse conuincitur fornicari.
+          <lb ed="#V" n="86"/>Mox, si uxor per uiri lenocinium
+          adulte<lb ed="#V" n="87" break="no"/>rata est, illud etiam mariti scelus, licet
+          <lb ed="#V" n="88"/>uxorem non exculet, ipsum tamen one..
+          <lb ed="#V" n="89"/>rat. Deinde, si bona fide maritum
+          defun<lb ed="#V" n="90" break="no"/>ctum arbitrata alteri nupserit. Praeterea,
+          <lb ed="#V" n="91"/>si per ignorantiam adulterium ab eo
+          pas<lb ed="#V" n="92" break="no"/>sa, quem arbitrabatur esse maritum. Cui
+          <lb ed="#V" n="93"/>proxime accedit, si per uiolentiam id
+          fue<lb ed="#V" n="94" break="no"/>rit perpessa, ut lib. 2. de Ciui. Dei. docuit.
+          <lb ed="#V" n="95"/>Augu. Adde sexto, quod postquam
+          fue<lb ed="#V" n="96" break="no"/>rit coniuges reconciliati, nisi denuo com
+          <lb ed="#V" n="97"/>mittatur delictum, diuortio non patet
+          <lb ed="#V" n="98"/>Locus. Ac demum, si uxor in infidelitate
+          <lb ed="#V" n="99"/>per libellum repudiata alteri nupserit, &amp;
+          <lb ed="#V" n="100"/>cum priori marito catholicae fidei nomen
+          <lb ed="#V" n="101"/>dederit, cogitur enim tunc eidem priori
+          <lb ed="#V" n="102"/>uiro uxor esse.
+        </p>
+        <p xml:id="ddsliv-b2qa06-d1e214">
+          <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> His ergo exceptis casibus non modo
+          <lb ed="#V" n="104"/>uiro fas est uxorem fornicariam dimitte
+          <lb ed="#V" n="105"/>re, ueram, &amp; ratione cauendi scandali
+          <lb ed="#V" n="106"/>eamque corrigendi nonnunquam
+          tene<lb ed="#V" n="107" break="no"/>tur, nam ut in Prouerb. est qui expellit
+          mu<lb ed="#V" n="108" break="no"/>lierem bonam, expellit bonum, qui
+          au<lb ed="#V" n="109" break="no"/>tem tenet adulteram stultus est &amp;
+          insi<lb ed="#V" n="110" break="no"/>piens. Vnde Chysostom. Sicut crudelis
+          <lb ed="#V" n="111"/>&amp; impius est qui castam dimittit uxorem
+          <lb ed="#V" n="112"/>sic fatuus est &amp; insipiens qui retinet
+          me<pb ed="#V" n="104-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>retricem, patronus siquidem criminis est
+          <lb ed="#V" n="2"/>qui celat crimen uxoris. Post quam uero
+          <lb ed="#V" n="3"/>adultera resipuerit, spemque de se fecerit
+          <lb ed="#V" n="4"/>cautius post uiuendi, salubrius saepe
+          con<lb ed="#V" n="5" break="no"/>silium est illam retinere. Nam ut Augustinus.
+          <lb ed="#V" n="6"/>ad Pollentium ait, Non est durum
+          repu<lb ed="#V" n="7" break="no"/>tandum, ut coniux adultera per
+          poeniten<lb ed="#V" n="8" break="no"/>tiam sanata uiro reconcilietur. Atqui
+          <lb ed="#V" n="9"/>cum par sit utriusque coniugis
+          obliga<lb ed="#V" n="10" break="no"/>tio fidei, pari subinde iure hac parte uxor
+          <lb ed="#V" n="11"/>cum uiro protegitur, ut possit adulterum
+          <lb ed="#V" n="12"/>quoque relinquere. Vnde Augustin.
+          Indi<lb ed="#V" n="13" break="no"/>gnantur, inquit, mariti si audiant
+          adul<lb ed="#V" n="14" break="no"/>teros uiros pendere similes adulteris
+          soe<lb ed="#V" n="15" break="no"/>minis poenas, cum tanto grauius eos
+          pu<lb ed="#V" n="16" break="no"/>niri oportuerit, quanto magis ad eos
+          <lb ed="#V" n="17"/>pertinet &amp; uirtute uincere, &amp; exemplo re
+          <lb ed="#V" n="18"/>gete foeminas. Et Innocen. Papa,
+          Chri<lb ed="#V" n="19" break="no"/>itiana religio adulterium in utroque
+          se<lb ed="#V" n="20" break="no"/>xu pari ratione condemnat.
+        </p>
+        <p xml:id="ddsliv-b2qa06-d1e286">
+          <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> At uero diuortium euangelicum non
+          <lb ed="#V" n="22"/>ueluti repudium censendum est, quo
+          Iu<lb ed="#V" n="23" break="no"/>daei arbitrabantur matrimonium
+          distra<lb ed="#V" n="24" break="no"/>hitur. Nam ut Innocen. 3. ait,
+          sacramen<lb ed="#V" n="25" break="no"/>tum fidei, quod semet est admissum,
+          nun<lb ed="#V" n="26" break="no"/>quam amittitur, sed ipsum in
+          coniugi<lb ed="#V" n="27" break="no"/>bus perdurat. Quocirca neutiquam
+          neu<lb ed="#V" n="28" break="no"/>dimittenti neu dimissae ad alias
+          con<lb ed="#V" n="29" break="no"/>uolare nuptias fas est, dicente domino,
+          <lb ed="#V" n="30"/>Omnis, qui dimilerit uxorem suam,
+          ex<lb ed="#V" n="31" break="no"/>cepta fornicationis causa, facit eam
+          <lb ed="#V" n="32"/>moechari, &amp; qui dimissam duxerit,
+          adul<lb ed="#V" n="33" break="no"/>terat. Et Paul. His qui matrimonio
+          iun<lb ed="#V" n="34" break="no"/>cti sunt, praecipio non ego, sed Dominus,
+          <lb ed="#V" n="35"/>uxorem a uiro non discere, quod si
+          di<lb ed="#V" n="36" break="no"/>Icesserit, manere innuptam. Et ad Rom.
+          <lb ed="#V" n="37"/>Quae sub uiro est mulier uiuente uiro
+          al<lb ed="#V" n="38" break="no"/>ligata est legi. Et paulo inferius. Igitur
+          <lb ed="#V" n="39"/>uiuente uiro uocabitur adultera si
+          fue<lb ed="#V" n="40" break="no"/>rit cum alio uiro. Vnde Hieronym. Vbi
+          <lb ed="#V" n="41"/>cunque, inquit, est fornicatio, libere uxor
+          <lb ed="#V" n="42"/>dimittitur.
+        </p>
+        <p xml:id="ddsliv-b2qa06-d1e337">
+          <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Sic autem uir priorem dimittere
+          iube<lb ed="#V" n="44" break="no"/>tur uxorem, ut prima uiuente secundam
+          <lb ed="#V" n="45"/>non habeat. Et Augustin. ad Pollentium
+          <lb ed="#V" n="46"/>Licite, inquit, dimittitur uxor causa
+          sor<lb ed="#V" n="47" break="no"/>nicationis, sed manet uinculum prioris,
+          <lb ed="#V" n="48"/>propter quod fit reus adulterii
+          quicun<lb ed="#V" n="49" break="no"/>que dimissam duxerit. Et infra, ambos
+          <lb ed="#V" n="50"/>coniuges in hac causa exaequans,
+          Neces<lb ed="#V" n="51" break="no"/>se est, inquit, ex duobus coniugiis
+          qua<lb ed="#V" n="52" break="no"/>tuor adulteros fieri, si &amp; ille alteram
+          du<cb ed="#V" n="b"/><lb ed="#V" n="53" break="no"/>xerit, &amp; illa alteri nupserit. Ex quibus fit
+          <lb ed="#V" n="54"/>consequens, ut diuortium uiam
+          reconci<lb ed="#V" n="55" break="no"/>liationi non occludat, quo minus fieri
+          <lb ed="#V" n="56"/>etiam tunc possit.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,2095 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 21, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 21, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="382-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3tb4o"><!-- l4d21q2 -->
+        <head xml:id="ddsliv-a3tb4o-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a3tb4o-Hd1e103" type="question-title">De valore indulgentiarum</head>
+        <p xml:id="ddsliv-a3tb4o-d1e106">
+          <lb ed="#V" n="87"/>DE VALORE
+          <lb ed="#V" n="88"/>indulgentiarum.
+          <lb ed="#V" n="89"/>Distinctionis vigesimae primae,
+          <lb ed="#V" n="90"/>Quaestio secunda.
+        </p>
+        <div xml:id="ddsliv-a3tb4o-Dd1e117">
+          <head xml:id="ddsliv-a3tb4o-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-a3tb4o-Hd1e121" type="question-title">Utrum indulgentiae tantum valeant quantum sonant</head>
+          <p xml:id="ddsliv-a3tb4o-d1e124">
+            <lb ed="#V" n="91"/>ARTICVLV S. I.
+            <lb ed="#V" n="92"/>Vtrum indulgemia tantum valcant,
+            quar<lb ed="#V" n="93" break="no"/>tum sonant.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e133">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="initial"/> Vaestio haec secunda, de
+            va<lb ed="#V" n="95" break="no"/>lor induleentiarum per
+            qua<lb ed="#V" n="96" break="no"/>suor itidem articulos
+            distri<lb ed="#V" n="97" break="no"/>buitur. In primo enim
+            quari<lb ed="#V" n="98" break="no"/>tur, quid valcant. In
+            secun<lb ed="#V" n="99" break="no"/>do, an carum valor causam
+            <lb ed="#V" n="100"/>exigat. Es in tertio, vtrum
+            <lb ed="#V" n="101"/>peccatoribus quidpiam
+            va<lb ed="#V" n="102" break="no"/>leant. Sed quartus extra ordinem, de
+            compoti<lb ed="#V" n="103" break="no"/>tionibus adhibetur. Argu. ur ergo, quod non
+            <lb ed="#V" n="104"/>semper tantum valeant, quantum earum prae?
+            <lb ed="#V" n="105"/>dicatio sonat. Solent nonnunquam
+            induloen<lb ed="#V" n="106" break="no"/>tiae sic sonare, &amp; praedicari, quod concedantur
+            <lb ed="#V" n="107"/>mille ann, imo anporum millia indulgentiarum,
+            <lb ed="#V" n="108"/>quod certe vix est intelligibile, praesertim sive
+            <lb ed="#V" n="109"/>rum est, quod supra diximus, neminem in
+            pur<lb ed="#V" n="110" break="no"/>gatorio, tam multis annis retineri: ergo non
+            <lb ed="#V" n="111"/>tantum valent, quantum sonant.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e176">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. In more etiam est concedere
+            in<lb ed="#V" n="113" break="no"/>dulgentias plenarias, &amp; plenissimas, quae si
+            iu<lb ed="#V" n="114" break="no"/>xta nominis sonitum valerent, at patet, vt
+            pur<lb ed="#V" n="115" break="no"/>gatori um esset hominibus vacuum: non ergo
+            <lb ed="#V" n="116"/>tantum valent. Tertio. Si indulgentiae
+            quan<lb ed="#V" n="117" break="no"/>tum sonant, tanti essent aestimandae, possent
+            <lb ed="#V" n="118"/>homines nullis operibus satisfactionis vacare,
+            <lb ed="#V" n="119"/>sed indulgentias identidem sumere, vt fierent
+            <lb ed="#V" n="120"/>a purgatorio immunes, quod re vera in
+            ma<lb ed="#V" n="121" break="no"/>gnum detrimentum diuine cultus vergeret, er
+            <pb ed="#V" n="383-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>go non tanti sunt aestimandz, quantum
+            polli<lb ed="#V" n="2" break="no"/>centur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e211">
+            In contrarium est, quod sicut Deus
+            <lb ed="#V" n="3"/>acquit mentiri: ita neque ecclesia, quae
+            spiri<lb ed="#V" n="4" break="no"/>tu sancto regitur publica autoritate fallere
+            po<lb ed="#V" n="5" break="no"/>rest, indulgentiarum autem praedicatio
+            publi<lb ed="#V" n="6" break="no"/>ca fieri videtur ecclesiae autoritate: ergo
+            quan<lb ed="#V" n="7" break="no"/>tum sonat valent.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e224">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> De indulgentiarum valore statim dum eius
+            <lb ed="#V" n="9"/>vsus crebrescere coepit, variae obortae sunt
+            opi<lb ed="#V" n="10" break="no"/>niones, vt Altistiodorensis libr scilicet cap. de
+            rela<lb ed="#V" n="11" break="no"/>xationibus. &amp; sanctus Thomas, &amp; Albertus
+            <lb ed="#V" n="12"/>Magnus, &amp; reliqui doctores in 4. distinct. 20.
+            <lb ed="#V" n="13"/>reserunt. Et primum est glossa super capitul.
+            <lb ed="#V" n="14"/>Quod autem. de poenitent. &amp; remissio. quae ait,
+            <lb ed="#V" n="15"/>Quid valeant indulgentiae vetus querela est.
+            <lb ed="#V" n="16"/>Adhuc tamen satis dubia. At quia res haec ad
+            <lb ed="#V" n="17"/>ius diuinum attinet, de quo glossatores isti
+            pa<lb ed="#V" n="18" break="no"/>rum callent, putant hoc esse mextricabile. Alii
+            <lb ed="#V" n="19"/>dixerunt indulgentias nihil prorsus valere, nisi
+            <lb ed="#V" n="20"/>quantum vnusquisque deuotione sua,
+            facien<lb ed="#V" n="21" break="no"/>do quod indulgentia praecipit, meretur, sed
+            es<lb ed="#V" n="22" break="no"/>se, vt postea Lutherus dixit, pias ecclesiae
+            frau<lb ed="#V" n="23" break="no"/>des ad alliciendos Christianos, vt eleemosynis,
+            <lb ed="#V" n="24"/>&amp; peregrinationibus incumberet. Attamen
+            <lb ed="#V" n="25"/>isti ceu blasphemi non sunt audiendi, sant qui
+            <lb ed="#V" n="26"/>autoritatem ecclesiae lnfringunt. Si enim de
+            <lb ed="#V" n="27"/>hac re nos ecclesia leduceret, nulla ei esset in
+            re<lb ed="#V" n="28" break="no"/>liquis adhibenda fides. Alii opinati sunt non
+            <lb ed="#V" n="29"/>in foro Dei, sed tantum in foro ecclesiae
+            effi<lb ed="#V" n="30" break="no"/>caces esle: videlicent, ad liberandum
+            poeniten<lb ed="#V" n="31" break="no"/>tem ab obligatione poenitentiae iniunctae in
+            <lb ed="#V" n="32"/>sacramento, sed vt ab aliqua poena in
+            purga<lb ed="#V" n="33" break="no"/>totio soluenda eximatur. Sed hanc opinionem
+            <lb ed="#V" n="34"/>Alexand. quarta parte, quaestio. 63. membro
+            <lb ed="#V" n="35"/>primo, articulo primo. &amp; Bonauentur.
+            distin<lb ed="#V" n="36" break="no"/>cio. 20. &amp; sanctus Tho. ob id confutant, quod
+            <lb ed="#V" n="37"/>impiam faciunt ecclesiam, &amp; crudelem: nam
+            <lb ed="#V" n="38"/>si hoc esset verum, absoluendo poenitentes
+            re<lb ed="#V" n="39" break="no"/>Iinqueret eos grauioribus purgatorii poenis ob
+            <lb ed="#V" n="40"/>noxios, a quibus per leuiores in hoc seculo
+            eri<lb ed="#V" n="41" break="no"/>pi possent. Adrianus vero m quaest. de
+            indul<lb ed="#V" n="42" break="no"/>gentiis ait non esle opinionem adeo reprobam:
+            <lb ed="#V" n="43"/>nam valerent saltem indulgentiae illis qui alias
+            <lb ed="#V" n="44"/>non essent impleturi iniunctam poenitentiam
+            <lb ed="#V" n="45"/>vt liberarentur a peccato remissionis, &amp; illis qui
+            <lb ed="#V" n="46"/>per contritionem exempti iam sunt: nihil in
+            <lb ed="#V" n="47"/>purgatorio debeant. Sed profecto exiles valde
+            <lb ed="#V" n="48"/>sent huiusmodi cuasiones. Praeterquam quod
+            <lb ed="#V" n="49"/>illa opinio non tantum tribuit veritati clauium
+            <lb ed="#V" n="50"/>quanta ipsa est. Enimuero eiusmodi virtus
+            <lb ed="#V" n="51"/>efficax est ad remittendum poenas extra
+            sacra<lb ed="#V" n="52" break="no"/>mentum in purdatorio debitas, iuxta verbum
+            <lb ed="#V" n="53"/>Christi, quodcunque solueris in terra, erit
+            so<lb ed="#V" n="54" break="no"/>lutum &amp; in coelo, quod quidem illa opinio non
+            <lb ed="#V" n="55"/>agnoscit: vt superius expositum est. Alias
+            opi<lb ed="#V" n="56" break="no"/>niones refert S Thom. de quibus articul.
+            se<lb ed="#V" n="57" break="no"/>quent. commodius agetur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e336">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem ergo tribus
+            conclutionibus<lb ed="#V" n="59" break="no"/>respon deur. Prima, lndulgentia, si modo
+            cau<lb ed="#V" n="60" break="no"/>sa pia adsit tantum valet non solum in foro ec
+            <lb ed="#V" n="61"/>clefiae, sed apud Deum, quantum sonat. Vt si vi
+            <lb ed="#V" n="62"/>sitantibus limina Petri cuncedantur indulgen
+            <lb ed="#V" n="63"/>tiae quadraginta dierum, qui verbi gratia
+            im<lb ed="#V" n="64" break="no"/>positi erant in poenitentiam alicui, absoluitur
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ille non solum ab obligatione illam implendi,
+            <lb ed="#V" n="66"/>verum &amp; ab illa poena purgatorii, cuius
+            ve<lb ed="#V" n="67" break="no"/>niam poenitentia impleta obtinuisset. Conclusio
+            <lb ed="#V" n="68"/>ista ratione modo tacta, &amp; supra latius
+            explica<lb ed="#V" n="69" break="no"/>ta probatur: quia cum ecclesia possit peccata
+            <lb ed="#V" n="70"/>quoad poenam remittere, &amp; id per indulgentias
+            <lb ed="#V" n="71"/>facere praedicet, impium esset non ei adhibere
+            <lb ed="#V" n="72"/>fidem. Dubium autem hic primum est
+            quo<lb ed="#V" n="73" break="no"/>modo intelligantur huiusmodi
+            indulgenti<lb ed="#V" n="74" break="no"/>quadraginta dierum, aut vnius anni, aut septem
+            <lb ed="#V" n="75"/>poenitentiae. Quinimo solent nonnunquam
+            inuul<lb ed="#V" n="76" break="no"/>gari indulgentiae, quibus remittuntur quinque
+            <lb ed="#V" n="77"/>annorum millia aut plura poenitentiae, &amp;
+            qua<lb ed="#V" n="78" break="no"/>dragenae totidem. Ad hoc prima fronte
+            respon<lb ed="#V" n="79" break="no"/>sio dari posset cum Gersone cancellario
+            Parisien<lb ed="#V" n="80" break="no"/>si in suo tractatu de absolutione sacramentali,
+            <lb ed="#V" n="81"/>atque in alio de indulgentiis, quod istae
+            portento<lb ed="#V" n="82" break="no"/>sae indulgentiae non emanant a Papa, sed sunt
+            <lb ed="#V" n="83"/>quaestorum imposturae. Quare praefatus
+            do<lb ed="#V" n="84" break="no"/>cor illas irridet. Et re vera tam immodicus
+            ex<lb ed="#V" n="85" break="no"/>cessus non est ferendus: nam audies
+            nonnun<lb ed="#V" n="86" break="no"/>quam indulgentias viginti mille annorum &amp;
+            <lb ed="#V" n="87"/>eo ampliores.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e407">
+            At vero quia quae moderatius
+            <lb ed="#V" n="88"/>conferuntur solidae sunt, opus est explicare,
+            <lb ed="#V" n="89"/>quid sonat quadraginta dies, aut annus vnus
+            <lb ed="#V" n="90"/>aut septem poenitentiae. Potest enim intelligi aut de
+            <lb ed="#V" n="91"/>poena, quae in purgatorio toleranda est, aut de
+            <lb ed="#V" n="92"/>poenitentia, quae fit in hoc seculo. Et apparet,
+            <lb ed="#V" n="93"/>quod intelligatur de poena in purgatorio
+            luen<lb ed="#V" n="94" break="no"/>da: nam indulgentia debet esse certa: illa
+            ve<lb ed="#V" n="95" break="no"/>ro poenitentia, quae in sacramento imponitur,
+            <lb ed="#V" n="96"/>licet quantum ad tempus sit aequalis, non
+            ta<lb ed="#V" n="97" break="no"/>men quantum ad asperitatem &amp; rigorem. Nam
+            <lb ed="#V" n="98"/>antiquitus licet tam pro adulteriom quam pro
+            <lb ed="#V" n="99"/>homicidio imponerentur septem auni
+            poeni<lb ed="#V" n="100" break="no"/>tentix, non tamen tot ieiunia &amp; orationes
+            im<lb ed="#V" n="101" break="no"/>ponebantur in illis annis pro vno peccato,
+            <lb ed="#V" n="102"/>quam pro alio. Imo &amp; secundum qualitatem
+            <lb ed="#V" n="103"/>personarum etiam erdem poenitentiae vel
+            mi<lb ed="#V" n="104" break="no"/>tigabantur, vel augebantur. Dum ergo
+            visitan<lb ed="#V" n="105" break="no"/>tibus talem ecclesiam, aut conferentibus tale
+            <lb ed="#V" n="106"/>eleemosynam, remittuntur septem anni, si
+            in<lb ed="#V" n="107" break="no"/>telligerentur de poenitentiis huius seculi, non
+            <lb ed="#V" n="108"/>fieret omnibus aequalis remissio: intelligitur
+            <lb ed="#V" n="109"/>croo de aliis purgatorij. Hoc tamen non
+            ob<lb ed="#V" n="110" break="no"/>stante subiungitur secunda conclusio. Haec
+            tem<lb ed="#V" n="111" break="no"/>pora non intelliguntur de diebus aut annis du
+            <lb ed="#V" n="112"/>rationis purgatorii, sed de poenitentiis in hoc
+            <lb ed="#V" n="113"/>seculo iniunctis vel iniungendis, &amp; de poenis
+            <lb ed="#V" n="114"/>purgatorii illis respondentibus. Probatur
+            pri<lb ed="#V" n="115" break="no"/>mo manifeste ex forma ipsa idulgentiarum.
+            <lb ed="#V" n="116"/>Non cuim forma est, Remittimus &amp; rela xamus
+            <lb ed="#V" n="117"/>tot annos poenae, sed poenitentiae, poena autem
+            <lb ed="#V" n="118"/>purgatorij non est poenitentia: quia non vltro
+            <lb ed="#V" n="119"/>assumitur, sed est perpeslio poenae per
+            vindi<lb ed="#V" n="120" break="no"/>cem iustitiam inflictx. Secundo, quia forma
+            <lb ed="#V" n="121"/>antiqua semper habet, de poenitetiis iniunctis:
+            <lb ed="#V" n="122"/>ergo de istis in hoc seculo intelligitur. Et
+            quan<lb ed="#V" n="123" break="no"/>do non fit restrictio ad miunctas, intelligitur
+            <lb ed="#V" n="124"/>de illis, vt illico videbimus, quae iusta rauone
+            <lb ed="#V" n="125"/>essent iniungendae. Tertio. Inde etiam plane
+            <lb ed="#V" n="126"/>constat, quod nemo in purgatorio vnquam fuit
+            vi<lb ed="#V" n="127" break="no"/>ginti, imo forsan nec decem annis, ne
+            paucio<lb ed="#V" n="128" break="no"/>ribus dicamus, quare inane esset centum annos
+            <pb ed="#V" n="383-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>genae purgatorii remittere, cum in
+            indulgen<lb ed="#V" n="2" break="no"/>tis quandoque habeantur mille, &amp; multo plures.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e507">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> sed rogas. Quomodo ergo verum habet
+            pri<lb ed="#V" n="4" break="no"/>ma conclusio, quod indulgentix valent ad
+            re<lb ed="#V" n="5" break="no"/>mistionem poenarum purgatorii? Fateor
+            equi<lb ed="#V" n="6" break="no"/>dem cum varie de hoc doctores loquantur,
+            nul<lb ed="#V" n="7" break="no"/>libi quod plene satisfaciat, me legisse, Ad huius
+            <lb ed="#V" n="8"/>ergo explicationem est primo notandum istas
+            <lb ed="#V" n="9"/>annorum relaxationes &amp; remissiones fieri
+            se<lb ed="#V" n="10" break="no"/>cundum furmam antiquorum canonum, quibus
+            <lb ed="#V" n="11"/>admonebatur, vt pro quocunque peccato
+            mor<lb ed="#V" n="12" break="no"/>tali, si esset graue, imponerentur septem anni poe
+            <lb ed="#V" n="13"/>aitentiae, &amp; pro grauissimo etiam decem &amp;
+            plu<lb ed="#V" n="14" break="no"/>res. Secundo est attente animaduertendum,
+            <lb ed="#V" n="15"/>quod pro illis septem annis non fiebat remiftio
+            <lb ed="#V" n="16"/>in purgatorio septem quoque annorum, imo
+            for<lb ed="#V" n="17" break="no"/>san neque vnius mensis, in quo multos
+            deceptos<lb ed="#V" n="18" break="no"/>videas. Nam et si spontanea poenitentia huius
+            <lb ed="#V" n="19"/>seculi plus valeat ad remissionem poenae, qam
+            <lb ed="#V" n="20"/>aequalis iu purgatorio, intelligitur tamen
+            caete<lb ed="#V" n="21" break="no"/>ris paribus. Si enim quispiam hic per vaum
+            <lb ed="#V" n="22"/>diem pati posset paenam tam grauem,
+            quan<lb ed="#V" n="23" break="no"/>ta est in purgatorio, profecto remitte rerur illi
+            <lb ed="#V" n="24"/>poena vnius mensie. sed tamen quod per septem
+            <lb ed="#V" n="25"/>annos hic quispiam dicat quotidie Aue Matis,
+            <lb ed="#V" n="26"/>vel ieiunet semel in mensc, vel recitet psalmos
+            <lb ed="#V" n="27"/>poenitentiales, certe non sufficit ad remittendum
+            <lb ed="#V" n="28"/>in purgatorio poenam vnius mensis: sane cum
+            <lb ed="#V" n="29"/>illa ertra omnem comparationem sit
+            vchemem<lb ed="#V" n="30" break="no"/>tor, &amp; acerbior. Igitur remissio septem
+            anno<lb ed="#V" n="31" break="no"/>rum poenitentiae est remissio penae, quae in
+            pur<lb ed="#V" n="32" break="no"/>gatorio respondet poenitentiae hic septem
+            anno<lb ed="#V" n="33" break="no"/>rum assumptae. Quod si dicas, Non semper
+            im<lb ed="#V" n="34" break="no"/>poncbantur omnes illi anni.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e580">
+            Respondetur, quod si
+            <lb ed="#V" n="35"/>poenitentia impouebatur de iniunctis, sane non
+            <lb ed="#V" n="36"/>remittebatur, nisi poena purgatorii, quae
+            respon<lb ed="#V" n="37" break="no"/>det iniunctae, si feret. Si autem non fieret talis
+            <lb ed="#V" n="38"/>limitatio, intelligeretur de illis etiam, quae me
+            <lb ed="#V" n="39"/>ditata ratione essent iniungendz, quarum
+            poe<lb ed="#V" n="40" break="no"/>nitens secundum mensuram suorum delictorum
+            <lb ed="#V" n="41"/>reus esset. Et isto modo nec ridiculum est,
+            <lb ed="#V" n="42"/>nec certe vanum indulgentias concedere
+            cen<lb ed="#V" n="43" break="no"/>tum, iimo mille annorum. Nam poflet
+            ho<lb ed="#V" n="44" break="no"/>mocommisisse centum, imo bis centum
+            pecca<lb ed="#V" n="45" break="no"/>ta nortalia pro quibu reus esset tot
+            ansorum<lb ed="#V" n="46" break="no"/>pgnuentiae. Et quamuis homo tantum viuere
+            <lb ed="#V" n="47"/>acqueat, nec decimam partem illius
+            poeniten<lb ed="#V" n="48" break="no"/>tiae facere in hoc seculo, nihilominus in
+            purga<lb ed="#V" n="49" break="no"/>torio secundum aequalitatem iustitiae exigenda
+            <lb ed="#V" n="50"/>est illa paena, quae illis omnibus annis
+            responde<lb ed="#V" n="51" break="no"/>ret. Ex his ergo colligitur, quod remittere
+            mil<lb ed="#V" n="52" break="no"/>le annos poenitentiae, non est remittere in
+            pur<lb ed="#V" n="53" break="no"/>gatorio decem.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e625">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Quamplurimi sunt, qui non
+            <lb ed="#V" n="55"/>sunt rei poenae purgatorii vnius anni. Fateor
+            <lb ed="#V" n="56"/>equidem, sed tunc si secerint, quod poenitentia
+            <lb ed="#V" n="57"/>iubet, sua merita reportabunt: sed ratio
+            satisfa<lb ed="#V" n="58" break="no"/>ctionis reseruabitur rursus in ecclesiae
+            thesau<lb ed="#V" n="59" break="no"/>ro. Quid ergo de indulgentiis centum, aut
+            mil<lb ed="#V" n="60" break="no"/>le annorum? Dicendum, quod huiusmodi
+            por<lb ed="#V" n="61" break="no"/>tenta nunquam Papa concedere cogitauit, sed
+            <lb ed="#V" n="62"/>quia forsan concessit visitantibus tale
+            hospita<lb ed="#V" n="63" break="no"/>le decem annos, &amp; visitantibus talem basil causa,
+            <lb ed="#V" n="64"/>totidem, &amp; sic pluries, &amp; tandem certam
+            con<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>serentes eleemosynam facit participes
+            illarun<lb ed="#V" n="66" break="no"/>gratiarum, illa ratione conficiuntur illa millia
+            <lb ed="#V" n="67"/>ria. Sed tamen nemo esse potest qui tanta
+            se<lb ed="#V" n="68" break="no"/>tis factione, nec centesima parte indiget.
+            Prae<lb ed="#V" n="69" break="no"/>terquam quod nullatenus negari potest, quin
+            <lb ed="#V" n="70"/>indulgentiarum quaestores, cum sint homines
+            <lb ed="#V" n="71"/>non nimis ad religionem attendentes, deriden
+            <lb ed="#V" n="72"/>da nonnunquam praedicent, qui ideo essent
+            <lb ed="#V" n="73"/>publica autoritate cohibendi.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e673">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Ad argumentum ergo proxime factum
+            re<lb ed="#V" n="75" break="no"/>spondetur concesso en quod concludit:
+            videli<lb ed="#V" n="76" break="no"/>cet, quod cum remittuntur quadraginta
+            dic<lb ed="#V" n="77" break="no"/>poenitentiae non zqualiter omnibus iemitti
+            <lb ed="#V" n="78"/>tur in purgatorio, sed illis plus, quibus asperior
+            <lb ed="#V" n="79"/>poenitentia, in illis quadraginta diebus erat iu
+            <lb ed="#V" n="80"/>iuncta, vel iniungenda: nam Papa pro causa
+            <lb ed="#V" n="81"/>iusta id potest facere. Praesertim quando
+            indul<lb ed="#V" n="82" break="no"/>gentiae de iniunctis poenitentiis conceduntur,
+            <lb ed="#V" n="83"/>&amp; illi dies sunt rigore dispari pgn. tentiae
+            iniun<lb ed="#V" n="84" break="no"/>cti Quod autem in indulgenuis praedicari
+            so<lb ed="#V" n="85" break="no"/>let, concedu scilicet tot, aut tot quadragenas
+            in<lb ed="#V" n="86" break="no"/>dulgentiarum, ortum habuit ex numero die.
+            <lb ed="#V" n="87"/>rum quadragesimae, quod est satisfactionis
+            tem<lb ed="#V" n="88" break="no"/>pus. Et ideo in concilio La teranensi limitata
+            <lb ed="#V" n="89"/>est episcopalis po estas in
+            commemoratione<lb ed="#V" n="90" break="no"/>aedificati templi ad quadraginta dies, sed
+            post<lb ed="#V" n="91" break="no"/>ca Papa quasi plurium cpitcoporum
+            autorita<lb ed="#V" n="92" break="no"/>te fungens, concedit plures quadragenas.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e718">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Aliud dubium est, an valeant indu gentiae
+            <lb ed="#V" n="94"/>solum de iniuncts poenitentiis, an vero etiam
+            <lb ed="#V" n="95"/>de non iniunctis. Nonnulli nanque a bitran
+            <lb ed="#V" n="96"/>tur non valere, nisi de iniunctis. Quam quidem
+            <lb ed="#V" n="97"/>opinionem Caiet. in tract. de indulg. ad
+            Iulium<lb ed="#V" n="98" break="no"/>medicem-e ap. 7. constanter asseuerat.
+            Conce<lb ed="#V" n="99" break="no"/>dit, inquam, ingenue, rapam indulgentias
+            pos<lb ed="#V" n="100" break="no"/>se facere de non iniunctis, tamen nec vnquam
+            <lb ed="#V" n="101"/>fecit, nec praesumitur facere, nisi de iniundis,
+            <lb ed="#V" n="102"/>Patet ex cap. Cum ex co. de poenit. &amp; remiss.
+            <lb ed="#V" n="103"/>vbi episcopis interdicitur indulgentias
+            conce<lb ed="#V" n="104" break="no"/>dere nisi de poenitentiis iniunctis. Et in clem. si
+            <lb ed="#V" n="105"/>dominum de reliquiis, &amp; venera. sanctor. vbi
+            <lb ed="#V" n="106"/>de soli iniuncdis poenitentiis conceduntur. Item
+            <lb ed="#V" n="107"/>quia Papa semper admonet, indulgentias in
+            <lb ed="#V" n="108"/>forma antiqua concedere. Et tertio, quia
+            sem<lb ed="#V" n="109" break="no"/>per quod Papa facit, praesumitur facere
+            secun<lb ed="#V" n="110" break="no"/>dum ius: ius autem fuit, vt solum
+            poenitenti<lb ed="#V" n="111" break="no"/>iniunctae relaxirentur. Sequitur eandem
+            opi<lb ed="#V" n="112" break="no"/>nionem Adria in q. de indulgent. inquam, &amp;
+            <lb ed="#V" n="113"/>Paluda. prius propenderat dist. 20. q. 4.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e767">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Nihilominus contraria hic adhibe ur tertia
+            <lb ed="#V" n="115"/>conclusio. Si in forma ipsa indulgentiarum non
+            <lb ed="#V" n="116"/>fiat restrictio de iniunctis, absolute intelligitur
+            <lb ed="#V" n="117"/>etiam de non iniunctis Conclusio est. S. Tho.
+            <lb ed="#V" n="118"/>loco citato dist. 20. Probatur. Papa potest
+            ex<lb ed="#V" n="119" break="no"/>tra sacramentum illas etiam poenas peccatorum
+            <lb ed="#V" n="120"/>remittere, quae non sunt in sacramento
+            impo<lb ed="#V" n="121" break="no"/>sitae, quod Caiet. iple concedit: ergo si
+            indul<lb ed="#V" n="122" break="no"/>gentia nulla fiat moderatio, censenda est
+            vale<lb ed="#V" n="123" break="no"/>re quantum sonat. Sed respondet, Papam
+            sem<lb ed="#V" n="124" break="no"/>per intelligere in forma iuris. Contra hoc
+            au<lb ed="#V" n="125" break="no"/>tem arguitur. Propterea quod antiquitus in more
+            <lb ed="#V" n="126"/>fuerit indulgentias non nisi de iniunctis poeni
+            <lb ed="#V" n="127"/>tentiis confert, non proinde lata est lex ne de
+            <lb ed="#V" n="128"/>aliis coaferantur, quoniam nullibi talis scripta
+            <pb ed="#V" n="384-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>est lex. Sed ait. Semper in conse sione
+            indul<lb ed="#V" n="2" break="no"/>gentiarum apponitur hec moderatio, quod
+            <lb ed="#V" n="3"/>dantur in forma antiqua.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e814">
+            At vero responsio
+            <lb ed="#V" n="4"/>haec non valet: quis non in omnibus
+            indulgen<lb ed="#V" n="5" break="no"/>tiis illa legitur modetatio. Praeterea ve tbun
+            <lb ed="#V" n="6"/>illud generale non opus est, vt ad omnes
+            anti<lb ed="#V" n="7" break="no"/>« quos modos acommodeturenam si Papa
+            vel<lb ed="#V" n="8" break="no"/>let indulgentias ad poenitentias iniundas
+            co<lb ed="#V" n="9" break="no"/>arctare, tam facile illud exprimeret, quam
+            di<lb ed="#V" n="10" break="no"/>ce ret, in forma antiqua. Secundo, longe
+            diuer<lb ed="#V" n="11" break="no"/>sa est ratio ptisci temporis, &amp; praesentis: nam
+            <lb ed="#V" n="12"/>olim quia poenitentiae iniungebantur
+            grauis<lb ed="#V" n="13" break="no"/>fimae ad mensuram deligorum si poenitens
+            <lb ed="#V" n="14"/>illas ferre posset, consentaneum erat, vt
+            indul<lb ed="#V" n="15" break="no"/>gentiae non nisi de iniundtis poenitentiis conce
+            <lb ed="#V" n="16"/>derentur. Hac verd tempestate adeo
+            tenucs<lb ed="#V" n="17" break="no"/>imponuntur poenitentiɇ, vt nisi relaxationes
+            <lb ed="#V" n="18"/>fierent earum, quae non sunt impositr, nihil
+            <lb ed="#V" n="19"/>prope modum indulgentiae afferent
+            emolu<lb ed="#V" n="20" break="no"/>menti. Palud. ergo hanc ob rem consulit, vt qui
+            <lb ed="#V" n="21"/>suscepturus est indulgentias prius confiteatur,
+            <lb ed="#V" n="22"/>&amp; graues poeni entias acceptet, vt per
+            indul<lb ed="#V" n="23" break="no"/>gentias ei remittatur purgatorii poena,
+            quam<lb ed="#V" n="24" break="no"/>tum remitteretur si illas impleret. Sed re vera
+            <lb ed="#V" n="25"/>consilium hoc non videtur tanto autore dignum:
+            <lb ed="#V" n="26"/>apparet enim res ludicra co solum animo
+            poe<lb ed="#V" n="27" break="no"/>nitentisrum sibi molem hominem imponere,
+            <lb ed="#V" n="28"/>vt per indulgentias ab illa se exoneret.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e871">
+            <lb ed="#V" n="29"/>Tertio arguitur, quia non satis constat
+            anti<lb ed="#V" n="30" break="no"/>I quitus non fuisse poenitentias impofitas de ne
+            <lb ed="#V" n="31"/>iniunctis: mo in prae allegato cap. cum ex co,
+            <lb ed="#V" n="32"/>contrarium infinuatur: nam duae illic fiunt
+            <lb ed="#V" n="33"/>episcopis prohibitioces: vna, ne
+            indulgentia<lb ed="#V" n="34" break="no"/>eltra annum in dedicatiose templi, vel vltra
+            <lb ed="#V" n="35"/>quadraginta dict m sius commncmorattone
+            lar<lb ed="#V" n="36" break="no"/>gitentut: &amp; altera, vt non concederent, nisi
+            de<lb ed="#V" n="37" break="no"/>i' i inctis: ergo indicium est in vtroque
+            excessis<lb ed="#V" n="38" break="no"/>se: quia ctiam de non iniunctis illas conserebanu
+            <lb ed="#V" n="39"/>quod quidem non docetur lltic nullatenus esse
+            <lb ed="#V" n="40"/>licitum, sed hoc solum fortan, quod concedere
+            <lb ed="#V" n="41"/>de non iniunctis reseruaretur sedi apostolicae.
+            <lb ed="#V" n="42"/>Caiet. ergo postea quasi sux sententiae
+            mode<lb ed="#V" n="43" break="no"/>rator in quaest de indulpentiis. adiecta ad
+            ter<lb ed="#V" n="44" break="no"/>tiam partem, dixit valere indulgentia de nos
+            <lb ed="#V" n="45"/>iniunctie, si id exprimatur in forma. Atamen
+            <lb ed="#V" n="46"/>dicendum potius, illam expressionem non esle
+            <lb ed="#V" n="47"/>necessanam, imo si absolute absque aliqua te
+            <lb ed="#V" n="48"/>strictione ferantur, simpliciter intelliguntur
+            <lb ed="#V" n="49"/>tam de inisdis quam de non miuctis. Id quod
+            <lb ed="#V" n="50"/>« quarto argumento confirmatur authoritate
+            <lb ed="#V" n="51"/>Bonifacii octaui, in extrauag, citata
+            anti<lb ed="#V" n="52" break="no"/>quorum, de poenitentiis &amp; remals io. qui
+            plenis<lb ed="#V" n="53" break="no"/>fimam remissionem peccatorum in anno
+            Iu<lb ed="#V" n="54" break="no"/>bilaei apostolorum limina visitantibus
+            largi<lb ed="#V" n="55" break="no"/>tus est neque vlla est responsio Caietan, quod
+            <lb ed="#V" n="56"/>forsan fecit tanquam doctor, non tanquam
+            <lb ed="#V" n="57"/>pontifex: nam isto modo possemus inualidare
+            <lb ed="#V" n="58"/>omnia rontificum decreta: praesertim cum
+            Cle<lb ed="#V" n="59" break="no"/>mens sex tus eandem plenislimam remissionem
+            <lb ed="#V" n="60"/>fecerit quingencesimo, quoque anno, &amp; Paul.
+            am<lb ed="#V" n="61" break="no"/>pliauit ad. 25- vbi autem plenissima fit
+            remis<lb ed="#V" n="62" break="no"/>lo, non opus est expressione alia.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e948">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Crremonia vero haec anni lubilaei ex vete
+            <lb ed="#V" n="64"/>si lege desumpta est: nam instar
+            quinnuagio<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ta dierum a paschate vsque ad pentecosten,
+            <lb ed="#V" n="66"/>iubebat Deus, vt quilibet quinquage simus an
+            <lb ed="#V" n="67"/>nus esset tanctus, vbi diuenditae passessiones
+            <lb ed="#V" n="68"/>ad suos dominos reuertebantur. Instar ergo
+            <lb ed="#V" n="69"/>illius fiunt nunc remissioncs plenissimae
+            iubi<lb ed="#V" n="70" break="no"/>lai. Sed iam nec expectantur anni
+            quinqua<lb ed="#V" n="71" break="no"/>ginta, neque vigintiquinque, neque vero annus
+            <lb ed="#V" n="72"/>in teger. Nescio e quidem an causarum
+            neocssi<lb ed="#V" n="73" break="no"/>tas id exigat, tamen tanta iubileorum
+            frequen<lb ed="#V" n="74" break="no"/>tia nequit non eorum patere vilipendium.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e979">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Praeter haec fortasse quis percontetur quid
+            <lb ed="#V" n="76"/>sibi velint verba illa, Indulgentia plenaria,
+            ple<lb ed="#V" n="77" break="no"/>nior, &amp; plenissima. Palud. loco citato, quom
+            <lb ed="#V" n="78"/>Adria &amp; Summistae sequuntur, aiunt, &amp;
+            ple<lb ed="#V" n="79" break="no"/>naria indulgentia intelligitur de poenis
+            pecca<lb ed="#V" n="80" break="no"/>torum mortalium remifforum: plenior vero
+            <lb ed="#V" n="81"/>de ipsis vna cum culpis venialium: sed
+            plenil<lb ed="#V" n="82" break="no"/>sima de ab solutione ab omni poena, &amp;
+            venia<lb ed="#V" n="83" break="no"/>li culpa. Est tamen hoc excogitatum commen
+            <lb ed="#V" n="84"/>tum, quod certe nullo nititur fundamento,
+            ne<lb ed="#V" n="85" break="no"/>que dignum est doctore theologo Imo non est s
+            <lb ed="#V" n="86"/>maior indulgentia plenissima; quam
+            plena<lb ed="#V" n="87" break="no"/>ria, sed indulgentiarum concionatores
+            exag<lb ed="#V" n="88" break="no"/>gerationis gratia illam gradationem
+            inuene<lb ed="#V" n="89" break="no"/>runt positiui comparaciui, &amp; superlatiui,
+            intta<lb ed="#V" n="90" break="no"/>illius luridieae saepe, sapius, &amp; sapissime.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1017">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Primum igitur argumentum solut um est, vbi
+            <lb ed="#V" n="92"/>cxplicuimus quomodo intelligantur relaxa¬a
+            <lb ed="#V" n="93"/>uones tot anorum, vel dierum poenitentiae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1027">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod
+            plenisei<lb ed="#V" n="95" break="no"/>ma remissio, vt homo a purgatorio liberetur
+            <lb ed="#V" n="96"/>non debet crebro, sed raro, &amp; grauissimis de
+            <lb ed="#V" n="97"/>causis fieri, ne abusus potestatis dispensandi
+            <lb ed="#V" n="98"/>beneficia Dei praeiudicare eius iustitiae
+            videa<lb ed="#V" n="99" break="no"/>tor. Attamen quando cause legitimz id
+            ex<lb ed="#V" n="100" break="no"/>poscunt, nullum eidem iustitiae praeiudicium
+            <lb ed="#V" n="101"/>hi, quamuis per indulgentias a purgatorio
+            li<lb ed="#V" n="102" break="no"/>beremur. Circa materiam tertu argu. Caie.
+            <lb ed="#V" n="103"/>tanus disputauit sacundam quaestionem in
+            il<lb ed="#V" n="104" break="no"/>lo opusculo viginti vnius quaestio vtrum
+            da<lb ed="#V" n="105" break="no"/>re operam acquirendis indulgentiis sit opus
+            <lb ed="#V" n="106"/>imperfectionis. Sine disputatione tamen
+            re<lb ed="#V" n="107" break="no"/>spondetur primum, indulgentias suscipere non
+            <lb ed="#V" n="108"/>dicit per se imperfectionem, sed perfectionem
+            <lb ed="#V" n="109"/>religionis: quia est vti remediis ecclesiae ad
+            sol<lb ed="#V" n="110" break="no"/>uendas poenas, quas homo debet. Sed
+            mhilo<lb ed="#V" n="111" break="no"/>minus ex genere suo multo perfectius est pez
+            <lb ed="#V" n="112"/>se quemque propruis operibus pro sui de
+            licti<lb ed="#V" n="113" break="no"/>satisfacere: quia tunc magis meretur
+            satisfa<lb ed="#V" n="114" break="no"/>ciendo per se quam si mdulgentias suscipiat,
+            <lb ed="#V" n="115"/>quamuis eas recipere, quia est actus virtutis non
+            <lb ed="#V" n="116"/>careat suo maerito.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1080">
+            <lb ed="#V" n="117"/><milestone ed="#V" unit="p" rend="indent"/> Est tamen lepida quorundam predicatio,
+            <lb ed="#V" n="118"/>qui inter euulgandas indulgentias dicere
+            as<lb ed="#V" n="119" break="no"/>solent, quod sit tantum meritum indulpentiam
+            <lb ed="#V" n="120"/>suscipere soluendo duos argenteos, ad
+            conse<lb ed="#V" n="121" break="no"/>guendas indulgentias. que peregrinantibus
+            <lb ed="#V" n="122"/>Romam, vel Hierosulvmam decretae sunt, acsi
+            <lb ed="#V" n="123"/>homo personaliter iret. Et quod fit tantum
+            meri<lb ed="#V" n="124" break="no"/>tum quam integram eiu nare quadragesimam, &amp;
+            <lb ed="#V" n="125"/>flagellari, &amp;c. Hoc enim certum est, nunquam
+            <lb ed="#V" n="126"/>Pontificem cogitasse quoniam indulgentiae
+            so<lb ed="#V" n="127" break="no"/>lum dantur per viam satisfaction: s: quare
+            Pa<lb ed="#V" n="128" break="no"/>pa potest quidem facere, vt quis per
+            indulgen<pb ed="#V" n="384-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>uias l'beretur a paena purgatorii quae
+            poeniten<lb ed="#V" n="2" break="no"/>tiae respondet: quamuis poenitentia illa esset
+            ie<lb ed="#V" n="3" break="no"/>iunare totum annum, vel ire Hierosolymam.
+            <lb ed="#V" n="4"/>Attamen rationem meriti ipse non potest
+            mu<lb ed="#V" n="5" break="no"/>tare, sed ex ratione rei pensanda est Cum ergo
+            <lb ed="#V" n="6"/>ex natura operis longe magis meritorium sit
+            <lb ed="#V" n="7"/>personaliter lougam facere peregrinationem
+            <lb ed="#V" n="8"/>ad loca sancta, quam duobus argenteis
+            recipe<lb ed="#V" n="9" break="no"/>re indulgentias, quas peregrini in eisdem locis
+            <lb ed="#V" n="10"/>lucrantur, vber orisque sit meriti longa
+            ieiunia<lb ed="#V" n="11" break="no"/>perferre, aut orationes offerre, aut larpas
+            face<lb ed="#V" n="12" break="no"/>re eleemosynas, quam suscipere indulgentias,
+            <lb ed="#V" n="13"/>neutiquam authoritate Pontificis mutari
+            po<lb ed="#V" n="14" break="no"/>test. Sed meritum sumendi indulgentiam
+            auge<lb ed="#V" n="15" break="no"/>tur ex causa, &amp; necessitate ecclesiae. Ad
+            argu<lb ed="#V" n="16" break="no"/>mentum igitur respondetur, quod possunt
+            homi<lb ed="#V" n="17" break="no"/>nes per indulgentias eximere se ab omni
+            ope<lb ed="#V" n="18" break="no"/>re satisfadionis, dummodo alia legis mandata
+            <lb ed="#V" n="19"/>seruent Si tamen inde occasionem sumant, vt
+            <lb ed="#V" n="20"/>remissius se exerceant in operibus meritoriss,
+            <lb ed="#V" n="21"/>illa malignitas non est in indulgentiis, sed in
+            ip<lb ed="#V" n="22" break="no"/>sis. Veruntamen circa hec tandem hoc
+            ma<lb ed="#V" n="23" break="no"/>xime adnotandum est, quod absque comparatione
+            <lb ed="#V" n="24"/>pluris aestimandum est minimum augmentum
+            <lb ed="#V" n="25"/>meriti, &amp; gratiae, quam liberatio a maxima
+            poe<lb ed="#V" n="26" break="no"/>na purgatori. Incompacabiliter, inquam,
+            pre<lb ed="#V" n="27" break="no"/>tiosius est cum maiori merito &amp; gratia existere
+            <lb ed="#V" n="28"/>in purgatorio viginti annis, quam cum
+            mino<lb ed="#V" n="29" break="no"/>ri esse illic vna die, imo sine purgatorio in caelum
+            <lb ed="#V" n="30"/>cuolate. At forsan id quis hic quaerat, quod
+            <lb ed="#V" n="31"/>mihi nonnunquam in mentem venit, vtrum esset
+            con<lb ed="#V" n="32" break="no"/>silium nullam accipere indulgentiam, ea soltem
+            <lb ed="#V" n="33"/>de causa, vt liberetut a poena purgatorii, sed
+            <lb ed="#V" n="34"/>vel per se hominem satis facere, vel eligere
+            poe<lb ed="#V" n="35" break="no"/>nas purgatorii ad iustum perferre. Videtur. H.
+            <lb ed="#V" n="36"/>hoc ex egregio amore Dei procedere: quia
+            ho<lb ed="#V" n="37" break="no"/>mo tanti facit frui Deo in patria, vt praeter
+            il<lb ed="#V" n="38" break="no"/>Iud nihil aliud ab ipso expostulet, sed optet per
+            <lb ed="#V" n="39"/>ferre poenas pro criminibus, quibus cum
+            offen<lb ed="#V" n="40" break="no"/>dit. Certe mihi quandoque, visum est consilium
+            <lb ed="#V" n="41"/>hoc esse. Sed tamen re meditatius pensata,
+            con<lb ed="#V" n="42" break="no"/>trarium censere mihi videor. Enimuero si in
+            poe<lb ed="#V" n="43" break="no"/>nis putgatorii solam poenim sensus
+            contemplare<lb ed="#V" n="44" break="no"/>mur, profecto ingentis excellentisque; esset
+            poeni<lb ed="#V" n="45" break="no"/>tentiae indicium velle cruces illas pro Deo
+            per<lb ed="#V" n="46" break="no"/>peti, quas quis meruit. Si tamen consideretur
+            <lb ed="#V" n="47"/>poena damni, quae est a diuino conspectu
+            re<lb ed="#V" n="48" break="no"/>tardari, multo maiores dilectionis signum est
+            <lb ed="#V" n="49"/>velle hominem ab illo carcere breuissime
+            dis<lb ed="#V" n="50" break="no"/>solui, &amp; esse cum Christo.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3tb4o-Dd1e1221">
+          <head xml:id="ddsliv-a3tb4o-Hd1e1223">Articulus 2</head>
+          <head xml:id="ddsliv-a3tb4o-Hd1e1225" type="question-title">Utrum ad valorem indulgentiarum requiratur iusta et pia causa illas conferendi</head>
+          <p xml:id="ddsliv-a3tb4o-d1e1228">
+            <lb ed="#V" n="51"/>ARTICVLVS. II.
+            <lb ed="#V" n="52"/>Vtrem ad valorem indulgentiarum requiritu iusta
+            <lb ed="#V" n="53"/>&amp; pia causa illas conferendi.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1237">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="initial"/> D maiorem explicationem
+            valo<lb ed="#V" n="55" break="no"/>ris indulgentiarum scire oportet,
+            <lb ed="#V" n="56"/>an causa illas conferendi sit
+            ne<lb ed="#V" n="57" break="no"/>ceslaria. Arguitur ergo a parte
+            <lb ed="#V" n="58"/>negatiua. Indulgentiae, vt dictum
+            <lb ed="#V" n="59"/>est, tantum valent, quantum sonant,
+            <lb ed="#V" n="60"/>alioqui mendacium continerent, &amp; si: autoritas,
+            <lb ed="#V" n="61"/>&amp; fides ecclesiae infringeretur: si autem causa
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>esset necessaria, non semper tantum valerent:
+            <lb ed="#V" n="63"/>quia posset qui indulgent as confert, in
+            aestima<lb ed="#V" n="64" break="no"/>tione causae falli: ergo illa causa non est
+            necessa<lb ed="#V" n="65" break="no"/>ria. Secundo in absolutione sacramentali, quia
+            <lb ed="#V" n="66"/>sacerdos habet potestatem sacramento alligar
+            <lb ed="#V" n="67"/>tam, non potest, vt libuerit, remissionem facere,
+            <lb ed="#V" n="68"/>aut culpae, aut poenae, sed aestimata, &amp; perpensa
+            <lb ed="#V" n="69"/>dispositione, &amp; contritione poenitentis, poiessas
+            <lb ed="#V" n="70"/>autem conferendi indulgentias non est
+            sacra<lb ed="#V" n="71" break="no"/>mentis ligata, quia exercetur extra
+            sacramen<lb ed="#V" n="72" break="no"/>tum, sed fundatur in thesauro ecclesiae, qui est
+            <lb ed="#V" n="73"/>locupletissimus, &amp; indeficiens: ergo pro libito
+            <lb ed="#V" n="74"/>potest Papa virtute illius indulgentias
+            conser<lb ed="#V" n="75" break="no"/>re sine alia causa, vel saltem licet id faciendo
+            <lb ed="#V" n="76"/>peccet, ad minus indulgentia tenebit. Teitio
+            <lb ed="#V" n="77"/>arguitur. Si causa esset conferendi indulgen iis
+            <lb ed="#V" n="78"/>necessaria, illa debet esse spiritualis, &amp; non
+            <lb ed="#V" n="79"/>temporalis, alioqui cum indulgentiarum
+            bene<lb ed="#V" n="80" break="no"/>ficium sit spirituale, simonia committeretur:
+            ta<lb ed="#V" n="81" break="no"/>lis ergo esse videtur dum indulgentiae pro
+            pe<lb ed="#V" n="82" break="no"/>cuniis conceduntur. In conttarsum est, quod
+            <lb ed="#V" n="83"/>collatio indulgentiarum pertinet ad
+            dispensa<lb ed="#V" n="84" break="no"/>tionem thesauri ecclesiae: dispensare autem non i
+            <lb ed="#V" n="85"/>est dissipare, sed iusta de causa bona publica
+            <lb ed="#V" n="86"/>distribuere, iuxta illud raul. 1. Corin. 10.
+            Ha<lb ed="#V" n="87" break="no"/>bentes potestatem in aedificationem, non in
+            de<lb ed="#V" n="88" break="no"/>structionem. De hac quallione duas video
+            <lb ed="#V" n="89"/>opiniones extremas, sed in medio consistit
+            ve<lb ed="#V" n="90" break="no"/>ritas. Vna est opinio Altisiodorem sis, qui primus
+            <lb ed="#V" n="91"/>de indulgentiis inter scholasticos tractauit, Is i
+            <lb ed="#V" n="92"/>enim quaest. 1. de re axationibus septem
+            ad<lb ed="#V" n="93" break="no"/>Itruxit conditiones ad indulgentiarum
+            valo<lb ed="#V" n="94" break="no"/>rem necessauias. Prima, est auchoritas
+            conferen<lb ed="#V" n="95" break="no"/>tis. Secunda, necessitas loci, in cuius
+            fabricam<lb ed="#V" n="96" break="no"/>indulgentiae conceduntur. Tertia, necessitas per!
+            <lb ed="#V" n="97"/>sonae, qui illas recipit, quia aliter satisfacere!
+            <lb ed="#V" n="98"/>non potest, vt ieiunare, aut alias iniunctas poe.
+            <lb ed="#V" n="99"/>nitentias exoluere. Quarta, deuotio fidei, vt
+            cre<lb ed="#V" n="100" break="no"/>dat per indulgentias fieri posse illas
+            relaxatio<lb ed="#V" n="101" break="no"/>nes. Quinta, vt ille, qui recipit, sit in charitate.
+            <lb ed="#V" n="102"/>Sexta, discretio, vt discernat quanta ex patte vel
+            <lb ed="#V" n="103"/>let a satisfactionibus exonerari: nam quo
+            ip<lb ed="#V" n="104" break="no"/>se facere valet, non potest per indulgentias ei
+            <lb ed="#V" n="105"/>relaxari. Et septima, iusta aestimatio, vt
+            secun<lb ed="#V" n="106" break="no"/>dum quod ei dimittitur, ipse recompenset.
+            At<lb ed="#V" n="107" break="no"/>qui hae quidem conditiones, vt Adrian. in quaest.
+            <lb ed="#V" n="108"/>de indulgent, refert in pretio olim fuerunt apud
+            <lb ed="#V" n="109"/>iurisconsultos super capit. Quod autem. de
+            pae<lb ed="#V" n="110" break="no"/>nitenti. &amp; remisti. quorum fuit Innocentius,
+            Ho<lb ed="#V" n="111" break="no"/>stiensis, &amp;c. licet Panormitanus septimam,
+            sci<lb ed="#V" n="112" break="no"/>licet, de iusta aestimatione non approbauerit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1371">
+            <lb ed="#V" n="113"/>At vero S. Thom. loco citato dist. 20. at. 3. his
+            <lb ed="#V" n="114"/>ferme recitatis conditionibus in alterum abiit
+            <lb ed="#V" n="115"/>extremum, nempe nullam prorsus requiri
+            con<lb ed="#V" n="116" break="no"/>ditionem praeter authoritatem conferentis,
+            <lb ed="#V" n="117"/>&amp; charitatem suscipientis. At enim quod si
+            iu<lb ed="#V" n="118" break="no"/>sta aestimatio requireretur, vt tanquam
+            susci<lb ed="#V" n="119" break="no"/>piens recompensaret quanta est indulgentia,
+            <lb ed="#V" n="120"/>tunc non esset re axatio, aut remissio, sed vera
+            <lb ed="#V" n="121"/>commutatio.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1394">
+            Item quia quandoque; visitanti ba
+            <lb ed="#V" n="122"/>silicam conferuntur septem anni indulgentiae,
+            <lb ed="#V" n="123"/>vbi non est iusta aestima io: nam pluris
+            aestima<lb ed="#V" n="124" break="no"/>tur id quod confertur, quam visitandi labor,
+            <lb ed="#V" n="125"/>qui, si propinqua sit ecclesia, perexiguus est. Il
+            <pb ed="#V" n="385-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Ia vero condiuio fidei in hoc sensu est
+            necessa<lb ed="#V" n="2" break="no"/>ria, quod qui atthoritatem relaxationis non
+            <lb ed="#V" n="3"/>crederet esset in peccato haeresis, atque adeo
+            ni<lb ed="#V" n="4" break="no"/>hil ei proficerent indulgentiae: sed tamen qui
+            <lb ed="#V" n="5"/>esset vere Christanus, licet aliquo modo
+            dubi<lb ed="#V" n="6" break="no"/>taret, an indulgentia tantum valeat, quantum
+            <lb ed="#V" n="7"/>sonat: quia dubitat de causa, an fuerit
+            legiti<lb ed="#V" n="8" break="no"/>ma, si tamen faciat quod indulgentia praecipit,
+            <lb ed="#V" n="9"/>fructum eius percipiet. Tertia vero, &amp; quinta
+            <lb ed="#V" n="10"/>conditio, quod requir atut necessitas susci
+            pien<lb ed="#V" n="11" break="no"/>tis, quia non potest per se satisfacere, &amp; couside
+            <lb ed="#V" n="12"/>ratio, vt videat quantam satisfactionem per se
+            <lb ed="#V" n="13"/>facere possit, certe gratis sunt adhibitae. Nam
+            <lb ed="#V" n="14"/>etsi frequens indulgentiarum vsus ob hanc
+            in<lb ed="#V" n="15" break="no"/>ter alias causam fuerit introductus: quod
+            ho<lb ed="#V" n="16" break="no"/>mines non possent satisfacere, lex tamen non
+            <lb ed="#V" n="17"/>respicit casus particulares, sed ca, quae
+            pluri<lb ed="#V" n="18" break="no"/>mum contingunt. Et ideo, quod quispiam
+            <lb ed="#V" n="19"/>per se satisfacere poisit, non obstat
+            quomi<lb ed="#V" n="20" break="no"/>nus indulgentiatum subsidio potiri queat.
+            <lb ed="#V" n="21"/>Idque ex celebri ecclesiae vsu confirmatur,
+            <lb ed="#V" n="22"/>quae illas conditiones non exigit, de quibus
+            <lb ed="#V" n="23"/>latius articulo proximo.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1459">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Conditio autem, quae in dubium reuoeatut,
+            <lb ed="#V" n="25"/>est illa secunda, si requiritur neces siras causae,
+            <lb ed="#V" n="26"/>propter quam dantur indulgentiae: quoniam
+            <lb ed="#V" n="27"/>neque hanc ibidem D. Thom. videtur
+            admit<lb ed="#V" n="28" break="no"/>tere. Interdum enim, inquit, ecclesia maiores
+            <lb ed="#V" n="29"/>indulgentias confert, quam sit illa causa,
+            pro<lb ed="#V" n="30" break="no"/>pter quam conceduntur, vt modo dicebamus.
+            <lb ed="#V" n="31"/>Et ideo ait, quod quantitas effectus inse quitur
+            <lb ed="#V" n="32"/>om quantitatem causae: causa autem, inquit,
+            re<lb ed="#V" n="33" break="no"/>missionis indulgentia rum non est alia, quam
+            <lb ed="#V" n="34"/>abundantia meritorum Christi, quae est
+            suffi<lb ed="#V" n="35" break="no"/>cientissima ad expiandam totamipoenam.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1489">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Quare causa effectiua remissionis non est
+            de<lb ed="#V" n="37" break="no"/>uotio, vel labor, vel pretium recipientis, neque
+            <lb ed="#V" n="38"/>vero illa, pro qua fit indulpentia, vnde non
+            <lb ed="#V" n="39"/>oportet ad aliquam harum proportionare
+            <lb ed="#V" n="40"/>quantitatem indulgentiz, sed ad merita
+            eccle<lb ed="#V" n="41" break="no"/>siae quae semper abundat. Et ideo quaecunque,
+            <lb ed="#V" n="42"/>inquit, causa, adsit, quae in vtilitatem
+            eccle<lb ed="#V" n="43" break="no"/>siae, &amp; honorum Dei vergat, sufficiens est ad
+            <lb ed="#V" n="44"/>indulgentias. Sed ad applicandum thesaurum
+            <lb ed="#V" n="45"/>requiritur authorltas conferentis, &amp; charitas
+            <lb ed="#V" n="46"/>suscipientis, &amp; causae pieras, quibus tribus
+            con<lb ed="#V" n="47" break="no"/>currentibus indulgentiae tantum valent,
+            quan<lb ed="#V" n="48" break="no"/>tum praedicantur. Sunt verba subobscura, &amp;
+            <lb ed="#V" n="49"/>quae multis videntur ambigua.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1523">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Et ideo ad quaestionem quatuor
+            conclusio<lb ed="#V" n="51" break="no"/>nibus respondetur. Prima. Praeter
+            authorita<lb ed="#V" n="52" break="no"/>tem dantis, &amp; charitatem suscipientis,
+            requiri<lb ed="#V" n="53" break="no"/>tur ex parte conferentis causa pia, &amp; iusta
+            con<lb ed="#V" n="54" break="no"/>ferendi, vt indulgentiae valeant. Conclusio est,
+            <lb ed="#V" n="55"/>post citatum Altisiodorensem omnium
+            docto<lb ed="#V" n="56" break="no"/>rum communis in 4. dist. 20. vt Alberti, s.
+            Bo<lb ed="#V" n="57" break="no"/>nauenturae, &amp; Ricardi, &amp; Caie. locis citatis, &amp;
+            <lb ed="#V" n="58"/>Adriani. Et re vera rationes quae se offerunt, pa
+            <lb ed="#V" n="59"/>trinis non indigent. Nam etsi Christus
+            thesau<lb ed="#V" n="60" break="no"/>rum infinitum suum, &amp; sanctorum ecclesiae
+            mi<lb ed="#V" n="61" break="no"/>nistris commiserit, non tamen vt prodige illum
+            <lb ed="#V" n="62"/>effunderent, sed tanquam eius administri
+            di<lb ed="#V" n="63" break="no"/>spensarent: nam vt ait Paulus 1. Corint. 4&amp;9.
+            <lb ed="#V" n="64"/>Non fecit eos, nisi dispensatores mysteriorum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>eius. Prodigalitas autem &amp; essusio bonorum
+            <lb ed="#V" n="66"/>hoc solum ditfert a dispensatione, quod illa fit
+            <lb ed="#V" n="67"/>sine causa, haec vero non nisi pro causa
+            legiti<lb ed="#V" n="68" break="no"/>ma. Occonomus enim qui lme causa bona
+            <lb ed="#V" n="69"/>domini prodigit, distipator est, &amp; dilapidator,
+            <lb ed="#V" n="70"/>sed ille est dispensator: qui, quando, &amp; vbi
+            opor<lb ed="#V" n="71" break="no"/>tet iudicio illa expendit. Secundo quia
+            indul<lb ed="#V" n="72" break="no"/>gentiarum collatio, vt supra diximus, est vera
+            <lb ed="#V" n="73"/>absolutio a peccatis: ergo sicut in lacranfento
+            <lb ed="#V" n="74"/>non potest sacerdos pro suo libito quemquam
+            <lb ed="#V" n="75"/>absoluere a culpu, sed eum duntaxat, quem
+            iu<lb ed="#V" n="76" break="no"/>dicat absolutione dignum, neque vero poenam
+            tem<lb ed="#V" n="77" break="no"/>porale in quancunque mutare, sed aestima a qua
+            <lb ed="#V" n="78"/>luate personae, &amp; circunstantiarum: ita neque
+            <lb ed="#V" n="79"/>extra sacramentum potest'poenas, quae
+            relinquun<lb ed="#V" n="80" break="no"/>tur, pro vt ei libuerit, relaxare, sed pro causa
+            <lb ed="#V" n="81"/>pia, quae in bonum ecclesiae referatur. Tertio.
+            <lb ed="#V" n="82"/>indulgentiarum authores debent illud munus
+            <lb ed="#V" n="83"/>exercere exemplo Dei, cuius sunt ministri:
+            Deu<lb ed="#V" n="84" break="no"/>autem dum culpas remittit, non gratis omnes
+            poe<lb ed="#V" n="85" break="no"/>nas condonaumnam sic est summe misericors, vt
+            <lb ed="#V" n="86"/>sit etiam summe iustus: &amp; ideo reliquit
+            poeniten<lb ed="#V" n="87" break="no"/>tem satisfactionibus temporalibus obnoxium:
+            <lb ed="#V" n="88"/>quas non sine causa remittit: ergo neque eius
+            <lb ed="#V" n="89"/>ministri absque vlla causa ens possunt relaxare.
+            <lb ed="#V" n="90"/>Profecto ratio est vrgentissima: sic enim
+            de<lb ed="#V" n="91" break="no"/>bent ministri satisfactiones Christi, &amp; sanctorum
+            <lb ed="#V" n="92"/>aliis impertiri, vt eius iustitiae nulla irtogetur
+            <lb ed="#V" n="93"/>iniuria: irrogaretur autem si absque vlla prorsus
+            <lb ed="#V" n="94"/>causa virtute eiusdem thesauri homines
+            absolue<lb ed="#V" n="95" break="no"/>rent a peccatorum poenis. Hac enim ratione fa
+            <lb ed="#V" n="96"/>eile purgatorium vacuum relinquerent. Et hoc
+            <lb ed="#V" n="97"/>ipsum significat Apostolus. 2. Co. 2. Ego si quid
+            <lb ed="#V" n="98"/>donaui, propter vos in persona Christi: hoc est,
+            <lb ed="#V" n="99"/>propter vtilitatem ecclesiae vestrae tanquam
+            Chri<lb ed="#V" n="100" break="no"/>sti minister.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1639">
+            At vero vulgo sola charitas
+            ap<lb ed="#V" n="101" break="no"/>parere solet legitima causa: nempe, vt Papa
+            <lb ed="#V" n="102"/>eiusmodi indulgentias propter charitatem, qua
+            <lb ed="#V" n="103"/>prosequitur, tam viuos, quam defunctos,
+            con<lb ed="#V" n="104" break="no"/>ferat: nam illa est ecclesiae vtilitas, vt homines a
+            <lb ed="#V" n="105"/>poenarum reatu absoluti, liberentur a
+            purgato<lb ed="#V" n="106" break="no"/>rio. Est tamen satis vulgaris ratio: nam si illa
+            <lb ed="#V" n="107"/>sufficeret causa, porro Deus sine Papae
+            admini<lb ed="#V" n="108" break="no"/>culo id faceret: nam maiori charitate
+            amico<lb ed="#V" n="109" break="no"/>suos, quam Papa prosequitur. Si ergo illa
+            cha<lb ed="#V" n="110" break="no"/>ritas Deum non mouet quo minus lepes
+            iusti<lb ed="#V" n="111" break="no"/>tiae suae custodiat, re vera eius ministri
+            adstrin<lb ed="#V" n="112" break="no"/>guntur eiusmodi charitatem ratione, &amp; iudicio
+            <lb ed="#V" n="113"/>non nisi pro causa Deo grata exercere. Nam
+            <lb ed="#V" n="114"/>vrilitas illa liberandi a purgatorio non est cau
+            <lb ed="#V" n="115"/>fa, sed effectus, &amp; finis ipsius indulgentiae. Et
+            <lb ed="#V" n="116"/>ideo antequam rndulgentiae conferantur
+            requi<lb ed="#V" n="117" break="no"/>ritur aliqua motrix causa quae vrgcat in
+            bo<lb ed="#V" n="118" break="no"/>num commune ecclesiae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1681">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Quarto arguitur. Maior causa requiritur ad
+            <lb ed="#V" n="120"/>dispensandum thesaurum ecclesiae, qui est
+            com<lb ed="#V" n="121" break="no"/>mune bonum, absoluendumque hominem a
+            <lb ed="#V" n="122"/>iustitiae vinculo, quo iudicio Dei const
+            ringi<lb ed="#V" n="123" break="no"/>tur soluere peccatorum poenas, quam ad
+            di<lb ed="#V" n="124" break="no"/>spensandum in votis, quae ex voluntate
+            vouen<lb ed="#V" n="125" break="no"/>tis ortum habent, sed super his non potest
+            Pa<lb ed="#V" n="126" break="no"/>pa sine causa dispensare: ergo nec
+            indulpen<lb ed="#V" n="127" break="no"/>tias conferre. Ad haec &amp; vsus ipse ecclesiae, &amp;
+            <lb ed="#V" n="128"/>indulgentiatum forma cande nos docent veri
+            <pb ed="#V" n="385-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tatem: quoniam nunquam indulgentiae, nisi vel ad
+            <lb ed="#V" n="2"/>uersus infideles, vel in fabricam alicuius eccle
+            <lb ed="#V" n="3"/>fir, vel in subsidium alicuius hospitalis, aut in
+            <lb ed="#V" n="4"/>aliud hoc genus opus conceduntur, &amp; in
+            for<lb ed="#V" n="5" break="no"/>ma semper adiicitut. Inquantum facultas
+            no<lb ed="#V" n="6" break="no"/>bis concessa se extendit. Dubium autem est,
+            <lb ed="#V" n="7"/>vtrum quaecunque causa ad quantascunque &amp;
+            <lb ed="#V" n="8"/>qualescunque indulgentias conferendas
+            suffi<lb ed="#V" n="9" break="no"/>ciat. Sunt enim nonnulli ex discipulis. S.
+            Tho<lb ed="#V" n="10" break="no"/>mae, qui arbitrantur hanc fuisse eius opinionem,
+            <lb ed="#V" n="11"/>vt causa aliqua requiratur, nihilominus quae
+            <lb ed="#V" n="12"/>cunque ctiam minima quibuscunque
+            indulgen<lb ed="#V" n="13" break="no"/>tiis sufficiat. Sed re vera nulla hoc ratio
+            permit<lb ed="#V" n="14" break="no"/>tit: quoniam causa respectum habere debet ad
+            ef<lb ed="#V" n="15" break="no"/>fectum: ergo si causa ad quascunque indulgentias
+            <lb ed="#V" n="16"/>requiritur: eadem ratione requiritur, &amp;
+            pro<lb ed="#V" n="17" break="no"/>portio ad effectum: vt minoribus indulgentiis
+            <lb ed="#V" n="18"/>minor sufficiat, &amp; maioribus maior sit
+            neces<lb ed="#V" n="19" break="no"/>saria, nam si minoribus minor est iusta, totus
+            <lb ed="#V" n="20"/>excessus maiorum carebit causa. Atque adeo idem
+            <lb ed="#V" n="21"/>erit minores sine vlla causa concedere, quod
+            ma<lb ed="#V" n="22" break="no"/>iores sine illa, quae proportionem habeat.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1759">
+            Por<lb ed="#V" n="23" break="no"/>ro nanque magis prodigus esset qui magna
+            bo<lb ed="#V" n="24" break="no"/>na absque causa proportionabili dispenderet,
+            <lb ed="#V" n="25"/>quam qui parua fine vlla causa. Et confirmatur
+            <lb ed="#V" n="26"/>haec veritas ex. c Cum ex eo. concilii Lateranent.
+            <lb ed="#V" n="27"/>quo inhibentut episcopi maiores conferre
+            in<lb ed="#V" n="28" break="no"/>dulgentias vnius anni in dedicatione templi,
+            <lb ed="#V" n="29"/>&amp; quadraginta dierum in commemoratione eius,
+            <lb ed="#V" n="30"/>vbi secundum proportionem causae
+            permittun<lb ed="#V" n="31" break="no"/>tur indulgentiae. Et certe sic habet ecclesiae
+            le<lb ed="#V" n="32" break="no"/>gitimus vsus, vt grauitatis causae semper
+            ratio<lb ed="#V" n="33" break="no"/>nem habeat. Atqui quemadmodum ex parte
+            <lb ed="#V" n="34"/>couferentis requiritur causa pia: ita ex parte
+            re<lb ed="#V" n="35" break="no"/>cipientis requiritur, vt aliquid faciat in
+            subsi<lb ed="#V" n="36" break="no"/>dium illius causae, quod aliquam proportionem
+            ha<lb ed="#V" n="37" break="no"/>beat ad illius indulgentiae quantitatem. Probatur.
+            <lb ed="#V" n="38"/>Nam illa causa pia requiritur, vt ait Sanctus Thomas ad ap
+            <lb ed="#V" n="39"/>plican dum illum thesaurum huic vel ilh, illa vero
+            <lb ed="#V" n="40"/>applicatio non fit nisi in praemium alicuius
+            abse<lb ed="#V" n="41" break="no"/>quii, quod iste facit: nempe, aut vititare aliquam
+            <lb ed="#V" n="42"/>insignem ecclesiam, quod est in honorem Dei, vel
+            o<lb ed="#V" n="43" break="no"/>rare vel iciunare pro prosperitate ecclesiae, vel
+            <lb ed="#V" n="44"/>aliquod erogare subsidium: ergo si ille, vel
+            ni<lb ed="#V" n="45" break="no"/>hil, quod sit alicuius emolumenti faciet in
+            pro<lb ed="#V" n="46" break="no"/>portione ad illam indulgentiam, certe non
+            vale<lb ed="#V" n="47" break="no"/>bit ei quantum sonat. Nam etsi necessariae
+            es<lb ed="#V" n="48" break="no"/>sent preces pro ecclesiae fide aut
+            incolumita<lb ed="#V" n="49" break="no"/>te, nihilominus concedere indulgentiam
+            plena<lb ed="#V" n="50" break="no"/>riam cuicunque recitanti, Aue Maria, vel Pater
+            <lb ed="#V" n="51"/>noster: profecto nullam henret proportionem,
+            <lb ed="#V" n="52"/>imo quasi pro nihilo fieret illa amplissima
+            re<lb ed="#V" n="53" break="no"/>missio. Est hic tamen animaduertendum, quod
+            <lb ed="#V" n="54"/>non dicimus requiri aequalitatem causae ad
+            in<lb ed="#V" n="55" break="no"/>dulgentiam, sed proportionem: vt si paruae
+            indul<lb ed="#V" n="56" break="no"/>gentiz pro parua causa dantur, maiores non
+            <lb ed="#V" n="57"/>dentur, nisi pro maiori: non tamen, qui sit
+            aequa<lb ed="#V" n="58" break="no"/>litas causae ad effectum. Et haec fuit opinios.
+            <lb ed="#V" n="59"/>Thomae aduersus Altisiodorensem.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1842">
+            Quocirca
+            <lb ed="#V" n="60"/>non est cur S. Thomae imponatur sensisse non
+            <lb ed="#V" n="61"/>requiri causam ad conferendas indulpentias, aut
+            <lb ed="#V" n="62"/>fine uti causa validas esse, cum toties
+            conclu<lb ed="#V" n="63" break="no"/>dat tantum valere indulgentiam, quantum
+            praedi<lb ed="#V" n="64" break="no"/>catur, fi modo adsit cause pietas. sed solum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>voluit contra Altisiodorem sem dicere, duod non
+            <lb ed="#V" n="66"/>requiritur aequalis aestimatio. Et hoc solum est
+            <lb ed="#V" n="67"/>quod eius ratio concludit: videlicet, quod. ecclesia
+            <lb ed="#V" n="68"/>saepe confert maiores indulgentias, quam sint
+            <lb ed="#V" n="69"/>illae causae, quia non ex ipsis. sed ex thelauris
+            ec<lb ed="#V" n="70" break="no"/>clesiae sortiuntur valorem. Aliud enim est vt
+            be<lb ed="#V" n="71" break="no"/>ne ait Adria. quod causa sit sufficiens, &amp; aliud,
+            <lb ed="#V" n="72"/>quod sit aequiualens, Nam si semper
+            requirere<lb ed="#V" n="73" break="no"/>tur causa aequiualens', non esset absolutio, sed
+            <lb ed="#V" n="74"/>vera commutatio: quare nihil faceret authoritas
+            <lb ed="#V" n="75"/>conferentis. Sat ergo est quod sit sufficiens.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1881">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> At vero contemplandum elt verbum Sanct.
+            <lb ed="#V" n="77"/>Thomae quod est omnium doctorum:
+            videli<lb ed="#V" n="78" break="no"/>cet quod indulgentiae debent conferri in
+            vti<lb ed="#V" n="79" break="no"/>litatem ecclesiae, quod intelligitur, in bonum
+            <lb ed="#V" n="80"/>commune eius. Nam cum thesaurus fit
+            bo<lb ed="#V" n="81" break="no"/>num commune, non nisi pro alio bono
+            com<lb ed="#V" n="82" break="no"/>muni dispensari valet. et ita habent
+            omnc<lb ed="#V" n="83" break="no"/>indulgentiae, quae publicitus conferuntur: quia
+            <lb ed="#V" n="84"/>nunquam, vt paulo ante dicebamus,
+            praedican<lb ed="#V" n="85" break="no"/>tur, nisi ingruente aliqua communi ecclesiae
+            ne<lb ed="#V" n="86" break="no"/>cessitate. Dare tamen indulgentias nulla tali
+            <lb ed="#V" n="87"/>imminente causa communi, sed ob causam pat
+            <lb ed="#V" n="88"/>ticularem: nempe, intuitu, &amp; precibus
+            cuiu<lb ed="#V" n="89" break="no"/>spiam personae nobilis. vel propter aliquam suae
+            <lb ed="#V" n="90"/>particularem affectionem ad aliquod sacellum, vel
+            <lb ed="#V" n="91"/>altare, vel certe ad exaltandam suam
+            authorita<lb ed="#V" n="92" break="no"/>tem (vt cum omni obedientia, quae ecclesiae
+            <lb ed="#V" n="93"/>debetur, loquar ) nec res antiqua est, nec
+            syn<lb ed="#V" n="94" break="no"/>ceritatem causae, quae in indulgentiis
+            obseruan<lb ed="#V" n="95" break="no"/>da est, prae se ferre videtur. Quare neque solidim
+            <lb ed="#V" n="96"/>habent valoris cetitudinem: quia non tam in
+            <lb ed="#V" n="97"/>vtilitatem ecclesiae conferuntur, quam ex maera
+            super<lb ed="#V" n="98" break="no"/>plicatione petentium. Contra id ergo, quod
+            <lb ed="#V" n="99"/>modo dicebamus ex parte suscipientis requiri
+            <lb ed="#V" n="100"/>proportionabilem causam, est argum. Solent
+            in<lb ed="#V" n="101" break="no"/>dulgentiae pares conferri in aequalia
+            facienti<lb ed="#V" n="102" break="no"/>bus: ergo non requiritur illa proportio.
+            Con<lb ed="#V" n="103" break="no"/>sueuit, inquam, visitantibus limina apostolorum
+            <lb ed="#V" n="104"/>Petri, &amp; Pauli, aut Iacobi conferri indulgent ia
+            <lb ed="#V" n="105"/>plenaria: &amp; tamen qui prope sunt in vrbe
+            mi<lb ed="#V" n="106" break="no"/>nus laboris patiuntur, quam qui ex Germania
+            il<lb ed="#V" n="107" break="no"/>luc peregrinantur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e1954">
+            Item in dulgentiae
+            bullae<lb ed="#V" n="108" break="no"/>cruciatae aequales conferuntur duos
+            argenteos<lb ed="#V" n="109" break="no"/>crogantibus: &amp; tamen ditissimus, &amp;
+            magna<lb ed="#V" n="110" break="no"/>tum quisque multo minus confrt quam
+            pau<lb ed="#V" n="111" break="no"/>per plebeius. -Respondetur, quod
+            hindulgen<lb ed="#V" n="112" break="no"/>tiae conferrentur priuatim huic. vel illi, ratio
+            <lb ed="#V" n="113"/>postularet, vt aequalitatis laboris, aut pretii
+            ha<lb ed="#V" n="114" break="no"/>beretur respectus. Sed quando dantur per
+            mo<lb ed="#V" n="115" break="no"/>dum legis ratione vifitandi loci, tunc quia lex
+            <lb ed="#V" n="116"/>debet esse aequalis, nulla habetur ratio laboris,
+            <lb ed="#V" n="117"/>aut itineris longitudinis: &amp; idco.
+            propinquio<lb ed="#V" n="118" break="no"/>res. &amp; remotiores eandem assequuntur
+            indulgen<lb ed="#V" n="119" break="no"/>tiam. Quando vero pretium est soluendum,
+            <lb ed="#V" n="120"/>profecto in forma antiqua non aequalis
+            elec<lb ed="#V" n="121" break="no"/>mosyna ab omnibus postulabauir,, sed vt
+            lu<lb ed="#V" n="122" break="no"/>cupletiores ampliorem contribucrent. Iam
+            ve<lb ed="#V" n="123" break="no"/>ro proportio haec cessauit, &amp; ab omnibus
+            aequa<lb ed="#V" n="124" break="no"/>le exigitur, vt sicut de vno visitando loco lex
+            <lb ed="#V" n="125"/>est vna, ita, de vno soluendo nummo. Attamen
+            <lb ed="#V" n="126"/>tantum posset diminui pre tium, venulla esset
+            te<lb ed="#V" n="127" break="no"/>meritas dicere in tali casu non valere
+            indul<lb ed="#V" n="128" break="no"/>gentias quantum sonan
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2002">
+            <pb ed="#V" n="386-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Ex his ergo appendet alia quaestio, vtrum
+            <lb ed="#V" n="2"/>qurcunque causa indulgentiarum a
+            Pontifi<lb ed="#V" n="3" break="no"/>ce constituatur, sit habenda tanquam certa &amp;
+            <lb ed="#V" n="4"/>indubitata. A parte enim affirmatiua facit
+            <lb ed="#V" n="5"/>quod in textu dicebamus: nempe, quod si
+            prae<lb ed="#V" n="6" break="no"/>dicationi, quae authoritate ecclesiae fit,
+            subes<lb ed="#V" n="7" break="no"/>se posset falsum, periret fides, quae ecclesiae
+            de<lb ed="#V" n="8" break="no"/>betur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2027">
+            Respondetur nihilominus tertia
+            conclu<lb ed="#V" n="9" break="no"/>sione, quae est Caietani in quaestionibus
+            indul<lb ed="#V" n="10" break="no"/>gentiarum ad tertiam partem S. Thomae
+            ap<lb ed="#V" n="11" break="no"/>positis, &amp; Adriani, imo quae ex omnibus
+            do<lb ed="#V" n="12" break="no"/>ctoribus colligitur dicentibus causam requiri
+            <lb ed="#V" n="13"/>legitimam. In causis indulgent iarum discernem
+            <lb ed="#V" n="14"/>dis potest error accideres, neque ob id
+            ecclesi<lb ed="#V" n="15" break="no"/>fides infringitur. Fides enim, quae de
+            indulgen<lb ed="#V" n="16" break="no"/>tijs ecclesiae debetur, est in genere, vt articul.
+            <lb ed="#V" n="17"/>praecedenti constitutum est: nempe, quod in
+            <lb ed="#V" n="18"/>ea residet authoritas earum conferendatum,
+            <lb ed="#V" n="19"/>&amp; quod si legitima causa eas contulerit, valent
+            <lb ed="#V" n="20"/>quantum sonant. vt D. Thom. &amp; omnes
+            docto<lb ed="#V" n="21" break="no"/>res aiunt.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2059">
+            At vero quod haec, aut illa
+            indul<lb ed="#V" n="22" break="no"/>gentia ob legitimam causam fuerit concessa,
+            <lb ed="#V" n="23"/>non est catholica fides: quemadmodum licet
+            <lb ed="#V" n="24"/>sit de fide, quod sub speciebus consecratis sit
+            <lb ed="#V" n="25"/>corpus Christi, tamen quod baec, vel illa
+            ho<lb ed="#V" n="26" break="no"/>stia sit consecrata, non est de fide. Quare
+            si<lb ed="#V" n="27" break="no"/>cut Papa audiens confessionem poenitentis
+            po<lb ed="#V" n="28" break="no"/>test ab illo decipi, vt vel eum absoluat, qui
+            ab<lb ed="#V" n="29" break="no"/>solutione non elt dignus, vel minorem
+            poeni<lb ed="#V" n="30" break="no"/>tentiam iniungat, quam ei deberet imponi: ita
+            <lb ed="#V" n="31"/>&amp; in collatione indulgentiarum potest decipi
+            <lb ed="#V" n="32"/>in relationibus, quae ei fiunt, &amp; in causis, quae
+            <lb ed="#V" n="33"/>a petentibus allegantur. Imo, &amp; potest affectu
+            <lb ed="#V" n="34"/>nimium pio moueri, vt in gratiam petentium
+            <lb ed="#V" n="35"/>eis morem gerat. Idem cuenire potest in
+            di<lb ed="#V" n="36" break="no"/>spensationibus votorum, &amp; legum
+            ecclesiasti<lb ed="#V" n="37" break="no"/>carum: vt enim certa fide tenetur, quod
+            pos<lb ed="#V" n="38" break="no"/>sit legitima de causa dispensare, tamen quod
+            <lb ed="#V" n="39"/>haec aut illa dispensatio sit legitima, non est de
+            <lb ed="#V" n="40"/>fide. Praesertim, quod in collatione
+            indulgen<lb ed="#V" n="41" break="no"/>tiarum propterea Papa, &amp; antistites faciliores
+            <lb ed="#V" n="42"/>se exhibent, quod arbitrantur minus periculi
+            <lb ed="#V" n="43"/>subesse etiam si absque legitima causa conferan
+            <lb ed="#V" n="44"/>tur: quia si sunt validae, spiritualis fructus
+            ob<lb ed="#V" n="45" break="no"/>uenit suscipientibus, sin minus, merito saltem
+            <lb ed="#V" n="46"/>suorum laborum, &amp; elecmosynarum non
+            frau<lb ed="#V" n="47" break="no"/>dantur. Sunt tamen haec, hoc distinctionum
+            <lb ed="#V" n="48"/>moderamine temperanda. Aliud enim est
+            quan<lb ed="#V" n="49" break="no"/>tum ad praesumptionem loqui, &amp; aliud quantum
+            <lb ed="#V" n="50"/>ad veritatem. Rursus aliud vbi res manifestum
+            <lb ed="#V" n="51"/>prae se fert errorem, atque aliud vbi error ipse
+            <lb ed="#V" n="52"/>est manifestus. Enimuero vbi error non est
+            ma<lb ed="#V" n="53" break="no"/>nifestus, licet in veritate possit causa non esse
+            le<lb ed="#V" n="54" break="no"/>gitima, debetur tamen hic honor authoritati
+            <lb ed="#V" n="55"/>pontificis, vt sit praesumenda legitima, atque
+            <lb ed="#V" n="56"/>adeo est non decens contra huiusmodi
+            indul<lb ed="#V" n="57" break="no"/>gentias obmurmurare. Secus tamen si talis
+            er<lb ed="#V" n="58" break="no"/>ror esset manifestus: tunc enim potius est
+            reli<lb ed="#V" n="59" break="no"/>gionis officium veritatem docere.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2144">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Nostris enim temporibus vsque adeo piorum!
+            cle<lb ed="#V" n="61" break="no"/>mentia erga animas, quae in purgatorio
+            cru<lb ed="#V" n="62" break="no"/>ciantur, succreuit, vt importunis supplicationi
+            <lb ed="#V" n="63"/>bus a summo pontifice concessio fuerit
+            extor<lb ed="#V" n="64" break="no"/>aa, vt qui tangendo quendam bencdictum
+            cal<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>culum, Aue Maria, vel Pater noster, recitaret,
+            <lb ed="#V" n="66"/>animam inde, quantocunque tempore
+            crucia<lb ed="#V" n="67" break="no"/>ri deberet, eriperet, vt protinus libera
+            euola<lb ed="#V" n="68" break="no"/>ret. Hanc ego non dicam piam fraudem,
+            qui<lb ed="#V" n="69" break="no"/>haereticorum verbum est, sed tamen citra
+            reli<lb ed="#V" n="70" break="no"/>gionis iniuriam posset hoc populo dissuaderi,
+            <lb ed="#V" n="71"/>Primum, quia hic nulla interest causa pia in
+            <lb ed="#V" n="72"/>communem vtilitatem ecclesiae: nam pius
+            affe<lb ed="#V" n="73" break="no"/>ctus in defundos non reputatur causa, vt
+            dixi<lb ed="#V" n="74" break="no"/>mus. Illa caim ratione Deus per se animas
+            om<lb ed="#V" n="75" break="no"/>nes inde liberaret.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2183">
+            Secundo, quia neque ex
+            par<lb ed="#V" n="76" break="no"/>te facientis quod indulgentia iubet, aliquid prae
+            <lb ed="#V" n="77"/>statur, quod ad tam ingentem effectum vllius
+            <lb ed="#V" n="78"/>sit momenti. Quid enim refert dicere, Pater no
+            <lb ed="#V" n="79"/>sler, vt anima a tam immodicis tormentis
+            erua<lb ed="#V" n="80" break="no"/>tur? Profecto dirae crudelitatis argueretur
+            <lb ed="#V" n="81"/>Deus, si animam tribus annis tam atrociter com
+            <lb ed="#V" n="82"/>torqueret, cuius tamen liberatio ex vno, Patet
+            <lb ed="#V" n="83"/>noster, penderet, &amp; caleuli tactu. Praesertim, quod
+            <lb ed="#V" n="84"/>papa, non potest defunctis indulgentias
+            con<lb ed="#V" n="85" break="no"/>terre per modum absolutionis, vt viuis, sed per
+            <lb ed="#V" n="86"/>modum suffragij. Et ideo mirabile est quod per
+            <lb ed="#V" n="87"/>vnum, Pater noster, thesaurum ecclesiae, tam in
+            <lb ed="#V" n="88"/>signis effectus applicetur. Praeterquam quod illa
+            <lb ed="#V" n="89"/>oratio plurimum ab iis, qui sunt in peccato
+            <lb ed="#V" n="90"/>mortali, quae ideo apud Deum nullius valoris
+            <lb ed="#V" n="91"/>est, concestit papa quantum concedere potuit,
+            <lb ed="#V" n="92"/>sed non est credendum credidisse suam
+            conces<lb ed="#V" n="93" break="no"/>sionem tanti esse, quanti supplicatores valere
+            <lb ed="#V" n="94"/>putabant.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2227">
+            Atqui si sub hac populari opinione,
+            <lb ed="#V" n="95"/>nihil aliud nocumenti lateret, quod quam forte po
+            <lb ed="#V" n="96"/>lum fallit, nullum esset periculum illam selinque
+            <lb ed="#V" n="97"/>re propter imaginem religionis, quam habet.
+            <lb ed="#V" n="98"/>sed tamen illi, qui illam crederent, metus
+            pur<lb ed="#V" n="99" break="no"/>gatorii radicitus euelleretur. Id enim quod
+            prae<lb ed="#V" n="100" break="no"/>ter infernum homines a peccato arcet, est
+            pur<lb ed="#V" n="101" break="no"/>gatorium, &amp; tamen si tam facile euaderetur,
+            nul<lb ed="#V" n="102" break="no"/>lum posset ingener are metum. Vnde Adri. ipse,
+            <lb ed="#V" n="103"/>qui Papa suit, non fuit veritus dicere in citata
+            <lb ed="#V" n="104"/>q. de clauibus, quod cum praelatus pro exilii causa
+            <lb ed="#V" n="105"/>puta, omnibus contribuentibus vnum stuferum
+            <lb ed="#V" n="106"/>dat plenam omnium peccatorum remistonem, dis
+            <lb ed="#V" n="107"/>sipatio est, &amp; non dispensatio indulgentiarum: &amp;
+            <lb ed="#V" n="108"/>tenet solum pro ea parte, in qua rationabilis
+            fue<lb ed="#V" n="109" break="no"/>rit. Contra haec tandem, vt rem
+            absolua<lb ed="#V" n="110" break="no"/>mus, arguitur. Esto sit ad conferendas
+            indulgen<lb ed="#V" n="111" break="no"/>tias causa legitima necessaria, inde tamen solum
+            <lb ed="#V" n="112"/>consequitur, quod si Papa absque illa
+            indulgen<lb ed="#V" n="113" break="no"/>tias contulerit, peccauit, quia indigne munere
+            <lb ed="#V" n="114"/>suo fungitur. non tamen inde infertur quod
+            indul<lb ed="#V" n="115" break="no"/>gentiae non sint validae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2275">
+            Nam etsi absque causa
+            <lb ed="#V" n="116"/>dispenset in matrimonio inter aftines
+            contra<lb ed="#V" n="117" break="no"/>hendo, vel beneficio indigno conferat, licet
+            pec<lb ed="#V" n="118" break="no"/>carum committat, factum tamen tenet. S. Tho.
+            <lb ed="#V" n="119"/>loco citato quaestiunc. 2. in solutione ad
+            pri<lb ed="#V" n="120" break="no"/>mum, ait, quod si quis inordinate per
+            indulgen<lb ed="#V" n="121" break="no"/>tias poenas remittat, ita quod homines quasi pro
+            <lb ed="#V" n="122"/>nihilo ab operibus poenitentiae reuocentur,
+            con<lb ed="#V" n="123" break="no"/>ferens quidem peccat, nihilominus suscipiens
+            <lb ed="#V" n="124"/>plenam indulgentiam consequitur. Vnde docere
+            vi<lb ed="#V" n="125" break="no"/>detur, quod iudulgentiae sine causa collatae valeant,
+            <lb ed="#V" n="126"/>Quidam tamen Thomillz, vt diximus in
+            vet<lb ed="#V" n="127" break="no"/>bo, quasi pro nihilo, intelligunt, quod dummodo
+            <lb ed="#V" n="128"/>vlla sit causa, licet minime, quantiscunque indul
+            <pb ed="#V" n="386-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>gentiis sufficit. Attamen communionis
+            do<lb ed="#V" n="2" break="no"/>ctorum sententia est in contrarium: &amp; ideo ad
+            <lb ed="#V" n="3"/>hibetur quarta conclusio, quod sine
+            proportiona<lb ed="#V" n="4" break="no"/>bili causa non valent, quantum sonant. Est
+            ta<lb ed="#V" n="5" break="no"/>men distinguendum: nam in bullis cruciatae non
+            <lb ed="#V" n="6"/>solum induleentiae, quae hoc nomine proprie
+            ap<lb ed="#V" n="7" break="no"/>pellantur, verum, &amp; alia priuilegia conceduntur, vt
+            <lb ed="#V" n="8"/>ouorum esus &amp; lacticiniorum in diebus alias
+            <lb ed="#V" n="9"/>prohibitis, &amp; confestionalia, vt quisque possit
+            con<lb ed="#V" n="10" break="no"/>fessorem elipere, &amp; quod plene absoluatur. Et
+            <lb ed="#V" n="11"/>haec quamuis absque vlla causa concederentur,
+            <lb ed="#V" n="12"/>etam si Papa peccaret, nihilominus sunt
+            vali<lb ed="#V" n="13" break="no"/>dae, quia sunt dispensationes iuris positiui. Sed
+            <lb ed="#V" n="14"/>conclusio statuitur de indulgentiis: hoc est de
+            <lb ed="#V" n="15"/>remistionibus poenarum, quae sunt, vel
+            satisfa<lb ed="#V" n="16" break="no"/>ctionibus, vel in purgatorio soluendae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2345">
+            Vnde Ca
+            <lb ed="#V" n="17"/>ieta. in q. citata adiecta ad tertiam partem,
+            di<lb ed="#V" n="18" break="no"/>de bonis, quae Papae dispentationi subduntur.
+            <lb ed="#V" n="19"/>Nam licet in omni dispensatione requiratur
+            cau<lb ed="#V" n="20" break="no"/>sa, in aliquibus tamen, licet defectu causae
+            pec<lb ed="#V" n="21" break="no"/>catum committatur, nihilominus factum teneo.
+            <lb ed="#V" n="22"/>In aliis vero irrita est dispensatio &amp; nulla. Et
+            <lb ed="#V" n="23"/>quanquam plura ipse verba immisceat, tamen
+            quan<lb ed="#V" n="24" break="no"/>do dispensatio fit in iure humano res est clara,
+            <lb ed="#V" n="25"/>vt si dispenset Papa in contrahendo
+            matrimo<lb ed="#V" n="26" break="no"/>nio in tertio, vel quarto gradu, vel in ieiun io
+            <lb ed="#V" n="27"/>ecclesiastico, dispensatio, etiam sine causa tenet:
+            <lb ed="#V" n="28"/>quia haec sunt iure humano prohibita. Sed
+            quan<lb ed="#V" n="29" break="no"/>do res est iure diuino, maius est dubium. Et vt
+            <lb ed="#V" n="30"/>alia relinquamus, quae non sunt ad
+            proposi<lb ed="#V" n="31" break="no"/>tum, vt si dispensaret quod pater contraheret cum
+            <lb ed="#V" n="32"/>filia, de quo in materia matrimonii
+            diceba<lb ed="#V" n="33" break="no"/>mus, subdit Caietan, aliud exemplum, quod
+            <lb ed="#V" n="34"/>etiam si beneficium conferat indigno,
+            quan<lb ed="#V" n="35" break="no"/>uis ius diuinum sit vt conferat digno, licet
+            Pa<lb ed="#V" n="36" break="no"/>pa peccet, nihilominus collatio tenet. Videtur
+            <lb ed="#V" n="37"/>ergo idem de induloentus censendum. Sed est
+            <lb ed="#V" n="38"/>tamen discrimen, quod aliud est commissam essc
+            <lb ed="#V" n="39"/>alicui dispensationen sub praecepto, vt sic
+            fa<lb ed="#V" n="40" break="no"/>ciat, &amp; aliud sub restrictione, vt aliter factum
+            <lb ed="#V" n="41"/>uon teneat. Praecipitur enim, ure diuino
+            prae<lb ed="#V" n="42" break="no"/>lato, vt beneficium non nisi digno conferat,
+            <lb ed="#V" n="43"/>quia hoc ius etiam naturae iubet, non tamen sic
+            <lb ed="#V" n="44"/>restricte, vt collatio aliter facta non teneat. Et
+            <lb ed="#V" n="45"/>ratio est qua beneficium non est bonum
+            commu<lb ed="#V" n="46" break="no"/>ne, sed particulare stipendium huius ecclesiae pro
+            <lb ed="#V" n="47"/>hoc seruitio: &amp; ideo postd hic instituitur sactum
+            <lb ed="#V" n="48"/>tenet. Alioqui omnes ecclesiasticae hierarchiae,
+            <lb ed="#V" n="49"/>&amp; inrisdidiones essent in ambiguo: quare
+            om<lb ed="#V" n="50" break="no"/>nes essent dubii, an vere absoluantur a suis quos
+            <lb ed="#V" n="51"/>putant, praelatis. Quemadmodum licetius
+            diui<lb ed="#V" n="52" break="no"/>num, &amp; naturale sit, vt patri, &amp; extraneo in ex
+            <lb ed="#V" n="53"/>tre ma aut graui necessitate existentibus,
+            po<lb ed="#V" n="54" break="no"/>tius patri, quam alieno succurratur, nih
+            lomi<lb ed="#V" n="55" break="no"/>nus si peruerso ordine subuentio fiat extraneo,
+            <lb ed="#V" n="56"/>donatio tenet.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2435">
+            At vero in dispensationibus
+            uo<lb ed="#V" n="57" break="no"/>torum secus res habet: nam postquam ille qui
+            vo<lb ed="#V" n="58" break="no"/>uit iam est iure diuino obligatus Deo, sic
+            dispem<lb ed="#V" n="59" break="no"/>fatio yotorum simplicium est commissa Papae,
+            <lb ed="#V" n="60"/>vt nisi legitima causa fiat, dispensatio non
+            te<lb ed="#V" n="61" break="no"/>net, vt ex. ca. 1. de voto, &amp; vo. red dem. colligitur:
+            <lb ed="#V" n="62"/>quia peus quod sibi debetur sine causa non re
+            <lb ed="#V" n="63"/>mittit, quamuis vbi manisesles error non inter
+            <lb ed="#V" n="64"/>uenit, praesumatur causa legitima. Pari ergo
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>modo in indulgentiis, si considerentur
+            quate<lb ed="#V" n="66" break="no"/>nus sunt absolutiones, &amp; remissiones poenarum,
+            <lb ed="#V" n="67"/>quarum homo est neo debitor, si sine causa fiant,
+            <lb ed="#V" n="68"/>peus non approbat: sicuti neque absolutionem
+            <lb ed="#V" n="69"/>sacramentalem, quae claue errante fieret,
+            habe<lb ed="#V" n="70" break="no"/>ret ratam.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2470">
+            Quod si considerentur quatenus
+            di<lb ed="#V" n="71" break="no"/>spensationes &amp; distributiones communis
+            the<lb ed="#V" n="72" break="no"/>sauri ecclesiae, idem sequitur: quoniam si
+            oecono<lb ed="#V" n="73" break="no"/>mus sine rausa bona domini dilapidaret ca
+            pro<lb ed="#V" n="74" break="no"/>digendo, donatio non teneret. Adde, quod neque
+            <lb ed="#V" n="75"/>Christus, neque sancti qui bona sua in illum
+            thesau<lb ed="#V" n="76" break="no"/>rum contulerunt, talem habuerunt inten tione
+            <lb ed="#V" n="77"/>vt sine causa dispergerentur sua bona. Et eade
+            <lb ed="#V" n="78"/>ratione nec dispensatio in votis, vel iuramentis
+            <lb ed="#V" n="79"/>per priuilegia indulgentiarum fieri potest, nisi
+            <lb ed="#V" n="80"/>causa sit, vel praesumatur legitima. Et
+            confirma<lb ed="#V" n="81" break="no"/>tur haec veritas: quia si Papa bona ecclesiae te
+            <lb ed="#V" n="82"/>poralia dilapidaret, illa absque causa profunden
+            <lb ed="#V" n="83"/>do, adeo donatio esset iniqua, vt non teneret:
+            <lb ed="#V" n="84"/>ergo neque tenet distributio thesauri spiritualis,
+            <lb ed="#V" n="85"/>quae sine causa fit. Sunt qui contendant
+            conse<lb ed="#V" n="86" break="no"/>quentiam infirmare, eo quod per alienationem
+            bo<lb ed="#V" n="87" break="no"/>norum temporalium ecclesia minus habet quam
+            <lb ed="#V" n="88"/>antea, sed per largitionem spiritualium non
+            <lb ed="#V" n="89"/>habet minus. Et tamen Caietanus bene islos
+            re<lb ed="#V" n="90" break="no"/>darguit, propterea quod hoc discrimen est
+            ac<lb ed="#V" n="91" break="no"/>cidentarium: quare non est habendus oculus
+            <lb ed="#V" n="92"/>nisi ad naturam ipsam distributionis, quae si
+            <lb ed="#V" n="93"/>sit sine causa, iniquior est in spiritualibus, quam
+            <lb ed="#V" n="94"/>in temporalibus. Et tandem confirmatur
+            po<lb ed="#V" n="95" break="no"/>stremo. Si enim indulgentiae nulla de causa
+            con<lb ed="#V" n="96" break="no"/>cessae, essent validae, sequeretur quod quamuis
+            <lb ed="#V" n="97"/>ob iniquam causam concederentur, videlicet,
+            <lb ed="#V" n="98"/>ob spectaculum ludorum, qui fiunt in theatro,
+            <lb ed="#V" n="99"/>licet Papa peccaret, nihilominus tenerent:
+            si<lb ed="#V" n="100" break="no"/>cuti si Pontifex bona sua propria, quae in suo
+            <lb ed="#V" n="101"/>sunt arbitrio, illam ob causam poneret: quod
+            <lb ed="#V" n="102"/>nomen concedere auderet. Sed vt p. Thom.
+            re<lb ed="#V" n="103" break="no"/>spondeamus, negati non potest, quin ambigue.
+            <lb ed="#V" n="104"/>fuerit locutus: nam prius dixit indulgentiam
+            <lb ed="#V" n="105"/>valere quantum sonat, si sit authoritas in
+            con<lb ed="#V" n="106" break="no"/>serente, &amp; charitas in suscipiente, &amp; pietas in
+            <lb ed="#V" n="107"/>causa: vbi cum causam aequiparauerit
+            auto<lb ed="#V" n="108" break="no"/>ritati conferentis, &amp; charitati suscipientis, &amp;
+            si<lb ed="#V" n="109" break="no"/>ne his duabus indulgentia non valeat, sentire
+            <lb ed="#V" n="110"/>visus est quod neque sine causa legitima valeat.
+            <lb ed="#V" n="111"/>Postea vero dixit alia citata verba, forsan
+            ma<lb ed="#V" n="112" break="no"/>gis vulgarem opinionem secutus, vt
+            quando<lb ed="#V" n="113" break="no"/>que solebat in quarto, quam propriam decernens,;
+            <lb ed="#V" n="114"/>vt faciebat in summa. Nam profecto si de
+            ca<lb ed="#V" n="115" break="no"/>su proxime recitato fuisset interrogatus:
+            vide<lb ed="#V" n="116" break="no"/>licer, an pro vno Pater noster, redimeretur
+            <lb ed="#V" n="117"/>anima a purgatorio, nunquam id affirmasset..
+            <lb ed="#V" n="118"/>Quamuis glo. Adriani non est mala, scilicet, o
+            <lb ed="#V" n="119"/>cum dixerit, indulgentias indiserete
+            concec<lb ed="#V" n="120" break="no"/>sas esse validas, non intellexit indiscretas, idest,
+            <lb ed="#V" n="121"/>sine proportionabili causa collatas, cum
+            infe<lb ed="#V" n="122" break="no"/>rius in solutione quinti dicat, quod collatio in
+            <lb ed="#V" n="123"/>dulgentrarum non valeat sine causa legitima,
+            <lb ed="#V" n="124"/>sed ndiscrere: id est, nimium frequenter. Nam
+            <lb ed="#V" n="125"/>ctiam si causae occurrant, non debent esse
+            fre<lb ed="#V" n="126" break="no"/>quentes vt religio satisfaciendi pereat. Quod
+            <lb ed="#V" n="127"/>pro nostris hisce temporibus adaotandum est.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2596">
+            <lb ed="#V" n="128"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguat quis forsan, sequeretur ex iis, que
+            <pb ed="#V" n="387-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>didta sunt, quod si indulgentia ex aliqua causa
+            con<lb ed="#V" n="2" break="no"/>feratur, non tamen proportionabili secundum
+            <lb ed="#V" n="3"/>quantitatem indulgentiae, nihil prorsus illa
+            <lb ed="#V" n="4"/>valeret: nam quod sine causa legitima sit,
+            irri<lb ed="#V" n="5" break="no"/>tum est, &amp; cassum. Negatur contequentia: nam
+            <lb ed="#V" n="6"/>esto causa non sit legitima, vt indulgentia
+            tan<lb ed="#V" n="7" break="no"/>tum valeat, quantum sonat, nihilominus
+            nul<lb ed="#V" n="8" break="no"/>la est ratio, cur non valeat secundum
+            propor<lb ed="#V" n="9" break="no"/>tionem causae. Vt si causa sit legitima, vt
+            conse<lb ed="#V" n="10" break="no"/>rantur quadrasinta dies indulgentiae, vt per
+            <lb ed="#V" n="11"/>mittitur in cap. Cum ex eo. in
+            commemoratio<lb ed="#V" n="12" break="no"/>ne dedicationis templi, &amp; conferatur annus
+            sal<lb ed="#V" n="13" break="no"/>tem indulgentia valebit pro ratione
+            quadra<lb ed="#V" n="14" break="no"/>ginta dierum.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2636">
+            Ad primum igitur argu
+            re<lb ed="#V" n="15" break="no"/>ipondetut, quod indulgentias tantum valere,
+            quan<lb ed="#V" n="16" break="no"/>tum sonant, semper intelligi debet sub
+            condi<lb ed="#V" n="17" break="no"/>tione, si causa ad sit legitima. Est enim sensus,
+            <lb ed="#V" n="18"/>quod in ecclesia est autoutas conferendi
+            quascun<lb ed="#V" n="19" break="no"/>que indulgentias habentes effectum: quem pro
+            <lb ed="#V" n="20"/>i mittunt. Quod autem deceptio in aestum atione
+            <lb ed="#V" n="21"/>n causae contingatthoe non prouenit ex
+            autho<lb ed="#V" n="22" break="no"/>a ritate ecclesiae, sed ex causis particularibus: &amp;
+            <lb ed="#V" n="23"/>ideo propter hoc non infringitur authoritas
+            <lb ed="#V" n="24"/>ecclesiae in communi. Secus si ceclesia
+            determi<lb ed="#V" n="25" break="no"/>naret authoritate publica tanquam de fide hanc
+            <lb ed="#V" n="26"/>esse causam ligitimam: hoc autem nunquam
+            <lb ed="#V" n="27"/>1. faciet: nisi vere sit legitima. Exemplum est in
+            <lb ed="#V" n="28"/>absolutione sacramentali: haud enim in
+            gene<lb ed="#V" n="29" break="no"/>re negare fas est, quin absolutio sacerdous,
+            tan<lb ed="#V" n="30" break="no"/>tum valeat, quantum sonat, &amp; tamen su
+            bintel<lb ed="#V" n="31" break="no"/>ligitur, si clauis non errauerit. Veruntamen
+            <lb ed="#V" n="32"/>vt cum omni reuerentia loquamur, negari non
+            <lb ed="#V" n="33"/>potest, quin indulgentiarum nimia frequentia,
+            <lb ed="#V" n="34"/>maxime in tanta copia, vt passim concedatur
+            <lb ed="#V" n="35"/>indulgentia plenaria, &amp; redemptio animarum a
+            <lb ed="#V" n="36"/>purgatorio nisi causae sint manifestae, non
+            po<lb ed="#V" n="37" break="no"/>telt non decorem huius autoritatis aliqua ex
+            <lb ed="#V" n="38"/>parte obfuscare.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2691">
+            Ad secundum respondetur,
+            <lb ed="#V" n="39"/>quod etsi potestas conferendi indulgentias non sit
+            <lb ed="#V" n="40"/>oalligata sacramento, quia fit sine illo,
+            nihilomi<lb ed="#V" n="41" break="no"/>nus non est vsqueadeo libera, quin sit legitimae
+            <lb ed="#V" n="42"/>causae subdita, quae vt dictum est, in bonum com
+            <lb ed="#V" n="43"/>3. mune referatur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2704">
+            Ad tertium respondetur, quod
+            <lb ed="#V" n="44"/>causa, propter quam indulgentiae
+            concedun<lb ed="#V" n="45" break="no"/>tur, debet esse spiritualis, &amp; pia, vt religio,
+            qu<lb ed="#V" n="46" break="no"/>templorum fabrica, aut visitatione augetur, &amp;
+            <lb ed="#V" n="47"/>pax ecclesiae, quae Turcarum
+            propulsatione<lb ed="#V" n="48" break="no"/>protegitur. Aut licent appareat temporalis, vt
+            <lb ed="#V" n="49"/>structio pontis, aut viatum apertio, satis est illud
+            <lb ed="#V" n="50"/>esse bonum reipublicae, inquam religio colitur.
+            <lb ed="#V" n="51"/>Pecunia autem quae a suscipientibus
+            eroga<lb ed="#V" n="52" break="no"/>tur non habet rationem pretii, quasi sit
+            indul<lb ed="#V" n="53" break="no"/>gentiatium coemptio, sed est subsidiatia
+            elee<lb ed="#V" n="54" break="no"/>mosyna illi operi seruiens: sicut neque
+            eleemo<lb ed="#V" n="55" break="no"/>syna, quae sacerdoti offertur, pretium est
+            mis<lb ed="#V" n="56" break="no"/>12, sed sacerdotis alimentum. Haec autem
+            eate<lb ed="#V" n="57" break="no"/>nus vera sunt, vt tamen formae promulgandi
+            <lb ed="#V" n="58"/>indulgentias modus sit adhibendus, ne ansam
+            <lb ed="#V" n="59"/>haereticis offeramus illas blasphemandi: ne
+            sci<lb ed="#V" n="60" break="no"/>licet figuram pouius compulsionis, habeat, qui
+            <lb ed="#V" n="61"/>praedicationis: eleemosy na enim vltro oblata
+            <lb ed="#V" n="62"/>est quae Deo placet: nam hilarem datorem dis.
+            <lb ed="#V" n="63"/>gu Deus
+          </p>
+        </div>
+        <div xml:id="ddsliv-a3tb4o-Dd1e2752">
+          <head xml:id="ddsliv-a3tb4o-Hd1e2754">Articulus 3</head>
+          <head xml:id="ddsliv-a3tb4o-Hd1e2756" type="question-title">Utrum indulgentiae illis etiam valeant qui sunt in peccato mortali</head>
+          <p xml:id="ddsliv-a3tb4o-d1e2759">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="64"/>ARTICVLVS. III.
+            <lb ed="#V" n="65"/>vtrum indalgemia illis etiam v alcant,
+            <lb ed="#V" n="66"/>qui sunt in peccato mortali.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2770">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="initial"/> Lia deinde consideratio
+            sequi<lb ed="#V" n="68" break="no"/>tur de ijs, quibus indulgentiae
+            <lb ed="#V" n="69"/>prosunt. Et arguitur, quod illis
+            <lb ed="#V" n="70"/>etiam posint, qui sunt i
+            pec<lb ed="#V" n="71" break="no"/>cato mortali. Nam ille, qui e
+            <lb ed="#V" n="72"/>in gratia, potest existenti in
+            <lb ed="#V" n="73"/>pecento mortal gratiam de
+            con<lb ed="#V" n="74" break="no"/>gruo mereri, vide licet,
+            meren<lb ed="#V" n="75" break="no"/>do illi bonum motum in Deum, vt Stephanus
+            <lb ed="#V" n="76"/>Paulo, sed indulgentiae sontiuntur effectum ex
+            <lb ed="#V" n="77"/>meritis Christi &amp; sanctorum: etgo etiam si
+            exi<lb ed="#V" n="78" break="no"/>stenubus in peccato mortali applicent proderunt.
+            <lb ed="#V" n="79"/>Secundo. Ei qui magis indiget, ma or est mi
+            <lb ed="#V" n="80"/>scricordia exh benda: qui autem etc in
+            pecca<lb ed="#V" n="81" break="no"/>to mor ali, in matori est indigentia: ergo ei sunt
+            <lb ed="#V" n="82"/>potius indulgentiae impendendae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2808">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod membrum mortuum
+            <lb ed="#V" n="84"/>nullum suscipit viuentis corporis influxum: qui
+            <lb ed="#V" n="85"/>autem in peccato mortali existit, membrum met
+            <lb ed="#V" n="86"/>tuum est: nullum ergo influxum meritorum
+            <lb ed="#V" n="87"/>Christi &amp; sanctorum, qui per indulgent as
+            com<lb ed="#V" n="88" break="no"/>municatur, suscipit. Quastio haec licet de
+            <lb ed="#V" n="89"/>existentibus in peccato solum interroget, tame!
+            <lb ed="#V" n="90"/>habet duo membra? scilicet, vtrum ad suic. -.
+            <lb ed="#V" n="91"/>piendas indulgentias requiratur gratia, &amp;
+            v<lb ed="#V" n="92" break="no"/>trum praeter ipsam requiratur aliquid aliud.
+            <lb ed="#V" n="93"/>Et ideo ad quaestionem respondetur per tres
+            <lb ed="#V" n="94"/>conclusiones. Hanc tamen dist nctiontm priut
+            <lb ed="#V" n="95"/>oportet notare, quod indulgentiarum formae
+            <lb ed="#V" n="96"/>possunt bifariam exprimi. ¶ Quandoque enim
+            <lb ed="#V" n="97"/>indulgentia non habet amplius, quam quod
+            <lb ed="#V" n="98"/>qui hanc susceperit bullam, eo ipso talem, aut
+            <lb ed="#V" n="99"/>talem indulgentiam consequatur, nempe,
+            vir<lb ed="#V" n="100" break="no"/>tute eleemotynae, quam tribuit dum bullam
+            <lb ed="#V" n="101"/>suscipit. Solet etiam sic ex primi forma. vt qui
+            <lb ed="#V" n="102"/>talem susceperit bullam visitando postea
+            ta<lb ed="#V" n="103" break="no"/>lia altaria, vel dicendo tales orationes, vel con
+            <lb ed="#V" n="104"/>serendo talem eleemosynam, tales, aut tales
+            con<lb ed="#V" n="105" break="no"/>sequatur indulgentias. Distinctio est Caietani
+            <lb ed="#V" n="106"/>in illa quaest. de suscipientibus indulgentias,
+            <lb ed="#V" n="107"/>post tertiam partem. Et in priori casu ait, idem
+            <lb ed="#V" n="108"/>esse tempus operis: nempe, suscipiendi
+            indul<lb ed="#V" n="109" break="no"/>gentiam, &amp; tempus percipiendi fructum
+            ea<lb ed="#V" n="110" break="no"/>rum. Et in posteriori vnum esse tempus
+            susci<lb ed="#V" n="111" break="no"/>piendi, &amp; aliud esse tempus percipiendi
+            tru<lb ed="#V" n="112" break="no"/>ctum. Sit ergo prima conclusio.
+            Existenti<lb ed="#V" n="113" break="no"/>bus in peccato mortali nihil indulgentiae
+            pro<lb ed="#V" n="114" break="no"/>sunt: boc est, si tempore percipiendi fructum
+            <lb ed="#V" n="115"/>existaz homo in peccato mortali.
+            Conclu<lb ed="#V" n="116" break="no"/>sio est Sanct. Thomae, atque omnium
+            docto<lb ed="#V" n="117" break="no"/>sum, praeter Mayronem.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2888">
+            Probatur conclusio
+            <lb ed="#V" n="118"/>ex his, quae dist. 19. de satis factione
+            diceba<lb ed="#V" n="119" break="no"/>mus. Enimuero inter nos &amp; Deum nulla est
+            <lb ed="#V" n="120"/>prorsus ratio iustitiae, nisi quae eius gratir
+            sub<lb ed="#V" n="121" break="no"/>nititur: &amp; ideo vt non potest quispiam in
+            pec<lb ed="#V" n="122" break="no"/>cato aliquid gratum Deo reddere, ita neque
+            acce<lb ed="#V" n="123" break="no"/>ptum Deo esse, quod pro illo offertur. Vnde
+            <lb ed="#V" n="124"/>illic conclusimus, quod dum vnus satisfacit pro
+            <lb ed="#V" n="125"/>alio, necessarium est ambos esse in gratia. Cum
+            <pb ed="#V" n="387-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ergo indulgentiarum fructus sit sicut fructus
+            <lb ed="#V" n="2"/>satissact: onis Christi, &amp; sanctorum: fic vt exislem
+            <lb ed="#V" n="3"/>ti in peccato mortali applicari nequeat.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2919">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> secundo, quia applicatio thesauri fieri
+            ne<lb ed="#V" n="5" break="no"/>quit contra eorum propositum, qui eius fuerunt
+            <lb ed="#V" n="6"/>authores. Chritius vero &amp; sancti non
+            habuc<lb ed="#V" n="7" break="no"/>runt intentionem offerendi quantum ad
+            effica<lb ed="#V" n="8" break="no"/>ciam sua opera satisfactoria, nisi pro membris
+            <lb ed="#V" n="9"/>viuis corporis Christi. C. pro illis, quibus per
+            <lb ed="#V" n="10"/>Dei gratiam remissa esset culpa: non ergo aliis
+            <lb ed="#V" n="11"/>applicari potest. Tertio, quia applicatio
+            the<lb ed="#V" n="12" break="no"/>sauri fit non solum per autoritatem
+            conseren<lb ed="#V" n="13" break="no"/>tis, sed etiam per opus suscipientis disponentis
+            <lb ed="#V" n="14"/>Ie in genere subieciue: cum ergo opus
+            pecca<lb ed="#V" n="15" break="no"/>toris non sit Deo gratum, fit ut neque sit ei
+            gratia<lb ed="#V" n="16" break="no"/>ta ciusmodi applicatio. Confirmatur tandem
+            <lb ed="#V" n="17"/>conclusio ex forma antiqua ecclesiae, qua non
+            <lb ed="#V" n="18"/>construntur indulgentiae, nisi vere contritis,
+            <lb ed="#V" n="19"/>&amp; confeslis, &amp; licet in forma noua dicatur, vel
+            <lb ed="#V" n="20"/>habentibus propositum confitendi sua
+            pecca<lb ed="#V" n="21" break="no"/>ta, in illo proposito intelligitur, quod sint per
+            con<lb ed="#V" n="22" break="no"/>tritionem in gratia.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e2964">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Contra hanc autem veritatem duplex est
+            <lb ed="#V" n="24"/>arg. Primum. Potest ille qui est in gratia
+            me<lb ed="#V" n="25" break="no"/>reri illi, qui est in peccato mortali de congruo:
+            <lb ed="#V" n="26"/>ergo potest satisfacere pro illo, atque adeo
+            me<lb ed="#V" n="27" break="no"/>rita sanctorum possunt illis applicari. Propter
+            <lb ed="#V" n="28"/>hoc argumentum quidam, vt refert S. Th-
+            dixe<lb ed="#V" n="29" break="no"/>runt indulgentias valere existentibus in
+            pecca<lb ed="#V" n="30" break="no"/>to mortali, non quidem in ratione
+            satisfactio<lb ed="#V" n="31" break="no"/>nis: quia poena ei non dimittitur, qui est in
+            cul<lb ed="#V" n="32" break="no"/>pa, led tamen in ratione meriti de congruo.
+            <lb ed="#V" n="33"/>Attamen opinio haec nullius est veritatis:
+            quo<lb ed="#V" n="34" break="no"/>niam licet existens in gratia, vt Stephanus,
+            po<lb ed="#V" n="35" break="no"/>tuerit mereri Paulo gratiam de congruo
+            meren<lb ed="#V" n="36" break="no"/>do illi bonum motum in Deum, hoc fuit, quia
+            <lb ed="#V" n="37"/>Stephanns retulit suam oratione in ratione
+            me<lb ed="#V" n="38" break="no"/>riti ad Paulum.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3002">
+            Sed tamen opera Christi &amp; san
+            <lb ed="#V" n="39"/>eorum per indulgentias non applicantur in
+            <lb ed="#V" n="40"/>ratione meriti, sed solum in ratione
+            satisfactio<lb ed="#V" n="41" break="no"/>nis. Secundum arg. extrui posset ex opinione
+            <lb ed="#V" n="42"/>Scoti, qui vt d. 19. retulimus, tenet quod existens in
+            <lb ed="#V" n="43"/>peccato potest satisfacere pro poena peccati
+            <lb ed="#V" n="44"/>alias remissi Inde enim Mayrones. dist. 19. q. 2.
+            in<lb ed="#V" n="45" break="no"/>fert, quod eadem ratione indulgentiae possunt
+            exi<lb ed="#V" n="46" break="no"/>stentibus in morali valere, nam si peccator
+            <lb ed="#V" n="47"/>potest pro se satisfacere, a fortiori potest, &amp;
+            sa<lb ed="#V" n="48" break="no"/>tisfactione sanctorum gaudere. Ad hoc autem,
+            prae<lb ed="#V" n="49" break="no"/>terquam quod opinio illa Scoti, vt illic ostendimus,
+            <lb ed="#V" n="50"/>veritate caret, eo quod apud Deum neque in
+            solu<lb ed="#V" n="51" break="no"/>tionem poenae nullum opus quidpiam valeat,
+            <lb ed="#V" n="52"/>nisi ex eius gratia oriatur, respondetur, quod etiam
+            <lb ed="#V" n="53"/>si gratis illa opinio admittatur, non sequitur,
+            <lb ed="#V" n="54"/>vt possit thesaurus Christi peccatori applicari,
+            <lb ed="#V" n="55"/>quia autotes eius thesauri, vt diximus, non
+            ha<lb ed="#V" n="56" break="no"/>buerunt intentionem applicandi, nisi eis qui in
+            <lb ed="#V" n="57"/>gratia eiusdem Christi existerent. Ad
+            maio<lb ed="#V" n="58" break="no"/>rem autem declarationem conclusionis dubita
+            <lb ed="#V" n="59"/>uir, vtrum non solum requiratur gratia, dum
+            <lb ed="#V" n="60"/>opus illud sit, quod in diplomate praecipitur,
+            <lb ed="#V" n="61"/>ad consequendam indulgentiam, verum euam
+            <lb ed="#V" n="62"/>dum suscipitur ipsum diploma. Exempli
+            gratia<lb ed="#V" n="63" break="no"/>tia. si indulgeutia absque vllo diplomate, quod
+            <lb ed="#V" n="64"/>sinpulis personis conf: ratur, sic praedicetur.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Quibuscunque, qui in sesto omnium sanctorum
+            <lb ed="#V" n="66"/>pro rimo visitauerint talem ecclesiam, aut etc
+            <lb ed="#V" n="67"/>gauerint talem eleemosynam, confertur
+            indul<lb ed="#V" n="68" break="no"/>gentia plenaria, vel vnius anni, vel
+            quadragin<lb ed="#V" n="69" break="no"/>ta dierum, &amp;c res est clara, quod nemo eam
+            <lb ed="#V" n="70"/>consequitur, nisi qui in gratia illud opus
+            sece<lb ed="#V" n="71" break="no"/>rit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3078">
+            Sed tamen, vt anuquitatem cruciatae in
+            me<lb ed="#V" n="72" break="no"/>moriam reuocemus, mos erat antiquitus, vt
+            <lb ed="#V" n="73"/>qui susciperet crucem semel in vita quando
+            <lb ed="#V" n="74"/>vellet, &amp; postea in articulo mortis
+            plenissimam<lb ed="#V" n="75" break="no"/>indulgentiam omnium peccatorum
+            conseque<lb ed="#V" n="76" break="no"/>retur. Et quod tunc erat suscipere crucem, nune
+            <lb ed="#V" n="77"/>est, suscipere diploma cruciatae, pro quo
+            sol<lb ed="#V" n="78" break="no"/>uuntur duo vel quatuor argenter. Virum en
+            <lb ed="#V" n="79"/>go sit necessarium ad consequendas
+            induspen<lb ed="#V" n="80" break="no"/>tias, queae continentur in bulla, vt qui eam
+            su<lb ed="#V" n="81" break="no"/>scipit, tunc dum suscipit, sit in gratia.
+            Caieta<lb ed="#V" n="82" break="no"/>nus enim loco citato ait hoc esse requisitum,
+            <lb ed="#V" n="83"/>quia debet, inquit, illud esse opus viuentis in
+            <lb ed="#V" n="84"/>gratia. Et ait formam illam, Contritis, Reι
+            re<lb ed="#V" n="85" break="no"/>ferri ad illud tempus. Quapropter qui tunc no
+            <lb ed="#V" n="86"/>etc in gratia, lioct eligere postmodum
+            consessa<lb ed="#V" n="87" break="no"/>rium, non posset cum absoluere plenarie ab
+            o<lb ed="#V" n="88" break="no"/>mnibus culpis, &amp; poenis.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3117">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Vt autem inter dubia, &amp; certa discernamus,
+            <lb ed="#V" n="90"/>in huiusmodi bullis continentur, &amp; illa, quae
+            <lb ed="#V" n="91"/>propriam habent indulgentiam rationem,
+            <lb ed="#V" n="92"/>qualia sunt que ad remissionem poenarum
+            at<lb ed="#V" n="93" break="no"/>tinet, quae in putpatorio debentut, &amp; alsa,
+            <lb ed="#V" n="94"/>quae non sunt indulgentiae, sed mera
+            priuise<lb ed="#V" n="95" break="no"/>gia, vt quod in diebus vetitis possit homo ve
+            <lb ed="#V" n="96"/>sti ouis, &amp; lacticiniis, &amp; quod possit eligere con'
+            <lb ed="#V" n="97"/>fessarium, qui eum absoluat ab omnibus
+            pec<lb ed="#V" n="98" break="no"/>caus, ctiam reseruatis, quo ad culpam. Et de iis
+            <lb ed="#V" n="99"/>non est dubium, quin quicunque fusceperit
+            di<lb ed="#V" n="100" break="no"/>ploma, quamuis in peccato mortali illud
+            susce<lb ed="#V" n="101" break="no"/>perit, potest illis gratiis gaudere, quia haec sunt
+            <lb ed="#V" n="102"/>mera priuilegia, quae quibuscunque concedi
+            pos<lb ed="#V" n="103" break="no"/>sunt. sed tum quantum ad iudulgetias, profecto
+            <lb ed="#V" n="104"/>res est dubia, &amp; fortasse opinio Caictani vera (
+            <lb ed="#V" n="105"/>est, quod si bulla suscipit in peccato, licet postea
+            <lb ed="#V" n="106"/>festis in bullam contentis quis faciat orationes
+            <lb ed="#V" n="107"/>ad obtinendas eiusdem bullae indulgentias,
+            ni<lb ed="#V" n="108" break="no"/>hil prodest. Et si hoc est verum, certe licet con
+            <lb ed="#V" n="109"/>sessarius, quem elegerit, potlit eum absoluere
+            <lb ed="#V" n="110"/>a tulpis, etiam reseruatis, Nihilominus absolutio
+            <lb ed="#V" n="111"/>plenaria a poenis, per modum
+            indulgentiarum<lb ed="#V" n="112" break="no"/>cassa esset, &amp; vana.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3174">
+            At vero forsan, &amp; contraria l
+            <lb ed="#V" n="113"/>opinio non caret probabilitare. nai bulla vim
+            <lb ed="#V" n="114"/>forfitan habet cuiusdam priuilegii, ettam quoad
+            <lb ed="#V" n="115"/>indulgentias, &amp; ideo licet in peccato moreali
+            <lb ed="#V" n="116"/>sumatur, satis est, vv postea dun percipiendus
+            <lb ed="#V" n="117"/>est indulgentiarum fructus, homo sit in
+            gratia<lb ed="#V" n="118" break="no"/>Enimuero si papa viua voce profidiscentibus
+            <lb ed="#V" n="119"/>ia bellum aduersus Turcas concederet, dicens.
+            <lb ed="#V" n="120"/>Quencunque elegeritis consessarium absoluat
+            <lb ed="#V" n="121"/>vos plenarie, &amp; si in festo Naciuitaus seceritis
+            <lb ed="#V" n="122"/>hoc, aut illud opus, consequimini
+            indulgencia<lb ed="#V" n="123" break="no"/>plenariam, profecto licet tum dum hanc
+            con<lb ed="#V" n="124" break="no"/>cestionem facit, illi essent in peccato, si postmo
+            <lb ed="#V" n="125"/>cum designatis ills temporibus: suscipiendi tru
+            <lb ed="#V" n="126"/>cum, essent in gratia, illum adipiscer entur. Ide
+            <lb ed="#V" n="127"/>autem est conferre diploma soluendi duos
+            ar<lb ed="#V" n="128" break="no"/>genteos, acsi gratis viua voce tunc Papa illam
+            <pb ed="#V" n="388-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>faceret conceshonem.. Secundo, quia bulla
+            <lb ed="#V" n="2"/>non dicit, quod ea ipsam tunc solutione pretii
+            dum<lb ed="#V" n="3" break="no"/>suscipitur, conferatur indulgentia: si enim hoc
+            <lb ed="#V" n="4"/>diceret, certum esset tunc gratiam exigi, sed quod
+            <lb ed="#V" n="5"/>tunc quando hoc vel illud fecerit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3226">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Tertio, quia potest ille, qui est in peccato
+            <lb ed="#V" n="7"/>mortali sumere bullam pro alio, qui est in gratia
+            <lb ed="#V" n="8"/>tia. Adtianus quidem hoc sub limitatione
+            dun<lb ed="#V" n="9" break="no"/>taxat concedit: scilicet, si ille agat proc
+            ura<lb ed="#V" n="10" break="no"/>torem alteri. s. At vero profecto arbitror, oe
+            <lb ed="#V" n="11"/>licet quis sua sponte suscipiat bullam pro
+            ami<lb ed="#V" n="12" break="no"/>co existens in peccato mortali proderit
+            alte<lb ed="#V" n="13" break="no"/>ri; si dum fecerit quod bulla praecipit, in gratia
+            <lb ed="#V" n="14"/>extiterit: quin hoc non est nisi donare
+            pecu<lb ed="#V" n="15" break="no"/>niam alteri, secus si oraret, vel el argiretur
+            e<lb ed="#V" n="16" break="no"/>lcemosynam pro alio.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3253">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Quin vero addiderim sub doctiorum
+            cen<lb ed="#V" n="18" break="no"/>sura, quod dum concessio iubilaei die dominica
+            <lb ed="#V" n="19"/>praedicatur, quo iubilaeo indulgentia
+            plenaria<lb ed="#V" n="20" break="no"/>cunctis conceditur, qui proxima hebdoma da
+            <lb ed="#V" n="21"/>orauerint, ieiun auerint, elecmosynas
+            crogaue<lb ed="#V" n="22" break="no"/>rint, &amp; tandem octaua die sacrosanctam
+            eucha<lb ed="#V" n="23" break="no"/>ristiam sumpserint, licet quis feria quanta, &amp;
+            <lb ed="#V" n="24"/>quinta, &amp; sexta in pecaeato iciunauerit,
+            oraue<lb ed="#V" n="25" break="no"/>rit, vel fecerit elcemusynam, si tandem dit
+            do<lb ed="#V" n="26" break="no"/>minica confiteatur &amp; in gratia suscipiar
+            sacra<lb ed="#V" n="27" break="no"/>mentum, hoc sufficit, vt indulgentias consequa
+            <lb ed="#V" n="28"/>e tur. De secundo autem quaestionis membro
+            <lb ed="#V" n="29"/>explorandum restat, vtrum ad perceptionem
+            <lb ed="#V" n="30"/>fructus indulgentiae satis sit, hominem esse in
+            <lb ed="#V" n="31"/>gratia. Hoc-autem solum interrogatur
+            pro<lb ed="#V" n="32" break="no"/>pter Caietanum, qui in quaest. citata adicdae ad
+            <lb ed="#V" n="33"/>teruam partem, ait non sufficere gratiam ad
+            <lb ed="#V" n="34"/>indulgentiam consequendam, sed requiri
+            prae<lb ed="#V" n="35" break="no"/>terca, quod qui ea potiturus est, habeat curi
+            <lb ed="#V" n="36"/>&amp; solici tudinem satisfaciendi per se. Quare si
+            <lb ed="#V" n="37"/>vel in aceeptandis condignis poenitentiis
+            ve<lb ed="#V" n="38" break="no"/>cors est, vel negligens in adimplendis,
+            indi<lb ed="#V" n="39" break="no"/>gnus fit indulgenuarum subsidio. Opinio fuit
+            <lb ed="#V" n="40"/>Atusiodorensis, quem artic. precedenti alles
+            a<lb ed="#V" n="41" break="no"/>uimus, quem &amp; Paludants subsequi videtur.
+            <lb ed="#V" n="42"/>At Caiet, est qui licet cum aliqua formidine,
+            <lb ed="#V" n="43"/>coutendit tamen illam probare: sed nescio an
+            <lb ed="#V" n="44"/>argumentis ita multum digais autore.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3317">
+            <lb ed="#V" n="45"/>Quocirca statuitur secunda conclusio.
+            Qui<lb ed="#V" n="46" break="no"/>cunque in gratia existens, si modo id fecerit
+            <lb ed="#V" n="47"/>quod indulgentiarum forma praescribit,
+            ip<lb ed="#V" n="48" break="no"/>sam consequitur. Probatur, quia quicunque
+            <lb ed="#V" n="49"/>est in gratia est membrum Christi, atque adeo
+            <lb ed="#V" n="50"/>capax cuiuscunque influxus qui ex eius
+            passio<lb ed="#V" n="51" break="no"/>ne dimanet: cum ergo per indalgentiam ille)
+            <lb ed="#V" n="52"/>influxus detiuetur, non est cur non omnis in
+            <lb ed="#V" n="53"/>gratia existens illum possit suscipere: Secundo
+            <lb ed="#V" n="54"/>quia conserentis autoritas, &amp; suscipientis
+            cha<lb ed="#V" n="55" break="no"/>ritas, &amp; pia causa facit, vt indulgentiae tantum
+            <lb ed="#V" n="56"/>valeant quantum sonant: cum ergo Papa
+            so<lb ed="#V" n="57" break="no"/>lum dicat, quod conferentibus talem
+            elcemo<lb ed="#V" n="58" break="no"/>synom, vel visitantibus talem basilicam illam
+            <lb ed="#V" n="59"/>confert, neque aliud exigat, dicerae, quod aliud
+            <lb ed="#V" n="60"/>praeterea requiritur, est dicere quodmos Papa
+            <lb ed="#V" n="61"/>decipit. Praesertim cum oratio vel eleemosyna
+            <lb ed="#V" n="62"/>illius, qui alias fuit negligen, tantum ad hunc
+            <lb ed="#V" n="63"/>praestat effectum, quantum alius diligentis.
+            <lb ed="#V" n="64"/>Tertio, indulgentiarum vsus, vt supra dictum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>est, ob id ercbrescere oeoepie, quod antiquitus
+            <lb ed="#V" n="66"/>homines non erant tam dilipentes ad
+            implen<lb ed="#V" n="67" break="no"/>das graues illas poemitentias: imo illis
+            adiutri<lb ed="#V" n="68" break="no"/>ces manus contendit ecclesia porrigete. Et
+            <lb ed="#V" n="69"/>per hoc soluitur argumentum, quod potissimum
+            <lb ed="#V" n="70"/>est Caittani. Indignus est amincab li adiutorio,
+            <lb ed="#V" n="71"/>qui negligens est soluere quod per se possit:
+            er<lb ed="#V" n="72" break="no"/>go si ego per me ipsum satisfacere
+            renuoin<lb ed="#V" n="73" break="no"/>dignus fio, vn amincus pro me sati faciat.
+            Nega<lb ed="#V" n="74" break="no"/>tur, inquam, prior praemissa. Propterea enim
+            <lb ed="#V" n="75"/>quod amicus meus sit negligens in suis
+            nego<lb ed="#V" n="76" break="no"/>tijs non est indignus cui ego suceurram: imo in
+            <lb ed="#V" n="77"/>tet amicitiae iura etiam hoc venit, vt amicus
+            <lb ed="#V" n="78"/>amici defectus suppleat etiam spirituales, atque
+            <lb ed="#V" n="79"/>adeo sola gratia, quae facit amicos Det, facit
+            <lb ed="#V" n="80"/>eos dignos, quibus eccletia subsidia Christi im
+            <lb ed="#V" n="81"/>partiatur. Praesertim quod dum suscipiens
+            in<lb ed="#V" n="82" break="no"/>dulgentiam facit aut soluit, quod
+            indulgenti<lb ed="#V" n="83" break="no"/>praecepit, iamiadhibet diligentiam ad suorum
+            <lb ed="#V" n="84"/>remissionem debitorum. Arguit praeterea, quia
+            <lb ed="#V" n="85"/>dum forma ecclesiae dicit, vere contritis,
+            nomi<lb ed="#V" n="86" break="no"/>ne contritionis intelliguur, vt sint diligentes
+            <lb ed="#V" n="87"/>ad satisfaciendum: Sed hoc gratis est didum:
+            <lb ed="#V" n="88"/>quia contritio solum sonat hominem esse in
+            <lb ed="#V" n="89"/>gratia. Contra illam autem conclusionis
+            par<lb ed="#V" n="90" break="no"/>ticulam quod indulgentiam non percipit,
+            ni<lb ed="#V" n="91" break="no"/>si qui facit quod in ea praecipitur, arguitur
+            <lb ed="#V" n="92"/>sic. In eo qui opera ri non potest, voluntas pro
+            <lb ed="#V" n="93"/>facto reputatur: sunt autem plures pauperes,
+            <lb ed="#V" n="94"/>qui leleemosynam facere nequeunt quem
+            in<lb ed="#V" n="95" break="no"/>dulgentia praecipit, &amp; multi debiles, qui nec
+            <lb ed="#V" n="96"/>ieiunare valent nec peregrinari, ergo illi non
+            <lb ed="#V" n="97"/>sunt fraudandi thesauro communi. qui in
+            reli<lb ed="#V" n="98" break="no"/>quos distribuitur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3439">
+            Respondetur ad maiorem, l
+            <lb ed="#V" n="99"/>quod respectu praemii essentialis gratiae &amp;
+            glo<lb ed="#V" n="100" break="no"/>riae voluntas pro facto reputatur. Sed tamen
+            re<lb ed="#V" n="101" break="no"/>mistio poenae, quae fit per indulgentias, pertinet
+            <lb ed="#V" n="102"/>ad praemium accidentale: &amp; ideo quia non
+            dan<lb ed="#V" n="103" break="no"/>tur nisi sub conditione, nemini nisi eandem
+            im<lb ed="#V" n="104" break="no"/>plenti prodest. Quare quiimplere non putest
+            <lb ed="#V" n="105"/>licet non peccet non implendo, fructu tamen
+            <lb ed="#V" n="106"/>carum carett veluti ille qui ob debilitatem vel
+            <lb ed="#V" n="107"/>paupertatem vel alia negocia non satisfacit pro
+            <lb ed="#V" n="108"/>suis peccatis, non quidem fraudabitur essentia
+            <lb ed="#V" n="109"/>li praemio si in gratia decedat, luet tamen in
+            <lb ed="#V" n="110"/>purgatorio, qud hie non persoluit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3468">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> De indulgentiis autem, quae in defunctorum
+            <lb ed="#V" n="112"/>sub si sium conferuntur, non est tam
+            praestn<lb ed="#V" n="113" break="no"/>tis loci disputare, quam alterius qui distinct.
+            <lb ed="#V" n="114"/>3. de suffragiis mortuorum nos expectat.
+            Ni<lb ed="#V" n="115" break="no"/>hilominus de hoc adhibetur hie tertia
+            conclu<lb ed="#V" n="116" break="no"/>sio. Indulgentias ecclesia militans concedere
+            <lb ed="#V" n="117"/>nequit defunctis per modum absolutionis, sed
+            <lb ed="#V" n="118"/>solum per modum suffragii. Prima pars nota
+            <lb ed="#V" n="119"/>est, quia illa fit virtute clauis ratione
+            iurisdi<lb ed="#V" n="120" break="no"/>ctionis, quae exercetur in subditos: ilti autem
+            <lb ed="#V" n="121"/>qui iam sunt extra viatorum militiam, non sunt
+            <lb ed="#V" n="122"/>ecclesiae sub dici. Suffragari autem viui
+            desun<lb ed="#V" n="123" break="no"/>dis possunt tripliciter. Vno modo via
+            impe<lb ed="#V" n="124" break="no"/>trationis per orationem.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3503">
+            Secundo per modum
+            <lb ed="#V" n="125"/>meriti de congruo, non quod possit homo me
+            <lb ed="#V" n="126"/>reni de congruo augmentum gratiae defundto:
+            <lb ed="#V" n="127"/>quia mulla et augeri potest, sed quod merito
+            <lb ed="#V" n="128"/>operum iutti Deus liberet animam a
+            purga<pb ed="#V" n="388-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>torio. Et isti due modi non fundantur in lege
+            <lb ed="#V" n="2"/>certe: videlicet, vt eadem certitudine, qua in
+            <lb ed="#V" n="3"/>merito de condigno, oratio aut meritum
+            viuen<lb ed="#V" n="4" break="no"/>tis sortiatur effectum pro defuncto, quia de
+            <lb ed="#V" n="5"/>hoc nulla est lex, etiam si viuus offerret pro
+            vi<lb ed="#V" n="6" break="no"/>uo. Atqui neutro iflorum modorum indulgen
+            <lb ed="#V" n="7"/>tiae valent defunctis, vt bene ait Caietanus quae
+            <lb ed="#V" n="8"/>stio. 5. opusculi. 21. quaestio. quia indulgentia
+            <lb ed="#V" n="9"/>nec est oratio nec meritum.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3536">
+            Tertio modo
+            suf<lb ed="#V" n="10" break="no"/>fragantur viui desunctis per modum
+            satisfa<lb ed="#V" n="11" break="no"/>ctionis soluendo suis operibus pro illis. Atque
+            <lb ed="#V" n="12"/>ad hos modos reducuntur illi quatuor
+            Grego<lb ed="#V" n="13" break="no"/>rii, qui referuntur cano. Animae. 13. quaest. 2 vbi
+            <lb ed="#V" n="14"/>ait quod animae defunctorum quatuor modis
+            <lb ed="#V" n="15"/>soluuntur: aut oblationibus sacerdotum, aut
+            <lb ed="#V" n="16"/>precibus sandorum, aut charorum
+            eleemosy<lb ed="#V" n="17" break="no"/>nis, aut ieiunio cognatorum. Indulgentiae
+            ve<lb ed="#V" n="18" break="no"/>ro illis non prosunt nisi tertio modo per viam
+            <lb ed="#V" n="19"/>satisfactionis: quia applicatur eis thesaurus
+            ec<lb ed="#V" n="20" break="no"/>clesiae. Est tamen hic dubium solutum non
+            sa<lb ed="#V" n="21" break="no"/>cile, vtrum satis factiones viuorum valeant
+            il<lb ed="#V" n="22" break="no"/>lis de condigno: hoc est, de iustitta &amp; lege
+            cer<lb ed="#V" n="23" break="no"/>ta, ita vt quemadmodum si iustus fatisfaciat
+            <lb ed="#V" n="24"/>pro viuo existenti in gratia, de iustitia
+            satissa<lb ed="#V" n="25" break="no"/>cit, ac si pro se satis faceret, eademque lege est
+            cer<lb ed="#V" n="26" break="no"/>tum Deum satis factionem acceptare, ita sit
+            sen<lb ed="#V" n="27" break="no"/>tiendum si viuus satisfacit pro defuncto. Est
+            <lb ed="#V" n="28"/>enim a parte affirmatiua argumentum, quod
+            <lb ed="#V" n="29"/>cum existentes in purgatorio eadem nobiscum
+            <lb ed="#V" n="30"/>sint charitate coniuncti, apparet, quod eodem
+            <lb ed="#V" n="31"/>modo satis factio amicorum prosit defunctis,
+            si<lb ed="#V" n="32" break="no"/>cut viuis. Ex altera tamen existit non infirmum
+            <lb ed="#V" n="33"/>argumentum, quod cum sint iam extra viam,
+            <lb ed="#V" n="34"/>atque adeo non sint in llatu merendi aut
+            satit<lb ed="#V" n="35" break="no"/>saciendi, sed satispatiendi in carcere inclusi, non
+            <lb ed="#V" n="36"/>videtur lex certa, vt Deus acceptet
+            satisfactio<lb ed="#V" n="37" break="no"/>nes, quae pro illis fiunt, nisi ipsi illas in legatis
+            <lb ed="#V" n="38"/>reliquerint, quia illae reputantur suae, reliquas
+            <lb ed="#V" n="39"/>vero acceptabit, si pro sua misericordia
+            volue<lb ed="#V" n="40" break="no"/>rit, sicuti quandoque nostras audit orationes,
+            <lb ed="#V" n="41"/>quandoque minime. Certe res est debia, &amp;.
+            <lb ed="#V" n="42"/>quamuis clementius sit credere quod valeant
+            <lb ed="#V" n="43"/>de condigno, non tamen, res vsqueadeo est
+            cer<lb ed="#V" n="44" break="no"/>ta. Badem forsan ratione quis posset dicere de
+            <lb ed="#V" n="45"/>indulgentiis, quae conferuntur defunctis per
+            mo<lb ed="#V" n="46" break="no"/>dum suffragii, videlicet, quod non tam
+            insalli<lb ed="#V" n="47" break="no"/>bili certitudine prosint de functis quam viuis.
+            <lb ed="#V" n="48"/>Magis autem pium est oppositum sentire: nam
+            <lb ed="#V" n="49"/>parem autoritaten Deus ecclesiae tribuit
+            ap<lb ed="#V" n="50" break="no"/>plicandi thesaurum per modum 'suffragii
+            de<lb ed="#V" n="51" break="no"/>sunctis, &amp; per modum ab solutionis viuis,
+            sicu<lb ed="#V" n="52" break="no"/>ti &amp; sacrificia offerre pro viuis &amp; defundis.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3632">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Aliam etiam singulare opinionem
+            commen<lb ed="#V" n="54" break="no"/>tus est Caictanus quaest. illax. citata, quod scilicet
+            in<lb ed="#V" n="55" break="no"/>dulgentiae non prosint omnibus defnnctis, sed
+            <lb ed="#V" n="56"/>illis tantum, qui in hac vita meruerunt, vt illis
+            <lb ed="#V" n="57"/>prodessent. Et quidem sub his generalibus
+            ver<lb ed="#V" n="58" break="no"/>bis assertio est D. Augustin in enchiridio. &amp; in
+            <lb ed="#V" n="59"/>libr. de cura pro mortuis agenda &amp; citatur a
+            <lb ed="#V" n="60"/>Cratiano eadem causa. 13 quaest 2. can. Non
+            <lb ed="#V" n="61"/>"ftimemus. vbi ait, quod non pro quibus fiunt
+            <lb ed="#V" n="62"/>omnibus prosunt, ted iis tantum, pro cis qui dum
+            <lb ed="#V" n="63"/>viuunt, cooperantur vt profint. sed tamen Ca
+            <lb ed="#V" n="64"/>ictae. ex his geucralibus verbis infert nescio
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quid particulare: nempe quod cum
+            suffragi<lb ed="#V" n="66" break="no"/>nostra &amp; indulgentiae non prosint illis ad
+            prae<lb ed="#V" n="67" break="no"/>mium essentiale, sed ad accidentale, puta, ad
+            re<lb ed="#V" n="68" break="no"/>missionem poenarum, infertur quod non prosint
+            <lb ed="#V" n="69"/>omnibus illis, qui praemium essentiale
+            merue<lb ed="#V" n="70" break="no"/>runt per gratiam, sed eis qui per accidentalia
+            <lb ed="#V" n="71"/>merita hoc sanctorum subsidium meruerunt:
+            <lb ed="#V" n="72"/>scilicet, qui deuotionem cis magnam
+            habue<lb ed="#V" n="73" break="no"/>runt ad claues ecclesiae: per quas indulgentiae
+            <lb ed="#V" n="74"/>conferuntur, &amp; misericoriam quoque &amp;
+            sulici<lb ed="#V" n="75" break="no"/>tudinem ad satisfaciendum pro suis peccatis,
+            <lb ed="#V" n="76"/>&amp; studium item adhibuerunt adiuuandis de
+            <lb ed="#V" n="77"/>fundtis. Itaque illis qui his virtutibus dum
+            vi<lb ed="#V" n="78" break="no"/>uerent, non fuerunt imbuti, nihil prosunt
+            no<lb ed="#V" n="79" break="no"/>stra suffragia vel indulgentiae. Confirmat hoc
+            <lb ed="#V" n="80"/>simili quodam asserto S. Th. 3. par. 52. art. 8. ad
+            <lb ed="#V" n="81"/>primum argumentum. vbi ait quod Christus
+            de<lb ed="#V" n="82" break="no"/>icendens ad inferos liberauit a purgatorio non
+            <lb ed="#V" n="83"/>totum illos, qui satis purgati erant, verum &amp;
+            il<lb ed="#V" n="84" break="no"/>los quoque, qui dum viuerent, meruerunt per si
+            <lb ed="#V" n="85"/>dem &amp; deuotionem ad mortem Christi, vt es
+            <lb ed="#V" n="86"/>destendente ab eodem purpatorio
+            liberaten<lb ed="#V" n="87" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3714">
+            At vero profecto opinio haec tam
+            singula<lb ed="#V" n="88" break="no"/>ris est, quam illa, quam proxime
+            impugnaba<lb ed="#V" n="89" break="no"/>mus. August, enim omnes descendentes ln
+            gratia<lb ed="#V" n="90" break="no"/>tia existimat meruisse, vt nostris suftragiis
+            iu<lb ed="#V" n="91" break="no"/>uarentur, itaque ab hac ratione solos
+            damna<lb ed="#V" n="92" break="no"/>tos excludit. Et ideo quia nobis non constat
+            <lb ed="#V" n="93"/>qui fuerint damnati, quive seruati, pro
+            omni<lb ed="#V" n="94" break="no"/>bus, inquit, regenera tis oportet sacrificia offer
+            <lb ed="#V" n="95"/>re, pro quibus prodesse possunt &amp; debent. Alis
+            <lb ed="#V" n="96"/>ergo exigere accidentalia merita ad excludes
+            <lb ed="#V" n="97"/>dum multos in purgatorio existentes, vt a
+            vi<lb ed="#V" n="98" break="no"/>uis nequeant, neque a tota ecclesia tuuari, neque
+            <lb ed="#V" n="99"/>Auaustinus docuit, neque ratio diuinae clemen
+            <lb ed="#V" n="100"/>tiae ferre videtur. Nam vt proxime
+            argueba<lb ed="#V" n="101" break="no"/>mus, qui in diuina gratia existunt, &amp;
+            praeser<lb ed="#V" n="102" break="no"/>tim existentes in purgatorio, qui sunt in eade
+            <lb ed="#V" n="103"/>confirmati, eo ipso capaces sunt cuiuscunque
+            <lb ed="#V" n="104"/>fluxus sanguinis Christi, qui per indulgentias
+            <lb ed="#V" n="105"/>dispensitur: &amp; tanquam amici, &amp; chan nostri
+            <lb ed="#V" n="106"/>sunt etiam digni, quibus nostra ope &amp; suffragiis
+            <lb ed="#V" n="107"/>opitulemur. Praesertim: quod qui in gratia de fun
+            <lb ed="#V" n="108"/>ci sunt, in nullo enrore circa claues decesserunt,
+            <lb ed="#V" n="109"/>&amp; satis fuerunt misericordes, &amp; soliciti ad sua
+            <lb ed="#V" n="110"/>expianda peccata, satisque; erga desunctos
+            affe<lb ed="#V" n="111" break="no"/>ci. Satis enim, non dixit virtutis excellentiam,
+            <lb ed="#V" n="112"/>sed mmodum, qui sufficit: vt homo in Dei
+            gratia<lb ed="#V" n="113" break="no"/>tia &amp; amicitia viuat, &amp; moriatur!.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3773">
+            <lb ed="#V" n="114"/>Ad primum igitur argumentum iam respom-s
+            <lb ed="#V" n="115"/>sum est, quod per indulgentias non applicant
+            <lb ed="#V" n="116"/>tur Chritti &amp; sanctorumiopera in vationem
+            me<lb ed="#V" n="117" break="no"/>riti, sed satisfactionis. Et quamuis possit homo
+            <lb ed="#V" n="118"/>mereri peccatori primam gratiam de congruo,
+            <lb ed="#V" n="119"/>&amp; Christus de condigno, tamen satis facere
+            pro<lb ed="#V" n="120" break="no"/>illo, qui est in peccato, nemo potest: pari ergo
+            <lb ed="#V" n="121"/>ratione neque ei prosunt indulgentiae.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3793">
+            <lb ed="#V" n="122"/>Ad secundum respondetur, quod licet
+            ptcea<lb ed="#V" n="123" break="no"/>tor sit indulgentiarum indigentior, non cit
+            ta<lb ed="#V" n="124" break="no"/>men carum capax.
+            <pb ed="#V" n="389-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ALILCIV IV. S. LDII.
+            <lb ed="#V" n="2"/>Iuuw compesitiones, qua bullis cruciata Appendima.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3812">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="centred"/> btur, sint lietta.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3818">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> Peraepretium duximus in calce
+            <lb ed="#V" n="5"/>materiae huius
+            indulgentiarum<lb ed="#V" n="6" break="no"/>postremum verbum de
+            compofi<lb ed="#V" n="7" break="no"/>tionibus adiicere, quae cum ipsis
+            <lb ed="#V" n="8"/>praedicari consucuerunt:
+            videli<lb ed="#V" n="9" break="no"/>cet vt qui debita contraxerit
+            in<lb ed="#V" n="10" break="no"/>certa: nempe, quorum creditores ignorantur,
+            <lb ed="#V" n="11"/>pro quin que millibus dupondiis, feptuaginta
+            <lb ed="#V" n="12"/>aut centum soluat, vt sit, ab omni debito
+            abso<lb ed="#V" n="13" break="no"/>lutus. Arguitur enim hoc nequaquam licere. Id
+            <lb ed="#V" n="14"/>enim, quod iustitiae aduersatur, iustum esse non
+            <lb ed="#V" n="15"/>potest, aequalitas commutatiuae iustitiae est, vt
+            <lb ed="#V" n="16"/>quantum quisque, accepit tantum reddat: ergo
+            <lb ed="#V" n="17"/>nemo nisi solus creditor, quidpiam debiti
+            re<lb ed="#V" n="18" break="no"/>mittere potest, atque adeo remissio illa, quae fit
+            <lb ed="#V" n="19"/>per Papam nulla est.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3856">
+            Secundo. Ea, quorum
+            <lb ed="#V" n="20"/>certi domini aon habentur, cedunt in ius
+            pau<lb ed="#V" n="21" break="no"/>perum, vt decreto Alexandri Papɇ constat c.
+            <lb ed="#V" n="22"/>Cum tu de vsur, &amp; can. Qui habetis. &amp; Non fa
+            <lb ed="#V" n="23"/>ne. 14. q. 5 sed pauperes in eiusmodi
+            remissio<lb ed="#V" n="24" break="no"/>nes non consentiunt: erpo nullae sunt. Tertio.
+            <lb ed="#V" n="25"/>Nihil qued malorum occasio est, iustum esse
+            <lb ed="#V" n="26"/>potest: frequentia autem huiusmodi
+            composi<lb ed="#V" n="27" break="no"/>tionum occasionem oftert vulgari plebi
+            sufsu<lb ed="#V" n="28" break="no"/>randi aliena, potissimum illi coemptorum
+            ge<lb ed="#V" n="29" break="no"/>aeri emptores deftaudantium: ergo
+            praedicae<lb ed="#V" n="30" break="no"/>compolitiones non sunt serendr. In
+            contra<lb ed="#V" n="31" break="no"/>tium tamen est vsus. Neu; in hac quaestione,
+            <lb ed="#V" n="32"/>neque in vlla vnquam os in caelum ponere
+            co<lb ed="#V" n="33" break="no"/>guamus. Absit, inquam, vt vel apostolicz
+            auto<lb ed="#V" n="34" break="no"/>ntati, vel regio subsidio vel minimum
+            detra<lb ed="#V" n="35" break="no"/>here contendamus, led quoniam vulgare
+            mur<lb ed="#V" n="36" break="no"/>mur compesci, sedarique aluter nequit, fuudame
+            <lb ed="#V" n="37"/>tum compositionum exploremus oportet, vt
+            <lb ed="#V" n="38"/>ad veritatis regulam vsus exigatur. Ad
+            quae<lb ed="#V" n="39" break="no"/>stionem ergo vnica conclusione respondetur.
+            <lb ed="#V" n="40"/>Penes Pontificem facultas est, si modo
+            legiti<lb ed="#V" n="41" break="no"/>ma adsit causa, quae in bonum publicum
+            refera<lb ed="#V" n="42" break="no"/>tur, compositionem debitorum facere, quae
+            in<lb ed="#V" n="43" break="no"/>cerus dominis debentur, vr vna parte soluta a
+            <lb ed="#V" n="44"/>reliqua fiant debitores liberi. Ad probationem
+            <lb ed="#V" n="45"/>huius conclusionis nosse oportet ea debita,
+            <lb ed="#V" n="46"/>quorum domini incerti sunt, iure naturae &amp;
+            gen<lb ed="#V" n="47" break="no"/>tium esse reipublicae. Non dixerim res omnes,
+            <lb ed="#V" n="48"/>sed solum debita, quae a propriis dominis
+            fuc<lb ed="#V" n="49" break="no"/>runt vel recepta, vel sublata: nam eorum, quɇ
+            <lb ed="#V" n="50"/>inueniuntur, alia est ratio, quia iure naturae
+            for<lb ed="#V" n="51" break="no"/>e te sunt inuentoris, iuxta illud Insl. de rerum di
+            <lb ed="#V" n="52"/>suifio. Res cuius non est dominus, occupanti co
+            <lb ed="#V" n="53"/>ceditur. Nisi stbi leges ciuiles aliter
+            disposuc<lb ed="#V" n="54" break="no"/>rint, de quibus in praesentiarum exactius
+            di<lb ed="#V" n="55" break="no"/>sputare, non est proprius locus.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e3937">
+            Sed tamen quod
+            <lb ed="#V" n="56"/>debita icertis dominis iuti reipublicae cedant,
+            <lb ed="#V" n="57"/>probatur. Cues omnes sunt partes reipublice?
+            <lb ed="#V" n="58"/>ergo quocunque eorum pereunte, si alium non
+            <lb ed="#V" n="59"/>habet legitimum successorem, iure
+            propinqui<lb ed="#V" n="60" break="no"/>tatis succedit respublica. Id quod inde etiam
+            <lb ed="#V" n="61"/>confirmatur, quod bona temporalia in
+            com<lb ed="#V" n="62" break="no"/>muni data sunt humano generi
+            posfidenda<cb ed="#V" n="b"/><lb ed="#V" n="63" break="no"/>sed post peccatum iure gentium sunt diuisae
+            <lb ed="#V" n="64"/>defierente ergo possessore a redeunt in bonum
+            <lb ed="#V" n="65"/>commune. Quando autem dominus rei om!
+            <lb ed="#V" n="66"/>nino est incettuns, perit non solum ipse, verum
+            <lb ed="#V" n="67"/>&amp; quicunque eius legitimi successores: nan
+            <lb ed="#V" n="68"/>ipso ignorato, &amp; ccters ignotantur: ergo
+            tune<lb ed="#V" n="69" break="no"/>respublica, quae semper extat succedit, alioqui
+            <lb ed="#V" n="70"/>bona illius tanquam descrta in nullius
+            domi<lb ed="#V" n="71" break="no"/>nio haberentur, quod natura abhorret. Inde
+            se<lb ed="#V" n="72" break="no"/>quitur, quod huiusmodi bona iure gentium vel
+            <lb ed="#V" n="73"/>sunt in publica commoda reipub. ex pendenda,
+            <lb ed="#V" n="74"/>vel si nulla publica inest necessitas, sunt inter
+            <lb ed="#V" n="75"/>ciues refundenda, nisi respub. rege gubernetur,
+            <lb ed="#V" n="76"/>qui reputatur ipsam respublica: nam tune ipse
+            <lb ed="#V" n="77"/>posset illa in eadem publica commoda &amp;
+            vsu<lb ed="#V" n="78" break="no"/>reseruare. Hinc utique ortum est ius, vt
+            debi<lb ed="#V" n="79" break="no"/>ta creditorum, qui sunt incerti, pauperibus
+            ap<lb ed="#V" n="80" break="no"/>plicentur. Enimuero quod incerta debita sint
+            pau<lb ed="#V" n="81" break="no"/>peribus restituenda (id quod hic maxime
+            adno<lb ed="#V" n="82" break="no"/>tandum est) nec ius naturae iubet nec gentium,
+            <lb ed="#V" n="83"/>quia neutro istorum iurium deficiente
+            domi<lb ed="#V" n="84" break="no"/>no efficiuntur domini, sed Papa tanquam
+            co<lb ed="#V" n="85" break="no"/>rum bonorum dispensator, illas cs
+            adiudica<lb ed="#V" n="86" break="no"/>uit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4008">
+            Nam cum iuxta verbum domini, Pauperes
+            <lb ed="#V" n="87"/>semper habebitis vobiscum, hoc genus mise.
+            <lb ed="#V" n="88"/>rorum nunquam in repub. deficiat, optime
+            con<lb ed="#V" n="89" break="no"/>sultum est, vt quae in ipsa supetsunt, in eos
+            re<lb ed="#V" n="90" break="no"/>fundantur. Quo vtique iure sussultus
+            Alexan<lb ed="#V" n="91" break="no"/>det tertius in praeallegata decretali
+            restitutio<lb ed="#V" n="92" break="no"/>nem incertorum debitorum egenis faciendam
+            <lb ed="#V" n="93"/>duxit ceu membris reipublicae. Itaque
+            restitu<lb ed="#V" n="94" break="no"/>tio non fit pauperibus acsi ipsi sint domini, sed
+            <lb ed="#V" n="95"/>fit ipsis dominis in pauperibus. Quapropter
+            sal<lb ed="#V" n="96" break="no"/>uum restruatur semper reipu. ius vt si al quid
+            <lb ed="#V" n="97"/>publicum commodum occurreret, cul eit ius sit
+            <lb ed="#V" n="98"/>cousulendum &amp; succurrendum, illi potius
+            sub<lb ed="#V" n="99" break="no"/>ueniatur, quam pauptribus: quarɇ nulla en
+            <lb ed="#V" n="100"/>tune fit iniuria quia non sunt domini. Ad haec
+            <lb ed="#V" n="101"/>autem accedit, quod cum Pantisex nesciat, qui
+            <lb ed="#V" n="102"/>sint isti debitores, quidque, quantunve debeant,
+            <lb ed="#V" n="103"/>neque vero id via iuris facile cognoscere poflit,
+            <lb ed="#V" n="104"/>non potest compendiosiori via debita illa
+            col<lb ed="#V" n="105" break="no"/>ugere, quam ea, vt vnusquisque sua sponte
+            de<lb ed="#V" n="106" break="no"/>bita sua solueret: hoc autem commodissimum,
+            <lb ed="#V" n="107"/>imo necessarium est, vt lege tanquam
+            disten<lb ed="#V" n="108" break="no"/>fator illorum bonorum aliquid debitorum re
+            <lb ed="#V" n="109"/>mittat vt reliquum libenter soluant.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4060">
+            Ex his igr
+            <lb ed="#V" n="110"/>tur colligitur asserta conclusio. Papa tanquam
+            <lb ed="#V" n="111"/>dispensatot bonorum communia, quae certos
+            <lb ed="#V" n="112"/>non habent dominos, potest illa dum publica
+            <lb ed="#V" n="113"/>vtilitas codlehae evigie, meliori via qua putest
+            <lb ed="#V" n="114"/>colligere &amp; conficere: via autem illa est
+            ali<lb ed="#V" n="115" break="no"/>quid remittendo, quod compositionis
+            nomi<lb ed="#V" n="116" break="no"/>ne intelligitur: ergo potest suum diplomi tas
+            <lb ed="#V" n="117"/>dem compotitiones facere. Quin vero non
+            vi<lb ed="#V" n="118" break="no"/>deo si id modo fieri commode possit, cur non
+            <lb ed="#V" n="119"/>respublica ipsa &amp; princeps lepitima vtgente
+            <lb ed="#V" n="120"/>necessitate, quae in bonum commune rese.
+            <lb ed="#V" n="121"/>ratur, id facere possit. Exempli gratis.
+            Si<lb ed="#V" n="122" break="no"/>grauishmum bellum reipublicae iisgrueret,
+            <lb ed="#V" n="123"/>cui propulsando necessaria esset? ingens
+            pecu<lb ed="#V" n="124" break="no"/>nia, quae per tributa esset eonfrienda, non
+            vi<lb ed="#V" n="125" break="no"/>deo cur rex non posset lepe iubere, vt
+            quicun<lb ed="#V" n="126" break="no"/>que in uro alieno essent, dum bona fider certi
+            <pb ed="#V" n="389-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>essent creditorum copiam haberi, non posse
+            <lb ed="#V" n="2"/>medietatem, verbi gratia in subsidium
+            reipu<lb ed="#V" n="3" break="no"/>blicae contribuerent &amp; a reliquo debito essent
+            <lb ed="#V" n="4"/>liberi, dummodo summa non excederet
+            vi<lb ed="#V" n="5" break="no"/>ginti ducatorum summam aut paululo maiore.
+            <lb ed="#V" n="6"/>Et tunc re vera debitor esset liber a toto debito
+            <lb ed="#V" n="7"/>tam in foro exteriori, quam conscientiae). Hoc
+            <lb ed="#V" n="8"/>enim contributionum genus multum tunc
+            alle<lb ed="#V" n="9" break="no"/>uiaret onus reipublicae, vt minus tributum ab
+            <lb ed="#V" n="10"/>aliis exigeretur. Et non solum debitores libentius
+            <lb ed="#V" n="11"/>id soluerent, verum &amp; ipsi incerti creditores qui
+            <lb ed="#V" n="12"/>ea, quae sibi eo modo debentur, quasi pro deser
+            <lb ed="#V" n="13"/>tis habent, boni consulerent quod in bonum
+            <lb ed="#V" n="14"/>aeommune reipublicae conferrentur. At quando
+            <lb ed="#V" n="15"/>hoc nunquam factum est, neque ita commode
+            <lb ed="#V" n="16"/>per rempublicam, ciuilem agi potest, non id
+            di<lb ed="#V" n="17" break="no"/>xerim, quo ansa sumatur, vt fiat, sed ad
+            maio<lb ed="#V" n="18" break="no"/>rem iuris explicationem, quo papa id facere
+            <lb ed="#V" n="19"/>consueuit.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4146">
+            At vero vt huiusmodi compositio
+            <lb ed="#V" n="20"/>nes fundamentam habent legitimum, ita mulea
+            <lb ed="#V" n="21"/>indigent circunspectione, vt legitime fiant.
+            Re<lb ed="#V" n="22" break="no"/>quiritur enimin primis vrgeutior causa &amp; certior
+            <lb ed="#V" n="23"/>quam ad conferendas indulgentias: nam in
+            in<lb ed="#V" n="24" break="no"/>dulgentuns solum agitur de dispensatione
+            spiri<lb ed="#V" n="25" break="no"/>tualium bonorum, quae si non valeat quantum
+            <lb ed="#V" n="26"/>indulgentia sonant, non plurimum imminet
+            <lb ed="#V" n="27"/>periculi: in compositionibus vero agitur de
+            <lb ed="#V" n="28"/>consumptione aeris alieni, quod propriis
+            domi<lb ed="#V" n="29" break="no"/>nis, licet incertis, vere debetur, &amp; in pauperes,
+            <lb ed="#V" n="30"/>si illa causa non intercederet, esset totum
+            cro<lb ed="#V" n="31" break="no"/>gandum.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4175">
+            Item: si cum omni obedientia &amp;
+            re<lb ed="#V" n="32" break="no"/>uerentia fas est hoc ad compescendum
+            detra<lb ed="#V" n="33" break="no"/>hentium linguas admonere, fortasse non
+            debe<lb ed="#V" n="34" break="no"/>ret fieri remissio tanta, vt satis sit vaum pro
+            <lb ed="#V" n="35"/>quinquaginta aut sexaginta soluere. Quoniam
+            <lb ed="#V" n="36"/>papa non eas facit tanquam verus dominus,
+            <lb ed="#V" n="37"/>led tanquam dispensator &amp; pater pauperum. Et
+            <lb ed="#V" n="38"/>tamen per tam viles compositiones &amp; parum
+            <lb ed="#V" n="39"/>confertur in bonum publicum, &amp; multum
+            pau<lb ed="#V" n="40" break="no"/>peribus detrahitur, multumque indignis debito
+            <lb ed="#V" n="41"/>ribus indulgetur. Neque forsan tam ordinaria
+            <lb ed="#V" n="42"/>haec compositionum consuetudo tantum
+            aera<lb ed="#V" n="43" break="no"/>no publico confert, quantum vulgo eorum
+            <lb ed="#V" n="44"/>nocet qui minutiores mercaturas exercent,
+            sa<lb ed="#V" n="45" break="no"/>ne qui inde praesentaneam occasionem
+            fallen<lb ed="#V" n="46" break="no"/>di nanciscuntur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4210">
+            Caeterum dum in diplomate
+            <lb ed="#V" n="47"/>compositionis habetur, vt pro duobus
+            argen<lb ed="#V" n="48" break="no"/>tels liberetur quisque ab aere alieno vsque ad
+            sum<lb ed="#V" n="49" break="no"/>mam duodecim aut tredecim ducatorum,
+            cauen<lb ed="#V" n="50" break="no"/>dum est ne qui vigintiquatuor debet, aut
+            plu<lb ed="#V" n="51" break="no"/>res quam tredecim, putet se a toto are alieno
+            <lb ed="#V" n="52"/>liberari si bis aut ter duos argenteos conferat,
+            <lb ed="#V" n="53"/>quasi duas vel tres faciens compositiones. Esset
+            <lb ed="#V" n="54"/>enim hoc, &amp; intentioni, &amp; diplomati pontificis
+            <lb ed="#V" n="55"/>fraudem nectere. Imo qui maiorem summam,
+            <lb ed="#V" n="56"/>quam quae in diplomate taxatur debet, nec pro
+            to<lb ed="#V" n="57" break="no"/>ta nec pro parte potest se pretio duorum
+            argen<lb ed="#V" n="58" break="no"/>teorum componere. Atque &amp; hoc in
+            proesen<lb ed="#V" n="59" break="no"/>tiarum meminisse oportebquod lib. de Iust. &amp;
+            <lb ed="#V" n="60"/>–iur. q. 7. arti. 2. adnotauimus: nempe, aliud
+            es<lb ed="#V" n="61" break="no"/>se creditorem esse absentem, aliud esse
+            incer<lb ed="#V" n="62" break="no"/>tum. Qui enim scit cui debet, reuera per
+            com<lb ed="#V" n="63" break="no"/>positionem cruciatae nullatenus a debito
+            libe<lb ed="#V" n="64" break="no"/>ratuz quantulumcunque illud sit, sed totum
+            cogi<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tur vel Ibsenti mittere) vel dotum in paup tres
+            <lb ed="#V" n="66"/>expendere: quoniam diploma non designat
+            <lb ed="#V" n="67"/>nisi debita incerta.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4259">
+            Neque vero ereditor ob id
+            <lb ed="#V" n="68"/>tantum dicitur incertus, quodi debitor ignoret
+            <lb ed="#V" n="69"/>quisnam sit, quousque solerit pro ratione
+            pre<lb ed="#V" n="70" break="no"/>sui adhibita diligentia explorare nequeat, quis
+            <lb ed="#V" n="71"/>sit. Quare isti coemptores &amp; negociatores nou
+            <lb ed="#V" n="72"/>arbitrentur ita facile se esse securos mentientes
+            <lb ed="#V" n="73"/>sibimetipsis illa quae debent esse ipeerta.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4275">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tandem poltren um elt vtrum qui
+            <lb ed="#V" n="75"/>illo pretio diplomatis compositionem fecit,
+            <lb ed="#V" n="76"/>maneat de toto debito duodecim vel
+            trede<lb ed="#V" n="77" break="no"/>cim ducatorum tutus in conscientia, di in
+            fo<lb ed="#V" n="78" break="no"/>ro exteriori. Respondetur, Papanr id posse sa
+            <lb ed="#V" n="79"/>cere, vbi causa legitima manifesta esset, &amp;
+            <lb ed="#V" n="80"/>aequiori pretio fieret compositio. Attamen
+            <lb ed="#V" n="81"/>cum tam crebro tamque vili pretio
+            compusi<lb ed="#V" n="82" break="no"/>tiones fiant, satis est si maneant tuti in foro
+            <lb ed="#V" n="83"/>conscientiae: nam in foro iudiciario arbitrot
+            <lb ed="#V" n="84"/>Pontificem non intendere cos liberare. Imo
+            <lb ed="#V" n="85"/>si postea creditores comprobarent, qui sua
+            dee<lb ed="#V" n="86" break="no"/>bita legitime comprobarent, non reciperetur
+            <lb ed="#V" n="87"/>debitoris exceptio dicentis se fuisse
+            composi<lb ed="#V" n="88" break="no"/>um pretio in diplomate cruciatae taxato. esset
+            <lb ed="#V" n="89"/>enim hoc latislimam viam fraudibus aperite.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4313">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Et per haec, quae dicta sunt, argumenta
+            fa<lb ed="#V" n="91" break="no"/>cta soluuntur.
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4322">
+            Ad primum enim
+            responde<lb ed="#V" n="92" break="no"/>tur, quod non solum creditor, verum &amp; papa
+            <lb ed="#V" n="93"/>potest iusta de causa debitum incertum remittere,
+            <lb ed="#V" n="94"/>enam si pauperes non consentiant, vt secundo loco
+            <lb ed="#V" n="95"/>arguebamus: quia ipsi non sunt domini illord
+            <lb ed="#V" n="96"/>bonorum, sed'decreto Papae illis obueniunt. "
+          </p>
+          <p xml:id="ddsliv-a3tb4o-d1e4335">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertiumlautem nihil est quod
+            respondea<lb ed="#V" n="98" break="no"/>mus. Tractamus enim quid iuris in
+            composttio<lb ed="#V" n="99" break="no"/>nibus sit, si autem malorum occasionem
+            otfe<lb ed="#V" n="100" break="no"/>rant, non est illud vitium iuris.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

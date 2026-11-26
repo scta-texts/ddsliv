@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 45, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 45, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="187-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3dy6x"><!-- l4d45prae -->
+        <head xml:id="ddsliv-b3dy6x-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3dy6x-d1e103">
+          <lb ed="#V" n="53"/>DE ANIMARVM REC.
+          <lb ed="#V" n="54"/>ptaculis, &amp; suffragijs
+          defun<lb ed="#V" n="55" break="no"/>ctorum,
+          sanctorum<lb ed="#V" n="56" break="no"/>que
+          orationi<lb ed="#V" n="57" break="no"/>bus.
+          <lb ed="#V" n="58"/>DISTINCT. XLV
+        </p>
+        <p xml:id="ddsliv-b3dy6x-d1e119">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="initial"/> D haec autem &amp; alia est de
+          <lb ed="#V" n="60"/>anima, um receptaculis
+          <lb ed="#V" n="61"/>adhibenda meditatio. Vt
+          <lb ed="#V" n="62"/>enim super Ioan. August.
+          <lb ed="#V" n="63"/>ait, Omnes animae cum de
+          <lb ed="#V" n="64"/>hoc seculo exierint,
+          diuer<lb ed="#V" n="65" break="no"/>sas habent receptationes, bonae habent
+          <lb ed="#V" n="66"/>gaudium, malae autem tormenta. Sed cum
+          sa<lb ed="#V" n="67" break="no"/>cta fuerit resurrectio, &amp; bonorum
+          gau<lb ed="#V" n="68" break="no"/>dium amplius erit, &amp; malorum
+          tormen<lb ed="#V" n="69" break="no"/>ta grauiora, quando cum corpore
+          torque<lb ed="#V" n="70" break="no"/>buntur. fuerunt tamen ab orbe condito
+          <lb ed="#V" n="71"/>recepta cula illa numero quinque,
+          nem<lb ed="#V" n="72" break="no"/>pe pro sanctorum animis ante Christi
+          <lb ed="#V" n="73"/>mortem limbus patrum, post uero coelum
+          <lb ed="#V" n="74"/>empyreum, pro his ucro, quae
+          purgan<lb ed="#V" n="75" break="no"/>tur, purgatorium, sed his, quae in letha li
+          <lb ed="#V" n="76"/>crimine de hac luce demigrant,
+          infer<lb ed="#V" n="77" break="no"/>nus cum daemonibus destinatus est, his
+          <lb ed="#V" n="78"/>uero, quae cum solo originali,
+          puero<lb ed="#V" n="79" break="no"/>rum limbus. Vnum ergo est in coelo, &amp;
+          <lb ed="#V" n="80"/>qua uos fuerunt sub terra. Iam uero
+          mo<lb ed="#V" n="81" break="no"/>do limbus patrum uacuus est, sicuti erit
+          <lb ed="#V" n="82"/>post resurrectionem purgatorium. In
+          <lb ed="#V" n="83"/>singula ergo horum receptacula
+          singu<lb ed="#V" n="84" break="no"/>lae pro suis meritis defunctorum animae
+          <lb ed="#V" n="85"/>cum primum corpora exuunt,
+          excipiun<lb ed="#V" n="86" break="no"/>tur. Et quamuis neque a paradiso, neque
+          <lb ed="#V" n="87"/>communi lege ab inferno, neque a
+          pue<lb ed="#V" n="88" break="no"/>rorum limbo possibilis sit exitus in
+          per<lb ed="#V" n="89" break="no"/>petuum, nil tamen obstat, quominus, ut
+          <lb ed="#V" n="90"/>Hiero. aduersus Vigilantium, &amp; 4. libr.
+          <lb ed="#V" n="91"/>dialo. Greg. autores sunt, ex omnibus
+          re<lb ed="#V" n="92" break="no"/>ceptaculis Deo id uel disponente, uel
+          <lb ed="#V" n="93"/>permittente animae ad nos exeant, illuc
+          <lb ed="#V" n="94"/>tandem reuersurae.
+        </p>
+        <p xml:id="ddsliv-b3dy6x-d1e203">
+          <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Cum ergo certa fide docti locum quo
+          <lb ed="#V" n="96"/>animae expurgantur confiteamur, negam
+          <lb ed="#V" n="97"/>dum non est, ut ait in Enchiridio
+          Augu<lb ed="#V" n="98" break="no"/>stinus, defunctorum animas pietate
+          suo<lb ed="#V" n="99" break="no"/>rum uiuentium releuari, cum pro illis
+          <lb ed="#V" n="100"/>sacrificium mediatoris offertur, uel
+          elee<lb ed="#V" n="101" break="no"/>mosyne in ecclesia fiunt. Sed eis haec pro
+          <lb ed="#V" n="102"/>sunt, qui cum uiuerent, ut hec sibi postea
+          <lb ed="#V" n="103"/>prodesse possent, meruerunt. Est enim
+          qui<lb ed="#V" n="104" break="no"/>dam uiuendi modus nec tam bonus, ut
+          <lb ed="#V" n="105"/>non requirat ista post mortem, nec tam
+          <lb ed="#V" n="106"/>malus, ut ei non prosint ista post morte.
+          <lb ed="#V" n="107"/>Est uero talis in bono, ut ista non
+          requi<lb ed="#V" n="108" break="no"/>rat, &amp; est rursus talis in malo, ut nec his
+          <lb ed="#V" n="109"/>ualeat, cum haec uita transierit, adiuuari
+          <lb ed="#V" n="110"/>Quo circa hoc omne meritum compar,
+          <pb ed="#V" n="188-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>tur, quo possit post hanc uitam releuari
+          <lb ed="#V" n="2"/>quispiam uel grauari. Nemo autem se
+          <lb ed="#V" n="3"/>speret, quod hic neglexerit, cum obierit,
+          <lb ed="#V" n="4"/>apud Deum promereri Non igitur ista,
+          <lb ed="#V" n="5"/>quae pro defunctis commendandis
+          fre<lb ed="#V" n="6" break="no"/>quentat ecclesia, illi apostolicae sunt
+          ad<lb ed="#V" n="7" break="no"/>uersa sententiae, qua dictum est, Omnes
+          <lb ed="#V" n="8"/>enim adstabimus ante tribunal Christi,
+          <lb ed="#V" n="9"/>ut referat unusquisque secundum ea, quae
+          <lb ed="#V" n="10"/>per corpus gesfit, siue bonum, siue
+          ma<lb ed="#V" n="11" break="no"/>lum, quia etiam hoc meritum sibi quis
+          <lb ed="#V" n="12"/>que, cum in corpore uiueret,
+          compara<lb ed="#V" n="13" break="no"/>uit, ut ei possent ista prodesse. Non
+          e<lb ed="#V" n="14" break="no"/>nim omnibus prosunt. Et quare non
+          o<lb ed="#V" n="15" break="no"/>mnibus prosunt, nisi propter
+          differen<lb ed="#V" n="16" break="no"/>tiam uitae, quam quisque gessit in
+          cor<lb ed="#V" n="17" break="no"/>pore? Cum ergo sacrificia siue altaris
+          <lb ed="#V" n="18"/>siue quarumcunque eleemosynarum pro
+          <lb ed="#V" n="19"/>baptizatis defunctis omnibus
+          offerun<lb ed="#V" n="20" break="no"/>tur, pro ualde bonis gratiarum actiones
+          <lb ed="#V" n="21"/>sunt, pro non ualde malis,
+          propitiatio<lb ed="#V" n="22" break="no"/>nes, pro ualde malis etsi nulla sunt
+          adiu<lb ed="#V" n="23" break="no"/>menta mortuorum, qualescunque
+          uiuo<lb ed="#V" n="24" break="no"/>rum consolationes existunt. Quibus
+          au<lb ed="#V" n="25" break="no"/>tem prosunt, aut ad hoc prosunt, ut sit
+          <lb ed="#V" n="26"/>plena remissio, aut certe ut tolerabilior
+          <lb ed="#V" n="27"/>fiat ipsa damnatio. Cum ergo, ut. 2.
+          Ma<lb ed="#V" n="28" break="no"/>chab. libr. scriptum est, sancta &amp;
+          salu<lb ed="#V" n="29" break="no"/>bris sit cogitatio pro mortuis exorare,
+          <lb ed="#V" n="30"/>ut a peccatis soluantur, cura nobis
+          sem<lb ed="#V" n="31" break="no"/>per pro mortuis gerenda est, ut ide Aug,
+          <lb ed="#V" n="32"/>Lib. eiusdem titu. late disseruit
+        </p>
+        <p xml:id="ddsliv-b3dy6x-d1e315">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Atqui quemadmodum iusti, qui a
+          le<lb ed="#V" n="34" break="no"/>uioribus reatibus purgantur, nostris egent
+          <lb ed="#V" n="35"/>suffragiis, ita &amp; sancti qui diuino
+          conspe<lb ed="#V" n="36" break="no"/>ctu fruuntur, suis nobis orationibus opi
+          <lb ed="#V" n="37"/>tulantur. Etenim cum Apostolus Roma
+          <lb ed="#V" n="38"/>nos fratres per Iesum Christum, perque
+          spi<lb ed="#V" n="39" break="no"/>ritus sancti charitatem obsecret, ut suis
+          <lb ed="#V" n="40"/>ipsum orationibus adiuuent, quis
+          am<lb ed="#V" n="41" break="no"/>bigat foelices illos in diuinum
+          consor<lb ed="#V" n="42" break="no"/>tium admissos, &amp; in charitate, qua nos
+          <lb ed="#V" n="43"/>dilexerant, confirmatos, pro nobis
+          iu<lb ed="#V" n="44" break="no"/>giter interpellare? Vnde Petrus in. 2.
+          <lb ed="#V" n="45"/>cano. Dabo, inquit, operam &amp;
+          frequen<lb ed="#V" n="46" break="no"/>ter habere uos post obitum meum, ut
+          <lb ed="#V" n="47"/>horum memoriam faciatis. de Hieremia
+          <lb ed="#V" n="48"/>2. lib. Machabaeo. legitur, Hic est, qui
+          <lb ed="#V" n="49"/>multum orat pro populo &amp; uniuersa
+          <lb ed="#V" n="50"/>sancta ciuitate.
+        </p>
+        <p xml:id="ddsliv-b3dy6x-d1e359">
+          Quocirca &amp; ad ipsos
+          <lb ed="#V" n="51"/>nos nostras orationes fundere tum Deo
+          <lb ed="#V" n="52"/>gratum est, tum &amp; nobis commodum,
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>iuxta illud Iob, Voca ergo si est qui
+          ti<lb ed="#V" n="54" break="no"/>bi respondeat, &amp; ad aliquem
+          sancto<lb ed="#V" n="55" break="no"/>rum conuertere. Fuit ergo &amp; de hoc
+          Vi<lb ed="#V" n="56" break="no"/>gilantius haereticus, qui orationes
+          san<lb ed="#V" n="57" break="no"/>ctis dirigendas negabat, quem
+          Hiero<lb ed="#V" n="58" break="no"/>ny. sanctis uerbis insectatus est.
+          Enimue<lb ed="#V" n="59" break="no"/>ro cum uisione illa diuinae substantiae
+          co<lb ed="#V" n="60" break="no"/>gnitionem omnium hauriant, quae ad
+          <lb ed="#V" n="61"/>suum pertinent statum, credendum est
+          <lb ed="#V" n="62"/>illic nostras preces agnoscere. Ait
+          quip<lb ed="#V" n="63" break="no"/>pe in lib. de orando Deum Augu.
+          Ange<lb ed="#V" n="64" break="no"/>Iis, qui sunt apud Deum, innotescunt
+          ora<lb ed="#V" n="65" break="no"/>tiones nostrae, ut quodammodo eas
+          offe<lb ed="#V" n="66" break="no"/>rant Deo, &amp; de his consulant, &amp; quod
+          <lb ed="#V" n="67"/>Deo iubente implendum esse
+          cognoue<lb ed="#V" n="68" break="no"/>rint, hoc nobis euidenter uel latenter re
+          <lb ed="#V" n="69"/>portent. Ob idque angelus ad Tobiam,
+          <lb ed="#V" n="70"/>Cum oraretis, orationem uestram obtu
+          <lb ed="#V" n="71"/>Ii Deo.
+        </p>
+        <p xml:id="ddsliv-b3dy6x-d1e409">
+          Imo uero, nisi nostra culpa
+          obsta<lb ed="#V" n="72" break="no"/>culum obiiciat, efficacissimae sunt apud
+          <lb ed="#V" n="73"/>Deum sanctorum preces, quod
+          Hiero<lb ed="#V" n="74" break="no"/>nymus aduersus eundem
+          Vigilantium<lb ed="#V" n="75" break="no"/>comprobat.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

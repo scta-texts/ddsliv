@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 7, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 7, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="128-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2h3cj"><!-- l4d7prae -->
+        <head xml:id="ddsliv-a2h3cj-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a2h3cj-d1e103">
+          <lb ed="#V" n="83"/>DE SACRAMENTO
+          <lb ed="#V" n="84"/>confirmationis,
+          <lb ed="#V" n="85"/>DISTINCTIOSEPTIMA.
+        </p>
+        <p xml:id="ddsliv-a2h3cj-d1e112">
+          <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="initial"/> Aptismo
+          sacramento<lb ed="#V" n="87" break="no"/>rum confirmationis
+          <lb ed="#V" n="88"/>proximum est. Ait
+          <lb ed="#V" n="89"/>enim Melchiades
+          Pa<lb ed="#V" n="90" break="no"/>pa, ita haec duo
+          sacra<lb ed="#V" n="91" break="no"/>menta esse
+          coniun<lb ed="#V" n="92" break="no"/>cta, vt adinuicem,
+          ni<lb ed="#V" n="93" break="no"/>si morte
+          praeuenien<lb ed="#V" n="94" break="no"/>te, nullatenus possint segregari. Fuit
+          er<lb ed="#V" n="95" break="no"/>go a Christo ipso redemptore nostro, non
+          <lb ed="#V" n="96"/>exhibendo, sed promittendo institutum.
+          <lb ed="#V" n="97"/>Datur enim in illo plenitudo spiritus
+          san<lb ed="#V" n="98" break="no"/>cti, de qua Ioann. 16. Si non abiero,
+          para<lb ed="#V" n="99" break="no"/>cletus non veniet ad vos: si autem
+          abie<lb ed="#V" n="100" break="no"/>ro, mittam eum ad vos. Id quod &amp; Luc.
+          <lb ed="#V" n="101"/>24. designatum est, vbi discipuli a
+          Domi<lb ed="#V" n="102" break="no"/>no iussi sunt sedere in ciuitate donec
+          in<lb ed="#V" n="103" break="no"/>duerentur virtute ex alto.
+        </p>
+        <p xml:id="ddsliv-a2h3cj-d1e155">
+          <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Est autem eius materia chrisma ab
+          epi<lb ed="#V" n="105" break="no"/>scopo consecratum, iuxta illud
+          Innocen<lb ed="#V" n="106" break="no"/>tij Papae. Presbyteris cum baptizant
+          chri<lb ed="#V" n="107" break="no"/>smate baptizatos vngere liceat, quod ab
+          <lb ed="#V" n="108"/>episcopo fuerat consecratum, non tamen
+          <lb ed="#V" n="109"/>frontem ex eodem oleo signare, quod
+          so<lb ed="#V" n="110" break="no"/>lum debetur episcopis. Forma autem est,
+          <lb ed="#V" n="111"/>qua more solemni ecclesia vtitur.
+          Con<lb ed="#V" n="112" break="no"/>signo te signo crucis, &amp; confirmo te chril
+          <pb ed="#V" n="129-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>mate salutis in nomine patris &amp; filii &amp;
+          <lb ed="#V" n="2"/>spiritus sancti. Quae quidem consignatio in
+          <lb ed="#V" n="3"/>fronte perficitur. Vnde lib. de institutione
+          <lb ed="#V" n="4"/>clericorum Rabanus. Signat, inquit,
+          bapti<lb ed="#V" n="5" break="no"/>zatus chrismate in summitate capitis per
+          <lb ed="#V" n="6"/>sacerdotem, per pontificem vero in fronte.
+        </p>
+        <p xml:id="ddsliv-a2h3cj-d1e195">
+          <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Et cum effectus huius sacramenti per
+          <lb ed="#V" n="8"/>aduentum spiritus sancti, quo (vt Act. 2.
+          le<lb ed="#V" n="9" break="no"/>pitur) tota domus, omnesque illic praesentes
+          <lb ed="#V" n="10"/>repleti sunt significetur, fit vt vniuersis
+          <lb ed="#V" n="11"/>Christianis exhiberi possit. In cuius
+          qui<lb ed="#V" n="12" break="no"/>dem celebratione, veluti in collatione
+          ba<lb ed="#V" n="13" break="no"/>ptismi, aliqs etiam susceptor, &amp; patrinus
+          re<lb ed="#V" n="14" break="no"/>quirit, vt Innoc. Papa. 30. q. 4. Si quis.
+          ad<lb ed="#V" n="15" break="no"/>monuit. Quapropter, &amp; i hoc sacramento
+          <lb ed="#V" n="16"/>similis contrahit affinitas, vt illic subditur.
+        </p>
+        <p xml:id="ddsliv-a2h3cj-d1e221">
+          <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Effectus demum huius sacramenti est
+          <lb ed="#V" n="18"/>tum gratiae plenitudo &amp; robur: iuxta illud
+          <lb ed="#V" n="19"/>verbum eiusdem Melchiadis. Spiritus
+          san<lb ed="#V" n="20" break="no"/>ctus in fonte baptismi plenitudinem
+          tri<lb ed="#V" n="21" break="no"/>buit ad innocentiam, in confirmatione
+          <lb ed="#V" n="22"/>vero augmentum praestat ad gratiam, tum
+          <lb ed="#V" n="23"/>subinde character, qui eiusdem roboris
+          <lb ed="#V" n="24"/>signum est: quare non est iterabile.
+        </p>
+        <p xml:id="ddsliv-a2h3cj-d1e242">
+          <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Minister ergo huius sacramenti ex
+          offi<lb ed="#V" n="26" break="no"/>cio solus episcopus est, iuxta verbum Euse.
+          <lb ed="#V" n="27"/>papae, qui ait. Manus impositionis
+          sacra<lb ed="#V" n="28" break="no"/>mentum magna veneratione tenendum est,
+          <lb ed="#V" n="29"/>quod ab alijs perfici non potest, nisi a
+          sum<lb ed="#V" n="30" break="no"/>mis sacerdotibus. Quod si aliter
+          praesum<lb ed="#V" n="31" break="no"/>ptum fuerit, irritum habeatur &amp; vacuum.
+          <lb ed="#V" n="32"/>Tametsi possit ex pontificis Maximi dispem
+          <lb ed="#V" n="33"/>i satione simplici presbytero committi, vt ex
+          <lb ed="#V" n="34"/>Gregorio ad Ianuarium episcopum colligit.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

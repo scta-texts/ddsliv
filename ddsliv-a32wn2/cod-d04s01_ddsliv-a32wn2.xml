@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 14, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 14, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="248-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a32wn2"><!-- l4d14prae -->
+        <head xml:id="ddsliv-a32wn2-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a32wn2-d1e103">
+          <lb ed="#V" n="96"/>DE POENITENTIA
+          <lb ed="#V" n="97"/>secundum se.
+          <lb ed="#V" n="98"/>DISTINCTIO XIIII.
+        </p>
+        <p xml:id="ddsliv-a32wn2-d1e112">
+          <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="initial"/> Est haec sacramenta tria,
+          <lb ed="#V" n="100"/>quae per se ad vitam
+          at<lb ed="#V" n="101" break="no"/>tinent spiritualem,
+          quar<lb ed="#V" n="102" break="no"/>tum est poenitentia, que
+          <lb ed="#V" n="103"/>longe positis a Deo
+          ne<lb ed="#V" n="104" break="no"/>cessaria est medicina.
+          <lb ed="#V" n="105"/>Est enim poenitentia sacramentum
+          remis<lb ed="#V" n="106" break="no"/>sionis peccatorum, quae post baptismum
+          <lb ed="#V" n="107"/>committuntur. Quare, vti ait
+          Hiero<lb ed="#V" n="108" break="no"/>nymus, secunda tabula est post
+          naufra<lb ed="#V" n="109" break="no"/>gium. Vnde materia eius peccata sunt
+          <lb ed="#V" n="110"/>per contritionem confessionem &amp;
+          satisfa<lb ed="#V" n="111" break="no"/>ctionem clauibus ecclesiae subiecta.
+          For<lb ed="#V" n="112" break="no"/>ma vero, Ego te absoluo, ex verbis
+          Chri<lb ed="#V" n="113" break="no"/>sti collecta. Quodcunque solueris
+          su<lb ed="#V" n="114" break="no"/>per terram, erit solutum &amp; in coelis.
+        </p>
+        <p xml:id="ddsliv-a32wn2-d1e150">
+          <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Est ergo poenitentia euangelicum
+          sa<lb ed="#V" n="116" break="no"/>cramentum, secundum illud Lucae vlt.
+          <lb ed="#V" n="117"/>C portebat Christum pati, &amp; resurgere
+          <lb ed="#V" n="118"/>a mortuis die tertia, &amp; praedicari in nomi
+          <pb ed="#V" n="249-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>ne eius poenitentiam &amp; remissione
+          pec<lb ed="#V" n="2" break="no"/>catorum in omnes gentes. Quapropter
+          <lb ed="#V" n="3"/>vniuersis, qui crimine aliquo mortali
+          sor<lb ed="#V" n="4" break="no"/>descunt, necessarium sacramentum est,
+          ad<lb ed="#V" n="5" break="no"/>monente Domino. Si poenitentiam non
+          <lb ed="#V" n="6"/>habueritis, omnes simul peribitis. Atque
+          <lb ed="#V" n="7"/>adeo quoties homo relabitur, toties idem
+          <lb ed="#V" n="8"/>est iterabile sacramentum. Respondit enim
+          <lb ed="#V" n="9"/>Christus quaerenti Petro, Quoties
+          deli<lb ed="#V" n="10" break="no"/>cta delinquentibus dimitteret. Non
+          di<lb ed="#V" n="11" break="no"/>co tibi vsque septies, sed vsque
+          septuagies<lb ed="#V" n="12" break="no"/>septies.
+        </p>
+        <p xml:id="ddsliv-a32wn2-d1e193">
+          <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Neque vero solum dum homo eccle.
+          <lb ed="#V" n="14"/>siae clauibus, vt per eius ministrum
+          absol<lb ed="#V" n="15" break="no"/>uatur, subijcitur, sacramentum est, verum
+          <lb ed="#V" n="16"/>&amp; poenitentis actus, qui eius materia
+          exi<lb ed="#V" n="17" break="no"/>e stunt, vera sunt virtus, quam &amp;
+          Praecur<lb ed="#V" n="18" break="no"/>sor ac subinde Dominus praedicabant,
+          di<lb ed="#V" n="19" break="no"/>centes, Poenitentiam agite,
+          appropinqua<lb ed="#V" n="20" break="no"/>uit enim regnum coelorum. Est autem
+          spe<lb ed="#V" n="21" break="no"/>cialis virtus, ad iustitiam attinens
+          vindi<lb ed="#V" n="22" break="no"/>catiuam iuxta verbum Augustini,
+          Poeni<lb ed="#V" n="23" break="no"/>tentia est quaedam dolentis vindicta
+          pu<lb ed="#V" n="24" break="no"/>niens in se, quod dolet commisisse. Cui
+          al<lb ed="#V" n="25" break="no"/>ludens Ambrosius Poenitentia, inquit,
+          <lb ed="#V" n="26"/>est mala praeterita plangere, &amp;
+          plangen<lb ed="#V" n="27" break="no"/>da iterum non committere.
+        </p>
+        <p xml:id="ddsliv-a32wn2-d1e230">
+          <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Causam vero, licet Deum habeat
+          po<lb ed="#V" n="29" break="no"/>tissimam, qui illam infundit, habere etiam
+          <lb ed="#V" n="30"/>potest &amp; timorem seruilem, iuxta verbum
+          <lb ed="#V" n="31"/>Esaix, A timore tuo Domine
+          concepi<lb ed="#V" n="32" break="no"/>mus, &amp; quasi parturiuimus, &amp;
+          peperi<lb ed="#V" n="33" break="no"/>mus spiritum salutis.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

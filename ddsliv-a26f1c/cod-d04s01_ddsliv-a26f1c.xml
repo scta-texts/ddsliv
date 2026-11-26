@@ -1,0 +1,1156 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 2, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 2, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="61-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a26f1c"><!-- l4d2q2 -->
+        <head xml:id="ddsliv-a26f1c-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-a26f1c-Hd1e103" type="question-title">De baptismo Ioannis</head>
+        <p xml:id="ddsliv-a26f1c-d1e106">
+          <pb ed="#V" n="61-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE BAPTISMO
+          <lb ed="#V" n="2"/>Ioannis.
+          <lb ed="#V" n="3"/>QVAESTIO II.
+        </p>
+        <p xml:id="ddsliv-a26f1c-d1e119">
+          <lb ed="#V" n="4"/>5. Thomas. 3. parte, quaest. 38
+        </p>
+        <div xml:id="ddsliv-a26f1c-Dd1e124">
+          <head xml:id="ddsliv-a26f1c-Hd1e126">Articulus 1</head>
+          <head xml:id="ddsliv-a26f1c-Hd1e128" type="question-title">Utrum fuerit conveniens baptismum Ioannis ante baptismum Christi divinitus institui</head>
+          <p xml:id="ddsliv-a26f1c-d1e131">
+            <lb ed="#V" n="5"/>ARTICVLVS. I.
+            <lb ed="#V" n="6"/>Vtrum fuerit conueniens baptismum Ioannis anta
+            <lb ed="#V" n="7"/>baptismum Christi diuinitus
+            <lb ed="#V" n="8"/>institui.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e142">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="initial"/> E baptismo Ioannis. D. Tho.
+            <lb ed="#V" n="10"/>hic sacramentorum tractatu
+            <lb ed="#V" n="11"/>nihil meminit propterea, quod
+            <lb ed="#V" n="12"/>superius distinct. 38. inter
+            e<lb ed="#V" n="13" break="no"/>narrandam vitam Christi de
+            <lb ed="#V" n="14"/>illo satis praedixerat, vnde
+            <lb ed="#V" n="15"/>nos articulos quaestionis
+            hu<lb ed="#V" n="16" break="no"/>ius desumpsimus, eo quod
+            <lb ed="#V" n="17"/>exactius illic, quam in 4. rem definierit. At
+            ve<lb ed="#V" n="18" break="no"/>ro quoniam D. Thom. saepenumero solet
+            maio<lb ed="#V" n="19" break="no"/>ris elucidationis gratia materias in
+            minutissi<lb ed="#V" n="20" break="no"/>mos articulos dispertiri, nunquam in
+            subsequen<lb ed="#V" n="21" break="no"/>tibus eos, qui facillimi fuerint, in breuius
+            com<lb ed="#V" n="22" break="no"/>pendium perstringemus. Igitur licet sex
+            septen<lb ed="#V" n="23" break="no"/>ve ipse multiplicet, quatuor nobis, quibus illos
+            <lb ed="#V" n="24"/>comprehendamus, satis erunt.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e180">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Primo ergo de eius inststutione quaeritur,
+            <lb ed="#V" n="26"/>an fuerit conueniens. Et; arguitur a parte
+            ne<lb ed="#V" n="27" break="no"/>gatiua. Omnis sacramentalis ritus ad aliquam
+            <lb ed="#V" n="28"/>Legem pertinet, vt patet in antiquis &amp; nostris:
+            <lb ed="#V" n="29"/>Ioannes autem non fuit alicuius legis
+            institu<lb ed="#V" n="30" break="no"/>tor, nec in illo vlla incoepit lex noua, sed vt
+            Lu<lb ed="#V" n="31" break="no"/>oe. Lhabetur, fuit tantum propheta altistimi:
+            <lb ed="#V" n="32"/>prophetarum autem non fuit titum aliquem
+            <lb ed="#V" n="33"/>introducere nouum, sed ad legis positae
+            obser<lb ed="#V" n="34" break="no"/>uationem populum inducere: ergo nihil opus
+            <lb ed="#V" n="35"/>erat baptismate illo, eo potissime, quod
+            popu<lb ed="#V" n="36" break="no"/>Ius, ille tanta baptismatum superfluitate
+            redun<lb ed="#V" n="37" break="no"/>dabat, vt amplior multiplicat o nocua
+            appare<lb ed="#V" n="38" break="no"/>ret. Leoitur enim Marci. 7. quod Pharisaei x
+            Iu<lb ed="#V" n="39" break="no"/>daei non manducabant, nisi crebro manus
+            la<lb ed="#V" n="40" break="no"/>uarent, abundabantque baptismatibus
+            cali<lb ed="#V" n="41" break="no"/>cum, &amp; vrceorum, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e221">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="indent"/> Secundo, quod non fuerit diuinitus
+            institu<lb ed="#V" n="43" break="no"/>tus ex ipso proprio nomine constat, si enim a
+            <lb ed="#V" n="44"/>Deo fuisset iastitutus, non diceretur baptismus
+            <lb ed="#V" n="45"/>Ioannis: propterea enim baptismus Christi non
+            <lb ed="#V" n="46"/>dicitur Pauli nec Apollo, vt 1. Corinth. 1. ait
+            <lb ed="#V" n="47"/>Apostolus, cum tamen Christus ipse Matth. 21.
+            <lb ed="#V" n="48"/>Ioannis ipsum appellet, interrogans, a coelo an
+            <lb ed="#V" n="49"/>ex hominibus fuerit. Sed praeterea tertio id
+            in<lb ed="#V" n="50" break="no"/>de confirmatur, quod nullum fuit vnquam
+            <lb ed="#V" n="51"/>diuinum sacramentum, quod non aliquibus
+            <lb ed="#V" n="52"/>miraculis esset confirmatum. Ob hoc enim
+            <lb ed="#V" n="53"/>Dominus ( vt Exod. 4. legitur) Moysi
+            po<lb ed="#V" n="54" break="no"/>testatem dedit signa faciendi. Et ad Hebrae.
+            <lb ed="#V" n="55"/>2. aut Paul. fidem nostram, dum principium
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="56"/>accepit, constante Deo, signis &amp; prodigijs
+            fuis<lb ed="#V" n="57" break="no"/>se confirmatam. Item sacramenta diuinitus
+            <lb ed="#V" n="58"/>instituta, vt quaest. praecedenti dicebamus,
+            <lb ed="#V" n="59"/>praecepto aliquo debent esse proposita: de
+            ba<lb ed="#V" n="60" break="no"/>ptista autem legitur Ioann. 10. quod signum
+            <lb ed="#V" n="61"/>fecit nullum: neque vero de eius baptismo
+            <lb ed="#V" n="62"/>vllum extat in euangelio praeceptum: ergo nec
+            <lb ed="#V" n="63"/>fuit diuinitus institutus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e274">
+            In contrarium est
+            <lb ed="#V" n="64"/>locus ille Ioannis. 1. Qui me misit baptizare
+            <lb ed="#V" n="65"/>in aqua ille mihi dixit, &amp;c.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e281">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Ad hanc quaestionem tribus
+            conclusioni<lb ed="#V" n="67" break="no"/>bus respondetur. Prima. Conueniens fuit
+            <lb ed="#V" n="68"/>vt ritus ille baptizandi Ioannis baptismum
+            <lb ed="#V" n="69"/>Christi antecederet. Probatur rationibus
+            qua<lb ed="#V" n="70" break="no"/>tuor. Prima est Augustin. super Ioann. t
+            ra<lb ed="#V" n="71" break="no"/>ctat. 5. quia oportebat Christum ab illo
+            ba<lb ed="#V" n="72" break="no"/>ptizari, vt tactu suae mundissimae carnis vim
+            <lb ed="#V" n="73"/>regeneratiuam conferret aquis, quae essent
+            <lb ed="#V" n="74"/>materia baptismi sui. Secundo, vt illic
+            Chri<lb ed="#V" n="75" break="no"/>stus innotesceret populo, iuxta verbum
+            ip<lb ed="#V" n="76" break="no"/>sius Baptistae, vt manifestetur in Israel
+            pro<lb ed="#V" n="77" break="no"/>pterea veni ego in aqua baptizans.
+            Con<lb ed="#V" n="78" break="no"/>fluentibus enim ad eum turbis, eum
+            annun<lb ed="#V" n="79" break="no"/>ciabat esse Messiam, qui baptizaturus erat
+            <lb ed="#V" n="80"/>spiritu sancto &amp; igne, atque adeo agnum,
+            <lb ed="#V" n="81"/>qui tolleret peccata mundi. Id quod vt
+            su<lb ed="#V" n="82" break="no"/>per Ioann. cap. 1. ait Chrysost. commodius
+            <lb ed="#V" n="83"/>fiebat, quam si Ioanni per singulos vicos &amp;
+            <lb ed="#V" n="84"/>domos discurrendum esset. Tertio vt suo
+            ba<lb ed="#V" n="85" break="no"/>ptismo assuesaceret homines ad baptismum
+            <lb ed="#V" n="86"/>Christi. Vnde Gregorius in quadam homilia,
+            <lb ed="#V" n="87"/>ideo Ioannes, inquit, baptizauit, vt
+            praecursio<lb ed="#V" n="88" break="no"/>nis suae ordinem seruans, qui nasci turum
+            Do<lb ed="#V" n="89" break="no"/>minum nascendo praeuenerat, baptizando quo
+            <lb ed="#V" n="90"/>que baptizaturum praeueniret. Quarto, vt ad
+            <lb ed="#V" n="91"/>poenitentiam homines inducens eos, ad digne
+            <lb ed="#V" n="92"/>suscipiendum baptismum Christi praeparet.
+            <lb ed="#V" n="93"/>Vnde Beda super Ioan. cap. 1. Quantum,
+            in<lb ed="#V" n="94" break="no"/>quit, catechumenis nondum baptizatis prodest
+            <lb ed="#V" n="95"/>doctrina fidei, tantum profuit baptismus
+            Ioan<lb ed="#V" n="96" break="no"/>nis ante baptisma Christi.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e352">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Baptismus Ioannis
+            par<lb ed="#V" n="98" break="no"/>tim fuit a Deo, partimque ab ipso Ioanne.
+            <lb ed="#V" n="99"/>Nam si ritum baptizandi consideres,
+            familia<lb ed="#V" n="100" break="no"/>ri spiritus sancti reuelatione ad id Ioannes
+            <lb ed="#V" n="101"/>fuit missus, vt verba citata monstrant. Qui
+            <lb ed="#V" n="102"/>misit me baptizare, &amp;c. Si autem effectum,
+            <lb ed="#V" n="103"/>nihil in eo fuit, quod Ioannes ipse non
+            pos<lb ed="#V" n="104" break="no"/>set praestare. Quoniam, vt illico dicturi
+            su<lb ed="#V" n="105" break="no"/>mus, gratiam non conferebat, sed tantum
+            <lb ed="#V" n="106"/>abluebat corpora.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e377">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Baptismus ille non fuit;
+            <lb ed="#V" n="108"/>sacramentum. Contrarum asserit. D. Thom.
+            <lb ed="#V" n="109"/>in 4. distinct. 2. quaest. 2. artic. 1. Tamen 3. par.
+            <lb ed="#V" n="110"/>quaestio. quam hic tractamus, art. 1. in
+            solutio<lb ed="#V" n="111" break="no"/>ne. 1. mutato proposito hanc conclusionem
+            af<lb ed="#V" n="112" break="no"/>firmat, dicens, quod non erat per se
+            sacramen<lb ed="#V" n="113" break="no"/>tum, sed quasi quoddam sacramentale
+            dispo<lb ed="#V" n="114" break="no"/>nens ad baptismum Christi.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e398">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> De baptismo Ioannis Matth. 3. complura
+            <lb ed="#V" n="116"/>scripta reliquimus. Fuit enim apprime
+            conde<lb ed="#V" n="117" break="no"/>cens, vt quemadmodum erat apud
+            Malachiam<lb ed="#V" n="118" break="no"/>praecantatum, Deus Baptistam mitteret, ceu
+            <lb ed="#V" n="119"/>angelum ante faciem Christi, qui praepararet
+            <pb ed="#V" n="61-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>viam eius ante ipsum. Nam cum tunc
+            tempo<lb ed="#V" n="2" break="no"/>ris iudaeorum superbia ipsos eousque
+            extaecas<lb ed="#V" n="3" break="no"/>set, vt Messiam cum pompa &amp; throno
+            tempora<lb ed="#V" n="4" break="no"/>li venturum expectarent, ipse tamen venturus
+            <lb ed="#V" n="5"/>esset sedens super asina &amp; pullum subiugalem,
+            <lb ed="#V" n="6"/>vix vllus populi eum agnosceret, sed omnes
+            re<lb ed="#V" n="7" break="no"/>pudiarent, vt procerrs fecerunt. Fuit ergo
+            ma<lb ed="#V" n="8" break="no"/>xime opera pretium, vt eius praecursor tam
+            stu<lb ed="#V" n="9" break="no"/>penda, vitae sanctimonia antecederet, vt idem
+            <lb ed="#V" n="10"/>ipse Messias posset existimari, vt postquam
+            tan<lb ed="#V" n="11" break="no"/>tam nancisceretur autoritatem suo ipsius
+            testi<lb ed="#V" n="12" break="no"/>monio populum ad Christum, vt ad verum
+            Mes<lb ed="#V" n="13" break="no"/>siam remitteret. Atqui vt hanc autoritatem
+            <lb ed="#V" n="14"/>Chrittus illi conciliaret, tam egregio laude
+            en<lb ed="#V" n="15" break="no"/>comio illum ad turbas commendando extulit.
+            <lb ed="#V" n="16"/>Ob idque cum circuncisio tam chara illis fuis
+            <lb ed="#V" n="17"/>T set, tantique eam, vt quam a Deo acceperant
+            aesti<lb ed="#V" n="18" break="no"/>marent, durissimum erat, vt illam
+            relinquerent<lb ed="#V" n="19" break="no"/>baptizantique Christo fabri filio, auscultarent.
+            <lb ed="#V" n="20"/>Et ideo oportuit, vt loannes de genere sacerdo
+            <lb ed="#V" n="21"/>tum, quibus oportebat circuncisionis
+            caeremo<lb ed="#V" n="22" break="no"/>niam tueri, illo bapuzandi ritu ab illa diuerso
+            <lb ed="#V" n="23"/>populum demulceret, &amp; a baptismum Christi
+            <lb ed="#V" n="24"/>inclinaret. Hac ergo ratione tam prima, quam
+            <lb ed="#V" n="25"/>secunda conclusio probatur: nempe, &amp; quod ritus
+            <lb ed="#V" n="26"/>ille fuit decens, &amp; quod ideo fuit Deo inspiran
+            <lb ed="#V" n="27"/>te institutus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e476">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Adnotanda est tamen differentia inter illum
+            <lb ed="#V" n="29"/>ritum &amp; circuncisionem &amp; nostra sacramenta.
+            <lb ed="#V" n="30"/>Nam circuncisionem Deus ipse instituit,
+            ius<lb ed="#V" n="31" break="no"/>fitque nostra sacramenta Christus. Ritum
+            ta<lb ed="#V" n="32" break="no"/>men illum loannes instituit, licet diuinitus
+            af<lb ed="#V" n="33" break="no"/>fulsus. Aliud est enim Deum ipsum per se
+            ali<lb ed="#V" n="34" break="no"/>quid instituere, aliud vero hominem
+            diumitus<lb ed="#V" n="35" break="no"/>afflatum. Nam sacramenta Deus instituit:
+            sa<lb ed="#V" n="36" break="no"/>cramentalia vero, atque alias caeremonias
+            ec<lb ed="#V" n="37" break="no"/>clesia per appulsum spiritus sancti. Q uate
+            sa<lb ed="#V" n="38" break="no"/>cramenta, dicuntur de iure diuino,
+            sacramen<lb ed="#V" n="39" break="no"/>talia vero &amp; leges ecclesiae de iure pontificio.
+            <lb ed="#V" n="40"/>Ob idque non est dicendum simpliciter
+            baptis<lb ed="#V" n="41" break="no"/>mum loannis fuisse de iure diuino, sed cum
+            mo<lb ed="#V" n="42" break="no"/>deramine (vt ait S. Thom.) fuisse a solo Deo in
+            <lb ed="#V" n="43"/>quantum Deus in homine operatur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e514">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguis. Ergo isto modo caeremoniae
+            sa<lb ed="#V" n="45" break="no"/>cramentales, quas ecclesia instituit, possent
+            di<lb ed="#V" n="46" break="no"/>ci de iure diuino. Negatur consequentia: quia
+            <lb ed="#V" n="47"/>ecclesia solum vtitur speciali inspiratione in
+            <lb ed="#V" n="48"/>genere &amp; manutenentia quadam, ne in suis
+            san<lb ed="#V" n="49" break="no"/>ctionibus erret. Ioannes autem specialem &amp;
+            <lb ed="#V" n="50"/>expressam reuelationem ad modum prophetae
+            <lb ed="#V" n="51"/>suscepit illius ritus: neque vero solam
+            reuela<lb ed="#V" n="52" break="no"/>tionem &amp; instinctum, vt id faceret, sicuti de
+            <lb ed="#V" n="53"/>Christo legitur, quod fuit ductus ab spiritu
+            in<lb ed="#V" n="54" break="no"/>desertum, sed vt credibilius est praeceptum etiam
+            <lb ed="#V" n="55"/>audiuit diuinum vel mente vel certe voce, hoc
+            <lb ed="#V" n="56"/>enim sonat &amp; admonet verbum Qui misit me.
+            <lb ed="#V" n="57"/>Quamobrem. D. Thom. bene ait in 4. distin. 2.
+            <lb ed="#V" n="58"/>quaest. 2. arti. 1. quod Ioannes suum baptismom in
+            <lb ed="#V" n="59"/>stituit praecepto diuino, vnde institutio ipsius
+            <lb ed="#V" n="60"/>fuit a Deo per autoritatem, &amp; a loanne per
+            mi<lb ed="#V" n="61" break="no"/>nisterium. Itaque loannes non fuit nudus
+            mini<lb ed="#V" n="62" break="no"/>ster, vt ministri sacramentorum Christi, qui
+            ni<lb ed="#V" n="63" break="no"/>hil faciunt nisi applicare sacramenta. Sed fuit
+            <lb ed="#V" n="64"/>institutor, praecepto tamen Dei. Quorum
+            v<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>trunque simul docuit nos Christus Matth. *1.
+            <lb ed="#V" n="66"/>dicens. Baptismus Ioannis vnde erat, a coelo, an
+            <lb ed="#V" n="67"/>ex hominibus? Quasi dixisset, Ioannis erat
+            <lb ed="#V" n="68"/>tanquam institutoris &amp; ministri, caelitus tamen
+            <lb ed="#V" n="69"/>praeceptum acceperat.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e575">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Igitur ad primum argumentum in capite
+            fa<lb ed="#V" n="71" break="no"/>ctum respondetur, quod etsi in Ioanne nulla lex n
+            <lb ed="#V" n="72"/>coeperit, cuius ipse fuerit lator, coepit tamen
+            no<lb ed="#V" n="73" break="no"/>ua, cuius fuit dispositor. Vnde Matth. 11.
+            Pro<lb ed="#V" n="74" break="no"/>phetx &amp; lex vsque ad loannem: ab eius tamen
+            <lb ed="#V" n="75"/>diebus regnum coelorum vim patitur. Quare
+            <lb ed="#V" n="76"/>ritus ille nullatenus ad antiqnam legem
+            perti<lb ed="#V" n="77" break="no"/>nebat, sed euangelicam. Non quidem tanquam
+            <lb ed="#V" n="78"/>sacramentum, hoc enim constitue te legis
+            latori<lb ed="#V" n="79" break="no"/>reseruatur, sed tanquam dispositio &amp;
+            praepara<lb ed="#V" n="80" break="no"/>tio. Ac proinde ad id quod subditur,
+            responde<lb ed="#V" n="81" break="no"/>tur, Ioannem non tantum fuisse prophetam, sed
+            <lb ed="#V" n="82"/>plusquam prophetam. Vnde Augustinus super
+            Ioan<lb ed="#V" n="83" break="no"/>tract. 1. baptizare inquit nulli vnquam
+            prophe<lb ed="#V" n="84" break="no"/>tarum aut iustorum concessum fuit, vt eius
+            di<lb ed="#V" n="85" break="no"/>ceretur baptismus, sed soli Ioanni, qui sic fuit
+            ter<lb ed="#V" n="86" break="no"/>minus antiquae legis, vt initium esset nouo,
+            tan<lb ed="#V" n="87" break="no"/>quam homines ab illius caeremonijs &amp;
+            rtibus<lb ed="#V" n="88" break="no"/>auertens, ad huiusque obseruantiam subinde
+            <lb ed="#V" n="89"/>conuertens. Quapropter eius baptismus non
+            <lb ed="#V" n="90"/>est ea trutina pendendus, quo illa Iudaeorum
+            ina<lb ed="#V" n="91" break="no"/>nia bapti mata, quae praeter corporis munditam
+            <lb ed="#V" n="92"/>nihil aliud egregium praestabant.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e628">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, baptismum
+            Ioan<lb ed="#V" n="94" break="no"/>nis ob id fuisse permissum ministri nomine
+            ap<lb ed="#V" n="95" break="no"/>pellari, quod sola corpora abluebat, non animam
+            <lb ed="#V" n="96"/>secundum illud Matth. 3. Ego baptizo vos in
+            <lb ed="#V" n="97"/>aqua, ille baptizabit in spiritu sancto: quare
+            <lb ed="#V" n="98"/>nihil faciebat, quod homo non posset facere.
+            <lb ed="#V" n="99"/>Baptismus vero Christi intus mundat
+            ani<lb ed="#V" n="100" break="no"/>mam: quare non potest tribui ministro, vt
+            Pau<lb ed="#V" n="101" break="no"/>lo, Cephae, aut Apollo, sed Christo, qui author
+            <lb ed="#V" n="102"/>est gratiae. Secunda ratio est, vt ait in 4. S. Th.
+            <lb ed="#V" n="103"/>quam hic declarauimus: nempe, quod Ioannes
+            in<lb ed="#V" n="104" break="no"/>stitu tor fuit llius baptismi. Quin vero ipse
+            so<lb ed="#V" n="105" break="no"/>lus eius promulgator solusque minister,
+            quan<lb ed="#V" n="106" break="no"/>tum ad vsum, quippe cui peculiariter fuit
+            com<lb ed="#V" n="107" break="no"/>missum ministerium, vt nemo alius illo ritu
+            ba<lb ed="#V" n="108" break="no"/>ptizaret. Ad tertiun respondetur, quod cum
+            <lb ed="#V" n="109"/>tota loannis doctrina &amp; operatio ad Christum
+            <lb ed="#V" n="110"/>ordinaretur, qui &amp; suam ipsius praedicationem
+            <lb ed="#V" n="111"/>&amp; Ioannis, signorum multitudine confirmauit,
+            <lb ed="#V" n="112"/>non decuit eundem Baptistam vllo clarere
+            mi<lb ed="#V" n="113" break="no"/>raculo, ne homines in illum, sicut in Christum
+            <lb ed="#V" n="114"/>oculos conijcerent, sed omnes ad solum
+            Chri<lb ed="#V" n="115" break="no"/>stum attentionem dirigerent. Vnde Ioannes
+            <lb ed="#V" n="116"/>quaerentibus quis esset, non miraculis, sed solo
+            <lb ed="#V" n="117"/>Etaiae testimonio respondit, vox clamantis in
+            <lb ed="#V" n="118"/>deserto. &amp;c. Tametsi eximia vitae sanctimonia
+            <lb ed="#V" n="119"/>pro multis miraculis valeret ad suam
+            autorita<lb ed="#V" n="120" break="no"/>tem adstruendam. Mirabile enim erat, vti ait
+            <lb ed="#V" n="121"/>illic &amp; Chrysostomus, in humano corpore
+            tan<lb ed="#V" n="122" break="no"/>tam poenitentiam videre. Praecepto autem
+            illiu<lb ed="#V" n="123" break="no"/>baptismi non opus erat publico, quod in sacram
+            <lb ed="#V" n="124"/>scripturam postmodum reserretur!, eo quod non
+            <lb ed="#V" n="125"/>crat nisi perexiguo tempore duraturus, sed
+            sa<lb ed="#V" n="126" break="no"/>tis erat per intrinsecam reuelationem inditum
+            <lb ed="#V" n="127"/>fu fle loannis. Quod si arguas. Si Ioannes
+            <lb ed="#V" n="128"/>tenebatur baptizare, consequitur, vt &amp; populus
+            <pb ed="#V" n="62-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>etiam baptizari obligaretur, atque adeo
+            neces<lb ed="#V" n="2" break="no"/>farinm erat praeceptum puolicum. Negatur
+            <lb ed="#V" n="3"/>populum peculiari praecepto diuino obligari
+            <lb ed="#V" n="4"/>tunc ad illum baptismum: quia nullum
+            eius<lb ed="#V" n="5" break="no"/>modi extat mandatum, neque ille erat ad
+            salu<lb ed="#V" n="6" break="no"/>tem necessarius, sed forsan iure naturae
+            conuin<lb ed="#V" n="7" break="no"/>cebantur, vr viro tanta morum doctrinaeque
+            cla<lb ed="#V" n="8" break="no"/>ritudine splendenti audientes essent.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e731">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Circa tertiam uero conclusionem hoc certum
+            <lb ed="#V" n="10"/>est, neminem illum ritum censuisse perfectum
+            <lb ed="#V" n="11"/>sacramentum vti sunt euangelica: quia, vt
+            illi<lb ed="#V" n="12" break="no"/>co patebit, gratiam non conferebat. Quod
+            ta<lb ed="#V" n="13" break="no"/>men esset proprie sacramentum, sicut illa
+            vete<lb ed="#V" n="14" break="no"/>ris legis, est argumen um: quod ratio sacramen
+            <lb ed="#V" n="15"/>u in hoc consistit, vt sit signum gratiae, vt erat
+            <lb ed="#V" n="16"/>circuncisio, &amp; esus agni paschalis: baptismus
+            <lb ed="#V" n="17"/>autem ille perinde erat signum baptismi
+            Chri<lb ed="#V" n="18" break="no"/>sti, atque esus agni paschalis signum erat
+            coe<lb ed="#V" n="19" break="no"/>nae dominici altaris. Secundo arguitur. Illuc
+            <lb ed="#V" n="20"/>erat vera materia, &amp; vera forma. Ait enim
+            <lb ed="#V" n="21"/>Magist. in 4. dist. 2. Ioannem baptizasse in
+            no<lb ed="#V" n="22" break="no"/>mine venturi: nihil ergo deerat quominus
+            ve<lb ed="#V" n="23" break="no"/>rum esset sacramentum. Item Hugo. lib. 2. de
+            <lb ed="#V" n="24"/>sacramen pa. 6. cap. 6. appellat eum
+            sacramen<lb ed="#V" n="25" break="no"/>tum, dicens, in baptismo oannis per intinctio
+            <lb ed="#V" n="26"/>nem aquae solum sacramentum dabatur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e774">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Igitur propter hoc verbum Hugonis omnes
+            <lb ed="#V" n="28"/>antiqui consenserunt, illum fuisse proprie
+            sacra<lb ed="#V" n="29" break="no"/>mentum eo modo, vt ait Alexander quar. par.
+            <lb ed="#V" n="30"/>quaest 9. membro secund. quo sacramentum
+            di<lb ed="#V" n="31" break="no"/>citur sacrae rei signum: eo quod suit sianum
+            ba<lb ed="#V" n="32" break="no"/>ptismi Idemque asseruit Magist. in 4. d. a. ac
+            pe<lb ed="#V" n="33" break="no"/>rinde ibidem ». Thom. At vero multo doctius
+            <lb ed="#V" n="34"/>id negant in summa. Ad rationem etiam sacra
+            <lb ed="#V" n="35"/>menu non sufficit, vt sit signum significans
+            sa<lb ed="#V" n="36" break="no"/>cramentum nouae legis. Nam illo modo etiam
+            <lb ed="#V" n="37"/>transitus maris rubri duceretur proprie
+            sacra<lb ed="#V" n="38" break="no"/>mentum, quod tamen ditt. 1. q. 1. art. 1. inter
+            cae<lb ed="#V" n="39" break="no"/>tera non nominauimus, sed debet significare,
+            <lb ed="#V" n="40"/>vt illic dixit S. Thom. actionem aliquam ipsius
+            <lb ed="#V" n="41"/>Christi sandificantis, sicut esus agni paschalis
+            <lb ed="#V" n="42"/>significauit eius passionem qua nos
+            sanctifica<lb ed="#V" n="43" break="no"/>uit, &amp; pariter coenam, quam ipse cum apostolis
+            <lb ed="#V" n="44"/>coenauit, eos sui co poris communione
+            sancti<lb ed="#V" n="45" break="no"/>ficans, quod baptismo loannis non
+            conuenie<lb ed="#V" n="46" break="no"/>bat. Item, licet ille ritus significaret baptismum
+            <lb ed="#V" n="47"/>Christi, non tamen fuit proprie ad id
+            significan<lb ed="#V" n="48" break="no"/>dum institutus, sed ad praeparandum homines
+            <lb ed="#V" n="49"/>ad ipsum recipiendum, sicut catechismi, &amp;
+            ex<lb ed="#V" n="50" break="no"/>orcismi. Quare Beda super Ioan. supra citatus.
+            <lb ed="#V" n="51"/>Quantum catechumenis, inquit, nondum
+            ba<lb ed="#V" n="52" break="no"/>ptiratis prodest doctrina fidei, tantum profuit
+            <lb ed="#V" n="53"/>baptisius Ioannis ante baptismum Christi, vbi
+            <lb ed="#V" n="54"/>baptismum loannis catechismis comparat, quorum
+            <lb ed="#V" n="55"/>similitudinem art proximo explicabimus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e841">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Id autem, quod de forma subiunctum ent,
+            <lb ed="#V" n="57"/>multo minus mouet. Nam profecto ingenuo
+            <lb ed="#V" n="58"/>me fateor non intelligere, cur doctures tam
+            as<lb ed="#V" n="59" break="no"/>serte dixerint,, Ioannem baptizasse in no
+            mnine<lb ed="#V" n="60" break="no"/>venturi. Tametsi opinio fuerit Hieronymi, &amp;
+            <lb ed="#V" n="61"/>Ambrofij. Collegerunt enim illud ex illo.
+            A<lb ed="#V" n="62" break="no"/>ctuum. 19. vbi Ephefij a Paulo rogati in quo
+            <lb ed="#V" n="63"/>essent baptizati, responderunt, in loannis
+            Ra<lb ed="#V" n="64" break="no"/>ptismate, quibus Paulus, Ioannes, inquit,
+            bapti<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>zauit baptismo poenitentiae populum, dicens,
+            <lb ed="#V" n="66"/>in eum, qui venturus esset post ipsum, vt
+            cre<lb ed="#V" n="67" break="no"/>derent. Inde nanque Hieronymi super
+            Iohe<lb ed="#V" n="68" break="no"/>lem cap. 2. &amp; in epistola de viro vnius vxoris,
+            <lb ed="#V" n="69"/>ait loannem baptizasse in nomine venturi.
+            <lb ed="#V" n="70"/>Idemque Ambros lib. de spiritu sancto. Ex
+            qui<lb ed="#V" n="71" break="no"/>bus Hugo loco citato lib. 2. par. 6. cap. 6. &amp; Ma
+            <lb ed="#V" n="72"/>gist. Senten. distindt. 2. &amp; Alexand. de Ales &amp; S.
+            <lb ed="#V" n="73"/>Thom. non solum in 4. sed in 3. par. q. praesenti.
+            <lb ed="#V" n="74"/>art. 6. ad 5. argumentum eandem opinionem
+            <lb ed="#V" n="75"/>ebiberunt.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e889">
+            At vero (ut Durand. in A. distinct. 2..
+            <lb ed="#V" n="76"/>quaest. 3 bene ait) profecto quicquid sit de
+            con<lb ed="#V" n="77" break="no"/>clusione, tamen ex illo loco illa forma non
+            <lb ed="#V" n="78"/>colligitur. Quoniam ibi non dicit Paulus
+            Ioan<lb ed="#V" n="79" break="no"/>nem vsum esse illa forma, sed quod inter
+            bapti<lb ed="#V" n="80" break="no"/>zandum, vt ait super Matth. Chrysost,
+            homi<lb ed="#V" n="81" break="no"/>lia. 4. praedicabat, ut crederent in eum, qui
+            es<lb ed="#V" n="82" break="no"/>fet venturus. Nam &amp; si iam in carne venisset,
+            <lb ed="#V" n="83"/>erat nihilominus venturus ad baptizandum is
+            <lb ed="#V" n="84"/>spiritu sancto, suamque laturus legem, quam
+            non<lb ed="#V" n="85" break="no"/>dum tulerat. Et ideo aiebat. Qui post me
+            ven<lb ed="#V" n="86" break="no"/>turus est, ante me factus est. Idest, qui post meam
+            <lb ed="#V" n="87"/>praedicationem &amp; baptizationem in aqua
+            prae<lb ed="#V" n="88" break="no"/>dicaturus baptizaturusque est in spiritu,
+            remis<lb ed="#V" n="89" break="no"/>surusque adeo peccata.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e922">
+            Et confirmatur, quod non
+            <lb ed="#V" n="90"/>vteretur illa forma. Bodem enim modo
+            bapti<lb ed="#V" n="91" break="no"/>zauit Christum quo alios: Christum autem non
+            <lb ed="#V" n="92"/>est credibile baptizasse in nomine venturi,
+            quan<lb ed="#V" n="93" break="no"/>doquidem eundem ipsum esse cognoscebat. Ite
+            <lb ed="#V" n="94"/>circunci' onis, quae erat verum sacramentum,
+            <lb ed="#V" n="95"/>sub quo per fidem conferebatur gratia, nulla
+            le<lb ed="#V" n="96" break="no"/>gitur certa forma, ergo multo minus
+            necessari<lb ed="#V" n="97" break="no"/>erat in baptismo loannis. Profecto multo
+            fuis<lb ed="#V" n="98" break="no"/>set congruentius, ut iudaei in sua curcuncisione
+            <lb ed="#V" n="99"/>illa vterentur forma: qua tamen non
+            vteban<lb ed="#V" n="100" break="no"/>tur. Merito ergo illic Durand. &amp; in eodem loco
+            <lb ed="#V" n="101"/>Scotus aiunt fortasse Ioannem nulla fuisse vsum
+            <lb ed="#V" n="102"/>forma. Quod sane ratione deinde optima
+            con<lb ed="#V" n="103" break="no"/>firmatur. Fuit nanque ritus ille medius inter
+            sa<lb ed="#V" n="104" break="no"/>cramenta nostra &amp; vetera: in materia siquidem
+            <lb ed="#V" n="105"/>conueniebat cum nostro baptismo; cum
+            anti<lb ed="#V" n="106" break="no"/>quis vero in hoc, quod gratiam non conferebat. Et
+            <lb ed="#V" n="107"/>quia forma in hoc tantum adhibetur, vt
+            expri<lb ed="#V" n="108" break="no"/>mat effedum interiorem animae, qui a ministro
+            <lb ed="#V" n="109"/>per Dei autoritatem procedit, &amp; illic nihil
+            fie<lb ed="#V" n="110" break="no"/>bat, quod purus homo non posset praestare, non
+            <lb ed="#V" n="111"/>opus erat dicere in nomine venturi. Ob id enim
+            <lb ed="#V" n="112"/>nos dicimus in nomine patris &amp; filij &amp;c vt
+            tri<lb ed="#V" n="113" break="no"/>nitatem exprimamus, in cuius virtute conser
+            <lb ed="#V" n="114"/>tur gratia. Quare si pariter Ioan. baptn aret in
+            <lb ed="#V" n="115"/>nommne venturi, denotaret, illic gratiam
+            infun<lb ed="#V" n="116" break="no"/>di: quod proprium erat venturi beneficium,
+            Ne<lb ed="#V" n="117" break="no"/>que quod illic continuo subditur, His uditis
+            <lb ed="#V" n="118"/>baptizat: sunt in nomine domoni Iesu, illi
+            opi<lb ed="#V" n="119" break="no"/>niont suffragatur. Nam cum uenturus, &amp;
+            domi<lb ed="#V" n="120" break="no"/>nus lesus, idem esset, non bene verba
+            cohaere<lb ed="#V" n="121" break="no"/>rent, vt propterea quod erant baptizati mn
+            no<lb ed="#V" n="122" break="no"/>mine ventir, baptizarentur in nomine
+            Domi<lb ed="#V" n="123" break="no"/>ni. Imo quia loannes in forma baptismi nomen
+            <lb ed="#V" n="124"/>Domini non nominauerat, illo sunt nomine
+            ba<lb ed="#V" n="125" break="no"/>ptizati. Fateor autoritatem Hierony &amp; Ambr,
+            <lb ed="#V" n="126"/>quos tam multi sequuntur, grau stimam esse:
+            ve<lb ed="#V" n="127" break="no"/>runtamen contecturae sunt istae in contrarium
+            <lb ed="#V" n="128"/>aihilominus vrgentes
+          </p>
+        </div>
+        <div xml:id="ddsliv-a26f1c-Dd1e1011">
+          <head xml:id="ddsliv-a26f1c-Hd1e1013">Articulus 2</head>
+          <head xml:id="ddsliv-a26f1c-Hd1e1015" type="question-title">Utrum in baptismo Ioannis gratia daretur</head>
+          <p xml:id="ddsliv-a26f1c-d1e1018">
+            <pb ed="#V" n="62-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS. II.
+            <lb ed="#V" n="2"/>Utrum in baptismo laumu
+            grati<lb ed="#V" n="3" break="no"/>darctur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1031">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> E effectu illius baptismi
+            quaeri<lb ed="#V" n="5" break="no"/>tur qualis fuerit. Apparet enim
+            <lb ed="#V" n="6"/>contulisse gratiam. Primo ex
+            <lb ed="#V" n="7"/>illo Mar. 1. fuit loann in deserto
+            <lb ed="#V" n="8"/>baptizans, &amp; praedicans
+            baptis<lb ed="#V" n="9" break="no"/>mum poenitentiae in remissionem
+            <lb ed="#V" n="10"/>peccatorum, ciusmodi quippe remissio non
+            <lb ed="#V" n="11"/>fit nisi per gratiam. Secundo ex illo ibidem
+            lo<lb ed="#V" n="12" break="no"/>co &amp; Matth. 3. vbi habetur, eos qui a loanne ba
+            <lb ed="#V" n="13"/>ptu abantur, confiteri peccata sua: confessio
+            nan<lb ed="#V" n="14" break="no"/>que peccatorum ad eorum indulgentiam, quae
+            <lb ed="#V" n="15"/>fit per gratiam, ordinatur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1061">
+            In contrarium est
+            il<lb ed="#V" n="16" break="no"/>lud ibidem apud Matthae. Ego quidem
+            bapti<lb ed="#V" n="17" break="no"/>20 vos in aqua in poenitentiam, &amp;C.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1069">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem duabus breuissimis
+            conclu<lb ed="#V" n="19" break="no"/>sionibus respondetur. Prima est negatiua.
+            Ba<lb ed="#V" n="20" break="no"/>ptismus Ioannis gratiam non conferebat.
+            Pro<lb ed="#V" n="21" break="no"/>batur: quoniam tota doctrina eius &amp;
+            opera<lb ed="#V" n="22" break="no"/>tio, praeparatoria erat ad Christum, sicut
+            infe<lb ed="#V" n="23" break="no"/>rioris ministri est praeparare materiam ad
+            for<lb ed="#V" n="24" break="no"/>mam, quam inducturus est principalis artifex.
+            <lb ed="#V" n="25"/>Vt in extructione aedium ministrorum non est
+            <lb ed="#V" n="26"/>nisi lapides quadrare, quibus secundum artem
+            <lb ed="#V" n="27"/>architecti construendum est aedificium. Gratia
+            <lb ed="#V" n="28"/>autem conferenda erat hominibus per Christum,
+            <lb ed="#V" n="29"/>secundum illud Ioan. 1. Gratia &amp; veritas per
+            Ie<lb ed="#V" n="30" break="no"/>sum Christum facta est. Cauillari autem quis
+            <lb ed="#V" n="31"/>posset rationem hanc quae. S. Thomae est, dicens,
+            <lb ed="#V" n="32"/>tantum probare quod loannes non per
+            pro<lb ed="#V" n="33" break="no"/>priam autoritatem conferret gratiam, non
+            au<lb ed="#V" n="34" break="no"/>tem, quod nec tanquam minister Dei eam
+            con<lb ed="#V" n="35" break="no"/>ferret: quandoquidem eius baptismus
+            diuini<lb ed="#V" n="36" break="no"/>tus erat institutus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1114">
+            At vero ratio bene
+            intelle<lb ed="#V" n="37" break="no"/>ca, bona est. Non enim tantum huic nititur
+            <lb ed="#V" n="38"/>fundamento, quod Ioannes non erat nisi
+            mini<lb ed="#V" n="39" break="no"/>ster Christi, nam &amp; eius ministri postea per
+            <lb ed="#V" n="40"/>sacramenta conferebant gratiam. Sed in hoc
+            <lb ed="#V" n="41"/>fundatur, quod non erat minister nisi tanquam
+            prae<lb ed="#V" n="42" break="no"/>parans materiam, eo quod antecessit Christum,
+            <lb ed="#V" n="43"/>eiusque baptismi institutionem. Quare suus
+            ba<lb ed="#V" n="44" break="no"/>ptismus non erat ad gratiam conferendam
+            insti<lb ed="#V" n="45" break="no"/>tutus. Et est quidem ratio duntaxat
+            conclusio<lb ed="#V" n="46" break="no"/>nis expositoria: nam conclusio non indiget
+            ra<lb ed="#V" n="47" break="no"/>tione, qua probatur, quippe cum sit de fide
+            lo<lb ed="#V" n="48" break="no"/>co citato Matth. 3. Ego quidem baptizo vos in
+            <lb ed="#V" n="49"/>aqua in poenitentiam. Qui autem post me
+            ven<lb ed="#V" n="50" break="no"/>turus est, fortior me est, &amp;c. ipse vos baptizabit
+            <lb ed="#V" n="51"/>in Spiritu sancto &amp; igne. Quasi dixisset, yirtus
+            <lb ed="#V" n="52"/>quidem mea ad corpus tantum aqua materiali
+            <lb ed="#V" n="53"/>pertingit, sed virtus, quae fortior est, Christi'
+            spi<lb ed="#V" n="54" break="no"/>ritu &amp; igni vsque ad animam penetrauit. Vnde
+            <lb ed="#V" n="55"/>Greg. in quadam homilia eundem locum
+            ex<lb ed="#V" n="56" break="no"/>ponens. Ioannes, inquit, non spiritu, sed aqua
+            <lb ed="#V" n="57"/>baptizat, quia peccata soluere non valebat. Et
+            <lb ed="#V" n="58"/>Ioan 2. vbi idem Baptista cum negaslet se esse
+            <lb ed="#V" n="59"/>Messiam, interrogatus cur in aqua baptizaret,
+            <lb ed="#V" n="60"/>respondit. Ego baptizo in aqua, quasi dicat
+            <lb ed="#V" n="61"/>non in spiritu, &amp;c. Sed qui misit me baptizare
+            <lb ed="#V" n="62"/>in aqua, ille mihi dixit. Super quem videris
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="63"/>spiritum descendentem, &amp; super eum manentem,
+            <lb ed="#V" n="64"/>hic est qui baptnat in spiritu sancto. Vnde
+            Au<lb ed="#V" n="65" break="no"/>gust in enchiridio, quod de consecr. distin. 4.
+            re<lb ed="#V" n="66" break="no"/>fertur. Non regenerabanrur, inquit, vel
+            rena<lb ed="#V" n="67" break="no"/>scebantur qui baptizabantur baptismo
+            Ioan<lb ed="#V" n="68" break="no"/>nis, sed praeparabat viam Domino Christo, in
+            <lb ed="#V" n="69"/>quo solo renasci poterant, qui parabantur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1190">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> secunda conclusio. Effectus baptismi
+            loan<lb ed="#V" n="71" break="no"/>nis erat praeparare ad gratiam per Christum
+            <lb ed="#V" n="72"/>conferendam. Haec iam supra probata est, vbi
+            <lb ed="#V" n="73"/>diximus baptismum illum fuisse
+            quodammo<lb ed="#V" n="74" break="no"/>do sacramentale baptismi Christi. » uare
+            cita<lb ed="#V" n="75" break="no"/>tus illic Beda comparat illum doctrinae
+            cate<lb ed="#V" n="76" break="no"/>chumenorum. Nam sicut cathecumeni ante
+            <lb ed="#V" n="77"/>baptismum prius &amp; quantum ad intellectum
+            <lb ed="#V" n="78"/>per catechifmum erudiuntur de fide, quam pro
+            <lb ed="#V" n="79"/>fessuri sunt, ac deinde quantum ad affectum
+            pec<lb ed="#V" n="80" break="no"/>catorum redarguuntur, admonenturque
+            renun<lb ed="#V" n="81" break="no"/>ciare diabolo, ac demum peccatorum remissio
+            <lb ed="#V" n="82"/>illis promittitur. Sie &amp; Ioannes admonebat,
+            <lb ed="#V" n="83"/>vt in Christum crederent, &amp; peccatorum
+            popu<lb ed="#V" n="84" break="no"/>lum redarguens, remissionem illis per Christi
+            <lb ed="#V" n="85"/>baptismum pollicebatur: atque assuefaciebat
+            po<lb ed="#V" n="86" break="no"/>pulum illo lauandi ritu, vt paratior ad
+            baptis<lb ed="#V" n="87" break="no"/>ma Christi fieret. Et ideo sicut catechismi &amp;
+            <lb ed="#V" n="88"/>exorcismi sunt dispositiones proximae &amp;
+            quo<lb ed="#V" n="89" break="no"/>dammodo intrinsecae baptismo: Sic bapusmus
+            <lb ed="#V" n="90"/>Ioannis erat dispositio remotior, &amp;
+            quodam<lb ed="#V" n="91" break="no"/>modo extrinseca.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1241">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Vis autem primi argumenti, quod contra
+            <lb ed="#V" n="93"/>fecimus, in expositione illius loci Marci
+            consr¬<lb ed="#V" n="94" break="no"/>stit Fuit Ioannes baptizins &amp; praedicans
+            baptis<lb ed="#V" n="95" break="no"/>mum poenitentiae m remissionem peccatorum.
+            <lb ed="#V" n="96"/>At bifariam legi potest. Vno modo, quod
+            ba<lb ed="#V" n="97" break="no"/>ptizaret baptismo suo praedicando eundem esse
+            <lb ed="#V" n="98"/>baptismumipoenitentiae: non quod esset
+            sacramen<lb ed="#V" n="99" break="no"/>tum poenitentiae, sed quod inducebat ad
+            poeniten<lb ed="#V" n="100" break="no"/>tiam: eo quod qui illum suscipiebant,
+            profite<lb ed="#V" n="101" break="no"/>bantur se poenitentiam acturos, ad quam bapuis
+            <lb ed="#V" n="102"/>mus ipse alliciebat per hoc quod lotio illa
+            cor<lb ed="#V" n="103" break="no"/>poralis munditiem animae significabat, quae fit
+            <lb ed="#V" n="104"/>per poenitentiam. Itaque vti ait illic Hie rony.
+            <lb ed="#V" n="105"/>gratia, quae per baptismum Christi danda erat,
+            <lb ed="#V" n="106"/>quodammodo per paranymphum initiabatur.
+            <lb ed="#V" n="107"/>Secunda autem lectio esse potest, quod erat
+            ba<lb ed="#V" n="108" break="no"/>ptizans baptismate suo, praedicans autem
+            ba<lb ed="#V" n="109" break="no"/>ptismum Christi, qui est baptismus poenitentis in
+            <lb ed="#V" n="110"/>remissionem paccatorum. Praedicabat enim
+            di<lb ed="#V" n="111" break="no"/>cens. Ille vos baptizabit in spiritu sancto.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1288">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Secundus autem locus apud Matth.
+            pluscu<lb ed="#V" n="113" break="no"/>lum difficultatis habet, quomodo scilicet, illi
+            <lb ed="#V" n="114"/>ad baptismum Ioannis confluentes
+            confiteban<lb ed="#V" n="115" break="no"/>tur peccata. Sanct. enim Thomas in hac quaest.
+            <lb ed="#V" n="116"/>quam interpretamur, nihil aliud ait, quam quod
+            <lb ed="#V" n="117"/>confessio illa peccatorum non fiebat ad eorum
+            <lb ed="#V" n="118"/>remissionem statim per baptismum Ioannis
+            exhi<lb ed="#V" n="119" break="no"/>bendam, sed consequendam postea per
+            poeniten<lb ed="#V" n="120" break="no"/>tiam &amp; baptismum Christi, ad quem
+            poeniten<lb ed="#V" n="121" break="no"/>tia praeparabat. Concedit ergo aliquam illic
+            <lb ed="#V" n="122"/>fieri confessionem, quam vero facerent, non
+            ex<lb ed="#V" n="123" break="no"/>plicat. Et hic inferius. q. 68. articul. 6. ait quod
+            <lb ed="#V" n="124"/>accedentes ad baptisma Ioannis consitebantut
+            <lb ed="#V" n="125"/>peccata, vt secundum qualitatem peccatorum
+            <lb ed="#V" n="126"/>eis poenitentia determinaretur. Vbi in
+            superfi<pb ed="#V" n="63-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cie videtur sentire, quid esset illa confessio
+            sa<lb ed="#V" n="2" break="no"/>cramentalis. Quod autem penitus id non
+            sen<lb ed="#V" n="3" break="no"/>tiat, manifestum hic fit, vbi ait, quod in
+            bapti<lb ed="#V" n="4" break="no"/>fmo loannis nulla recipiebatur gratia. Quod si
+            <lb ed="#V" n="5"/>baptismus, sacramentum non erat, fit vt neque
+            <lb ed="#V" n="6"/>illa confessio.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1339">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Atque eam ob rem Caiet. in expositione illius
+            <lb ed="#V" n="8"/>loci super Matthae. ait, quod non
+            confiteban<lb ed="#V" n="9" break="no"/>tur, vocaliter, sed per id ipsum quod ablueban
+            <lb ed="#V" n="10"/>tur confitebantur se esse peccatores. Itaque
+            ab<lb ed="#V" n="11" break="no"/>lutio illa erat confessio. Interpretatio tamen
+            <lb ed="#V" n="12"/>illa non videtur consona te xtui, vtpote cum
+            <lb ed="#V" n="13"/>tanquam duo illic connumerentur, baptizari,
+            <lb ed="#V" n="14"/>&amp; confiteri peccata. Et est praeterea contraria
+            <lb ed="#V" n="15"/>Diuo Thomae dicenti, quod secundum
+            qualita<lb ed="#V" n="16" break="no"/>tem peccatorum imponebatur eis poenitentia.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1365">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Abalensis autem super eundem locum dicit
+            <lb ed="#V" n="18"/>quod confitebantur vocaliter, non tamen
+            expri<lb ed="#V" n="19" break="no"/>mendo peccata sicut nos. Attamen praeterquam
+            <lb ed="#V" n="20"/>quod etiam in hoc contradicit Sanct. Thomae,
+            <lb ed="#V" n="21"/>qui ait qualitates peccatorum illos tunc
+            expri<lb ed="#V" n="22" break="no"/>mere, aduersatur verbo confessionis. Nam
+            con<lb ed="#V" n="23" break="no"/>fessio generalis, puta cum quis dicit, Ego sum
+            <lb ed="#V" n="24"/>peccator, non est proprie confessio peccatorum,
+            <lb ed="#V" n="25"/>haec enim sonat expressionem aliquam, vt
+            iu<lb ed="#V" n="26" break="no"/>dex de illis iudicet.
+            <lb ed="#V" n="27"/>Thomas igitur Vvaldensis tomo. 2. de
+            sacra<lb ed="#V" n="28" break="no"/>mentis cap. 136. monstrare nizitur in lege
+            ve<lb ed="#V" n="29" break="no"/>teri apud ludaeos in more fuisse peccatorum com
+            <lb ed="#V" n="30"/>sessionem expressam. Confitebantur. scilicet inquit,
+            <lb ed="#V" n="31"/>grauia peccata, potissimum tria, adulterium, ho
+            <lb ed="#V" n="32"/>micid um, &amp; blasphemiam, non tamen peccata
+            <lb ed="#V" n="33"/>cordis. Attamen nullum profecto eorum, quae
+            <lb ed="#V" n="34"/>adsert, testimonium id plane conuincit. Nam
+            <lb ed="#V" n="35"/>maxime illud Leuit. 16. vbi legitur quod
+            obla<lb ed="#V" n="36" break="no"/>to hirco emissario sacerdos imponens ci
+            ma<lb ed="#V" n="37" break="no"/>nus orabat pro peccatis populi. Vnde colligit
+            <lb ed="#V" n="38"/>Vvaldensis iam tunc sacerdoti, per confessionem
+            <lb ed="#V" n="39"/>clanculum fuisse narrata? At reuera
+            conse<lb ed="#V" n="40" break="no"/>quentia nulla est: nam illa confessio non erat
+            <lb ed="#V" n="41"/>nisi generalis, sicut sacerdos modo in ecclesia
+            <lb ed="#V" n="42"/>orat pro peccatis populi.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1425">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> De hac ergo re vnum certissimum est, quod in
+            <lb ed="#V" n="44"/>lege antiqua non fuit confessio sacramentalis, in
+            <lb ed="#V" n="45"/>qua conferretur gratia. Sola enim circuncisio
+            <lb ed="#V" n="46"/>erat eiusmodi gratiae signum ad delendum
+            ori<lb ed="#V" n="47" break="no"/>ginale. Aliud autem sacramentum ad
+            remissio<lb ed="#V" n="48" break="no"/>nem actualium, error esset concedere fuisse in
+            <lb ed="#V" n="49"/>illa lege. Et ratio est, quia sacerdotes illi claues
+            <lb ed="#V" n="50"/>spirituales non habebant, quibus dictum a Deo
+            <lb ed="#V" n="51"/>esset, Q uoru remiseritis peccata remissa erunt.
+            <lb ed="#V" n="52"/>Quare nihil in illis sacramentis spirituale
+            recon<lb ed="#V" n="53" break="no"/>ditum latitabat praeter cultum religionis, &amp;
+            corpo<lb ed="#V" n="54" break="no"/>ris ablutiones in figuram spiritualium, quae in
+            le<lb ed="#V" n="55" break="no"/>ge Christi erant futurae: uxta illud Paul. ad
+            He<lb ed="#V" n="56" break="no"/>brae. 9. sanguis hircorum &amp; taurorum &amp; cinis
+            <lb ed="#V" n="57"/>vitulae aspersus (haec enim erant caeremoniae
+            <lb ed="#V" n="58"/>expiandi piacula) inquinatos sanctificat ad
+            e<lb ed="#V" n="59" break="no"/>mundationem carnis, hoc est, ad tollendas
+            irre<lb ed="#V" n="60" break="no"/>gularitates, quae ex peccatis contrahebant.
+            Obli<lb ed="#V" n="61" break="no"/>gare autem Hebraeos illos ad deregenda sua oc
+            <lb ed="#V" n="62"/>cultissima crimina sacerdoti minori praemio quam
+            <lb ed="#V" n="63"/>nobis propositum est, vt scilicet per eundem
+            <lb ed="#V" n="64"/>sacerdotem vice Dei fungentis omnia
+            remitte<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>rentur, durissima esset lex.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1480">
+            <lb ed="#V" n="66"/><milestone ed="#V" unit="p" rend="indent"/> Alterum, quod hic subijcimus, est, quod
+            for<lb ed="#V" n="67" break="no"/>san illi genti moris erat confiteri sacerdotibus,
+            <lb ed="#V" n="68"/>in templo peccata publica, vt sacerdos pro
+            de<lb ed="#V" n="69" break="no"/>linquente oraret, &amp; fortasse clanculum etiam
+            <lb ed="#V" n="70"/>aliqua confitebantur, non vt gratiam tanquam
+            <lb ed="#V" n="71"/>per sacramentum susciperent, sed vt aliqua
+            sa<lb ed="#V" n="72" break="no"/>lutaria monita &amp; consilia a sacerdote audirent,
+            <lb ed="#V" n="73"/>&amp; illis forsan castigatorias aliquas
+            poenitentia<lb ed="#V" n="74" break="no"/>imponerent, vt ait D. Thom. Nam erant tunc
+            <lb ed="#V" n="75"/>quam plurimae oblationes animalium legales
+            <lb ed="#V" n="76"/>pro expiatione diuersorum peccatorum
+            consti<lb ed="#V" n="77" break="no"/>tutae. Atqui eiusmodi confestiones fuisse tunc
+            <lb ed="#V" n="78"/>consuetas, ex praedictis verbis Matth, non
+            te<lb ed="#V" n="79" break="no"/>nuiter confirmatur. Cum enim ait
+            Euangeli<lb ed="#V" n="80" break="no"/>sta eos, qui baptizabantur a Ioanne confiteri
+            <lb ed="#V" n="81"/>peccata sua, non solum hoc dicit propterea
+            <lb ed="#V" n="82"/>quod loannes poenitenttiam praedicabat
+            prae<lb ed="#V" n="83" break="no"/>paratoriam baptismi Christi, sed quod forsan
+            <lb ed="#V" n="84"/>mos ille solennis erat illis quoties ad aliquam
+            <lb ed="#V" n="85"/>rem sacram accederent. Eadem autem
+            confes<lb ed="#V" n="86" break="no"/>sio multum ex verbis Lucae. 3. innotescit. Ait
+            <lb ed="#V" n="87"/>enim quod homines diuersae sortis &amp; status
+            di<lb ed="#V" n="88" break="no"/>uersa documenta a Ioanne tunc suscipiebant.
+            <lb ed="#V" n="89"/>Diuites enim quaerebant quid facerent. Et
+            re<lb ed="#V" n="90" break="no"/>spondebat, quod qui haberet duas tunicas
+            da<lb ed="#V" n="91" break="no"/>ret vnam non habenti. Publicanos vero idem
+            <lb ed="#V" n="92"/>quaerentes commonebat, vt nihil aliud
+            recipe<lb ed="#V" n="93" break="no"/>rent quam constitutum eis esset. Sed &amp;
+            militi<lb ed="#V" n="94" break="no"/>bus imperabat, ne quempiam concuterent,
+            ne<lb ed="#V" n="95" break="no"/>que calumniam facerent. Et hoc elt quod ait
+            <lb ed="#V" n="96"/>euangelista, Ioannem praedicasse fructus
+            poe<lb ed="#V" n="97" break="no"/>nitentiae. Et D. Thom, eis poenitentias
+            fuis<lb ed="#V" n="98" break="no"/>le determinatas.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a26f1c-Dd1e1556">
+          <head xml:id="ddsliv-a26f1c-Hd1e1558">Articulus 3</head>
+          <head xml:id="ddsliv-a26f1c-Hd1e1560" type="question-title">Utrum conveniens fuerit ut Christus inter alios baptismo Ioannis baptizaretur</head>
+          <p xml:id="ddsliv-a26f1c-d1e1563">
+            <lb ed="#V" n="99"/>ARTICVLVS. III.
+            <lb ed="#V" n="100"/>Utrum canaeniens fuerit vt Christus inter
+            alia<lb ed="#V" n="101" break="no"/>baptismo Ioannus fuerit baptizatus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1572">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="initial"/> Vaestionis titulus duo
+            impli<lb ed="#V" n="103" break="no"/>cat, vnum an fuerit
+            conde<lb ed="#V" n="104" break="no"/>cens Christum baptizari.
+            <lb ed="#V" n="105"/>Alterum, an fuerit congrues
+            <lb ed="#V" n="106"/>vt non ille solus sed alii
+            prae<lb ed="#V" n="107" break="no"/>terea eodem baptismate
+            in<lb ed="#V" n="108" break="no"/>tingerentur. Duabus ergo
+            <lb ed="#V" n="109"/>conclusionibus respondetur.
+            <lb ed="#V" n="110"/>Prima. Conueniens fuit Christum baptizari!
+            <lb ed="#V" n="111"/>baptismo Ioannis. Nam suo ipsius non solum
+            <lb ed="#V" n="112"/>superfluum fuisset, verum &amp; valde indecens. Fit
+            <lb ed="#V" n="113"/>enim ille in remissionem peccatorum, quorum
+            <lb ed="#V" n="114"/>nallum ipse contraxit. Et posset quidem
+            sta<lb ed="#V" n="115" break="no"/>tim conclusio generalibus rationibus
+            demon<lb ed="#V" n="116" break="no"/>strari. Qui enim pro nobis factus est homo,
+            <lb ed="#V" n="117"/>nec dedignatus est vsque ad mortem crucis
+            obe<lb ed="#V" n="118" break="no"/>diens esse, semper voluit in officijs religionis,
+            <lb ed="#V" n="119"/>ceu vaum quemlibet de plebe se exhibere,
+            ni<lb ed="#V" n="120" break="no"/>si quod egregius id faciebat. Quare &amp;
+            cir<lb ed="#V" n="121" break="no"/>cuncidi se permisit, &amp; offerri in templo. Atque
+            <lb ed="#V" n="122"/>adeo cum populus tunc religionis gratia ad
+            <lb ed="#V" n="123"/>baptismum Ioannis conuolaret, profe do
+            quan<lb ed="#V" n="124" break="no"/>do nulla alia interuenislet ratio, simul cum
+            <lb ed="#V" n="125"/>aliis concurreret. Sed deinde par erat, vt ritum
+            <pb ed="#V" n="63-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Illum, qui suo diuino appulsu erat institutus,
+            <lb ed="#V" n="2"/>suo ipse opere approbaret.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1636">
+            Praeterea etiam
+            o<lb ed="#V" n="3" break="no"/>portebat, vt honorem illum loanni ad
+            augen<lb ed="#V" n="4" break="no"/>dam etus authoritatem deferret Quae quidem
+            <lb ed="#V" n="5"/>authoritas, vt paulo ante dicebamus, ad
+            perhi<lb ed="#V" n="6" break="no"/>bendum testimonium de ipso erat eidem
+            loan<lb ed="#V" n="7" break="no"/>ni necessaria.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1650">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> At prater has tres congruentias, quarta
+            ea<lb ed="#V" n="9" break="no"/>demque inter particulares potissima sumitur
+            ra<lb ed="#V" n="10" break="no"/>tione sui baptismi, quae iam supra explicata est,
+            <lb ed="#V" n="11"/>scilicet, vt vimregeneratiuam ( quod ait Beda)
+            <lb ed="#V" n="12"/>conferret aquis, in qua materia suum confestim
+            <lb ed="#V" n="13"/>institueret baptismum: nempe, vt verus ipse
+            <lb ed="#V" n="14"/>baptismus alteri extemplo succederet qui sue
+            <lb ed="#V" n="15"/>rat eius praeparatio. Vnde Ambrosius super Luc.
+            <lb ed="#V" n="16"/>dap. 2. Baptizatus, inquit, est Dominus non mum
+            <lb ed="#V" n="17"/>dari volens, sed mundare aquas, vt ablutx per
+            <lb ed="#V" n="18"/>camnem Christi, qui peccatum non cognouit,
+            <lb ed="#V" n="19"/>baptismatis vim haberent ad abluenda
+            pecca<lb ed="#V" n="20" break="no"/>- ta. Quinta congruentia sumitur ratione
+            as<lb ed="#V" n="21" break="no"/>sumptae humanitatis, quae licet non in illo, in
+            no<lb ed="#V" n="22" break="no"/>bis tamen peccatrix est. Etenim sicut Chryso.
+            <lb ed="#V" n="23"/>in imperfecto hom. 4. ait. Quamuis ips non
+            <lb ed="#V" n="24"/>esset peccator, tamen naturam suscepit genere
+            <lb ed="#V" n="25"/>suo peccatricem, in similitudinem carnis
+            pec<lb ed="#V" n="26" break="no"/>cati: propterea &amp; si pro se baptismate non
+            in<lb ed="#V" n="27" break="no"/>digebat, tamen in alijs carnalis natura co
+            o<lb ed="#V" n="28" break="no"/>pus habebat. Vnde Gregorius Nazan.
+            bapti<lb ed="#V" n="29" break="no"/>zatus est Christus vt totum veteranum Adam
+            <lb ed="#V" n="30"/>immergat aqua.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1703">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Sexta fuit ratio, vt nostram captaret
+            obedien<lb ed="#V" n="32" break="no"/>tiam. Vt enim ait Augustinus in sermone de
+            Epi<lb ed="#V" n="33" break="no"/>phania. Facere id voluit prius, quod faciendum
+            <lb ed="#V" n="34"/>omnibus imperauit. Et hoc est, quod ipse dicit,
+            <lb ed="#V" n="35"/>Sic decet nos implere omnem iustitiam, iuxta
+            <lb ed="#V" n="36"/>verbum Ambr. eodem loco super Lucam. Haec
+            <lb ed="#V" n="37"/>est iustitia, vt quod alterum facere velis, prior
+            <lb ed="#V" n="38"/>ipse incipias, vt tuo alios horteris exemplo.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1724">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Hanc autem decentiam nisi aliam septimam
+            <lb ed="#V" n="40"/>esse velis, egregie disserit Aug super Ioan. trac.
+            <lb ed="#V" n="41"/>4. Voluit nanque nobis exemplum
+            obedienti<lb ed="#V" n="42" break="no"/>relinquere, quam suo baptismo singulari
+            obti<lb ed="#V" n="43" break="no"/>gatione debemus. Est enim eius baptismus
+            tan<lb ed="#V" n="44" break="no"/>tae necessitatis, vt vbi eius opportunitas datur,
+            <lb ed="#V" n="45"/>nulla sanctitas sine illo sufficiat. Voluit ergo
+            <lb ed="#V" n="46"/>quamuis innocentissimus baptismo illo, qui
+            fi<lb ed="#V" n="47" break="no"/>guram prae se ferebat poenitentiae, subijci, vt
+            <lb ed="#V" n="48"/>omnem excusationem baptismi sui cuicunque
+            <lb ed="#V" n="49"/>praescinderet. Contingere enim posset, quod quis
+            <lb ed="#V" n="50"/>ante baptismum, ut Cornelius X Paulus
+            sin<lb ed="#V" n="51" break="no"/>gulari morum probitate polleret, &amp; fide etiam
+            <lb ed="#V" n="52"/>apud Deum, tuncque idcirco diceret nullo
+            indi<lb ed="#V" n="53" break="no"/>gere baptismate, quod nullum in se agnosceret
+            <lb ed="#V" n="54"/>peccatum. Admonitos ergo voluit Christus
+            <lb ed="#V" n="55"/>vniuersos baptizari se volens, nullum praetextum
+            <lb ed="#V" n="56"/>innocentiae homines ab eius baptismate
+            excu<lb ed="#V" n="57" break="no"/>sare.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1769">
+            Secunda conclusio. Alios etiam decuit
+            <lb ed="#V" n="58"/>ante &amp; post Christum eodem Ioannis
+            baptis<lb ed="#V" n="59" break="no"/>mate baptizari. Primo patet ex historia
+            euan<lb ed="#V" n="60" break="no"/>gelica, quae cum sancto flamine gubernetur, non
+            <lb ed="#V" n="61"/>potuit non esse decentissima. Legitur enim
+            <lb ed="#V" n="62"/>Matthae. 3. quod pollquam alii baptizarentur
+            <lb ed="#V" n="63"/>s Ioanne, tunc venit Iesus, vt baptizaretut. Et
+            <lb ed="#V" n="64"/>Ioannis. j. t efertur, quod baptizatus Iesus mo
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>rabatur in Iudra, &amp; ibi baptirabat, &amp; tune
+            <lb ed="#V" n="66"/>Ioanne baptizabat in Acnon iuxta Salim.
+            Plu<lb ed="#V" n="67" break="no"/>res huius conclusionis congruentiae
+            praeceden<lb ed="#V" n="68" break="no"/>tibus articulis positae sunt, scilicet: vt ludxi per
+            <lb ed="#V" n="69"/>doctrinam loannis &amp; poenitentiam &amp;
+            assuctu<lb ed="#V" n="70" break="no"/>dinem ad baptismum Christi suscipiendum
+            prae<lb ed="#V" n="71" break="no"/>pararentur. Sed aliam illic super loanem affert
+            <lb ed="#V" n="72"/>August. videlicet, quod si solus Christus illo
+            ba<lb ed="#V" n="73" break="no"/>ptismate fuisset lotus, facile existimari posset,
+            <lb ed="#V" n="74"/>fuisse praestantius baptismate eiusdem
+            Christi<lb ed="#V" n="75" break="no"/>vt pore quod nemo praeter ipsum fuisset dignus
+            <lb ed="#V" n="76"/>illum recipere. Quod autem illico baptuato
+            <lb ed="#V" n="77"/>Christo non debuit loannes a baptuando
+            ces<lb ed="#V" n="78" break="no"/>sare, consilium fuit primo, ne plebs existimaret
+            <lb ed="#V" n="79"/>illum zelo id vel ira facere, eo quod videret
+            <lb ed="#V" n="80"/>Christum per suos discipulos baptizare, &amp; ne
+            <lb ed="#V" n="81"/>ipsi discipuli Ioannis acriori inuidia vrerentur,
+            <lb ed="#V" n="82"/>sed loannes eos erudiret ac deliniret, mittens
+            <lb ed="#V" n="83"/>eos ad Christum.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1830">
+            Praeterea, quia illud
+            baptis<lb ed="#V" n="84" break="no"/>matum confinium non debuit fieri in puncto,
+            <lb ed="#V" n="85"/>sed suauiter: vt aliquantulo tempore ambo
+            con<lb ed="#V" n="86" break="no"/>currerent, quousque Christus satis esset populo
+            <lb ed="#V" n="87"/>manifestus. Atque adeo sicut in morte Christi
+            <lb ed="#V" n="88"/>incipiente euangelica lege synagoga non fuit de
+            <lb ed="#V" n="89"/>repente sopita sed decuit eius crremonias
+            tan<lb ed="#V" n="90" break="no"/>tisper seruari, vt cum honore sepeliretur, sic &amp;
+            <lb ed="#V" n="91"/>de baptismo Ioannis censendum.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1850">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Sunt autem contra has conclusiones
+            tenuis<lb ed="#V" n="93" break="no"/>sima argumenta. Contra priorem quidem, quia
+            <lb ed="#V" n="94"/>debuit Christus honori suo consulere, suscipits
+            <lb ed="#V" n="95"/>autem cum reliquo vulgo baptisma illud poeni
+            <lb ed="#V" n="96"/>tentiz, quod homines confitentes peccata
+            reci<lb ed="#V" n="97" break="no"/>piebant, videbatur sese peccatorem profiteri»
+            <lb ed="#V" n="98"/>cum tamen esset innocentissimus agnus, qui ad
+            <lb ed="#V" n="99"/>tollendum venerat peccata mundi. Nam si cit
+            <lb ed="#V" n="100"/>cuncidi se permisit, id fecit vt legis vinculum,
+            <lb ed="#V" n="101"/>licet illo non esset obligatus, impleret, ne si
+            vio<lb ed="#V" n="102" break="no"/>lator illius esset, repudiaretur a populo.
+            Baptis<lb ed="#V" n="103" break="no"/>mi autem Ioannis nulla crat obligatio. Imo si
+            <lb ed="#V" n="104"/>exemplum a rerum natura ducamus, sicut
+            pri<lb ed="#V" n="105" break="no"/>mum coelorum mouens, immobile est, sic illum, qui
+            <lb ed="#V" n="106"/>fons erat baptismi, baptizari non decuit.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1887">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur autem, quod vt dictum est, non
+            <lb ed="#V" n="108"/>fuit baptizatus vt aquis ablueretur, sed ut illas
+            <lb ed="#V" n="109"/>ablueret. Et licet in aliquam veniret
+            siniltram<lb ed="#V" n="110" break="no"/>suspicionem, non tamen ob id ea debuit
+            prae<lb ed="#V" n="111" break="no"/>termittere, quae per ipsum fieri conueniebat.
+            <lb ed="#V" n="112"/>Omnes enim eiusmodi suspiciones post
+            resurre<lb ed="#V" n="113" break="no"/>ctionem erant diluendae. Vnde sicut debuit cis
+            <lb ed="#V" n="114"/>cuncidi, vt vetustam legem impleret: sic &amp;
+            ba<lb ed="#V" n="115" break="no"/>ptizari, vt nouam suam rite &amp; recte inchoaret.
+            <lb ed="#V" n="116"/>Postremum autem argumenti verbum hoc
+            tan<lb ed="#V" n="117" break="no"/>tum concludit, quod cum fons fuerit &amp; caput
+            <lb ed="#V" n="118"/>baptismi euangelici, qui fit in spiritu sancto,
+            <lb ed="#V" n="119"/>non debuerit illo baptuzari.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1919">
+            <lb ed="#V" n="120"/><milestone ed="#V" unit="p" rend="indent"/> Contra secundam vero conclusionem
+            argui<lb ed="#V" n="121" break="no"/>tur. Baptisma Ioannis, vt Augustinus ait super lo.
+            <lb ed="#V" n="122"/>tract. 4. &amp; 5. in hoc institutum suit, vt Christus:
+            <lb ed="#V" n="123"/>baptizaretur: ergo ille solus debuit baptizari,
+            <lb ed="#V" n="124"/>saltem post ipsum nemo: nam ut ipse fatebatur
+            <lb ed="#V" n="125"/>Baptista, vt Christus manifestaretur in Israel
+            ve<lb ed="#V" n="126" break="no"/>nit in aqua baptizans: manifestatus autem fuit
+            <lb ed="#V" n="127"/>dum fuit baptizatus, &amp; illic eius coepit
+            bapuis<lb ed="#V" n="128" break="no"/>aus, ergo illic debuit baptisma Ioannis cessare.
+            <pb ed="#V" n="64-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Imo id uidetur loco citato Augost. asserere di?
+            <lb ed="#V" n="2"/>cens. Baptizatus est Christus, &amp; cessauit
+            Ioan<lb ed="#V" n="3" break="no"/>nis baptisma.
+            <lb ed="#V" n="4"/>Praeterea, si ob id conueniebat, alios illud
+            pe<lb ed="#V" n="5" break="no"/>cipere baptisma ut ad Christi sacramentum
+            <lb ed="#V" n="6"/>praepararentur, quotquot erant baptismum
+            euan<lb ed="#V" n="7" break="no"/>gelicum suscepturi debebant illud antea
+            reci<lb ed="#V" n="8" break="no"/>pere, &amp; tamen nulli aut ex gentibus, aut ex
+            pue<lb ed="#V" n="9" break="no"/>ris leguntur illud suscepisse.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e1966">
+            Ad primum iam
+            <lb ed="#V" n="10"/>responsum est, quod licet vt Christus illo ritu
+            <lb ed="#V" n="11"/>baptiz aretur, vna fuerit eius institutionis
+            cau<lb ed="#V" n="12" break="no"/>sa, non tamen sola. Et quamuis dum
+            baptiza<lb ed="#V" n="13" break="no"/>eus est, fuit manifestus: nonttamen satis
+            quous<lb ed="#V" n="14" break="no"/>que ipse per suos discipulos baptizasset.
+            Qua<lb ed="#V" n="15" break="no"/>re, quod ait Augustinus Baptizauit Christus, &amp;
+            ces<lb ed="#V" n="16" break="no"/>sauit loannis baptisma: non intelligitur codem
+            <lb ed="#V" n="17"/>temporis momento, sed paulo post cum
+            Ioan<lb ed="#V" n="18" break="no"/>nes Herodis iussu captus esset. Vnde
+            Chryso<lb ed="#V" n="19" break="no"/>sto. eodem loco super Ioann. Existimo, inquit,
+            <lb ed="#V" n="20"/>propter hoc permissam esse mortem loannis,
+            <lb ed="#V" n="21"/>vt eo sublato de medio Christus maxime
+            prae<lb ed="#V" n="22" break="no"/>dicare inciperet, vt omnis affectio ad Christum
+            <lb ed="#V" n="23"/>transiret, &amp; non vltra his, quae de utroque erant,
+            <lb ed="#V" n="24"/>sententijs scinderetur. Ad postremum denique
+            <lb ed="#V" n="25"/>respondetur, quod ob eandem allegatam
+            cau<lb ed="#V" n="26" break="no"/>sam, scilicet quod ille baptismus erat
+            praepara<lb ed="#V" n="27" break="no"/>tio sacramenti Christi, pueri, qui ante vsum
+            ra<lb ed="#V" n="28" break="no"/>tionis nec erudiri poterant, neque ad rem
+            ali<lb ed="#V" n="29" break="no"/>quam affici, non debebant illum suscipere.
+            Ne<lb ed="#V" n="30" break="no"/>que vero gentes Iudaeorum ritu erant ad uiam
+            <lb ed="#V" n="31"/>salutis praeparandae, sed soli Christo, qui vt
+            le<lb ed="#V" n="32" break="no"/>gitur Genes 49. erat expectatio gentium,
+            mu<lb ed="#V" n="33" break="no"/>nus illud reseruabatur. Eo uel maxime, quod
+            <lb ed="#V" n="34"/>cum Christus ipse inhibuerit apostolis ante re.
+            <lb ed="#V" n="35"/>surrectionem in viam gentium declinare,
+            mul<lb ed="#V" n="36" break="no"/>to minus congruebat, vt cosdem ethnicos
+            Ioan<lb ed="#V" n="37" break="no"/>nes ad suum baptismum admittere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a26f1c-Dd1e2030">
+          <head xml:id="ddsliv-a26f1c-Hd1e2032">Articulus 4</head>
+          <head xml:id="ddsliv-a26f1c-Hd1e2034" type="question-title">Utrum baptizati baptismo Ioannis debuerint postea baptismo Christi baptizari</head>
+          <p xml:id="ddsliv-a26f1c-d1e2037">
+            <lb ed="#V" n="38"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="39"/>Vtrum baptiz qi baptismo loamit deboee
+            poste<lb ed="#V" n="40" break="no"/>baptismo Christi baptis oei.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2046">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="initial"/> Vaestio haec satis per
+            conclu<lb ed="#V" n="42" break="no"/>sionem articuli secundi deci
+            <lb ed="#V" n="43"/>sa erat. Nam si baptisma loum
+            <lb ed="#V" n="44"/>nis gratiam non conferebat,
+            <lb ed="#V" n="45"/>sacramentum Christi non
+            <lb ed="#V" n="46"/>excusabat, quin esset post
+            re<lb ed="#V" n="47" break="no"/>cipiendum, sed propter
+            quo<lb ed="#V" n="48" break="no"/>rundam errorem denuo mo
+            <lb ed="#V" n="49"/>netur. Inter respondendum ergo refelletur
+            pri<lb ed="#V" n="50" break="no"/>mo erronea illa opinio duabus rationibus. Et
+            <lb ed="#V" n="51"/>tandem vnica conclusione affirmatiua
+            respon<lb ed="#V" n="52" break="no"/>detur. Opinio illa prima fuit Magist. Senten.
+            <lb ed="#V" n="53"/>in 4. distia. 2. vbi illos, qui a Ioanne
+            baptiza<lb ed="#V" n="54" break="no"/>ti erant, sic distiugnit. Illi enim, inquit, qui
+            ne<lb ed="#V" n="55" break="no"/>scientes spiritum sanctum esse illo baptismate
+            <lb ed="#V" n="56"/>spem suam posuerunt, baptizari postea
+            teneban<lb ed="#V" n="57" break="no"/>tur baptismate Christi. Et de illis intelligitur
+            <lb ed="#V" n="58"/>locus ille Actuum. 19. ubi baptizati a Ioanne,
+            <lb ed="#V" n="59"/>denuo baptizati leguntur in nomine Domini
+            <lb ed="#V" n="60"/>Iesu. Illi uero, qui spem non posuerunt in
+            ba<lb ed="#V" n="61" break="no"/>ptismo Iounnis, &amp; patrem &amp; filium &amp; spiritum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/>sanctum, credebant: hon fuerunt postea
+            baptiz<lb ed="#V" n="63" break="no"/>ti, neque uero in digebant, sed impositione
+            ma<lb ed="#V" n="64" break="no"/>nuum apostolorum spiritum sanctum receperunt..
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2104">
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Haec autem secunda pars huius assertionis
+            <lb ed="#V" n="66"/>erronea est, &amp; (vt inquit D. Thom. )
+            irrationa<lb ed="#V" n="67" break="no"/>bilis: in qua ideo non tenetur Magist. Imo
+            ge<lb ed="#V" n="68" break="no"/>neraliter ponitur conclusio. Quotquot
+            bapti<lb ed="#V" n="69" break="no"/>zati essent ab Ioanne erant postea baptismo
+            <lb ed="#V" n="70"/>Christi baptizandi. Patet primo autoritate
+            <lb ed="#V" n="71"/>August. tract. 1. super Ioannem, vbi ait. Qui ba
+            <lb ed="#V" n="72"/>ptuzati sunt baptismate Ioannis, oportebat, ut
+            <lb ed="#V" n="73"/>baptizarentur baptismate Christi. Et
+            proba<lb ed="#V" n="74" break="no"/>tur ratione duplici. Prima, quia baptisma
+            Ioan<lb ed="#V" n="75" break="no"/>nis, ut dictum est, neque conferebat gratiam,
+            ne<lb ed="#V" n="76" break="no"/>que characterem imprimebat, sed erat solum
+            <lb ed="#V" n="77"/>in aqua, ut ipse ait Matth. 3. ergo quantumuis
+            <lb ed="#V" n="78"/>quispiam spem suam in illo non collocaret, sed
+            <lb ed="#V" n="79"/>fidem haberet certam Christi, in quem suam ia
+            <lb ed="#V" n="80"/>Garet spem, non posset per solam illam fidem
+            <lb ed="#V" n="81"/>&amp; spem vllo modo, characterem Christi
+            recipe<lb ed="#V" n="82" break="no"/>re, imo vero forte nec gratiam, nisi adiundto
+            <lb ed="#V" n="83"/>proposito recipiendi baptismum Christi, quem
+            <lb ed="#V" n="84"/>tunc soannes praedicabat baptizaturum in
+            spi<lb ed="#V" n="85" break="no"/>ritu sancto. Sicuti modo quis potest per
+            baptis<lb ed="#V" n="86" break="no"/>mum flaminis illam recipere. Dixerim forte,
+            <lb ed="#V" n="87"/>quia siquis inuincibiliter ignorasset statuendum
+            <lb ed="#V" n="88"/>a Christo post resurrectionem baptismum sub
+            <lb ed="#V" n="89"/>praecepto, posset per modum meriti
+            subijcien<lb ed="#V" n="90" break="no"/>do se Ioannis praedicationi, gratiam consequi,
+            <lb ed="#V" n="91"/>quandoquidem baptismi obligatio non coepit
+            <lb ed="#V" n="92"/>currere nisi post iesurrectionem. Secundo,
+            quan<lb ed="#V" n="93" break="no"/>do aliquid in sacramento omittitur, quod est
+            <lb ed="#V" n="94"/>de eius necessitate, non satis est suppleri, que
+            de<lb ed="#V" n="95" break="no"/>fuerunt, sed oportet totaliter innouari: ut
+            si<lb ed="#V" n="96" break="no"/>quis baptizatur in vino cum debita forma, non
+            <lb ed="#V" n="97"/>satis est vt postea tingatur aqua sine forma, sed
+            <lb ed="#V" n="98"/>totum debet integrani: substantia autem
+            baptit<lb ed="#V" n="99" break="no"/>mi Christi non tantum in hoc consistit, quod
+            <lb ed="#V" n="100"/>fiat in aqua, sed potissimum in spiritu sancto,
+            iu<lb ed="#V" n="101" break="no"/>xta uerbum Christi Ioann. 3. Nisi quis renatus
+            <lb ed="#V" n="102"/>fuerit ex aqua &amp; spiritu sancto, non potest
+            in<lb ed="#V" n="103" break="no"/>troire in regnum Dei. Baptismus vero
+            loan<lb ed="#V" n="104" break="no"/>nis non fiebat in spiritu sancto, sed, vt ipse ait
+            <lb ed="#V" n="105"/>Matth. 3 solum in aqua; ergo postea non satis
+            <lb ed="#V" n="106"/>erat supplem entum illud spiritus sancti per
+            ma<lb ed="#V" n="107" break="no"/>nus impositionem adhibere, sed totum erat
+            in<lb ed="#V" n="108" break="no"/>nouandum, ut scilicet homo tingeretur aqua in
+            <lb ed="#V" n="109"/>nomine patris &amp; filij &amp; spiritus sancti. Aut
+            <lb ed="#V" n="110"/>sicuti illic Actuum. 19- legitur in nomine
+            <lb ed="#V" n="111"/>Domini Iesu.
+            <lb ed="#V" n="112"/>Res est satis clara, sed si aliqua sunt
+            emer<lb ed="#V" n="113" break="no"/>gentia dubia argumentis examinantur.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2215">
+            <lb ed="#V" n="114"/><milestone ed="#V" unit="p" rend="indent"/> Arguitur ergo primo. Ioannes non fuit
+            Apo<lb ed="#V" n="115" break="no"/>stolis inferior, quippe de quo ait Christus Ioim.
+            <lb ed="#V" n="116"/>11. Inter natos mulierum non surrexit maior:
+            <lb ed="#V" n="117"/>qui autem ab apostolis, imo ab aliis discipulis
+            <lb ed="#V" n="118"/>baptrabantur, non rebaptizabantur, sed vt de
+            <lb ed="#V" n="119"/>baptinatis a Philippo legitur Actuum. 8. pet
+            <lb ed="#V" n="120"/>impositiones manuum apostolorum recipiebant
+            <lb ed="#V" n="121"/>spiritum sanctum: ergo idem de baptizati sa soan
+            <lb ed="#V" n="122"/>ne sentiendum est. Ad hoc autem, quod
+            Magi<lb ed="#V" n="123" break="no"/>strum Sententiarum mouere potuit, respondet
+            <lb ed="#V" n="124"/>Aug. super loan. tract. 5. &amp; refertur de consecr.
+            <lb ed="#V" n="125"/>ditt. 4 canon. Aliud. &amp;1. quaest. 1. can. Dedit Iu
+            <pb ed="#V" n="64-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>dus. dicens, post loinnem baptizatum esse,
+            qui<lb ed="#V" n="2" break="no"/>non dabat baptismum Christi, sed suum, post
+            <lb ed="#V" n="3"/>Iudam ucro minime, quia dabat baptismum
+            <lb ed="#V" n="4"/>Christi. Nam baptismus talis est, qualis est
+            il<lb ed="#V" n="5" break="no"/>le, in cuius potestate datur, non qualis ille, cuius
+            <lb ed="#V" n="6"/>ministerio datur. Et idem erat de baptizatis a
+            <lb ed="#V" n="7"/>Philippo, idemo; esset de baptir atis a quouis
+            <lb ed="#V" n="8"/>infideli. Manuum vero illa impositio, quae
+            apo<lb ed="#V" n="9" break="no"/>stolis super baptizatis fiebat, non denotabat
+            <lb ed="#V" n="10"/>non recepisse gratiam in baptismo, sed crat
+            con<lb ed="#V" n="11" break="no"/>firmatio, quae, ideo quando non erant alij
+            episco<lb ed="#V" n="12" break="no"/>pi, ab alijs fieri non poterat quam ab apostolis:
+            <lb ed="#V" n="13"/>sicut modo non datur nisi per eorum
+            successo<lb ed="#V" n="14" break="no"/>res episcopo. Illo vero tempore descendebat
+            spi<lb ed="#V" n="15" break="no"/>ritus sanctus uisibiliter super apostolos.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2281">
+            Se<lb ed="#V" n="16" break="no"/>cundum argumentum est. Multi ex
+            apostoli<lb ed="#V" n="17" break="no"/>baptizati sunt baptismo Iounnis, quia multi sue
+            <lb ed="#V" n="18"/>rant eius discipuli, &amp; tamen non leguntur
+            bap<lb ed="#V" n="19" break="no"/>tizati postmodum baptismo Christi: ergo
+            bap<lb ed="#V" n="20" break="no"/>asma Ioan. non opus erat baptismi Chritti. Ad
+            <lb ed="#V" n="21"/>hoc etiam idem August. respondet epist ad Se
+            <lb ed="#V" n="22"/>leue. dicens. Intelligimus discipulos Christi
+            fuis<lb ed="#V" n="23" break="no"/>se baptizatos, siue baptismo loannis sicut
+            non<lb ed="#V" n="24" break="no"/>nulli arbitrantur, siue (quod magis credibile est)
+            <lb ed="#V" n="25"/>baptismo Christi. Hoc autem. dist. 5. art. 1. pres
+            <lb ed="#V" n="26"/>"sius dilucidabimus, coniectantes fuisse
+            baptiza<lb ed="#V" n="27" break="no"/>tos Christo in mortali carne viuente.
+            Quinue<lb ed="#V" n="28" break="no"/>ro &amp; loannes ipse, ut ibidem simul eum
+            Chry<lb ed="#V" n="29" break="no"/>sostomo &amp; Hierony. adnotabimus, fuit ctiam
+            <lb ed="#V" n="30"/>codem Christi sacramento intinctus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2316">
+            <lb ed="#V" n="31"/>Tertio arguitur ex allegato loco Actuum.
+            <lb ed="#V" n="32"/>19. argumento Magistri Senten. legitur nanque
+            <lb ed="#V" n="33"/>ibidem, quod Ephesij interrogati an spiritum
+            <lb ed="#V" n="34"/>sanctum accepissent credentes, responderunt,
+            <lb ed="#V" n="35"/>neque si spiritus sanctus est, audiuimus. Et
+            rur<lb ed="#V" n="36" break="no"/>sus requisiti in quo essent baptizati, dixerunt in
+            <lb ed="#V" n="37"/>Ioannis baptismate. Et illico sequitur.
+            Baptiz<lb ed="#V" n="38" break="no"/>ti sunt iterum in nomine Domini lesu. Tota
+            er<lb ed="#V" n="39" break="no"/>go causa, quare oportuit eos denuo baptizari,
+            <lb ed="#V" n="40"/>fuit, quia non receperant spiritum sanctum,
+            iu<lb ed="#V" n="41" break="no"/>xta verbum Hierony super lohelem c. 2. &amp; in
+            <lb ed="#V" n="42"/>epistola de viro vnius vxoris dicentis. Qui
+            spi<lb ed="#V" n="43" break="no"/>ritum sanctum nesciebant cum baptismum a
+            <lb ed="#V" n="44"/>Ioanne receperunt, iterum baptizati sunt
+            ba<lb ed="#V" n="45" break="no"/>ptismo Christi. Et idem ait Ambr. in lib. de
+            spi<lb ed="#V" n="46" break="no"/>ritu sancto. Quorum testimonio
+            hallucinatu<lb ed="#V" n="47" break="no"/>Magist. dixit, non omnes bapuizatos a Ioanne
+            <lb ed="#V" n="48"/>oportuisse a Christo baptizari, sed eos
+            dunta<lb ed="#V" n="49" break="no"/>xat, qui spiritum sanctum non acceperant, quia
+            <lb ed="#V" n="50"/>spem in Ioanne collocauerant.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2362">
+            Respondetur
+            au<lb ed="#V" n="51" break="no"/>tem, quod Hieron. &amp; Ambr. non faciunt illam
+            diui<lb ed="#V" n="52" break="no"/>sionem, sed intelligunt, quod omnes baptizati a
+            <lb ed="#V" n="53"/>Ioanne denuo baptizati sunt, quia virtute illius
+            <lb ed="#V" n="54"/>baptismi eo quod non esset baptismus Christi, non
+            <lb ed="#V" n="55"/>receperant spiritum sanctum.
+            <lb ed="#V" n="56"/>1 Postremum argumentum posset adhiberi, quod
+            <lb ed="#V" n="57"/>si baptizabat in nomine venturi, non erat
+            ite<lb ed="#V" n="58" break="no"/>randus baptismus in nomine Domini Iesu:
+            qui<lb ed="#V" n="59" break="no"/>idem erat. Nos autem iam supra nostram
+            opi<lb ed="#V" n="60" break="no"/>nionem declarauimus, quod forte
+            credibilius<lb ed="#V" n="61" break="no"/>ast, illa forma non fuisse vsum: cuius vnum
+            <lb ed="#V" n="62"/>argumentum hoc ipsum fecimus.
+          </p>
+          <p xml:id="ddsliv-a26f1c-d1e2391">
+            At vero
+            <lb ed="#V" n="63"/>Diu. Thom. &amp; alij contrarium opinante
+            re<lb ed="#V" n="64" break="no"/>spondent in hoc, quod dicebat, venturi,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sinuasse non baptirare bapullmo Christi, q
+            <lb ed="#V" n="66"/>nondum fuerat institutus.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

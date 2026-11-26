@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 47, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 47, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="212-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3ly5r"><!-- l4d47prae -->
+        <head xml:id="ddsliv-b3ly5r-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3ly5r-d1e103">
+          <lb ed="#V" n="93"/>DE FINALI
+          <lb ed="#V" n="94"/>iudicio.
+          <lb ed="#V" n="95"/>DISTINCTIO. XLVII.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e112">
+          <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="initial"/> Is itaque de Antichristo
+          <lb ed="#V" n="97"/>&amp; de signorum
+          conside<lb ed="#V" n="98" break="no"/>ratione praeiactis ad
+          me<lb ed="#V" n="99" break="no"/>ditationem generalis
+          iu<lb ed="#V" n="100" break="no"/>dicii descendamus, quod
+          <lb ed="#V" n="101"/>in consummatione seculi nos manet,
+          <lb ed="#V" n="102"/>Hanc enim catholicam ueritatem sacra
+          <lb ed="#V" n="103"/>nos oracula docent, ut illud Ioannis,
+          <lb ed="#V" n="104"/>Sermo quem loquutus sum, ille
+          iudica<lb ed="#V" n="105" break="no"/>bit eum in nouissimo die. Et apud
+          Mat<lb ed="#V" n="106" break="no"/>thaeum. Vae tibi Corozain. Dico uobis
+          <lb ed="#V" n="107"/>Tyro &amp; Sidoni remissius erit in die
+          iudi<lb ed="#V" n="108" break="no"/>cii quam uobis. Et rursus. Viri
+          Nini<lb ed="#V" n="109" break="no"/>uitae surgent in iudicio cum
+          generatio<lb ed="#V" n="110" break="no"/>ne ista, &amp; condemnabunt cam.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e148">
+          Vnde. 20.
+          <lb ed="#V" n="111"/>de ciuitate Dei Augustinus euiden
+          issi<lb ed="#V" n="112" break="no"/>me, inquit, testimonia sacra diem
+          iudi<lb ed="#V" n="113" break="no"/>cii praedicant esse uenturam. Enimuero,
+          <lb ed="#V" n="114"/>ut in rerum conditione primo
+          conside<lb ed="#V" n="115" break="no"/>ratur generalis illa qua mundus fuit
+          <lb ed="#V" n="116"/>conditus, praeterea uniuscuiusque
+          homi<lb ed="#V" n="117" break="no"/>nis alia singularis, ita praeter peculiare
+          <pb ed="#V" n="212-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>iudicium, quo unusquilibet dum uita de
+          <lb ed="#V" n="2"/>fungitur iudicatur, congruit aliud in
+          fi<lb ed="#V" n="3" break="no"/>ne seculi celebrari, quod primae
+          uniuersa<lb ed="#V" n="4" break="no"/>li creationi respondeat. In illo uero
+          iu<lb ed="#V" n="5" break="no"/>dicio Christus dominus quatenus homo,
+          <lb ed="#V" n="6"/>cui qua ratione humanitatem assumpsit
+          pa<lb ed="#V" n="7" break="no"/>ter contulit ut rex esset regni caelorum,
+          <lb ed="#V" n="8"/>iuxta illud Lucae. 1. Dabit ei dominus sedem
+          <lb ed="#V" n="9"/>Dauid patris eius &amp; regnabit in domo
+          <lb ed="#V" n="10"/>iacob in aeternum, sedebit iudex, iuxta
+          <lb ed="#V" n="11"/>illam eius confessionem apud Ioanne.
+          <lb ed="#V" n="12"/>Pater non iudicat quenquam, sed omne
+          <lb ed="#V" n="13"/>iudicium dedit filio, ut omnes
+          honorisi<lb ed="#V" n="14" break="no"/>eent filium sicut honorificant patrem.
+          <lb ed="#V" n="15"/>Et rursus. Potestatem dedit ei iudicium
+          <lb ed="#V" n="16"/>facere, quia filius hominis est. Alii
+          nihil<lb ed="#V" n="17" break="no"/>ominus beatorum, qui relictis omnibus
+          <lb ed="#V" n="18"/>sequuti sunt ipsum, ei erunt assessores iu
+          <lb ed="#V" n="19"/>dices, ait quippe apud Matt haeum
+          disci<lb ed="#V" n="20" break="no"/>pulis suis. Amen dico uobis, quod uos qui
+          <lb ed="#V" n="21"/>sequuti estis me in regeneratione cum
+          se<lb ed="#V" n="22" break="no"/>derit filius hominis in sede maiestatis
+          <lb ed="#V" n="23"/>suae, sedebitis &amp; uos super sedes
+          duode<lb ed="#V" n="24" break="no"/>cim iudicantes duodecim tribus Israel.
+          <lb ed="#V" n="25"/>Hoc est gentium uniuersitatem. Super que
+          <lb ed="#V" n="26"/>uerba Aug. lib. 2o. de ciui. Dei, ait, Nec
+          <lb ed="#V" n="27"/>qm super duodecim sed es sessuros esse
+          <lb ed="#V" n="28"/>ait, solos duodecim homines cum illo
+          <lb ed="#V" n="29"/>iudicaturos putare debemus, alioqui
+          Ma<lb ed="#V" n="30" break="no"/>thias, qui in locum Iudae apostolatum
+          <lb ed="#V" n="31"/>accepit, &amp; Paulus, qui plus aliis
+          labora<lb ed="#V" n="32" break="no"/>uit, ubi ad iudicandum sedeant, non
+          ha<lb ed="#V" n="33" break="no"/>bebunt.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e242">
+          Vnde duodenario numero
+          signi<lb ed="#V" n="34" break="no"/>ficata est uniuersa iudicantium mult itu
+          <lb ed="#V" n="35"/>do, eorum scilicet, qui Apostolorum
+          fue<lb ed="#V" n="36" break="no"/>rint sectatores Hos insinuauit Isaias,
+          di<lb ed="#V" n="37" break="no"/>cens. Dominus ad iudicium ueniet cum
+          <lb ed="#V" n="38"/>senioribus populi sui. Et Iob 36. Non
+          sal<lb ed="#V" n="39" break="no"/>uat impios, &amp; pauperibus iudicium
+          tri<lb ed="#V" n="40" break="no"/>buit. Atqui in illo generali iudicio
+          <lb ed="#V" n="41"/>uniuersi mortales comparcbunt, iuxta
+          <lb ed="#V" n="42"/>uerbum Christi apud Matthaeum. Et
+          con<lb ed="#V" n="43" break="no"/>gregabuntur ante eum omnes gentes.
+          <lb ed="#V" n="44"/>Et ad Romanos, Paulus. Omnes stabi
+          <lb ed="#V" n="45"/>mus ante tribunal Christi, uniuersique
+          <lb ed="#V" n="46"/>iudicio uel approbationis, uel
+          condem<lb ed="#V" n="47" break="no"/>nationis iudicabuntur, uel illam
+          senten<lb ed="#V" n="48" break="no"/>tiam audientes, Venite benedicti patris
+          <lb ed="#V" n="49"/>mei percipite regnum, uel illam, Ite
+          ma<lb ed="#V" n="50" break="no"/>ledicti in ignem aeternum. Iudicio tamen
+          <lb ed="#V" n="51"/>discussionis neque omnes electos, neque
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="52"/>uero cunctos reprobos opus erit
+          iudica<lb ed="#V" n="53" break="no"/>re. Imo, ut Gregorius. 26. libro Moralium,
+          <lb ed="#V" n="54"/>ait. Cum duae sint iudicandorum partes,
+          <lb ed="#V" n="55"/>electorum, scilicet, reproborum, bini
+          or<lb ed="#V" n="56" break="no"/>dines in singulis continentur ut quatuor
+          <lb ed="#V" n="57"/>resultent ordines. Alii enim iudicantur,
+          <lb ed="#V" n="58"/>&amp; pereunt, nempe, iniqui Christiani,
+          qui<lb ed="#V" n="59" break="no"/>bus dicitur, Eluriui &amp; non dedistis mihi
+          <lb ed="#V" n="60"/>manducare, &amp;c. Alii iudicantur &amp; regnant
+          <lb ed="#V" n="61"/>ut boni Christiani, qui non omnia
+          reli<lb ed="#V" n="62" break="no"/>querunt, quibus tamen dicitur. E suriui
+          <lb ed="#V" n="63"/>&amp; dedistis mihi manducare, &amp;c. Alii non
+          <lb ed="#V" n="64"/>iudicantur &amp; pereunt, nempe infideles,
+          <lb ed="#V" n="65"/>quibus ait Christus. Qui non credit iam
+          <lb ed="#V" n="66"/>iudicatus est. Alii uero non iudicantur
+          <lb ed="#V" n="67"/>&amp; regnant, ut qui non solum quod lex
+          <lb ed="#V" n="68"/>praecipit implere contenti sunt, sed &amp;
+          <lb ed="#V" n="69"/>quod ad perfectionem consulitur,
+          adhi<lb ed="#V" n="70" break="no"/>bere student. Iudicium autem ut lohe.
+          3<lb ed="#V" n="71" break="no"/>assertum uidetur, in ualle losaphat
+          futu<lb ed="#V" n="72" break="no"/>rum existimatur, ait enim propheta Com
+          <lb ed="#V" n="73"/>gregabo omnes gentes &amp; deducam eos
+          <lb ed="#V" n="74"/>in ualle Iosaphat, &amp; disceptabo ibi
+          <lb ed="#V" n="75"/>cum eis.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e339">
+          <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Apparebit ergo dominus ad
+          iudican<lb ed="#V" n="77" break="no"/>dum in forma humana, sed tamen
+          do<lb ed="#V" n="78" break="no"/>tibus gloriae sulgentissima, Videbunt
+          <lb ed="#V" n="79"/>enim filium hominis, ut legitur apud
+          <lb ed="#V" n="80"/>Lucam (id est in forma humana)
+          ue<lb ed="#V" n="81" break="no"/>nientem in nube cum potestate magna,
+          <lb ed="#V" n="82"/>&amp; maiestate. Et apud Matthaeum. Cum
+          <lb ed="#V" n="83"/>uenerit filius hominis in maiestate sua,
+          <lb ed="#V" n="84"/>&amp; omnes angeli cum eo, &amp;c. Videbitur
+          <lb ed="#V" n="85"/>autem ab uniuersis tam bonis quam
+          ma<lb ed="#V" n="86" break="no"/>lis. At uero pii non solum formam
+          ser<lb ed="#V" n="87" break="no"/>ui, uerum &amp; formam Dei conspicient.
+          <lb ed="#V" n="88"/>Iniqui uero, ut. I. de trinitate, ait
+          Augu<lb ed="#V" n="89" break="no"/>stinus, proculdubio eum uidere non po
+          <lb ed="#V" n="90"/>ternnt, nisi secundum formam, qua filius
+          <lb ed="#V" n="91"/>hominis est, sed tamen in claritate in
+          <lb ed="#V" n="92"/>qua iudicabit, non in humilitate in qua
+          <lb ed="#V" n="93"/>iudicatus est. Caeterum illam Dei
+          for<lb ed="#V" n="94" break="no"/>mam, in qua aequalis est patri, non
+          ui<lb ed="#V" n="95" break="no"/>debunt. Non enim sunt mundi corde, &amp;
+          <lb ed="#V" n="96"/>beati mundi corde, quoniam ipsi Deum
+          <lb ed="#V" n="97"/>uidebunt.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e390">
+          <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Tunc ergo, ut est apud Danielem,
+          <lb ed="#V" n="99"/>in indicium sedebit, &amp; libri
+          aperien<lb ed="#V" n="100" break="no"/>tur, in quibus unusquisque propria
+          cor<lb ed="#V" n="101" break="no"/>poris quae gessit, uti ait Paulus, legat,
+          <lb ed="#V" n="102"/>ut iustitiam intelligat sententiae quan
+          <pb ed="#V" n="213-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>est auditurus. De quibus libris in Apoc
+          <lb ed="#V" n="2"/>Et uidi mortuos magnos &amp; pusillos
+          stan<lb ed="#V" n="3" break="no"/>tes in conspectu Throni, &amp; libri aperti
+          <lb ed="#V" n="4"/>sunt, &amp; alius liber apertus est, qui est
+          ui<lb ed="#V" n="5" break="no"/>tae, &amp; iudicari sunt mortui ex his quae
+          <lb ed="#V" n="6"/>scripta erant in libris secundum opera
+          ip<lb ed="#V" n="7" break="no"/>sorum, liber autem unicuique propria
+          <lb ed="#V" n="8"/>erit conscientia, quae, uti ait ad
+          Roma<lb ed="#V" n="9" break="no"/>nos Paulus, testimonium reddet ipsis,
+          <lb ed="#V" n="10"/>inter le inuicem cogitantibus,
+          accu<lb ed="#V" n="11" break="no"/>santibus, aut ettam defendentibus
+          <lb ed="#V" n="12"/>in die cum iudicabit dominus occulta
+          <lb ed="#V" n="13"/>hominum. Credibile nanque. est iudicium
+          <lb ed="#V" n="14"/>illud aut totum, aut plurima ex parte,
+          <lb ed="#V" n="15"/>mentis potius significationibus externis
+          <lb ed="#V" n="16"/>uocibus celebrandum.
+        </p>
+        <p xml:id="ddsliv-b3ly5r-d1e443">
+          <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Dandem rex, ut ipse apud Matthaeum
+          <lb ed="#V" n="18"/>ait, leparabit gentes ab inuicem, sicut
+          pa<lb ed="#V" n="19" break="no"/>stor segregat oues ab hoedis, &amp; statuet
+          <lb ed="#V" n="20"/>quidem a dextris suis, hoedos autem a
+          <lb ed="#V" n="21"/>finistris. Ac subinde his, qui a dextris
+          <lb ed="#V" n="22"/>existent, dicet. Venite benedictis patris
+          <lb ed="#V" n="23"/>mei, possidete paratum uobis regnum
+          <lb ed="#V" n="24"/>a constitutione mundi, esuriui enim, &amp;
+          <lb ed="#V" n="25"/>dedistis mihi manducare, fitiui &amp;
+          dedi<lb ed="#V" n="26" break="no"/>stis mihi bibere, &amp;c. His autem qui a
+          si<lb ed="#V" n="27" break="no"/>nistris. Discedite a me maledicti in ignem
+          <lb ed="#V" n="28"/>aeternum, qui paratus est diabolo, &amp;
+          an<lb ed="#V" n="29" break="no"/>gelis eius, esuriui enim, &amp; non dedistis
+          <lb ed="#V" n="30"/>mihi manducare, fitiui, &amp; non dedistis
+          <lb ed="#V" n="31"/>mihi potum, &amp;c.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

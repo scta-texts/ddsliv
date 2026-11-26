@@ -1,0 +1,2269 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 49, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 49, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="232-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3smsn"><!-- l4d49q1 -->
+        <head xml:id="ddsliv-b3smsn-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b3smsn-Hd1e103" type="question-title">De beatitudinis essentia</head>
+        <p xml:id="ddsliv-b3smsn-d1e106">
+          <lb ed="#V" n="16"/>DISTINCTIO. 43.
+          <lb ed="#V" n="17"/>QVAESTIO. I.
+        </p>
+        <p xml:id="ddsliv-b3smsn-d1e113">
+          <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="initial"/> Ertia tandem, postremaque
+          <lb ed="#V" n="19"/>pars tractatus, de statu resui
+          <lb ed="#V" n="20"/>gentium in disput atione
+          uer<lb ed="#V" n="21" break="no"/>satur, de statu Beatorum ac
+          <lb ed="#V" n="22"/>damnatorum, quae ideo duas
+          <lb ed="#V" n="23"/>continet distindiones. Hec
+          er<lb ed="#V" n="24" break="no"/>go quadragesimanona, in
+          con<lb ed="#V" n="25" break="no"/>templatione beatitudinis posita est, digna pro
+          <lb ed="#V" n="26"/>fecto materia, quae quartum hunc lebrum
+          sen<lb ed="#V" n="27" break="no"/>tentiarum concludat, atque adeo quae
+          atten<lb ed="#V" n="28" break="no"/>tissima speculatione differatur. Exposcere
+          au<lb ed="#V" n="29" break="no"/>tem uidetur quaestiones quinque. Prima enim
+          <lb ed="#V" n="30"/>interrogauit in quo beatitudo consistat.
+          Secun<lb ed="#V" n="31" break="no"/>da quibusnam uiribus eam adipiscamur.
+          Ter<lb ed="#V" n="32" break="no"/>tia, de uisione, quae essentia est beatitudinis.
+          <lb ed="#V" n="33"/>Quarta, de beatorum omnium dotibus. Ac de
+          <lb ed="#V" n="34"/>mum quinta de quorundam aureolis,
+        </p>
+        <div xml:id="ddsliv-b3smsn-Dd1e153">
+          <head xml:id="ddsliv-b3smsn-Hd1e155">Articulus 1</head>
+          <head xml:id="ddsliv-b3smsn-Hd1e157" type="question-title">Utrum beatitudo in aliqua re corporea aut sensibili consistat</head>
+          <p xml:id="ddsliv-b3smsn-d1e160">
+            <lb ed="#V" n="35"/>ARTICVLVS I.
+            <lb ed="#V" n="36"/>trum beatitudo in aliqua re corporea
+            <lb ed="#V" n="37"/>aut sensibili consistat.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e169">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="initial"/> Vm res primum in
+            spiritua<lb ed="#V" n="39" break="no"/>les, &amp; corporales
+            diuidan<lb ed="#V" n="40" break="no"/>tur, inde ininun huius
+            prae<lb ed="#V" n="41" break="no"/>sentis speculationis sumendi
+            <lb ed="#V" n="42"/>est, ut uideamus, utrum
+            beat<lb ed="#V" n="43" break="no"/>tudo in re aliqua corpore.
+            <lb ed="#V" n="44"/>aut sensibili consistat. Et
+            ar<lb ed="#V" n="45" break="no"/>guitur a parte affirmatma. Id quod pluribu
+            <lb ed="#V" n="46"/>in orinionem est, non uidetur falsum esse
+            on<lb ed="#V" n="47" break="no"/>nino, nam uox populi uox naturae uidetur, e
+            <lb ed="#V" n="48"/>7. Ethico. ait Philosophus, quod opinio n
+            <lb ed="#V" n="49"/>perditur, quam populi multi famant. Sed p
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="50"/>ouli opinio in rebus corporeis loelicitatem
+            col<lb ed="#V" n="51" break="no"/>locare uidetur, nempe, aut in diuitiis, aut in
+            uo<lb ed="#V" n="52" break="no"/>luptatibus. 1. Ethicor. ait idem Philosophus,
+            <lb ed="#V" n="53"/>quippe quas &amp; auidissime cupiunt, &amp;
+            folertis<lb ed="#V" n="54" break="no"/>sime infectantur, &amp; elegantiores in honoribus
+            <lb ed="#V" n="55"/>ergo in illis beatitudo consistit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e214">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Beatitudo consistit in
+            il<lb ed="#V" n="57" break="no"/>lo bono, quod optimum est, bonum autem
+            cor<lb ed="#V" n="58" break="no"/>porale uidetur optimum, quia quo aliquod
+            <lb ed="#V" n="59"/>boaum communis est, eo diuinius, ut 1.
+            Ethi<lb ed="#V" n="60" break="no"/>co. ait Philosophus, corporale autem bonum
+            <lb ed="#V" n="61"/>communius quam spirituale, nam sp'rituale
+            <lb ed="#V" n="62"/>non conuenit, nisi homini secundum
+            ani<lb ed="#V" n="63" break="no"/>mam, corporale uero ad alias etiam
+            inferio<lb ed="#V" n="64" break="no"/>res creaturas protenditur. Imo spirituale non
+            <lb ed="#V" n="65"/>potest esse corpori commune, corporale
+            ue<lb ed="#V" n="66" break="no"/>ro potest esse commune animae, ut pote qoae
+            <lb ed="#V" n="67"/>de rebus corporeis uoluptatem capit, ergo
+            <lb ed="#V" n="68"/>uidetur beatitudo in bonis corporalibus esse
+            <lb ed="#V" n="69"/>posita.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e249">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Tertio sicut prima causa inter efficientes est
+            <lb ed="#V" n="71"/>illa quae in omnes, influit, ita &amp; ultimus finis
+            <lb ed="#V" n="72"/>in quo beatitudo contistit, est illud quod
+            pri<lb ed="#V" n="73" break="no"/>mum omnium affectum mouet, illud autem est
+            <lb ed="#V" n="74"/>esse, quod ut ais Aristote. in uiuentibus est
+            ui<lb ed="#V" n="75" break="no"/>uere, ergo beatitudo hominis consistit, in uita
+            <lb ed="#V" n="76"/>quam totam sine salute corporis seruare
+            ne<lb ed="#V" n="77" break="no"/>quimus, ergo in iis quae ad corporis
+            conserua<lb ed="#V" n="78" break="no"/>tionem attinent collocatur beatitudo. Vnde
+            <lb ed="#V" n="79"/>ecclesiastici. 30. Non est census supra censum
+            <lb ed="#V" n="80"/>salutis corporis.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e276">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod beatitudo
+            homi<lb ed="#V" n="82" break="no"/>nis consistit in eo, quod sihi quatenus
+            antma<lb ed="#V" n="83" break="no"/>Ii rationali, est peculiare, &amp; proprium, ut. 1.
+            <lb ed="#V" n="84"/>Ethicorum. cap. 7. Philosophus, quo scilicet eum
+            <lb ed="#V" n="85"/>cis animantibus praestat, quippe quibus
+            bea<lb ed="#V" n="86" break="no"/>titu do proprie non conuenit, corporea uero
+            <lb ed="#V" n="87"/>bona sunt brutis communia, ergo in illis
+            bea<lb ed="#V" n="88" break="no"/>titudo non consistit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e297">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Primum omnium hoc est de nomine adnotim
+            <lb ed="#V" n="90"/>dum, quod hominis beatitudo idem est, quod
+            ulti<lb ed="#V" n="91" break="no"/>mus eius finis, quo cuncta sua desideria refert,
+            <lb ed="#V" n="92"/>&amp; in cuius consecutione conquiescit. Quouirca
+            <lb ed="#V" n="93"/>distingui solet inter beatitudinem, seu toelleits
+            <lb ed="#V" n="94"/>tem, obiectiue, &amp; formaliter. Obiectiue nanque
+            <lb ed="#V" n="95"/>est res ipsa, quam homo possidere cupit, sed
+            <lb ed="#V" n="96"/>formaliter est ipsa possessio. Vt foelicitas auari
+            <lb ed="#V" n="97"/>obiectiue est pecunia, foimaliter uero eius
+            pos<lb ed="#V" n="98" break="no"/>sessio. Et soelicitas gulosi est cibus, formaliter
+            <lb ed="#V" n="99"/>uero est gustatio, qui est actus gultus. Quare
+            <lb ed="#V" n="100"/>obiectum illud dicitur bonum hominis
+            extrin<lb ed="#V" n="101" break="no"/>secum, actio uero qua possidetur, extinsecum
+            <lb ed="#V" n="102"/>&amp; inhaerens homini.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e331">
+            At uero quamuis tam
+            fi<lb ed="#V" n="103" break="no"/>nis ultimi quam beatitudinis nomen promisque
+            <lb ed="#V" n="104"/>utroque usurpari soleat, ut ram res, quam
+            pos<lb ed="#V" n="105" break="no"/>sessio dicatur beatitudo, &amp; utrunque dicatur
+            <lb ed="#V" n="106"/>ultimus finis, Deus scilicet extrinsecus uisio
+            <lb ed="#V" n="107"/>intrinsecus, tamen ad hanc amphilogiam
+            cauen<lb ed="#V" n="108" break="no"/>dam, fi nominum proprietatem obicruemus,
+            <lb ed="#V" n="109"/>dum simpliciter dicimus, ultimus finis, rem
+            <lb ed="#V" n="110"/>ipsam quum consequi cupimus significamus,
+            <lb ed="#V" n="111"/>sed dicimus beatitudo, ubi possessio rei
+            illiu<lb ed="#V" n="112" break="no"/>intelligitur. Nam beatitudo est abstractum
+            hu<lb ed="#V" n="113" break="no"/>ius quod est, beatus, atque adeo nomina
+            inhae<pb ed="#V" n="233-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>rentem formim, qua homo est beatus, sicut
+            albe<lb ed="#V" n="2" break="no"/>do est forma albi, finis uero ultimus dicitur
+            <lb ed="#V" n="3"/>bonum quod ppcer se amamus &amp; cupimus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e366">
+            Qua<lb ed="#V" n="4" break="no"/>re ultimus hnis est res quae nos per sui poiset.
+            <lb ed="#V" n="5"/>si one beat. Igitur cum quaerimus in quo
+            beatitu<lb ed="#V" n="6" break="no"/>do consistat, exploramus re illa quae ultimus
+            <lb ed="#V" n="7"/>finis est, cuius possessione beamur. Atqui s: re
+            <lb ed="#V" n="8"/>a prima linea exordienda hic nobis fuisset, de
+            <lb ed="#V" n="9"/>buissemus seriatim per singula bona
+            corpoa<lb ed="#V" n="10" break="no"/>ha discurrere, ut Diuus Thomas fecit. 1. 2. que
+            <lb ed="#V" n="11"/>stione. 2. nempe utrum cousilterer in diuituis,
+            <lb ed="#V" n="12"/>aut in uoluptatibus, aut in honoribus. &amp;c. Illa
+            <lb ed="#V" n="13"/>tamen dispura io ad mocalem philosophiam
+            <lb ed="#V" n="14"/>spectat. &amp; rationibus naturalibus secundum
+            A<lb ed="#V" n="15" break="no"/>ristorelem. 1. E hic. procedit, &amp; ideo non
+            cura<lb ed="#V" n="16" break="no"/>mus hic peculiariter de singulis rebus singulos
+            <lb ed="#V" n="17"/>constituere articulos. Nihilominus, qui a rei etiam
+            <lb ed="#V" n="18"/>Theologicae praesenti inseruit, summatim hoc
+            <lb ed="#V" n="19"/>primo articulo cuncta complecti instituimus.
+            <lb ed="#V" n="20"/>Ad quaestionem ergo unica conclusione
+            re<lb ed="#V" n="21" break="no"/>spondetur. Beatiru do in nulla re corporea
+            con<lb ed="#V" n="22" break="no"/>sistit. Bonum enun si ratione suae formae, &amp;
+            na<lb ed="#V" n="23" break="no"/>turae diuidatur, triplex est, scilicet honestum,
+            <lb ed="#V" n="24"/>utile, &amp; delectabile. Honestum enim est quod
+            <lb ed="#V" n="25"/>propter se est expetibile, ut Deus imprimis,
+            <lb ed="#V" n="26"/>ac subinde uirtutes. D. citurque honestum, quia
+            <lb ed="#V" n="27"/>honore dignum, quoniam honor est uirtutis
+            <lb ed="#V" n="28"/>praemium. Vtile uero bonum est, quod habet
+            <lb ed="#V" n="29"/>bonitatem ad alterius boni consecutionem ac
+            <lb ed="#V" n="30"/>commodam. Vt sunt medicinae respectu
+            sani<lb ed="#V" n="31" break="no"/>tatis. Bonum autem delectabile est quod de
+            rei<lb ed="#V" n="32" break="no"/>concupitae consequutione dimanat. Itaque
+            ho<lb ed="#V" n="33" break="no"/>nestum bonum, ut utile antecedit, ira &amp;
+            de<lb ed="#V" n="34" break="no"/>lectabile subsequitur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e436">
+            Si uero bonum ex par
+            <lb ed="#V" n="35"/>re subiecti discernatur, tunc alia ratione est
+            <lb ed="#V" n="36"/>etiam triplex. Est enim bonum animae, ut
+            <lb ed="#V" n="37"/>scientia &amp; uirtutes, &amp; bonum corporis ut
+            sa<lb ed="#V" n="38" break="no"/>nitas, ac bona denique externa, ur pecuniae &amp;
+            <lb ed="#V" n="39"/>aliae facultates. Quam utique distinctionem
+            Ioan<lb ed="#V" n="40" break="no"/>nes in. 1. Canonica insinuauit dicens, Omne
+            <lb ed="#V" n="41"/>quod est in mundo, aut concupiscentia carnis
+            <lb ed="#V" n="42"/>est, aut concupiscentia oculorum, aut
+            super<lb ed="#V" n="43" break="no"/>bia uitae. His ergo suppositis conclusio hac
+            ra<lb ed="#V" n="44" break="no"/>tione sub compendio probatur. Beatitudo
+            ho<lb ed="#V" n="45" break="no"/>minis, ut nomen ipsum iam a nobis expositum
+            <lb ed="#V" n="46"/>admonet, est id quod ab hominibus uniuersis
+            <lb ed="#V" n="47"/>secundam suam bene institutam naturam,
+            <lb ed="#V" n="48"/>tanquam ultimus eorum finis concupiscitur,
+            <lb ed="#V" n="49"/>finis autem rei est uel operatio ipsius, nam
+            <lb ed="#V" n="50"/>res est propter operari, uel assecutio finis
+            ulti<lb ed="#V" n="51" break="no"/>mi per suam operationem, operatio uero
+            ho<lb ed="#V" n="52" break="no"/>minis propria est quae a propria forma eius
+            <lb ed="#V" n="53"/>emanat, nam res per formam, a qua recipit
+            es<lb ed="#V" n="54" break="no"/>se, habet operart, forma uero propria
+            homi<lb ed="#V" n="55" break="no"/>nis per quam etc rationalis, est anima, ergo
+            <lb ed="#V" n="56"/>beatitudo hommis in operationibas
+            aninae<lb ed="#V" n="57" break="no"/>consitt, &amp; in illo ultimo fine que per illas ope
+            <lb ed="#V" n="58"/>¡artones cotequitur, nempe tn operatione
+            tor<lb ed="#V" n="59" break="no"/>maliter, &amp; in re obiectiue. Operationes autem
+            <lb ed="#V" n="60"/>animae propriae non sunt corporales, sed
+            spi<lb ed="#V" n="61" break="no"/>rituales, ergo beatiudo minime in rebus
+            cot<lb ed="#V" n="62" break="no"/>poris constituitur. Quod ti arguas, Homo co
+            <lb ed="#V" n="63"/>stituitar ex antma &amp; corpore, ergo tints de.
+            <lb ed="#V" n="64"/>bet esse utrique commune, spirituale autem
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non est commune corpori.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e509">
+            Respondetur, quod
+            <lb ed="#V" n="66"/>quia corpus est propter animam sicut materia
+            <lb ed="#V" n="67"/>propter formam, ut ait. 2 de Animal. Aristotel.
+            <lb ed="#V" n="68"/>Beatitudo consistit in bono antmae quot
+            re<lb ed="#V" n="69" break="no"/>dundat in corpus.
+            <lb ed="#V" n="70"/>Secundo, quod eodem fere recidit,
+            Beatieu<lb ed="#V" n="71" break="no"/>do non nisi in bono honesto consistit, quod,
+            <lb ed="#V" n="72"/>ut diximus, per se est expetibile, quonian
+            pro<lb ed="#V" n="73" break="no"/>prium beatitudinis est animum, omn
+            exple<lb ed="#V" n="74" break="no"/>to desiderio, quietare, quod non faceret si
+            <lb ed="#V" n="75"/>propter aliud concupisceretur, bona autem
+            <lb ed="#V" n="76"/>corporalia non sunt honesta, sed utilii, qui
+            a<lb ed="#V" n="77" break="no"/>ut corpus est propter anmiam, ita &amp; omnia
+            <lb ed="#V" n="78"/>bona corporis ad animam referuntar,
+            pro<lb ed="#V" n="79" break="no"/>pter quam condita funt.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e542">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Tertio &amp; id praeterea sic demonstratur.
+            <lb ed="#V" n="81"/>Tam homo quam angelius ad imaginem Dei
+            <lb ed="#V" n="82"/>fuit tabricatus, ut Genesis. 1. legitur, ergo
+            ulti<lb ed="#V" n="83" break="no"/>mus finis utrique est idem communis, beat itu
+            <lb ed="#V" n="84"/>do autem angeli esse nequit corporalis, ergo
+            <lb ed="#V" n="85"/>neque finis hominis. At qui rationes iftr non
+            <lb ed="#V" n="86"/>solum theologae sunt, sed etiam morales ex
+            <lb ed="#V" n="87"/>principiis naturalibus depromptae. Quamuis
+            <lb ed="#V" n="88"/>tertia plus theologiae redoleat. Quod uero
+            <lb ed="#V" n="89"/>istr sub compendio demostrant, aliae
+            sigil<lb ed="#V" n="90" break="no"/>Iatim de rebus quibuscunque creatis
+            olten<lb ed="#V" n="91" break="no"/>dunt Enimuero quod in bonis externis
+            tem<lb ed="#V" n="92" break="no"/>poralibus nempe diuitiis &amp; facultatibus, quas
+            <lb ed="#V" n="93"/>Ioannes nominauit concupiscentiam
+            oculo<lb ed="#V" n="94" break="no"/>rum, beatitudo sita non sit. probauit
+            Aristote<lb ed="#V" n="95" break="no"/>les ex eo, quod diuitiarum aliae sunt
+            natura<lb ed="#V" n="96" break="no"/>les, atque aliae artificiales. Naturales autem
+            <lb ed="#V" n="97"/>exquiruntur, non propter se, sed ad sustent
+            an<lb ed="#V" n="98" break="no"/>dam hominis naturam, &amp; uitam, ut cibus,
+            in<lb ed="#V" n="99" break="no"/>dumenta, uehicula, &amp; cetera. Non ergo
+            pos<lb ed="#V" n="100" break="no"/>fant esse ultimus finis. Artificiales uero, ut num
+            <lb ed="#V" n="101"/>mi, quippe qui propter naturales expetuntur,
+            <lb ed="#V" n="102"/>mulcominus sent ultimus finis. Praeterquam
+            <lb ed="#V" n="103"/>quod, beatitudo consistit in rei possessione
+            fir<lb ed="#V" n="104" break="no"/>ma, &amp; stabili, bonum autem diuitiarum non
+            <lb ed="#V" n="105"/>est postessio, sed earum usus &amp; consumptio,
+            <lb ed="#V" n="106"/>sunt enim bona non per se honesta, sed utilia.
+            <lb ed="#V" n="107"/>Adde, quod hea itudo, si naturalem rationem
+            <lb ed="#V" n="108"/>consulas, debet propria uirtutis operatione
+            ac<lb ed="#V" n="109" break="no"/>quiri, diuitiarum autem comparatio
+            temerita<lb ed="#V" n="110" break="no"/>ti potius, atque alee fortunae subdita est, quam
+            <lb ed="#V" n="111"/>prudentiae, &amp; uirtuti. Quod si illud Aristotel.
+            <lb ed="#V" n="112"/>obiicias. 2. Physic. ubi ait, quod foecilicitas &amp;
+            <lb ed="#V" n="113"/>fortuna circa idem esse uidetur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e619">
+            Respondetur,
+            <lb ed="#V" n="114"/>quod intelligit toelicitatem &amp; fortunam
+            sub<lb ed="#V" n="115" break="no"/>iecto conuentre, nam solus homo, qui est
+            foe<lb ed="#V" n="116" break="no"/>Iicitatis capax, est fortune subiectus, non
+            ta<lb ed="#V" n="117" break="no"/>men uersantur circa idem obiectum &amp;
+            mate<lb ed="#V" n="118" break="no"/>riam, nam fortuna est eorum quae referuntur
+            <lb ed="#V" n="119"/>ad alium finem, est nanque eorum quae
+            acci<lb ed="#V" n="120" break="no"/>quut praeter intentionem finis. Beatitudo
+            ue<lb ed="#V" n="121" break="no"/>ro est ilhus rei quae ab omnibus amatur &amp;
+            in<lb ed="#V" n="122" break="no"/>ten tieur tanquam finis Ob idque fortuna res
+            <lb ed="#V" n="123"/>est a foelicitate diuersa Licet nonnunquam illi
+            <lb ed="#V" n="124"/>serulat, nanres que praeter int ent ionem
+            acci<lb ed="#V" n="125" break="no"/>dunt, tum prosperae tum praesertim
+            aduer<lb ed="#V" n="126" break="no"/>s* conferre quandoque homini asfolent ad
+            <lb ed="#V" n="127"/>emendandam uitam. Iam uero cum
+            beatitudi<lb ed="#V" n="128" break="no"/>nis sit appetitum fattate, nulli hoc minus rei
+            <pb ed="#V" n="233-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quam diuitiis conuenitenam ut Ecclesiastici.
+            <lb ed="#V" n="2"/>r. admonemur, auarus non implebitur
+            pecu<lb ed="#V" n="3" break="no"/>nia. Qua de causa quadam infinitatem eius
+            <lb ed="#V" n="4"/>auiditas habet, ratione beatitudini contraria.
+            <lb ed="#V" n="5"/>De uera quippe beatitudine ait ipsa sapientia
+            <lb ed="#V" n="6"/>Ecclesiastic. 24. Qui edunt me adhuc esurient,
+            <lb ed="#V" n="7"/>nam quanto perfectius postidetur, tanto eius
+            <lb ed="#V" n="8"/>perfectio suauis gustatur, atque adeo tanto
+            <lb ed="#V" n="9"/>uehementius amorem ad se rapit, diuitie
+            ue<lb ed="#V" n="10" break="no"/>ro contra, quo plures possidentur, eo illarum
+            <lb ed="#V" n="11"/>insufsicientia euidentius percipitur, &amp; ideo
+            il<lb ed="#V" n="12" break="no"/>lis contemptis, aliae affectantur. Vnde Ioanis.
+            <lb ed="#V" n="13"/>4. Dominus ait, Qui biberit ex hac aqua,
+            scili<lb ed="#V" n="14" break="no"/>cet, ex temporalibus bonis, sitiet iterum.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e689">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Neque uero in honore, quod est bonum
+            a<lb ed="#V" n="16" break="no"/>nimae appellatum a Ioan. superbia uitae,
+            con<lb ed="#V" n="17" break="no"/>Estere potest beatitudo. Est enim honor
+            uir<lb ed="#V" n="18" break="no"/>tutis praemium, qui idcirco non experitur
+            ni<lb ed="#V" n="19" break="no"/>si tanquam uirtutis testimonium, hac enim
+            ra<lb ed="#V" n="20" break="no"/>tione homines a sapientibus honori haberi
+            p<lb ed="#V" n="21" break="no"/>cupiunt. Quocirca uirtus praestantior res est,
+            <lb ed="#V" n="22"/>quam honor. Praeterea beatitudo in
+            pote<lb ed="#V" n="23" break="no"/>state hominis saltem per Dei auxilium esse de
+            <lb ed="#V" n="24"/>bet, honor autem non est in honorato, sed in
+            <lb ed="#V" n="25"/>honorante, hoc est. In potestate cuiuscunque
+            <lb ed="#V" n="26"/>est per Dei fauorem dignum fieri honore,
+            ho<lb ed="#V" n="27" break="no"/>norari uero minime, sed in aliorum potestate.
+            <lb ed="#V" n="28"/>Quocirca, ut supra diximus, praestantior est
+            <lb ed="#V" n="29"/>honoriz dignitas, quam ipsa honoratio. Atque
+            <lb ed="#V" n="30"/>adeo non debemus honorem, ut aiebat Cato,
+            <lb ed="#V" n="31"/>quia umbra uirtutis est, inse qui, sed uirtutem,
+            <lb ed="#V" n="32"/>ut honor nos subsequatur. Fac uirtutem solam
+            <lb ed="#V" n="33"/>esse. Vet sus uirtutem ire perge, &amp; te
+            fugientem<lb ed="#V" n="34" break="no"/>pei sequetur umbra, sicuti illum, qui ueisus so
+            <lb ed="#V" n="35"/>Iem graditur. At si terga uirtuti uertas,
+            quan<lb ed="#V" n="36" break="no"/>tumuis honorem insequaris, nunquam
+            legiti<lb ed="#V" n="37" break="no"/>mum consequeris, sed uanum. Ob idque
+            ue<lb ed="#V" n="38" break="no"/>rus honor, qui expeti a nobis debet, est ille
+            <lb ed="#V" n="39"/>quem Dominus Lucae. 12. suis dilectoribus
+            polli<lb ed="#V" n="40" break="no"/>citus est, Quicunque me confessus fuerit coram
+            <lb ed="#V" n="41"/>hominibus, &amp; filius hominis confitebitur illum
+            <lb ed="#V" n="42"/>coram angelis Dei.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e753">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Multo autem minus collocanda foelicitas
+            <lb ed="#V" n="44"/>est in bonis corporis, nempe, in uoluptat ibus,
+            <lb ed="#V" n="45"/>quas Ioannes nuncupauit concupiscentiam
+            <lb ed="#V" n="46"/>carnis. Oblect atio nanque non est per se bona,
+            <lb ed="#V" n="47"/>sed alteri bono tanquam accidens, adiuncta ad al
+            <lb ed="#V" n="48"/>liciendum affectum. Delectatio inquam ciborum non
+            <lb ed="#V" n="49"/>est per se bonum, sed nutritio, cui sigax
+            natu<lb ed="#V" n="50" break="no"/>ia delectationem adiunxit propter illius
+            ne<lb ed="#V" n="51" break="no"/>cessitattm. Delectatio ergo, ut 1. &amp; 10.
+            Ethi<lb ed="#V" n="52" break="no"/>eorum', author est Philosophus, non est per
+            <lb ed="#V" n="53"/>se aut bona, aut mala, sed id a re illa sortitur,
+            <lb ed="#V" n="54"/>ad quam consequitur. Vt si cibatio est iusta &amp;
+            <lb ed="#V" n="55"/>bona, deledtatio erit laudabilis, sin minus,
+            uitu<lb ed="#V" n="56" break="no"/>perio digna. Igitur bonum illud a quo uolu.
+            <lb ed="#V" n="57"/>ptas bonitatem sortitur praeitantius est ipsa.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e789">
+            <lb ed="#V" n="58"/>Quare in uoluptate non potest beatitudo
+            con<lb ed="#V" n="59" break="no"/>sistere, &amp; longe minus in uoluprate sensus. Nam
+            <lb ed="#V" n="60"/>bonum quod sensu percipitur, non est perfectum
+            <lb ed="#V" n="61"/>hominis bonum, ut pote cuius propria
+            spe<lb ed="#V" n="62" break="no"/>cies sit esse animal ratione, quod utique
+            ha<lb ed="#V" n="63" break="no"/>bet ab anima. Ex quo fit quod bonum
+            corpo<lb ed="#V" n="64" break="no"/>ris aon attingit hominis perfectionem, atque
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>adeo sensibilis uoluptas multum ab
+            bominis<lb ed="#V" n="66" break="no"/>foelicitate degenerat. Quapropter eos, qui in
+            <lb ed="#V" n="67"/>honoribus soelicitatem collocabant,
+            elegan<lb ed="#V" n="68" break="no"/>tiores appellauit. Philosophus, nam sensualis
+            <lb ed="#V" n="69"/>uoluptas cum brutis animantibus communis
+            <lb ed="#V" n="70"/>est homini. Tres istas sectas absurdas uisus
+            <lb ed="#V" n="71"/>est profligasse Christus dominus Matthaei. 5 quasi
+            <lb ed="#V" n="72"/>mundus totus eis esset imburus, ut legi suae uiam
+            <lb ed="#V" n="73"/>sterneret. Beati pauperes spiritu. Beati mites
+            <lb ed="#V" n="74"/>Beati qui lugent Acsi dixisset. Tantum abest, ut
+            <lb ed="#V" n="75"/>beatitudo in iis bonis que mundus
+            admira<lb ed="#V" n="76" break="no"/>tur, sit collocanda, ut in eorum prorsus
+            abie<lb ed="#V" n="77" break="no"/>Gione sit posita Neque uero bea itudo
+            consi<lb ed="#V" n="78" break="no"/>stit in gloria aut fama humana. Gloria enim
+            <lb ed="#V" n="79"/>ut ait Ambrosius, est clara cum laude notitia,
+            <lb ed="#V" n="80"/>at uero notitia humana, qui sumitur a rebus
+            <lb ed="#V" n="81"/>apparentibus, fallax est, &amp; ideo dicitur uana,
+            <lb ed="#V" n="82"/>sed pendet nostra soelicit as ex notitia Dei, quae
+            <lb ed="#V" n="83"/>cum sit causa rerum, non fallit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e851">
+            Quare illa est
+            <lb ed="#V" n="84"/>uera gloria nostra, quod merita nostra per eius
+            <lb ed="#V" n="85"/>gratiam nobis comparata, &amp; ipse laudet, &amp;
+            a<lb ed="#V" n="86" break="no"/>lis manifestet. Iuxta illud psalm. Eripiam eu,
+            <lb ed="#V" n="87"/>&amp; glorificabo eum. Colligamus ergo in
+            bo<lb ed="#V" n="88" break="no"/>nis corporal bus non consistere beatitud nem,
+            <lb ed="#V" n="89"/>imo quatror habere qualitates beautudini
+            <lb ed="#V" n="90"/>contrarias. Est etenim uera bea itudo, summum
+            <lb ed="#V" n="91"/>bonum, quod ideo nullum secum compatitur
+            <lb ed="#V" n="92"/>malum, est q. per se sufficiens, quae idcirco
+            nul<lb ed="#V" n="93" break="no"/>lius extrinsecus indiget. Est praeterea
+            perfe<lb ed="#V" n="94" break="no"/>cum bonum quod propterea nulli potest
+            no<lb ed="#V" n="95" break="no"/>cere. Atque adeo comparatur ex principiis
+            i<lb ed="#V" n="96" break="no"/>psius beati diuinitus adiuti. Bona uero
+            tempo<lb ed="#V" n="97" break="no"/>ralia, &amp; multa habent sibi mala permixta,
+            ne<lb ed="#V" n="98" break="no"/>que ullum illorum per se sufficit, imo neque
+            o<lb ed="#V" n="99" break="no"/>mnia simul, &amp; crebro ipsis possestoribus sunt
+            <lb ed="#V" n="100"/>perniciosa, ac de num extrinsecus nobis
+            obue<lb ed="#V" n="101" break="no"/>niunt. Eit ergo ex his consequens neque
+            beati<lb ed="#V" n="102" break="no"/>tudinem hominis in aliqua operatione
+            corpo<lb ed="#V" n="103" break="no"/>rali consistere, neque eius ultimum finem
+            ali<lb ed="#V" n="104" break="no"/>quam rem esse corporalem.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e899">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur capitale argumentum
+            re<lb ed="#V" n="106" break="no"/>spondetur, non semper multorum opinionem
+            <lb ed="#V" n="107"/>esse in totum ueram, sed in partem. Populi
+            au<lb ed="#V" n="108" break="no"/>tem opinio huic nititur syllogismo. In eo
+            con<lb ed="#V" n="109" break="no"/>sistit felicitas quod optimum est, bona autem
+            <lb ed="#V" n="110"/>temporalia funt optima, Atqui in istarum
+            <lb ed="#V" n="111"/>priori praemissa non fallitur, quia id natura
+            <lb ed="#V" n="112"/>mag: stra uniuersi docti sunt, in illa tame sub
+            <lb ed="#V" n="113"/>sumpta aestimatione, nil mirum, si uulgus
+            fal<lb ed="#V" n="114" break="no"/>latur, eo quod sensu de rebus iudicat. Et
+            ea<lb ed="#V" n="115" break="no"/>dem ratione soluitur argumentum fieri
+            soli<lb ed="#V" n="116" break="no"/>tum. Id enim uidetur esse sumum bonum,
+            <lb ed="#V" n="117"/>quod prius concupiscitur', &amp; tamen ab
+            amo<lb ed="#V" n="118" break="no"/>re rerum corporalium incipit affectus noster.
+            <lb ed="#V" n="119"/>&amp; inde, ut ait Gregorius, ad amorem
+            inuisi<lb ed="#V" n="120" break="no"/>bilium manu ducimur. Sed negatur inde
+            con<lb ed="#V" n="121" break="no"/>sequi esse summum aut praestantius, sed
+            quo<lb ed="#V" n="122" break="no"/>niam cognitio nostra, ut 1. Physicor um
+            habe<lb ed="#V" n="123" break="no"/>tur, ab un iuersalionbus inchoatur, sit ut q&amp;
+            <lb ed="#V" n="124"/>primum amamus, fit in genere id quod nobis
+            <lb ed="#V" n="125"/>uidetur optimum: ob idque primum omnium
+            <lb ed="#V" n="126"/>amamus nos ipsos, deinde corporalia quae ad
+            <lb ed="#V" n="127"/>nostram conseruationem &amp; quietem artinent.
+            <lb ed="#V" n="128"/>Sed tamen inde assurgimus ad spiritualiun
+            <pb ed="#V" n="234-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>amorem, quae cognoscimus esse perpetua, &amp;
+            <lb ed="#V" n="2"/>ad animim proprie pertinere.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e963">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod bonum
+            <lb ed="#V" n="4"/>corporale est quidem communius in genere
+            <lb ed="#V" n="5"/>per praedicationem: tum quod corporalia
+            plu<lb ed="#V" n="6" break="no"/>ra sunt quam mere spiritualia: tum quod &amp;
+            <lb ed="#V" n="7"/>corporalia etiam ab angelis cognascuntur:
+            <lb ed="#V" n="8"/>spiritualia uero non percipiuntur lensa. Sed
+            <lb ed="#V" n="9"/>tamen si loquamur de re una singulari, res
+            spi<lb ed="#V" n="10" break="no"/>ritualis est bonum communius per
+            participa<lb ed="#V" n="11" break="no"/>tionem &amp; continentiam plurium bonoruu.
+            <lb ed="#V" n="12"/>In re enim spirtuali uirtute continentur
+            cor<lb ed="#V" n="13" break="no"/>poralia, ut in speciebus ad intelligendum, &amp;
+            <lb ed="#V" n="14"/>in atfedtu ad smandum. Ec omnium potis
+            fi<lb ed="#V" n="15" break="no"/>mum in Deo, quia eminenter continet omnia,
+            <lb ed="#V" n="16"/>ac perinde est tnis omnium supremus. Et
+            ea<lb ed="#V" n="17" break="no"/>dem ratione uirtus quae est res spiritualis se
+            <lb ed="#V" n="18"/>catendit ad corporalia quantum ad finem suae
+            <lb ed="#V" n="19"/>operationis: per uirtutem siquidem
+            tempe<lb ed="#V" n="20" break="no"/>rantiae &amp; fortitudinis homo se protegit a
+            no<lb ed="#V" n="21" break="no"/>cumentis etiam corporum, quia omnia illa
+            <lb ed="#V" n="22"/>sunt materia uirtutis: sed tamen finis
+            inten<lb ed="#V" n="23" break="no"/>tionis, quo uirtus tendit &amp; in quo homo
+            quie<lb ed="#V" n="24" break="no"/>tatur, non est nisi bonum animae, quae
+            nobi<lb ed="#V" n="25" break="no"/>lior est corpore.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1016">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur, quod
+            es<lb ed="#V" n="27" break="no"/>se simpliciter acceptum praestantius est 'rebus
+            <lb ed="#V" n="28"/>caeteris uniuersis: quia omnia fun daatur in
+            <lb ed="#V" n="29"/>esse rei: sed tamen esse participatum in hac
+            <lb ed="#V" n="30"/>uel illa re particulari, ut esse hominis in
+            cor<lb ed="#V" n="31" break="no"/>pore, licet sit peaestantius rebus aliis
+            corpo<lb ed="#V" n="32" break="no"/>ralibus, non tamen est perfectius, quam esse
+            <lb ed="#V" n="33"/>spirituale, quod in Dei possessione &amp;
+            contem<lb ed="#V" n="34" break="no"/>platione consistit. Vnde Dionysius capitul. 5.
+            <lb ed="#V" n="35"/>de diumis nominibus. Elte inquit est melius
+            <lb ed="#V" n="36"/>quam uiuere [quia uniuersalius ] led uiuentia
+            <lb ed="#V" n="37"/>sunt meliora existentibus: &amp; intelligentia
+            ui<lb ed="#V" n="38" break="no"/>uentious sine intellectu.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3smsn-Dd1e1050">
+          <head xml:id="ddsliv-b3smsn-Hd1e1052">Articulus 2</head>
+          <head xml:id="ddsliv-b3smsn-Hd1e1054" type="question-title">Utrum beatitudo consistat in aliqua operatione</head>
+          <p xml:id="ddsliv-b3smsn-d1e1057">
+            <lb ed="#V" n="39"/>ARTICVLVS II.
+            <lb ed="#V" n="40"/>Vtrum beatitudo corsistit in aliqua
+            opera<lb ed="#V" n="41" break="no"/>tion
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1066">
+            <lb ed="#V" n="42"/><milestone ed="#V" unit="p" rend="initial"/> Vo ex superioribus habemus
+            <lb ed="#V" n="43"/>collecta, &amp; definita, nempe
+            fi<lb ed="#V" n="44" break="no"/>nem ultimum hominis non
+            <lb ed="#V" n="45"/>efle bonum aliquod
+            corpo<lb ed="#V" n="46" break="no"/>rale, neque uero eius beatit
+            udi<lb ed="#V" n="47" break="no"/>nem in operonne eius
+            corpora<lb ed="#V" n="48" break="no"/>li consistere, un fit consequens,
+            <lb ed="#V" n="49"/>quod sit bonum animae: sed restat explorare. Vtrum
+            <lb ed="#V" n="50"/>beatitudo, saltem in aliqua consistat
+            operatio<lb ed="#V" n="51" break="no"/>ne, secundum sensum, uoluntatem, uel
+            intelle<lb ed="#V" n="52" break="no"/>Gum. Et arguitur a parte negatiua. Ait Paulus.
+            <lb ed="#V" n="53"/>ad Rom. c. Habetis fructum uestrum in
+            san<lb ed="#V" n="54" break="no"/>dificatione, finem uero uitam aeternam: uita
+            <lb ed="#V" n="55"/>autem non est operatio, sed ipsum
+            uruentium<lb ed="#V" n="56" break="no"/>esserait enim. a. de anima. lex. 37. Philosophus,
+            <lb ed="#V" n="57"/>quod uiuere umentibus est esse, ergo
+            beati<lb ed="#V" n="58" break="no"/>tudo non consistit in operatione. Secundo
+            <lb ed="#V" n="59"/>Boetius. 3 de consolatione. Beatitudo, inquit,
+            <lb ed="#V" n="60"/>etc status omaium bonorum congregat
+            ionc<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>pertectus, status autem non dicit operat lonem
+            <lb ed="#V" n="62"/>sed esse. Quod si operationem includeret,
+            com<lb ed="#V" n="63" break="no"/>prehenderet etiam sensitiuam, a qua
+            intellecti<lb ed="#V" n="64" break="no"/>ua dependet, &amp; per quam multa cognoscimus,
+            <lb ed="#V" n="65"/>sine qua ideo non posset omniun bonorum
+            <lb ed="#V" n="66"/>congregatio consistere, sensitiua autem
+            cogni<lb ed="#V" n="67" break="no"/>tio cum sit temporalis, non potest ad eslentit
+            <lb ed="#V" n="68"/>beatitudinis pentinere.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1129">
+            In contrarium uero
+            <lb ed="#V" n="69"/>est illud Arist. 1. Ethi. cap. 7 quod toelicitas
+            consi<lb ed="#V" n="70" break="no"/>stit in operatione secundum uirtutem.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1137">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem tribus conclusionibus
+            re<lb ed="#V" n="72" break="no"/>spondetur. Prima Beatitudo consistit in aliqua
+            <lb ed="#V" n="73"/>ope ratione. Ad cutus intellectun illa semper
+            <lb ed="#V" n="74"/>habeatur pre oculis suora explicata dillinctio
+            <lb ed="#V" n="75"/>inter ultunum finem, &amp; beatitudinem, quod
+            <lb ed="#V" n="76"/>beatitudo sit assecutio ultiuu finis, &amp; ideo si
+            <lb ed="#V" n="77"/>quis interroget. Vtrum beatitudo hominis
+            <lb ed="#V" n="78"/>consistat in aliquo bono creato, &amp; consistere
+            <lb ed="#V" n="79"/>in aliquo bono dicat rationem obiecti, in quo
+            <lb ed="#V" n="80"/>homo quietatur, quem ten sum in rigore tacit
+            <lb ed="#V" n="81"/>eiusmodi propotitio, negatiue respondendum
+            <lb ed="#V" n="82"/>est, ut. 1. 2. quaestione. 2. articu. 8. respondet D.
+            <lb ed="#V" n="83"/>Thom. quoniam illud bonum in quo
+            beatitu<lb ed="#V" n="84" break="no"/>do sic consistit, est ultimus finis, atque adeo
+            <lb ed="#V" n="85"/>Deus. Vnde Augustinus 19. de ciuita Dei. Vt uita,
+            <lb ed="#V" n="86"/>inquit, carnis anima est, ita beata uita hominis
+            <lb ed="#V" n="87"/>Deus est, de quo dicitur. Beatus populus cuius
+            <lb ed="#V" n="88"/>dominus Deus eius. Nihil enim uoluntatem
+            <lb ed="#V" n="89"/>quietare ual er, eiusque de sideria plene
+            comple<lb ed="#V" n="90" break="no"/>re, nisi sit bonum uniuersale quod est proprium
+            <lb ed="#V" n="91"/>uoluntatis obiectum, bonum autem
+            uniuersa<lb ed="#V" n="92" break="no"/>le, omnia bona continens, quae affectari
+            pos<lb ed="#V" n="93" break="no"/>sunt, solus Deus est. Quando ergo dicimus
+            bea<lb ed="#V" n="94" break="no"/>titudinem in operatione consiitere, loquimur
+            <lb ed="#V" n="95"/>in sensu fur aiunt ] identico, nam beatitudo est
+            <lb ed="#V" n="96"/>ipsa opatio, qua homo formaliter est beatus,
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1197">
+            <lb ed="#V" n="97"/><milestone ed="#V" unit="p" rend="indent"/> Probatur ergo in hoc sensu conclusio,
+            scili<lb ed="#V" n="98" break="no"/>cet, quod beatitudo sit operatio hominis. Est
+            <lb ed="#V" n="99"/>enim in homine considerare primum omnium,
+            <lb ed="#V" n="100"/>esse &amp; uitam, &amp; praeterea in anima potentiam,
+            <lb ed="#V" n="101"/>habitum, &amp; actum, ut 2. Ethicorum ait
+            Philo<lb ed="#V" n="102" break="no"/>sophus, beatitudo autem non potest esse nisi
+            <lb ed="#V" n="103"/>operatio. Quod sic probatur. Beatitudo est
+            ul<lb ed="#V" n="104" break="no"/>tima hominis perfectio, nihil autem perficitur
+            <lb ed="#V" n="105"/>quatenus est in potentia, sed quatenus est in
+            <lb ed="#V" n="106"/>actu, quippe cum potentia sine actu
+            imperse<lb ed="#V" n="107" break="no"/>cta sit, quoniam ut. 2. de caelo lex. 17. ait
+            Phi<lb ed="#V" n="108" break="no"/>losophus, unumquodque cuius etc aliqua
+            o<lb ed="#V" n="109" break="no"/>peratio fit propter eius operationem, ut caeli
+            <lb ed="#V" n="110"/>sunt propter generationem, &amp; oculus propter
+            <lb ed="#V" n="111"/>uisionem, consistit ergo b-atitudo in actu
+            ho<lb ed="#V" n="112" break="no"/>minis. Philosophus aute. 2. de Antma, text. 2.
+            <lb ed="#V" n="113"/>&amp;. 5. duplicem actum ponit in anima, nempe
+            <lb ed="#V" n="114"/>habitum, &amp; actum. Habitus uero non est
+            pu<lb ed="#V" n="115" break="no"/>rus actus, sed medium quid inter potentiam
+            <lb ed="#V" n="116"/>&amp; actum, nempe perfertio potentiae ad
+            operan<lb ed="#V" n="117" break="no"/>dum, sed quia per habitus denominamur
+            sa<lb ed="#V" n="118" break="no"/>pientes, studiosi, prudentes, &amp;c. appellauit
+            ha<lb ed="#V" n="119" break="no"/>bitum, actum primum, nperationem uere, actum
+            <lb ed="#V" n="120"/>secundun. Igit ui si perfectio rei in actu
+            con<lb ed="#V" n="121" break="no"/>sistit, necesse est, ut ultima perfectio consistat
+            <lb ed="#V" n="122"/>in ultimo actu. Quo enim domus cum
+            xdifi<lb ed="#V" n="123" break="no"/>catur plus habet de actu. eo forma domus per
+            <lb ed="#V" n="124"/>fectior est, &amp; quo soetus in utero plus habet
+            <pb ed="#V" n="234-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>de uita Quocirca Aristoteles. 1. Ethicorum
+            ca<lb ed="#V" n="2" break="no"/>pitul. 7 toelicitat em in operatione collocauit,
+            <lb ed="#V" n="3"/>quae est secundum uirtutem. Quod li arguas,
+            <lb ed="#V" n="4"/>Bonum quo diuturnius, ut. 1. Ethicorum
+            ha<lb ed="#V" n="5" break="no"/>betur, eo perfectius, habitus diuturnior est
+            a<lb ed="#V" n="6" break="no"/>ctu, ergo perfectior atque adeo in ipso
+            consi<lb ed="#V" n="7" break="no"/>stit beatitudo. Ad primam praemissam
+            respon<lb ed="#V" n="8" break="no"/>detur comparationem faciendam esse in eadem
+            <lb ed="#V" n="9"/>specie, ut. 10. Metaphy sico. textu. 13. ait
+            Philo<lb ed="#V" n="10" break="no"/>sophus: habitus uero &amp; actus sunt diuersae
+            spe<lb ed="#V" n="11" break="no"/>ciei, &amp; ideo quia caetera non sunt paria,
+            habi<lb ed="#V" n="12" break="no"/>tus non est perfectior, quoniam est propter
+            a<lb ed="#V" n="13" break="no"/>ctum. Praesertim quod actus beatitudinis, ut infra
+            <lb ed="#V" n="14"/>uidebimus, est magis diuturnus: nempe
+            perpe<lb ed="#V" n="15" break="no"/>tuus At uero cum operatio, ut. 9 Metaphy. ait
+            <lb ed="#V" n="16"/>Philosophus, duplex sit: una scilicet transiens,
+            <lb ed="#V" n="17"/>ut urere &amp; siccare, quae in externam transit
+            <lb ed="#V" n="18"/>materiam, atque altera permanens, ut intelli.
+            <lb ed="#V" n="19"/>gere &amp; uelle, beatitudo non potest esse illa
+            tran<lb ed="#V" n="20" break="no"/>siens: quippe cum non sit forma perficiens
+            <lb ed="#V" n="21"/>subiectum, sed perficiens opus effectum. Est
+            er<lb ed="#V" n="22" break="no"/>go operatio permanens. Omnis quidem
+            opera<lb ed="#V" n="23" break="no"/>tio perficit operantem: illa uero quae transit
+            <lb ed="#V" n="24"/>in exteram materiam, ut aedisicatio, perficit
+            <lb ed="#V" n="25"/>quidem operantem in ratione finis ipsius
+            ar<lb ed="#V" n="26" break="no"/>tis: sed permanens perficit ipium in ratione
+            <lb ed="#V" n="27"/>formae, ut amor &amp; cognitio, in qua ergo
+            con<lb ed="#V" n="28" break="no"/>sistit beatitudo. Eadem conclusio
+            demon<lb ed="#V" n="29" break="no"/>stratur apud Aristotelem loco citato 9.
+            Meta<lb ed="#V" n="30" break="no"/>phys. lex. 15 &amp; 16 ex eodem principio, quod
+            <lb ed="#V" n="31"/>res est propter suam operationem: unde
+            con<lb ed="#V" n="32" break="no"/>eludit foelicitatem esse uitam, quae consistit in
+            <lb ed="#V" n="33"/>operatione perfectissima. Idemque concludit.
+            <lb ed="#V" n="34"/>»o. Et hic. cap. 7. &amp;. 12 Metaph. text. 39. Haec
+            au<lb ed="#V" n="35" break="no"/>rem conclusio perspectior fiet articulo
+            proxi<lb ed="#V" n="36" break="no"/>mo inter disputandum de uisione beatifica,
+            u<lb ed="#V" n="37" break="no"/>trum sit operatio ipsius intellectus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1346">
+            <lb ed="#V" n="38"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Operatio sensitita siue
+            <lb ed="#V" n="39"/>fit potentir apprehensiuae, siue appetitiuae,
+            <lb ed="#V" n="40"/>non potest esse beatitudo: quamuis sit
+            beatitu<lb ed="#V" n="41" break="no"/>dinis accidentaria. Tripliciter nanque ad beati
+            <lb ed="#V" n="42"/>sudinem quipptam attinet. Nempe, aut
+            essen<lb ed="#V" n="43" break="no"/>tialiter, aut accidentaliter, aut conseque ter. At
+            <lb ed="#V" n="44"/>qui essentialiter operatio sensus beatitudo
+            es<lb ed="#V" n="45" break="no"/>fe non potest. Beatitudo enim nostra, ut dictum
+            <lb ed="#V" n="46"/>est, consistit in consecutione ultimi finis, qui
+            <lb ed="#V" n="47"/>ut modo dicebamus, est bonum increatum,
+            nem<lb ed="#V" n="48" break="no"/>pe Deus. Sensu autem, quippe, qui materialis
+            <lb ed="#V" n="49"/>est, nequimus Deum, puris simum actum
+            perci<lb ed="#V" n="50" break="no"/>pere, atque adeo neque ipsum appetitu
+            sensi<lb ed="#V" n="51" break="no"/>tiuo concupiscere.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1380">
+            Sed contra. Contritio
+            <lb ed="#V" n="52"/>non nunquam sensu percipitur: adeo, ut &amp;
+            la<lb ed="#V" n="53" break="no"/>chrymas exprimat, ergo appetitu sensitiuo
+            ti<lb ed="#V" n="54" break="no"/>mere possumus deum, atque adeo aliquo
+            mo<lb ed="#V" n="55" break="no"/>do amare. Respondetur, quod sensu non
+            pos<lb ed="#V" n="56" break="no"/>sumus Deum uidere, ut quaestione tertia
+            mon<lb ed="#V" n="57" break="no"/>strabitur. Sed nihilominus supposita
+            cognitio<lb ed="#V" n="58" break="no"/>ne intellectus abstractiua Dei potest sensus in
+            <lb ed="#V" n="59"/>seriormempe aestimatiua aliquam rationem
+            ami<lb ed="#V" n="60" break="no"/>citiae uel timoris Dei percipere, sicut auicula
+            <lb ed="#V" n="61"/>&amp; matris amicitiam &amp; lupi inimicitiam
+            perci<lb ed="#V" n="62" break="no"/>pit. Et per illam potest appetitus dolere usque
+            <lb ed="#V" n="63"/>ad lachrymas. Possunt praeterea operationes
+            <lb ed="#V" n="64"/>sensus beatitudinem tum antecedere, tum etiam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>subsequi: quoniam in hacuita istellecualis
+            <lb ed="#V" n="66"/>cognitio a sensu prosiciscutur: quare per
+            hae<lb ed="#V" n="67" break="no"/>uisibilia, ut ait Paulus, mnuisibilia Dei
+            contem<lb ed="#V" n="68" break="no"/>plamut. E: corroribus per resurredionem
+            re<lb ed="#V" n="69" break="no"/>sumptis, ut ad Dioscorum, ait Augustinus, fiet
+            <lb ed="#V" n="70"/>in xterna bestitudme quaedam redundantia
+            <lb ed="#V" n="71"/>beatitudinis auimx in corpus, &amp; in corporcos
+            <lb ed="#V" n="72"/>sensus, ut quaestio. 5. peramplius explicabitur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1430">
+            <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Fit ergo ex hac pioxima conclusione
+            con<lb ed="#V" n="74" break="no"/>sequens beatitudinem in operatione duntaxat
+            <lb ed="#V" n="75"/>secundum animae partem rationalem, nempe
+            <lb ed="#V" n="76"/>intellectum &amp; uoluntatem consistere. Adhibe.
+            <lb ed="#V" n="77"/>tur nihilominus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1444">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Beatitudo non consistit in
+            <lb ed="#V" n="79"/>operatione hominis, quae in hac uita caduca
+            <lb ed="#V" n="80"/>haberi potest. Probatur. Beatitudo est ultima
+            <lb ed="#V" n="81"/>homninis perfectio: et go unicuique secundum
+            mo<lb ed="#V" n="82" break="no"/>dum suae naturae, quo perfici potest,
+            contin<lb ed="#V" n="83" break="no"/>git. In Deo nanque quia esse &amp; essentia &amp;
+            ope<lb ed="#V" n="84" break="no"/>rari idem ei sunt, beatitudo est eius essentia,
+            <lb ed="#V" n="85"/>neque alio quam se ipso finitur, sed alia
+            pro<lb ed="#V" n="86" break="no"/>pter se ip'um diligit. Angeli uero per uni cam
+            <lb ed="#V" n="87"/>operationem qua Deo coniungitur, fiunt
+            bea<lb ed="#V" n="88" break="no"/>ti: per illam nanque operationem qua se cum
+            <lb ed="#V" n="89"/>Deo per eius gratiam coniunxerunt, meruerunt
+            <lb ed="#V" n="90"/>beatitudinem, quain in termino illius
+            opera<lb ed="#V" n="91" break="no"/>tionis adepti sunt. Quare in uia unicum
+            tan<lb ed="#V" n="92" break="no"/>tum habuerunt merito: ium actum. In homine
+            <lb ed="#V" n="93"/>uero, quia diutius est in in ma, multae sunt
+            o<lb ed="#V" n="94" break="no"/>perationes quibus sempiternam beatitudinem
+            <lb ed="#V" n="95"/>promeretur: nulla tamen eius esse potest
+            bea<lb ed="#V" n="96" break="no"/>titudo. Foelicit as nanque, ut Aritto. 1. &amp;I0E9
+            <lb ed="#V" n="97"/>hicorum autor est, in duas distinguitur: alte.
+            <lb ed="#V" n="98"/>ra enim est actiua quae consistit in
+            operatio<lb ed="#V" n="99" break="no"/>ne secundum uirtutem, atque altera
+            specula<lb ed="#V" n="100" break="no"/>tiua, quam in contemplatione substantiarum
+            <lb ed="#V" n="101"/>separatarum collocauit. Haud enim naturali
+            <lb ed="#V" n="102"/>duntaxat lumine affulsus ad uerae notitiam
+            <lb ed="#V" n="103"/>beatitudinis pertingere ualuit, quae in
+            intuiti<lb ed="#V" n="104" break="no"/>ua Dei contemulatione consistit. At: uero quod
+            <lb ed="#V" n="105"/>in hac uita neutra esse ualeat perfecta, atque
+            <lb ed="#V" n="106"/>adeo nec rationem induere beatitudinis, inde
+            <lb ed="#V" n="107"/>constat quod continua esse nequit, neque firma
+            <lb ed="#V" n="108"/>&amp; stabilis, quoniam necesse est, tum sopore, tum
+            <lb ed="#V" n="109"/>&amp; aliis ofticiis, quibus interdum uacare
+            neces<lb ed="#V" n="110" break="no"/>se est, incerpollari. Neque contemplatio euidens
+            <lb ed="#V" n="111"/>esse potest, quia neque Deum, in quo beatitudo
+            <lb ed="#V" n="112"/>consistit, praesentem habemus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1524">
+            Quocirca
+            Philo<lb ed="#V" n="113" break="no"/>sophus. 1. Et hico. Beatitudinem huius uitae im
+            <lb ed="#V" n="114"/>perfectam censuit, neque nos simpliciter
+            bea<lb ed="#V" n="115" break="no"/>tos efficere, sed beatos ut homines, nempe qua
+            <lb ed="#V" n="116"/>ratione esse possumus in hac uita soelices.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1535">
+            <lb ed="#V" n="117"/><milestone ed="#V" unit="p" rend="indent"/> Contemplatio uero proprius uerae
+            beatitu<lb ed="#V" n="118" break="no"/>dini appropinquat, quae erit in caelo,
+            quo<lb ed="#V" n="119" break="no"/>niam soelicitas secundum uirtutem moralem,
+            <lb ed="#V" n="120"/>tunc circa res corporeas &amp; temporarias saepe
+            <lb ed="#V" n="121"/>uersatur, tum praesertim in plures operationes
+            <lb ed="#V" n="122"/>dispergitur, neque in altero seculo eius
+            neces<lb ed="#V" n="123" break="no"/>fitas perdurabit. Attamen contemplatio, &amp;
+            di<lb ed="#V" n="124" break="no"/>gnissimae potentiae est, nimirum intellectus, &amp;
+            <lb ed="#V" n="125"/>obiectorum magis nobilium, scilicet rerum
+            <lb ed="#V" n="126"/>spiritualium. Et est actio magis una, quia uere
+            <lb ed="#V" n="127"/>tatis speculatiom incumbit. Vnde Chustus
+            <lb ed="#V" n="128"/>Martha solicita es, &amp; turbaris erga plurima
+            <pb ed="#V" n="235-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Potro unum est necessariam. Et quandam
+            ha<lb ed="#V" n="2" break="no"/>bet perpetuitatis imaginem, eo quod in
+            prom<lb ed="#V" n="3" break="no"/>ptu semper homo habet contemplationis
+            ma<lb ed="#V" n="4" break="no"/>teriam, &amp; si quando illam somno uel alia
+            re<lb ed="#V" n="5" break="no"/>creatione interrumpit, id facit, ut organa
+            uege<lb ed="#V" n="6" break="no"/>tiora sint, &amp; animus plus ad ipsam
+            instauran<lb ed="#V" n="7" break="no"/>dam uigeat. Nmhilominus quamuis
+            contempla<lb ed="#V" n="8" break="no"/>tio genere suo &amp; obiecto excelsior sit,
+            ltamen<lb ed="#V" n="9" break="no"/>proximorum necessitas saepissime efficit, ut
+            <lb ed="#V" n="10"/>officia actiuae uite sint cumulationis meriti.
+            <lb ed="#V" n="11"/>Veram ergo beatitudinem in unica Dei
+            praesen<lb ed="#V" n="12" break="no"/>tis contemplatione consistere necesse est.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1595">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="14" break="no"/>tur, quod uita uno modo accipitur pro co, quod
+            <lb ed="#V" n="15"/>est esse uiuentis, &amp; sic beatitudo non est uita,
+            <lb ed="#V" n="16"/>nisi in deo, cuius esse est operari. Sed alio
+            mo<lb ed="#V" n="17" break="no"/>do accipitur pro operatione, sicut diuiditur in
+            <lb ed="#V" n="18"/>actiuam &amp; contemplatiuam, &amp; dicimus u
+            iue<lb ed="#V" n="19" break="no"/>re sapientis est studere. Et isto modo
+            beatitu<lb ed="#V" n="20" break="no"/>do est uita, iuxta illud Ioan. 17. Haec est
+            uit<lb ed="#V" n="21" break="no"/>aeterna ut cognoscant te uerum, &amp;c. ut illico
+            <lb ed="#V" n="22"/>explicabimus. Et ideo Paulus contulit meritum
+            <lb ed="#V" n="23"/>cum praemio dicens. Habetis fructum, &amp;c.
+            quo<lb ed="#V" n="24" break="no"/>niam in hac uita per opera ex fide &amp; gratia
+            <lb ed="#V" n="25"/>per liberum arbitrium germinanti a debemus
+            <lb ed="#V" n="26"/>sanctificare, hoc est purificare. Et illi sunt
+            spi<lb ed="#V" n="27" break="no"/>rituales fructus, iuxta illud ad Galatas. 5.
+            <lb ed="#V" n="28"/>Fructus spiritus sunt, charitas, pax, gaudium,
+            <lb ed="#V" n="29"/>&amp;c. Atque hoc pacto promeremur praemium,
+            <lb ed="#V" n="30"/>quod est uita aeterna. Vnde Matthaei. 5. Beati
+            <lb ed="#V" n="31"/>mundo corde, quoniam ipsi Deum uidebunt.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1640">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, Boetium nil
+            a<lb ed="#V" n="33" break="no"/>liud docere uoluisse quam beatitudinem esse
+            <lb ed="#V" n="34"/>bonum perfectum atque omnium bonorum
+            <lb ed="#V" n="35"/>complementum, ob idque operationem illam per
+            <lb ed="#V" n="36"/>quam illud bonum possidetut appellauit
+            sta<lb ed="#V" n="37" break="no"/>tum. Sed tamen de essentia illeus non est
+            opera<lb ed="#V" n="38" break="no"/>tio sensus, sed hoc probat argumentum quod
+            <lb ed="#V" n="39"/>operatio sensus antecedit subsequiturque
+            bea<lb ed="#V" n="40" break="no"/>titudinem. Vt in secunda conclusione expositum est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3smsn-Dd1e1664">
+          <head xml:id="ddsliv-b3smsn-Hd1e1666">Articulus 3</head>
+          <head xml:id="ddsliv-b3smsn-Hd1e1668" type="question-title">Utrum beatitudo sit potius intellectus quam voluntatis operatio</head>
+          <p xml:id="ddsliv-b3smsn-d1e1671">
+            <lb ed="#V" n="41"/>ARTICVLVS III.
+            <lb ed="#V" n="42"/>Vtrum beatitudo sit potius intellectus quam
+            <lb ed="#V" n="43"/>uoluntatis operatio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1680">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="initial"/> Vcusque rem hactenus deduximus
+            <lb ed="#V" n="45"/>quod beatitudo est actus
+            ani<lb ed="#V" n="46" break="no"/>mae secundum partem rationale
+            <lb ed="#V" n="47"/>Subsequitur ergo
+            indaga<lb ed="#V" n="48" break="no"/>tio inter duas potentias
+            ratio<lb ed="#V" n="49" break="no"/>nales, quae sunt intellectus &amp;
+            <lb ed="#V" n="50"/>uoluntas, in cuius illa rum
+            a<lb ed="#V" n="51" break="no"/>ctu consistat. Et arguitur, quod in actu
+            uolun<lb ed="#V" n="52" break="no"/>tatis, Beatitudo hominis, ut 9. deciait a. Dei, ait
+            <lb ed="#V" n="53"/>Augu-in pace consistit iuxta illius Psal. Qui
+            <lb ed="#V" n="54"/>posuit fines tuos pacem, pax autem in
+            uolun<lb ed="#V" n="55" break="no"/>tate consistit, nam est charitatem consequens,
+            <lb ed="#V" n="56"/>secundum illud, ad Galat. 5. Charitas gaudium
+            <lb ed="#V" n="57"/>paz &amp;c. e-go beatitudoconsiltit i actu volutatis.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1714">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Beatitudo est summum bonum, sed
+            <lb ed="#V" n="59"/>bonum est obiectum uoluntatis, ergo
+            beatitu<lb ed="#V" n="60" break="no"/>do est eius operatio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1725">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Beatitudo, ut nomen insinuat, est
+            ope<lb ed="#V" n="62" break="no"/>ratio omnium nobilissima, haec autem est
+            che<lb ed="#V" n="63" break="no"/>ritas, iuxta illud. 1. ad Corinth. 13. Horum
+            au<lb ed="#V" n="64" break="no"/>tem maior est charitas, ergo in illa beatitudo
+            <lb ed="#V" n="65"/>consistit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1742">
+            In contrarium est illud Ioannis. 17.
+            <lb ed="#V" n="66"/>Haec est uita aeterna ut cognoscant te solum
+            De<lb ed="#V" n="67" break="no"/>um uerum, &amp; quem misisti I esum Christum,
+            ui<lb ed="#V" n="68" break="no"/>ta nanque aeterna est finis ultimus ubique in
+            <lb ed="#V" n="69"/>euangelio, tanquam summum premium nobis
+            <lb ed="#V" n="70"/>propositus, ergo beatitudo hominis in
+            cogni<lb ed="#V" n="71" break="no"/>tione Dei contistit, quae est actus
+            intellectus<lb ed="#V" n="72" break="no"/>Quaestio haec multum &amp; in Scholis
+            celebra<lb ed="#V" n="73" break="no"/>tz atque eam ob rem compluribus
+            opinioni<lb ed="#V" n="74" break="no"/>bus frequentata. Sunt enim tria in uera
+            beati<lb ed="#V" n="75" break="no"/>tudine coniuncta, nempe uisio Dei, qui
+            ulti<lb ed="#V" n="76" break="no"/>mus est finis noster, &amp; eiusdem Dei amor ac
+            <lb ed="#V" n="77"/>demum delectatio, quae inde consequitur.
+            Vn<lb ed="#V" n="78" break="no"/>de opiniones quot modis possunt uariantur.
+            <lb ed="#V" n="79"/>adeo sint quinque. Quidam enim dicunt in
+            nul<lb ed="#V" n="80" break="no"/>lo illorum actuum beatitudinem consistere,
+            <lb ed="#V" n="81"/>Ied in omnium aggregatione. Alii in
+            delecta<lb ed="#V" n="82" break="no"/>cione. Atque alii in amore, &amp; alii in
+            cognitio<lb ed="#V" n="83" break="no"/>ne. Prima opinio suit Henrici Gandensis,
+            <lb ed="#V" n="84"/>quam Scotus distinctione praesenti quae Rione.
+            <lb ed="#V" n="85"/>1. refert ex eius quodlibus13. quaestio. 12.
+            Com<lb ed="#V" n="86" break="no"/>mentus enim ille fuit nescio quam
+            meditatio<lb ed="#V" n="87" break="no"/>nem, quae olim fuit celebris, nempe, quod
+            bea<lb ed="#V" n="88" break="no"/>titudo consisteret in quadam circum
+            incessio<lb ed="#V" n="89" break="no"/>ne, &amp; illapsu Dei in essentiam animae beati, ad
+            <lb ed="#V" n="90"/>modum quo ignis circumincedit illabiturque
+            <lb ed="#V" n="91"/>in essentiam candentis ferri, quod trans torma
+            <lb ed="#V" n="92"/>tur in ipsum. Qui quidem illapsus fiebat ex ui
+            <lb ed="#V" n="93"/>amoris. Nam ut Dionysius cap. 7. de caelest. hierar.
+            <lb ed="#V" n="94"/>contemplatur, amor est uirtus
+            transformati<lb ed="#V" n="95" break="no"/>ua &amp; conuersiua amantis in amatum, qualia
+            <lb ed="#V" n="96"/>se exeat &amp; in alio esse incipiat, iuxta illud
+            euz<lb ed="#V" n="97" break="no"/>gelicum, ubi est thesaurus tuus ibi est cor
+            tuun<lb ed="#V" n="98" break="no"/>At quia creatura non potest naturae diuinae il
+            <lb ed="#V" n="99"/>labi, econuerso Deus ipse &amp; beatum diligens,
+            <lb ed="#V" n="100"/>&amp; ab ipso dilectissimus, per illum amoris
+            fer<lb ed="#V" n="101" break="no"/>uorem fit tanquam ignis, quo inf lammatus
+            be<lb ed="#V" n="102" break="no"/>tus fit sicut Deus. Quapropter secundum
+            il<lb ed="#V" n="103" break="no"/>lum doctorem beatitudo non est operatio per
+            <lb ed="#V" n="104"/>ficiens potentiam, sed illapsus dei primo
+            per<lb ed="#V" n="105" break="no"/>ficiens essentiam, atque inde redundans in
+            po<lb ed="#V" n="106" break="no"/>tentias. Tametsi illaplus ille per operationem
+            <lb ed="#V" n="107"/>fiat uoluntatis. Et probabat suam
+            opinio<lb ed="#V" n="108" break="no"/>nem primo, quod cum beatitudo sit
+            nobilissi<lb ed="#V" n="109" break="no"/>ma pertectio, debent in nobilissimo subiecto
+            <lb ed="#V" n="110"/>recipi, essentia autem animae pertectior est
+            <lb ed="#V" n="111"/>quam potentia.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1844">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Quia com beatitudo sit ultima
+            per<lb ed="#V" n="113" break="no"/>fectio rei, debet esse perfectissima coniunctio
+            <lb ed="#V" n="114"/>beati &amp; beantis, perfectissima uero coniunctio
+            <lb ed="#V" n="115"/>fieri non potest per operationem, cum sit
+            ac<lb ed="#V" n="116" break="no"/>cidens, alioqui beatitudo esset accidentaria,
+            er<lb ed="#V" n="117" break="no"/>go debet illa coniunctio fieri per essentias
+            ip<lb ed="#V" n="118" break="no"/>seas, ut Deus essentiae beati illabatur, quam in
+            <lb ed="#V" n="119"/>se trans formet. Item, quia gloria quae est
+            bea<lb ed="#V" n="120" break="no"/>titudo, est gratia consummata, gratia autem,
+            <lb ed="#V" n="121"/>ut Sanctus Thomas docet, est in essentia
+            ani<lb ed="#V" n="122" break="no"/>mae gratum reddenre Deo. Et potissime
+            ar<lb ed="#V" n="123" break="no"/>quitur. Beatitudo nostra consistit in ultimo
+            fi<lb ed="#V" n="124" break="no"/>ne, qui est Deus, &amp; non in aliquo accidente, e
+            <pb ed="#V" n="235-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>go non erimus beati quousque ipse Deus sit
+            no<lb ed="#V" n="2" break="no"/>bis per essentiam couunctus, &amp; non per ope.
+            <lb ed="#V" n="3"/>rationem. Et ideo Philosophi, aiebat Henricus,
+            <lb ed="#V" n="4"/>quia non cognoscebant rationem ueram
+            bea<lb ed="#V" n="5" break="no"/>titudinis consi stare in Deo, ipsam in operatio.
+            <lb ed="#V" n="6"/>ne collocabant.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1893">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Haec autem opinio licet quandam prae se
+            fe<lb ed="#V" n="8" break="no"/>rat imaginem ueri, quia certe ita est, quod
+            a<lb ed="#V" n="9" break="no"/>mor quodamomdo trans format amantem in
+            <lb ed="#V" n="10"/>smatum, illa tamen transtormatio non est, quia
+            <lb ed="#V" n="11"/>unum simpliciter fiant, sicut ex materia, &amp; tor
+            <lb ed="#V" n="12"/>ma sit suppositum, sed quia amor infigit
+            aman<lb ed="#V" n="13" break="no"/>tem in amatum, &amp; ideo per met haphoram
+            di<lb ed="#V" n="14" break="no"/>citur, &amp; exagger ationis causa transformatio.
+            <lb ed="#V" n="15"/>Quale illa coniundtio non potest esse
+            imme<lb ed="#V" n="16" break="no"/>diate per essentias, sed per illam amoris
+            adtio<lb ed="#V" n="17" break="no"/>nem. Illo enim pacto ait Christss Ioan. 17. pro
+            <lb ed="#V" n="18"/>eis, credituti sunt in me rogo, ut omnes unum
+            <lb ed="#V" n="19"/>sint. Sicut tu pater in me, &amp; ego in te, ut ipsi
+            <lb ed="#V" n="20"/>essemus una essentia cum Deo, sicut filius est
+            <lb ed="#V" n="21"/>cum patre, sed quod quemadmodum pater, &amp;
+            <lb ed="#V" n="22"/>filius se mutuo amore diligunt, ita &amp; nos
+            sem<lb ed="#V" n="23" break="no"/>per essemus cuoe ipsis per amorem
+            conglutina<lb ed="#V" n="24" break="no"/>ti. Potissima ergo reprobat io opintonis est,
+            <lb ed="#V" n="25"/>quod illa circuminces sio, &amp; illapsus per
+            essen<lb ed="#V" n="26" break="no"/>tiam non est intelligibilis, duae enim essennae
+            <lb ed="#V" n="27"/>nunquam fiunt una nisi per infirma ione, quod
+            <lb ed="#V" n="28"/>Deo est impossibile, neque inmediate
+            coniun<lb ed="#V" n="29" break="no"/>guntur, nisi per unionem hypost aticam, qualis
+            <lb ed="#V" n="30"/>fait in Christo.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1949">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Et ideo bene arguit Scotus. Deus cum fit
+            bea<lb ed="#V" n="32" break="no"/>tis praesens non aliter se habet quam prius, si
+            es<lb ed="#V" n="33" break="no"/>sentiam utriusque, consideres, ergo non potest
+            <lb ed="#V" n="34"/>coniundio aliter intelligi, quam per
+            operatio<lb ed="#V" n="35" break="no"/>nem', Iseu intellectus seu uolutatis, quae ideo
+            <lb ed="#V" n="36"/>toperar lo erit forma creaturae qua fit beata.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1966">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Item creatura non potest Deum, ut formam
+            <lb ed="#V" n="38"/>recipere a quo ipsa denominetur beata, quia
+            <lb ed="#V" n="39"/>Deus non est in subiecto receptibilis, ergo
+            re<lb ed="#V" n="40" break="no"/>cipit eum per accidens, scilicet per
+            operatio<lb ed="#V" n="41" break="no"/>nem qua ei coniungitur. Postremo
+            argui<lb ed="#V" n="42" break="no"/>tur. Deus ipse, quamuis sit beatus per suam
+            es<lb ed="#V" n="43" break="no"/>sentiam, ratio tamen est, quia essentia, &amp;
+            ope<lb ed="#V" n="44" break="no"/>ratio, nempe comprehensio, qua se
+            comprehen<lb ed="#V" n="45" break="no"/>dit. sunt idem, atque adeo ratione saltem
+            dif<lb ed="#V" n="46" break="no"/>fert beatitudo ab essentia, ergo in creatura,
+            si<lb ed="#V" n="47" break="no"/>militer beatitudo est eius operatio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e1994">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Ergo anima facit se beatam.
+            <lb ed="#V" n="49"/>Negatur consequentia. Si intelligatur, ut tota
+            <lb ed="#V" n="50"/>aut prima causa, quia non potest illam
+            opera<lb ed="#V" n="51" break="no"/>tionem, nisi Deo authore elicere, iuxta illud
+            <lb ed="#V" n="52"/>Psalm. Gratiam &amp; gloriam dabit Dominus.
+            <lb ed="#V" n="53"/>praeterea, ipsa sibi uidetur opinio contradicere,
+            <lb ed="#V" n="54"/>dicens illap sum fieri per amorem, &amp;
+            nihilomi<lb ed="#V" n="55" break="no"/>nus prius fieri in essentia.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2015">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Ad eius ergo primum argumentum
+            respon<lb ed="#V" n="57" break="no"/>detur, quod etsi beatitudo sit nobilissima
+            per<lb ed="#V" n="58" break="no"/>fectio, tamen quia foimaliter accepta, non est
+            <lb ed="#V" n="59"/>nisi operatio, non potest primum recipi in
+            es<lb ed="#V" n="60" break="no"/>sentia, sed in nobilissima potentiam quan intra
+            <lb ed="#V" n="61"/>monstrabimus esse intellectum.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2032">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Et eodem paco respondetur ad
+            secundum<lb ed="#V" n="63" break="no"/>Conceditur nanque beatitudinem esse
+            coniun<lb ed="#V" n="64" break="no"/>cionem perfectis simam cum ultimo fine,
+            pos<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>sibilem tamen, non autem est possibilis nisi
+            <lb ed="#V" n="66"/>-per o perat ionem.
+            <lb ed="#V" n="67"/>Ac perinde conceditur quod beatitudo
+            no<lb ed="#V" n="68" break="no"/>stra consistit in ultimo fine, qui est Deus
+            tan<lb ed="#V" n="69" break="no"/>quam in obiecto, formaliter tame in
+            operatio<lb ed="#V" n="70" break="no"/>ne perfectissima qua nobis coniungitur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2056">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Secunda opinio est Ricardi distinctione
+            prae<lb ed="#V" n="72" break="no"/>senti articu. i. quaeitio. 6. quod beatitudo
+            con<lb ed="#V" n="73" break="no"/>sistit complexim, &amp; aggregatim in actu
+            intel<lb ed="#V" n="74" break="no"/>lectus, simul &amp; uoluntatis. Quociraea
+            nomina<lb ed="#V" n="75" break="no"/>les, ut Maioris quaestione.; dicit, quod
+            beati<lb ed="#V" n="76" break="no"/>tudo accipitur dupliciter, uno modo
+            collecti<lb ed="#V" n="77" break="no"/>ue, &amp; sic consistit in aggregato uisionis
+            amo<lb ed="#V" n="78" break="no"/>ris &amp; delectationis. &amp; alio modo duuisiue, quo
+            <lb ed="#V" n="79"/>pacto in quolibet illorum actu! consistit, nam
+            <lb ed="#V" n="80"/>ut ait quaestio. 5 tanquam problema sustineri
+            <lb ed="#V" n="81"/>potest quod actus intellectus sit p aestantior
+            <lb ed="#V" n="82"/>uel actus uoluntatis
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2086">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Durendus uvro quaestio. a. sit quod si
+            bca<lb ed="#V" n="84" break="no"/>titudo ac piatur pro eo quud omnem beati
+            <lb ed="#V" n="85"/>perfectionem includit, supponit
+            aggregatiu<lb ed="#V" n="86" break="no"/>pro omnibus persecttonibus animae &amp;
+            corpo<lb ed="#V" n="87" break="no"/>ris qeae sunt in ipso, iuxta illud Augusti. 11.
+            <lb ed="#V" n="88"/>de Trinita. ca. 5 Beatus est ille qui habet
+            quic<lb ed="#V" n="89" break="no"/>quid oult &amp; nihil maltuult. Et iuxta illud
+            ci<lb ed="#V" n="90" break="no"/>tatum Boetit Beatitudo est status omnium
+            bo<lb ed="#V" n="91" break="no"/>norum aggregatione perfectus. Si autem
+            ac<lb ed="#V" n="92" break="no"/>cipiatur pro eo, quod est omnium optimum,
+            <lb ed="#V" n="93"/>b: atitudo est uisio. At uero iste modus
+            lo<lb ed="#V" n="94" break="no"/>quendi de aggregatione, quanquam prima
+            fa<lb ed="#V" n="95" break="no"/>cie quidpiam referat clarieatis, non tamen
+            ner<lb ed="#V" n="96" break="no"/>uum rei attingit. Nomine enim beatitudinis
+            <lb ed="#V" n="97"/>non nisi conructio cum ultimo fine designatur,
+            <lb ed="#V" n="98"/>quapropter unicam nominat, eandem que
+            con<lb ed="#V" n="99" break="no"/>summatissimam operationem, qua quidem
+            <lb ed="#V" n="100"/>unica actione omnia beatus possideat, quae
+            <lb ed="#V" n="101"/>uult, quia in ipsa omnia aggreganrur bona Em
+            <lb ed="#V" n="102"/>uero, ut: erum omnium unica est operatio, que.
+            <lb ed="#V" n="103"/>cum suo fine coniungitur, ut descensus
+            gratia<lb ed="#V" n="104" break="no"/>uis &amp; ascensus leuis, &amp; ignitio ignis, &amp; uisio
+            <lb ed="#V" n="105"/>ocul, &amp; c. Ita &amp; unica esse debet actio, per quam
+            <lb ed="#V" n="106"/>homo suum ultimum finem possideat, quae
+            <lb ed="#V" n="107"/>idcirco esus sit perfecta per essentiam
+            beati<lb ed="#V" n="108" break="no"/>tudo, cui actones aliae sint annexx, atque haec
+            <lb ed="#V" n="109"/>est quam indagamus. Ineptum est ergo
+            di<lb ed="#V" n="110" break="no"/>cere, quod beatitudo consittat in plurium
+            ag<lb ed="#V" n="111" break="no"/>grtgatione.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2152">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Tertia opinio fuit Aureoli, qui collocauit
+            <lb ed="#V" n="113"/>beatitudinem in gaudio, &amp; delectatione. Ait
+            <lb ed="#V" n="114"/>quippe August. 10. confe ss. capit. 1. quod beata
+            <lb ed="#V" n="115"/>uita est gaudium de ueritate. Et re uera opinio
+            <lb ed="#V" n="116"/>hxc non nullum habet probabilitatis
+            colo<lb ed="#V" n="117" break="no"/>r. m, quia beatitudo uidetur esse quies beati,
+            <lb ed="#V" n="118"/>&amp; fructus eius ultimus, gaudium autem est
+            ul<lb ed="#V" n="119" break="no"/>timum, quod consequitur ex uisione, &amp;
+            amo<lb ed="#V" n="120" break="no"/>re, in quod ideo beatus quiescit in Deo uiso &amp;
+            <lb ed="#V" n="121"/>amato, atque adeo est fructus quem ex illa
+            ui<lb ed="#V" n="122" break="no"/>sione capit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2180">
+            At uero scotus quaestione. 4. ait
+            <lb ed="#V" n="123"/>beatitudinem consistere in amore, qui est
+            a<lb ed="#V" n="124" break="no"/>ctus uoluntatis, quem ipse putat esse
+            fruitio<lb ed="#V" n="125" break="no"/>nem, ob idque occasione ab eodem doctore
+            <lb ed="#V" n="126"/>sumpta solet quaestio sub his terminis
+            propo<lb ed="#V" n="127" break="no"/>ni, Vtrum beatitudo consistat in uisione, an
+            ue<lb ed="#V" n="128" break="no"/>ro in fruitione.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2196">
+            At uero Diuus Thomas &amp; an
+            <pb ed="#V" n="236-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>siqui non interrogant, nisi utrum consistat in
+            <lb ed="#V" n="2"/>scu intellectus, an uero in actu uoluntatis, &amp;
+            <lb ed="#V" n="3"/>fic certe est disputandum: nam de fruitione, qui
+            <lb ed="#V" n="4"/>nam actus sit, alia est quaestio. Et ideo nos
+            cla<lb ed="#V" n="5" break="no"/>ritatis gratia in duas quaestiones eam partiti
+            <lb ed="#V" n="6"/>sumus. Ad praesentem ergo unica
+            conclusio<lb ed="#V" n="7" break="no"/>ne respondetur, quae est sancti Thomae. 1. 2.
+            <lb ed="#V" n="8"/>quaestione. 3. articu. 4. Beatitudo est actus
+            in<lb ed="#V" n="9" break="no"/>tellectus: nempe, uisio Dei. Ait quippe, quod
+            <lb ed="#V" n="10"/>essentia beatitudinis in actu intellectus
+            consi<lb ed="#V" n="11" break="no"/>stit, sed ad uolutatem pertinet delectatio
+            bea<lb ed="#V" n="12" break="no"/>titudinem consequens. Quod dialecticorum mo
+            <lb ed="#V" n="13"/>re sic explicare possumus. Nomen beatitudo
+            <lb ed="#V" n="14"/>supponit pro uisione connotando amorem &amp;
+            <lb ed="#V" n="15"/>delectationem: est enim uisio Dei quem
+            ama<lb ed="#V" n="16" break="no"/>mus, quam delectatio consequitur. Probat.
+            Pri<lb ed="#V" n="17" break="no"/>mo sententia illa Christi citata, haec est uita
+            <lb ed="#V" n="18"/>aeterna, ut cognoscant te, &amp;c. Hunc tamen
+            lo<lb ed="#V" n="19" break="no"/>cum sic cau illatur scotus dicens, quod illic
+            <lb ed="#V" n="20"/>non accipiatur uita et erna pro uita beata, hoc
+            <lb ed="#V" n="21"/>est, pro uita in qua consistit beatitudo, [sed est
+            <lb ed="#V" n="22"/>sensus, quod cognitio Dei est quaedam uita quae
+            <lb ed="#V" n="23"/>nunquam finitur, sed in perpetuum durat.
+            Phi<lb ed="#V" n="24" break="no"/>losophus nanque. 12. Metaphy. lex. 39. ait quod
+            <lb ed="#V" n="25"/>cognoscere est uiuere, &amp; ideo si cognitio est
+            <lb ed="#V" n="26"/>aeterna, qualis est Dei uisio, erit uita aeterna,
+            <lb ed="#V" n="27"/>non tamen-inde sequitur, quod illa sit
+            beatitu<lb ed="#V" n="28" break="no"/>dinis essentia.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2264">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Hanc tamen interpretationem, ut cum bo.
+            <lb ed="#V" n="30"/>na uenia egregii doctoris loquamur, textus
+            <lb ed="#V" n="31"/>non gratanter admittit: eadem enim ratione
+            <lb ed="#V" n="32"/>damnatorum cognttio, quippe quae sperpetua
+            <lb ed="#V" n="33"/>est, diceretur uita aeterna. Adde, quod Christus
+            <lb ed="#V" n="34"/>non simpliciter dixit, ut cognoscant te, sed ut
+            <lb ed="#V" n="35"/>cognoscant te solum Deu. n uerum &amp; quem
+            <lb ed="#V" n="36"/>misisti Iesum Christum, ubi deum ipsum qua
+            <lb ed="#V" n="37"/>ratione est finis noster, expressit, ut
+            explica<lb ed="#V" n="38" break="no"/>ret cognitionem illam esse perfedissimam cim
+            <lb ed="#V" n="39"/>illo coniunctionem, tanquam cum ultimo
+            fi<lb ed="#V" n="40" break="no"/>ne. Et ideo adiecit, &amp; Iesum Christum: qui
+            in<lb ed="#V" n="41" break="no"/>quancum Deus est eiusdem beatitudinis
+            obie<lb ed="#V" n="42" break="no"/>ctum, &amp; inquantum homo causa &amp; medium
+            <lb ed="#V" n="43"/>ipsius consequendae.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2300">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Sed quid pluribus opus est? Nomine enim
+            <lb ed="#V" n="45"/>uitae aeternae, ubicunque in euangelio
+            memo<lb ed="#V" n="46" break="no"/>ratur, designatur summum illud praemium
+            cul<lb ed="#V" n="47" break="no"/>toribus Dei, primo positum, quod a morte
+            in<lb ed="#V" n="48" break="no"/>ferni distinguitui. Iuxta illud Pauli, ad Roma
+            <lb ed="#V" n="49"/>nos. 6 Stipendium peccati mors, gratia autem
+            <lb ed="#V" n="50"/>Dei uita aeterna. Vnde Matthaei. 16. Quid
+            bo<lb ed="#V" n="51" break="no"/>ni faciam, ut habeam uitam aeternam? Et infra,
+            <lb ed="#V" n="52"/>qui reliquerit patrem aut matrem. &amp;c.
+            Centu<lb ed="#V" n="53" break="no"/>plum accipiet, &amp; uitam aeternam pos sidebit.
+            <lb ed="#V" n="54"/>Et Marci. 9. Bonum est tibi claudum
+            intra<lb ed="#V" n="55" break="no"/>rre in uitam aeternam, quam, duos habentem
+            <lb ed="#V" n="56"/>pedes mitti in gehennam ignis. Et loannis 3.
+            <lb ed="#V" n="57"/>V omnis qui ce lit m ipsum non perear, sed
+            <lb ed="#V" n="58"/>habeat uitam aeternam. Vude ante illa citata
+            <lb ed="#V" n="59"/>uerba apud Ioannem, ai Christus Clarifica
+            <lb ed="#V" n="60"/>filium tuum, &amp;cut omne, quod ded lti ei, det
+            <lb ed="#V" n="61"/>eis uitam aeternam. Haec est enim uita aeterna,
+            <lb ed="#V" n="62"/>&amp;c. Ecquis ergo colore ullo ambigece ualeat,
+            <lb ed="#V" n="63"/>quin illic uita aeterna jpro aeterna beatitudine
+            <lb ed="#V" n="64"/>usurpetur? Aliter tamen solent. Scoti discipuli
+            lo<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>cum illum interpretari, ut a sensu Sandti Tha.
+            <lb ed="#V" n="66"/>illum diuertant: nempe, quod ibi cognitio non
+            <lb ed="#V" n="67"/>accipiatur pro uisione beatifica, sed pro
+            co<lb ed="#V" n="68" break="no"/>gnitione fidei, quae dicitur uita aeterna, eo &amp;
+            <lb ed="#V" n="69"/>sit primum fundamentum quo itur ad uitam
+            <lb ed="#V" n="70"/>xternam.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2363">
+            At uero cum nulla illic fiat
+            co<lb ed="#V" n="71" break="no"/>gnitionis restrictio, sed simpl. citer Christus
+            <lb ed="#V" n="72"/>dixerit, ut cognoscant, plane denotauit
+            to<lb ed="#V" n="73" break="no"/>tam Dei cognitionem, quae est uita aeterna.
+            <lb ed="#V" n="74"/>Illa etenim uita hic incipitur per
+            aenigmaci<lb ed="#V" n="75" break="no"/>cam fidei cognitionem, &amp; in patria
+            perfici<lb ed="#V" n="76" break="no"/>tur, &amp; consummatur per uisionem, &amp;
+            nihilo<lb ed="#V" n="77" break="no"/>minus est una, nisi quod in hoc seculo non est
+            <lb ed="#V" n="78"/>contirmata. Nam uita gratiae quae hic
+            funda<lb ed="#V" n="79" break="no"/>tur in fide, suapte natura &amp;ingenio, nisi nostra
+            <lb ed="#V" n="80"/>obstet culpa, perpetua est: quippe quae neque
+            <lb ed="#V" n="81"/>per corporis mortem interrumpitur, sed
+            per<lb ed="#V" n="82" break="no"/>manet in anima, in qua loco fidei succedit
+            ui<lb ed="#V" n="83" break="no"/>sio, candem perpetuans uitam. Dicens ergo
+            <lb ed="#V" n="84"/>Christus, haec est uita aeterna, ut cognoscant
+            <lb ed="#V" n="85"/>te, non solam fidem, uerum &amp; praecipue
+            uisio<lb ed="#V" n="86" break="no"/>nem significauit, per quam Christus
+            clarifica<lb ed="#V" n="87" break="no"/>turus est patrem, cum offerat ei in patria
+            beato<lb ed="#V" n="88" break="no"/>rum regnum, quod hic acquisiuit, nempe sponsam
+            <lb ed="#V" n="89"/>suam ei reddens sine macula &amp; sine ruga,
+            qua<lb ed="#V" n="90" break="no"/>ls uniuscuiusque anima de fonte baptismatis
+            <lb ed="#V" n="91"/>resurgit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2411">
+            Quocirca August. lib. 1. de trini. Et
+            Ma<lb ed="#V" n="92" break="no"/>gister sententiarum, in hoc sensu tanquam
+            cer<lb ed="#V" n="93" break="no"/>tis simo &amp; receptis simo tractant hunc locum
+            <lb ed="#V" n="94"/>de uita aeterna. At uero ratione s. Thomae
+            <lb ed="#V" n="95"/>profecto conclusio plane dilucidata,
+            constabili<lb ed="#V" n="96" break="no"/>tur, quae est haec. Beatitudo (Jquod nemo
+            nega<lb ed="#V" n="97" break="no"/>re potest) est consecutio ultimi finis, qua
+            scili<lb ed="#V" n="98" break="no"/>cet Deum possidemus &amp; comprehendimus
+            iu<lb ed="#V" n="99" break="no"/>xta illud Matthaei. 25. Venite benedicti patris
+            <lb ed="#V" n="100"/>mei possidete regnum. Et secundum illed Pauli
+            <lb ed="#V" n="101"/>2. ad Corinth. 9. sic currite, ut
+            comprehenda<lb ed="#V" n="102" break="no"/>tis: Deum autem non per actum uoluntatis, sed
+            <lb ed="#V" n="103"/>per uisionem consequimur, possidemus, &amp;
+            te<lb ed="#V" n="104" break="no"/>nemus, &amp; cergo uisio est beatitudo. Probatur
+            <lb ed="#V" n="105"/>minor. Voluntas fertur in finem, &amp; absentem
+            <lb ed="#V" n="106"/>dum ipsum desiderat, &amp; praesentem dum in
+            ip<lb ed="#V" n="107" break="no"/>so quiescens delectatur: desiderium autem finis
+            <lb ed="#V" n="108"/>absentis const antis simum est, non esse finis com
+            <lb ed="#V" n="109"/>fecutionem, sed motu. ω in ipsum, quod idcirco
+            <lb ed="#V" n="110"/>desiderantem cruciat: delectatio uero quae
+            ha<lb ed="#V" n="111" break="no"/>betur, dum finis est praesens, non potest eius
+            es<lb ed="#V" n="112" break="no"/>se consecutio: imo potius illum, iam obtentum
+            <lb ed="#V" n="113"/>&amp; possessum supponit: non enim finis
+            possi<lb ed="#V" n="114" break="no"/>detur ex eo, quod delectat, sed ex eo potius
+            <lb ed="#V" n="115"/>quod possidetur, delectat: non ergo
+            consecu<lb ed="#V" n="116" break="no"/>tio finis est actus uoluntatis, Ex quo fit ut sit
+            <lb ed="#V" n="117"/>actus intellectus. Haec tamen ratio Sandti
+            <lb ed="#V" n="118"/>Thomae nonnullis uidetur lubrica, &amp; manca,
+            <lb ed="#V" n="119"/>quia dum de solis desiderio &amp; delectatione
+            p<lb ed="#V" n="120" break="no"/>bet non esse consecutionem finis, infert
+            conse<lb ed="#V" n="121" break="no"/>cutiouem non esse actum uoluntatis: &amp; tamen
+            <lb ed="#V" n="122"/>deberet probare non esse amorem Dei
+            prae<lb ed="#V" n="123" break="no"/>sentis, in quo eam Scotus constituit.
+            Verunta<lb ed="#V" n="124" break="no"/>men si ratio penitus inspiciatur, est profecto
+            <lb ed="#V" n="125"/>efficacissima. Supponit enim quod actus
+            uolun<lb ed="#V" n="126" break="no"/>tatis, qui est amor, cum sit indifferens ad rem
+            <lb ed="#V" n="127"/>peae sentem &amp; absentemmnon est rei
+            comprehen<lb ed="#V" n="128" break="no"/>sio: quia consecutio rei est actus per quem ret
+            <pb ed="#V" n="236-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>habetur praesens: &amp; ideo excluso desiderio quid
+            <lb ed="#V" n="2"/>est rei absentis, si aliquis actus uoluntatis
+            de<lb ed="#V" n="3" break="no"/>beret esse assecutio Dei, ille deberet esse
+            dele<lb ed="#V" n="4" break="no"/>ctatio, quae non est nisi rei praesentis: cum
+            er<lb ed="#V" n="5" break="no"/>go illa non sit, fit ut neque ulla uolutatis
+            ope<lb ed="#V" n="6" break="no"/>ratio sit finis adeptio &amp; posses sio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2512">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguis. Pariter cognitio Dei est
+            indiffe<lb ed="#V" n="8" break="no"/>rens ad absentem &amp; praesentem, &amp; nihilominus
+            <lb ed="#V" n="9"/>per cognitionem consequimur Deum.
+            Respon<lb ed="#V" n="10" break="no"/>detur, id uerum esse de scognitione in genere,
+            <lb ed="#V" n="11"/>tamen uisio non est indifferens, sed natura sua
+            <lb ed="#V" n="12"/>est rei praesentis, imo Dens per uisionem fit
+            p<lb ed="#V" n="13" break="no"/>sens, atque adeo apprehenditur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2531">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc confirmatur superior ratio. Si
+            a<lb ed="#V" n="15" break="no"/>Iiquis amor eflet consecutio Dei, maxime
+            es<lb ed="#V" n="16" break="no"/>set ille qui est rei praesentis: ille autem prae super
+            <lb ed="#V" n="17"/>ponit iam rei praesentiam per uisionem: ergo
+            <lb ed="#V" n="18"/>uisio ipsa per quam Deus fit nobis praesens est
+            <lb ed="#V" n="19"/>Dei assecutio, apprehensio, &amp; tuntio. Imo amor,
+            <lb ed="#V" n="20"/>ut dictum est, idem erat licet non tam firmus
+            <lb ed="#V" n="21"/>antea rei absentis, uisio uero minime. Itaque
+            <lb ed="#V" n="22"/>idem argumentum, quod probat de delect ario
+            <lb ed="#V" n="23"/>ne, probat, &amp; de amore, quod non sit
+            consecu<lb ed="#V" n="24" break="no"/>rio Dei. Ob idque Diuus Thom.; contra gent.
+            <lb ed="#V" n="25"/>ca. 26. utrunque probat, sed in summa quia
+            u<lb ed="#V" n="26" break="no"/>trunque idem erat omifit tanquam superfluum
+            <lb ed="#V" n="27"/>de amore multiplicare argumeta. Quin uero,
+            <lb ed="#V" n="28"/>quia non suspicabatut aliquem constiture
+            si<lb ed="#V" n="29" break="no"/>sis consecutionem in amore. Nam, ut aliud
+            in<lb ed="#V" n="30" break="no"/>sruamus argumentum, profecto quanuic deberet
+            <lb ed="#V" n="31"/>beatitudo in actu uoluntatis constitui, non
+            es<lb ed="#V" n="32" break="no"/>set in amore collocanda, sed in delectatione,
+            <lb ed="#V" n="33"/>quae est uisionis fructus, atque adeo fruitionis
+            <lb ed="#V" n="34"/>terminus, ut illico articu. proximo
+            monstrabi<lb ed="#V" n="35" break="no"/>mustest enim frui uoluptatem de re obtenta
+            ca<lb ed="#V" n="36" break="no"/>ptarc. Sed ait nihilominus Scotus, quod
+            beati<lb ed="#V" n="37" break="no"/>tudo non consistit simpliciter in amore, sed
+            <lb ed="#V" n="38"/>in amore Dei uisi, ac si dicas in amore Dei
+            ha<lb ed="#V" n="39" break="no"/>biti, ut prae lentis, non ergo amor est actio, per
+            <lb ed="#V" n="40"/>quam Deum habemus, sed illa uisio quae
+            prae<lb ed="#V" n="41" break="no"/>supponitur ad illum amorem, &amp; in eius
+            obie<lb ed="#V" n="42" break="no"/>cto includitur, cum dicitur in amore Dei usi.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2597">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Ait uero rursus per utranque potentiam nos
+            <lb ed="#V" n="44"/>consequi deum: scilicet, per uisionem, &amp; per
+            <lb ed="#V" n="45"/>amorem: sed uisio praecedit, &amp; ideo amor, qui
+            <lb ed="#V" n="46"/>iubsequitur est perfectior, iuxta doctrinam
+            Ari<lb ed="#V" n="47" break="no"/>stot. 9. Metaphy. lex. 15. dicentis, quod
+            poste<lb ed="#V" n="48" break="no"/>riora sunt perfediora. Veruntamen hoc, 'quid
+            <lb ed="#V" n="49"/>affirmat non probat: scilicet, quod amor sit
+            <lb ed="#V" n="50"/>consecutio: imo contrarium, ut ait Diuus Tho.
+            <lb ed="#V" n="51"/>circa fines sensibiles compertum est. Cupidus
+            <lb ed="#V" n="52"/>nanque pecuniae nequaquam per eius amorem
+            <lb ed="#V" n="53"/>illam consequitur, sed illo amore incitatur ad
+            <lb ed="#V" n="54"/>conquirendum illam, quam tandem manu
+            as<lb ed="#V" n="55" break="no"/>fegtur, uel alio possessionis genere. Et auidus
+            <lb ed="#V" n="56"/>cibi certe non consequitur per amorem cibum,
+            <lb ed="#V" n="57"/>sed per gustum, &amp; auidus musicae per autem,
+            <lb ed="#V" n="58"/>&amp; amicus pulchri per uisum. Et dum per illos
+            <lb ed="#V" n="59"/>sensus rem pos sidet, tunc delectatur in re habi
+            <lb ed="#V" n="60"/>ea &amp; obtenta. Simili ergo modo in Deo a
+            prin<lb ed="#V" n="61" break="no"/>cipio per desiderium cupimus ipsum
+            conse<lb ed="#V" n="62" break="no"/>qui: consequimur autem per boc, quod fit
+            no<lb ed="#V" n="63" break="no"/>bis praesens: fit autem praesens per actum
+            intelle<lb ed="#V" n="64" break="no"/>stus, eo quod res est intelligibilis, quae aliter
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>non potest attingi. Et tunc uoluntas quae illam
+            <lb ed="#V" n="66"/>possessionem optabat, illum firmius diligit,
+            <lb ed="#V" n="67"/>atque adeo iam in ipso habito delectatur. Igitur
+            <lb ed="#V" n="68"/>inept um est duas fingere consecutiones, nam post
+            <lb ed="#V" n="69"/>quam rem semel consequimur, non opus est alia
+            <lb ed="#V" n="70"/>consecutione, sed subsequitur non in re amata
+            <lb ed="#V" n="71"/>&amp; habita delectatio: quis enim rem adeptam
+            adi<lb ed="#V" n="72" break="no"/>piscitur? Atqui hic est sensus uerbi
+            Augu<lb ed="#V" n="73" break="no"/>stini supra citati. 10. confessio. quod
+            beatitu<lb ed="#V" n="74" break="no"/>do est gaudium de ueritate, hoc est,
+            beati<lb ed="#V" n="75" break="no"/>tudo est consecutio ueritatis, quam consequitur
+            <lb ed="#V" n="76"/>gaudium.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2676">
+            Praeterea ad maiorem horum
+            ex<lb ed="#V" n="77" break="no"/>plicationem arguitur. Hoc differt cognoscitiua
+            <lb ed="#V" n="78"/>potentia ab appetitiua, quod cognostitiua est
+            ap<lb ed="#V" n="79" break="no"/>prehenfiua rei, quippe cuius actus consistit in
+            <lb ed="#V" n="80"/>eo quod est obiectum recipere: per species enim
+            <lb ed="#V" n="81"/>quas recipit ab obiecto ipsum cognoscit, &amp;
+            co<lb ed="#V" n="82" break="no"/>gnoscendo apprehendit, appetitiua uero
+            po<lb ed="#V" n="83" break="no"/>tentia non est apprehesiua, sed eius agendi
+            mo<lb ed="#V" n="84" break="no"/>dus est ferri in obiectum, ergo certe per amorem
+            <lb ed="#V" n="85"/>non apprehendimus Deum, sed per uisionem: &amp;
+            <lb ed="#V" n="86"/>cum beatitudo fit Dei comprehensio, ut ait
+            <lb ed="#V" n="87"/>Paulus, atque adeo eius posses sio, fit ut non sit
+            <lb ed="#V" n="88"/>amor, sed uisio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2705">
+            Item bea itudo est
+            sufsiciem<lb ed="#V" n="89" break="no"/>bonum: hoc autem consistit in hoc quod Deus
+            <lb ed="#V" n="90"/>ostendat se nobis secundum illud Ioan. 14. Qui
+            <lb ed="#V" n="91"/>diliget me ego diligam eum, &amp; ostendam me
+            <lb ed="#V" n="92"/>ipsum illi. Et Philippus. Ostende nobis patrem,
+            <lb ed="#V" n="93"/>&amp; sufficit nobis. Mantfestum autem est Deum
+            <lb ed="#V" n="94"/>non se nobis ostendere per amorem nostrum,
+            <lb ed="#V" n="95"/>sed certe per uisionem. Glossat autem
+            Scotu<lb ed="#V" n="96" break="no"/>dictum Philippi, quod loquebatur de
+            sufficien<lb ed="#V" n="97" break="no"/>tia quantum ad credendum per fidem, si
+            osten<lb ed="#V" n="98" break="no"/>deretur ei pater. At profecto in hoc quod ait,
+            <lb ed="#V" n="99"/>ostende, non fignisicat, nisi desiderium uidendi
+            <lb ed="#V" n="100"/>ad quod ducimur per fidem: &amp; ideo
+            Augusti<lb ed="#V" n="101" break="no"/>nus libr. 1. de trini. per illam ostensionem,
+            uisio<lb ed="#V" n="102" break="no"/>nem intelligit, ut statim uidebimus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2738">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Praeterea. Beatitudo consistit eo per quod
+            ef<lb ed="#V" n="104" break="no"/>ficimur Deo similes: nam ratio filii in
+            similitu<lb ed="#V" n="105" break="no"/>dine consistit, iuxta illud. 1. Ioan. 3. Videte
+            qua<lb ed="#V" n="106" break="no"/>lem charitatem dedit nobis pater, ut filii Dei
+            <lb ed="#V" n="107"/>nominemur &amp; simus: quia cum apparuerit,
+            in<lb ed="#V" n="108" break="no"/>quit, similes ei erimus: per quid autem
+            erficia<lb ed="#V" n="109" break="no"/>mur similes, declarat subdens, aidebimus eum
+            <lb ed="#V" n="110"/>sicuti est. Eodemque alludit Paul. 2. Corinth. 2.
+            <lb ed="#V" n="111"/>dicens Dum sumus in corpore, peregrinamur
+            <lb ed="#V" n="112"/>a domino: per fidem enim ambulamus, &amp; non
+            <lb ed="#V" n="113"/>per speciem: sed habemus uoluntatem
+            peregri<lb ed="#V" n="114" break="no"/>nari a corpore, &amp; esse praesentes ad
+            dominumy<lb ed="#V" n="115" break="no"/>gc. ergo esse praesentes est uidere facie ad
+            la<lb ed="#V" n="116" break="no"/>ciem: at que adeo idipsum est illum consequi,
+            <lb ed="#V" n="117"/>habere, tenere, &amp; possidere. Praeterea.
+            Beati<lb ed="#V" n="118" break="no"/>tudo est praemium quod Deus nobis confert
+            <lb ed="#V" n="119"/>in patria, id autem, quod nobis confert, est
+            ui<lb ed="#V" n="120" break="no"/>sio: ad quam non modo concurrit specialiter,
+            <lb ed="#V" n="121"/>ut ad amorem, sed in ratione speciei, uniendo
+            <lb ed="#V" n="122"/>se intellectui nostro, ipsumq. subinde per
+            lu<lb ed="#V" n="123" break="no"/>men gloriae eleuando, ut ipsum conspiciamus:
+            <lb ed="#V" n="124"/>amor uero ille firmis fimus consequitur iltam
+            <lb ed="#V" n="125"/>uisionem: quasi uoluntas in Deum uisum
+            na<lb ed="#V" n="126" break="no"/>turaliter ferasur. Adde denique, quod
+            sum<lb ed="#V" n="127" break="no"/>ma miseria, &amp; poena damnatorum est poena
+            <lb ed="#V" n="128"/>damni, quae est carentia diuinae uisionis: ergo
+            <pb ed="#V" n="237-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>in uisione consistit beatitudo.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2805">
+            <lb ed="#V" n="2"/><milestone ed="#V" unit="p" rend="indent"/> At uero quoniam Augustinum Scotus &amp;
+            <lb ed="#V" n="3"/>sui in suam ipsorum sententiam cogere
+            con<lb ed="#V" n="4" break="no"/>tendunt, consulatur ipse ubique &amp; potissimum
+            <lb ed="#V" n="5"/>lb. 1. de trinita. &amp; constabit must o euidentius
+            <lb ed="#V" n="6"/>hanc suam fuisse sententiam, quams. Thom.
+            <lb ed="#V" n="7"/>Etenim capit. 8. tractans illud ad Colossen. 3.
+            <lb ed="#V" n="8"/>Cum Christus apparuerit uita uestra, tunc &amp;
+            <lb ed="#V" n="9"/>uos apparebitis cum ipso in gloria. Ante,
+            in<lb ed="#V" n="10" break="no"/>quit, quam id fiat, uidemus nunc per specu.
+            <lb ed="#V" n="11"/>Ium in anigmate, tunc autem facie ad faciem.
+            <lb ed="#V" n="12"/>Hoec enim, inquit, nobis contemplatio
+            pro<lb ed="#V" n="13" break="no"/>mittitur actionum omnium finis, atque
+            aeter<lb ed="#V" n="14" break="no"/>na perfectio gaudiorum. Vbi uisionem
+            appel<lb ed="#V" n="15" break="no"/>lat contemplationem nnis, &amp; praemium
+            no<lb ed="#V" n="16" break="no"/>strorum operum.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2841">
+            Vnde subdit illud Ioannis
+            <lb ed="#V" n="17"/>iam a nobis citacum. Scimus fluuia cum
+            apparue<lb ed="#V" n="18" break="no"/>rimus similes ei erimus, quoniam uidebimus
+            <lb ed="#V" n="19"/>eum sicuti est. Et subdit. Haec est enim uita
+            ae<lb ed="#V" n="20" break="no"/>terna, ut cognoscant te solum Deum uerum,
+            <lb ed="#V" n="21"/>&amp; quem misisti Iesum Christum, de qua
+            con<lb ed="#V" n="22" break="no"/>templatione &amp; uisione intelligit illud Pauli.
+            <lb ed="#V" n="23"/>Cum tradiderit regnum Deo &amp; patri, quasi
+            <lb ed="#V" n="24"/>illa sit regni possessio, quid clarius. Et capit. 9.
+            <lb ed="#V" n="25"/>In Dei, inquit, uisione merces tota
+            promit<lb ed="#V" n="26" break="no"/>titur delectationis, &amp; desiderii nostri.
+            Nun<lb ed="#V" n="27" break="no"/>quid non merces idem est quod meritorum
+            <lb ed="#V" n="28"/>premium. Glossat tamen Scotus, quod uisio sit
+            <lb ed="#V" n="29"/>merces intelligentiae, non tamen hominis. At
+            <lb ed="#V" n="30"/>uero Augustinus non ait quod sit nisi merces
+            <lb ed="#V" n="31"/>quae promittitur omnium nostrarum
+            actio<lb ed="#V" n="32" break="no"/>num &amp; desiderii nostri premium. Et capit. 10.
+            <lb ed="#V" n="33"/>In illa contemplatione Deus erit omnia in
+            om<lb ed="#V" n="34" break="no"/>nibus, quia nihil ab illo aliud homo requirit,
+            <lb ed="#V" n="35"/>Ied solo ipso illustrari perfruique sufficiet.
+            Mi<lb ed="#V" n="36" break="no"/>randum est quomodo Scotus hunc locum pro
+            <lb ed="#V" n="37"/>se asserat, cum aperte dica in illa
+            contempla<lb ed="#V" n="38" break="no"/>tione Deum esse omnia in omnibus, quod est
+            <lb ed="#V" n="39"/>esse omnium premium. Sed &amp; ca. 13. pluries,
+            <lb ed="#V" n="40"/>quam quinquies id explicatissime inculcat.
+            <lb ed="#V" n="41"/>Beati enim inquit, mundi corde, quoniam ipsi
+            <lb ed="#V" n="42"/>Deum uidebunt, qua summum praemium
+            pro<lb ed="#V" n="43" break="no"/>mittitur iustis. Et rursus. Haec uita aeterna
+            <lb ed="#V" n="44"/>est illa uisio, quae non pertinet ad malos. Et
+            rur<lb ed="#V" n="45" break="no"/>sus. Visio formae Dei solis piis exhibebitur,
+            <lb ed="#V" n="46"/>quorum dilectioni hoc ipsum promittit, quia
+            <lb ed="#V" n="47"/>seipsum ostendet eis. Et ut alia missa
+            facia<lb ed="#V" n="48" break="no"/>mus, circa finem enarrans illud Ioan. 14. Qui
+            <lb ed="#V" n="49"/>diligit me, ego diligam eum, &amp; ostendam me
+            <lb ed="#V" n="50"/>ipsum illi, uisio inquit sola est summum bonum
+            <lb ed="#V" n="51"/>nostrum, cuius adipi scendi causa praecipimur
+            <lb ed="#V" n="52"/>agere quicquid recte agimus. Perspice quod
+            <lb ed="#V" n="53"/>ubi dixit Philippus. Ostende nobis patrem &amp;
+            <lb ed="#V" n="54"/>sufficit nobis, de uisione loquebatur, quae est
+            <lb ed="#V" n="55"/>sufficiens bonum. Et Ib. 1j. cap. 5. Beazus, in
+            <lb ed="#V" n="56"/>quit, non est nisi qui &amp; habet omnia, quae uult,
+            <lb ed="#V" n="57"/>&amp; nihil uult male. Non ergo ait beatitudinem
+            <lb ed="#V" n="58"/>esse, uelle seu amare ea quae habes, ut scotus
+            <lb ed="#V" n="59"/>glossat, sed habere &amp; possidere ea quae uis, &amp;
+            <lb ed="#V" n="60"/>amas, ergo uisio per quam Deum quem
+            ama<lb ed="#V" n="61" break="no"/>mus habemus, est beatnudo. Sed nihil male
+            <lb ed="#V" n="62"/>uelle requiritur ad beatitudinem, sicut quaedam
+            <lb ed="#V" n="63"/>dispositio uoluntatis nam qui mala uult,
+            infoeli<lb ed="#V" n="64" break="no"/>cior est possidendo, quam si ea conse qui
+            ne<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>quiret. Certe qui hanc ueritatem negant, non
+            <lb ed="#V" n="66"/>tam Diuo Thomae, quam Diuo Augustino
+            <lb ed="#V" n="67"/>bellum indicunt.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2955">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Accersit uero Scotus in suum patrocinium.
+            <lb ed="#V" n="69"/>Augustinum lib. 1. de doctri. cap. 32. dicentem,
+            <lb ed="#V" n="70"/>quod haec est summa merces, ut Deo
+            pertrua<lb ed="#V" n="71" break="no"/>mur. Hunc autem locum tractabimus
+            articu<lb ed="#V" n="72" break="no"/>lo proximo. Sed nunc dicimus uisionem
+            ip<lb ed="#V" n="73" break="no"/>sam qua Deus possidetur, esse fruitionem,
+            nem<lb ed="#V" n="74" break="no"/>pe actionem qua capitur delectatio. Ait nanque
+            <lb ed="#V" n="75"/>idem August. in lib. de moribus eccle. capit. 3.
+            <lb ed="#V" n="76"/>Quid est aliud quod dicimus frui, nisi praesto
+            <lb ed="#V" n="77"/>habere quod diligis?
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e2980">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Arguit praeterea Scotus, quod beatitudo
+            de<lb ed="#V" n="79" break="no"/>bet esse nobilioris potentiae, uoluntas autem
+            <lb ed="#V" n="80"/>est nobilior, &amp; praestantior, quia obiectum
+            <lb ed="#V" n="81"/>eius est bonum. Veruntamen quamuis hic
+            lo<lb ed="#V" n="82" break="no"/>cus non uacet ad amusim disputandi de
+            colla<lb ed="#V" n="83" break="no"/>tione hac uolutatis cum intellectu, certum est
+            <lb ed="#V" n="84"/>tamen Philosophum. 10. Ethico. ca. 7. ex
+            pro<lb ed="#V" n="85" break="no"/>fesso probare intellectum esse potentiarum
+            per<lb ed="#V" n="86" break="no"/>fectis simam, ac diuinis simam qua de causa,
+            sum<lb ed="#V" n="87" break="no"/>mam hominis foelicitatem in uita
+            contempla<lb ed="#V" n="88" break="no"/>tiua collocauit, quo nihil potuit euidentius in
+            <lb ed="#V" n="89"/>nostrum fauorem asserere, licet religione
+            Chri<lb ed="#V" n="90" break="no"/>stiana non esiet imbutus. Ecqua enim est
+            sum<lb ed="#V" n="91" break="no"/>ma contemplatio, nisi illa Dei uisio?
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3014">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Imo illud primi metaph. Omnis homo
+            na<lb ed="#V" n="93" break="no"/>turaliter scire desiderat ad id ipsum pertinet.
+            <lb ed="#V" n="94"/>Haud enim desiderium illic naturale hominis
+            <lb ed="#V" n="95"/>qualecunque insinuat, ut est desiderium
+            come<lb ed="#V" n="96" break="no"/>dendi, ambulandi &amp;c. Sed summum desiderium,
+            <lb ed="#V" n="97"/>quod est hominis suprema foelicitas.
+            Quem<lb ed="#V" n="98" break="no"/>admodum grauis appetitus est quiescere in
+            cen<lb ed="#V" n="99" break="no"/>tro &amp; leuis sursum. Nempe quia est rationale
+            <lb ed="#V" n="100"/>animal, &amp; rationis est sapere. Ob idque in
+            ui<lb ed="#V" n="101" break="no"/>sione illa qua summa ueritas conspicitur, ex
+            <lb ed="#V" n="102"/>quo fonte ueritates omnes quae in hac uita
+            sciun<lb ed="#V" n="103" break="no"/>tur, deriuantur, beatitudo consistit.
+            Quapro<lb ed="#V" n="104" break="no"/>pter ait. 10. Metaph. lex. 29. Praestantis simam
+            <lb ed="#V" n="105"/>omnium diuinis simamque operationem esse
+            con<lb ed="#V" n="106" break="no"/>templationem, quam ait esse deorum uitam.
+            <lb ed="#V" n="107"/>Quinuero ideo uidere Deum est uita aeterna,
+            <lb ed="#V" n="108"/>quia est uisio, ac perinde posses sio uitae
+            aeter<lb ed="#V" n="109" break="no"/>nae. Atqui quod intellectus sit praestantior
+            <lb ed="#V" n="110"/>potentia quam uoluntas, inde D. Tho. 1. par. q.
+            <lb ed="#V" n="111"/>82. arti. 3. demonstrat, quod ratio obiectiua
+            in<lb ed="#V" n="112" break="no"/>tellectus, nempe, uerum, spiritualior sit, quam
+            <lb ed="#V" n="113"/>ratio boni: nam uerum cognoscimus
+            abstra<lb ed="#V" n="114" break="no"/>hendo a materia, ut. j. de anima docet
+            Philo<lb ed="#V" n="115" break="no"/>sophus. Bonum autem sumitur per respectunt
+            <lb ed="#V" n="116"/>ad subiectum, quia alicui est conueniens. Et ideo
+            <lb ed="#V" n="117"/>intelligere abstrahit ab existentia rei:
+            intelligi<lb ed="#V" n="118" break="no"/>mus enim simpliciter res quae non sunt, nec sut
+            <lb ed="#V" n="119"/>ratione existentiae.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3078">
+            At uero licet uc simus ea
+            <lb ed="#V" n="120"/>quoque quae non sunt, non tamen ea cupimus
+            <lb ed="#V" n="121"/>&amp; amamus nisi referendo ad existentiam, quis
+            <lb ed="#V" n="122"/>cupimus ea habere, quod autem abstractius
+            <lb ed="#V" n="123"/>est a materia &amp; ab existentia, altius est, &amp;
+            pu<lb ed="#V" n="124" break="no"/>rius. Fallax ergo est ratio Scoti quod
+            intelle<lb ed="#V" n="125" break="no"/>ctio, quia prior est amore sit imperfedtior. Non
+            <lb ed="#V" n="126"/>enim est prior in genere causae materialis, de
+            <lb ed="#V" n="127"/>quibus loquebatur. 9. Metaphy. Philosophus,
+            <lb ed="#V" n="128"/>sicut imperfectior est anima sensitiua qua
+            <pb ed="#V" n="237-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>prius uiuit embrio, quin intellectiua qua
+            ui<lb ed="#V" n="2" break="no"/>uit posterius, seu est prior in genere causae
+            ef<lb ed="#V" n="3" break="no"/>ficientis, &amp; idy est perfectior, ' sicut causae
+            pri<lb ed="#V" n="4" break="no"/>ma quam secunda Lumen enim rationis est
+            uo<lb ed="#V" n="5" break="no"/>luntatis lux, &amp; mcellectus dux eius, quare
+            cer<lb ed="#V" n="6" break="no"/>te intellectio natura sua praestantior est, ut
+            Ari<lb ed="#V" n="7" break="no"/>stote docuit. Contra haec autem obiicit Scotus
+            <lb ed="#V" n="8"/>illud Pauli. 1. ad Corinth. 13.. Horum autem
+            <lb ed="#V" n="9"/>maior est charitas, &amp; dictum Anselmi li. 2. Cur
+            <lb ed="#V" n="10"/>Deus homo capit. 1. Peruersus ordo est uelle
+            <lb ed="#V" n="11"/>amare propter intelligere, imo intelligendum
+            <lb ed="#V" n="12"/>est, ut amemus. Tertio quia corruptio actus
+            <lb ed="#V" n="13"/>uoluntatis, nempe uelle malum, peruersius est
+            <lb ed="#V" n="14"/>quam corruptio actus intellectus, nam intelli.
+            <lb ed="#V" n="15"/>gere malum non est malum, ergo uelle bonum
+            <lb ed="#V" n="16"/>perfectius est, quam intelligere bonum.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3140">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec autem respondetur primum, quod
+            <lb ed="#V" n="18"/>hoc arguendi genus est res ab uno proposito
+            <lb ed="#V" n="19"/>in aliud diuertere, Cum enim ratione naturali
+            <lb ed="#V" n="20"/>probamus actu n intellectus esse perfectiorem
+            <lb ed="#V" n="21"/>non loquimur in genere moris, sed in genere
+            <lb ed="#V" n="22"/>entis, quare indifferens est huic: proposito quod
+            <lb ed="#V" n="23"/>uelle boaum sit magis per meritorium, quam
+            <lb ed="#V" n="24"/>intelligere, &amp; quod charitas sit hoc pacto
+            prae<lb ed="#V" n="25" break="no"/>stantior. Secundo Paulus non comparauit
+            cha<lb ed="#V" n="26" break="no"/>ritatem ad actum perfectissimum intellectus, sed
+            <lb ed="#V" n="27"/>ad finem, &amp; spem, quae sunt actu uix, &amp; non
+            ma<lb ed="#V" n="28" break="no"/>nent in patria. Non autem dixisset, quod
+            chari<lb ed="#V" n="29" break="no"/>tas patriae est praestantior uisione Dei, sper quam
+            <lb ed="#V" n="30"/>Deum comprehendimus, &amp; ei simile efficimur,
+            <lb ed="#V" n="31"/>&amp; per quam se nobis ostendit, &amp; ad sui
+            maio<lb ed="#V" n="32" break="no"/>rem nos necessario trahit.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3178">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Tertio denique annotandum est maxime, qui
+            <lb ed="#V" n="34"/>alius est ordo in uia inter charitatem &amp;
+            cogni<lb ed="#V" n="35" break="no"/>tionem Dei aenigmaticam, atque alius in patria
+            <lb ed="#V" n="36"/>inter uisionem, &amp; confirmatam charitatem. In
+            <lb ed="#V" n="37"/>uia nanque perfectior est charitas, quam fide» &amp;
+            <lb ed="#V" n="38"/>spes, ut ait Paulus, nam fides ordinatur ad
+            cha<lb ed="#V" n="39" break="no"/>ritatem, ut ait Anselmus, imo omnes naturales
+            <lb ed="#V" n="40"/>scientias ad hoc debemus referre, ut per
+            uisibi<lb ed="#V" n="41" break="no"/>lia, quemadmodum ait Paulus, Deum
+            cogno<lb ed="#V" n="42" break="no"/>scamus, ac subinde amemus, sed tamen uisio
+            <lb ed="#V" n="43"/>beata non ordinatur ad amorem tanquam
+            me<lb ed="#V" n="44" break="no"/>dium ad fidem, imo ipsa uisio est finis, in qua
+            <lb ed="#V" n="45"/>uoluntas conquiescit. Igitur uita beata incipit
+            <lb ed="#V" n="46"/>a cognitione fidei, quod progreditur per
+            amo<lb ed="#V" n="47" break="no"/>rem ad Deum, qui est per uisionem possidendus.
+            <lb ed="#V" n="48"/>Itaque debemus Deum hic intelligere, &amp;
+            intelli<lb ed="#V" n="49" break="no"/>gendo, ut ait Augustinus amare, &amp; amando
+            possi<lb ed="#V" n="50" break="no"/>dere. Hoc est, sicut per intellectionem
+            promoue<lb ed="#V" n="51" break="no"/>mur ad amorem, ita per amorem perducamur
+            <lb ed="#V" n="52"/>ad comprehensionem.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3225">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Tandem, ut finem faciamus, arguit scotus.
+            <lb ed="#V" n="54"/>Vltimus finis intrinsecus hominis est illud
+            <lb ed="#V" n="55"/>quod est summe uolendum, sed uelle ipsius
+            uo<lb ed="#V" n="56" break="no"/>luntatis magis est uolendum quam intelligere
+            <lb ed="#V" n="57"/>quia unaquaeqres plus appetit suam
+            perfectio<lb ed="#V" n="58" break="no"/>nem, quam alterius, uelle autem est perfectio
+            uo<lb ed="#V" n="59" break="no"/>Iuntatis, &amp; intelligere perfectio intellectus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3244">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Item uelle uoluntatis propinquius est sibi,
+            <lb ed="#V" n="61"/>quam intelligere, ergo, propinquius, per uelle
+            <lb ed="#V" n="62"/>tendit in suum finem, quam per intelligere.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3254">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Item tertio arguunt discipuli eius. Vltimus
+            <lb ed="#V" n="64"/>finis est sutumum bonum, sed bonum est
+            obie<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ctum uoluntatis, ergo immediatius per actum
+            <lb ed="#V" n="66"/>uoluntatis assequimur finem quam per actum
+            <lb ed="#V" n="67"/>intellectus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3270">
+            Ad primum respondetur, non esse
+            <lb ed="#V" n="68"/>loquendum de uoluntate, &amp; intellectu acsi
+            es<lb ed="#V" n="69" break="no"/>sent duo supposita distincta, quia non sunt
+            ni<lb ed="#V" n="70" break="no"/>si duae potentiae eiusdem suppositi, &amp;
+            actto<lb ed="#V" n="71" break="no"/>nes proprie sunt suppositorum, ut. 1. de anima
+            <lb ed="#V" n="72"/>ait Philosophus, &amp; ideo respondetur legitime,
+            <lb ed="#V" n="73"/>qued uoluntas non appettit magis saum
+            bo<lb ed="#V" n="74" break="no"/>num quam bonum intellectus, sed homo per
+            uo<lb ed="#V" n="75" break="no"/>luntatem appetit summum sui ipsius bonum,
+            <lb ed="#V" n="76"/>puta Deum possidere, &amp; quia id non
+            possu<lb ed="#V" n="77" break="no"/>mus nisi per uisionem, illud est quod summe
+            <lb ed="#V" n="78"/>per uoluntatem appetit. Imo id ipsum est
+            sum<lb ed="#V" n="79" break="no"/>mum bonum uolantatis.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3300">
+            Ad secundum uero
+            <lb ed="#V" n="80"/>respondetur, primo, quod sine uoluntas
+            immedia<lb ed="#V" n="81" break="no"/>tius uniatur Deo per suum uelle, quam per
+            intel<lb ed="#V" n="82" break="no"/>ligere, siue secus, nihil ad rem, quia ille actus
+            <lb ed="#V" n="83"/>uoluntatis non est assecutio obiecti, qua
+            scili<lb ed="#V" n="84" break="no"/>cet homo uel anima ipsum comprehendit. Quin
+            <lb ed="#V" n="85"/>uero ille amor praetupponit consecutionem
+            <lb ed="#V" n="86"/>Secundo respondetur, quod non est ad hoc
+            atten<lb ed="#V" n="87" break="no"/>dendum, an uelle sit iuimediatior adtus
+            uolun<lb ed="#V" n="88" break="no"/>tatis, sed quod sit immediator actus fini, per que
+            <lb ed="#V" n="89"/>anima finem ipsum consequitur, &amp; ille est
+            ui<lb ed="#V" n="90" break="no"/>sio quae ponitur in obiecto amoris, nam amor
+            <lb ed="#V" n="91"/>patriae est Dei prius uisi.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3329">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Pro solutione tertii notandum est, &amp; uerum
+            <lb ed="#V" n="93"/>&amp; bonum, cum sint transcendetia, de se mutuo
+            <lb ed="#V" n="94"/>praedicantur, omne enim bonum est uerum, &amp;
+            <lb ed="#V" n="95"/>omne uerum est bonum, uoluntas autem beati
+            <lb ed="#V" n="96"/>non fertur in rationem boni in abstracto, sed
+            <lb ed="#V" n="97"/>in bonum uoa singulare, bonum igitur summum
+            <lb ed="#V" n="98"/>uoluntatis est Deus uisus. Est ergo
+            sophisti<lb ed="#V" n="99" break="no"/>cum argumentum. Conceditur enim, quod
+            alti<lb ed="#V" n="100" break="no"/>mus finis est summum bonum, &amp; quod
+            bo<lb ed="#V" n="101" break="no"/>num fit obiectum uoluntatis, negatur uero
+            con<lb ed="#V" n="102" break="no"/>sequentia cum ifertur, ergo consequimur
+            prae<lb ed="#V" n="103" break="no"/>stantius uel immediatius: ipsum per actum
+            uo<lb ed="#V" n="104" break="no"/>Iuntatis, quoniam illa ratio boni quod homo
+            <lb ed="#V" n="105"/>per uoluntatem appetit consistit in Den, quem
+            <lb ed="#V" n="106"/>homo uel anima tanquam intelligibilem
+            ueri<lb ed="#V" n="107" break="no"/>tatem per intellectum assequimur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3367">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Aliter arguunt alii. Si ille qui Deum uidet
+            <lb ed="#V" n="109"/>nou haberet amorem eius, &amp; gaudium Dei aon
+            <lb ed="#V" n="110"/>esset beatus, ergo beatitudo non in uisione
+            so<lb ed="#V" n="111" break="no"/>la, sed in ommum congregatione consistit.
+            Re<lb ed="#V" n="112" break="no"/>spondebitur articu. proximo. Quoniam res haec
+            <lb ed="#V" n="113"/>T&amp; ut arbitror sine causa ] nimium est apud
+            quos<lb ed="#V" n="114" break="no"/>dam in controuersia posita, boni contulat
+            le<lb ed="#V" n="115" break="no"/>cor quod tam multis eam tractauerim.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3388">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum in capite
+            <lb ed="#V" n="117"/>quaestionis positum respondetur, quod pax non
+            <lb ed="#V" n="118"/>est essentia beatitudinis, sed ipsam antecedens,
+            <lb ed="#V" n="119"/>&amp; consequens, quia omnia perturbantia in hac
+            <lb ed="#V" n="120"/>uita pacem per Christum, qui tuit princeps
+            pa<lb ed="#V" n="121" break="no"/>cis remota sunt, &amp; forsan de hac pace ecclesiae
+            <lb ed="#V" n="122"/>militantis uaticinabatur Psalmista. Sed
+            nihi<lb ed="#V" n="123" break="no"/>lominus est pax alia coelestis, de qua ait
+            Pau<lb ed="#V" n="124" break="no"/>lus, quod exuperat omnem sensum, &amp; illa est
+            con<lb ed="#V" n="125" break="no"/>sequens beatitudinem, est enim tranquillitas &amp;
+            <lb ed="#V" n="126"/>quies animae in Deo uiso
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3415">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum negatur consequentia, quod si
+            <lb ed="#V" n="128"/>beatitudo est summum bonum, &amp; bonum est
+            <pb ed="#V" n="238-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>obiectum voluntatis, beatitudo consistat i
+            <lb ed="#V" n="2"/>astu voluntatis. Nam si consistere accipiatur
+            <lb ed="#V" n="3"/>tanquam in obiecto &amp; vltimo fine, potius, vt
+            <lb ed="#V" n="4"/>ait Sanctus Thomas sequitur contrarium nam actus
+            vo<lb ed="#V" n="5" break="no"/>luntatis non potest esse eius primum obiectum
+            <lb ed="#V" n="6"/>sicuti obiectum primum visus non est visio. Si
+            <lb ed="#V" n="7"/>autem consistere accipiatur tanquam in oper.
+            <lb ed="#V" n="8"/>tione per quam assequimur vltimum finem,
+            ian<lb ed="#V" n="9" break="no"/>monstrat um est, quomodo bonum illum 1
+            vlti<lb ed="#V" n="10" break="no"/>mum quod voluntate cupimus, non per eius
+            <lb ed="#V" n="11"/>operationem consequimur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3451">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Quod si quis sic redarguat, primo
+            mouen<lb ed="#V" n="13" break="no"/>ti respondet vltimus finis, veluti vltimus finis
+            <lb ed="#V" n="14"/>extreitus est victoria, quae est finis ducis
+            mo<lb ed="#V" n="15" break="no"/>uentis, omnes primum autem mouens est
+            vo<lb ed="#V" n="16" break="no"/>luntas, quae omnibus viribus vtitur, ergo
+            bea<lb ed="#V" n="17" break="no"/>titudo est operatio voluntatis. Respondetur
+            <lb ed="#V" n="18"/>ad maiorem, quod si intelligas vltimum finem
+            <lb ed="#V" n="19"/>respondere primo mouenti, idest, quod per
+            <lb ed="#V" n="20"/>acum primi mouentis apprehendatur,
+            fal<lb ed="#V" n="21" break="no"/>sum est, sed respondet ei, quia primum
+            mo<lb ed="#V" n="22" break="no"/>uet ad illum assequendum. Potentiam enim
+            <lb ed="#V" n="23"/>quae primo ostendit finem est intellectus, led
+            <lb ed="#V" n="24"/>voluntas mouet &amp; intellectum &amp; reliquas
+            po<lb ed="#V" n="25" break="no"/>tentias ad illum assequendem, &amp; tandem
+            ho<lb ed="#V" n="26" break="no"/>mo assequitur ipsum per alias potentias, vt
+            dul<lb ed="#V" n="27" break="no"/>ce per gustu. n, &amp; Deum per visum.
+            Verunta<lb ed="#V" n="28" break="no"/>men voluntas, vt suit primum mouens, ita
+            po<lb ed="#V" n="29" break="no"/>stea mn obiecto con prehenso quietatur,
+            ipso<lb ed="#V" n="30" break="no"/>que fruitur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3497">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Tertium vero argumentum iam solutum est
+            <lb ed="#V" n="32"/>vbi ostendimus, quod intellectio in genere
+            en<lb ed="#V" n="33" break="no"/>tis est praestantior, quia est prauia dilectioni,
+            <lb ed="#V" n="34"/>&amp; lux eius, &amp; ideo qui ipsum primo
+            attingi<lb ed="#V" n="35" break="no"/>mus rem, quia nih l diligimus nisi
+            praecogni<lb ed="#V" n="36" break="no"/>tum, vt. 10 de Trinita. ait. Aug. Quanquam vo.
+            <lb ed="#V" n="37"/>Iitio sit nobilior in mouendo, prae stantius
+            ta<lb ed="#V" n="38" break="no"/>men est simpliciter dirigere, &amp; attingere, quam
+            <lb ed="#V" n="39"/>mouere.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3smsn-Dd1e3521">
+          <head xml:id="ddsliv-b3smsn-Hd1e3523">Articulus 4</head>
+          <head xml:id="ddsliv-b3smsn-Hd1e3525" type="question-title">Utrum fruitio sit actus appetitivae potentiae</head>
+          <p xml:id="ddsliv-b3smsn-d1e3528">
+            <lb ed="#V" n="40"/>ARTICVLVS III.
+            <lb ed="#V" n="41"/>Vtrum fruitio sit actus appetitiuae
+            po<lb ed="#V" n="42" break="no"/>tentiae.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3537">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="initial"/> Quoniam constitutum est
+            bea<lb ed="#V" n="44" break="no"/>titudinem in actu intellectus
+            <lb ed="#V" n="45"/>consistere. Quaeritur de
+            frui<lb ed="#V" n="46" break="no"/>tione quae est fructus
+            perce<lb ed="#V" n="47" break="no"/>ptio quam habeat cum
+            beatitu<lb ed="#V" n="48" break="no"/>dine connexionem. Vtrumm
+            sci<lb ed="#V" n="49" break="no"/>licet sit actus appetitiuae
+            po<lb ed="#V" n="50" break="no"/>entie. Et arguitur a parte negatiua. Frui.
+            <lb ed="#V" n="51"/>vt nomen ipsum plane sonat, est fructum de
+            <lb ed="#V" n="52"/>e capere, sed fructus humanae vitae, idem esse
+            <lb ed="#V" n="53"/>ridetur, quod eius beatitudo &amp; finis, quem
+            <lb ed="#V" n="54"/>per intellectum, vt dictum est, assequimur, in
+            <lb ed="#V" n="55"/>uius actu beatitudo formaliter, vt ostensum
+            <lb ed="#V" n="56"/>st, consistit, ergo frui non est appetitiuae
+            poten<lb ed="#V" n="57" break="no"/>iae, sed intelledtus.
+            <lb ed="#V" n="58"/>Secundo. Quaelibet potentia habet proprium
+            <lb ed="#V" n="59"/>inem, qui est eius perfectio, sicut finis visus
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3577">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="60"/>est videre, &amp; finis auditus sonps percipere,
+            <lb ed="#V" n="61"/>sic de aliis, led finis rei est fructus eius,
+            erg<lb ed="#V" n="62" break="no"/>frui est potentiae cuiuslibet, &amp; non solius
+            ap<lb ed="#V" n="63" break="no"/>petitiuae. Tertio arguitur Fouitio est delectacit
+            <lb ed="#V" n="64"/>nis perceptio, sed delectatio sensibilis pertint
+            <lb ed="#V" n="65"/>ad sensum apprehensiuum, vt delectatio cihi ac
+            <lb ed="#V" n="66"/>gustum, &amp; delectatio pulchri ad visum, erge
+            <lb ed="#V" n="67"/>eadem ratione delectatio intellectualis [qualit
+            <lb ed="#V" n="68"/>de Deo percipitur Jpertinent ad intellectum.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3602">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est sententia illa celebris At
+            <lb ed="#V" n="70"/>gu. 1. de doc. c. 4 &amp;. 11 de Trin: Frui est amore it
+            <lb ed="#V" n="71"/>haerere alicui rei propter se ipsam, sed amor est
+            <lb ed="#V" n="72"/>actus voluntatis, ergo &amp; fruitio, imo videtur
+            <lb ed="#V" n="73"/>fruitio idem esse amor.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3616">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Quaestionem hanc ad literam cum istis
+            argu<lb ed="#V" n="75" break="no"/>mentis proponit &amp; tractat. D. Tho. 1. 2. q. 61.
+            ar<lb ed="#V" n="76" break="no"/>ticulos. 1. Quam sic mouendam duximus, vt
+            <lb ed="#V" n="77"/>eius mentem pro captu nostro exponeremus,
+            <lb ed="#V" n="78"/>imo, ni fallor, vt planis simam veritatem vix
+            in<lb ed="#V" n="79" break="no"/>tellectam curaremus explicare, quae plurimum
+            <lb ed="#V" n="80"/>ad beatitudinis notitiam refert.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3635">
+            Respondetur
+            <lb ed="#V" n="81"/>ergo ad quaestionem quinque conclusionibus.
+            <lb ed="#V" n="82"/>Prima statuitur sub eodem verborum tenore,
+            <lb ed="#V" n="83"/>quo illam flatuit S. Tho. Fruitio est actus
+            ap<lb ed="#V" n="84" break="no"/>petitiuae potentiae. Ad intellectum autem huius
+            <lb ed="#V" n="85"/>conclusionis, videlicet ad intelligendum
+            quo<lb ed="#V" n="86" break="no"/>modo sit actus voluntatis, elicitus ne, an
+            impe<lb ed="#V" n="87" break="no"/>ratus, supponenda est nominis significatio
+            la<lb ed="#V" n="88" break="no"/>tina, ab illis qui de nominibus tractant. Apud
+            <lb ed="#V" n="89"/>latinos, enims vt omnes consulenti compertum
+            <lb ed="#V" n="90"/>fiet lfrui est voluptatem de re captare, nomine
+            <lb ed="#V" n="91"/>aute voluptatis intelligitur, delectatio &amp;
+            gau<lb ed="#V" n="92" break="no"/>dium. Enimuero ut D. Tho. 1. 2. q. 31. dise te
+            do<lb ed="#V" n="93" break="no"/>cet, quies delectatio &amp; gaudium differunt, vt
+            <lb ed="#V" n="94"/>magis commune &amp; minus commune. Quies
+            <lb ed="#V" n="95"/>enim est generale nomen ad res vniuersas. Est
+            <lb ed="#V" n="96"/>enim perfectio, quam res consequitur ex eo
+            <lb ed="#V" n="97"/>quod suum finem vltimum attingit, vt cum
+            <lb ed="#V" n="98"/>terrea moles descendit ad centrum, &amp; ignis ad
+            <lb ed="#V" n="99"/>locum sui elementi. Et dicitur illa quies, hoc est
+            <lb ed="#V" n="100"/>naturalis cessatio motus, &amp; consecutio loci ad
+            <lb ed="#V" n="101"/>quem naturalis appetitus rei propendet. Res
+            <lb ed="#V" n="102"/>autem cognitione pollantes hoc differunt ab
+            <lb ed="#V" n="103"/>altis cognitione carentibus!, quod cognoscunt
+            <lb ed="#V" n="104"/>&amp; sentiunt illam finis ademptionem, &amp; ex illa
+            <lb ed="#V" n="105"/>cognitione resultat in eorum appetitu motus
+            <lb ed="#V" n="106"/>qui dicitur delectatio, quae est passio
+            eius<lb ed="#V" n="107" break="no"/>dem appetitus. Itaque delectatio est res
+            infe<lb ed="#V" n="108" break="no"/>rior quam quies, omnis enim delectatio est
+            <lb ed="#V" n="109"/>quies, quando est cum cognitione, non autem
+            <lb ed="#V" n="110"/>omnis quies est delectatio, vt patet in rebus in
+            <lb ed="#V" n="111"/>sensibilibus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3705">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Rursus quia cognitio alia est sensitiua, &amp;
+            a<lb ed="#V" n="113" break="no"/>lia intelledtiua &amp; ratonalis cognitionem
+            sensi<lb ed="#V" n="114" break="no"/>tiuam consequitur mera delectatio, quae non
+            <lb ed="#V" n="115"/>habet altius nomen, cognitionem vero
+            rationa<lb ed="#V" n="116" break="no"/>lem consequitur delectatio, quae sortitur nomen
+            <lb ed="#V" n="117"/>gaudii. Vnde Auicena. libr. suo de anima.
+            <lb ed="#V" n="118"/>gaudium, inquit, est quaedam delectationis
+            spe<lb ed="#V" n="119" break="no"/>cies. Et Damascenus, &amp; Gregorius Nicenus
+            a<lb ed="#V" n="120" break="no"/>iunt. Delectamur in his quae naturaliter etiam
+            <lb ed="#V" n="121"/>secundum corpus concupiscimus, ea
+            adipiscen<lb ed="#V" n="122" break="no"/>tes, &amp; in his quae concupiscimus secundum
+            ra<lb ed="#V" n="123" break="no"/>tionem. Gaudium vero illa sola delectatio est,
+            <pb ed="#V" n="238-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quae rationem sequitur. Et quo fit quod dum
+            <lb ed="#V" n="2"/>momo secundum appetitum sensitiuum de re
+            <lb ed="#V" n="3"/>aliqua delectatur, quam, quia mala est
+            auer<lb ed="#V" n="4" break="no"/>satur ratio, delectatio illa nomen gaudii non
+            <lb ed="#V" n="5"/>sortitur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3750">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Hinc sit quod gaudium proprie non in
+            appe<lb ed="#V" n="7" break="no"/>titu sensitiuo, sed in intellectiuo, nempe in
+            vo<lb ed="#V" n="8" break="no"/>Iuntate suscipitur. Est ergo motus voluntatis
+            <lb ed="#V" n="9"/>quae non est volitio, sed passio seu affectus. Nam
+            <lb ed="#V" n="10"/>etsi dicatur passio, profecto non tam proprie
+            <lb ed="#V" n="11"/>hoc nomen meretur, quam delectatio
+            sensua<lb ed="#V" n="12" break="no"/>lis. Quoniam in appetitu sensitiuo fit
+            delecta<lb ed="#V" n="13" break="no"/>tio cum aliqua transmutatione corporali, vt
+            <lb ed="#V" n="14"/>eadem quae. artic. 4. ait D. Tho. sicut dum aqua
+            <lb ed="#V" n="15"/>calefit. Delectatio vero appetitus rationalis
+            ni<lb ed="#V" n="16" break="no"/>hil aliud est quam simpliciter motus
+            volunta<lb ed="#V" n="17" break="no"/>tis, nempe passio, sine aliqua tamen corporali
+            <lb ed="#V" n="18"/>transmutatione. Vnde Augustinus lib. 4. de ciuit. Dei.
+            <lb ed="#V" n="19"/>Cupiditas, inquit, &amp; laetitia nihil aliud est,
+            <lb ed="#V" n="20"/>quam voluntas in eorum consecutione quae
+            <lb ed="#V" n="21"/>volumus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3788">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen inter gaudium &amp; laetitiam
+            se<lb ed="#V" n="23" break="no"/>cundum nominum proprium significatum, hoc
+            <lb ed="#V" n="24"/>interest, quod Gaudium est affectio, animi dum
+            <lb ed="#V" n="25"/>ad mensuram rationis exhilaratur, neque vltra
+            <lb ed="#V" n="26"/>modum foras estunditur. Laetitia vero cum ita
+            <lb ed="#V" n="27"/>mouetur vt exterius, praecipue in vultu immo
+            <lb ed="#V" n="28"/>dico egrediatur. Quare Stoici, passiones
+            repel<lb ed="#V" n="29" break="no"/>Ientes, gaudium tapienti permittebant, non
+            ta<lb ed="#V" n="30" break="no"/>men laetitiam. Vnde Cicero. 4. Tuscul. Cum
+            ra<lb ed="#V" n="31" break="no"/>tione, inquit, animus mouetur placide atque
+            <lb ed="#V" n="32"/>constanter, tunc gaudium dicitur, cum autem
+            <lb ed="#V" n="33"/>inaniter &amp; effuse exultat, tunc illa laetitia,
+            ge<lb ed="#V" n="34" break="no"/>stiens, vel nimia dici potest, quae est animi
+            ela<lb ed="#V" n="35" break="no"/>tio sine ratione. At vero in sacris haec non
+            ob<lb ed="#V" n="36" break="no"/>seruatur differentia. Imo illa gaudii beatorum
+            <lb ed="#V" n="37"/>exuberantia, &amp; delectatio &amp; laetitia etiam
+            nuncu<lb ed="#V" n="38" break="no"/>patur, iuxta illud Psal. Delectationes in
+            dexte<lb ed="#V" n="39" break="no"/>ia tua vsque. in finem. Et rursum, adimplebis me
+            <lb ed="#V" n="40"/>laetitia cum vultu tuo.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3834">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Igitur quoad rem teuert amut. Frui est
+            volu<lb ed="#V" n="42" break="no"/>ptatem seu delectationem, &amp; gaudium
+            capta<lb ed="#V" n="43" break="no"/>re de re. Id quod D. Thom. pro constantis simo
+            <lb ed="#V" n="44"/>supponit. Ait quippe quod fruitio, &amp; fructus
+            <lb ed="#V" n="45"/>ad idem pertinent, &amp; quia nomina ob iis quae
+            <lb ed="#V" n="46"/>sensui patenti imponuntur rebus, &amp; fructus est
+            <lb ed="#V" n="47"/>sensui patentior, fruitio dicitur a fructu sicut
+            <lb ed="#V" n="48"/>cibatio a cibo, &amp; aedificatio ab aedificio. Est
+            <lb ed="#V" n="49"/>enim fruitio per quam percipitur fructus sicut
+            <lb ed="#V" n="50"/>cibatio, actio, qua sumitur cibus. Et ideo sub
+            di<lb ed="#V" n="51" break="no"/>stinctione concludit, quod fruit pertinere
+            vide<lb ed="#V" n="52" break="no"/>tur ad amorem vel delectationem quam
+            ali<lb ed="#V" n="53" break="no"/>quis habet de expectato, quod est vltimus finis
+            <lb ed="#V" n="54"/>non ait esse amorem, sed pertinere ad ipsum.
+            <lb ed="#V" n="55"/>Imo quamuis sub disiunctione dicat, videtur,
+            af<lb ed="#V" n="56" break="no"/>firmare tamen apparet fructum non esse nisi
+            <lb ed="#V" n="57"/>delectationis captionem, quam aliquis
+            perci<lb ed="#V" n="58" break="no"/>pit de vltimo fine expectato, &amp; posses sio. Nam
+            <lb ed="#V" n="59"/>certe nomine fructus intelligitur iuxta
+            ver<lb ed="#V" n="60" break="no"/>bum Augustini loco citato. 20. de Trinita. C. 10.
+            <lb ed="#V" n="61"/>Fruimur cognitis in quibus voluntas ipsis
+            pro<lb ed="#V" n="62" break="no"/>pter se ipsa delectata conquiescit. Et ideo idem
+            <lb ed="#V" n="63"/>Diuus Thomas quaestio. 4. articu. 4. vbi
+            defini<lb ed="#V" n="64" break="no"/>uit beatitudinem consistere in visione, subdidit,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sed ad voluntatem pertinet deledt atio,
+            beatite<lb ed="#V" n="66" break="no"/>dinem consequens, iuxta verbum Augustini,
+            <lb ed="#V" n="67"/>beatitudo est gaudium de veritate, quia
+            gau<lb ed="#V" n="68" break="no"/>dium est consummatio beatiutdinis. Frui ergo
+            <lb ed="#V" n="69"/>profecto non est nisi uoluptatem capere de
+            fi<lb ed="#V" n="70" break="no"/>ne expectato, &amp; obtento. At quia finis, ait D.
+            <lb ed="#V" n="71"/>Thomas, &amp; bonum est obiectum appetitiuae
+            po<lb ed="#V" n="72" break="no"/>tentiae, manifestum est, quod fruitio est actus
+            <lb ed="#V" n="73"/>appetitiue potentiae. Hactenus Diuus
+            Tho<lb ed="#V" n="74" break="no"/>mas.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3913">
+            <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Ex his subsequitur secunda conclusio.
+            Frui<lb ed="#V" n="76" break="no"/>tio, si accipiatur effectiue pro actione per quam
+            <lb ed="#V" n="77"/>captatur uoluntas, &amp; delectatio, non est actus
+            <lb ed="#V" n="78"/>elicitus uoluntatis, sed intellectus, nempe ipsa
+            <lb ed="#V" n="79"/>uisio qua ratione est obiectum uo luntatts, sed
+            <lb ed="#V" n="80"/>si accipiatur formaliter pro ipsa receptione
+            <lb ed="#V" n="81"/>gaudii, est motus uoluntati.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3932">
+            <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="indent"/> Prior pars patet imprimis apud S. Thomam
+            <lb ed="#V" n="83"/>in uerbis proxime praecedentibus. Colligit enim
+            <lb ed="#V" n="84"/>fruitionem esse actum uoluntatis, quia finis,
+            un<lb ed="#V" n="85" break="no"/>de captatur uoluptas, est obiectum uoluntatis
+            <lb ed="#V" n="86"/>obiectum autem uoluntatis est uisio, nempe
+            e<lb ed="#V" n="87" break="no"/>ius visus, ergo non aliter intelligit fruitionem
+            <lb ed="#V" n="88"/>esse uoluntatis, nisi quia per illam uisionem
+            <lb ed="#V" n="89"/>quam expectauit uoluntas, &amp; praesente amat
+            <lb ed="#V" n="90"/>capit uoluptatem &amp; gaudium. illa autem uisio
+            <lb ed="#V" n="91"/>non est actus elicitus uoluntatis, sed uolitus,
+            <lb ed="#V" n="92"/>ergo operatio per quam uoluntas capit
+            uolup<lb ed="#V" n="93" break="no"/>tatem, non est actus eius elicitus, sed intellectus.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e3962">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Eandem uero, ueritatem palam absque ullo
+            <lb ed="#V" n="95"/>aenigmate atfirmat in solutione primi argume
+            <lb ed="#V" n="96"/>ti. Erat enim argumentum, quod cum frui sit
+            <lb ed="#V" n="97"/>fructum capere, &amp; fructus humanae uitɇ, que
+            <lb ed="#V" n="98"/>est beacitu do, accipiatur per intellectum, trui
+            <lb ed="#V" n="99"/>est non potentiae appetitiuae, sed intellectiuae.
+            <lb ed="#V" n="100"/>Et sic respondet. Nihil prohibet unum
+            secun<lb ed="#V" n="101" break="no"/>dum diuersas rationes ad diuersas potentias
+            <lb ed="#V" n="102"/>pertinere. Ipsa igitur uisio Dei, inquantum est
+            <lb ed="#V" n="103"/>uisio, est actus intellectus (nempe elicitus)
+            m<lb ed="#V" n="104" break="no"/>quantum autem est bonum &amp; finis, est
+            uolun<lb ed="#V" n="105" break="no"/>tatis obiectum, &amp; hoc, inquit, modo est eius
+            <lb ed="#V" n="106"/>fruitio. Ecce uisio elicita ab intellectu sed
+            uoli<lb ed="#V" n="107" break="no"/>ta a uoluntate, est fruitio, &amp; subdit. Finem hunc
+            <lb ed="#V" n="108"/>intellectus consequitur tanquam potentia
+            a<lb ed="#V" n="109" break="no"/>gens uoluntas autem tanquam potentia
+            mo<lb ed="#V" n="110" break="no"/>uens ad finem, nempe, quia mouet intellectum,
+            <lb ed="#V" n="111"/>tanquam fruens fine iam adepto, id est
+            tan<lb ed="#V" n="112" break="no"/>quam percipiens fructum, &amp; gaudium ex illa
+            <lb ed="#V" n="113"/>uisione. Ecce ergo quomodo fruitio est actus
+            <lb ed="#V" n="114"/>elicitus ab intellectu, sed uolitus &amp; imperatus
+            <lb ed="#V" n="115"/>a uoluntate, quare expresse quaest. de
+            poten<lb ed="#V" n="116" break="no"/>tia Dei, quaest. 5. artic. 1. ad. 15. ait, quod uisio
+            <lb ed="#V" n="117"/>est fruitio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4018">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Hanc doctrinam explicuimus super illud ad
+            <lb ed="#V" n="119"/>Roma. 6. Habemus fructum in sanctificatione,
+            <lb ed="#V" n="120"/>sed uisa fuit nouae, &amp; nonnulli Diui
+            Thom<lb ed="#V" n="121" break="no"/>discipuli propterea existimant duram, quia cum
+            <lb ed="#V" n="122"/>Diuus Thomas in cap. quaestionis. 8. proponat
+            <lb ed="#V" n="123"/>prius agere de actibus uoluntatis immediate
+            <lb ed="#V" n="124"/>ab ipsa elicitis, &amp; in eorum numero. quaestio.
+            <lb ed="#V" n="125"/>21. collocet fruitionem, nequeunt sibi altud per
+            <lb ed="#V" n="126"/>suadere quam quod est actus elicitus a
+            uolun<lb ed="#V" n="127" break="no"/>tate. Cum tamen uerba ciu idem docoris
+            mo<lb ed="#V" n="128" break="no"/>do relata expressissima, &amp; planis sima maius a
+            <pb ed="#V" n="239-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Ierant pondus ad probidum esse actum elicitum
+            <lb ed="#V" n="2"/>intellectus nempe visionem, quatenus obiectum
+            <lb ed="#V" n="3"/>est voluntatis mouetis intellectum. Ratio
+            au<lb ed="#V" n="4" break="no"/>tem ob quam fruitioneinter actus uoluntate
+            <lb ed="#V" n="5"/>elicitos collocauerit, est quam in secunda
+            par<lb ed="#V" n="6" break="no"/>te coclusi explicimus, quoniam licet per
+            uisio<lb ed="#V" n="7" break="no"/>nem in genere causae efhcientis percipietur de le
+            <lb ed="#V" n="8"/>catio, illa tamen, ut supra explicuimus, est
+            mo<lb ed="#V" n="9" break="no"/>tus unluntatis, &amp; ideo delectatio recipitur
+            tan<lb ed="#V" n="10" break="no"/>quam in subiecto in uoluntate, quippe quae
+            po<lb ed="#V" n="11" break="no"/>tentia est, per quam fornialiter gaudemus, &amp; tri
+            <lb ed="#V" n="12"/>stamus, eo quod isti sint aolunratis affectus, &amp;
+            <lb ed="#V" n="13"/>quodemmodo passiones. Quare captatio
+            volu<lb ed="#V" n="14" break="no"/>ptatis formaliter sumpta est fnon dicam actus
+            <lb ed="#V" n="15"/>elicitue ]sed motus uoluntatis, quia no est
+            pro<lb ed="#V" n="16" break="no"/>prie ad io, sed passio, licet fac, ur diximus, sine
+            <lb ed="#V" n="17"/>trasmutatione, x ideo dicatur affectus. actio
+            ue<lb ed="#V" n="18" break="no"/>ro per quam suscipitur est uisio, sicut per
+            actio<lb ed="#V" n="19" break="no"/>nem ignis calefit aqua Illi autem qui de
+            uolun<lb ed="#V" n="20" break="no"/>tate, &amp; mtellectu sic diuisim exist mant, acsi duo
+            <lb ed="#V" n="21"/>essent supposita, non possunt intelligere
+            quem<lb ed="#V" n="22" break="no"/>admodum per actum intellectus in uoluntate
+            <lb ed="#V" n="23"/>percipratur delectatio, qui ueritatem penetrant
+            <lb ed="#V" n="24"/>atque adeo intelligunt esse potentias etusdem
+            <lb ed="#V" n="25"/>suppositi, &amp; actiones esse supposito rum, facile
+            <lb ed="#V" n="26"/>subinde in'etligunt esse suppositorum, facile
+            su<lb ed="#V" n="27" break="no"/>binde intelligent quemadmodum homo, uel
+            <lb ed="#V" n="28"/>anima per unam potentiam delectationem
+            reci<lb ed="#V" n="29" break="no"/>piat quae est passio alterius.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4113">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Haec uero doctrina, ne uideat illam duntaxat
+            <lb ed="#V" n="31"/>tanquam S. Tho. sustinere, probatur ratione
+            phy<lb ed="#V" n="32" break="no"/>sica. Voluntas enim est per quam res
+            appeti<lb ed="#V" n="33" break="no"/>mus, atque adeo ipsa est primum mouens
+            po<lb ed="#V" n="34" break="no"/>tetias omnes &amp; corporis organa ad suos
+            con<lb ed="#V" n="35" break="no"/>sequendos fines. Vtitur enim intellectu ad
+            hu<lb ed="#V" n="36" break="no"/>ius uel illius rei contemplationem &amp; studium
+            <lb ed="#V" n="37"/>oculis ad uidendum, pedibus ad ambulandum,
+            <lb ed="#V" n="38"/>manibus ad capiendum &amp;c. ergo eadem
+            ratio<lb ed="#V" n="39" break="no"/>ne per illas potentias, quibus utitur, fines
+            eos<lb ed="#V" n="40" break="no"/>dem adipiscitur, &amp; in ipsis adeptis delectatur
+            <lb ed="#V" n="41"/>&amp; quiescit, ut cibum quem gulosus affectat,
+            <lb ed="#V" n="42"/>adipiscitur per gustum, &amp; pulchrum per uisum
+            <lb ed="#V" n="43"/>atque adeo per easdem sen suum actiones
+            uolun<lb ed="#V" n="44" break="no"/>tatis affectus &amp; passio. Smmili ergo modo
+            ani<lb ed="#V" n="45" break="no"/>ma uoluntate cupiens Deum assequi, per
+            intel<lb ed="#V" n="46" break="no"/>lectum aslequitur, atque adeo per eius uisionem
+            <lb ed="#V" n="47"/>delectatur, hoc est, delectationem capit, licet in
+            <lb ed="#V" n="48"/>voluntate recipiatur. In summa neque
+            Augu<lb ed="#V" n="49" break="no"/>stinus neque ullus unquam priscorum patrum
+            <lb ed="#V" n="50"/>aliud nomine fruitionis intellexit, quam
+            ade<lb ed="#V" n="51" break="no"/>ptionem rei concupitae. Et in hoc sensu dicimur
+            <lb ed="#V" n="52"/>rebus frui &amp; amplexibus concupitis. Quocirca
+            <lb ed="#V" n="53"/>usque ad Scot um nemo legitur amorem
+            existi<lb ed="#V" n="54" break="no"/>masse fruitionem Quare mirandum est,
+            quomo<lb ed="#V" n="55" break="no"/>do illa opinio usque adeo inserpserit, &amp;
+            incre<lb ed="#V" n="56" break="no"/>buerit ia scholis.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4176">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguis. Nunquid non Augustin. idem
+            cla<lb ed="#V" n="58" break="no"/>re adstruxit, dicens, Frui esse amore inhaerere
+            <lb ed="#V" n="59"/>al cui. Respondetur. Illud non inde colligi.
+            <lb ed="#V" n="60"/>Nam codem testimonio utitur Diuus
+            Thom<lb ed="#V" n="61" break="no"/>&amp; tamen non inde colligit, quod fruitio sit
+            a<lb ed="#V" n="62" break="no"/>mor. Sed quod ad ipsum pertineat. Sensus
+            er<lb ed="#V" n="63" break="no"/>go ille non est quem uocant identicum, quasi
+            <lb ed="#V" n="64"/>amor sit fruitio, sed est causalis. In hoc sensu,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quod non fruimur nisi illis rebus, quas propter
+            <lb ed="#V" n="66"/>se ipsas amamus. Itaque amore inhaerere non
+            <lb ed="#V" n="67"/>est formal ter ipsa fruitio, sed causa requisita,
+            <lb ed="#V" n="68"/>ut re aliqua fruamur. Posuit enim illam
+            defini<lb ed="#V" n="69" break="no"/>tionem ad differentiam huius, quod est uti. Est
+            <lb ed="#V" n="70"/>enim uti rem usurpare ad id obtinendum quod
+            <lb ed="#V" n="71"/>amamus. Quare res quibus utimur, amamus
+            <lb ed="#V" n="72"/>propter illas quibus fruimur. Sed illas quibus
+            <lb ed="#V" n="73"/>fruimur amamus propter se. At quia frui
+            con<lb ed="#V" n="74" break="no"/>tingit non solum rebus praesentibus, quae est
+            <lb ed="#V" n="75"/>perfecta fruitio, sed etiam absentibus in spe, quae
+            <lb ed="#V" n="76"/>quidem fruitio est imperfecta, ut ambas com
+            <lb ed="#V" n="77"/>plecteretur, dixit in genere, trui est amore
+            in<lb ed="#V" n="78" break="no"/>haerere, id est requiritur sic eas amare, ut ultra
+            <lb ed="#V" n="79"/>non progrediamur. Si autem pertectam
+            fruitio<lb ed="#V" n="80" break="no"/>nem definiret, quae non est nisi de re obtenta &amp;
+            <lb ed="#V" n="81"/>possessa, certe dixisset, uti est, de re, cui
+            amo<lb ed="#V" n="82" break="no"/>re propter se ipsam mnhaeremus, dum
+            posside<lb ed="#V" n="83" break="no"/>tur, delectari. Iuxta uerbum eius citatum. lib.
+            <lb ed="#V" n="84"/>10 de Trini. capi. 10. Fruimur conuitis in
+            qui<lb ed="#V" n="85" break="no"/>bus uoluntas ipsi propter se ipsas delectata con
+            <lb ed="#V" n="86"/>quiescit, &amp; capit. 11. Frui est uti cum gaudio,
+            <lb ed="#V" n="87"/>non adhuc spei, sed etiam rei. At locus ille
+            <lb ed="#V" n="88"/>supra c tatus lib de moribus eccl. cap. mentem
+            <lb ed="#V" n="89"/>August. aperit. Quod est quod dicimus frui nisi
+            <lb ed="#V" n="90"/>praesto habere quod diligis. Non ait frui est a
+            <lb ed="#V" n="91"/>mare, habere quos amas, quod fit in Deo per
+            <lb ed="#V" n="92"/>uisionem.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4260">
+            <lb ed="#V" n="93"/><milestone ed="#V" unit="p" rend="indent"/> Et re uera Scot. 1. sent. dist. 1. quaest. i. multum
+            <lb ed="#V" n="94"/>uacillando hesit ambigens amor ne, an
+            dele<lb ed="#V" n="95" break="no"/>ctatio esset tuitio, plura hinc inde Augusti.
+            te<lb ed="#V" n="96" break="no"/>stimonia conferens. Sed tandem ob id
+            decre<lb ed="#V" n="97" break="no"/>uit esse amorem quod frui construitur cum
+            <lb ed="#V" n="98"/>ablatino significanti obiectum ex ul
+            transitio<lb ed="#V" n="99" break="no"/>nis. Quasi ide sit frui Deo, quod amare D. uni.
+            <lb ed="#V" n="100"/>Veruntamen, ut probe articul praeseni. 1. 2.
+            <lb ed="#V" n="101"/>Caietani annotauit, constructio illa id non
+            su<lb ed="#V" n="102" break="no"/>det, imo dissuadet, frui enim deo non est
+            ama<lb ed="#V" n="103" break="no"/>re Deum, led conspectu Dei delectari. Nam
+            <lb ed="#V" n="104"/>illud Prouerb. Veni &amp; fruamur cupitis
+            ample<lb ed="#V" n="105" break="no"/>xibus, non est, ut amemus amplexus, quontam
+            <lb ed="#V" n="106"/>in hoc quod ait, concupitis, praesupponit iam
+            <lb ed="#V" n="107"/>amari absentes. Sed est re ipsa amplexando
+            de<lb ed="#V" n="108" break="no"/>lectari. Et quod ait in Adelphis. Terentius.
+            Age<lb ed="#V" n="109" break="no"/>Ium huic demus, qui fruantur, non est sensus,
+            <lb ed="#V" n="110"/>Qui amet, sed qui possidendo fructum capiat,
+            <lb ed="#V" n="111"/>quo delectetur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4305">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Beatitudinem in uisions
+            <lb ed="#V" n="113"/>consistere, &amp; in fruitione adeo non sunt res
+            di<lb ed="#V" n="114" break="no"/>uersae, ut sint idem. Non quod consistat in
+            <lb ed="#V" n="115"/>amore, quem Scotus arbitratur fruitionem, sed
+            <lb ed="#V" n="116"/>quod consistit in visione, quae in sensu iam
+            ex<lb ed="#V" n="117" break="no"/>posito est fruitio, nempe actio per quam
+            uolun<lb ed="#V" n="118" break="no"/>tas in se delectationem recipit. Hanc conclusique
+            <lb ed="#V" n="119"/>nem expresse docuit August. Ait quippe. 1. de
+            <lb ed="#V" n="120"/>trin. ca. 9. quod in uisione patris, &amp; filii, ac subinde
+            <lb ed="#V" n="121"/>spiritus sancti merces tota pmittitur
+            delecta<lb ed="#V" n="122" break="no"/>tionis, &amp; desiderii nostri, &amp; nihilominus lib. 1.
+            <lb ed="#V" n="123"/>de doctri. Chrittiana. c. 32. Hac, inquit, summa
+            <lb ed="#V" n="124"/>merces est ut Deo fruemur. Hoc secundum
+            te<lb ed="#V" n="125" break="no"/>stimonium affert pro se Scotus, sed discipuli S.
+            <lb ed="#V" n="126"/>Thomae obiiciunt aliud, &amp; glossant hoc, quod
+            <lb ed="#V" n="127"/>fit propositio causalis, nepe quod uisio sit
+            cau<lb ed="#V" n="128" break="no"/>sa fruitionis. Ista tamen controuersia inde
+            na<pb ed="#V" n="239-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>stitut, quod supponitur amorem esse
+            fruitio<lb ed="#V" n="2" break="no"/>nem. Augustinus uero plane loquitur de
+            ui<lb ed="#V" n="3" break="no"/>sione, &amp; fruitione quali sint idem. Quod illo
+            <lb ed="#V" n="4"/>bis citato loco lib. de mor. eccle. cap. 3.
+            contir<lb ed="#V" n="5" break="no"/>matur. Quid est aliud quod dicitur frui, quam
+            <lb ed="#V" n="6"/>praesto habere quod diligis. Non dicit quam
+            <lb ed="#V" n="7"/>diligere, sed quam habere. Vnde cum D. Thom.
+            <lb ed="#V" n="8"/>hic &amp; quaest. 5 depot. dei. citata concedat quod
+            <lb ed="#V" n="9"/>fruitio est ipsamet uisio, per quam uoluntas
+            <lb ed="#V" n="10"/>capit voluptatem, nunquam negasset
+            beatitudi<lb ed="#V" n="11" break="no"/>nem consistere in fruitione.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4371">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Ob idque 1. 2. q. 4. arti. 2. non confert uisionem
+            <lb ed="#V" n="13"/>cum fruitione, sed cum delectatione,
+            interro<lb ed="#V" n="14" break="no"/>gans utra sit praestantior. Quam utique
+            quae<lb ed="#V" n="15" break="no"/>itionem Arist. 10. Ethico. insolutan reliquit,
+            <lb ed="#V" n="16"/>Apparet enim delectationem esse digniorem,
+            <lb ed="#V" n="17"/>eo quod est pertectro ipsius operationis. S. d
+            ta<lb ed="#V" n="18" break="no"/>men respondet. D Tho. operationem esse
+            per<lb ed="#V" n="19" break="no"/>fectionem, a que adeo uision?, eo quod totum
+            bo<lb ed="#V" n="20" break="no"/>num dele-rationis, in quo voluntas quietatur,
+            <lb ed="#V" n="21"/>est ipta operstio, prae stantius autem bonum
+            <lb ed="#V" n="22"/>est illud, in quo uolutas quier atur, quam
+            quie<lb ed="#V" n="23" break="no"/>tano ipsa quaest delectatio.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4401">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Acque hac est retponsio qua Aureolo fit
+            sa<lb ed="#V" n="25" break="no"/>tis, atque alus qui tenent bea itudmem
+            consiste<lb ed="#V" n="26" break="no"/>re in del-ctatione, delectatio quippe perficit
+            o<lb ed="#V" n="27" break="no"/>perationem, non quidem in gene: e causae etsi
+            <lb ed="#V" n="28"/>cientis, mo econuerso, sic operatio perficit
+            de<lb ed="#V" n="29" break="no"/>lectationem sed tanquam consequens &amp;
+            conco<lb ed="#V" n="30" break="no"/>m tans, uel tri decor perficit, hoc est, adornat
+            <lb ed="#V" n="31"/>&amp; decorat iuuentutem, cum tamen iuuentus sit
+            <lb ed="#V" n="32"/>pe fectior.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4424">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio Fruitio est duplex, quaedi
+            <lb ed="#V" n="34"/>in re, atque alter a in spe, iam enim
+            constitu<lb ed="#V" n="35" break="no"/>tamen est truitione non esse nisi ut limi finis, quem
+            <lb ed="#V" n="36"/>propter se ipsum diligimus, alioqui non esset
+            <lb ed="#V" n="37"/>de se sufficiens uoluntatem satrare &amp; explere.
+            <lb ed="#V" n="38"/>Qua utique' de causa, ut Augustinus lib. 83 quaestionum.
+            <lb ed="#V" n="39"/>q. j0. ait Omnis humana peruerto est fruendis
+            <lb ed="#V" n="40"/>uti uelle, atque utendis frui. Non ait, quod uelle sit
+            <lb ed="#V" n="41"/>fruitio, ut Scotus colligit, sed quod uelle frui ute
+            <lb ed="#V" n="42"/>dis est uoluntatis peruet sio. Est enim amare crea
+            <lb ed="#V" n="43"/>ruras propter se, ut auari uidentur amare
+            pe<lb ed="#V" n="44" break="no"/>cuntas, &amp; uoluptuosi uoluptates, quia amant
+            <lb ed="#V" n="45"/>illas siue ullo, aut termino, aut nodo, quasi
+            es<lb ed="#V" n="46" break="no"/>sent finis uitae. Atq. alia peruersio est uti truen
+            <lb ed="#V" n="47"/>dis, ut siquis Deum non propter ipsum, sed
+            p<lb ed="#V" n="48" break="no"/>pter aliud bonum diligeret, quod non protinus
+            <lb ed="#V" n="49"/>in Deum ipsum referret, igitur sicut in ordine
+            <lb ed="#V" n="50"/>temporalium rerum medicinis non fruimur,
+            <lb ed="#V" n="51"/>sed utimur, sanitate uero fruimur, quam
+            pro<lb ed="#V" n="52" break="no"/>pter se diligimus, &amp; propter ipsam medicinas,
+            <lb ed="#V" n="53"/>ita in ordine simpliciter rerum solo Deo fruendum
+            <lb ed="#V" n="54"/>est, &amp; creaturis utendum, quas propter ipsum, a quo
+            <lb ed="#V" n="55"/>eas recepimus, debemus diligere. Probatur
+            er<lb ed="#V" n="56" break="no"/>go conclusio. Frui, ut ait Augustinus est alicui
+            amo<lb ed="#V" n="57" break="no"/>re propter se inhaerere, hoc autem contingit,
+            <lb ed="#V" n="58"/>non solum dum res hanetur, sed dum lperatui.
+            Vn<lb ed="#V" n="59" break="no"/>de idem Aug. lib. 9 de trini. ca. ulti. appetitus in
+            <lb ed="#V" n="60"/>quit, inhiantis fit amor fraentis, ergo in spe etiam
+            <lb ed="#V" n="61"/>possumus Dei frui. Id quod Christus Matth. 5.
+            <lb ed="#V" n="62"/>edocet, dicens. Beati pauperes spiritu, quo.
+            <lb ed="#V" n="63"/>niam ipsorum est regnum caelorum, &amp;c. Vocat
+            <lb ed="#V" n="64"/>enim ibi paupeies beatos in spe, qui postea
+            fu<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>turi sunt in re. Et idem sentiendum de aliis
+            bes<lb ed="#V" n="66" break="no"/>titudinibus ibidem subiunctis, iuxta illud psal.
+            <lb ed="#V" n="67"/>29. Beatus uir cuius est nomen domini spes
+            <lb ed="#V" n="68"/>cius. Et ad Roma. 5 Gloriamur in spe
+            glori<lb ed="#V" n="69" break="no"/>eius. Et ca. 13 Spe gaudentes.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4510">
+            At uero fuitio illa
+            <lb ed="#V" n="70"/>in spe imperfecta est, &amp; illa duntaxat pe fecta,
+            <lb ed="#V" n="71"/>quae ut ait. 10. de trin. ca. 10. August. est uticum
+            <lb ed="#V" n="72"/>gaudio non adhuc spei, sed iam rei. Vtraque uero
+            <lb ed="#V" n="73"/>truitio solis creaturis rationalibus, nempe
+            ange<lb ed="#V" n="74" break="no"/>lis, &amp; hominibus proprie conuenit, quippe qui
+            <lb ed="#V" n="75"/>possunt media in finem referre, quod a brutis
+            <lb ed="#V" n="76"/>animantibus alienum est.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4528">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Ex his demum colligitur quinta conclusio.
+            <lb ed="#V" n="78"/>Beatitudo est intellectus cognitio speculatiuim
+            <lb ed="#V" n="79"/>pe se sufficiens, est enim Dei conteplatio, ut
+            <lb ed="#V" n="80"/>monstratum est In hoc enim seculo Philosophus,
+            <lb ed="#V" n="81"/>ut. 1. &amp; I0. Et hi. docuit, duas distinxit
+            soelcita<lb ed="#V" n="82" break="no"/>tes, practicam, scilicet, quae consistit in operatione
+            <lb ed="#V" n="83"/>secundum mortales uirtutes, &amp; speculatiuam quae
+            <lb ed="#V" n="84"/>contisticuin contemplatione lubit antiarium. Et
+            <lb ed="#V" n="85"/>Spec-hanc dixit esse digntorem, &amp; praestantiorem.
+            <lb ed="#V" n="86"/>Primo, quia est optimae potentiae &amp; optimi
+            ob<lb ed="#V" n="87" break="no"/>iecti. Licet inter incellig en ias, non expresserit
+            <lb ed="#V" n="88"/>Deum, qui est omnium summum. Secundo, quia
+            <lb ed="#V" n="89"/>quaeritui propter se, nam operatio uirtutum
+            mo<lb ed="#V" n="90" break="no"/>ralium crebertime posita eit in ope egenis
+            fe<lb ed="#V" n="91" break="no"/>renda. Tertio, quia per ipsam commuuicamus
+            <lb ed="#V" n="92"/>Deo, eique assimil amur.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4566">
+            At uero uisio Der quam
+            <lb ed="#V" n="93"/>Aristoteles non agnouit, simpliciter est con.
+            <lb ed="#V" n="94"/>templatio speculatiua, quia nullatenus circa
+            mo<lb ed="#V" n="95" break="no"/>res uersatur, imo per ipsus iam exactos
+            compara<lb ed="#V" n="96" break="no"/>tur. Tametsi, quia per illam actionem elicius
+            <lb ed="#V" n="97"/>d rigiturque amor in Deum, quo omnes beatae
+            <lb ed="#V" n="98"/>uolutats affectus componuntur, dici quadam
+            <lb ed="#V" n="99"/>modo poteit practica. Quod autem tit
+            sutn<lb ed="#V" n="100" break="no"/>cientissimum bonum, simili ratione sit notum.
+            <lb ed="#V" n="101"/>Ad utranque enimn huius uitae beatitudinem
+            cor<lb ed="#V" n="102" break="no"/>pus requiritur, at perinde bona eius ualetudo,
+            <lb ed="#V" n="103"/>&amp; habitudo, atque adeo mn etus subsidium
+            requi<lb ed="#V" n="104" break="no"/>runtur extertora bona, ac subinde amicis, non
+            <lb ed="#V" n="105"/>qui aus indigeat, sed apud quos foelix sua
+            be<lb ed="#V" n="106" break="no"/>netcia collocet. Quamuis plus sit indigui
+            foe<lb ed="#V" n="107" break="no"/>lcitas actrua, quam cont emplatiua.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4601">
+            At uero
+            beati<lb ed="#V" n="108" break="no"/>tudo patriae corporibus ex necessitate non
+            in<lb ed="#V" n="109" break="no"/>diget ut suj ra diximus, cum uisio illa non per
+            ab<lb ed="#V" n="110" break="no"/>stractione a phantasmatibus corporalis
+            pro<lb ed="#V" n="111" break="no"/>ducatur, requiritur tamen corporum
+            resum<lb ed="#V" n="112" break="no"/>per ionem tanquam accidens, ueluti pulchritu.
+            <lb ed="#V" n="113"/>«o aduenit iuuetuti. Illam uero corporum
+            <lb ed="#V" n="114"/>resumptionem cum optima corrum
+            valetudi<lb ed="#V" n="115" break="no"/>ne, &amp; pulch itudine, &amp; ornamento, uisio in se
+            <lb ed="#V" n="116"/>ipta quodammmodo continet, quoniam
+            ratio<lb ed="#V" n="117" break="no"/>ne illius status Deus re suscitabit corpora
+            no<lb ed="#V" n="118" break="no"/>itra.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4627">
+            At uero externorum bonorum ad
+            co<lb ed="#V" n="119" break="no"/>rum corporum perpet uitalem, nequaquam.
+            <lb ed="#V" n="120"/>Amicos aute habet eadem foelicitate fruentes,
+            <lb ed="#V" n="121"/>atque ista ratione uisio il a beata &amp; beans
+            statu<lb ed="#V" n="122" break="no"/>est omnium bonorum aggre gatione perfectus,
+            <lb ed="#V" n="123"/>perque illam adeo unicam beatus habet quicquid
+            <lb ed="#V" n="124"/>vult, &amp; per eandem nihil male uult, nam inde
+            <lb ed="#V" n="125"/>deriuatur in voluntatem amor, qui summa est
+            <lb ed="#V" n="126"/>eius rectitudo, &amp; delectatio que est omnium
+            <lb ed="#V" n="127"/>desi de iorum expletio, acque adeo summa
+            re<lb ed="#V" n="128" break="no"/>quies. Et per hoc illis respondetur qui
+            soeli<pb ed="#V" n="240-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>citatem in aggregato visionis, &amp;
+            contemplatio<lb ed="#V" n="2" break="no"/>nis collocant. Conceditur enim, quod si videns
+            <lb ed="#V" n="3"/>Deum per absolutam Dei omnipotentiam
+            ip<lb ed="#V" n="4" break="no"/>sum non amaret, aut eius visione non
+            oblecia<lb ed="#V" n="5" break="no"/>retuz, non esset beatus, sed tamen ex natura rei
+            <lb ed="#V" n="6"/>&amp; uisione fluunt, &amp; amor firmus, &amp; delectatio
+            <lb ed="#V" n="7"/>plena, &amp; ideo quia uisio uirtute continet
+            reli<lb ed="#V" n="8" break="no"/>qua, ipsa est bonorum omnium eggregatio,
+            at<lb ed="#V" n="9" break="no"/>que adeo vera beatitudo.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4673">
+            <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Primum igitur argumentum satis solutum
+            <lb ed="#V" n="11"/>est, ubi explicuimus quemadmodum truitio sit
+            <lb ed="#V" n="12"/>quodammodo ipsa visio, quia est actio per quam
+            <lb ed="#V" n="13"/>percipitur voluptas &amp; delectatio. Quamuis
+            re<lb ed="#V" n="14" break="no"/>cipiatur in uoluntate, tanquam motus hoc est
+            <lb ed="#V" n="15"/>passio uel affectio eius.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4691">
+            Ad secundum
+            responde<lb ed="#V" n="16" break="no"/>tur, quod cum sola uoluntas fit appetitus
+            ra<lb ed="#V" n="17" break="no"/>tionalis, per illam appetit homo &amp; anima
+            sepa<lb ed="#V" n="18" break="no"/>rata omnia sua bona, ac proinde omnes fines
+            <lb ed="#V" n="19"/>aliarum potentiarum comprehenduntur &amp;
+            con<lb ed="#V" n="20" break="no"/>tinentur sub obiecto uoluntatis, quae appetit
+            <lb ed="#V" n="21"/>intelligere, audire &amp; uidere &amp;c. Ob idque
+            om<lb ed="#V" n="22" break="no"/>nes potentias ad eosdem fines consequendos
+            <lb ed="#V" n="23"/>mouet. Et quo sequitur uisionem ipsam esse
+            o<lb ed="#V" n="24" break="no"/>biectum &amp; finem uoluntatis, quare ipsam est
+            <lb ed="#V" n="25"/>quae consequitur finem, quoties quaelibet
+            alia<lb ed="#V" n="26" break="no"/>rum potentiarum suum proprium attingit,
+            uer<lb ed="#V" n="27" break="no"/>ba sunt in forma. S. Tho. Quibus idcirco docet
+            <lb ed="#V" n="28"/>voluntatem, per uisionem intellectus consequi
+            <lb ed="#V" n="29"/>suum ultimum finem.
+          </p>
+          <p xml:id="ddsliv-b3smsn-d1e4724">
+            <lb ed="#V" n="30"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique ipse respondet, quod in
+            <lb ed="#V" n="31"/>delectatione sunt duo, scilicet perceptio
+            conue<lb ed="#V" n="32" break="no"/>nientis boni, nempe finis, &amp; haec pertinet ad
+            <lb ed="#V" n="33"/>apprehensiuam potentia, at que adeo ad
+            intel<lb ed="#V" n="34" break="no"/>lectum in delectatione, caelesti, &amp;
+            complacen<lb ed="#V" n="35" break="no"/>tia erus quod offertur, ut conueniens. Et haec
+            <lb ed="#V" n="36"/>pertinet ad appetitiuam poten iam, ubi ratio
+            <lb ed="#V" n="37"/>delectationis completur, quia illa delectatio
+            <lb ed="#V" n="38"/>est motus (ut diximus ]hoc est passio uel
+            affe<lb ed="#V" n="39" break="no"/>ctus eius.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

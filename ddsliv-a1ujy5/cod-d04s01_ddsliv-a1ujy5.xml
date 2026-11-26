@@ -1,0 +1,370 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 1, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 1, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="A3r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a1ujy5"><!-- l4d1prae -->
+        <head xml:id="ddsliv-a1ujy5-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a1ujy5-d1e103">
+          <pb ed="#V" n="A3r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE SACRAMENI
+          <lb ed="#V" n="2"/>IN GENERE,
+          <lb ed="#V" n="3"/>DISTINCTIO PRIMA.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e116">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> CVM quartus hic
+          <lb ed="#V" n="5"/>sententiarum
+          li<lb ed="#V" n="6" break="no"/>ber de
+          ecclesiasti<lb ed="#V" n="7" break="no"/>cis sacramentis
+          de<lb ed="#V" n="8" break="no"/>finiendis, adiecta
+          <lb ed="#V" n="9"/>beatitudinis contemplatione,
+          <lb ed="#V" n="10"/>sit institutus, ratio docendi
+          po<lb ed="#V" n="11" break="no"/>stulat, vt ab eisdem in genere
+          <lb ed="#V" n="12"/>praelibandis exordiamur.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e141">
+          Quo<lb ed="#V" n="13" break="no"/>circa de sex: nempe, de eorum
+          <lb ed="#V" n="14"/>quidditate, necessitate,
+          effe<lb ed="#V" n="15" break="no"/>ctibus, tam de principali, qui
+          <lb ed="#V" n="16"/>est gratia, quam de altero, qui
+          <lb ed="#V" n="17"/>est character, de causa
+          deni<lb ed="#V" n="18" break="no"/>que eorum, ac numero,
+          prae<lb ed="#V" n="19" break="no"/>senti distinctione nobis
+          prae<lb ed="#V" n="20" break="no"/>fandum est. Igitur si ex multis
+          <lb ed="#V" n="21"/>vocis significatis, vnicum,
+          <lb ed="#V" n="22"/>quod ad rem pertinet,
+          vsurpe<lb ed="#V" n="23" break="no"/>mus, Sacramentum (vt ex
+          ver<lb ed="#V" n="24" break="no"/>bis August. 10. de ciuitate Dei
+          <lb ed="#V" n="25"/>colligitur) est sacrae rei signum,
+          <lb ed="#V" n="26"/>seu muisibilis gratiae visibilis
+          <lb ed="#V" n="27"/>forma. Est enim signum 2. de
+          <lb ed="#V" n="28"/>doctr. Christia. eodem
+          autho<lb ed="#V" n="29" break="no"/>re, res praeter speciem, quam
+          <lb ed="#V" n="30"/>ingerit sensibus, aliud aliquid
+          <lb ed="#V" n="31"/>ex se faciens in cogitationem
+          <lb ed="#V" n="32"/>venire. Lotio nanque
+          sacra<lb ed="#V" n="33" break="no"/>mentalis, qua minister sub
+          cer<lb ed="#V" n="34" break="no"/>ta verborum forma corpus
+          fo<lb ed="#V" n="35" break="no"/>ris intingit, latentem animae
+          <cb ed="#V" n="c"/>
+          <lb ed="#V" n="36"/>ablutionem, quae fit a culpa
+          <lb ed="#V" n="37"/>per gratiam, designat,
+          secun<lb ed="#V" n="38" break="no"/>dum illud eiusdem August.
+          <lb ed="#V" n="39"/>tracta. super Ioan. 80. Detrahe
+          <lb ed="#V" n="40"/>verbum, &amp; quid est aqua, nisi
+          <lb ed="#V" n="41"/>aqua? Accedit verbum ad
+          ele<lb ed="#V" n="42" break="no"/>mentum, &amp; fit sacramentum.
+          <lb ed="#V" n="43"/>Sacramenta ergo, vt in
+          Con<lb ed="#V" n="44" break="no"/>cilio Florentino expositum
+          no<lb ed="#V" n="45" break="no"/>bis est, tribus perficiuntur:
+          vi<lb ed="#V" n="46" break="no"/>delicet, rebus tanquam
+          ma<lb ed="#V" n="47" break="no"/>teria, verbis tanquam forma,
+          <lb ed="#V" n="48"/>&amp; persona ministri
+          conferen<lb ed="#V" n="49" break="no"/>tis sacramentum cum intentione
+          <lb ed="#V" n="50"/>faciendi, quod facit ecclesia.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e228">
+          <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Eorum autem, vt
+          venerabi<lb ed="#V" n="52" break="no"/>lis Hugo. lib. 1. par. 9. de
+          sacra<lb ed="#V" n="53" break="no"/>mentis author est, trina fuit
+          <lb ed="#V" n="54"/>necessitas: scilicet, eruditio,
+          <lb ed="#V" n="55"/>humiliatio, &amp; exercitatio
+          no<lb ed="#V" n="56" break="no"/>stra. Nam cum prouidentia
+          <lb ed="#V" n="57"/>diuina sit, vnicuique rei iuxta
+          <lb ed="#V" n="58"/>suam naturam, &amp; ingenium
+          <lb ed="#V" n="59"/>suauiter prospicere: &amp;
+          intelle<lb ed="#V" n="60" break="no"/>ctus noster suapte natura
+          sen<lb ed="#V" n="61" break="no"/>suum adminiculo vtatur,
+          con<lb ed="#V" n="62" break="no"/>gruens fuit, vt per haec
+          visibi<lb ed="#V" n="63" break="no"/>lia signa de latentibus
+          myste<lb ed="#V" n="64" break="no"/>rijs diuinitus erudiremur.
+          <lb ed="#V" n="65"/>Mox quoniam in morbum
+          <lb ed="#V" n="66"/>inde collapsi sumus, quod mundi
+          <lb ed="#V" n="67"/>nos elementis, relicto Deo,
+          <pb ed="#V" n="A3v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>subiecimus, id nobis
+          antido<lb ed="#V" n="2" break="no"/>tum congruebat, vt
+          sensibili<lb ed="#V" n="3" break="no"/>bus quoque elementis
+          impe<lb ed="#V" n="4" break="no"/>rio Dei subiecti, nostram
+          edo<lb ed="#V" n="5" break="no"/>maremus superbiam. Ac
+          de<lb ed="#V" n="6" break="no"/>mum, quia Christiana religio
+          <lb ed="#V" n="7"/>ociosa esse non debuit,
+          eius<lb ed="#V" n="8" break="no"/>modi sacramentorum
+          caere<lb ed="#V" n="9" break="no"/>monijs nos decuit exercitari.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e293">
+          <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="pilcrow"/> ¶ Sunt ergo sacramentorum
+          <lb ed="#V" n="11"/>noue legis effectus duo. Prior,
+          <lb ed="#V" n="12"/>idemque potissimus, gratia
+          iu<lb ed="#V" n="13" break="no"/>stificans, secundum verbum
+          <lb ed="#V" n="14"/>Apost. ad Ephe. 5. Christus
+          di<lb ed="#V" n="15" break="no"/>lexit ecclesiam, &amp; seipsum
+          tra<lb ed="#V" n="16" break="no"/>didit pro ea, vt ipsam
+          sanctifi<lb ed="#V" n="17" break="no"/>caret, mundans cam lauacro
+          <lb ed="#V" n="18"/>aquae in verbo vitae. Cui eo.
+          tra<lb ed="#V" n="19" break="no"/>ctat. super Ioan. August.
+          allu<lb ed="#V" n="20" break="no"/>dens. Vnde, inquit, ista tanta
+          <lb ed="#V" n="21"/>virtus aquae, vt corpus tangat,
+          <lb ed="#V" n="22"/>t&amp; cor abluat, nisi faciente
+          ver<lb ed="#V" n="23" break="no"/>bo? Non quia dicitur, sed quia
+          <lb ed="#V" n="24"/>creditur: nam &amp; in ipso
+          ver<lb ed="#V" n="25" break="no"/>bo aliud est sonus transiens,
+          <lb ed="#V" n="26"/>aliud virtus manens. Et in
+          epi<lb ed="#V" n="27" break="no"/>sto. 23. ad Bonifacium, super
+          il<lb ed="#V" n="28" break="no"/>lud Ioan3. Nisnquis renatus
+          <lb ed="#V" n="29"/>i fuerit ex aqua, &amp; spiritu
+          san<lb ed="#V" n="30" break="no"/>cto, &amp;c. Sicuti spiritus, inquit,
+          <lb ed="#V" n="31"/>sanctus, &amp; sic &amp; ipsa aqua
+          no<lb ed="#V" n="32" break="no"/>strae regeneratioms est causa.
+          <lb ed="#V" n="33"/>Et de eucharistia ait Christus.
+          <lb ed="#V" n="34"/>Ioan. 6. Qui manducat meam
+          <lb ed="#V" n="35"/>carnem, &amp; bibit meum
+          sangui<lb ed="#V" n="36" break="no"/>nem habet vitam eternam. Et
+          <lb ed="#V" n="37"/>ne in ambiguomancret, sacra
+          <lb ed="#V" n="38"/>nentum ipsum esse causam
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="39"/>eiusdem aeternae vitae subdit.
+          <lb ed="#V" n="40"/>Caro mea vere est cibus, &amp;
+          san<lb ed="#V" n="41" break="no"/>guis meus vere est potus. Hoc
+          <lb ed="#V" n="42"/>ergo sacramenta nostra illis
+          an<lb ed="#V" n="43" break="no"/>tiquorum praestant, vt
+          Conci<lb ed="#V" n="44" break="no"/>lium idem Florentinum nos
+          <lb ed="#V" n="45"/>docuit, quod cum illa, vt ait
+          <lb ed="#V" n="46"/>ad Galat. Pau. infirma essent,
+          <lb ed="#V" n="47"/>egenaque elementa,
+          inquina<lb ed="#V" n="48" break="no"/>tos (vt ait ad Hebr. 1o.)
+          sancti<lb ed="#V" n="49" break="no"/>ficabant ad emundationem car-]
+          <lb ed="#V" n="50"/>nis non animae.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e388">
+          Quocirca non
+          <lb ed="#V" n="51"/>nisi vt signa futurae Christiang
+          <lb ed="#V" n="52"/>veritatis instituebantur: nostra
+          <lb ed="#V" n="53"/>vero, vt quae ex Christi latere
+          <lb ed="#V" n="54"/>pendentis in cruce
+          promana<lb ed="#V" n="55" break="no"/>runt, virtutem habent eiusdem
+          <lb ed="#V" n="56"/>conferendae gratiae, quam
+          signi<lb ed="#V" n="57" break="no"/>ficant. Nam lex, inquit, Io. per.
+          <lb ed="#V" n="58"/>Moysen data est, gratia &amp;
+          veri<lb ed="#V" n="59" break="no"/>tas per Iesum Christum facta est.
+          <lb ed="#V" n="60"/>q Neque vero sacramenta
+          eud<lb ed="#V" n="61" break="no"/>gelica tantum gratiae efficacia
+          <lb ed="#V" n="62"/>sunt, verum &amp; tria eortim
+          al<lb ed="#V" n="63" break="no"/>terum habent effectum, qui est
+          <lb ed="#V" n="64"/>character. Ait quippe. 2. Cor.
+          <lb ed="#V" n="65"/>L. Apost. Qui vnxit nos Deus
+          <lb ed="#V" n="66"/>est, &amp; qui signauit nos, &amp;
+          de<lb ed="#V" n="67" break="no"/>dit pignus spiritus in
+          cordi<lb ed="#V" n="68" break="no"/>bus nostris. Signare autem
+          cha<lb ed="#V" n="69" break="no"/>racteris munus est, vnde
+          Au<lb ed="#V" n="70" break="no"/>gust. lib. 2. contra
+          Parmenia<lb ed="#V" n="71" break="no"/>num de saecularis militis
+          cha<lb ed="#V" n="72" break="no"/>ractere loquens. An minus
+          for<lb ed="#V" n="73" break="no"/>te, inquit, hoerent sacramenta
+          <lb ed="#V" n="74"/>Christiana, quam corporalis
+          <lb ed="#V" n="75"/>haec nota? (scilicet, qua miles
+          <lb ed="#V" n="76"/>insignitur.) Est autem
+          chara<pb ed="#V" n="A4r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cter, tum facultas aliquid
+          sa<lb ed="#V" n="2" break="no"/>crum suscipiendi, aut agendi,
+          <lb ed="#V" n="3"/>tum subinde distinctiuum
+          si<lb ed="#V" n="4" break="no"/>gnaculum. Baptismi nanque
+          <lb ed="#V" n="5"/>charactere ad reliqua
+          sacramen<lb ed="#V" n="6" break="no"/>ta Christi suscipienda
+          adorna<lb ed="#V" n="7" break="no"/>mur, quo perinde, ceu eius
+          <lb ed="#V" n="8"/>grex, a reliquis orbis gentibus
+          <lb ed="#V" n="9"/>seiungimur. Character vero
+          <lb ed="#V" n="10"/>confirmationis est, quo velut
+          <lb ed="#V" n="11"/>pugiles eiusdem Christi ad eius
+          <lb ed="#V" n="12"/>fidem publicitus
+          propugnan<lb ed="#V" n="13" break="no"/>dam insignimur: atque adeo a
+          <lb ed="#V" n="14"/>caeteris nuperrime baptizatis,
+          <lb ed="#V" n="15"/>qui sunt (vt ait Petrus) sicut
+          <lb ed="#V" n="16"/>modo geniti infantes,
+          digno<lb ed="#V" n="17" break="no"/>scimur. Sed &amp; ministri
+          sacra<lb ed="#V" n="18" break="no"/>mentorum characterem
+          ordi<lb ed="#V" n="19" break="no"/>nis, qui facultas est ea
+          admini<lb ed="#V" n="20" break="no"/>strandi, suscipiunt, quo
+          subin<lb ed="#V" n="21" break="no"/>de reliquo orthodoxorum coe
+          <lb ed="#V" n="22"/>tui antecellunt. Meritissimo
+          <lb ed="#V" n="23"/>ergo Concilium Florentinum
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e499">
+          <lb ed="#V" n="24"/>tria haec sacramenta nos cum
+          <lb ed="#V" n="25"/>Armenis adnuit characterem
+          <lb ed="#V" n="26"/>imprimere.
+          <lb ed="#V" n="27"/>Sed &amp; sacramentorum
+          cau<lb ed="#V" n="28" break="no"/>sa primaria. Deus ipse fuit, qui
+          <lb ed="#V" n="29"/>&amp; iuxta nostram naturam haec
+          <lb ed="#V" n="30"/>nobis subsidia contulit, &amp; per
+          <lb ed="#V" n="31"/>ipsa intime, ceu principalis
+          <lb ed="#V" n="32"/>causa, sua natiua authoritate
+          <lb ed="#V" n="33"/>gratiam infundit, iuxta illud
+          <lb ed="#V" n="34"/>ad Rom. 8. Deus est, qui
+          iusti<lb ed="#V" n="35" break="no"/>ficat.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e528">
+          Caeterum &amp; ministri
+          se<lb ed="#V" n="36" break="no"/>cundum ipsum, eorum
+          admi<lb ed="#V" n="37" break="no"/>nistratione fungentes, causa
+          <lb ed="#V" n="38"/>eiusdem gratiae
+          instrumenta<cb ed="#V" n="b"/><lb ed="#V" n="39" break="no"/>lis existunt.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e540">
+          At vero Christus,
+          <lb ed="#V" n="40"/>cui ea ratione, qua rex est
+          re<lb ed="#V" n="41" break="no"/>gni coelorum, data est (ipso
+          fa<lb ed="#V" n="42" break="no"/>tente) omnis potestas in caelo
+          <lb ed="#V" n="43"/>&amp; in terra, quenadmodum
+          in<lb ed="#V" n="44" break="no"/>quantum Deus diuinam
+          ha<lb ed="#V" n="45" break="no"/>buit in sacramentis
+          authorita<lb ed="#V" n="46" break="no"/>tem, &amp; sic &amp; inquantum
+          ho<lb ed="#V" n="47" break="no"/>mo excellentiae potestatem:
+          <lb ed="#V" n="48"/>nempe, vt cuius virtus
+          opera<lb ed="#V" n="49" break="no"/>tur in sacramentis, eius
+          nomi<lb ed="#V" n="50" break="no"/>ne eadem sanctificentur: &amp;quia
+          <lb ed="#V" n="51"/>ea solus instituit, eorum
+          va<lb ed="#V" n="52" break="no"/>leat effectus absque ipsis
+          elar<lb ed="#V" n="53" break="no"/>giri. Ipse ergo est, qui per
+          mi<lb ed="#V" n="54" break="no"/>nistros suos sacramenta
+          dispe<lb ed="#V" n="55" break="no"/>sat, secundum oraculum
+          il<lb ed="#V" n="56" break="no"/>lud, quod Baptistae caelitus
+          af<lb ed="#V" n="57" break="no"/>fulsit. Super quem videris
+          spi<lb ed="#V" n="58" break="no"/>ritum descendentem, &amp;
+          ma<lb ed="#V" n="59" break="no"/>nentem super eum, hic est,
+          <lb ed="#V" n="60"/>qui baptizat in spiritu sancto.
+          <lb ed="#V" n="61"/>Illam autem excellentiae
+          pote<lb ed="#V" n="62" break="no"/>statem (ait super eundem
+          lo<lb ed="#V" n="63" break="no"/>cum August.) potuit quidem,
+          <lb ed="#V" n="64"/>si vellet, in seruum aliquem
+          <lb ed="#V" n="65"/>transferre, noluit tamen,
+          ne<lb ed="#V" n="66" break="no"/>quis in seruo spem collocaret.
+          <lb ed="#V" n="67"/>Conttilit tamen ministerium,
+          <lb ed="#V" n="68"/>inquit, in bonos, &amp; in malos.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e605">
+          <lb ed="#V" n="69"/>Quare siue paganus sit qui
+          ba<lb ed="#V" n="70" break="no"/>ptizat, (vti ait Isido.) siue
+          lu<lb ed="#V" n="71" break="no"/>daeus, (vt ait Nicolaus) siue
+          he<lb ed="#V" n="72" break="no"/>reticus, siue denique probus,
+          <lb ed="#V" n="73"/>siue improbus, sacramentum
+          <lb ed="#V" n="74"/>non inde mutatur. Nam, vt
+          <lb ed="#V" n="75"/>ait ibidem August. Baptismus
+          <lb ed="#V" n="76"/>est, qualis ille, in cuius potesta
+          <pb ed="#V" n="A4v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>te datur, non qualis ille, per
+          <lb ed="#V" n="2"/>cuius ministerium datur.
+          Vn<lb ed="#V" n="3" break="no"/>de contra Cresconium. libr. 3.
+          <lb ed="#V" n="4"/>cum sit inter ministros alius
+          <lb ed="#V" n="5"/>alio melior, non est melior
+          ba<lb ed="#V" n="6" break="no"/>ptismus, qui per meliorem
+          da<lb ed="#V" n="7" break="no"/>tur, &amp; nullo modo est malus,
+          <lb ed="#V" n="8"/>qui per malum datur, quando
+          <lb ed="#V" n="9"/>idem baptismus datur. Quia
+          <lb ed="#V" n="10"/>baptisma non est ministrorum,
+          <lb ed="#V" n="11"/>sed eius, (nempe Christi) de
+          <lb ed="#V" n="12"/>quo ait loan. ipse est, qui
+          ba<lb ed="#V" n="13" break="no"/>ptizat in spiritu sancto.
+          <lb ed="#V" n="14"/>Numerus denique
+          sacramen<lb ed="#V" n="15" break="no"/>torum (vt in eodem Concilio
+          <lb ed="#V" n="16"/>Florentino decernitur)
+          septe<lb ed="#V" n="17" break="no"/>narius est. Quorum, &amp; si
+          per<lb ed="#V" n="18" break="no"/>fectionis ordine Eucharistia,
+          <lb ed="#V" n="19"/>quae Christi corpus &amp;
+          sangui<lb ed="#V" n="20" break="no"/>nem in se continet, omnium
+          <lb ed="#V" n="21"/>sit praestantissimum,
+          genera<lb ed="#V" n="22" break="no"/>tionis vero talis nectitur
+          or<lb ed="#V" n="23" break="no"/>do. Baptismus, quo in
+          Chri<lb ed="#V" n="24" break="no"/>sto renascimur. Confirmatio,
+          <lb ed="#V" n="25"/>qua in eius gratia
+          irrobora<lb ed="#V" n="26" break="no"/>mur. Eucharistia, qua
+          spiritua<lb ed="#V" n="27" break="no"/>liter reficimur, ac nutrimur.
+          <lb ed="#V" n="28"/>Poenitentia, qua sanamur.
+          Ex<lb ed="#V" n="29" break="no"/>trema vnctio, qua
+          perpurga<cb ed="#V" n="b"/><lb ed="#V" n="30" break="no"/>mur &amp; confouemur. Ordo,
+          <lb ed="#V" n="31"/>quo ad publica
+          sacramento<lb ed="#V" n="32" break="no"/>rum ministeria instituimur.
+        </p>
+        <p xml:id="ddsliv-a1ujy5-d1e701">
+          <lb ed="#V" n="33"/>Ac demum coniugium, quo
+          <lb ed="#V" n="34"/>ad idoneam nostri generis
+          pro<lb ed="#V" n="35" break="no"/>pagationem, sexus alter alteri
+          <lb ed="#V" n="36"/>copulatur. Horum autem tria
+          <lb ed="#V" n="37"/>sunt simpliciter necessaria,
+          ta<lb ed="#V" n="38" break="no"/>metsi paulo differenter.
+          Ba<lb ed="#V" n="39" break="no"/>ptismus siquidem per se
+          sim<lb ed="#V" n="40" break="no"/>pliciter, &amp; absolute singulis
+          <lb ed="#V" n="41"/>personis, iuxta illud, Nisi quis
+          <lb ed="#V" n="42"/>renatus fuerit ex aqua, &amp;
+          spi<lb ed="#V" n="43" break="no"/>ritu sancto non potest
+          introi<lb ed="#V" n="44" break="no"/>re in regnum Dei.
+          Poeniten<lb ed="#V" n="45" break="no"/>tia vero per accidens illis, qui
+          <lb ed="#V" n="46"/>in mortale crimen fuerint pro
+          <lb ed="#V" n="47"/>lapsi, iuxta illud Luc. 13. Nisi
+          <lb ed="#V" n="48"/>poenitentiam habueritis,
+          om<lb ed="#V" n="49" break="no"/>nes simul peribitis. Sed ordo
+          <lb ed="#V" n="50"/>necessarius est, non quidem
+          <lb ed="#V" n="51"/>singulis, attamen ecclesiae.
+          Re<lb ed="#V" n="52" break="no"/>liqua quatuor sunt secundum
+          <lb ed="#V" n="53"/>quid necessaria ad
+          commodi<lb ed="#V" n="54" break="no"/>tatem Christianae vitae. Tametsi
+          <lb ed="#V" n="55"/>matrimonium quatenus
+          offi<lb ed="#V" n="56" break="no"/>cium naturae, necessarium si
+          <lb ed="#V" n="57"/>etiam reipublica
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

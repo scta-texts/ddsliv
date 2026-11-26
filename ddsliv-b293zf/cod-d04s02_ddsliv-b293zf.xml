@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 30, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 30, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="71-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b293zf"><!-- l4d30prae -->
+        <head xml:id="ddsliv-b293zf-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b293zf-d1e103">
+          <lb ed="#V" n="99"/>DE ERRORE, DEQVE
+          <lb ed="#V" n="100"/>nuptiis beatissimae
+          uir<lb ed="#V" n="101" break="no"/>ginis.
+          <lb ed="#V" n="102"/>DISTINCTIO. -XXX.
+        </p>
+        <p xml:id="ddsliv-b293zf-d1e114">
+          <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="initial"/> Vemadmodum metus, sic
+          <lb ed="#V" n="104"/>&amp; error libertatem
+          uolun<lb ed="#V" n="105" break="no"/>tatis auersatur. Ob idque
+          <lb ed="#V" n="106"/>ille, qui substantiae
+          matri<lb ed="#V" n="107" break="no"/>monii est aduersus, illud
+          <lb ed="#V" n="108"/>uitiat, ut pote error aut
+          <lb ed="#V" n="109"/>personae aut conditionis seruilis. Qui
+          <lb ed="#V" n="110"/>enim arbitratus sibi Mariam copulare,
+          <lb ed="#V" n="111"/>seductus se Annae coniunxit, quia in An
+          <lb ed="#V" n="112"/>nam minime consensit, nullum contraxit
+          matri<lb ed="#V" n="113" break="no"/>monium. Iacob enim per concubitum cum
+          <lb ed="#V" n="114"/>Lya, quam arbitrabatur esse Rachelem,
+          <lb ed="#V" n="115"/>nisi postmodum in Lyam denuo consensisset
+          <lb ed="#V" n="116"/>nullum utique matrimonium
+          contraxis<lb ed="#V" n="117" break="no"/>let. Neq uero liber homo, qui contra
+          hem<pb ed="#V" n="72-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>cum ancilla, quam putabat esse liberam
+          <lb ed="#V" n="2"/>lege se coniugii obligauit eo quod ut
+          pe<lb ed="#V" n="3" break="no"/>sonae, sic &amp; earum libera conditio ad
+          es<lb ed="#V" n="4" break="no"/>sentiam matrimonii attineat, quippe quo
+          <lb ed="#V" n="5"/>inuicem sibi cohabitare seruireque, &amp; u
+          <lb ed="#V" n="6"/>ait Paulus mutuo placere obstringuntur,
+          <lb ed="#V" n="7"/>quibus persoluendis officiis seruitus illius
+          <lb ed="#V" n="8"/>qui sui iuris non est, e diametro
+          aduer<lb ed="#V" n="9" break="no"/>satur.
+        </p>
+        <p xml:id="ddsliv-b293zf-d1e172">
+          <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Error autem seu qualitatis seu
+          fortu<lb ed="#V" n="11" break="no"/>nae, ut pote quae ad essentiam matrimonii
+          <lb ed="#V" n="12"/>minime spectant, eius uinculum
+          nequa<lb ed="#V" n="13" break="no"/>quam tollit. Sic nos sancti patres sacris
+          <lb ed="#V" n="14"/>canonibus. 29. causa, instructos curarunt.
+          <lb ed="#V" n="15"/>Ad haec demum, ut inter causa nuptiarum
+          <lb ed="#V" n="16"/>de fine etiam hoc uerbum dicamus,
+          du<lb ed="#V" n="17" break="no"/>plex huiusmodi finis est. Vaus scilicet aut
+          <lb ed="#V" n="18"/>duo ipsi sacramento per se innati, ut
+          gene<lb ed="#V" n="19" break="no"/>ratio iuxta illud Gen. 1. Crescite &amp;
+          mul<lb ed="#V" n="20" break="no"/>tiplicamini, &amp; remedium temperandae
+          li<lb ed="#V" n="21" break="no"/>bidinis iuxta illud Pauli, Propter
+          forni<lb ed="#V" n="22" break="no"/>cationem unusquisque habeat uxorem
+          <lb ed="#V" n="23"/>suam, qui quidem fine, ceu a Deo ipso
+          sa<lb ed="#V" n="24" break="no"/>cramenti institutore profecti semper
+          bo<lb ed="#V" n="25" break="no"/>ni sunt. Alii uero sunt accidentaria
+          uolun<lb ed="#V" n="26" break="no"/>tate contrahentium demanantes, qui si
+          ci<lb ed="#V" n="27" break="no"/>tra culpae turpitudinem adhaerescant,
+          ne<lb ed="#V" n="28" break="no"/>que actionem uitiant, neque sacramentum,
+          <lb ed="#V" n="29"/>ut dum Iacob Rachelis pulchritudine al
+          <lb ed="#V" n="30"/>lectus illam sibi in uxorem optauit.
+          Quin<lb ed="#V" n="31" break="no"/>imo possunt &amp; honestissimi esse, ut pacis
+          <lb ed="#V" n="32"/>amicitia runque reconciliatio. Si uero ui.
+          <lb ed="#V" n="33"/>tium prae se serant, ut qui ob turpes
+          cau<lb ed="#V" n="34" break="no"/>sas matrimonialia foedera componunt,
+          <lb ed="#V" n="35"/>fic actionem deturpat, ut tamen non ideo
+          <lb ed="#V" n="36"/>sacramentum ipsum, quatenus Dei munus
+          <lb ed="#V" n="37"/>est, ullo pacto sordescat, Imo uero
+          quo<lb ed="#V" n="38" break="no"/>cunque fine matrimonium fiat,
+          dummo<lb ed="#V" n="39" break="no"/>do intentio Christi &amp; ecclesiae seruetur,
+          <lb ed="#V" n="40"/>ualidum est solidum.
+        </p>
+        <p xml:id="ddsliv-b293zf-d1e243">
+          <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Quo autem tractatus hic causarum,
+          <lb ed="#V" n="42"/>quibus matrimonium coniungitur, pro
+          <lb ed="#V" n="43"/>dignitate concludatur, addamus oportet
+          <lb ed="#V" n="44"/>de Mariae &amp; Ioseph coniugio. Ambos, ut
+          <lb ed="#V" n="45"/>contra Faustum autor est August quantum
+          <lb ed="#V" n="46"/>credi potest, apud se disposuisse
+          uirginita<lb ed="#V" n="47" break="no"/>tem seruare, nisi Deus aliter iuberet, quam
+          <lb ed="#V" n="48"/>tamen uoluntatem in consensu
+          matrimo<lb ed="#V" n="49" break="no"/>niali minime expresserunt. Id quod in li.
+          <lb ed="#V" n="50"/>de nuptiis &amp; concupiscentia de beata
+          uir<lb ed="#V" n="51" break="no"/>gine reperit. Si enim sub conditione,
+          nun<lb ed="#V" n="52" break="no"/>quam seinuicem cognoscendi, contraxis
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>sent, nequaquam eorum matrimonium
+          <lb ed="#V" n="54"/>fuisset solidum, ut pote quod conditio
+          eo<lb ed="#V" n="55" break="no"/>rum contractui repugnaret. At uero
+          <lb ed="#V" n="56"/>neque expresse eadem, uirgo sed
+          implici<lb ed="#V" n="57" break="no"/>te in copulam consensit, nam eiusmodi ex
+          <lb ed="#V" n="58"/>pressus consensus perpetuae uirginitati
+          <lb ed="#V" n="59"/>animi &amp; corporis aduersatur. Quam
+          uti<lb ed="#V" n="60" break="no"/>que uirginitatem, cum certior esset mari
+          <lb ed="#V" n="61"/>tum a se rem uxoriam nunquam
+          petitu<lb ed="#V" n="62" break="no"/>rum integerrimam custodiuit.
+        </p>
+        <p xml:id="ddsliv-b293zf-d1e297">
+          <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Quo fit, ut eorum matrimonium
+          fue<lb ed="#V" n="64" break="no"/>rit perfectissimum, non quidem
+          consum<lb ed="#V" n="65" break="no"/>matione aut significatione, quando
+          qui<lb ed="#V" n="66" break="no"/>dem nulla corporum commistio
+          interces<lb ed="#V" n="67" break="no"/>serit, quae corpoream humanitatis
+          unio<lb ed="#V" n="68" break="no"/>nem Christi significat, at sanctitate.
+          San<lb ed="#V" n="69" break="no"/>ctiora nanque ut idem ad Eluidiam ait
+          <lb ed="#V" n="70"/>Aug. sunt coniugia pari uoto
+          continen<lb ed="#V" n="71" break="no"/>tium, quam rei uxoriae uacantium. Omne
+          <lb ed="#V" n="72"/>denique nuptiarum bonum ut eo. libr. de
+          <lb ed="#V" n="73"/>nuptiis idem sanctus pater docuit, imple
+          <lb ed="#V" n="74"/>tum est in illis parentibus Christi, fides
+          <lb ed="#V" n="75"/>proles, &amp; sacramentum. Prolem siquidem
+          <lb ed="#V" n="76"/>cognoscimus ipsum dominum, fidem qui
+          <lb ed="#V" n="77"/>nullum adulterium, sacramentum, quia
+          <lb ed="#V" n="78"/>nullum diuortium. Solus ibi nuptialis com
+          <lb ed="#V" n="79"/>cubitus non fuit, quia in carne peccati
+          fie<lb ed="#V" n="80" break="no"/>ri non poterat sine pudenda
+          concupiscen<lb ed="#V" n="81" break="no"/>tia carnis, quae accidit ex peccato sine
+          <lb ed="#V" n="82"/>qua concipi uoluit, qui sine peccato
+          futu<lb ed="#V" n="83" break="no"/>rus erat.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

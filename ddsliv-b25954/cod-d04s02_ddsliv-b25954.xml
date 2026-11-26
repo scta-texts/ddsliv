@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 29, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 29, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="59-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b25954"><!-- l4d29prae -->
+        <head xml:id="ddsliv-b25954-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b25954-d1e103">
+          <lb ed="#V" n="79" break="no"/>DE CONSENSV
+          COA<lb ed="#V" n="80" break="no"/>cto, &amp; de
+          conditio<lb ed="#V" n="81" break="no"/>nato.
+          <lb ed="#V" n="82"/>DISTINCTIO. XXIX.
+        </p>
+        <p xml:id="ddsliv-b25954-d1e114">
+          <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="initial"/> D haec quae de
+          clandesti<lb ed="#V" n="84" break="no"/>no matrimonio definita
+          <lb ed="#V" n="85"/>sunt, de consensus
+          liber<lb ed="#V" n="86" break="no"/>tate &amp; conditionibus
+          appo<lb ed="#V" n="87" break="no"/>sitis sermo consequitur.
+          <lb ed="#V" n="88"/>Enimuero cum
+          coniuga<lb ed="#V" n="89" break="no"/>lis nodus perpetuus sit, idemque perinde
+          <lb ed="#V" n="90"/>indissolubilis, &amp; quemadmodum ait
+          Ni<lb ed="#V" n="91" break="no"/>colaus Papa, quod quis non eligit nec
+          <lb ed="#V" n="92"/>optat, id profecto non diligat, quod autem
+          <lb ed="#V" n="93"/>non diligit, facile contemnat consequens
+          <lb ed="#V" n="94"/>fit, ut consensus, quo matrimonium
+          perfici<lb ed="#V" n="95" break="no"/>tur, ex magna debeat libertate
+          profici<lb ed="#V" n="96" break="no"/>sci, atque adeo si per metum, qui in uirum con
+          <lb ed="#V" n="97"/>stantem cadit, fuerit coactus, minime sit
+          <lb ed="#V" n="98"/>matrimonio copulando sufficiens. Secus
+          <lb ed="#V" n="99"/>si leuis fuerit. Vnde Alex. Papa, Cum locum
+          <lb ed="#V" n="100"/>inquit, non habeat consensus ubi metus
+          <lb ed="#V" n="101"/>uel coactio intercedit, necesse est, ut ubi
+          <lb ed="#V" n="102"/>assensus cuiuspiam requiritur, coactionis
+          <lb ed="#V" n="103"/>materia repellatur. Cui adnuit &amp;
+          Vrba<lb ed="#V" n="104" break="no"/>nus can. Si uerum. 31. q. 2. Multaque subinde
+          <lb ed="#V" n="105"/>sacra decreta suffragant. Accedit, que ut
+          <lb ed="#V" n="106"/>ide Alex. autor est, ea, quam ui uel metu fiunt,
+          <lb ed="#V" n="107"/>debent in irritum reuocari. Si uero
+          consen<lb ed="#V" n="108" break="no"/>sus eiusmodi uiolentus matrimonium com
+          <lb ed="#V" n="109"/>cinnaret, cum suapte natura ppetuum sit,
+          <lb ed="#V" n="110"/>illud irritari nequiret. Metus autem, qui
+          <lb ed="#V" n="111"/>in uirum constante incidit, est in primis
+          ti<lb ed="#V" n="112" break="no"/>mor mortis atroci sue cruciatus, ut Inn.
+          <lb ed="#V" n="113"/>eod. tit. nos admonet. Cui accedit &amp; me
+          <lb ed="#V" n="114"/>tus longae ui carceris, aut exilii, aut
+          <lb ed="#V" n="115"/>amissionis status, aut uirginitatis,
+          &amp;e<pb ed="#V" n="59-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>ut consultissimis legibus ff. eod. titu. cau
+          <lb ed="#V" n="2"/>tum est. Reliqui nanque minoris
+          momen<lb ed="#V" n="3" break="no"/>ti, ut amiss ionis exiguae pecuniae &amp;
+          simi<lb ed="#V" n="4" break="no"/>les, ueluti leues repelluntur, ut l. Vani
+          ti<lb ed="#V" n="5" break="no"/>moris.
+        </p>
+        <p xml:id="ddsliv-b25954-d1e202">
+          Neque uero ita multum refert iuste
+          <lb ed="#V" n="6"/>ne an iniuria eiusmodi metus fuerint in
+          <lb ed="#V" n="7"/>cussi, dummodo illati extrinsecus fuerint,
+          <lb ed="#V" n="8"/>eiidemque ob hunc finem, ut quisquam
+          <lb ed="#V" n="9"/>in matrimonium adigatur, tunc quippe
+          <lb ed="#V" n="10"/>nullum inde nectitur uinculum. Ex his
+          er<lb ed="#V" n="11" break="no"/>go fit consequens, quod neque princeps ciuem,
+          <lb ed="#V" n="12"/>neque pater filium compellere ad
+          nu<lb ed="#V" n="13" break="no"/>ptias iure ualeat, ut Honorius Eusebio
+          <lb ed="#V" n="14"/>Episcopo respondit. Post consensum
+          <lb ed="#V" n="15"/>coactum ordo nobis idoneus
+          conditio<lb ed="#V" n="16" break="no"/>natum offert. Consuescunt enim
+          nuptiali<lb ed="#V" n="17" break="no"/>contrastui conditiones apponi, seu
+          gene<lb ed="#V" n="18" break="no"/>rales, ut Contraham tecum si Deus
+          uo<lb ed="#V" n="19" break="no"/>luerit, uel si tu consenseris, uel nisi
+          con<lb ed="#V" n="20" break="no"/>sanguinea extiteris, &amp; similes, quae
+          quan<lb ed="#V" n="21" break="no"/>uis non apponantur, suapte tamen
+          natu<lb ed="#V" n="22" break="no"/>ra intelliguntur appositae, seu
+          particula<lb ed="#V" n="23" break="no"/>res, quarum aliae sunt simpliciter
+          neces<lb ed="#V" n="24" break="no"/>sariae, ut si sol oriatur cras, aut
+          simplici<lb ed="#V" n="25" break="no"/>ter impossibiles, ut si coelum digito
+          atti<lb ed="#V" n="26" break="no"/>geris, aut denique contingentes, ut si pater
+          <lb ed="#V" n="27"/>meus consenserit, aut si te tuus
+          dotaue<lb ed="#V" n="28" break="no"/>rit. Conditio ergo simpliciter neces.
+          <lb ed="#V" n="29"/>saria semper habetur pro impleta,
+          qua<lb ed="#V" n="30" break="no"/>re perinde acsi non esset apposita,
+          con<lb ed="#V" n="31" break="no"/>tractus illico ualere incipit. Vt qui
+          di<lb ed="#V" n="32" break="no"/>xerit, Contraho tecum si cras sol
+          oria<lb ed="#V" n="33" break="no"/>tur, eodem momento altero
+          consentien<lb ed="#V" n="34" break="no"/>te matrimonium perficit. Et similiter
+          <lb ed="#V" n="35"/>sponsalia qui dixerit, Contraham. Quod
+          <lb ed="#V" n="36"/>enim in futurum est necessarium, pro
+          <lb ed="#V" n="37"/>uero habetur de praesenti. Vnde
+          Iuriscom<lb ed="#V" n="38" break="no"/>sultus. Qui sub conditione, inquit,
+          stipu<lb ed="#V" n="39" break="no"/>latur, quae omnino extitura est, pure
+          ui<lb ed="#V" n="40" break="no"/>detur stipulari. Similiter conditio
+          im<lb ed="#V" n="41" break="no"/>poesibilii, ut Gregorius nonus autor est,
+          <lb ed="#V" n="42"/>habetur pro non adiecta, dissimili
+          ta<lb ed="#V" n="43" break="no"/>men ratione, nempe, quod cum existere
+          <lb ed="#V" n="44"/>nequeat, neminem obligare ualet. Quo
+          <lb ed="#V" n="45"/>circa eiusmodi conditio neque
+          matri<lb ed="#V" n="46" break="no"/>monium, quod absque ipsa nullum esset,
+          <lb ed="#V" n="47"/>consolidat, neque uero consensum, si
+          <lb ed="#V" n="48"/>adest, pendulum reddit, sed uel per
+          ip<lb ed="#V" n="49" break="no"/>sam, uel per alias coniecturas perpendc
+          <lb ed="#V" n="50"/>dum est, utrum consensus intercesserit,
+          <lb ed="#V" n="51"/>an secus, ut inde matrimonium
+          ualid<lb ed="#V" n="52" break="no"/>nualidumve iudice tur
+        </p>
+        <p xml:id="ddsliv-b25954-d1e306">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Ex conditionibus autem
+          contingenti<lb ed="#V" n="54" break="no"/>bus aliae sunt, quae substantiae, finive, aut
+          <lb ed="#V" n="55"/>fidei coniugii obstant, atque aliae, quae
+          <lb ed="#V" n="56"/>ei impertinentes adhaerent. Quarum
+          <lb ed="#V" n="57"/>aliae honestae sunt, aliae uero turpes.
+          <lb ed="#V" n="58"/>Ille ergo que obstant, ut idem ibidem
+          <lb ed="#V" n="59"/>ait Pontifex, matrimonium tollunt,
+          pu<lb ed="#V" n="60" break="no"/>ta si alter dicet alteri, Contraho tecum
+          <lb ed="#V" n="61"/>donec inueniam aliam meliorem, aut
+          <lb ed="#V" n="62"/>facultatibus ditiorem [ quod
+          perpetui<lb ed="#V" n="63" break="no"/>tati ac substantiae aduersatur.]Aut si
+          ge<lb ed="#V" n="64" break="no"/>nerationem prolis euitaueris, I quod
+          fi<lb ed="#V" n="65" break="no"/>nem tollit.] Aut si turpi te quaestu
+          pro<lb ed="#V" n="66" break="no"/>stitueris, [quod fidei contrarium est. ]
+          <lb ed="#V" n="67"/>Reliquae uero, quae turpitudinem
+          prae<lb ed="#V" n="68" break="no"/>seferunt, acsi non essent a diectae
+          censen<lb ed="#V" n="69" break="no"/>dae sunt, nam ut ad impossibile, ita
+          ne<lb ed="#V" n="70" break="no"/>que ad id, quod turpe est, ullus obligari
+          <lb ed="#V" n="71"/>ualet. Quare quae dixerit uiro,
+          contraho<lb ed="#V" n="72" break="no"/>tecum, ut meum inimicum occidas,
+          ue<lb ed="#V" n="73" break="no"/>re nuplerit, &amp; nihilominus uir minime
+          <lb ed="#V" n="74"/>illius obligatione tenetur. Quando autem
+          <lb ed="#V" n="75"/>honesta conditio de praesenti, uerbo
+          prae<lb ed="#V" n="76" break="no"/>sentis temporis adhibetur, si tunc
+          exi<lb ed="#V" n="77" break="no"/>stere fuerit comperta, consensus ille
+          ab<lb ed="#V" n="78" break="no"/>sque alio nouo eodem momento
+          matri<lb ed="#V" n="79" break="no"/>monium perficit, ut si quis dixerit,
+          Con<lb ed="#V" n="80" break="no"/>traho tecum si meis nunc parentibus
+          pla<lb ed="#V" n="81" break="no"/>cet, nihil enim tunc deest, quod ad
+          substan<lb ed="#V" n="82" break="no"/>tiam matrimonii attineat. Si autem
+          condi<lb ed="#V" n="83" break="no"/>tio sit de futuro, quamuis uerbo sit
+          tempo<lb ed="#V" n="84" break="no"/>ris praesentis adiecta, pendulum consensum
+          <lb ed="#V" n="85"/>reddit, &amp; ideo quousque per eius
+          existen<lb ed="#V" n="86" break="no"/>tiam contractus purificetur, matrimonium
+          <lb ed="#V" n="87"/>non conualescit.
+        </p>
+        <p xml:id="ddsliv-b25954-d1e389">
+          Imo uero quamuis no
+          <lb ed="#V" n="88"/>desint qui aliud sentiant consensus ille
+          <lb ed="#V" n="89"/>sub conditione prolatus, quantuncunque
+          <lb ed="#V" n="90"/>illa fuerit impleta, quousque alius
+          abso<lb ed="#V" n="91" break="no"/>lutus accesserit, uel maritalis copula,
+          <lb ed="#V" n="92"/>neutiquam est ad matrimonium sufficiens.
+          <lb ed="#V" n="93"/>Nam cum conditio huiusmodi
+          contra<lb ed="#V" n="94" break="no"/>ctum in futurum pertrahat, perinde
+          ha<lb ed="#V" n="95" break="no"/>bet dum uerbo de praesenti adijcitur, acsi
+          <lb ed="#V" n="96"/>uerbo de suturo apponeretur, ob idque
+          <lb ed="#V" n="97"/>adeo nouum aliud de praesenti
+          consen<lb ed="#V" n="98" break="no"/>sum post expostulat. Hoc enim certe tum
+          <lb ed="#V" n="99"/>Vrbanus Papa cano. Super eo. De
+          con<lb ed="#V" n="100" break="no"/>ditionibus appositis. occulate perspectus
+          <lb ed="#V" n="101"/>tum &amp; Innocentius capit. Per tuas. eod
+          <lb ed="#V" n="102"/>tit. liquido edocent
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

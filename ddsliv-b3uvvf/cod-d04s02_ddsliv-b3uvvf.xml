@@ -1,0 +1,1431 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 49, Quaestio 5</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 49, Quaestio 5</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="270-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3uvvf"><!-- l4d49q5 -->
+        <head xml:id="ddsliv-b3uvvf-Hd1e101">Quaestio 5</head>
+        <head xml:id="ddsliv-b3uvvf-Hd1e103" type="question-title">De aureolis</head>
+        <p xml:id="ddsliv-b3uvvf-d1e106">
+          <lb ed="#V" n="72"/>DE AVREOLIS.
+          <lb ed="#V" n="73"/>QVAESTIO. 5.
+        </p>
+        <div xml:id="ddsliv-b3uvvf-Dd1e113">
+          <head xml:id="ddsliv-b3uvvf-Hd1e115">Articulus 1</head>
+          <head xml:id="ddsliv-b3uvvf-Hd1e117" type="question-title">Utrum aureolae sint in beatis futurae a fructibus distinctae</head>
+          <p xml:id="ddsliv-b3uvvf-d1e120">
+            <lb ed="#V" n="74"/>ARTICVLVS I.
+            <lb ed="#V" n="75"/>Vtrum aureolae sint in beatis futura a
+            fru<lb ed="#V" n="76" break="no"/>ctibus distinctae.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e129">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="initial"/> vinta demum quaestio, quae
+            <lb ed="#V" n="78"/>hanc distindionem clausura
+            <lb ed="#V" n="79"/>est, instituitur de Aureolis,
+            <lb ed="#V" n="80"/>quae non omnibus beatis, sed
+            <lb ed="#V" n="81"/>quibustam competunt, &amp; ideo
+            <lb ed="#V" n="82"/>quaeritur primo, utrum sinc
+            <lb ed="#V" n="83"/>a fudibus distinctae. Et
+            ar<lb ed="#V" n="84" break="no"/>guitur, quod nulla sit aureola illic
+            futura<lb ed="#V" n="85" break="no"/>Aureola nomina praemium accidentale ab
+            au<lb ed="#V" n="86" break="no"/>rea distinctum, quae est beatieudo
+            essentia<lb ed="#V" n="87" break="no"/>lis, beatitudo autem essentialis omnia
+            prae<lb ed="#V" n="88" break="no"/>mia comprehendit, cum sit status, ut ait
+            <lb ed="#V" n="89"/>Boetius, omniom honorum aggregationc
+            <lb ed="#V" n="90"/>perfectus, ergo aurcola, ab aurea non
+            distig<lb ed="#V" n="91" break="no"/>guitur. Secundo arguitur. Ridem merito non
+            <lb ed="#V" n="92"/>debentur diuersa praemia, eidem autem
+            meri<lb ed="#V" n="93" break="no"/>to, scilicet, uirginttati, respondet aureola, &amp;
+            <lb ed="#V" n="94"/>pariter fructus centesimus, ergo aurcola a
+            fru<lb ed="#V" n="95" break="no"/>ctu non distinguitur.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e174">
+            In contrarium autem
+            <lb ed="#V" n="96"/>est, quod ecclesia militans cum a
+            triumphante<lb ed="#V" n="97" break="no"/>descendat, iuxta illud Apocalyp. 21. Vidi
+            ci<lb ed="#V" n="98" break="no"/>uitat em sanctam descem de tem de coelo, illam
+            imi<lb ed="#V" n="99" break="no"/>tatur, in ecclesia uero militante uictoribus
+            con<lb ed="#V" n="100" break="no"/>feruntur laureae, ergo &amp; in triumphante.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e188">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Aureolas, qui solam linguam latinam
+            con<lb ed="#V" n="102" break="no"/>suluerit, non ab auro aureolas, sed a lauro
+            for<lb ed="#V" n="103" break="no"/>te laureolas, nuncupabit, nam in re militari
+            ui<lb ed="#V" n="104" break="no"/>ctores, praecipue apud Romanos, diuersis
+            ser<lb ed="#V" n="105" break="no"/>tis donabantur. Erant enim diuersa
+            corona<lb ed="#V" n="106" break="no"/>rum genera. Vt triumphalis ex lauro, eo quod
+            <lb ed="#V" n="107"/>haec arbor laetitiae, uictoriarumque sit nuntiae
+            <lb ed="#V" n="108"/>sicuti oliuae ramus, quam colun ba ad Noe in
+            <lb ed="#V" n="109"/>Arcam detulit, fuit misericordiae Dei nuntius.
+            <lb ed="#V" n="110"/>Et alia erat obsidionalis ex gramine, quae
+            do<lb ed="#V" n="111" break="no"/>nabatur ei, qui obsessos ab obsidione
+            liberas<lb ed="#V" n="112" break="no"/>set. Et cinica ex quercu, qua insigniebatur ille
+            <lb ed="#V" n="113"/>qui ciuem seruasset. Erat etiam &amp; muralis, &amp;
+            na<lb ed="#V" n="114" break="no"/>ualis, atque aliae id genus, &amp; ideo uidentur ille
+            <lb ed="#V" n="115"/>coronae non esse dicendae aureolae, sed
+            laureo<lb ed="#V" n="116" break="no"/>lae, atque adeo nihil mirum, si quis su spicetur,
+            ui<lb ed="#V" n="117" break="no"/>tio seriptorum pereunte prima litera, pro
+            lau<lb ed="#V" n="118" break="no"/>reola dici aurcola
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e231">
+            <pb ed="#V" n="270-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> At uero non ita coniiciendum est, sed quoe
+            <lb ed="#V" n="2"/>patres consulto ad auro aurcolam dixerin?.
+            <lb ed="#V" n="3"/>Beatitudo nanque aurex coronz pluribus de
+            <lb ed="#V" n="4"/>causis comparatur. Prima, quod cumuitahec
+            <lb ed="#V" n="5"/>humana, ut Iob. 7 legitur muitia tit super
+            ter<lb ed="#V" n="6" break="no"/>ram, meritorum pr aeguum merito dicitur
+            co<lb ed="#V" n="7" break="no"/>rona, iuxta illud primae ad Timotheum. ¶ Re
+            <lb ed="#V" n="8"/>posita est mihi corona iustitiae. Et secundo ad
+            <lb ed="#V" n="9"/>Thestalonicem. 2. Non coronabitur, nisi qui
+            le<lb ed="#V" n="10" break="no"/>gitime certauerit. Praeterquam quod
+            circula<lb ed="#V" n="11" break="no"/>ris coronae figura, quae &amp; omnium
+            perfectisai<lb ed="#V" n="12" break="no"/>ma est, &amp; nec principium habeat neque finem,
+            <lb ed="#V" n="13"/>sed principium in ea coniungitur fini, tum per
+            <lb ed="#V" n="14"/>fectionem beatitudins signincat, per quam
+            <lb ed="#V" n="15"/>beati suo coniunguntur fini, cum etiam &amp;
+            e<lb ed="#V" n="16" break="no"/>ius perpetuit atem. Dicitur uero aurea, non
+            so<lb ed="#V" n="17" break="no"/>Ium propter illius beatae lucis fulgorem, sed
+            <lb ed="#V" n="18"/>praesertim, quia beati illi postessores regni cx
+            <lb ed="#V" n="19"/>Testis, ut reges aestimantur, eo quod Deo sunt
+            <lb ed="#V" n="20"/>sanctitsime subditi, cui seruire regnare est.
+            Iux<lb ed="#V" n="21" break="no"/>ta illud Apocalypsis. 5. Becisti nos Deo
+            no<lb ed="#V" n="22" break="no"/>stro regnum. Et ideo Christus Apocalyp. ca.
+            <lb ed="#V" n="23"/>9. refertur habens in capite suo coronam'
+            au<lb ed="#V" n="24" break="no"/>ream. Ec cap. a. Viginti illi quatuor seniores
+            <lb ed="#V" n="25"/>coronis itidem aureis insigniti leguntur, quas
+            <lb ed="#V" n="26"/>de capite suo adorantes Deum demittebant. Igit
+            <lb ed="#V" n="27"/>si beatitudo essentialis aurea corona dicitur,
+            il<lb ed="#V" n="28" break="no"/>la accidentalis, quae quibuansd beatis rationea li
+            <lb ed="#V" n="29"/>cuius excellentiae peculiariter adhibetur, me.
+            <lb ed="#V" n="30"/>rito dicetur aureola, hoc est coronula aurea.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e304">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Ad quastionem ergo quatuor
+            conclusio<lb ed="#V" n="32" break="no"/>nibus reipondecur. Prima. Congruentissimum
+            <lb ed="#V" n="33"/>est beatorum statui, ut quia aliquem singulari
+            <lb ed="#V" n="34"/>modo excellentem obtinuerit uictoriam,
+            su<lb ed="#V" n="35" break="no"/>per gaudium essentialis beatitudinis, quod
+            au<lb ed="#V" n="36" break="no"/>rea corona dicitur, aliud superaddatur
+            acciden<lb ed="#V" n="37" break="no"/>tale, quod nomen habeat aureolae. Conclusio
+            <lb ed="#V" n="38"/>haec non habetur in sacris l'teris expressa,
+            meri<lb ed="#V" n="39" break="no"/>tissimo tamen sancti patres illam docuerunt.
+            <lb ed="#V" n="40"/>Quare ecclesia in singulorum solenniis marty
+            <lb ed="#V" n="41"/>tui canit Corona aurea super caput eius Et
+            <lb ed="#V" n="42"/>primo figura eius praecessit in mesa sanctuarum
+            <lb ed="#V" n="43"/>ueteris testamenti. Praeceptum emm fuit, ut
+            <lb ed="#V" n="44"/>ExO. 25. legitur. Faciens mensam de lignis
+            Se<lb ed="#V" n="45" break="no"/>thin &amp;c. &amp; inaurabis eam auro purissimo.
+            V<lb ed="#V" n="46" break="no"/>bi mensa caelestis regni designatur, de qua ait
+            <lb ed="#V" n="47"/>Christus. Ego dispono uobis regnum, ut
+            eda<lb ed="#V" n="48" break="no"/>tis, &amp; bibatis super mensam med. Et sequitur
+            <lb ed="#V" n="49"/>Faciesque ei aureum labrum per circuitum, &amp;
+            <lb ed="#V" n="50"/>ipso labro coronam interrasi lem, id est, lima
+            <lb ed="#V" n="51"/>tam &amp; positam aliam quatuor digitis, ubi non
+            <lb ed="#V" n="52"/>inepte significatur aurea Sanctorum corona
+            fi<lb ed="#V" n="53" break="no"/>de quatuor Euangeliorum fulgens in
+            conspe<lb ed="#V" n="54" break="no"/>du domini. Et subditur. Et super illani alteram
+            <lb ed="#V" n="55"/>coronam aureolam, scilicet, propter
+            eminen<lb ed="#V" n="56" break="no"/>tiam quorundam egregie certantium, qui
+            insi<lb ed="#V" n="57" break="no"/>gni petit sunt uictoria Ratio ergo
+            conclusio<lb ed="#V" n="58" break="no"/>nis ex similitudine ciurlis militiɇ ducitur, in
+            <lb ed="#V" n="59"/>qua propter singularia facinora singularez
+            con<lb ed="#V" n="60" break="no"/>feruntur, corone, ut muralis aurea illis, qui
+            pri<lb ed="#V" n="61" break="no"/>mum murum subirent. &amp; castrensis illi qui
+            ho<lb ed="#V" n="62" break="no"/>stium castra primus introiret, atque id genus
+            a<lb ed="#V" n="63" break="no"/>1ix Condecet ergo, ut similiter qui strenue in
+            <lb ed="#V" n="64"/>Chac uita pugnarunt, auctuario guadio super
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>communem mensuram donentur. De au.
+            <lb ed="#V" n="66"/>reolis ergo quidam opinati sunt nullatenus esse
+            <lb ed="#V" n="67"/>ab essentiali beatitudine distindas, sed ipsam
+            <lb ed="#V" n="68"/>eadem uisionem, quae praemium essentia le est,
+            <lb ed="#V" n="69"/>&amp; aureae nomen habet, qua ratione marty
+            ri<lb ed="#V" n="70" break="no"/>bus, uirginibus, aut dodtorbus cofertur aurco
+            <lb ed="#V" n="71"/>le nomen sortiri. Non quod aliquo modo
+            prae<lb ed="#V" n="72" break="no"/>mium ipsum aut gaudium crescat, sed quia illis
+            <lb ed="#V" n="73"/>contertur qui illo singulari genere uictorix
+            po<lb ed="#V" n="74" break="no"/>titi sunt. Veruntamen opinio haec non est rei
+            con<lb ed="#V" n="75" break="no"/>sentanea, nam aureola, ut habet glossa super illud
+            <lb ed="#V" n="76"/>Exodi citato ait, aliquid superpositum est
+            essen<lb ed="#V" n="77" break="no"/>tizli prxmio. Enimuero ubi meritum egregius
+            <lb ed="#V" n="78"/>praecessit cumulatius futuram etc gaudium.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e414">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> Etc ergo aureola (ut aliquo modo
+            describa<lb ed="#V" n="80" break="no"/>tur) accidentale gaudio de aliquo infigai tacto
+            <lb ed="#V" n="81"/>essentiali praemio superadditum, corporali
+            de<lb ed="#V" n="82" break="no"/>core declaratum. Vbi annotandum est, praemium
+            <lb ed="#V" n="83"/>non dici accidentale, quia sit accidens, nam
+            &amp;ui<lb ed="#V" n="84" break="no"/>sio ipsa &amp; beatitudo essentialis est accidens
+            ne<lb ed="#V" n="85" break="no"/>que qui potest beato deficere, nam sicut aurea,
+            <lb ed="#V" n="86"/>ita &amp; aureola perpetua est, sed dicitur
+            acciden<lb ed="#V" n="87" break="no"/>tale, quia est gaudium de aliquo creato bono,
+            <lb ed="#V" n="88"/>cum essentiale sit de Deo ipso uiso, quod absque alio
+            <lb ed="#V" n="89"/>esset sufsicieus. Non autem omne praemium
+            acci<lb ed="#V" n="90" break="no"/>dentale est aureola, quamuis omnis aureola sit
+            <lb ed="#V" n="91"/>premium accidentale. Potest enim aliquid ad
+            <lb ed="#V" n="92"/>di essentiali gaudio dupliciter. Vno modo ex
+            <lb ed="#V" n="93"/>natura communi xisionis, quale erit unio ani
+            <lb ed="#V" n="94"/>me cum resurgent ibus corporibus, per quam
+            ac<lb ed="#V" n="95" break="no"/>cessio ei siet gaudii, &amp; pariter contubernium
+            <lb ed="#V" n="96"/>completi numeri beatorum, &amp; cognitionis aste.
+            <lb ed="#V" n="97"/>cuynisque creaturarum in proprio genere. Haec
+            <lb ed="#V" n="98"/>ergo praemia sunt, &amp; gaudia accidentalia, non
+            <lb ed="#V" n="99"/>tamen nomen habent aureolae, quia ommbus
+            <lb ed="#V" n="100"/>sunt comunia. Sed alio modo adhibetur ali.
+            <lb ed="#V" n="101"/>quid eidem essentiali praemio ratione
+            toperis<lb ed="#V" n="102" break="no"/>meritorii, quod duplicem habet conditione
+            ho<lb ed="#V" n="103" break="no"/>nestatis, &amp; laudis. Primam ratione charitatis quae
+            <lb ed="#V" n="104"/>merito est essentialis, cui ideo praemium
+            debe<lb ed="#V" n="105" break="no"/>tur essentiale, minus, aut maius secundum aug
+            <lb ed="#V" n="106"/>ment um charitatis. Quare adiecto illa ad
+            prae<lb ed="#V" n="107" break="no"/>mium pertinet essentiale quod Deum
+            ha<lb ed="#V" n="108" break="no"/>bet pro obiecto. Sed aliam rationem
+            laudi<lb ed="#V" n="109" break="no"/>habet meritum ex genere, &amp; strenaitate ope.
+            <lb ed="#V" n="110"/>ris, quale est martyrium, &amp; uirginitas. Gaudium
+            <lb ed="#V" n="111"/>ergo quod ratione ipsius adhibetur est
+            acci<lb ed="#V" n="112" break="no"/>dentale, quia de re creata, nempe de illo
+            ope<lb ed="#V" n="113" break="no"/>re. Et haec adiectio nomen sortitur aureolae,
+            <lb ed="#V" n="114"/>quia illi excellentiae operis respondet ex
+            ge<lb ed="#V" n="115" break="no"/>nere fue.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e498">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Quod si roges cur cum sit adiectio ad
+            prae<lb ed="#V" n="117" break="no"/>mium essentiale, nomen habet diminutiuunr.
+            <lb ed="#V" n="118"/>Respondetur. Propterea quod non est essentia
+            <lb ed="#V" n="119"/>le, sed accidentale.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e510">
+            <lb ed="#V" n="120"/><milestone ed="#V" unit="p" rend="indent"/> Praemium enim essentiale quia ratione
+            charita<lb ed="#V" n="121" break="no"/>tis aestimat, maioris pretii est quam aureola, sed
+            <lb ed="#V" n="122"/>aureola illi adiecta facit illud accidentaliter cre
+            <lb ed="#V" n="123"/>lcere.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e523">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit consequens posse aliquos sine
+            <lb ed="#V" n="125"/>aureolis maiori praemio essentia li frui, quam
+            ha<lb ed="#V" n="126" break="no"/>bentes aurcolas, ut quis Magdalena, nam ut
+            an<lb ed="#V" n="127" break="no"/>gelos interim omittamus, possunt etiam &amp; ex
+            <lb ed="#V" n="128"/>hominibus mut ti cumulatiore habuisse
+            chari<pb ed="#V" n="271-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tatis gradu propter longam uitam in qua plura
+            <lb ed="#V" n="2"/>accumu larunt merita, quam sit charitas martyris
+            <lb ed="#V" n="3"/>in uno actu, &amp; quam uirginitas. Vnde aurcola non
+            <lb ed="#V" n="4"/>est gaudium essentiale intensius, quandoquidem il
+            <lb ed="#V" n="5"/>Iud intesius esse possit ratione charitatis in eo
+            <lb ed="#V" n="6"/>qui aureolam non habet sed est accidentale adie
+            <lb ed="#V" n="7"/>dum. Et ideo nec differunt solum secundum magis &amp;
+            <lb ed="#V" n="8"/>minus in eadem specie, imo differunt specie. Si
+            <lb ed="#V" n="9"/>uero rursus scisciteris aureola ubi sit, in anima
+            <lb ed="#V" n="10"/>ne, an in corpore, ex dictis colligitur solutio.
+            <lb ed="#V" n="11"/>Est em eius subitantia in anima, quia est
+            gau<lb ed="#V" n="12" break="no"/>dium de facto illo egregio quod ex charitate
+            <lb ed="#V" n="13"/>processit, qua i atione erat difficile, &amp; strenuum,
+            <lb ed="#V" n="14"/>nihilominus gaudium illud explicabitur in
+            <lb ed="#V" n="15"/>coipore modum cornulae in capite, uel instar
+            <lb ed="#V" n="16"/>palmiae, ut infra explicabitur. Itaque aurcola
+            <lb ed="#V" n="17"/>non supponit, ut dialectico more loquamur, nisi
+            <lb ed="#V" n="18"/>gaudium ipsum animae, connotando tamen
+            si<lb ed="#V" n="19" break="no"/>gnum quo declaratur in corpore.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e581">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Quauis aureola &amp; fructus
+            <lb ed="#V" n="21"/>ambo sint praemia accidentalia, differunt tame
+            <lb ed="#V" n="22"/>inter se. Hanc distindtionem fructuum ab aureolis
+            <lb ed="#V" n="23"/>diuersi diuerso modo interpretantur. Quidam
+            <lb ed="#V" n="24"/>enim aiunt inter aureolam, &amp; fructum non esse
+            <lb ed="#V" n="25"/>discrimen, nisi quod aureola debetur
+            pugnan<lb ed="#V" n="26" break="no"/>ti, iuxta illud. 1. ad Timot. 2. Non coronabitur
+            <lb ed="#V" n="27"/>nisi qui legitime certauerit, fructus uero
+            labo<lb ed="#V" n="28" break="no"/>ranti, iuxta illud Sapien. 4. Bonorum operum
+            <lb ed="#V" n="29"/>gloriosus est fructus.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e606">
+            At uero cum ide sit labor
+            <lb ed="#V" n="30"/>&amp; certame, distinctio haec solum est rationis, cum
+            <lb ed="#V" n="31"/>tamen distinctio inter aureolam, &amp; fructum sit
+            <lb ed="#V" n="32"/>realis. Et eodem modo refutantur alii dicentes, non
+            <lb ed="#V" n="33"/>aliter differre, quam quod aureola consistit in gaudio
+            <lb ed="#V" n="34"/>boni creati, quatenus respicit laborem corporis,
+            <lb ed="#V" n="35"/>fructus aute etiam sit gaudium de bono creato,
+            <lb ed="#V" n="36"/>quatenus respicit uoluntatem, nam &amp; opus quid
+            <lb ed="#V" n="37"/>corpore exhibetur, ex uoluntate procedit,
+            qua<lb ed="#V" n="38" break="no"/>re sola tunc ranone differrent. Ad int elligen
+            <lb ed="#V" n="39"/>dum ergo discrimen hoc notandum est, quod cum
+            <lb ed="#V" n="40"/>nomen frudus corporalibus per metaphoram
+            <lb ed="#V" n="41"/>ad spiritualia transferatur, ex uarietate quae in
+            <lb ed="#V" n="42"/>fructibus reperitur, uariae sumuntur
+            metapho<lb ed="#V" n="43" break="no"/>12. Pructus autem qui ex terrae nascentibus
+            pro<lb ed="#V" n="44" break="no"/>ueniunt diuersas habent conditiones, ex quibus
+            <lb ed="#V" n="45"/>subinde diuersimode ad spiritualia fit
+            transla<lb ed="#V" n="46" break="no"/>tio. Primum enim conuenit fructui dulcedo,
+            <lb ed="#V" n="47"/>qua tanquam ultimus qui expectatur finis dele
+            <lb ed="#V" n="48"/>dat, &amp; isto modo gaudium de consecut ione
+            ulti<lb ed="#V" n="49" break="no"/>mi finis est fructus, unde descendit truitionis
+            <lb ed="#V" n="50"/>nomen, siue in re, quando in patria per
+            conse<lb ed="#V" n="51" break="no"/>cutionem eiu dem finis illam capimus
+            delecta<lb ed="#V" n="52" break="no"/>tionem, siue in spe, de qua etiam in uia gaudemus.
+            <lb ed="#V" n="53"/>Secundo modo accipitur fructus pro eo quod
+            <lb ed="#V" n="54"/>reficit, quamuis non sit ultimum, &amp; isto modo
+            <lb ed="#V" n="55"/>uirtutes omnes dicuntur fructus, quos ideo
+            fru<lb ed="#V" n="56" break="no"/>ctus Paulus ad Gala. 3. ad duodecim
+            coynu<lb ed="#V" n="57" break="no"/>merat, dicens. Fructui autem spiritus est
+            cha<lb ed="#V" n="58" break="no"/>ritas, gaudium, pax &amp;c. Tertio modo
+            accipi<lb ed="#V" n="59" break="no"/>tur fructus pro illo commodo quod ex labore
+            <lb ed="#V" n="60"/>agricult urae expectatur, &amp; sic omne praemium
+            <lb ed="#V" n="61"/>spirituale, siue sit gratia siue gloria, dicitur fru
+            <lb ed="#V" n="62"/>Gus iuxta illud ad Rom. 6. Habetis fructum
+            <lb ed="#V" n="63"/>nostrum in santificationem, finen, autem
+            ui<lb ed="#V" n="64" break="no"/>tam aeternam. Nullo ar em horum trin modo
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>rum usurpatur hoc nomen imprae sentiarum, sed
+            <lb ed="#V" n="66"/>quarto modo, ut metaphora fimulatur ab illa
+            <lb ed="#V" n="67"/>fructus proprietate, qua fructus dicitur id ud
+            <lb ed="#V" n="68"/>ex semine nascitur. Sic enim Christus Matth.
+            <lb ed="#V" n="69"/>1j. uerbum fidei appellauit semen, quod in
+            no<lb ed="#V" n="70" break="no"/>stris cordibus seminatum facit fructum, aut
+            tri<lb ed="#V" n="71" break="no"/>gesimum, aut sexagesimum, aut centesimum,
+            <lb ed="#V" n="72"/>secundum terre benignitatem. Verbum enim ex
+            <lb ed="#V" n="73"/>natura sua efficacissimum est, &amp; ideo quo terra
+            <lb ed="#V" n="74"/>feracior est, id est, cor benignius, uberior est tru
+            <lb ed="#V" n="75"/>Gus. Benignitas autem &amp; feracitas cordis in
+            <lb ed="#V" n="76"/>hoc consistit, quod a terrenis sese expurget, &amp; in
+            <lb ed="#V" n="77"/>spiritum conuersatur, ut scilicet neque uiis huius
+            <lb ed="#V" n="78"/>seculi sit peruium. Nam quod illic seminatur uo
+            <lb ed="#V" n="79"/>lucres coeli nempe humano superbia deuorat.
+            <lb ed="#V" n="80"/>Neque sit ut sicut saxum, sed emolliatur, ne od
+            <lb ed="#V" n="81"/>illic seminatur facile arescat.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e723">
+            Neque uero inter
+            <lb ed="#V" n="82"/>diuitiarum spinas sit consitum, quae semen
+            suf<lb ed="#V" n="83" break="no"/>focare pergunt. Sed si terra bona, ut uerbum
+            <lb ed="#V" n="84"/>in ea terrenos humores possit in spiritum
+            conuer<lb ed="#V" n="85" break="no"/>tere. Fructus ergo secundum hunc significat um
+            <lb ed="#V" n="86"/>est gaudium ab illo differens, quod est
+            aureo<lb ed="#V" n="87" break="no"/>la. Vt inter auream, &amp; aureolam &amp; frudum hoc
+            <lb ed="#V" n="88"/>sit interstitium, quod aurea uisio, seu gaudium
+            es<lb ed="#V" n="89" break="no"/>sentiale, inde de Deo uiso perceptum, aureola
+            <lb ed="#V" n="90"/>uero sit gaudium de perfectione operis
+            adhibi<lb ed="#V" n="91" break="no"/>tum, sed fructus sit gaudium quod de operantes
+            <lb ed="#V" n="92"/>dispositione accumulatur secundum spirituali
+            <lb ed="#V" n="93"/>tatis gradum, quo per dei uerbum quisque in suo
+            <lb ed="#V" n="94"/>cor deseminatum profecit. Ex quo fit, quod
+            <lb ed="#V" n="95"/>quemadmodum aurcola, ita &amp; fructus ad
+            gau<lb ed="#V" n="96" break="no"/>dium pertineat accidentale, essentiali adiectu,
+            <lb ed="#V" n="97"/>nam pari modo de bono creato percipitur.
+            At<lb ed="#V" n="98" break="no"/>que adeo fructus non semper charitatis
+            propor<lb ed="#V" n="99" break="no"/>tionem &amp; quantitate insequitur. Potest enim
+            <lb ed="#V" n="100"/>uidua plura charitatis opera &amp; merita faceret,
+            <lb ed="#V" n="101"/>qua uirgo, imo &amp; coniugatus, atque adeo in
+            bea<lb ed="#V" n="102" break="no"/>titudine essentiali excedere. Tertia conclutio.
+            Fru<lb ed="#V" n="103" break="no"/>ctus etsi uirtuti continentiae pecularius
+            tribua<lb ed="#V" n="104" break="no"/>tur omni tamen uirtuti congruit. Hierony.
+            qui<lb ed="#V" n="105" break="no"/>dem &amp; aduersus Iouinianu &amp; in Comment artis
+            <lb ed="#V" n="106"/>Matth. 13. tres illas euangelicorum frucuum
+            <lb ed="#V" n="107"/>differentias soli continentiae ascripsit quam ideo
+            <lb ed="#V" n="108"/>opinionem Sanctus Thomas, &amp; reliqui
+            Theo<lb ed="#V" n="109" break="no"/>logi sequuntur.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e786">
+            At uero cuiuscunq. uirtutis est
+            <lb ed="#V" n="110"/>fruc um ferre, uerbum enim fidei in corde
+            se<lb ed="#V" n="111" break="no"/>minat um, omnium uirtutum uberem fruge pro
+            <lb ed="#V" n="112"/>fert. Potissimti tamen in uirtute continentiae
+            fru<lb ed="#V" n="113" break="no"/>ctus elucent, qui spiri ualitati adscribuntur. Na
+            <lb ed="#V" n="114"/>cum lpiritualitas ex abstradtione a
+            nolupta<lb ed="#V" n="115" break="no"/>tibus carnalibus exurgat, eo quod caros ut ait
+            <lb ed="#V" n="116"/>ad Galatas Paulus Jconcupiscit aduersus
+            spi<lb ed="#V" n="117" break="no"/>ritum &amp; spiritus aduersus carnem, illi
+            peculia<lb ed="#V" n="118" break="no"/>riter uirtuti tribuit fructus, qua aduersus
+            cat<lb ed="#V" n="119" break="no"/>nem spiritus pugnat, qualis est uirtus
+            conti<lb ed="#V" n="120" break="no"/>nentiae, quae in compescendis uenereis insultibus
+            <lb ed="#V" n="121"/>uersatur. Quod si scisciteris, cum actus
+            tem<lb ed="#V" n="122" break="no"/>perantiae circa cibum &amp; potum sint magis
+            ne<lb ed="#V" n="123" break="no"/>cessatii quam circa uenerea, cur non tam
+            pro<lb ed="#V" n="124" break="no"/>prie &amp; aequaliter in ipsis ponitur fructus
+            atq<lb ed="#V" n="125" break="no"/>in reliqui?
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e823">
+            Respondetur, quia non sunt tam
+            ue<lb ed="#V" n="126" break="no"/>hementes. Sunt enim uenerei adeo
+            exorbitan<lb ed="#V" n="127" break="no"/>tes, &amp; uiolenti, ut quemadmodum ait Hieron. in
+            <lb ed="#V" n="128"/>carnali conflictu neque spiritus prophetiae
+            cor<pb ed="#V" n="271-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>da prophetarum tangat, &amp; quemadmodum. 7. Ethi.
+            <lb ed="#V" n="2"/>ait Philosophus, in ila delectatione uix sit
+            pos<lb ed="#V" n="3" break="no"/>sibile quidpiam intelligere. Ex his demum
+            colli<lb ed="#V" n="4" break="no"/>gitur quarta conclusio. Tres sunt fructus, tribus
+            <lb ed="#V" n="5"/>uirtutis gradibus consignati illi scilicet qui Math.
+            <lb ed="#V" n="6"/>13. referutur, tricesimus, sexagesimus, &amp;
+            cente<lb ed="#V" n="7" break="no"/>simus. Hi uero tres gradus generaliter in omni
+            <lb ed="#V" n="8"/>uirtute constituuntur, qui sunt gradus
+            continen<lb ed="#V" n="9" break="no"/>tiae, quando homo cu passionibus colluctur,
+            <lb ed="#V" n="10"/>&amp; temperantiae, quando illas habet sedatas &amp;
+            he<lb ed="#V" n="11" break="no"/>roicas, quando nullae prorsus insurgunt, sed
+            ho<lb ed="#V" n="12" break="no"/>mo pacate uiuit.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e861">
+            Et ideo Christus sicut in
+            ma<lb ed="#V" n="13" break="no"/>Iigna terra tres distinxit gradus, scilicet
+            inconti<lb ed="#V" n="14" break="no"/>nentie, quando homo est sicut in uia quibuscunque
+            <lb ed="#V" n="15"/>corruptis affectibus expositus, imo illos
+            prae<lb ed="#V" n="16" break="no"/>ueniens, &amp; illorum qui uerbum uirtutis concipiunt,
+            <lb ed="#V" n="17"/>sed prae cordis ariditate humorem non habent,
+            <lb ed="#V" n="18"/>ut crescat, &amp; illorum qui humorem quidem
+            ha<lb ed="#V" n="19" break="no"/>bent, scilicet nonnullum uirtutis affectum, sed to
+            <lb ed="#V" n="20"/>licitud ne secularium exortum semen
+            suffo<lb ed="#V" n="21" break="no"/>cant, ita &amp; in terra bona tres distinxit ordines,
+            <lb ed="#V" n="22"/>qui in quacunque virtute reperiuntur, qui sunt
+            <lb ed="#V" n="23"/>incipient ium, proficientium, &amp; perfectorum.
+            Nihilo<lb ed="#V" n="24" break="no"/>minus qnia hi tres generales uirtutum gradus
+            <lb ed="#V" n="25"/>pecularius in uirtute continentiae existunt, tres
+            <lb ed="#V" n="26"/>isti fructus eidem uirtuti pecularius
+            adaptan<lb ed="#V" n="27" break="no"/>tur, ut pone per quam spiritualitas, ut expositum
+            <lb ed="#V" n="28"/>est, comparatur. Est entm minimus quantum ad
+            <lb ed="#V" n="29"/>meritum, sed maximus quantum ad
+            necessita<lb ed="#V" n="30" break="no"/>tem, ut carnis concupiscentia &amp; delectatio
+            ad<lb ed="#V" n="31" break="no"/>uersus legem Dei non exorbitet, sed iustis sit
+            of<lb ed="#V" n="32" break="no"/>ficiis contenta Atque hic est in coniugatis, fide
+            <lb ed="#V" n="33"/>coniugii legitime seruantibus. Ahus uero est
+            <lb ed="#V" n="34"/>spiritualis gradus paulo minor quo ad
+            necessi<lb ed="#V" n="35" break="no"/>tatem, sed maior quo ad meritum, quo scilicet se
+            <lb ed="#V" n="36"/>homo a licitis complexibus abstrahit, non tamen
+            <lb ed="#V" n="37"/>perpetuo uinculo sed libero, a quo possit
+            ab<lb ed="#V" n="38" break="no"/>scedere. At q. hic gradus est indiuiduis. Sed
+            ter<lb ed="#V" n="39" break="no"/>tius est maximi meriti quo scilicet homo sic in
+            <lb ed="#V" n="40"/>statu spirituali constituitur, ut a carnis complexi
+            <lb ed="#V" n="41"/>bus &amp; uoluptatibus perpetuo proposito
+            alie<lb ed="#V" n="42" break="no"/>netur. Atque hic est in uirginibus, qui
+            proposi<lb ed="#V" n="43" break="no"/>tum habent in perpetuum carnis integritatem
+            ser<lb ed="#V" n="44" break="no"/>uandi, hoc enim propositum etiam citra uotum,
+            <lb ed="#V" n="45"/>ad uirginitatis aureolam sufficit. Quamuis
+            sta<lb ed="#V" n="46" break="no"/>tus continentiae, ut paupertatis &amp; obedietie,
+            uo<lb ed="#V" n="47" break="no"/>to firmiori firmetur. Primus ergo dicitur trige
+            <lb ed="#V" n="48"/>simus secundus sexagesimus, &amp; tertius
+            centesi<lb ed="#V" n="49" break="no"/>mus. Rationem autem huiusinodi
+            numero<lb ed="#V" n="50" break="no"/>rum forsan non aliam comminisci opus esset, quam
+            <lb ed="#V" n="51"/>quod tricesimus fructus plurimum esse solet
+            se<lb ed="#V" n="52" break="no"/>mini iustus in terra bona, qualis erat terra illam
+            <lb ed="#V" n="53"/>promissa qua Iordanis interluebat, ut scilicet
+            <lb ed="#V" n="54"/>medius ad triginta proueniat, &amp; ideo
+            adapta<lb ed="#V" n="55" break="no"/>tur minori gradui uirtutis, quippe qui
+            necessa<lb ed="#V" n="56" break="no"/>rius est. solet autem ad duplum benigna
+            gle<lb ed="#V" n="57" break="no"/>ba illum proferre. Veruntamen quasi per
+            mi<lb ed="#V" n="58" break="no"/>raculum, ubi solum feracissimum est, ad
+            centesi<lb ed="#V" n="59" break="no"/>mum prouenit. Legitur enim Gen. 26. quod cum
+            <lb ed="#V" n="60"/>Isaac in Geraris sementem fecisset, inuenit in
+            <lb ed="#V" n="61"/>ipso anno centuplum, quasi beneficio diuino.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e970">
+            <lb ed="#V" n="62"/>Vnde subdieur. Benedixitq ei dominus.
+            Ni<lb ed="#V" n="63" break="no"/>hilominus patres, qui istorum sunt
+            uumecorum<lb ed="#V" n="64" break="no"/>obseruatores, ad denariom, qui est numerus
+            man<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>datorum perfectus, tanquam ad radicem tos
+            rese<lb ed="#V" n="66" break="no"/>runt. Tricesimus enim numerus ex denario pet
+            <lb ed="#V" n="67"/>ternarium ducto consurgit. Ternarius autem, ut
+            <lb ed="#V" n="68"/>1. de Coelo, &amp; mundo ait Philosophus, integrum
+            <lb ed="#V" n="69"/>corpus significat, quod longitudine, lat
+            itudi<lb ed="#V" n="70" break="no"/>ne &amp; profunditate constat, &amp; rursus principio,
+            <lb ed="#V" n="71"/>medio, &amp; fine. Et ideo significat illum
+            spirituali<lb ed="#V" n="72" break="no"/>tatis gradum, qui est uirtuti necessarius.
+            Sexa<lb ed="#V" n="73" break="no"/>genarius autem conflatur ex eodem denario
+            <lb ed="#V" n="74"/>per sex multiplicatio, lenarius autem quippe
+            <lb ed="#V" n="75"/>qui ex partibus suis aliquotis, uno, duobus, &amp;
+            <lb ed="#V" n="76"/>tribus constet, duplo perfectior est. Sed
+            cente<lb ed="#V" n="77" break="no"/>simus numerus ex eodem denario per se ipsum
+            <lb ed="#V" n="78"/>ducto proueniens perfectissimus est, nempe
+            nu<lb ed="#V" n="79" break="no"/>merus cubus, hoc est quadratus omni ex
+            par<lb ed="#V" n="80" break="no"/>te aequalis, &amp; talis est in omni uirtute gradus
+            <lb ed="#V" n="81"/>heroicus, ut in uirtute fortitudinis martyrium,
+            <lb ed="#V" n="82"/>ut in lib. de uirgi. ait Augustinus &amp; in uirtute
+            mise<lb ed="#V" n="83" break="no"/>ricordiae omnia abiicere &amp; dare pauperibus,
+            <lb ed="#V" n="84"/>atque in uirtute continentiae status uirginit
+            a<lb ed="#V" n="85" break="no"/>tis. Quapropter non opus tuit similem
+            propor<lb ed="#V" n="86" break="no"/>tionem in his excess ibus seruare, sed rationem
+            <lb ed="#V" n="87"/>perfeci numeri. Nec aliud Christus dicere co.
+            <lb ed="#V" n="88"/>luit quam quod frudus ex semine uerbi
+            aliquan<lb ed="#V" n="89" break="no"/>do ille prouenit, qui iuste solet ex semine
+            pro<lb ed="#V" n="90" break="no"/>uenire, aliquando uero daplus, sed aliquando
+            <lb ed="#V" n="91"/>consumatissimus. At quo tandem Bedae
+            ratio<lb ed="#V" n="92" break="no"/>nem adhibeamus, quae minime est
+            contemnen<lb ed="#V" n="93" break="no"/>da, numeros illos, ad digitorum refert dispo si
+            <lb ed="#V" n="94"/>tionem, qua apud Romanos in more erat aa.
+            <lb ed="#V" n="95"/>nos supputare tacedo, ut dum depicta imsoo
+            <lb ed="#V" n="96"/>contractum habebat minimum sinistre
+            digi<lb ed="#V" n="97" break="no"/>tum, siguificabat annum unum, si uero solum
+            <lb ed="#V" n="98"/>secundum ab illo cont rahebat duos &amp;c.
+            Nume<lb ed="#V" n="99" break="no"/>rus uero tricesimus pingebatur in eadem sint.
+            <lb ed="#V" n="100"/>stra, pollice &amp; indice molliter le osculantibus.
+            <lb ed="#V" n="101"/>Quae ideo figura stat um coniugale. n designat.
+            <lb ed="#V" n="102"/>Numerus uero sexagenarius delineabatur
+            eo<lb ed="#V" n="103" break="no"/>dem indice pollicem in modum crucis desuper
+            <lb ed="#V" n="104"/>comprimente, quae ideo figura uiduitatis
+            praes<lb ed="#V" n="105" break="no"/>suram poterat indicare, sed in numero cente.
+            <lb ed="#V" n="106"/>nario a sinistra fiebat transitus ad dextram.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1071">
+            <lb ed="#V" n="107"/>Vnde de Nestore, qui centesimum aetatis ex
+            <lb ed="#V" n="108"/>cesserat annum, canit Iuuenalis, atque suos
+            iaut<lb ed="#V" n="109" break="no"/>dextera computat annos, quenadmodum homines
+            <lb ed="#V" n="110"/>uirginitas ab humana in angelicam trafmitt it
+            <lb ed="#V" n="111"/>naturam. Primi igitur argumenti solut io per ea
+            <lb ed="#V" n="112"/>quae supradicta sunt liquet. Diximus enim in
+            <lb ed="#V" n="113"/>beata uisione eminenter continere omnia quae
+            <lb ed="#V" n="114"/>ad eius ornatum attinent, non enim ex illa lo
+            <lb ed="#V" n="115"/>lum deriuatur amor &amp; gaudium ad bestitudi
+            <lb ed="#V" n="116"/>nem essentialiter pertinentia, uerum &amp; fractus
+            <lb ed="#V" n="117"/>omnes &amp; aureole. Et in hoc sensu ipsa dicitur
+            <lb ed="#V" n="118"/>status omnium bonorum aggregatione perfectus,
+            <lb ed="#V" n="119"/>Nihilominus formaliter alia alus beatis
+            acci<lb ed="#V" n="120" break="no"/>dentaliter adhibentur. Et quamuis nihil
+            adhibe<lb ed="#V" n="121" break="no"/>retur, satis ad beatitudinem esset uisio, ut. 5. de
+            <lb ed="#V" n="122"/>confessio. ait Augustinus.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1108">
+            <lb ed="#V" n="123"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur nullum esse in
+            <lb ed="#V" n="124"/>conueniens eidem merito diuersis tationtbus
+            <lb ed="#V" n="125"/>diuersa praemia competere. Auream scilicet
+            <lb ed="#V" n="126"/>quia procedit ex charitate, &amp; aureo lam ex
+            gene<lb ed="#V" n="127" break="no"/>re operis, fructum ex dispositione persoux.
+            <lb ed="#V" n="128"/>Itaque sanctiss imae uirgine ob nimiam eius di
+            <pb ed="#V" n="272-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ritatem post Christum summa essentialis
+            glo<lb ed="#V" n="2" break="no"/>ria competit, &amp; propter personae heroicam
+            di<lb ed="#V" n="3" break="no"/>spositionem spiritualit atis centesimus fructus,
+            <lb ed="#V" n="4"/>idenque super omnes cumulatis simus, nam
+            quan<lb ed="#V" n="5" break="no"/>uis in omnibus sit centesimus, est tamen
+            gau<lb ed="#V" n="6" break="no"/>dium illud in quibusdam cumulatius, quam in
+            <lb ed="#V" n="7"/>aliis. Et praeterea ratione strenuitatis operis
+            <lb ed="#V" n="8"/>adiecta est ei aureola. E conuerso non in
+            om<lb ed="#V" n="9" break="no"/>nibus in quibus est fructus, est aureola, ut
+            pa<lb ed="#V" n="10" break="no"/>tet in coniugatis, &amp; uiduis. Et si restricte
+            fru<lb ed="#V" n="11" break="no"/>ctus accipiatur in uirtute continentiae potest
+            <lb ed="#V" n="12"/>e conuerso in martyre esse aureola sine fructu.
+            <lb ed="#V" n="13"/>Secus si frucus accipiatur pro gaudio, quod
+            <lb ed="#V" n="14"/>gradui cuiuscunque uirtutis respondet.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3uvvf-Dd1e1160">
+          <head xml:id="ddsliv-b3uvvf-Hd1e1162">Articulus 2</head>
+          <head xml:id="ddsliv-b3uvvf-Hd1e1164" type="question-title">Utrum tantum sint tres aureolae</head>
+          <p xml:id="ddsliv-b3uvvf-d1e1167">
+            <lb ed="#V" n="15"/>ARTICVLVS II.
+            <lb ed="#V" n="16"/>Vtrum tantum sint tres aureolae.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1174">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="initial"/> Ecundo quaeritur de numero
+            <lb ed="#V" n="18"/>aureolarum, utrum tantum
+            <lb ed="#V" n="19"/>sint tres? Et arguitur a parte
+            <lb ed="#V" n="20"/>negatiua. Vidux, ut
+            Hierony<lb ed="#V" n="21" break="no"/>mus author est, maiorem
+            dis<lb ed="#V" n="22" break="no"/>ficultatem in abstinendo a
+            <lb ed="#V" n="23"/>carnis illecebris patiuntur,
+            <lb ed="#V" n="24"/>quam uirgines, ubi autem maior est pugna
+            ae<lb ed="#V" n="25" break="no"/>quius debetur praemium, ergo uiduis etiam
+            de<lb ed="#V" n="26" break="no"/>betur aureola. Atque adeo non sunt tres
+            tan<lb ed="#V" n="27" break="no"/>tum.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1201">
+            <lb ed="#V" n="28"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Aureola est praemium, quod
+            operi<lb ed="#V" n="29" break="no"/>bus supererrogationis tribuitur, ait enim Beda
+            <lb ed="#V" n="30"/>super illud Exo. 25. Aliam coronam aurcolam
+            <lb ed="#V" n="31"/>&amp;c. Aureo lam deorum praemio recte intelligi,
+            <lb ed="#V" n="32"/>qui generalia mandata spontaneae uitae
+            perfe<lb ed="#V" n="33" break="no"/>dioris electione transcendunt, sed ubi
+            necessi<lb ed="#V" n="34" break="no"/>tas occurrit confitendi fidem, non est opus
+            su<lb ed="#V" n="35" break="no"/>pererogationis, iuxta illud Romanos. 10. Cor
+            <lb ed="#V" n="36"/>de creditur ad iustitiam, ore autem confessio
+            <lb ed="#V" n="37"/>sit ad salutem, ergo illis martyribus non
+            de<lb ed="#V" n="38" break="no"/>bibicur aureola.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1229">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Omne praemium quod in patria com.
+            <lb ed="#V" n="40"/>ferendum est, alicui uirtutis operi respondet,
+            <lb ed="#V" n="41"/>quod ex Dei dono procedit, imo aureolae non
+            <lb ed="#V" n="42"/>conferuntur nisi propter opera consilii, quae ait
+            <lb ed="#V" n="43"/>Deda esse supererogationis, praedicare autem &amp;
+            <lb ed="#V" n="44"/>docere non semper est singulare Dei donum,
+            <lb ed="#V" n="45"/>neque opus consilii, imo saepe fit per scientiam
+            <lb ed="#V" n="46"/>acquisitam humano studio, ergo doctoribus
+            <lb ed="#V" n="47"/>non debentur aureolae.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1252">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Quarto. Si essent tres aureolz, non deberent
+            <lb ed="#V" n="49"/>esse aequales, quia nec dignitas operis est
+            aequa<lb ed="#V" n="50" break="no"/>lis. Neque uero discerni posset quaedam esset
+            ex<lb ed="#V" n="51" break="no"/>cellentior, nam ex una parte uirginitas
+            uide<lb ed="#V" n="52" break="no"/>tur excellere, quippe cum de uirginibus
+            lega<lb ed="#V" n="53" break="no"/>tur Apocalypsis. 7. quod sequuntur agnum quo
+            <lb ed="#V" n="54"/>cunque ierit. Sed ex alia parte uidetur
+            marty<lb ed="#V" n="55" break="no"/>rium excellentius, dicente Augustino in lib.
+            <lb ed="#V" n="56"/>de uirginitate, quod nemo ausus fuit praeferre
+            <lb ed="#V" n="57"/>uirginitatem martyrio. Sed &amp; doctrina
+            praedi<lb ed="#V" n="58" break="no"/>cationis uidetur ambobus praeeminere ex
+            par<lb ed="#V" n="59" break="no"/>te obiecti, nam uer fatur circa intelligibiles
+            ue<lb ed="#V" n="60" break="no"/>ritates, cum uirginitas, &amp; martyrium
+            uersen<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>tur circa sensibiles affectus, non ergo apte
+            pos<lb ed="#V" n="62" break="no"/>sunt tres aureolae distingui.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1289">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Quinto. Si Aureolae essent ponendo, maxime
+            <lb ed="#V" n="64"/>Christo competerent, quippe qui &amp; uirgo &amp;
+            <lb ed="#V" n="65"/>doctor fuit &amp; mortem pertulit. Item deberent
+            <lb ed="#V" n="66"/>&amp; Angelis. Nam loquens de uirginitate
+            Hiero<lb ed="#V" n="67" break="no"/>nymus ait. In carne praeter carnem uiuere
+            po<lb ed="#V" n="68" break="no"/>tius est uita angelica, quam conueniunt illi
+            do<lb ed="#V" n="69" break="no"/>tes, &amp; tame neque Christo, neque angelis, neque
+            <lb ed="#V" n="70"/>corporibus aureolae istae assignantur, ergo non
+            <lb ed="#V" n="71"/>sunt tres. In contrarium autem est sanctorum
+            <lb ed="#V" n="72"/>patruum, &amp; ecclesiae authoritas.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1314">
+            <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem nouem conclusionibus
+            respon<lb ed="#V" n="74" break="no"/>detur. Prima. Tres sunt nec pauciores, nec
+            plu<lb ed="#V" n="75" break="no"/>res aureolae, scilicet uirginitatis, martyrii, &amp;
+            <lb ed="#V" n="76"/>doctrinae. Aureola nanque, ut modo
+            constitu<lb ed="#V" n="77" break="no"/>tum reliquimus, est gaudium quod propter
+            sin<lb ed="#V" n="78" break="no"/>gularem uictoriam in hac humana militia par
+            <lb ed="#V" n="79"/>tam per excellentiam uictori confertur. Sumit
+            <lb ed="#V" n="80"/>autem hic ternarius numerus &amp; secundum
+            ho<lb ed="#V" n="81" break="no"/>stes contra quos pugnamus, &amp; secundum
+            uirtu<lb ed="#V" n="82" break="no"/>tes quibus dimicamus, &amp; secundum tria quibus.
+            <lb ed="#V" n="83"/>Christo uincentes configuramur. Hostes
+            nan<lb ed="#V" n="84" break="no"/>que sunt caro, mundus, &amp; daemon. In pugna
+            <lb ed="#V" n="85"/>uero quae est contra carnem, illa est uictoria
+            po<lb ed="#V" n="86" break="no"/>tissima, quae auenereis insultibus, &amp;
+            uoluptati<lb ed="#V" n="87" break="no"/>bus, uiolentissime inter omnia delectabilia
+            ta<lb ed="#V" n="88" break="no"/>ctus pugnantibus, per continentiam obtinetur,
+            <lb ed="#V" n="89"/>quae utique uictoria in uirginitate sita est. Et
+            i<lb ed="#V" n="90" break="no"/>deo prima debetur uirginitati aureola. Contra
+            <lb ed="#V" n="91"/>mundum uero illa est ilsustristima, cum eius
+            infestam<lb ed="#V" n="92" break="no"/>persecutionem, &amp; tyrannidem usque ad mortem
+            <lb ed="#V" n="93"/>sustinemus, &amp; ideo secunda aureola debetur
+            <lb ed="#V" n="94"/>martyribus. In pugna uero contra diabolum
+            <lb ed="#V" n="95"/>illa est suprema, cum quis non solum a se,
+            ue<lb ed="#V" n="96" break="no"/>rum &amp; a mentibus hominum, quos calumnia
+            <lb ed="#V" n="97"/>tor ille seducere pergit, propulsat, quod fit per
+            <lb ed="#V" n="98"/>fanam doctrinam, &amp; ueritatis lucem, &amp; ideo
+            <lb ed="#V" n="99"/>tertia aareola debetur doctoribus.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1376">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Atqui aureolae istae tribus praeterea animi
+            <lb ed="#V" n="101"/>uirtutibus respondent, doctrina. T rationali.
+            <lb ed="#V" n="102"/>per quam ueritas fidei diffunditur, &amp;
+            propaga<lb ed="#V" n="103" break="no"/>tur. aureola uero martyri respondet irascibili
+            <lb ed="#V" n="104"/>quae circa ardua uersatur, &amp; praecipue circa
+            pe<lb ed="#V" n="105" break="no"/>ricula mortis, led aureola uirginitatis
+            respon<lb ed="#V" n="106" break="no"/>det concupiscibili, quae uersatur circa
+            delecta<lb ed="#V" n="107" break="no"/>bilia tactus &amp; praecipue circa uenerea.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1397">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Rursus per dostrine praedicationem assimilz
+            <lb ed="#V" n="109"/>tur doctores Christo, quatenus mediatori Dei,
+            <lb ed="#V" n="110"/>&amp; hominum, qui quaecunque audiuit a parte
+            <lb ed="#V" n="111"/>fecit nobis manifesta, per aureolam uero
+            uirgi<lb ed="#V" n="112" break="no"/>nitatis assimilantur ei uirgines, quatenus
+            exem<lb ed="#V" n="113" break="no"/>plar fuit &amp; deeus totius puritatis, sed &amp;marty
+            <lb ed="#V" n="114"/>res eum imitat quatenus mortem pertulit crucis.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1417">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Quod si quis arguat, quod cum tres illae aureo
+            <lb ed="#V" n="116"/>lae tribus cardinalibus adaptentur, ut doctrina,
+            <lb ed="#V" n="117"/>prudentie, &amp; martyrium fortitudini, &amp;
+            tempe<lb ed="#V" n="118" break="no"/>rantiae, uirginitas, alia etiam debuit iustitiae
+            con<lb ed="#V" n="119" break="no"/>stitui, imo &amp; alia professo paupertati, atque alia
+            <lb ed="#V" n="120"/>obedienti, quae sunt consil iorum opera.
+            Respon<lb ed="#V" n="121" break="no"/>detur, quod cum iustitia in omni uirtute
+            continea<lb ed="#V" n="122" break="no"/>tur, &amp; pariter obedientia, non indigebant singu
+            <lb ed="#V" n="123"/>Iari aureola, &amp; quamuis paupertas sit opus per
+            <lb ed="#V" n="124"/>tectionis, non tamen tantum habet difficultatin
+            <pb ed="#V" n="272-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>in comparanda uictoria, quam pugna carnis
+            <lb ed="#V" n="2"/>&amp; ideo illi non debetur au reola, sed iudicaria
+            <lb ed="#V" n="3"/>potestas, ut dictum est.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1453">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> De uirginitate hic non est proprius disput!
+            <lb ed="#V" n="5"/>di locus, pertinet enim ad materiam
+            temperan<lb ed="#V" n="6" break="no"/>tiae, de qua ideo uirtate disputat D. Thom. 22.
+            <lb ed="#V" n="7"/>quaest. 152. sed solum ad hunc locum de ipsius
+            <lb ed="#V" n="8"/>sureola dicere spectat De qua aliqui sic
+            senti<lb ed="#V" n="9" break="no"/>unt, quod ad aureolam sufficiat actu
+            uirginita<lb ed="#V" n="10" break="no"/>tem seruasse, dum tamen homo beatitudinem
+            obti<lb ed="#V" n="11" break="no"/>neat, etiam si non habuerit propositum ille
+            per<lb ed="#V" n="12" break="no"/>petuo seruandi. At, uero aduersus hanc
+            opinio<lb ed="#V" n="13" break="no"/>nem statuitur secunda conclusio!. Ad aureolam
+            <lb ed="#V" n="14"/>uirginitatis requiritur propositum perpetuo
+            <lb ed="#V" n="15"/>uirginitatis seruandae. Nam secundum aliam
+            <lb ed="#V" n="16"/>opinionem etiam illa uirgo quae propositum
+            <lb ed="#V" n="17"/>haberet nuben di, obtineret aureolam, quod utique
+            <lb ed="#V" n="18"/>Sancti non approbant Aureola enim
+            uirginita<lb ed="#V" n="19" break="no"/>tis praemiuni est illius singularis uirtutis
+            qua<lb ed="#V" n="20" break="no"/>tenus rationem habet uirtutis. Virtus autem
+            <lb ed="#V" n="21"/>uirginitatis ex obiecto est continentia carnis,
+            <lb ed="#V" n="22"/>seu non experiri delectationem illam, ergo non
+            <lb ed="#V" n="23"/>habebit ratione singularis uirtutis, nisi per
+            <lb ed="#V" n="24"/>propositum uoluntatis illam perpetuo
+            seruan<lb ed="#V" n="25" break="no"/>di atque adeo sine illo proposito uirginitati non
+            <lb ed="#V" n="26"/>debetur aureola, neque centenarius fructus, neque
+            <lb ed="#V" n="27"/>uero uiduae sexagenarius, nisi simile
+            proposi<lb ed="#V" n="28" break="no"/>tum perpetuae continentiae habeat. Votum autem
+            <lb ed="#V" n="29"/>non est necessarium, quamuis per ipsum fiat
+            uir<lb ed="#V" n="30" break="no"/>ginitas perfectior, &amp; per solenne perfectissima.
+            <lb ed="#V" n="31"/>Vnde Augustinus in libro, De nuptiis &amp;
+            concupi<lb ed="#V" n="32" break="no"/>scentia. Virginitas, inquit, est in carne
+            corrupti<lb ed="#V" n="33" break="no"/>bili incorruptionis perpetua mediratio, hoc
+            <lb ed="#V" n="34"/>est propositum perpetuae conseruationis
+            il<lb ed="#V" n="35" break="no"/>lius. Et illic rursum. Virginitas, inquit, est
+            con<lb ed="#V" n="36" break="no"/>tinentia, quia integritas carnis ipsi creatori
+            <lb ed="#V" n="37"/>animae &amp; carnis uouetur, consecratur, seruatur.
+            <lb ed="#V" n="38"/>Vouetur, idest, offertur. Dicitur enim uirgo a
+            <lb ed="#V" n="39"/>carnis uirore, qui est in mentis proposito.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1535">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Virgo etiam quae absque tali
+            <lb ed="#V" n="41"/>proposito ab hac luce migrauerit gaudio de
+            <lb ed="#V" n="42"/>sua integritate oblectabitur. Conceditur, sed
+            <lb ed="#V" n="43"/>tamen illud nec est aureola, nec tale meretur
+            <lb ed="#V" n="44"/>nomen.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1549">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Vnde D. Tho. quaestione citata art. 1. Tria in
+            <lb ed="#V" n="46"/>quit sunt in uirginitate consideranda. Primum
+            in<lb ed="#V" n="47" break="no"/>tegritas carnis. Et hoc est illi acciduntale.
+            <lb ed="#V" n="48"/>Nam ut. 1. de ciuitate Dei idem ait Augustinus
+            men<lb ed="#V" n="49" break="no"/>bra ille possunt diuersis casibus uulnerata uim
+            <lb ed="#V" n="50"/>perpeti, &amp; a medicis &amp; ab obstetricibus &amp;
+            a<lb ed="#V" n="51" break="no"/>liunde. Secundum est in experientia uo
+            luptuo<lb ed="#V" n="52" break="no"/>sae delectationis in resolutione seminis. Et hoc
+            <lb ed="#V" n="53"/>est materiale, scilicet illam non experiri. Tertium
+            <lb ed="#V" n="54"/>uero est formale, nempe propositum quod est
+            <lb ed="#V" n="55"/>in anima. In regritas enim carnis res naturalis
+            <lb ed="#V" n="56"/>estatque adeo non est uirtus nisi illo sancto
+            pro<lb ed="#V" n="57" break="no"/>posito induatur. Quando ergo illud materiale
+            <lb ed="#V" n="58"/>perditur, uon tamen sponte, sed per uim
+            relu<lb ed="#V" n="59" break="no"/>cante uirgine, non amittitur uirginitas,
+            quip<lb ed="#V" n="60" break="no"/>pe quae semper seruatur in mente. Quamuis in
+            <lb ed="#V" n="61"/>illa uiolentia illecebra carnis uoluptasque
+            insur<lb ed="#V" n="62" break="no"/>gat, quinetiam si ui corrupta concipiat. Siue uis
+            <lb ed="#V" n="63"/>illa in contumeliam fidei,, siue alia de causa in
+            <lb ed="#V" n="64"/>feratur. Vnde beata Lucia, Si me, inquit,
+            inuitam<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>uiolare feceris, mihi castitas duplicabitur ad
+            <lb ed="#V" n="66"/>coronam. Non quod duas esset obtentura uirginit a
+            <lb ed="#V" n="67"/>tis aureolas, sed quod illi aureolae aliud accessurum
+            <lb ed="#V" n="68"/>erat gaudium propter patientiam toleratae
+            in<lb ed="#V" n="69" break="no"/>iuriae. Si uero sua sponte &amp; uoluntate quis
+            reso<lb ed="#V" n="70" break="no"/>lutionem seminis uoluptuose experiatur,
+            irre<lb ed="#V" n="71" break="no"/>cuperabiliter perdit uirginitatem, atque adeo au
+            <lb ed="#V" n="72"/>reolae ius. Et in hoc sensu ait Hieronymus
+            <lb ed="#V" n="73"/>Deum non posse uirginitatem post ruinam
+            re<lb ed="#V" n="74" break="no"/>parare, licet possit per poenitentiam peccatum
+            <lb ed="#V" n="75"/>tolli, quinetiam deinceps per cumulatos
+            poeni<lb ed="#V" n="76" break="no"/>tentiae fructus praemium essentiale augeri.
+            Cu<lb ed="#V" n="77" break="no"/>ius Magdalena nobis documentum praeouit.
+            <lb ed="#V" n="78"/>Veruntamen dum qui uirginitatem
+            propo<lb ed="#V" n="79" break="no"/>tuit delectationes morosas mortales sua lpon
+            <lb ed="#V" n="80"/>te sentit, aut mente uel in nuptias uel
+            fornica<lb ed="#V" n="81" break="no"/>tionen consentit, citra ullam tamen seminis
+            <lb ed="#V" n="82"/>emissionem, perdit quidem uirginitatem, atque
+            <lb ed="#V" n="83"/>adeo si in illo statu decederet, aureolam non
+            <lb ed="#V" n="84"/>obtineret, potest tamen per poenitentiam eam
+            <lb ed="#V" n="85"/>cecuperare, &amp; integrato eodem proposito
+            per<lb ed="#V" n="86" break="no"/>petuae continentiae, suae non frustrabitur aureole,
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1645">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Percontaris autem utrum srigidi &amp; eunuchi
+            <lb ed="#V" n="88"/>ad gener andum imo ad coeundum inepti, de
+            <lb ed="#V" n="89"/>quibus supra in materia de matrimonio
+            dixi<lb ed="#V" n="90" break="no"/>mus, ualeant uirginitatis aureolam
+            promoue<lb ed="#V" n="91" break="no"/>ri. Apparet enim non posse, quia necessitas non
+            <lb ed="#V" n="92"/>est uirtus. Hoc tamen non obstante in libro de
+            <lb ed="#V" n="93"/>sancta uirginitate Augustinus affirmando re.
+            <lb ed="#V" n="94"/>spondet. Dum enim propositum habent
+            uxo<lb ed="#V" n="95" break="no"/>rem non ducendi, faciunt de necessitate uirtu.
+            <lb ed="#V" n="96"/>tem. Ait quippe, quibus uitile membrum debi.
+            <lb ed="#V" n="97"/>litatur, ut generare uon possint, ut sunt
+            eunu<lb ed="#V" n="98" break="no"/>chi, cum christiani fiunt, &amp; Dei praecepta cust
+            o<lb ed="#V" n="99" break="no"/>diunt, sufficit propositum non habendi
+            con<lb ed="#V" n="100" break="no"/>iugem.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1679">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Diuus Thomas impraesentiarum negat ante
+            <lb ed="#V" n="102"/>legem euangelicam uirginitatem sub consilio
+            <lb ed="#V" n="103"/>fuisse, atque adeo aurcola fuisse dignam. Hoc tamen
+            <lb ed="#V" n="104"/>supra distin. 30. q. 2. art. 1. dilputauimus, in
+            al<lb ed="#V" n="105" break="no"/>teram partem sub peritor um censura inclinantes.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1694">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="107" break="no"/>tur, quod quibusdam pensatis rationibus
+            ma<lb ed="#V" n="108" break="no"/>iorem pugnam sustinent uirgines, sed aliis per
+            <lb ed="#V" n="109"/>pensis oe aiorem uiduae. In uirgines nanque multa
+            <lb ed="#V" n="110"/>conspirant tentamenta. Concupiscentia nanque propter
+            <lb ed="#V" n="111"/>refraenati sanguinis repressionem ardetius
+            exu<lb ed="#V" n="112" break="no"/>rit, &amp; rem exper u di desiderium ob
+            curiosita<lb ed="#V" n="113" break="no"/>tem uehementius incitat. Homines enim ad il.
+            <lb ed="#V" n="114"/>la quae experti non sunt, auidius anhelant. Mox
+            <lb ed="#V" n="115"/>&amp; existimatio maioris uoluptatis, quam in rei
+            <lb ed="#V" n="116"/>ueritate turpitudo illa habet, ignem insufflat,
+            <lb ed="#V" n="117"/>&amp; minor quam par est detrimentorum opinio,
+            <lb ed="#V" n="118"/>quae tamen detriment a magna secum affert
+            cor<lb ed="#V" n="119" break="no"/>rupta uirginitas, illecebrarum relaxat habenas
+            <lb ed="#V" n="120"/>Praeter quam si prolis cupido inter haec sese
+            in<lb ed="#V" n="121" break="no"/>sinuet, atque aliarum uoluptatum quae solent
+            <lb ed="#V" n="122"/>maritis accrescere. Viduas autem ex altera
+            par<lb ed="#V" n="123" break="no"/>te praeteritarum delectationem memoria ual.
+            <lb ed="#V" n="124"/>de infestat. Sed tamen quia ab aliis
+            enarratis<lb ed="#V" n="125" break="no"/>hostibus liberiores sunt, non tam acri
+            subdun<lb ed="#V" n="126" break="no"/>tur pugnae, quam uirgines. Quicquid autem
+            <lb ed="#V" n="127"/>sit de pugna, aureola tamen &amp; palma non ei,
+            <lb ed="#V" n="128"/>sed uictoriae decernitur. Laus autem uictoria
+            <pb ed="#V" n="273-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>est nunquam hosti succumbere, hoc enim est
+            <lb ed="#V" n="2"/>in mllitia pulcherrimum. Et ideo non uidurta
+            <lb ed="#V" n="3"/>ti, sed uirginitati proposita est aureola.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1758">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Et per haec diluitur dubitatio de
+            sacratissi<lb ed="#V" n="5" break="no"/>ma uirgine, an uere habeat uirginitatis
+            aurco<lb ed="#V" n="6" break="no"/>lam. Haud enum desunt qui id negent, propter
+            <lb ed="#V" n="7"/>ea quod nullam sensit pugnam carnis aduersus
+            spi<lb ed="#V" n="8" break="no"/>ritum. Quibus ut ali contra licaut afarmento.
+            <lb ed="#V" n="9"/>habere aureolam, in aliud impungunt
+            extre<lb ed="#V" n="10" break="no"/>mum, dicentes habuisse puguam carnis, tametsi
+            <lb ed="#V" n="11"/>propter excellentiam temperantiae &amp; continentiae,
+            <lb ed="#V" n="12"/>quam habuit in gradu heroico illam non senserit.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1781">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Sed iste bifar iam peccant. Primum
+            conceden<lb ed="#V" n="14" break="no"/>tes in Deipara uirgine insultum aliquem aut
+            <lb ed="#V" n="15"/>illecebram &amp; tentationem carnis, cum aut
+            fo<lb ed="#V" n="16" break="no"/>mitem non habuerit, aut eius inclinationem
+            ha<lb ed="#V" n="17" break="no"/>buerit prorsus restinctam &amp; ligatam. Secundo
+            <lb ed="#V" n="18"/>quia si illa non sentit, nihil ad laudem referebat
+            <lb ed="#V" n="19"/>illam habuisse. Quare non est piuntalem luctam
+            <lb ed="#V" n="20"/>in intemerata uirgine admitere. Diuendum
+            er<lb ed="#V" n="21" break="no"/>go est, quod etiam si carnis pugnam nullam
+            ha<lb ed="#V" n="22" break="no"/>buerit, habet tamen aureolam modo excellentis
+            <lb ed="#V" n="23"/>simo. Seruauit enim illam integritatem quae in
+            <lb ed="#V" n="24"/>membris ecclesiae uirginitas aestimatur. Et
+            quan<lb ed="#V" n="25" break="no"/>do uirtutes sunt in gradu heroico, quamuis
+            nul<lb ed="#V" n="26" break="no"/>lus sit passionum insultus, adeo uirtus nec per
+            <lb ed="#V" n="27"/>fectionem suam nec nomen perdit, ut sit etia per
+            <lb ed="#V" n="28"/>fectior. Praesertim quod beata uirgo pie
+            credi<lb ed="#V" n="29" break="no"/>tur si non carnis, Satanae tamen iacula &amp;
+            ten<lb ed="#V" n="30" break="no"/>tamenta pertulisse, si quidem Christum etiam
+            <lb ed="#V" n="31"/>ipm Deum uersutus ille adoriri non fuit ueritus.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1826">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> De martyrio que materia est fortitudinis
+            di<lb ed="#V" n="33" break="no"/>sputat D. Tho. 2 2. q. 24 de cuius igitur
+            tan<lb ed="#V" n="34" break="no"/>tum aureola affertur hic consideratio. De qua
+            <lb ed="#V" n="35"/>subiungitur tertia conclusio. Martyribus,
+            per<lb ed="#V" n="36" break="no"/>inde atque uirginibus, aureola debetur. Dictum
+            <lb ed="#V" n="37"/>enim est aureolam non nisi propter insignem
+            <lb ed="#V" n="38"/>uictoriam deberi. Quemadmodum autem in
+            lu<lb ed="#V" n="39" break="no"/>camine aduersus carnem insignis uictoria est,
+            <lb ed="#V" n="40"/>qua contra uenereorum pugnam obtinetur,
+            <lb ed="#V" n="41"/>quɇ accerrima est, &amp; in certamine aduersus
+            <lb ed="#V" n="42"/>mundum illa est illustrissima, quae de tyrannis
+            <lb ed="#V" n="43"/>habetur in causa mortis, quae sut ait
+            Philoso<lb ed="#V" n="44" break="no"/>phus lomnium est terribilium terribilissima. Et
+            <lb ed="#V" n="45"/>ideo martyribus debetur aureola.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1860">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Accedit praeterea ad eius meritum, quod
+            huius<lb ed="#V" n="47" break="no"/>modi uictoria non solum aestimanda est ex
+            pas<lb ed="#V" n="48" break="no"/>sionis uchementia &amp; magnitudine, uerum ex
+            mo<lb ed="#V" n="49" break="no"/>do, ac demum ex causa. Ex uehementia inquam
+            pas<lb ed="#V" n="50" break="no"/>sionis, quia illa strenuissima patientia est, quae
+            <lb ed="#V" n="51"/>tolerandae uiolente morti impenditur,
+            praeser<lb ed="#V" n="52" break="no"/>tim illis mortis tolerandis generibus, quibus
+            <lb ed="#V" n="53"/>martyres sunt excoriati, assati, ac dilaniati. Ex
+            <lb ed="#V" n="54"/>modo uero, quonians ut Aristoteles 3 &amp; 7. Et hic.
+            do<lb ed="#V" n="55" break="no"/>cet luirtus fortitudmis plus laudis in
+            expectan<lb ed="#V" n="56" break="no"/>do, quam in aggrediendo meretur, &amp; martyres no
+            <lb ed="#V" n="57"/>solum tormentorum truculentiam expectabant,
+            <lb ed="#V" n="58"/>uerum inermes se se crucibus offerebant, tanquam
+            <lb ed="#V" n="59"/>oues in medio luporum. Non modo nomine
+            of<lb ed="#V" n="60" break="no"/>fendentes, uerum nec se iosos defendentes, imo
+            <lb ed="#V" n="61"/>paratiores morti ferendae, quam tyranni erant
+            infe<lb ed="#V" n="62" break="no"/>rendae. Quod quidem admirabile ctiam tyt annis
+            <lb ed="#V" n="63"/>ipsis genus fortitudinis erat, &amp; Christianae
+            fa<lb ed="#V" n="64" break="no"/>miliae peculiare, Christi sanguine progenitz.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Causa denique martyrium in culmine collocat.
+            <lb ed="#V" n="66"/>Non enim tantum in protectionem uirtutis aut rei
+            <lb ed="#V" n="67"/>publicae se se martyres morti exponunt, uerum
+            <lb ed="#V" n="68"/>&amp; in defensionem &amp; confirmationem fidei quae
+            <lb ed="#V" n="69"/>omnium est uirtutum fundamentum, &amp; spe
+            cae<lb ed="#V" n="70" break="no"/>lestis retributionis, quae omnium obtinec prae
+            <lb ed="#V" n="71"/>mtorum fastigium, &amp; propter charitatem Dei,
+            <lb ed="#V" n="72"/>quae est totius perfectionis consummario, &amp;
+            pe<lb ed="#V" n="73" break="no"/>culiariter propter Chrestum ipsum, qui ut nos
+            <lb ed="#V" n="74"/>a Satanica tyrannide liberaret, &amp; in Dei
+            hlios<lb ed="#V" n="75" break="no"/>adoptaset, mortem pertulit crucis.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1931">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Ex iis argumentum secundum principale so
+            <lb ed="#V" n="77"/>Iutum restat. Nam etsis ut ait Beda] aureolx
+            ope<lb ed="#V" n="78" break="no"/>ribus supererogationis debeantur, non tamen ea
+            <lb ed="#V" n="79"/>ratione qua sunt supererogationis, sed ea qua
+            <lb ed="#V" n="80"/>sunt perfectionis, &amp; ideo martyr non solum est
+            <lb ed="#V" n="81"/>aureola dignus, quando extra necessitatem sua
+            <lb ed="#V" n="82"/>se sponte martyrio offert, uerum etiam dum a
+            ty<lb ed="#V" n="83" break="no"/>ranno captus, necessitas praecepti in gruit
+            consi<lb ed="#V" n="84" break="no"/>ten di fidem, dum modo tunc uoluntate accepret
+            <lb ed="#V" n="85"/>mortem Ratio enim &amp; meritum mart yrii non com
+            <lb ed="#V" n="86"/>sittit in passione mortis quatenus ab alio
+            infer<lb ed="#V" n="87" break="no"/>tur, sed quatenus a martyre per ultroueam
+            uirtu<lb ed="#V" n="88" break="no"/>tis patientiam suscipitur. Quare qui retinens in
+            <lb ed="#V" n="89"/>patibu lum raperetur, non esset martyri.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e1966">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen ad perfectam martirit rationem,
+            <lb ed="#V" n="91"/>ut mors sine uoluntate non sufficit, ita neque sine
+            <lb ed="#V" n="92"/>morte uoluntas Vnde quamuis quis auidissime
+            <lb ed="#V" n="93"/>martyrium siciatfut de Patre nostro &amp; de Diuo
+            <lb ed="#V" n="94"/>Francilco ac de aliis legitur luon est citra
+            perpes<lb ed="#V" n="95" break="no"/>sionem mortis uere martyr, quamuis seruo
+            cha<lb ed="#V" n="96" break="no"/>ritatis possit praemium essentiale sibi augere,
+            <lb ed="#V" n="97"/>plusquam si esset martyr. Palma enim martyrii
+            <lb ed="#V" n="98"/>propterea non tribuitur niti susceptae morti, quod
+            <lb ed="#V" n="99"/>quantuncunque qui illam affecte, ditficulcatem
+            <lb ed="#V" n="100"/>tamen non nisi sub ipsum conflictus articulum
+            pa<lb ed="#V" n="101" break="no"/>titur, ubi ideo ad doloris tolerantiam actus ipsos
+            <lb ed="#V" n="102"/>internos fortitudinie &amp; charitatis intendi
+            neces<lb ed="#V" n="103" break="no"/>se est, &amp; nouas acquirere uires, sicuti in actibus
+            <lb ed="#V" n="104"/>impudicis usu uentt, tunc enim affectus
+            uche<lb ed="#V" n="105" break="no"/>mentius feruet. Quod autem meritum
+            uolunta<lb ed="#V" n="106" break="no"/>tis sine morte saepe sit maior, constantissimum est.
+            <lb ed="#V" n="107"/>Sunt enim multi sancti in gloria, qui citra mar
+            <lb ed="#V" n="108"/>tvrium nonnullis martiribus beatitudine essentia
+            <lb ed="#V" n="109"/>Ii antecellum, ut Ioan. Euangelista, &amp; Diua
+            Mag<lb ed="#V" n="110" break="no"/>dalena. Nam &amp; poenitentiam ipsam D.
+            Grego<lb ed="#V" n="111" break="no"/>rius genus arbitratur martycii. Ait quippe.
+            Quam<lb ed="#V" n="112" break="no"/>uis occasio persecutionis desit, habet tamen &amp;
+            <lb ed="#V" n="113"/>pax nostra martyrium suum, quia etsi carnis
+            col<lb ed="#V" n="114" break="no"/>la non subicimus, spirituali tamen gladio
+            cae<lb ed="#V" n="115" break="no"/>nalia desideria in mete trucidamus. Hec ille,
+            <lb ed="#V" n="116"/>Quanquam poenitentium afflictiont aureola non
+            <lb ed="#V" n="117"/>debeatur, quoniam poenitentia non dicit
+            uehe<lb ed="#V" n="118" break="no"/>mentem pugnam, sed illam mensuram, quae ad
+            <lb ed="#V" n="119"/>corpus edomandu idonea est &amp; ideo excessus non
+            <lb ed="#V" n="120"/>em uirtus. At citra poenitetiam cunctis martyribus lo
+            <lb ed="#V" n="121"/>gissime antecellit sacratissima uirgo. Tametsi
+            <lb ed="#V" n="122"/>non desine qui enim martyrum catalogo
+            adscri<lb ed="#V" n="123" break="no"/>bere contendant, propter uerbum fenis illius
+            <lb ed="#V" n="124"/>Simeoues Lucae. 2. Tuam ipsius animam
+            per<lb ed="#V" n="125" break="no"/>transibit glaudius. Quinetiam in sermone de
+            as<lb ed="#V" n="126" break="no"/>sumptione Hieronymus. Recte, iaquit,
+            dixe<lb ed="#V" n="127" break="no"/>1im, Dei genitrix uirgo &amp; martyr fuit, quamuis
+            <lb ed="#V" n="128"/>in pace uitam fintuerit. Vnde etiam ipsius
+            ani<pb ed="#V" n="273-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>mim pertransiuit gladius, scilicet dolor de
+            mor<lb ed="#V" n="2" break="no"/>te slii.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2061">
+            At uero(ut Diuus Thomas imprae
+            sen<lb ed="#V" n="3" break="no"/>tiarum ait, &amp; certe dicendum uidetur) non illa
+            ra<lb ed="#V" n="4" break="no"/>tione tuit mar vr, quia martyrii aureolam
+            ha<lb ed="#V" n="5" break="no"/>beat. Martyr enim [ut ait Isidorus ] idem est
+            <lb ed="#V" n="6"/>Grate, quod testis idemque fidei, &amp; ecclesiam non
+            <lb ed="#V" n="7"/>recipit alios ut testes fidei, quam eos, qui
+            mor<lb ed="#V" n="8" break="no"/>tem, in eius testimonium pertu lerunt.
+            Appel<lb ed="#V" n="9" break="no"/>lauit autem eam Hieronymus martyrem, ob
+            <lb ed="#V" n="10"/>quandam similitudinem, scilicet ob
+            uchemen<lb ed="#V" n="11" break="no"/>tissimum doloris sen sum, quelin corde habuit de
+            <lb ed="#V" n="12"/>morte alii, quod quaedam fuit imago martyrii.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2085">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Atque hac ratione Bernardus tria distinxit
+            <lb ed="#V" n="14"/>martyrum genera, scilicet, uoluntate non nece,
+            <lb ed="#V" n="15"/>ut loannes Ruangelista, uoluntate &amp; nece, ut
+            <lb ed="#V" n="16"/>stephanns, nece &amp; non uoluntate, ut
+            Innocen<lb ed="#V" n="17" break="no"/>tes.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2099">
+            <lb ed="#V" n="18"/><milestone ed="#V" unit="p" rend="indent"/> At uero nonnulli intelligentes, quod ut sola
+            <lb ed="#V" n="19"/>uoluntate absque nece, ita neque sola nece absque
+            <lb ed="#V" n="20"/>uoluntate ratio martycui completur, ut facerent
+            <lb ed="#V" n="21"/>Innocentes perfecte martyres, dixerunt
+            acce<lb ed="#V" n="22" break="no"/>leratum eis fuisse rationis usum, ue luri Ioanni
+            <lb ed="#V" n="23"/>Baptistz in utero matris. Veruntamen hoc non
+            <lb ed="#V" n="24"/>est communi Thcologoru authoritate susceptum.
+            <lb ed="#V" n="25"/>Et ideo dicendum sur insinuare uidetur
+            Bernar<lb ed="#V" n="26" break="no"/>dus ] quod sicut Ioannes Euangelist a non fuit
+            <lb ed="#V" n="27"/>perfecte martyr, sed sola uolutate, ita neque in
+            <lb ed="#V" n="28"/>nocentes nisi sola nece, &amp; ideo neq habent per
+            <lb ed="#V" n="29"/>sectam aureolam, sed quandam eius
+            participatio<lb ed="#V" n="30" break="no"/>nem, nempe gaudium, quod mortem pro
+            Chri<lb ed="#V" n="31" break="no"/>sto fuerint perpessi.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2133">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tamen est de morte, cuius passio ad
+            <lb ed="#V" n="33"/>martyrium est necessaria. Nam cum meritum
+            <lb ed="#V" n="34"/>lausque Martyrii, ut dictum est, non tam in uio
+            <lb ed="#V" n="35"/>Ienta illatione, quam in spontanea acceptatio
+            <lb ed="#V" n="36"/>ne consistat, uidetur ille qui let hale uulnus
+            ac<lb ed="#V" n="37" break="no"/>cepit, licet medicorum postes diligentia, aut forte
+            <lb ed="#V" n="38"/>miraculo mortem euaserit, esse nihilominus
+            mar<lb ed="#V" n="39" break="no"/>tyrem, &amp; e conuerso, qui minori quam lethali
+            uulne<lb ed="#V" n="40" break="no"/>re laesus fuit propter Deum, si nihilominus
+            inclu<lb ed="#V" n="41" break="no"/>ria, &amp; negligentia mortem obiit, non esse
+            mar<lb ed="#V" n="42" break="no"/>tyrem, &amp; tamen ecclesia neque illum
+            catalogo<lb ed="#V" n="43" break="no"/>adscribet, neque istum non adscribet.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2163">
+            Respon<lb ed="#V" n="44" break="no"/>detur, quod qui uulnus accepit lethale,
+            quan<lb ed="#V" n="45" break="no"/>uis non illico animam expiret, sed post aliquod
+            <lb ed="#V" n="46"/>temporis spacium moriarur, martyr
+            existiman<lb ed="#V" n="47" break="no"/>dus est, atq. adeo aureola dignus. Vt de beata
+            <lb ed="#V" n="48"/>Caecilia atque aliis compluribus martyribus me
+            <lb ed="#V" n="49"/>morix proditum est, qui in carcere sunt
+            defun<lb ed="#V" n="50" break="no"/>ai. Si uero uulnus tale fuerit, ut medicorum
+            <lb ed="#V" n="51"/>iudicio aestimaretur lethale nihilominus tamen
+            <lb ed="#V" n="52"/>aliqua exquisitilsima medicina, &amp; diligentia
+            e<lb ed="#V" n="53" break="no"/>uaterit, non est martyr, quia ecclesia nullum
+            me<lb ed="#V" n="54" break="no"/>dicorum iudicium, sed solam mortem, tanquam
+            suf<lb ed="#V" n="55" break="no"/>siciens testimonium approbat martirii. Secus
+            <lb ed="#V" n="56"/>forte si manifeste constaret solo supernaturali
+            <lb ed="#V" n="57"/>miraculo fuisse post tale uulnus seruarum, Isi em
+            <lb ed="#V" n="58"/>hoc euidens esset, fortasse haberetur pro marty
+            <lb ed="#V" n="59"/>re, postquam illa tanquam mors naturalis reputare
+            <lb ed="#V" n="60"/>tur. Quamuis neque hoc certo statuerim, sed
+            iudi<lb ed="#V" n="61" break="no"/>cio ecclesiae relinquendum est. Si uero uulnus non
+            <lb ed="#V" n="62"/>fuit lethale, nihilominus mors subsecuta est,
+            <lb ed="#V" n="63"/>quia non potuit medicame adhiberi, martyr ille
+            <lb ed="#V" n="64"/>uere est, imo quamuis adhiberi posset medela,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>nontamem, fuit adhibita, quia ille sic uulneratus,
+            <lb ed="#V" n="66"/>aut caesus, non tenetur postquam plagam accepit,
+            <lb ed="#V" n="67"/>tantam dilgentiam adhibere, ut curetur. Scus si
+            <lb ed="#V" n="68"/>adeset, qui facile mederetur, &amp; ille renueret.
+            <lb ed="#V" n="69"/>Tunc enim uideretur mortem plus nimio
+            appe<lb ed="#V" n="70" break="no"/>tiuisse, &amp; se interemisse, quare non haberet
+            pio<lb ed="#V" n="71" break="no"/>mantyre. Quod si roges quid si propter
+            negti<lb ed="#V" n="72" break="no"/>genuam mortuus est? Sunt qui dicant, non esse
+            <lb ed="#V" n="73"/>maityrem, quia non ex aulnere, sed ex urpligt
+            <lb ed="#V" n="74"/>tia morti occubuit. Nululomnus ter ius est
+            ni<lb ed="#V" n="75" break="no"/>si negligentia sit adeo magna, quod lit mortaus
+            <lb ed="#V" n="76"/>culpa, mortem illam tanquam mety ium
+            ducea<lb ed="#V" n="77" break="no"/>dim, quontin gligentia non est causamortis,
+            <lb ed="#V" n="78"/>sed supposit mo nulnere. Quid uero si quis
+            nul<lb ed="#V" n="79" break="no"/>lam accepit plagam neq uerbera, sed sola dintur
+            <lb ed="#V" n="80"/>na carceris afflictione in carceribus pro Curi.
+            <lb ed="#V" n="81"/>sto uita detungitur? D. Thom. impresentiarum
+            <lb ed="#V" n="82"/>ait, quod qui aliquibus uerberbus longe ante
+            susce<lb ed="#V" n="83" break="no"/>ptis, ctiam non! ethalibus in carcere tandem mo
+            <lb ed="#V" n="84"/>iiuntur mariytes reputantur, ut Marcellus
+            Pa<lb ed="#V" n="85" break="no"/>pa, sed tamen. 2. 2. quast.? p. artic. 4. ad. 3. ait.
+            <lb ed="#V" n="86"/>Quod pro sola toletantia carceris, ex illi uel
+            ra<lb ed="#V" n="87" break="no"/>punx diuitiarum martvrium non reputatur,
+            ni<lb ed="#V" n="88" break="no"/>si forte secundum qu ex his sequitur mors. Vbi
+            <lb ed="#V" n="89"/>sola tolerantiz carceris, &amp; cxilii usa ad
+            mor<lb ed="#V" n="90" break="no"/>tem appellat martyrium, quamuis nullauerbs
+            <lb ed="#V" n="91"/>ra praecesserint. Et certe ita uidetur dicendum,
+            <lb ed="#V" n="92"/>dummodo illa tolerantia sit causa mortis. Nam
+            <lb ed="#V" n="93"/>Marcellus licet longae ante fuerat sustibus
+            cae<lb ed="#V" n="94" break="no"/>sus, lesio tamen illa nulla fuit eius mortis
+            cau<lb ed="#V" n="95" break="no"/>sa, sed quia post certum tempus stabulo
+            depu<lb ed="#V" n="96" break="no"/>tatus est ad seruiendum animalibus, &amp; illa fuit
+            <lb ed="#V" n="97"/>afflicione detunctus. Et ratio quoque id
+            persua<lb ed="#V" n="98" break="no"/>det, nam afflictio illa, uerborum loco existima
+            <lb ed="#V" n="99"/>tur. Diuturnitas tamen carceris, nisi tuerit
+            us<lb ed="#V" n="100" break="no"/>que ad mortem, non dicitur martyrium, ut
+            le<lb ed="#V" n="101" break="no"/>gitur de Syluestro.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2294">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Alia uero temporilium bonorum amis sio di
+            <lb ed="#V" n="103"/>tra mortem, etiem si propter Christum fiat, neque
+            <lb ed="#V" n="104"/>martyr ium est, neque aureolam meretur. Quamuis
+            <lb ed="#V" n="105"/>quispiam bons temporalia, scilicet diuitias, uel
+            <lb ed="#V" n="106"/>honorem, uel famam pluris aestimet, quam uitam uim
+            <lb ed="#V" n="107"/>ex genere suo sola uita est, iniqua exponenda
+            <lb ed="#V" n="108"/>egtegius Fortitudinis actus, ut. 3. Ethicorum, ait
+            <lb ed="#V" n="109"/>Philotophus, locum habet.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2315">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec tandem notandum, quod neque
+            uo<lb ed="#V" n="111" break="no"/>luntas appetendi mortem, neque mors ipsa
+            <lb ed="#V" n="112"/>eidem uoluntati adiuncta, nisi causa ad sir
+            fi<lb ed="#V" n="113" break="no"/>dei, aut religionis sufficit ad martyrium.
+            Quan<lb ed="#V" n="114" break="no"/>uis, inquam uita in defensionem Reipublicae,
+            <lb ed="#V" n="115"/>aut pudicitiae, aut alius cuiusuis uirtutis
+            poli<lb ed="#V" n="116" break="no"/>tiae exponatur, nisi id referatur in fidem, aut
+            <lb ed="#V" n="117"/>uirtutem infusam, que aut Christum, aut
+            <lb ed="#V" n="118"/>Deum habet pro obiecto, non censetur,
+            mar<lb ed="#V" n="119" break="no"/>ayrium. Itaque formaliter, uel uirtualiter
+            de<lb ed="#V" n="120" break="no"/>bet esse confessio fidei, &amp; testimonium eius,
+            <lb ed="#V" n="121"/>hoc enim sonat martyr, quod testis fidei.
+            Bea<lb ed="#V" n="122" break="no"/>ta enim Agnes que pro tuenda uirginitate
+            <lb ed="#V" n="123"/>colla gladio sumisit eo celebratur ut
+            mar<lb ed="#V" n="124" break="no"/>tyr, quod id fecit testimonium, fidei, quia
+            uir<lb ed="#V" n="125" break="no"/>ginit atem, quam Christo uouerat, tueri
+            uo<lb ed="#V" n="126" break="no"/>luit. Quare quicunque mortem subiret in
+            te<lb ed="#V" n="127" break="no"/>stimonium alicuius uirtutis, nempe ad defen.
+            <lb ed="#V" n="128"/>dedum esse uirtutem, dummodo fide id
+            Chri<pb ed="#V" n="274-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>sti faceret, uere esset martyr, &amp; pariter qui
+            <lb ed="#V" n="2"/>rempublicam defenderent, ut fidem
+            protege<lb ed="#V" n="3" break="no"/>rent, nempe, si illam a Turcis, &amp; infidelibus
+            <lb ed="#V" n="4"/>tutarentur, uel ab hereticis, qui religiou em
+            <lb ed="#V" n="5"/>Christianam subuertere contendunt. Secus si
+            <lb ed="#V" n="6"/>ab aho Christiano rege tanquam milites tepo
+            <lb ed="#V" n="7"/>tales illam defenderent, ibi enim quamuis
+            uir<lb ed="#V" n="8" break="no"/>tutem fortitudinis exerceant, non subinde mar
+            <lb ed="#V" n="9"/>tyrit aurcolam promerentur.
+            <lb ed="#V" n="10"/>Ex quo sequitur, quod etiam ante legem
+            <lb ed="#V" n="11"/>euangelicam potuerunt homines aurcolam
+            <lb ed="#V" n="12"/>mereri, ut Machabaei, qui pro religione
+            pu<lb ed="#V" n="13" break="no"/>gnabant, licet illam in Iimbo quousque eos
+            <lb ed="#V" n="14"/>Christus in caelum cuexic, non obtinuerint.
+            <lb ed="#V" n="15"/>Et idem est de Ioanne Baptista, qui cum ob
+            <lb ed="#V" n="16"/>zelum propuguandz iustitiae capite
+            trunca<lb ed="#V" n="17" break="no"/>tus fuerit, id ad religionem retulit, &amp; fidem,
+            <lb ed="#V" n="18"/>nempe, ut ostenderet adulterium peccatum
+            <lb ed="#V" n="19"/>esse &amp; ideo egregius fuigmartyr. Imo si qui for
+            <lb ed="#V" n="20"/>ze lege naturae pro religione ueri Dei cum so.
+            <lb ed="#V" n="21"/>Ia fide implicita morti' occubuerit, ut martyr
+            <lb ed="#V" n="22"/>nuc in caelo aureola insignut. Ec multo
+            equius<lb ed="#V" n="23" break="no"/>sanson, ti Dei nuru in eius amicitia templo, ut
+            <lb ed="#V" n="24"/>hostes religionis occideret, super seipsum conie
+            <lb ed="#V" n="25"/>cit. Sunt enim multi martyres in caelo, quos
+            ec<lb ed="#V" n="26" break="no"/>clesia, nisilin festo omnium sanctorum, non
+            cele<lb ed="#V" n="27" break="no"/>brat. De quibus ad Hebraeos. 11. Apott olus
+            <lb ed="#V" n="28"/>ait, Per fide uicisse regna, operatosque fuisse
+            iu<lb ed="#V" n="29" break="no"/>stitiam, qui obturauerunt, inquit, ora leonum, x
+            <lb ed="#V" n="30"/>extinxerunt mpetum ignis, &amp; fortes facti sunt
+            <lb ed="#V" n="31"/>in bello. Alri distenti, alui uero ludibria &amp; uerbo
+            <lb ed="#V" n="32"/>na experti, insup &amp; carceres, lapidari, secti,
+            egen<lb ed="#V" n="33" break="no"/>tes, angultiaci, a tflict i, in solitudinibus errantes, in
+            <lb ed="#V" n="34"/>montibus &amp; speluncis, &amp; in cauernis terrae.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2436">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Postremom deaiq. ergumentum soluendum
+            re<lb ed="#V" n="36" break="no"/>stat, quod, ut Augustin. primo de ciuitate Dei
+            <lb ed="#V" n="37"/>autor est, nemim licet sibi manus iniicere qua
+            <lb ed="#V" n="38"/>cung ex causa, aqq adeo mulzo minus se le
+            oc<lb ed="#V" n="39" break="no"/>cidere, &amp; tanie multi martyres legutur se
+            sepe<lb ed="#V" n="40" break="no"/>remisse, ur metum uiolandae pudicitiae
+            euade<lb ed="#V" n="41" break="no"/>rent, atque ut tyrennos przuentrent. Legitur
+            <lb ed="#V" n="42"/>enim ecclesiastico histo: ie libro. 8 capit. 12.
+            <lb ed="#V" n="43"/>de quibusdam soeminis, quae cum ad
+            sacrifican<lb ed="#V" n="44" break="no"/>dum ducerenud, &amp; in media uia Satanici
+            mi<lb ed="#V" n="45" break="no"/>nistri earum puidic tiam solicitarent, ne
+            pollue<lb ed="#V" n="46" break="no"/>rentur, aut sacrilicare cugeretur, in stauium le
+            <lb ed="#V" n="47"/>precipitarunt. Et b ata Apollonia cum a ficto
+            <lb ed="#V" n="48"/>ribus ante rogum comburenda ten retur,
+            co<lb ed="#V" n="49" break="no"/>rum manibas elapsa in ignem se eundem
+            proie<lb ed="#V" n="50" break="no"/>cit.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2474">
+            Respondetur uero id diuino instinctu in
+            <lb ed="#V" n="51"/>exemplum egregiae fortitudinis fecisse, ut
+            tyran<lb ed="#V" n="52" break="no"/>aoru rabies admiracione uinceretur, dum
+            uide<lb ed="#V" n="53" break="no"/>rent pro Christo sic sexum illum fragila morte
+            <lb ed="#V" n="54"/>contemnere. Tertia demum est doctorum
+            au<lb ed="#V" n="55" break="no"/>reola, de qua subnectitur quarta conclusio. Do
+            <lb ed="#V" n="56"/>doru aureola nec praelatis tantum quibus
+            mu<lb ed="#V" n="57" break="no"/>nus prrdicandi mcumbit, neq. uero illis nisi
+            <lb ed="#V" n="58"/>munere suo fungautur, sed cunctis qui actum
+            <lb ed="#V" n="59"/>praedicandi &amp; docendi, siue uoce, siue scripto
+            <lb ed="#V" n="60"/>exercent, debetur. Aurtola enim hrc non
+            de<lb ed="#V" n="61" break="no"/>betur ratione status, nempe, ratione
+            episcopa<lb ed="#V" n="62" break="no"/>tus aut prefedurz cui annexum est ofhoiu
+            prae<lb ed="#V" n="63" break="no"/>dicandi, nec ucro propter habitum scien ix
+            <lb ed="#V" n="64"/>quo quis docere potest, sed propter actum, in
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>quo ratio meriti consistit, iuxta illud. a. ad
+            Ti<lb ed="#V" n="66" break="no"/>motheum, 2. non coron abitur nisi qui
+            legiti<lb ed="#V" n="67" break="no"/>me certauerit. Imo qui statum habet uel
+            habi<lb ed="#V" n="68" break="no"/>tum sine usu, maioris est oppr obrii dignus, ma
+            <lb ed="#V" n="69"/>iorisque fir criminis reus. Veruntamen non pro
+            <lb ed="#V" n="70"/>una aut altera concione uel lectione, sed pro
+            <lb ed="#V" n="71"/>professione docendi expectanda est aureola,
+            <lb ed="#V" n="72"/>sine lingua siue calamo id fiat, dum tamen in
+            <lb ed="#V" n="73"/>obsequium fidei munere illo doctor fungatur.
+            <lb ed="#V" n="74"/>Et potissimum ut incredulos aut haereticos lu
+            <lb ed="#V" n="75"/>ccifaciat, seu ut illos ab ecclesia arceat,
+            diuinoq<lb ed="#V" n="76" break="no"/>gregi caueat. Nam docere prosanas literas aut
+            <lb ed="#V" n="77"/>humana iura, non est aureolae meritum.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2537">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Ad ertium igitur argumentum negatur
+            offi<lb ed="#V" n="79" break="no"/>cium praedicam si non esse opus uirtutis, &amp; super
+            <lb ed="#V" n="80"/>erogitionis, imo est opus mise: icordiae, &amp;
+            quam<lb ed="#V" n="81" break="no"/>uis doctrina ad praedicandu humano fludio
+            ac<lb ed="#V" n="82" break="no"/>quiratur, est nihilominus opus perfectionis
+            <lb ed="#V" n="83"/>quineriam perficientium alios, ad quod munus
+            <lb ed="#V" n="84"/>Deus credendus est illis specialiter opitulari, qui
+            <lb ed="#V" n="85"/>eius gratia id faciunt, nempe, ut fidem eius &amp;
+            le<lb ed="#V" n="86" break="no"/>gem elucident &amp; persuadeant. Quapropter [ ut
+            <lb ed="#V" n="87"/>de martyrio dictum est Juon solu quando docere
+            <lb ed="#V" n="88"/>spontaneum opus est &amp; supererogat ionis, uerum
+            <lb ed="#V" n="89"/>&amp; quando necessitas occurrit pr aecept i
+            compa<lb ed="#V" n="90" break="no"/>ratur aureola. Imo tunc cumulatius est merit ti,
+            <lb ed="#V" n="91"/>ut puta quando id ex officio &amp; ratione status
+            in<lb ed="#V" n="92" break="no"/>cumbit, &amp; praesertim quando haereses pullulant, tunc
+            <lb ed="#V" n="93"/>enim ingruentibus lupis continenter
+            indefesse<lb ed="#V" n="94" break="no"/>que debet pastorum sibilus &amp; clamor
+            crebresce<lb ed="#V" n="95" break="no"/>re. Est amen praedic atoribus ac fidei
+            doctori<lb ed="#V" n="96" break="no"/>bus solerter inanis aura cauenda, quae aureolam
+            <lb ed="#V" n="97"/>illis uel auferat uel deterat. Scio tia enim inflat,
+            <lb ed="#V" n="98"/>cum tamen ad hanc aureolam promerendam
+            po<lb ed="#V" n="99" break="no"/>tissimum requiratur humilitas. Subsequitur
+            <lb ed="#V" n="100"/>ut has inter se aureo las conteramus, meritoque
+            <lb ed="#V" n="101"/>suo cuiusque perpendamus. Sit ergo quinta
+            con<lb ed="#V" n="102" break="no"/>clusio Quamuis singulae istarum quae dictae sunt
+            <lb ed="#V" n="103"/>aurcolae, al as merito superent, &amp; uicissim ab
+            <lb ed="#V" n="104"/>aliis alia ratione superentur, simpliciter tamen
+            <lb ed="#V" n="105"/>martyrum aureola caeteris antetertur.
+            Proba<lb ed="#V" n="106" break="no"/>tur prior pars. St meritum expugnae rigore
+            <lb ed="#V" n="107"/>&amp; acerbit ate perpendatur, aureola martyrii
+            <lb ed="#V" n="108"/>quodimmodo prxeminet aurcola
+            uirginita<lb ed="#V" n="109" break="no"/>tis, sed quodammodo ab illa exceditur
+            Certa<lb ed="#V" n="110" break="no"/>men enim in mactyrdo traculentius est, quod
+            <lb ed="#V" n="111"/>ideo m conflictu celsiorem exigit animum, ma
+            <lb ed="#V" n="112"/>ioriq fortitudmne x charitate robustum, sed ex
+            <lb ed="#V" n="113"/>altera parte diuturnit as puguae carnis in
+            uirgi<lb ed="#V" n="114" break="no"/>ne patientiim &amp; longtore &amp; longanimi: ate
+            requi<lb ed="#V" n="115" break="no"/>rit. Nihilominus ex genere suo, quia
+            terribilissi<lb ed="#V" n="116" break="no"/>mum est mors, simpliciter palma martyrti est
+            <lb ed="#V" n="117"/>praestantior. Verantamen si excellentia ex
+            ob<lb ed="#V" n="118" break="no"/>iecto &amp; materia perpen tarur, aureola
+            docto<lb ed="#V" n="119" break="no"/>rum illustrior est, quentam humufimod: pugna
+            <lb ed="#V" n="120"/>circa inrellig biles ueritates uersatur, cum
+            ali<lb ed="#V" n="121" break="no"/>non nisi circa sensipiles etfedtus uer sentur.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2636">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Posterior ue o cohclafionis pirs probatur,
+            <lb ed="#V" n="123"/>nam etsi m uirtute perfectio obiect, unde
+            spe<lb ed="#V" n="124" break="no"/>cies sortitur, prrferatur, ramem in aureolis, quae
+            <lb ed="#V" n="125"/>uictoribus decernuntur potius habenda est ratio
+            <lb ed="#V" n="126"/>difficultatis n uicendo, &amp; qua haec in
+            marty<lb ed="#V" n="127" break="no"/>ribus prae-minec, eorum aureo la simpliciter est
+            <lb ed="#V" n="128"/>gloriosior. Vnde Christus Mutt hae. 5 in calce
+            <pb ed="#V" n="274-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>omnium beatitudine quasi omnes uno uerbo
+            <lb ed="#V" n="2"/>complexus, Reali, inquit, qui per secutionem patin
+            <lb ed="#V" n="3"/>tur propter iustitiam, quoniam ipsorum est regnum
+            <lb ed="#V" n="4"/>coelorum. Ob'idque ecclesia in sanctorum catalogo
+            <lb ed="#V" n="5"/>martyres doctoribus ac uirgmibus praefert.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2671">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Et per haec quartum argumentum solutum restat.
+            <lb ed="#V" n="7"/>Vnaquaeque enim uirtus suum habet priuilegium,
+            <lb ed="#V" n="8"/>. &amp; excellentiam, de uirginibus nanque propter
+            exi<lb ed="#V" n="9" break="no"/>miam purit atem, &amp; quia coelestem, angelorum
+            <lb ed="#V" n="10"/>candorem referunt, legitur Apocal. 14 quod
+            <lb ed="#V" n="11"/>cantant canticum nouum, nempe nouum
+            epi<lb ed="#V" n="12" break="no"/>thalamium, atq sublimiorem hymnum qua
+            so<lb ed="#V" n="13" break="no"/>let in thalamis carnalibus cani. &amp; ideo tanquam
+            <lb ed="#V" n="14"/>sponsum sponsae sequuntur agnum quocunque
+            <lb ed="#V" n="15"/>ierit, quia in pluribus ascimilantur Christ os ut
+            <lb ed="#V" n="16"/>in libro de uirginitate ait Augustinus ]propter
+            <lb ed="#V" n="17"/>eximiam humlitatem, quɇ uirgioitauis cando
+            <lb ed="#V" n="18"/>ri annexa est, licet non tam prope eum
+            imi<lb ed="#V" n="19" break="no"/>tentur quam martyres. At quoniam non
+            so<lb ed="#V" n="20" break="no"/>Ium una aureola cu alia alterius species, uerum,
+            <lb ed="#V" n="21"/>&amp; cum alia secum simili in specie confertur, sub
+            <lb ed="#V" n="22"/>« iungitur sexta conclusio. Aureola uitgin tatis
+            <lb ed="#V" n="23"/>potest esse in uno uugine cumulatior quam in
+            <lb ed="#V" n="24"/>alio, &amp; similiter aurcola martvris &amp; doctoris.
+            <lb ed="#V" n="25"/>At quia statim se offert in contrarium
+            argumen<lb ed="#V" n="26" break="no"/>tum, quod uidentur aurcolae in culmine
+            chari<lb ed="#V" n="27" break="no"/>tatis existere, &amp; id quod in culmine est nequit
+            <lb ed="#V" n="28"/>maius nuinusue esse, adnotandum est, quod
+            <lb ed="#V" n="29"/>praemium in aurcolis crescere, potest, aut ex
+            <lb ed="#V" n="30"/>radice meriti, quae est charitas, aut ex genere
+            <lb ed="#V" n="31"/>operis. Quando ergo crescit ex radice
+            charita<lb ed="#V" n="32" break="no"/>tis, augetur aurtola, hoc est essentiale praemium.
+            <lb ed="#V" n="33"/>Quando uero ratione operis, crescit solum
+            gru<lb ed="#V" n="34" break="no"/>dium, quod est aureola. Potest, inquam, forte
+            <lb ed="#V" n="35"/>martyr unus teruentiori charitate minores
+            pa<lb ed="#V" n="36" break="no"/>ti cruciatus, atq alius minori charitate subire
+            <lb ed="#V" n="37"/>ma ores, tunc ergo praemium essentiale prioris
+            <lb ed="#V" n="38"/>auctius erit, au eola uero posterioris
+            cumula<lb ed="#V" n="39" break="no"/>tior. Idenque usu uenit si ex duobus Doctoribus
+            <lb ed="#V" n="40"/>unum cum minori charitate maiorem
+            adhi<lb ed="#V" n="41" break="no"/>beat diligentiam praedicandi. Et pariter est de
+            uir<lb ed="#V" n="42" break="no"/>ginibus centendum. Potest en mi aliqua quae in
+            <lb ed="#V" n="43"/>maiori est charitate solertius occasiones
+            impu<lb ed="#V" n="44" break="no"/>dicitiae cauere, atq. ab illa cautius elongari quae
+            <lb ed="#V" n="45"/>ideo maiorem habebit aureolam. Igitur
+            aureo<lb ed="#V" n="46" break="no"/>la neq. semper est in charitatis culmine, neque
+            <lb ed="#V" n="47"/>charitatis insequitur propoi tionem. In deipara
+            <lb ed="#V" n="48"/>uero u rgine utraque. ratione excellentiss ima
+            om<lb ed="#V" n="49" break="no"/>nium aureola refulget.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2770">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Tandem de subiecto aureolae dicere super
+            <lb ed="#V" n="51"/>est. De quo septima adhibetur conclusio. In
+            <lb ed="#V" n="52"/>Christo domino nostro, quamuis quicquid in
+            <lb ed="#V" n="53"/>aliis beatis arueolx nomen habet, eminentissi
+            <lb ed="#V" n="54"/>mo modo existat tamen propter eius
+            excellen<lb ed="#V" n="55" break="no"/>tiam, nec ratio neq. nomen aureolae inuenitur.
+            <lb ed="#V" n="56"/>Piobatur prior pais. Christus &amp; uirginitatis
+            <lb ed="#V" n="57"/>fons tuit, &amp; decus eximium, &amp; martyiu firma
+            <lb ed="#V" n="58"/>metum, &amp; robur, &amp; dodtorum fulgentissimum
+            <lb ed="#V" n="59"/>lumen. Imo quamuis nulla carnis tentamenta
+            <lb ed="#V" n="60"/>ullum in eo motum habuerint, labores tamen
+            <lb ed="#V" n="61"/>plures haulit, &amp; in passione dolores, ac
+            subin<lb ed="#V" n="62" break="no"/>de naturalem legitimamq, sensit carnis
+            infirmi<lb ed="#V" n="63" break="no"/>tatem morte formidantis, ob quas pugnas, &amp;
+            <lb ed="#V" n="64"/>factas quas heroice uicit, quidam ei aureolam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>martyrii adscribere contenderunt.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2810">
+            At uero rum
+            <lb ed="#V" n="66"/>aurcola diminutionem, ac perinde
+            participa<lb ed="#V" n="67" break="no"/>tione gaudui designet, tas non est illam Christo
+            <lb ed="#V" n="68"/>attribuere, qui non participationem sed
+            plenitu<lb ed="#V" n="69" break="no"/>dinem omniom habetur gaudiorom, de cuius
+            pleni<lb ed="#V" n="70" break="no"/>tudine omnes accipiunt. Igitur sicut de dotibus
+            <lb ed="#V" n="71"/>diximus, quae secundum hanc rationem non sunt
+            <lb ed="#V" n="72"/>in Christo, sed aliquid excellentius, cui dotes
+            <lb ed="#V" n="73"/>aliorum ass imilantur, ita dicendum est de aureo
+            <lb ed="#V" n="74"/>lis. Buit enim in Christo plena uictoriae ratio
+            <lb ed="#V" n="75"/>cuius similitudine uictores omnes
+            constituun<lb ed="#V" n="76" break="no"/>tur, iuxta illud Ioannis. 19. In mundo
+            preffu<lb ed="#V" n="77" break="no"/>ram haberis, sed confidtte, ego uici mundum. Et
+            <lb ed="#V" n="78"/>alibi. Si mondus uos odit, me priorem odio
+            ha<lb ed="#V" n="79" break="no"/>buit. Et Apoc. 5. Ecce uicit leo de tribu Iuda &amp;
+            <lb ed="#V" n="80"/>cap. 3. Qui uicerit, faciam eum sedere in throne
+            <lb ed="#V" n="81"/>meo, sicut ego uici, &amp; sedeo in thono pattis
+            <lb ed="#V" n="82"/>mei. Igitur quia ipse est in thono patris, plu se
+            <lb ed="#V" n="83"/>quam aureolam habet, sed quia alii merentur
+            thro<lb ed="#V" n="84" break="no"/>num etus funt gaudiorum participes que aurce
+            <lb ed="#V" n="85"/>le dicuntur. Et similiter in doctrina ipse est lux
+            <lb ed="#V" n="86"/>patris, iuxta illud. Quaecunque audiui a patre
+            <lb ed="#V" n="87"/>meo nota feci nobis, sed alii sux sunt lucis
+            par<lb ed="#V" n="88" break="no"/>ticipes.
+          </p>
+          <p xml:id="ddsliv-b3uvvf-d1e2862">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Octaua conclusio. Neque in angelis est
+            pro<lb ed="#V" n="90" break="no"/>prie ratio aureolae, nam aureola praemium est
+            me<lb ed="#V" n="91" break="no"/>rito respondens, in angelis autem uirginitas non
+            <lb ed="#V" n="92"/>meritum, neq. uictoria pugne, sed rei natura fuit.
+            <lb ed="#V" n="93"/>Et in hoc lesu ait lib. de uirgi. Hieronymus, quod
+            <lb ed="#V" n="94"/>in carne praeter carnem uiuere uita angelica est,
+            <lb ed="#V" n="95"/>id est meritum angelicae nature simile, quia
+            uir<lb ed="#V" n="96" break="no"/>gines per gratiam naturam imitantur angelicam,
+            <lb ed="#V" n="97"/>Et quemadmodum contra carnem non sunt
+            <lb ed="#V" n="98"/>colluctati, ita neque contra mundum dimicarunt,
+            <lb ed="#V" n="99"/>ut mortem oppeterent, pugna enim illa quam
+            <lb ed="#V" n="100"/>contra Luciferum in calo habuerunt,
+            metaphe<lb ed="#V" n="101" break="no"/>rica fuit, quia illos tanquam Dei ministri de il
+            <lb ed="#V" n="102"/>Io fastigio deiecerunt, &amp; ideo neque aureolam
+            <lb ed="#V" n="103"/>martyrii meruerunt. Et quanquam Deus per
+            <lb ed="#V" n="104"/>superiores angelos aliqua inferioribus reuelet,
+            <lb ed="#V" n="105"/>illa tamen reuelatio neque explicatio fidei
+            <lb ed="#V" n="106"/>est, quae non est in beatis, neque doctrinae
+            ha<lb ed="#V" n="107" break="no"/>bet rationem, quae sit, iuxta uerbum
+            Dio<lb ed="#V" n="108" break="no"/>nvsii, purgatio, &amp; ideo neque illa ratione
+            au<lb ed="#V" n="109" break="no"/>roelam merentur dodorum. Sed omnes unt.
+            <lb ed="#V" n="110"/>co modo, nempe per conuersionem in Deum
+            <lb ed="#V" n="111"/>per gratiam, &amp; auxilium Dei codem modo
+            bes<lb ed="#V" n="112" break="no"/>titudine meruerunt, &amp; ideo diuet sis aureolis non
+            <lb ed="#V" n="113"/>discernuntur, ueluti homines, qui ad illam di
+            <lb ed="#V" n="114"/>uetsis modis, &amp; ofuciis promouentur. Nons
+            <lb ed="#V" n="115"/>conclusio. Aureola non est principaliter in
+            cor<lb ed="#V" n="116" break="no"/>pore, sed in mente, quamuis per quandam
+            re<lb ed="#V" n="117" break="no"/>dandantiam refulgeat in corpore. Est enim, ut di
+            <lb ed="#V" n="118"/>aum est, animi caudium. At ucro
+            quemadmo<lb ed="#V" n="119" break="no"/>dum essentialis beatitudo, quae in anima
+            tofi<lb ed="#V" n="120" break="no"/>stit, in corpus per dotes gloriae, refunditur, que
+            <lb ed="#V" n="121"/>quidem det es uniuersis beatis communes suae,
+            <lb ed="#V" n="122"/>ita &amp; aurcolz, que funt quorundam
+            peculis<lb ed="#V" n="123" break="no"/>res, aliqua habent infignia in corpore. Quod
+            <lb ed="#V" n="124"/>si quaeras utrum in toro corpore, an in quibusdam
+            <lb ed="#V" n="125"/>membris. Ex sacris literis nik il comperti habemus
+            <lb ed="#V" n="126"/>Sunt tamen coniecturae, ut appareant in
+            capi<lb ed="#V" n="127" break="no"/>te coronule figurae, nam aurcola coronulam, as
+            <lb ed="#V" n="128"/>diximus, significat. Neq probabilitate caret,
+            <pb ed="#V" n="275-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>at quandam colorum uarietatem prae se ferant,
+            <lb ed="#V" n="2"/>nam &amp; corpora ipsa colorata erunt. Non quod
+            <lb ed="#V" n="3"/>ex commixtione qualitatum quae in beatis sunt
+            <lb ed="#V" n="4"/>naturales, uarietas ille colorum in aureolis
+            oria<lb ed="#V" n="5" break="no"/>tur, quippe cum sint supr anaturalia insignia,
+            <lb ed="#V" n="6"/>sed quod claritas ipta gloriae in capitibus
+            utrginum<lb ed="#V" n="7" break="no"/>decorem quendam alboris praeferant, &amp; in
+            ma<lb ed="#V" n="8" break="no"/>tyribus subrubeum, &amp; in confessoribus subuiride.
+            <lb ed="#V" n="9"/>Et fortasse in manibus uirgines candida filia ge
+            <lb ed="#V" n="10"/>itare apparebunt, &amp; martyres palmam. Arbor
+            <lb ed="#V" n="11"/>enim illa, quam contra impositam sibi molem
+            <lb ed="#V" n="12"/>Philosophi assurgere aiunt, martyrum
+            patien<lb ed="#V" n="13" break="no"/>tiam &amp; tolerantiam significat, &amp; in doctoribus
+            <lb ed="#V" n="14"/>apparebunt subuirides rami, nihil enim uetat
+            <lb ed="#V" n="15"/>quo minus caelestis claritas illas repraesentet,
+            <lb ed="#V" n="16"/>uarie ares. At ue o alia martyrum insignia, ut
+            <lb ed="#V" n="17"/>Pauliensem, &amp; Laurentii craticulam non
+            opor<lb ed="#V" n="18" break="no"/>tebit illic repraesentari. Cicatrices autem
+            marty<lb ed="#V" n="19" break="no"/>rum non reputantur aureolae, nam multi illic
+            <lb ed="#V" n="20"/>erunt sine cicatricibus martyres, ut qui non
+            gla<lb ed="#V" n="21" break="no"/>dio, sed submersi uel inedia confecti martyrio
+            <lb ed="#V" n="22"/>coronati sunt. Per haec igitur argumentum
+            <lb ed="#V" n="23"/>ultimum solutum restat. Et haec de amplissima
+            <lb ed="#V" n="24"/>beatitudinis materiae ad Dei gloriam dicta sint,
+            <lb ed="#V" n="25"/>qui nos ad eius contemplationem admittere
+            <lb ed="#V" n="26"/>dignetur.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

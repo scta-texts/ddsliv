@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 32, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 32, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="81-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2fdkj"><!-- l4d32prae -->
+        <head xml:id="ddsliv-b2fdkj-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2fdkj-d1e103">
+          <lb ed="#V" n="13"/>DE MVTVA
+          CONIV<lb ed="#V" n="14" break="no"/>gum fide in reddendo debito.
+          <lb ed="#V" n="15"/>DISTINCTIO. XXXII.
+        </p>
+        <p xml:id="ddsliv-b2fdkj-d1e112">
+          <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="initial"/> Olligitur ergo ex his, quae
+          <lb ed="#V" n="17"/>dicta sunt aequali
+          praece<lb ed="#V" n="18" break="no"/>pto coniuges coerceri
+          e<lb ed="#V" n="19" break="no"/>xactos sibi inuicem
+          com<lb ed="#V" n="20" break="no"/>plexus persoluere sub
+          rea<lb ed="#V" n="21" break="no"/>tu mortalis criminis
+          in<lb ed="#V" n="22" break="no"/>iustitiae, dummodo uterque suae sospitati
+          <lb ed="#V" n="23"/>&amp; incolumitati consulat, neque alia
+          le<lb ed="#V" n="24" break="no"/>gitima excusatio intercedat, iuxta uerbum
+          <lb ed="#V" n="25"/>Pauli, Vxori uir debitum reddat, similiter
+          <lb ed="#V" n="26"/>autem &amp; uxor uiro. Nam etsi in reliquis
+          do<lb ed="#V" n="27" break="no"/>mesticis officiis uir, uti idem ait
+          Apo<lb ed="#V" n="28" break="no"/>stolus, caput sit mulieris, sub cuius ideo
+          <lb ed="#V" n="29"/>potestate esse iussa est, tamen cum in
+          ge<lb ed="#V" n="30" break="no"/>nerandi usu sint duo in carne una,
+          neu<lb ed="#V" n="31" break="no"/>ter sui corporis potestatem habet, sed
+          <lb ed="#V" n="32"/>alter coniux. Neuter ergo absque
+          facul<lb ed="#V" n="33" break="no"/>tate &amp; uoluntate sui coniugis,
+          post<lb ed="#V" n="34" break="no"/>quam consummatum fuerit matrimonium,
+          <lb ed="#V" n="35"/>continere ualet, ac multo minus
+          conti<lb ed="#V" n="36" break="no"/>nentiam uoto firmare. Vnde Aug super
+          psal<lb ed="#V" n="37" break="no"/>mum, Si dicat uir, Continere iam uolo, uxor
+          <lb ed="#V" n="38"/>uero, nolo, non potest, quod enim tu uis, non
+          <lb ed="#V" n="39"/>uult illa, nunquid per continentiam tuam debet
+          <lb ed="#V" n="40"/>illa fieri fornicaria? Et rursus. Secundum
+          <lb ed="#V" n="41"/>uerba, inquit, apostolica etiam si uir
+          contine<lb ed="#V" n="42" break="no"/>re uoluisset, &amp; tu noluisses, tibi debitum
+          <lb ed="#V" n="43"/>reddere cogeret, &amp; illi Deus imputaret
+          <lb ed="#V" n="44"/>ad continentiam si non suae, sed tuae cederet
+          <lb ed="#V" n="45"/>infirmitati, ne in adulterium caderes.
+        </p>
+        <p xml:id="ddsliv-b2fdkj-d1e181">
+          <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Inter causas uero, quae debitum exigere
+          ue<lb ed="#V" n="47" break="no"/>tant, aut reddere excusant, lepram Alex. 3.
+          <lb ed="#V" n="48"/>non admittit, imo ut inde coniugio
+          lepro<lb ed="#V" n="49" break="no"/>sorum scriptum reliquit, admonuit, ut
+          le<lb ed="#V" n="50" break="no"/>proso exigenti non deneget, ne coniugium
+          <lb ed="#V" n="51"/>suo fine in perpetuum frustret. Et ei uero
+          <lb ed="#V" n="52"/>uxori. quae menstruo sanguine legitimis
+          tem<lb ed="#V" n="53" break="no"/>poribus polluitur, fas non est petere, neque
+          ui<cb ed="#V" n="b"/><lb ed="#V" n="54" break="no"/>ro ab ipsa exigere, nam ut author est super
+          <lb ed="#V" n="55"/>Esaiam Hierony. ex illo infecto sanguine
+          <lb ed="#V" n="56"/>nascunt caeci, claudi, leprosi, ut quia
+          paren<lb ed="#V" n="57" break="no"/>tes, inquit, non erubuerunt in conclaui
+          com<lb ed="#V" n="58" break="no"/>misceri, eorum peccata pateant cunctis,
+          <lb ed="#V" n="59"/>&amp; apertius arguantur in paruulis. De
+          ae<lb ed="#V" n="60" break="no"/>morrhoissis autem, quae perpetuum fluxum sanguini
+          <lb ed="#V" n="61"/>patiuntur, leprosorum iudicio censendum.
+        </p>
+        <p xml:id="ddsliv-b2fdkj-d1e220">
+          <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen orationis causa consilium est
+          apo<lb ed="#V" n="63" break="no"/>stolicum toro coniugali abstinere. imo
+          so<lb ed="#V" n="64" break="no"/>lennitatibus praecipuis, illis praesertim,
+          qui<lb ed="#V" n="65" break="no"/>bus articuli fidei celebrantur non prorsus
+          <lb ed="#V" n="66"/>culpa, saltem ueniali, careret debitum
+          expe<lb ed="#V" n="67" break="no"/>tere, atque adeo dum mane sacro sancto
+          sa<lb ed="#V" n="68" break="no"/>cramento communicandum est. Vnde Augustinus.
+          <lb ed="#V" n="69"/>Quotiescunque dies, inquit, natalis
+          Domi<lb ed="#V" n="70" break="no"/>ni, aut reliquae festiuitates aduenerint,
+          <lb ed="#V" n="71"/>non solum ab infidelium concubinarum sed etiam
+          <lb ed="#V" n="72"/>a propriis uxoribus abstinere debemus. Et
+          <lb ed="#V" n="73"/>Ambr. diebus etiam ieiuniorum, &amp; idem Augu.
+          <lb ed="#V" n="74"/>lib. de quaestio noui &amp; ueter. test. q. 187.
+          <lb ed="#V" n="75"/>causa etiam processionum abstinendum
+          ad<lb ed="#V" n="76" break="no"/>monent. Reliquis uero minoribus festis
+          <lb ed="#V" n="77"/>usque adeo rem urgere, ut sit prorsus
+          coniu<lb ed="#V" n="78" break="no"/>gibus abstinendum, oneri fortasse
+          imputare<lb ed="#V" n="79" break="no"/>tur. Multa enim patres admonent, quae non
+          <lb ed="#V" n="80"/>subinde censent uim obtinere praecepti.
+        </p>
+        <p xml:id="ddsliv-b2fdkj-d1e266">
+          <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> De loco uero sacro diuersa est ratio,
+          <lb ed="#V" n="82"/>nam cum per turpem spontaneamque seminis
+          <lb ed="#V" n="83"/>emissione polluatur ecclesia, fit ut si
+          con<lb ed="#V" n="84" break="no"/>cubitus coniugalis intra eius corpus sic
+          <lb ed="#V" n="85"/>fiat, ut manifestus per publicam famam aut
+          <lb ed="#V" n="86"/>legitimos testes fieri possit, sacrislegus sit
+          <lb ed="#V" n="87"/>atque adeo genere suo mortalis.
+          Cae<lb ed="#V" n="88" break="no"/>terum &amp; ob communionis sanctae
+          re<lb ed="#V" n="89" break="no"/>uerentiam, quae sub natale domini,
+          <lb ed="#V" n="90"/>&amp; in paschate, &amp; in Pentecoste
+          an<lb ed="#V" n="91" break="no"/>tiquitus erat in more, nuptiarum
+          solen<lb ed="#V" n="92" break="no"/>nitas his tribus temporibus interdicta
+          <lb ed="#V" n="93"/>est, nempe, ab aduentu domini usque ad
+          <lb ed="#V" n="94"/>Epiphaniam, &amp; a septuagesima usque ad
+          <lb ed="#V" n="95"/>octauas paschatis, &amp; a diebus rogationum,
+          <lb ed="#V" n="96"/>usque ad festum trinitatis, can. Non oportet.
+          <lb ed="#V" n="97"/>33 quaest. 4. &amp; de feriis, ca. Capellanus
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

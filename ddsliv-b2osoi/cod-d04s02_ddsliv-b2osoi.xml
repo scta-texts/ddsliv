@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 35, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 35, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="99-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2osoi"><!-- l4d35prae -->
+        <head xml:id="ddsliv-b2osoi-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b2osoi-d1e103">
+          <lb ed="#V" n="99"/>DE CONIVGIO SER.
+          <lb ed="#V" n="100"/>uerum, &amp; puerorum.
+          <lb ed="#V" n="101"/>DISTINCTIO. XXXV.
+        </p>
+        <p xml:id="ddsliv-b2osoi-d1e112">
+          <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="initial"/> RAETER recensita
+          im<lb ed="#V" n="103" break="no"/>pedimenta conditio quo
+          <lb ed="#V" n="104"/>que seruitutis inter
+          ma<lb ed="#V" n="105" break="no"/>trimonij impedimenta
+          <lb ed="#V" n="106"/>conscribitur. Nam etsi
+          <lb ed="#V" n="107"/>seruitus ius prorsus matrimonij
+          con<lb ed="#V" n="108" break="no"/>trahendi non extinguat, quominus
+          <lb ed="#V" n="109"/>si serui, heris etiam renuentibus,
+          pa<lb ed="#V" n="110" break="no"/>ctum matrimonij confederent, solidum
+          <lb ed="#V" n="111"/>sit, quod Adrianus Pontitex ex illo ad
+          <lb ed="#V" n="112"/>Galat. 3. In Christo Iesu non est seruus,
+          <lb ed="#V" n="113"/>neque liber, colligit. Et Iulius praeterea
+          <lb ed="#V" n="114"/>definit, quia omnibus unus est pater.
+          <lb ed="#V" n="115"/>Tamen quia matrimonium non nisi
+          li<lb ed="#V" n="116" break="no"/>bero consensu conglutinatur, si liber
+          an<lb ed="#V" n="117" break="no"/>cillam ducat, uel ingenua seruo nubat
+          <lb ed="#V" n="118"/>conditionis ignara, matrimonium
+          neuti<lb ed="#V" n="119" break="no"/>quam consistit. Si uero scientes &amp; prude
+          <pb ed="#V" n="100-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>tes in eiusmodi coniugium consentiant,
+          <lb ed="#V" n="2"/>solidum est. Sic nos idem Iulius illo
+          de<lb ed="#V" n="3" break="no"/>creto curauit admonitos. Si quis
+          inge<lb ed="#V" n="4" break="no"/>nuus homo uxorem ancillam alterius
+          ac<lb ed="#V" n="5" break="no"/>ceperit, &amp; existimat, quod ingenua sit, si ipsa
+          <lb ed="#V" n="6"/>soemina fuerit postea in seruitute
+          dete<lb ed="#V" n="7" break="no"/>cta, si eam a seruitute redimere potest, sa
+          <lb ed="#V" n="8"/>ciat: si non potest, si uoluerit aliam
+          acci<lb ed="#V" n="9" break="no"/>piat, si autem ancillam eam scierat, &amp;
+          <lb ed="#V" n="10"/>collaudauerat, pro ut legitimam eam
+          ha<lb ed="#V" n="11" break="no"/>beat. Similiter &amp; mulier ingenua de
+          ser<lb ed="#V" n="12" break="no"/>uo alterius facere debet.
+        </p>
+        <p xml:id="ddsliv-b2osoi-d1e185">
+          <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> At uero si post pactum &amp; ratum inter
+          <lb ed="#V" n="14"/>ingenuos coniugium, uir se in seruitute de
+          <lb ed="#V" n="15"/>dat, non tamen proinde sut Triburiensi
+          <lb ed="#V" n="16"/>synodo cautum est] aut matrimonium
+          <lb ed="#V" n="17"/>dirimitur aut uxor in seruitutem cogit.
+          <lb ed="#V" n="18"/>At uero uxor absque coniugis facultate
+          <lb ed="#V" n="19"/>seruam se facere nequit. Quo autem res
+          <lb ed="#V" n="20"/>ad filios spectat, uentris conditionem
+          se<lb ed="#V" n="21" break="no"/>cundum imperatorum leges, &amp; sacra
+          Pon<lb ed="#V" n="22" break="no"/>tificum instituta sequuntur.
+        </p>
+        <p xml:id="ddsliv-b2osoi-d1e210">
+          <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="indent"/> Et quia puerilis aetas nonnullum
+          ler<lb ed="#V" n="24" break="no"/>uitutis specimen refert, tandem anima d
+          <lb ed="#V" n="25"/>uertendum ante aetatem quatuordecim
+          <lb ed="#V" n="26"/>annorum uirilem, &amp; duodecim
+          foemineam<lb ed="#V" n="27" break="no"/>coniugale pactum minime conualescere,
+          <lb ed="#V" n="28"/>ut tam ciuili lege, de ritu nuptiarum, quam
+          <lb ed="#V" n="29"/>sacris canonibus, de desponsatione
+          im<lb ed="#V" n="30" break="no"/>puberum, cautum est. Attamen cum
+          hu<lb ed="#V" n="31" break="no"/>iusmodi decreta quodam potius
+          arbitra<lb ed="#V" n="32" break="no"/>mento coniecerint, quam punctim
+          atti<lb ed="#V" n="33" break="no"/>gerint, prudenter excipiunt, qui si paulo
+          ci<lb ed="#V" n="34" break="no"/>tius &amp; usus rationis &amp; uiri potentia
+          ma<lb ed="#V" n="35" break="no"/>turuerit, ut tam prudentia quam
+          mali<lb ed="#V" n="36" break="no"/>tia aetatem suppleuerit, matrimonia
+          in<lb ed="#V" n="37" break="no"/>ter impuberes consiftant, ut Alex-3. cap.
+          <lb ed="#V" n="38"/>Continebatur, &amp; ca. De illis, co. tit.
+          pro<lb ed="#V" n="39" break="no"/>uidenter admonuit. Nam de
+          sponsalio<lb ed="#V" n="40" break="no"/>rum aetate supra scriptum reliquimus.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

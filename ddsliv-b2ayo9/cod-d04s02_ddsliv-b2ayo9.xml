@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 30, Quaestio 2</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 30, Quaestio 2</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="74-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b2ayo9"><!-- l4d30q2 -->
+        <head xml:id="ddsliv-b2ayo9-Hd1e101">Quaestio 2</head>
+        <head xml:id="ddsliv-b2ayo9-Hd1e103" type="question-title">De virginitate et matrimonio beatae Virginis</head>
+        <p xml:id="ddsliv-b2ayo9-d1e106">
+          <lb ed="#V" n="19"/>DE VIRGINITATE
+          <lb ed="#V" n="20"/>&amp; matrimonio beatae
+          <lb ed="#V" n="21"/>uirginis.
+          <lb ed="#V" n="22"/>QYAESTIO II.
+        </p>
+        <div xml:id="ddsliv-b2ayo9-Dd1e117">
+          <head xml:id="ddsliv-b2ayo9-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b2ayo9-Hd1e121" type="question-title">Utrum condecens fuerit Dei matrem virginem emisso voto perpetuo permansisse</head>
+          <p xml:id="ddsliv-b2ayo9-d1e124">
+            <lb ed="#V" n="23"/>ARTICVLVS. I.
+            <lb ed="#V" n="24"/>Vtrum condecens fuerit Dei matrem,
+            uirgi<lb ed="#V" n="25" break="no"/>nem emisso uoto perpetuo permanfisse.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e133">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="initial"/> N calce demum membri huius
+            <lb ed="#V" n="27"/>primi, quo causarum
+            disputa<lb ed="#V" n="28" break="no"/>tio, quibus matrimonium
+            perfi<lb ed="#V" n="29" break="no"/>citur absoluitur, haec quaestio
+            <lb ed="#V" n="30"/>adhiberi consueuit de
+            matri<lb ed="#V" n="31" break="no"/>monio beatissimae uirginis, quid
+            <lb ed="#V" n="32"/>fuit Iter omnia illustris simum.
+            <lb ed="#V" n="33"/>Tametsi in tractatu de uita eiusdem uirginis
+            ap<lb ed="#V" n="34" break="no"/>tius D. Thomas eandem posuerit disputatione:
+            <lb ed="#V" n="35"/>nempe, in 3 par. quaest. 29. Arguitur ergo quod
+            <lb ed="#V" n="36"/>non decuerit, &amp; uirginem simul esse &amp; nuptam.
+            <lb ed="#V" n="37"/>In lege enim ueterieut Deut. 7. &amp; Exo. 23
+            colli<lb ed="#V" n="38" break="no"/>git ur, maledictio in eos pronunciabatur, qui
+            <lb ed="#V" n="39"/>semen non relinquebant super terram: unde pro
+            <lb ed="#V" n="40"/>benedictione scribitur, Non erit apud te sterilis
+            <lb ed="#V" n="41"/>utriusque sexus. ergo tunc uirginitas non erat in
+            <lb ed="#V" n="42"/>consilio. Et secundo arguit, qui cum uirginitatis
+            <lb ed="#V" n="43"/>uotum ad consiliorum perfectionem spectet, &amp;
+            <lb ed="#V" n="44"/>Christus fuerit, qui legem consiliis suis
+            imple<lb ed="#V" n="45" break="no"/>uerit &amp; perfecerit, a sua ipsius persona culmen
+            <lb ed="#V" n="46"/>boc uirginitatis debuit inchoari.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e182">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud Virginis ad angelum
+            <lb ed="#V" n="48"/>Luc. 1, Quomodo fiet istud, quoniam uirum
+            <lb ed="#V" n="49"/>non cognosco?
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e193">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Duo quaestio insinuat disputanda. Primum
+            <lb ed="#V" n="51"/>de perpetua uirginitate Deiparae uirginis: &amp;
+            se<lb ed="#V" n="52" break="no"/>cundum de eius connubio. Ad quarum priorem
+            <lb ed="#V" n="53"/>quaestionem duabus conclusionibus respondetur.
+            <lb ed="#V" n="54"/>Prima. Quam maxime docent esimum fuit beatam
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="55"/>uirginem in perpteuo uirginitatis statu deguis
+            <lb ed="#V" n="56"/>se uitam. Quod enim in conceptu &amp; partum &amp;
+            <lb ed="#V" n="57"/>post fuerit semper uirgo, orthodoxa nos
+            ad<lb ed="#V" n="58" break="no"/>monet fides, non solum per ecclesiasticam
+            sanctio<lb ed="#V" n="59" break="no"/>nem, sed tum per uerbum illud uirginis ad
+            an<lb ed="#V" n="60" break="no"/>gelum, Quomodo fiet istud, quia uirum non
+            co<lb ed="#V" n="61" break="no"/>gnosco, tum etiam per angelicum responsunt,
+            <lb ed="#V" n="62"/>Spiritus sanctus superueniet in te, &amp; uirtus
+            al<lb ed="#V" n="63" break="no"/>tissimi obumbrabit tibi. Causas autem
+            decentis<lb ed="#V" n="64" break="no"/>simi huius uirginei instituti non est praesentis
+            lo<lb ed="#V" n="65" break="no"/>ci per sequi, eas tamen D. Tho-3 par. q. 37
+            egre<lb ed="#V" n="66" break="no"/>gie percenset. Decuit enim Dei filium, qui
+            uer<lb ed="#V" n="67" break="no"/>bum patcis est, instar uerbi a solo ipso patre
+            obum<lb ed="#V" n="68" break="no"/>brante spiritu sancto, ut ait Angelus, absque ulla
+            <lb ed="#V" n="69"/>corruptione modo quodam spirituali hominem
+            <lb ed="#V" n="70"/>concipi. Decuit &amp; patris dignitatem, ut cius
+            na<lb ed="#V" n="71" break="no"/>turalis filius nulla alium patre haberet iu terris
+            <lb ed="#V" n="72"/>quam in coelo. Decuit &amp; Christi humanitatem, in
+            <lb ed="#V" n="73"/>qua nec peccatum, nec operatio peccatricis
+            car<lb ed="#V" n="74" break="no"/>nis locum habere debuit, per quem peccatum
+            mun<lb ed="#V" n="75" break="no"/>di tollebatur. Decuit &amp; ad incarnationis finem,
+            <lb ed="#V" n="76"/>qui fuit, ut homines renascerentur in filios Dei
+            <lb ed="#V" n="77"/>non ex uoluntate carnis nec ex uoluntate uiri.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e259">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Sed quod &amp; in partu mater maneret uirgo,
+            ei<lb ed="#V" n="79" break="no"/>dem quoque uerbo congruens fuit. Nam uerbum
+            <lb ed="#V" n="80"/>ut corde absque corruptione concipitur, ita
+            in<lb ed="#V" n="81" break="no"/>de absque corruptione procedit. Item
+            congrue<lb ed="#V" n="82" break="no"/>bat &amp; redemptionis effectu, qui erat nostram
+            <lb ed="#V" n="83"/>corruptionem tollere. Quare non debuit
+            na<lb ed="#V" n="84" break="no"/>scendo uterum corrumpere. Quod &amp; ad
+            hono<lb ed="#V" n="85" break="no"/>rem matris quam maxime referebat, ut integra
+            <lb ed="#V" n="86"/>inuiolataque permaneret.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e282">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> At uero quod post partum debuerit etiam
+            per<lb ed="#V" n="88" break="no"/>seuerare perpetuo uirgo, res erat adeo
+            conde<lb ed="#V" n="89" break="no"/>cens, ut impudentissima sit blasphemia illud
+            <lb ed="#V" n="90"/>negare. Virgo enim si postea uirum erat
+            cogni<lb ed="#V" n="91" break="no"/>tura, non ex libidine, quae ab ipsa longis sime
+            <lb ed="#V" n="92"/>aperat, sed gratia procreandae prolis facere
+            co<lb ed="#V" n="93" break="no"/>gitandum est. Id autem filui eius dignitati
+            ma<lb ed="#V" n="94" break="no"/>xime derogabat: quippe quem, ut unigenitus
+            <lb ed="#V" n="95"/>erat filius patris, ita quam maximi decebat
+            uni<lb ed="#V" n="96" break="no"/>genitum esse matris. Mox iniurium maxime
+            <lb ed="#V" n="97"/>fuisset spiritui sancto, ut uterus, qui eius
+            fue<lb ed="#V" n="98" break="no"/>rnt sacrarium, homini esset cognitus. Deinde
+            <lb ed="#V" n="99"/>ingratis sima esset, que gratissima Deo fuit, san
+            <lb ed="#V" n="100"/>ctiss ima uirgo, si unica prole non tuisset
+            con<lb ed="#V" n="101" break="no"/>tenta, quae erat Dei filius &amp; suus: &amp; uir
+            ginita<lb ed="#V" n="102" break="no"/>tem, quam ei filius supra naturam seruauerat,
+            <lb ed="#V" n="103"/>naturali officio amitteret. Demum &amp; Io
+            seph<lb ed="#V" n="104" break="no"/>temeritatis &amp; impudentiae reus esset, si quam
+            <lb ed="#V" n="105"/>de spiritu sancto concepisse nouerat,
+            polluere<lb ed="#V" n="106" break="no"/>cogitaret. Quare Ebion, Cherinthus &amp; Eluidi.
+            <lb ed="#V" n="107"/>us contraria his blasphemantes merit issimo,
+            <lb ed="#V" n="108"/>sunt tanquam impudentissimi haeretici
+            con<lb ed="#V" n="109" break="no"/>demnati- Haec tamen non adeo sunt praesenti
+            <lb ed="#V" n="110"/>loco accommoda.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e338">
+            <lb ed="#V" n="111"/><milestone ed="#V" unit="p" rend="indent"/> Sit ergo ad propositum secunda conclusio.
+            <lb ed="#V" n="112"/>Condecens itidem tuit sacrosanctam uirginem
+            <lb ed="#V" n="113"/>suam uirginitatem Deo per uerum consecrare.
+            <lb ed="#V" n="114"/>Hanc conclusionem contra quosdam
+            asserue<lb ed="#V" n="115" break="no"/>rim molestos morososque homines, qui nihil
+            <lb ed="#V" n="116"/>aliud approbantes, quam quod in sacris
+            biblns<lb ed="#V" n="117" break="no"/>legerint, aiunt commentum esse fictum hoc,
+            <lb ed="#V" n="118"/>quod de uoto beatae uirginis doctores tradunt,
+            <pb ed="#V" n="74-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quis nullo sacro testimonio confirmatur. Satis
+            <lb ed="#V" n="2"/>en'm istis factum esse debuisset per autoritatem
+            <lb ed="#V" n="3"/>Augustini locis citatis &amp; Ambrosii, atque
+            alio<lb ed="#V" n="4" break="no"/>rum sanctorum patrum. Sed praeterea ratio
+            il<lb ed="#V" n="5" break="no"/>los uincit hac, quod cum fides catholica contineat,
+            <lb ed="#V" n="6"/>Matiam fuisse perpetuo uirginem, ratione
+            opti<lb ed="#V" n="7" break="no"/>ma elicitur, perfectissimum uirginitatis statum
+            <lb ed="#V" n="8"/>habuisse, qualem Dei matrem decebat: status
+            <lb ed="#V" n="9"/>autem firmitatem sonat, trmitas uero non
+            ni<lb ed="#V" n="10" break="no"/>si per uotum constabilitur, quod ideo quam
+            cer<lb ed="#V" n="11" break="no"/>tissimum est uirginem emisisse.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e387">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Id quod &amp; uerbo ipsius uirginis ad angelum
+            <lb ed="#V" n="13"/>confirmatur, Quomodo fiet istud, quia uirum
+            <lb ed="#V" n="14"/>non cognosco? Plana enim res est, uerbum
+            il<lb ed="#V" n="15" break="no"/>Iud non facere sensum: qui est, non cognoui:
+            <lb ed="#V" n="16"/>quia illud ad conceptinnem futuram
+            imperti<lb ed="#V" n="17" break="no"/>nens enut, sed sensus fuit, Quoniam uirum non
+            <lb ed="#V" n="18"/>cognoscere statui uotoque trmaui, quod mari
+            <lb ed="#V" n="19"/>talem complexum repellebat. Ec ideo.
+            Quomo<lb ed="#V" n="20" break="no"/>do fiet istud? non erat uerbum renuentis facere qu
+            <lb ed="#V" n="21"/>angelus proposuerat, sed modum interrogantis,
+            <lb ed="#V" n="22"/>quam scilicee operam praestitura esset. uidelicet,
+            <lb ed="#V" n="23"/>utrum esset cognitura uirum, an uero per solam
+            <lb ed="#V" n="24"/>orationem uel consensum conceptura. Ad quod
+            re<lb ed="#V" n="25" break="no"/>spondens angelus ait. Spiritus sanctus
+            superue<lb ed="#V" n="26" break="no"/>niet in te, &amp;c. Sed rogas. Cur Euangelista banc
+            <lb ed="#V" n="27"/>perpetuam post partum uirginitatem non
+            ex<lb ed="#V" n="28" break="no"/>presserit.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e427">
+            Respondetur, quod ex co, quod minus erat
+            cre<lb ed="#V" n="29" break="no"/>dibile, illud, quod tacilius erat creditu, reliquit
+            <lb ed="#V" n="30"/>ut notum. Ex eo, inquam, quod dixerat,
+            Spiri<lb ed="#V" n="31" break="no"/>aus sanctus superueniet in te &amp;c. &amp; Quod ex
+            <lb ed="#V" n="32"/>ce nascetut sanstum uocabitur filius Dei, ubi
+            <lb ed="#V" n="33"/>conceptum partumque uirgineum defignauit,
+            <lb ed="#V" n="34"/>sit notum reliquit post partu mansisse utrginem,
+            <lb ed="#V" n="35"/>nec postmodum Ioseph matrimonium
+            consum<lb ed="#V" n="36" break="no"/>masse. Quod quidem uiri sancti non nisi prolis
+            <lb ed="#V" n="37"/>generand* gratia debuissent consummare. Et
+            <lb ed="#V" n="38"/>ideo cum Deus illis tam admirabilem
+            presti<lb ed="#V" n="39" break="no"/>tisset, absurdum esset aliam optare &amp; gignere.
+            <lb ed="#V" n="40"/>vnde quia Matthaeus propter perfectum
+            ma<lb ed="#V" n="41" break="no"/>trimonin appellauit Mariam coniuge Ioseph,
+            <lb ed="#V" n="42"/>Lucas uerbum temperans ait capi. j. 9 putat, a
+            <lb ed="#V" n="43"/>tur (quia non erat ) pater Christi. Nec quid
+            Mat<lb ed="#V" n="44" break="no"/>thaeus appellat Christum primogenitum
+            uir<lb ed="#V" n="45" break="no"/>ginis, insinuat alium fuisse post genitum, sed &amp;
+            <lb ed="#V" n="46"/>nullum antea genuisset. Nam &amp; unigenisi
+            cen<lb ed="#V" n="47" break="no"/>sentur primogenitur ae haeredes. Et quod ait,
+            <lb ed="#V" n="48"/>Antequam conuenirent muenta est in utero
+            <lb ed="#V" n="49"/>bens. &amp; Non cognoscebat tam donec peperit
+            <lb ed="#V" n="50"/>filiom suum, uon significat, quod postaa
+            conuene<lb ed="#V" n="51" break="no"/>rint, sed solum(ut inquit Hieronymus)
+            figniti<lb ed="#V" n="52" break="no"/>cauit antequam id accideret, quod commune lege
+            <lb ed="#V" n="53"/>separabatur, eam tune &amp; concepisse &amp;
+            ptperis<lb ed="#V" n="54" break="no"/>se. sic enim loquimur, Antequam uiginti
+            an<lb ed="#V" n="55" break="no"/>nos expleret, seu antequam naue intraret,
+            mor<lb ed="#V" n="56" break="no"/>tuus est. Hec autem apud Hieronymum &amp;
+            a<lb ed="#V" n="57" break="no"/>lios patras peruulgata sunt.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e493">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> At uero argumetum primum, quod in
+            contra<lb ed="#V" n="59" break="no"/>rium obiectum est, nonnihil difficultatis offert.
+            <lb ed="#V" n="60"/>Enimuero D. Thom. loco citato, uidelicet. y.
+            <lb ed="#V" n="61"/>part. q. a8. artic. 4 respondet, quod quia lege ueteri
+            <lb ed="#V" n="62"/>uidebatur prohibitum non dare epceam ad
+            re<lb ed="#V" n="63" break="no"/>Iinquendum semen super terram, beata uirgo
+            <lb ed="#V" n="64"/>ente nuptias aon simpliciter uirginitatem
+            uo<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>uit, sed sub conditione, si Deo placeret. Et dist.
+            <lb ed="#V" n="66"/>praesenti q. 2. ait, quod quamuis uirginitas in se
+            opti<lb ed="#V" n="67" break="no"/>ma lit, tamen tempore Mosaycae legis
+            matri<lb ed="#V" n="68" break="no"/>monium ei praeferebatur propter
+            expectatio<lb ed="#V" n="69" break="no"/>nem benedidi seminis per uiam genet
+            ationis<lb ed="#V" n="70" break="no"/>ueturi: &amp; ideo beata uirgo sub conditione uouir.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e526">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Horum aute utrumque profecto fateor
+            mi<lb ed="#V" n="72" break="no"/>hi durum esse creditu: nam primum, quod absque ullo
+            <lb ed="#V" n="73"/>peccato licitum esset in illa lege uirginitatem
+            <lb ed="#V" n="74"/>seruare D. ipse Tho. in 4 dist. 1j. q. 1. ar. 2. ad. 2.
+            <lb ed="#V" n="75"/>plane fatetur dicens, quod post multiplicatum
+            <lb ed="#V" n="76"/>genus humanum siue in statu naturae integrae
+            <lb ed="#V" n="77"/>fiue in statu natura corruptae nullum fuisset
+            <lb ed="#V" n="78"/>peccatum a matrimonio abstinere: quia iam
+            <lb ed="#V" n="79"/>cessasset necessitas praecepti, Crescite &amp;
+            mul<lb ed="#V" n="80" break="no"/>tiplicamini. Et eadem, inquit, ratione in lege
+            <lb ed="#V" n="81"/>Moysi post sufficientem propagationem
+            il<lb ed="#V" n="82" break="no"/>lius populi, qui ad cultum Dat erat
+            necessa<lb ed="#V" n="83" break="no"/>rius, non peccasset qui a matrimonio se
+            abdi<lb ed="#V" n="84" break="no"/>casset, atque adeo multo minus qui
+            uirginita<lb ed="#V" n="85" break="no"/>tem leruaffet. Quare quod quidam arguuat, in
+            <lb ed="#V" n="86"/>praecepto tunc fu sse matrimonium ad
+            augen<lb ed="#V" n="87" break="no"/>dum populum, id fortasse in initio, dum
+            po<lb ed="#V" n="88" break="no"/>pulus erat exiguus, uerum habuiteut in
+            Abra<lb ed="#V" n="89" break="no"/>ham, Isaac &amp; Iacob, quorum ideo
+            matrimo<lb ed="#V" n="90" break="no"/>nia scriptura insigniter commendat.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e573">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Aliud uero argumentum, quod ex uerbis S.
+            <lb ed="#V" n="92"/>Thomae colligitur: uidelicet, qui propter
+            expe<lb ed="#V" n="93" break="no"/>dationem uenturi Messiae netas erat a
+            matri<lb ed="#V" n="94" break="no"/>monio contrahendo se hominem abstrahere,
+            <lb ed="#V" n="95"/>non ita multum mouet. Nam etsi Abrahae, ut
+            <lb ed="#V" n="96"/>Genesis 22. legitur facta tuerit promis fio ut in
+            <lb ed="#V" n="97"/>semine suo benedicturus esset Deus omnes
+            gen<lb ed="#V" n="98" break="no"/>tes, tamen sola tribus luda erat, quae
+            Messi<lb ed="#V" n="99" break="no"/>carnem erat exhibitura, quemadmodum erat in
+            <lb ed="#V" n="100"/>lege uaticinatum. Et tu, Bethleem terra Iudo
+            <lb ed="#V" n="101"/>nequaquam minima es in principibus luda? ez
+            <lb ed="#V" n="102"/>te enim cziet dux, &amp;c. Quare aliɇ tribus non
+            <lb ed="#V" n="103"/>tenebantur illo uinculo. Adde &amp; licet aliqui a
+            <lb ed="#V" n="104"/>re uxoria abhorrerent, prouidentia Dei ertice.
+            <lb ed="#V" n="105"/>ret ne linea procreando Christo deficeret. Ad
+            <lb ed="#V" n="106"/>haec si tanta tunc esset obligatio nauandi
+            ope<lb ed="#V" n="107" break="no"/>ram liberis, consequens fieret: ut si quis ex
+            pri<lb ed="#V" n="108" break="no"/>mo matrimonio non suscepisset prolem,
+            tene<lb ed="#V" n="109" break="no"/>retur ad secundas nuptias commigrare, quod
+            <lb ed="#V" n="110"/>ex nulla historia colligitvr, imo Iudith absque
+            <lb ed="#V" n="111"/>prole in uiduitate permanfit.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e622">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Quin uero addiderim, fi mea est audienda
+            <lb ed="#V" n="113"/>opinto, semper fuisse uirginitatem nupttis
+            meri<lb ed="#V" n="114" break="no"/>to prelatam saltem post naturam corruptam. Nam in
+            <lb ed="#V" n="115"/>natura integra cum amplexus tunc maritalis
+            <lb ed="#V" n="116"/>absque ulla delectationis exuberantia fieret,
+            <lb ed="#V" n="117"/>atque adeo nec contemplationem nec alia
+            spiti<lb ed="#V" n="118" break="no"/>tualia opera impediret: tortasse genere suo non
+            <lb ed="#V" n="119"/>tuiffet uirtus a matrmonio abitinere. Tametsi
+            <lb ed="#V" n="120"/>propagato genere humano nec fuisset
+            pecca<lb ed="#V" n="121" break="no"/>tum, ut ait s. Tho. sed esset indisteres, quod ex
+            <lb ed="#V" n="122"/>fine posset fieri bonum. At uero sub lege naturae
+            <lb ed="#V" n="123"/>corruptae prolatato satis humano genere,
+            pro<lb ed="#V" n="124" break="no"/>culdubio semper fuit uirginitas matrimonio
+            <lb ed="#V" n="125"/>praestantior, quippe quae ad
+            contemplationem<lb ed="#V" n="126" break="no"/>&amp; spiritualia opera longe aptior: quorum gratia
+            <lb ed="#V" n="127"/>tia multi sapientes uoluptuosae se ueneri
+            sub<lb ed="#V" n="128" break="no"/>duxerunt. Quin uero Abel nulla fert histori
+            <pb ed="#V" n="75-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>uxorem habuisse, quia fortasse nondum
+            sorori<lb ed="#V" n="2" break="no"/>sactus fuerat connubio naturam. Ars. adeo
+            in<lb ed="#V" n="3" break="no"/>de iam angelica uirgmitas genux humanum
+            ueco<lb ed="#V" n="4" break="no"/>rare coepit, &amp; abstinentia rei uenerez florere.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e675">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Hinc ergo, ut ad legem Mosaycam gradum
+            <lb ed="#V" n="6"/>faciamus, arguitur. Cam illic, ut dictum est, licitum
+            <lb ed="#V" n="7"/>fuerit aucto iam populo a matrimoniis se homines
+            <lb ed="#V" n="8"/>abdicare, nescio cur non uirginitas propter easdem
+            <lb ed="#V" n="9"/>causas, ob quas sub lege naturae laudabilior
+            <lb ed="#V" n="10"/>erat quam matrimonium, et sub eadem scripta lege
+            <lb ed="#V" n="11"/>eundem excellentiae gradum prae nuptiis obtineret.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e694">
+            <lb ed="#V" n="12"/><milestone ed="#V" unit="p" rend="indent"/> Veritas hrc praeterea multis Prophetarum
+            <lb ed="#V" n="13"/>exeplis comprobatur. Esaias nanque Eli saeus &amp; Hie
+            <lb ed="#V" n="14"/>remias, ut Hieronymus lib. 1. aduersus
+            Iouinia<lb ed="#V" n="15" break="no"/>aum. c. 16. author est, compluresque alii a re uxo
+            <lb ed="#V" n="16"/>tia se prorsus abdicarunt, circumeunt es Luti ait
+            <lb ed="#V" n="17"/>Paul. ad Hebr. 11. ] in melotis &amp; in pellibus
+            ca<lb ed="#V" n="18" break="no"/>orinis, in solitudinibus oberrantes, &amp; in
+            spe<lb ed="#V" n="19" break="no"/>luncis &amp; cauernis terrae. Et Iosephus libr. 18.
+            <lb ed="#V" n="20"/>antiquita. &amp; Solinus in polyhistoria cap. 48.
+            <lb ed="#V" n="21"/>referunt, ante Christi aduentum Essenoru
+            col<lb ed="#V" n="22" break="no"/>legium, in deserto Iuleae more nostrorum
+            Ana<lb ed="#V" n="23" break="no"/>coritaru sanctis simam deguisse uitam, ab
+            uxori<lb ed="#V" n="24" break="no"/>bus prorsus &amp; omni foemineo conspectu semo
+            <lb ed="#V" n="25"/>tis simum, quorom institutum secutus est
+            Ioan<lb ed="#V" n="26" break="no"/>nes baptista. Vnde quamuis nullam aliam
+            ha<lb ed="#V" n="27" break="no"/>buisset beata uirgo reuelationem, exemplum in
+            <lb ed="#V" n="28"/>sua gente haberet uirginitatis colendx.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e735">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Igitur quod hic aut s. Tho. sub illa lege
+            ma<lb ed="#V" n="30" break="no"/>crimonium praelatum fuisse uirginitati, uel in
+            <lb ed="#V" n="31"/>relligitur sub initio illius legis, uel dicendom quod
+            <lb ed="#V" n="32"/>in sua summa, ubi omnia pollebat, id non
+            dixis<lb ed="#V" n="33" break="no"/>set. Imo. 2. 2. q. 152. art. 4. simpliciter concludit
+            <lb ed="#V" n="34"/>uirginitatem praeferendam esse matrimonio, ubi
+            <lb ed="#V" n="35"/>hanc exceptionem illius legis non facit, sed so
+            <lb ed="#V" n="36"/>um ait, matrimonium Abrahae propter
+            neces<lb ed="#V" n="37" break="no"/>sitatem illius temporis aequatum fuisse
+            conti<lb ed="#V" n="38" break="no"/>nentiae uirginis Ioannis. Et loco citato. 3. p. q.
+            <lb ed="#V" n="39"/>a8. non ait simpliciter, quod sub illa lege prohibi
+            <lb ed="#V" n="40"/>tum fuerit non dare operam liberis, sed qui
+            pro<lb ed="#V" n="41" break="no"/>hibitam uidebatur. Id quod lorsicam dixit
+            pro<lb ed="#V" n="42" break="no"/>pter lineam rectam tribus Iuda, &amp; singulariter
+            <lb ed="#V" n="43"/>propter sacram uirginem, quam proculdubio
+            cre<lb ed="#V" n="44" break="no"/>do ex eadem tribu per paternam lineam
+            descen<lb ed="#V" n="45" break="no"/>disse, nempe, a Dauid per Nathan filius eius,
+            <lb ed="#V" n="46"/>quani quidem lineam ascendendo recetuit
+            Lu<lb ed="#V" n="47" break="no"/>cas ca. j. Sed per lineam maternam creditur
+            fuis<lb ed="#V" n="48" break="no"/>se de tribu Leui, nempe, cognata Elisabeth.
+            Prae<lb ed="#V" n="49" break="no"/>terquam quod etsi non sit certum fuisse ei reuelatum
+            <lb ed="#V" n="50"/>futuram Dei genitricem, est tamen credibile aliqualem
+            <lb ed="#V" n="51"/>inspiratione ab spiritu sancto recepisse, le eius
+            <lb ed="#V" n="52"/>geniturae aliquid operae praestituram, &amp; ideo
+            <lb ed="#V" n="53"/>ante nuptias desiderium, quod uirginitatis ha
+            <lb ed="#V" n="54"/>Ibebat, non ausa est absoluto uoto firmare.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e795">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Ad argumentum igitur principale responde
+            <lb ed="#V" n="56"/>cur, id, quod ait D. Tho. ut maledictionem
+            cen<lb ed="#V" n="57" break="no"/>seri m uetusta lege sterilitatem, de nuptis
+            soe<lb ed="#V" n="58" break="no"/>minis esse intelligendum. Quare Anna
+            Samue<lb ed="#V" n="59" break="no"/>lis mater exprobabat, ut legitur. 1. Regum. 1. quod
+            <lb ed="#V" n="60"/>dominus conclusisset uu suam eius. Non autem in
+            <lb ed="#V" n="61"/>de sequitur quod fuerit omnibus in praecepto
+            nu<lb ed="#V" n="62" break="no"/>bere. Illud enim Deuter. 7. non erit apud
+            teste<lb ed="#V" n="63" break="no"/>rilis utriusque sexus, quod &amp; in Exod. c. 2;.
+            ha<lb ed="#V" n="64" break="no"/>betur, uon sonat praeceptum contrahendi
+            matri<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>monium, led contrahentiu benedidtionem.
+            Ve<lb ed="#V" n="66" break="no"/>luti in Psal. Vxor tua sicut uitis abundans in le
+            <lb ed="#V" n="67"/>teribus domus lux. Promittebat enim
+            popu<lb ed="#V" n="68" break="no"/>Io illic Deus si suam legem seruaret dicens,
+            Benedi<lb ed="#V" n="69" break="no"/>ctus eris inter omnes populos. Non erit in teste
+            <lb ed="#V" n="70"/>rilis utriusque sexus siue in hominibus siue in
+            <lb ed="#V" n="71"/>gregibus. Auferet a te dominus omnem
+            lan<lb ed="#V" n="72" break="no"/>guorem, &amp;c.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e839">
+            Ad secundum autem
+            responde<lb ed="#V" n="73" break="no"/>tur, quod beata uirgo, ut in Canticis legitur, fuit
+            <lb ed="#V" n="74"/>sicut aurora consurgens, enixura solem iustitiae,
+            <lb ed="#V" n="75"/>atque adeo confiniu fuit tenebrarum antique
+            le<lb ed="#V" n="76" break="no"/>gis, &amp; lucis nouae. Quapropter ante nuptias ꝑ
+            <lb ed="#V" n="77"/>positum habuit uirginitatis, &amp; post nuptias
+            <lb ed="#V" n="78"/>uotum einsde fecit, quid filius eius diuino exemplo
+            <lb ed="#V" n="79"/>&amp; lege confirmaturus erat. Quocirca licet antea
+            <lb ed="#V" n="80"/>multi ob alios fines uirginitatem seruassent,
+            <lb ed="#V" n="81"/>tamen id sub uoto uerae religionis a beata
+            uir<lb ed="#V" n="82" break="no"/>gine ortum habuit. Votum em Vestalium
+            uir<lb ed="#V" n="83" break="no"/>ginum Deorum superstitione uitiabatur.
+            Solen<lb ed="#V" n="84" break="no"/>nitas uero euangelici uoti a Christo coepit.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b2ayo9-Dd1e869">
+          <head xml:id="ddsliv-b2ayo9-Hd1e871">Articulus 2</head>
+          <head xml:id="ddsliv-b2ayo9-Hd1e873" type="question-title">Utrum virginem Dei matrem nuptam simul esse decuerit</head>
+          <p xml:id="ddsliv-b2ayo9-d1e876">
+            <lb ed="#V" n="85"/>ARTICVLVS II.
+            <lb ed="#V" n="86"/>Vtrum uirginem Dei matrem nuptam
+            fi<lb ed="#V" n="87" break="no"/>mul esse decuerit.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e885">
+            <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="initial"/> Lter articulus quaestionis praesentis
+            <lb ed="#V" n="89"/>de castissimis nuptiis beato
+            Virgi<lb ed="#V" n="90" break="no"/>nis initur. Arguitur ergo non
+            decuis<lb ed="#V" n="91" break="no"/>Ie fuisse nuptam. Votum uirginitatis,
+            <lb ed="#V" n="92"/>quid dictum est uirginem emesisse, e
+            di<lb ed="#V" n="93" break="no"/>uerso cum matrimonio pugnat, quoniam, ut ait
+            <lb ed="#V" n="94"/>Hierony. Vouentibus uirginitatem non solum nube
+            <lb ed="#V" n="95"/>re, sed uelle nubere dannabile est, ergo nequiuit
+            <lb ed="#V" n="96"/>&amp; uotum emittere uirginitatis, &amp; matrimonii
+            con<lb ed="#V" n="97" break="no"/>tractum celebrare. Secundo. Si desponsatio
+            uirgi<lb ed="#V" n="98" break="no"/>nis condecens tuit causa, extitit, ut partus eius,
+            <lb ed="#V" n="99"/>quemmadmodum ait Ignatius martir, diabolo
+            <lb ed="#V" n="100"/>celaret, ille autem illa nia celari eum nequiuit, qu
+            <lb ed="#V" n="101"/>oculate noscere poterat intactam uiro concepisse,
+            <lb ed="#V" n="102"/>ergo illa causa friuola est. Imo potius miraculo,
+            <lb ed="#V" n="103"/>quod ex uirgine Christus tum conciperet tum &amp; na
+            <lb ed="#V" n="104"/>sceret, congruens erat, ut mater non esset
+            marita<lb ed="#V" n="105" break="no"/>ta, nam miracula in testimonium fidei sidunt, qua
+            <lb ed="#V" n="106"/>utique ratione in manifesto fieri debent, fuisset autem
+            <lb ed="#V" n="107"/>manifestius, si in opinione oulgi maritum non
+            ha<lb ed="#V" n="108" break="no"/>beret. In contrariuum autem est uerbum euangelicum
+            <lb ed="#V" n="109"/>Luc. 1. Missus est Gabriel Angelus ad Mariam
+            <lb ed="#V" n="110"/>uirginem desponsatam uiro cui nomen erat
+            Io<lb ed="#V" n="111" break="no"/>seph. Ad quaestionem praesentem duabus, sicut
+            <lb ed="#V" n="112"/>ad praecedentem, conclusionibus respondetur.
+            Pri<lb ed="#V" n="113" break="no"/>ma Congruentis simum mysterio fuit Dei
+            ma<lb ed="#V" n="114" break="no"/>trem una &amp; uirginem &amp; desponsatam fuisse.
+            <lb ed="#V" n="115"/>Causas huius congruentissimas ad undecim
+            us<lb ed="#V" n="116" break="no"/>que D. Tho. q. citata. 29. connumerat. Quarum
+            <lb ed="#V" n="117"/>quatuor Christo ipsi accommodantur, nempe,
+            <lb ed="#V" n="118"/>ne a Iudaeis tanquam illegitime natus repudiare
+            <lb ed="#V" n="119"/>tur, atque ut consuet o modo genealogia eius
+            <lb ed="#V" n="120"/>per uirum describeretur. Quas utique
+            cau<lb ed="#V" n="121" break="no"/>sas assignauit super Lucam Rbro. Et tertio,
+            <lb ed="#V" n="122"/>quid ait Ignatius, ut diabolo eius partus
+            occcul<lb ed="#V" n="123" break="no"/>tarecur, ne in puerum machinamenta
+            molire<lb ed="#V" n="124" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e969">
+            Ac demum ut obsequio patris Ioseph
+            nu<pb ed="#V" n="75-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>triretur. A parte autem uirginis tres aliae ex
+            <lb ed="#V" n="2"/>urgunt causae, uidelicet, ut &amp; ab infamia &amp;
+            <lb ed="#V" n="3"/>a poena lapidat ionis liberaretur, &amp; quem
+            admo<lb ed="#V" n="4" break="no"/>dum ait Hieronymus, tum honestius tum etiam
+            <lb ed="#V" n="5"/>accuratius eidem uirgini ministerium maritus
+            <lb ed="#V" n="6"/>exhiberet. Demum &amp; ad nos quinque aliae
+            at<lb ed="#V" n="7" break="no"/>tinebant Nimirum prima, ut testimonio
+            ma<lb ed="#V" n="8" break="no"/>riti firmius natiuitas Christi ex uirgine
+            com<lb ed="#V" n="9" break="no"/>probaretur. Locupletior enim, ait super
+            Lu<lb ed="#V" n="10" break="no"/>cam Ambros. testis pudoris matritus
+            adhibe<lb ed="#V" n="11" break="no"/>tur, qui posset &amp; dolere iniuriam, &amp;
+            uindica<lb ed="#V" n="12" break="no"/>re opprobrium, si non agnosceret sacramentum.
+            <lb ed="#V" n="13"/>Secunda, ut idem subdit Diuus pater, ut
+            uer<lb ed="#V" n="14" break="no"/>ba uirginis credibiliora redderentur, quod &amp;
+            <lb ed="#V" n="15"/>in nostram redundauit fidei firmitatem.
+            Vide<lb ed="#V" n="16" break="no"/>retur em culpam obumbrare uoluisse mendacio
+            <lb ed="#V" n="17"/>innupta praegnans, causam autem mentiendi
+            <lb ed="#V" n="18"/>desponsata non habuit, cum coniugii praemium
+            <lb ed="#V" n="19"/>&amp; gratia nuptiarum partus sit foeminarum. Tertia
+            <lb ed="#V" n="20"/>ut tolleretur excusatio uirginibus, quae non
+            <lb ed="#V" n="21"/>omnem cautelam adhibent, ut infamiam euitent.
+            <lb ed="#V" n="22"/>Quarta, quia per illud uirginis connubium
+            uni<lb ed="#V" n="23" break="no"/>ueisalis ecclesia designatur, quae uirgo, uti. 2.
+            <lb ed="#V" n="24"/>Cor. 11. ait Paulus desponsata est uni uiro
+            Chri<lb ed="#V" n="25" break="no"/>sto. His denique &amp; duodecimam, eandemque
+            pul<lb ed="#V" n="26" break="no"/>cherrimam, adhibeamus causam, uidelicet, ut
+            <lb ed="#V" n="27"/>quemadmodum in Christo duae naturae Dei &amp;
+            <lb ed="#V" n="28"/>hominis copulatae sunt, sic &amp; in eius parente
+            <lb ed="#V" n="29"/>dux coniungerentur egregiae dignitates
+            ma<lb ed="#V" n="30" break="no"/>tris &amp; uirginis. Etenim illuc usque ut florida
+            uir<lb ed="#V" n="31" break="no"/>ginitatis integritas prolis fuerat sterilit ate
+            trun<lb ed="#V" n="32" break="no"/>cata, sic &amp; matrimonialis foecunditas pudore
+            <lb ed="#V" n="33"/>corruptionis fuerat abiecta. Vt ergo neque
+            fru<lb ed="#V" n="34" break="no"/>ctus coniugii florem uirginitatis deiiceret,
+            ne<lb ed="#V" n="35" break="no"/>que flos uirginitatis prolis orbitatem
+            perser<lb ed="#V" n="36" break="no"/>ret, ambo in Maria consoederata sunt iura,
+            ni<lb ed="#V" n="37" break="no"/>mirum, ut inuiolata matris uirginitas filium
+            <lb ed="#V" n="38"/>pareret Deum &amp; hominem. Dubium autem
+            <lb ed="#V" n="39"/>circa quaestionem hanc emergit, utrum
+            puris<lb ed="#V" n="40" break="no"/>simum illud coniugium fuerit perfectum.
+            Super<lb ed="#V" n="41" break="no"/>posito nanque ex artic. 1. ut fides catholica
+            pro<lb ed="#V" n="42" break="no"/>fitetur, illud nunquam fuisse per copulam
+            consum<lb ed="#V" n="43" break="no"/>matum, VVitcleff, ut est uidere apud Thomam
+            <lb ed="#V" n="44"/>Vvaldensem cap. 1 3o. opinatus matrimonium
+            <lb ed="#V" n="45"/>non esse legitimum &amp; perfectum nisi fuerit
+            con<lb ed="#V" n="46" break="no"/>summatum, inficiabatur uirgineum
+            matrimo<lb ed="#V" n="47" break="no"/>nium, insinuans non fuisse perfectum. Nec de
+            <lb ed="#V" n="48"/>sunt prorsus argumenta, quae rem aliquo
+            pro<lb ed="#V" n="49" break="no"/>babilitatis colore afficiant. Perfectum enim
+            ma<lb ed="#V" n="50" break="no"/>trimonium dicit absolutum consensum, &amp; tamen
+            <lb ed="#V" n="51"/>uidetur uirgo non absolute in matrimonium
+            <lb ed="#V" n="52"/>consensisse, sed illud commisisse Deo, sicut sui
+            <lb ed="#V" n="53"/>uirginitatem, alioqui si absolute consensisset,
+            <lb ed="#V" n="54"/>non licuisset Io sepho eam dimittere, quod
+            ta<lb ed="#V" n="55" break="no"/>men Buangelista ait eum cogitasse.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1094">
+            Secundo,
+            <lb ed="#V" n="56"/>quia ad perfectione matrimonii conuenit &amp;
+            con<lb ed="#V" n="57" break="no"/>summatio &amp; persect a significatio, illud autem
+            <lb ed="#V" n="58"/>nunquam fuit consummatum, quare per illud non
+            <lb ed="#V" n="59"/>fuit significata unio Christi cun natura
+            hu<lb ed="#V" n="60" break="no"/>mana. His tamen nihil obstantibus
+            subtexi<lb ed="#V" n="61" break="no"/>tur secunda conclusio. Sacrosanctum illud ma
+            <lb ed="#V" n="62"/>crimonium fuit perfectis simum, Dei namque
+            per<lb ed="#V" n="63" break="no"/>secta sunt opera, illud autem matrimonium fuit
+            <lb ed="#V" n="64"/>diuinitus inspiratum, ergo perfectum, id quod
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>euangelista illo nomine significare uoluit, quo
+            <lb ed="#V" n="66"/>Mariam appellauit Ioseph coniugem. Ratione
+            <lb ed="#V" n="67"/>etiam eadem conclusio exponitur. Duplex em,
+            <lb ed="#V" n="68"/>ut dist in. 26. q. 2. art. 4. diximus, est rei
+            perfe<lb ed="#V" n="69" break="no"/>ctio, una essentialis, quae ad eius naturam
+            spe<lb ed="#V" n="70" break="no"/>cat, atque alia accidentaria, quae secundum eius
+            <lb ed="#V" n="71"/>operationem consideratur. Ignis enim, licet in
+            ua<lb ed="#V" n="72" break="no"/>cuo positus non calefaceret, esset tamen
+            essentia<lb ed="#V" n="73" break="no"/>liter perfectum in suis partibus, Perfectio
+            au<lb ed="#V" n="74" break="no"/>tem essentialis matrimonii consistit in mutuo
+            <lb ed="#V" n="75"/>consensu de praesenti, quo se alteruter coniugum
+            <lb ed="#V" n="76"/>alteri tradit, quo pacto inter Maria &amp; Io seph
+            <lb ed="#V" n="77"/>fuit perfectis simum matrimonium. Commistio
+            <lb ed="#V" n="78"/>uero per copulam est usus &amp; operatio
+            matrimo<lb ed="#V" n="79" break="no"/>nii, atque adeo accidentaria perfectio, quae non
+            <lb ed="#V" n="80"/>est de eius essentia. Et per hoc responsum est
+            <lb ed="#V" n="81"/>ad argumentum factum de com summae ione &amp;
+            si<lb ed="#V" n="82" break="no"/>gnificatione unionis humanitatis Christi, funt
+            <lb ed="#V" n="83"/>enim accidentariae matrimonio, &amp; ideo eorum
+            <lb ed="#V" n="84"/>defectus nihil de cius essentiali perfectione
+            tol<lb ed="#V" n="85" break="no"/>lit. Ad aliud aut argumentum negatur beatam
+            <lb ed="#V" n="86"/>uirginem sub conditione contraxisse, imo
+            ablo<lb ed="#V" n="87" break="no"/>lute contraxit, ut illico planius fiet, certa tamen,
+            <lb ed="#V" n="88"/>quod nunquam per usum uxorium esset uiolanda.
+            <lb ed="#V" n="89"/>Quod autem Ioseph cogitabat eam dimittere,
+            <lb ed="#V" n="90"/>non intelligitur de separatione quo ad uinculum,
+            <lb ed="#V" n="91"/>sed quo ad torum.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1177">
+            Ad primum
+            argumen<lb ed="#V" n="92" break="no"/>tum in capite articuli propositum omnes
+            prae<lb ed="#V" n="93" break="no"/>ter Scotum respondent, illud satis probare
+            sacro<lb ed="#V" n="94" break="no"/>sanctam uirgine ante contractas nuptias non
+            <lb ed="#V" n="95"/>emisisse absolute uotum, alioqui consentire in
+            <lb ed="#V" n="96"/>illas, nefas esset. Emisit autem illud sub
+            condi<lb ed="#V" n="97" break="no"/>tione, ut ait Sanctus Thomas &amp; Doctores, nisi Deus
+            <lb ed="#V" n="98"/>aliud iuberet. Contra hanc aute uulg atam
+            as<lb ed="#V" n="99" break="no"/>sertionem arguitur. In omni uoto siue
+            simpli<lb ed="#V" n="100" break="no"/>ci siue solenni subintelligitur conditio illa, nisi
+            <lb ed="#V" n="101"/>Deus aliter iusserit, ergo illa expressa
+            condi<lb ed="#V" n="102" break="no"/>tio non obstabat, quominus uotum beatae
+            uir<lb ed="#V" n="103" break="no"/>ginis absolutum esset, sicuti modo uso &amp;
+            mo<lb ed="#V" n="104" break="no"/>re fit. Paludanus atque alii non aliud
+            respon<lb ed="#V" n="105" break="no"/>dent, quam quod licet implicite illa
+            includa<lb ed="#V" n="106" break="no"/>tur in omni uoto, perfectius tamen est illam
+            <lb ed="#V" n="107"/>exprimere. Sed certe hoc difficultatem non
+            <lb ed="#V" n="108"/>eneruat, tum quia si naturam noti non tanti
+            <lb ed="#V" n="109"/>referret expi imeretur nec ne, tum praesertim
+            <lb ed="#V" n="110"/>quod argumentum eo tendit, quod
+            quemadmo<lb ed="#V" n="111" break="no"/>dum post absolutum modo uotum non licet
+            ma<lb ed="#V" n="112" break="no"/>trimonium inire non obstante inclusione illius
+            <lb ed="#V" n="113"/>conditionis, ita nec licuit beutae uirgini non
+            ob<lb ed="#V" n="114" break="no"/>stante eiusdem conditionis expres sione.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1229">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> scotus ergo dist. praesenti. q. 2. tenet beatam
+            <lb ed="#V" n="116"/>uirginem etiam ante nuptias absolute uouisse.
+            <lb ed="#V" n="117"/>Cui quidem, inquit, uoto non repugnauit
+            abso<lb ed="#V" n="118" break="no"/>lutus consentus in matrimonium, propteres
+            <lb ed="#V" n="119"/>quod certa erat, nunquam se daturam operam
+            reioxo<lb ed="#V" n="120" break="no"/>riae. At profecto solutio haec aegre sustineri
+            us<lb ed="#V" n="121" break="no"/>let. Est enim contra citatum Hierony. dicente, &amp;
+            <lb ed="#V" n="122"/>uouentibus uirginitatem etiam uelle nubere
+            din<lb ed="#V" n="123" break="no"/>nabile est, nam nubere est tradere potestatem
+            <lb ed="#V" n="124"/>sui coporis alteri, quod uouenti uirginitatem
+            <lb ed="#V" n="125"/>non licet, ut bene ait D. Tho. d. 29. in fine.
+            Qua<lb ed="#V" n="126" break="no"/>re Aug. non dicit, nisi qui proposuit. Et inde
+            om<lb ed="#V" n="127" break="no"/>nes Doctores inferunt, ante nuptias non
+            uouis<lb ed="#V" n="128" break="no"/>se absolute. Quibus ideo Scotus non debuisse
+            <pb ed="#V" n="76-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tam facile contradicere. Proculdubio igitur
+            re<lb ed="#V" n="2" break="no"/>spondendum longissime differre inter uotum
+            ab<lb ed="#V" n="3" break="no"/>solutum, quod modo illam conditionem
+            impli<lb ed="#V" n="4" break="no"/>cat, si Deus uoluerit, &amp; illud uirginis ante
+            con<lb ed="#V" n="5" break="no"/>tractum matrimonium. Nanc enimminime licet
+            <lb ed="#V" n="6"/>post uotum solene, aut sine dispensatione post
+            <lb ed="#V" n="7"/>simplex nuptias contrahere, qu per talem
+            aeon<lb ed="#V" n="8" break="no"/>tractum ille qui uouit concedit facultate
+            alte<lb ed="#V" n="9" break="no"/>ri coniugi sui corporis Quare licet includatur
+            <lb ed="#V" n="10"/>conditio, Nisi Deus aliter iusserit, intelligitur
+            <lb ed="#V" n="11"/>tamen per diuinas leges Deum uon aliud iubere, quam
+            <lb ed="#V" n="12"/>ut uotum seruetur. Votum ergo beatae uirginis
+            <lb ed="#V" n="13"/>ante nuptias sic intelligitur, quod non fuerit
+            fit<lb ed="#V" n="14" break="no"/>matum: nunquim enim absolute dixit, Voueo.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1298">
+            Quo<lb ed="#V" n="15" break="no"/>circa non tam uotum dicendum est, qui desiderium
+            <lb ed="#V" n="16"/>uouendi. Sed tamen quia anceps erat animi quid
+            <lb ed="#V" n="17"/>Deus uellet, ipsi deliberationis conclusionem
+            <lb ed="#V" n="18"/>reliquit. Vnde Augustinus non dicit, quod tunc uouit, sed
+            <lb ed="#V" n="19"/>quod proposuit se permansuram uirgine, nisi Deus
+            <lb ed="#V" n="20"/>aliter reuelaret. Et ideo fortasse per
+            reuelatio<lb ed="#V" n="21" break="no"/>nem ettam nupsit tradendo uiro facultatem sui
+            <lb ed="#V" n="22"/>corporis, eandemque absolute. Etenim in
+            contra<lb ed="#V" n="23" break="no"/>ctu non expressit conditionem &amp; pactum nunquam
+            <lb ed="#V" n="24"/>se mutuo cognoscendi: nam cum illa conditio, ut
+            <lb ed="#V" n="25"/>supradictum est, sit fini matrimonii aeontraria,
+            <lb ed="#V" n="26"/>non fuisset uerum mrimonium: sed neque ex pres sit
+            <lb ed="#V" n="27"/>consensum in copulam, ut. di. 27. q. 1. art. 2. late
+            <lb ed="#V" n="28"/>monstrauimus, quia illa expressio proposito &amp;
+            <lb ed="#V" n="29"/>desiderio perpetux uirginitatis derogaret,
+            at<lb ed="#V" n="30" break="no"/>que adeo non fuisset perpetuo uirgo mente &amp;
+            <lb ed="#V" n="31"/>corpore. Pra sertim, quia ut. d. 26. q. 2. ait 4.
+            prae<lb ed="#V" n="32" break="no"/>miseramus, carnalis copula non est de essentia
+            <lb ed="#V" n="33"/>matrimonn. Fuit tamen talis consensus copulae
+            il<lb ed="#V" n="34" break="no"/>lic in uirtute implicitus, sicut actus in potentia.
+            <lb ed="#V" n="35"/>At quia per spiritum sanctum certa erat,
+            nun<lb ed="#V" n="36" break="no"/>quam suum coniugem exacturum debitum,
+            ni<lb ed="#V" n="37" break="no"/>hil de perpetua uirginitate etiam mentis detra
+            <lb ed="#V" n="38"/>Gum ei est: quippe cui uirginitati non nisi
+            uo<lb ed="#V" n="39" break="no"/>Iuntas contrahendi consummandique
+            matrimo<lb ed="#V" n="40" break="no"/>nium officit. Atque eapropter si D. Ioan. fuit il
+            <lb ed="#V" n="41"/>Ie sponsus, cuius nuptiis Christus interfuit, non
+            <lb ed="#V" n="42"/>est censendus tam uirgo mente, quam beata
+            <lb ed="#V" n="43"/>uirgo. Nam credibile est contraxisse
+            matrimo<lb ed="#V" n="44" break="no"/>nium lege communi consummandi. ¿Sed tamen
+            <lb ed="#V" n="45"/>fuit uirgo corpore &amp; mente per mutationem
+            <lb ed="#V" n="46"/>propositi: quia postmodum uoto eam
+            confir<lb ed="#V" n="47" break="no"/>mauit, quod ad laureo lam sufficit.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1372">
+            Caeterum
+            <lb ed="#V" n="48"/>que ad sacram uirginem eiusque sponsum
+            re<lb ed="#V" n="49" break="no"/>deamus, illico matrimonio contracto ante
+            an<lb ed="#V" n="50" break="no"/>gelicam salutationem ambo communi
+            consen<lb ed="#V" n="51" break="no"/>super absolutum uotum Deo suam
+            uirginita<lb ed="#V" n="52" break="no"/>tem consecrauere. Id quod beata uirgo uerbis
+            <lb ed="#V" n="53"/>illis ad angelum expressit. Quomodo fiet istud?
+            <lb ed="#V" n="54"/>&amp;c.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1390">
+            Ad secundum uero respondent dodtores,
+            <lb ed="#V" n="55"/>quod diabolo diuinitus non permittitur
+            om<lb ed="#V" n="56" break="no"/>nia fidei mysteria perscrutari: quia ut 3. de
+            tri<lb ed="#V" n="57" break="no"/>nitat. ait Augustinus multa potest uirtute suae
+            na<lb ed="#V" n="58" break="no"/>turae, a quibus diuinitus prohibetur, &amp; ideo
+            <lb ed="#V" n="59"/>non deprehendit modum conceptionis
+            Chri<lb ed="#V" n="60" break="no"/>iti. Haec autem solutio non satis prorsus rei fa
+            <lb ed="#V" n="61"/>eit: nam si per solam Dei prouidentiam idem
+            con<lb ed="#V" n="62" break="no"/>ceptus celatus fuit, nulla erat necessitas, ut illa
+            <lb ed="#V" n="63"/>de causa uirgo despon saretur. Dicendum ergo
+            <lb ed="#V" n="64"/>Deus ad occultandum Satanz illud
+            secre<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tum usus est modo naturali consueto:
+            diabo<lb ed="#V" n="66" break="no"/>lus nanque non est ad omnes conceptus hominum
+            <lb ed="#V" n="67"/>attentus quando solito modo per matrimonium
+            <lb ed="#V" n="68"/>fiunt. Et ideo, quia beata uirgo utrum habebat,
+            <lb ed="#V" n="69"/>non explorauit mysterium, quod tamen si
+            es<lb ed="#V" n="70" break="no"/>set innupt a, cum eximiam eius sanctitate &amp;
+            pu<lb ed="#V" n="71" break="no"/>ritatem haberet compertam, diligentius
+            explo<lb ed="#V" n="72" break="no"/>rasset. Ad aliud uero membrum, quod
+            miraculam<lb ed="#V" n="73" break="no"/>debuerit esse propatulum, respondetur, quod
+            mira<lb ed="#V" n="74" break="no"/>cula sunt in duplici differentia. Alia quidem,
+            <lb ed="#V" n="75"/>quae sunt ipsi articuli fidei, ut incarnatio,
+            &amp;c<lb ed="#V" n="76" break="no"/>alia uero quae fiunt in testimonium fidei, ut
+            in<lb ed="#V" n="77" break="no"/>firmorum sanitas, &amp; mortuorum resuscit atio. Hec
+            <lb ed="#V" n="78"/>ergo secundi generis debent publicitus fieri, non
+            <lb ed="#V" n="79"/>tamen illa, nisi dum per rationem temporis expedierit.
+            <lb ed="#V" n="80"/>Vnde quam diu Christus fuit intans, necessum
+            <lb ed="#V" n="81"/>fuit mysterium daemonis occultari, ne acrius
+            <lb ed="#V" n="82"/>puerum infestarent: tunc enim Christus nec pati
+            <lb ed="#V" n="83"/>di spe fuerat, nec suam uirtutem patefacere. Post
+            <lb ed="#V" n="84"/>modum uero iam adultus, quando se
+            legisla<lb ed="#V" n="85" break="no"/>torem exhibebat, non tenuit eisdem
+            daemoni<lb ed="#V" n="86" break="no"/>bus innotescere: qui ideo, ut Marci. 1. legitur,
+            <lb ed="#V" n="87"/>exclamabant dicentes. Quid nobis &amp; tibi Iesu
+            <lb ed="#V" n="88"/>Nazarene, &amp; c. Scio quod lis sanctus Dei.
+            Con<lb ed="#V" n="89" break="no"/>tra aliam congruentiam, qua dictum est,
+            uirgi<lb ed="#V" n="90" break="no"/>nem desponsatam, ne inuenta praegnans
+            lapida<lb ed="#V" n="91" break="no"/>retur, existit argumentum: quia solae
+            maritat<lb ed="#V" n="92" break="no"/>propter adulterium lapidabantur: quare illa de
+            <lb ed="#V" n="93"/>causa potius debuit non esse marit ata.
+          </p>
+          <p xml:id="ddsliv-b2ayo9-d1e1479">
+            Respon<lb ed="#V" n="94" break="no"/>detur, quod non solum uxores, uerum &amp; uirgines,
+            <lb ed="#V" n="95"/>quae in aedibus paternis seruabantur, lapidibus
+            <lb ed="#V" n="96"/>propter stuprum obruebantur, ut Deute. 22.
+            le<lb ed="#V" n="97" break="no"/>gitur; &amp; potissimum illae, quae de genere erant
+            <lb ed="#V" n="98"/>sacerdotali, ut legitur Leuit. 21. qualis, ut
+            pau<lb ed="#V" n="99" break="no"/>lo ante dicebamus, creditur fuisse beata uirgo
+            <lb ed="#V" n="100"/>per lineam matris.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

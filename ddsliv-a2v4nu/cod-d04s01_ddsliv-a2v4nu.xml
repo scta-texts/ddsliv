@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 12, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 12, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="201-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2v4nu"><!-- l4d12prae -->
+        <head xml:id="ddsliv-a2v4nu-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a2v4nu-d1e103">
+          <lb ed="#V" n="16"/>DEVSVET SVMPTIONE
+          <lb ed="#V" n="17"/>huius sacramenti.
+          <lb ed="#V" n="18"/>DISTINC. DVODECIMA.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e112">
+          <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="initial"/> Gitur cum duplites sint
+          <lb ed="#V" n="20"/>huius sacrosancti
+          myste<lb ed="#V" n="21" break="no"/>rij fructus: nimirum, &amp;
+          <lb ed="#V" n="22"/>qua ratione
+          lacramen<lb ed="#V" n="23" break="no"/>tum est, &amp; qua
+          sacrifi<lb ed="#V" n="24" break="no"/>cium existit, illos vsu
+          <lb ed="#V" n="25"/>dum sumitur confert. Quocirca, vt de
+          <lb ed="#V" n="26"/>eius vsu, &amp; sumptione dicamus, duo sunt
+          <lb ed="#V" n="27"/>manducandi modi: nempe,
+          sacramenta<lb ed="#V" n="28" break="no"/>lis tantum, vt dum sacramentum cum
+          <lb ed="#V" n="29"/>gratiae obice suscipitur: &amp; spiritualis, vt
+          <lb ed="#V" n="30"/>dum cum suo fructu percipitur. Quae
+          <lb ed="#V" n="31"/>vtique manducatio a priori tanquam
+          <lb ed="#V" n="32"/>perfectum ab imperfecto differt.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e146">
+          <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Consequitur ergo, &amp; cum solius
+          homi<lb ed="#V" n="34" break="no"/>nis sit hoc sacramentum manducare,
+          il<lb ed="#V" n="35" break="no"/>le, qui iustus est, iuste ac digne manducet:
+          <lb ed="#V" n="36"/>qui vero mniustus, manducet quidem, sed
+          <lb ed="#V" n="37"/>indigne, qui adeo cum in corpus Christi
+          <lb ed="#V" n="38"/>iniurius sit peccato peccatum adiungit,
+          <lb ed="#V" n="39"/>idemque; suo genere multis alijs grauius.
+          <lb ed="#V" n="40"/>Probet enim seipsum homo, ait
+          Apo<lb ed="#V" n="41" break="no"/>stolus, &amp; sic de pane illo edat, &amp; de
+          cali<lb ed="#V" n="42" break="no"/>ce bibat: qui enim manducat, &amp; bibit
+          indi<lb ed="#V" n="43" break="no"/>gne, iudicium sibi manducat, &amp; bibit, non
+          <lb ed="#V" n="44"/>dijudidicaus corpus Domini. Vnde, vt
+          <lb ed="#V" n="45"/>ait super soan. Augu. multi de altari
+          acci<lb ed="#V" n="46" break="no"/>piunt, &amp; accipiendo moriuntur. Quo
+          <lb ed="#V" n="47"/>fit, vt qui in crimine sunt manifesto, eis,
+          <lb ed="#V" n="48"/>ctiam si petant, non sit sacra communio
+          <lb ed="#V" n="49"/>porsigenda, iubente Domino, Nolite
+          <lb ed="#V" n="50"/>sanctum dare canibus. Secus si eorum
+          la<cb ed="#V" n="b"/><lb ed="#V" n="51" break="no"/>tent crimina. nam vt ait super. 1.
+          Corin<lb ed="#V" n="52" break="no"/>th. 5. Aug. nos a communione
+          quenquam<lb ed="#V" n="53" break="no"/>prohibere non possumus, nisi aut sponte
+          <lb ed="#V" n="54"/>confessum, aut in aliquo iudicio
+          ecclesia<lb ed="#V" n="55" break="no"/>stico vel seculari nominztum atque
+          <lb ed="#V" n="56"/>conuictum.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e203">
+          <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Sunt &amp; alia praeter mortalem
+          labem<lb ed="#V" n="58" break="no"/>obstacula huius sacrosancti sacramenti
+          <lb ed="#V" n="59"/>sumendi, seu ex quadam congruentia,
+          <lb ed="#V" n="60"/>vt pollutio in somnijs: sic enim &amp;
+          Le<lb ed="#V" n="61" break="no"/>uit. 15 legitur. Vir, de quo egreditur
+          se<lb ed="#V" n="62" break="no"/>men, immundus erit vsque ad vesperum.
+          <lb ed="#V" n="63"/>Aut ex necessitate ecclesiastici iuris, quo
+          <lb ed="#V" n="64"/>cautum est, vt nemo nisi ieiunus sumat,
+          <lb ed="#V" n="65"/>iuxta verbum canonis Augu. lib.
+          respon<lb ed="#V" n="66" break="no"/>sionum ad Ianuarium. Placuit spiritui
+          <lb ed="#V" n="67"/>sancto, vt honorem tanti sacramenti t
+          <lb ed="#V" n="68"/>prius in os christiani corpus dominicum
+          <lb ed="#V" n="69"/>intraret, quam caeteri cibi. Obstat &amp;
+          de<lb ed="#V" n="70" break="no"/>fectus naturae ob reuerentiam
+          sacramen<lb ed="#V" n="71" break="no"/>ti: quare nec pueri, nec perpetuo
+          amen<lb ed="#V" n="72" break="no"/>tes idonei existimantur: quippe, qui inter
+          <lb ed="#V" n="73"/>corpus domini aliosq: profanos cibos
+          di<lb ed="#V" n="74" break="no"/>scernere nequeunt.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e247">
+          <lb ed="#V" n="75"/><milestone ed="#V" unit="p" rend="indent"/> Quod si naturam sacramenti spectes,
+          <lb ed="#V" n="76"/>vtile est quotidie sumere admonet enim
+          <lb ed="#V" n="77"/>in lib. de verbis Augustini Iste panis quo
+          <lb ed="#V" n="78"/>tidianus est, accipe quotidie, vt
+          quoti<lb ed="#V" n="79" break="no"/>die tibi prosit. Et lib. de sacramentis
+          <lb ed="#V" n="80"/>Ambro. Qui semper pecco, debeo
+          sem<lb ed="#V" n="81" break="no"/>per habere medicinam. Si autem
+          susci<lb ed="#V" n="82" break="no"/>pientis reuerentiam contempleris,
+          mul<lb ed="#V" n="83" break="no"/>ta sunt, quae homines a quotidiana
+          sum<lb ed="#V" n="84" break="no"/>ptione arcere possunt. Ob idque in lib. de
+          <lb ed="#V" n="85"/>ecclesiasticis dogmatibus dubius hesit,
+          <lb ed="#V" n="86"/>qui dixit. Quotidie eucharistiam accr ]
+          <lb ed="#V" n="87"/>pere, nec laudo, nec vitupero.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e279">
+          <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="indent"/> At vero omnino a communione
+          cessa<lb ed="#V" n="89" break="no"/>re nefas est sane cum a diuino
+          praece<lb ed="#V" n="90" break="no"/>ptum fit aliquando sumere, dicente
+          Chri<lb ed="#V" n="91" break="no"/>sto, Nisi manducaueritis carnem filii
+          <lb ed="#V" n="92"/>hominis, &amp; biberitis eius sanguinem,
+          <lb ed="#V" n="93"/>non habebitis vitam in vobis, &amp; iure
+          <lb ed="#V" n="94"/>deinde pontificio ca. Omnis vtriusque
+          <lb ed="#V" n="95"/>sexus. de poenitent. &amp; remiss.
+          praescri<lb ed="#V" n="96" break="no"/>ptum fit tempus, vt quotamnis in
+          pa<lb ed="#V" n="97" break="no"/>schate sanctam communionem
+          suscipia<lb ed="#V" n="98" break="no"/>mus. Atqui vt sacerdotibus necessarium
+          <lb ed="#V" n="99"/>est ad perficiendum sacramentum, &amp;
+          sa<lb ed="#V" n="100" break="no"/>crificium sub vtaque forma sumere
+          iux<lb ed="#V" n="101" break="no"/>ta verbum domini apostolos, quos tunc
+          <pb ed="#V" n="202-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>sacerdotes creauit, Hoc facite in meam
+          <lb ed="#V" n="2"/>commemorationem: cui consonat
+          Gela<lb ed="#V" n="3" break="no"/>sij Papae decretum can. Comperimus. de
+          <lb ed="#V" n="4"/>consecr. distinct 2. ita &amp; sacramentali
+          re<lb ed="#V" n="5" break="no"/>uerentiae ob multa pericula saluberrime
+          <lb ed="#V" n="6"/>consultum fuit, vt populo non nisi
+          cor<lb ed="#V" n="7" break="no"/>pus sub specie panis administraretur.
+          <lb ed="#V" n="8"/>Quapropter qui contra reclamant,
+          haere<lb ed="#V" n="9" break="no"/>tici sunt.
+        </p>
+        <p xml:id="ddsliv-a2v4nu-d1e337">
+          <lb ed="#V" n="10"/><milestone ed="#V" unit="p" rend="indent"/> Dominus denique Iesus Christus, vt
+          <lb ed="#V" n="11"/>ad Hedibiam ait Hieronymus ipse conuiua,
+          <lb ed="#V" n="12"/>&amp; conuiuium fuit, ipse comedens, &amp; qui
+          <lb ed="#V" n="13"/>comeditur qui ne proditoris crimen pro
+          <lb ed="#V" n="14"/>deret, ipsi quoque cum alijs corpus suum
+          <lb ed="#V" n="15"/>tradidit, idemque passibile, quale tunc
+          <lb ed="#V" n="16"/>habebat, licet modo impassibili: quia in
+          <lb ed="#V" n="17"/>sacramento occidi non potest, sicuti nec
+          <lb ed="#V" n="18"/>cruci affigi, nec lancea perforari.
+          Ta<lb ed="#V" n="19" break="no"/>metsi per mortem quam in cruce
+          pertu<lb ed="#V" n="20" break="no"/>lit, etiam in sacramento, si tunc
+          consecra<lb ed="#V" n="21" break="no"/>tum esset, anima esset a corpore
+          separa<lb ed="#V" n="22" break="no"/>ta, atque adeo ibidem esset mortuus
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

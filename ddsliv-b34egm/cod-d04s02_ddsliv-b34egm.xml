@@ -1,0 +1,1174 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 42, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 42, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="152-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b34egm"><!-- l4d42q1 -->
+        <head xml:id="ddsliv-b34egm-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b34egm-Hd1e103" type="question-title">De cognatione spirituali</head>
+        <p xml:id="ddsliv-b34egm-d1e106">
+          <lb ed="#V" n="18"/>DE
+          COGNATIO<lb ed="#V" n="19" break="no"/>ne spirituali.
+          <lb ed="#V" n="20"/>DISTINCT. XXXXII.
+          <lb ed="#V" n="21"/>QVAESTIONE. I
+        </p>
+        <div xml:id="ddsliv-b34egm-Dd1e117">
+          <head xml:id="ddsliv-b34egm-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b34egm-Hd1e121" type="question-title">Utrum spiritualis cognatio sit matrimonii impedimentum</head>
+          <p xml:id="ddsliv-b34egm-d1e124">
+            <lb ed="#V" n="22"/>ARTICVLVS I.
+            <lb ed="#V" n="23"/>Vtrum spirituali cognatio sit matrimonii
+            im<lb ed="#V" n="24" break="no"/>pedimentum.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e133">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="initial"/> Ractatus hic demum de
+            impe<lb ed="#V" n="26" break="no"/>dimentis matrimonii vt suam
+            <lb ed="#V" n="27"/>periodum finiat, tribus paruis
+            <lb ed="#V" n="28"/>quaestionibus concluditur,
+            <lb ed="#V" n="29"/>qui in hac distinct. de
+            spiritua<lb ed="#V" n="30" break="no"/>li cognatione &amp; de legali &amp; de
+            <lb ed="#V" n="31"/>secundis nuptiis disputantur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e152">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Quaerit ergo primo vtrum spiritualis cogna io
+            <lb ed="#V" n="33"/>impedimentum sit matrimonii. Et arguitur a
+            <lb ed="#V" n="34"/>parte negatiua. Nil est matrimonii
+            impedimen<lb ed="#V" n="35" break="no"/>tum, nisi ei fuerit contrarium, quia vna
+            quaeli<lb ed="#V" n="36" break="no"/>bet res per suum contrarium impeditur,
+            cogna<lb ed="#V" n="37" break="no"/>tio vero spiritualis non est matrimonio
+            con<lb ed="#V" n="38" break="no"/>traria, quia nulli eius bono aut fini repugnat,
+            <lb ed="#V" n="39"/>ergo non est ei impedimentum. Secundo. Vnio
+            <lb ed="#V" n="40"/>spiritus non transit in carnem, sed matrimonium
+            <lb ed="#V" n="41"/>est carnalis coniugatio, &amp; cognatio spiritualis
+            <lb ed="#V" n="42"/>spirituum coniunctio, ergo haec non est illius
+            <lb ed="#V" n="43"/>impedimentum.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e183">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. ex duobus contrariis non idem
+            ema<lb ed="#V" n="45" break="no"/>nat effectus, spiritualis autem cognatio
+            dispa<lb ed="#V" n="46" break="no"/>rati cultus uidetur contraria, cum illa sit
+            sa<lb ed="#V" n="47" break="no"/>cramentorum communio hec uero
+            sacramen<lb ed="#V" n="48" break="no"/>torum discrepantia, cultus autem
+            dispari<lb ed="#V" n="49" break="no"/>tas impedit matrimonium, ergo cognatio
+            spi<lb ed="#V" n="50" break="no"/>ritualis illud non impedit. Contrarium
+            decer<cb ed="#V" n="b"/><lb ed="#V" n="51" break="no"/>nitur. j0. quaest. 1. can. De eo. &amp; de cognation
+            <lb ed="#V" n="52"/>spirituali, per totum.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e207">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem tribus conclusionibus
+            re<lb ed="#V" n="54" break="no"/>spondetur. Prima. Cognatio spiritualis est im
+            <lb ed="#V" n="55"/>pediment um matrimonii. Conclusio est, quae
+            <lb ed="#V" n="56"/>determinatur causa &amp; titul. citatis, &amp; signan.
+            <lb ed="#V" n="57"/>ter cap. Veniens. &amp; cap. vlti. eod. tit. Et t
+            heolo<lb ed="#V" n="58" break="no"/>ga ratio est haec. Quemadmodum homo per
+            <lb ed="#V" n="59"/>carnis propaginem esse accipit naturae, ita &amp;
+            <lb ed="#V" n="60"/>per sacramenta suscipit spirituali esse gratiae,
+            er<lb ed="#V" n="61" break="no"/>go sicut vinculum ex carnis propagatione
+            con<lb ed="#V" n="62" break="no"/>trahitur, quod est naturale homini in quantum
+            <lb ed="#V" n="63"/>est res quaedam naturae, sic &amp; vinculum ex
+            sa<lb ed="#V" n="64" break="no"/>cramentorum susceptione resultat, quod est ei
+            <lb ed="#V" n="65"/>supranaturale inquantum fit membrum
+            eccle<lb ed="#V" n="66" break="no"/>siae. Ex quo fit rursum, quod vt carnalis
+            cogna<lb ed="#V" n="67" break="no"/>tio matrimonium impedit, ita &amp; spiritualis.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e243">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Vnde cognatio spiritualis est propinquitas
+            <lb ed="#V" n="69"/>quaedam personarum ex collatione
+            sacramen<lb ed="#V" n="70" break="no"/>ti vel tentione proueniens ex statuto ecclesiae.
+            <lb ed="#V" n="71"/>Fit enim baptizant, a, sub inde susceptor, quem
+            <lb ed="#V" n="72"/>patrinum appellant, spiritualis baptizati
+            pa<lb ed="#V" n="73" break="no"/>ter, quae quidem cognatio spirituali est.
+            Adie<lb ed="#V" n="74" break="no"/>cimus autem, ex statuto ecclesiae, ad
+            significan<lb ed="#V" n="75" break="no"/>dum non modo, quod huiusmodi cognatio p
+            <lb ed="#V" n="76"/>decretum ecclesiae est impedimentum s nam &amp;
+            <lb ed="#V" n="77"/>hoc quibusdam etiam gradibus
+            consanguinita<lb ed="#V" n="78" break="no"/>tis &amp; affinitatis conuenit ]verum &amp; ad
+            admonen<lb ed="#V" n="79" break="no"/>dum, quod eadem ipsa spiritualis cognatio non
+            <lb ed="#V" n="80"/>habet fundamentum in natura, vt cognatio
+            <lb ed="#V" n="81"/>carnalis, quae per carnalem generationem
+            con<lb ed="#V" n="82" break="no"/>trahitur, sed in ecclesiae statuto, per quod
+            bap<lb ed="#V" n="83" break="no"/>tizans, &amp; suscipiens seu tenens patres
+            spiritua<lb ed="#V" n="84" break="no"/>les declarantur, eo quod per sacramentum gratia
+            <lb ed="#V" n="85"/>tia infunditur quae animae vitam tribuit aeternam
+            <lb ed="#V" n="86"/>iuxta verbum Christi, Nisi quis renatus fuerit
+            <lb ed="#V" n="87"/>ex aqua &amp; spiritu sancto, non potest introire
+            <lb ed="#V" n="88"/>in regaum Dei.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e292">
+            <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo subsequitur, hanc spiritualem
+            cogna<lb ed="#V" n="90" break="no"/>tionem ante legem euangelicam non viguisse,
+            <lb ed="#V" n="91"/>sed ex lege euangelica, cuius sacramenta
+            gratia<lb ed="#V" n="92" break="no"/>tiam conferunt, ortum ducere. Nam etsi in
+            cir<lb ed="#V" n="93" break="no"/>cunfione gratia conferetur, tamen quia non
+            con<lb ed="#V" n="94" break="no"/>ferebatur ratione sacramenti, sed fidei, nulla
+            <lb ed="#V" n="95"/>contrahebatur cognatio. Solet inter baptiz
+            an<lb ed="#V" n="96" break="no"/>tem &amp; suscipientem sic non inepte distingui,
+            <lb ed="#V" n="97"/>quod baptizans sit sicut pater generans, &amp; su
+            <lb ed="#V" n="98"/>sceptor sicut mater, quae nomine ecclesiae suo
+            <lb ed="#V" n="99"/>gremio baptizatum suscipit quamuis vterque
+            <lb ed="#V" n="100"/>sit ecclesiae minister, nam &amp; vnus nomine
+            eccle<lb ed="#V" n="101" break="no"/>siae fidem exigit a baptizato, &amp; alter pro
+            bap<lb ed="#V" n="102" break="no"/>tiz ato illam pollicetur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e326">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Si autem toges, quale hoc sit impedimentum
+            <lb ed="#V" n="104"/>vtrum matrimonium duntaxat impediens
+            con<lb ed="#V" n="105" break="no"/>trahendum, an vero contractum etiam
+            diri<lb ed="#V" n="106" break="no"/>mens. Per distinctionem respondetur. Etenim
+            <lb ed="#V" n="107"/>videndum est, vtrum eiusmodi cognatio
+            ma<lb ed="#V" n="108" break="no"/>trimonio antecedat, an uero ipsum
+            subsequa<lb ed="#V" n="109" break="no"/>tur. Et ideo statuitur secunda conclusio huius
+            <lb ed="#V" n="110"/>articuli, si tali cognatio matrimonio
+            antece<lb ed="#V" n="111" break="no"/>dat, ipsum impedit ac dirimit veluti si esset
+            co<lb ed="#V" n="112" break="no"/>gnatio carnali. Si vero ante talem cognationem
+            <lb ed="#V" n="113"/>matrimonium fuerit contractum, nullatenus
+            <lb ed="#V" n="114"/>per illam subsequentem dirimitur. cap. Si vir. de
+            <pb ed="#V" n="152-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>cognatio. spirituali. &amp; can. Dictum, &amp; ad
+            limi<lb ed="#V" n="2" break="no"/>na. j0. q. 1. Vbi autem eod. cap. Si vir. dicitur,
+            ge<lb ed="#V" n="3" break="no"/>neraliter fuisse statutum, vt debeant separari,
+            <lb ed="#V" n="4"/>allusio fit ad can. Peruenit, ea. can. &amp;. q. vbi hoc
+            <lb ed="#V" n="5"/>videtur constituit. Hoc tamen arti. seque,
+            repe<lb ed="#V" n="6" break="no"/>tendum est. Persistendum enim est in illa
+            gene<lb ed="#V" n="7" break="no"/>rali regula, quod matrimonium semel legitime
+            <lb ed="#V" n="8"/>init um nunquam dirimitur quod vinculum,
+            ni<lb ed="#V" n="9" break="no"/>si Christianismi aut religionis gratia, modis
+            su<lb ed="#V" n="10" break="no"/>pra expositis.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e382">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Ad vero in hoc casu de vsu matrimonii
+            di<lb ed="#V" n="12" break="no"/>stinguen dum est, vt tertia haec subiungatur
+            con<lb ed="#V" n="13" break="no"/>clusio. Vbi huiusmodi spiritualis cognatio
+            cau<lb ed="#V" n="14" break="no"/>sa necessitatis, aut per inculpabilem
+            ignoran<lb ed="#V" n="15" break="no"/>tiam fuerit inducta, nequaquaui coniugalem
+            <lb ed="#V" n="16"/>vsum aut in petendo, aut in reddendo
+            interdi<lb ed="#V" n="17" break="no"/>cit. Si vero fuerit aut extra casum necessitatis,
+            <lb ed="#V" n="18"/>aut ex ignorantia culpabili contracta, impedit
+            <lb ed="#V" n="19"/>eum cuius culpa inducta fuerit, ne debitum
+            pe<lb ed="#V" n="20" break="no"/>tere valet, tenetur tamen semper exactum
+            red<lb ed="#V" n="21" break="no"/>dere, quia culpa eius nou est cur alteri
+            coniu<lb ed="#V" n="22" break="no"/>gi noceat. Igitur si quis, exempli gratia, suae
+            con<lb ed="#V" n="23" break="no"/>iugis filium tempore necessitatis baptizauerit
+            <lb ed="#V" n="24"/>licet cognationem spirituale cum ea subinde
+            <lb ed="#V" n="25"/>contraxerit, potest tamen &amp; debitum petere &amp;
+            <lb ed="#V" n="26"/>reddere, quia necessitas, vt caret lege, ita &amp; a
+            <lb ed="#V" n="27"/>poena legis excusat. Et eadem est ratio si quis
+            <lb ed="#V" n="28"/>suum, vxorisque suae filium facta sufficienti
+            di<lb ed="#V" n="29" break="no"/>ligentia putans non esse suum baptizauerit.
+            <lb ed="#V" n="30"/>Quod uero dum citra necessitatem sciens ac
+            <lb ed="#V" n="31"/>prudens eum baptiz auerit, aut per ignorant iam
+            <lb ed="#V" n="32"/>crassam, quae scientiae aequipollet, tunc debitum
+            <lb ed="#V" n="33"/>a sua contugere exigere nequeat, licet, vt ait
+            Du<lb ed="#V" n="34" break="no"/>rand. non sit expressum in iure, colligitur tamt
+            <lb ed="#V" n="35"/>ex capitulis supra citatis, nam capit si vir,
+            ha<lb ed="#V" n="36" break="no"/>betur, quod debitum alteri subtrahit, non de
+            <lb ed="#V" n="37"/>bet, vbi insinuatur, quod exigere nequeat.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e445">
+            Item
+            <lb ed="#V" n="38"/>colligitur ex finali verbo, quod illi fraus vel
+            <lb ed="#V" n="39"/>dolus pa rocmari non debet. Et idem
+            insinua<lb ed="#V" n="40" break="no"/>tur altero canon. De eo. Et est simile de
+            coniu<lb ed="#V" n="41" break="no"/>ge, qui incestum cum consanguinea alterius co
+            <lb ed="#V" n="42"/>iugis committit, is enim iure petendi priuatur,
+            <lb ed="#V" n="43"/>ab obligatione tamen reddendi non absoluitur
+            <lb ed="#V" n="44"/>ab capit. 1. &amp; reliquis, de eo qui cognouit
+            con<lb ed="#V" n="45" break="no"/>sanguini vxor.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e465">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Dubium tamen hic profecto potest cuilibet
+            <lb ed="#V" n="47"/>in animum subrepere, vtrum qui in extrema
+            ne<lb ed="#V" n="48" break="no"/>cessitate paruulum morti proximum absque so
+            <lb ed="#V" n="49"/>Iennit ate baptizat, talem cum matre affinitatem
+            <lb ed="#V" n="50"/>spiritualem contrahat, quae matrimonium cum
+            <lb ed="#V" n="51"/>ipsa impediat, &amp; contractum dirimat. Et ratio
+            <lb ed="#V" n="52"/>dubitandi est, quod sicut extrema necessitas
+            po<lb ed="#V" n="53" break="no"/>test contractum matrimonium baptizantem
+            <lb ed="#V" n="54"/>excusat, vt libere possit a sua vxore debitum,
+            <lb ed="#V" n="55"/>petere profecto ratio persuadere uidetur, ut
+            ea<lb ed="#V" n="56" break="no"/>dem necessitas ius non admitat baptizanti
+            con<lb ed="#V" n="57" break="no"/>trahendi cum matre baptizati. Nam cum ius
+            <lb ed="#V" n="58"/>pet endi lebitum ex conttactu mat timonu
+            oria<lb ed="#V" n="59" break="no"/>tur, videtur necessitas, quae ius exigendi non
+            <lb ed="#V" n="60"/>tollit, neque facultatem contrahendi aufert.
+            <lb ed="#V" n="61"/>Et confirmatur hoc.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e503">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Hominem priuare iure contrahendi
+            matrimo<lb ed="#V" n="63" break="no"/>nium cum aliqua molestum grauamen est,
+            er<lb ed="#V" n="64" break="no"/>go si propter baptismum in extrema neces
+            sita<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>te collatum illud onus baptizandi
+            imponere<lb ed="#V" n="66" break="no"/>tur, multi illud officium recusarent, atque adeo
+            <lb ed="#V" n="67"/>periculum paruulis extrema patientibus
+            creu<lb ed="#V" n="68" break="no"/>retur, vt absque baptismo pertinet.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e523">
+            <lb ed="#V" n="69"/><milestone ed="#V" unit="p" rend="indent"/> Ex tertio arguitur. Baptizare in extrema
+            ne<lb ed="#V" n="70" break="no"/>ces sitate iure diuino omnes obligatur, ergo
+            ec<lb ed="#V" n="71" break="no"/>clesia non potuit, aut saltem non debuit hoc
+            <lb ed="#V" n="72"/>detrimentum illis offerre qui munus illud
+            obi<lb ed="#V" n="73" break="no"/>rent. Enimuero quando solenniter baptizatur,
+            <lb ed="#V" n="74"/>sacerdotes, qui sacramentum administrant,
+            ul<lb ed="#V" n="75" break="no"/>rro ordines susceperunt, &amp; susceptores sua
+            spon<lb ed="#V" n="76" break="no"/>te ad illud se officium offerunt, quare non est
+            <lb ed="#V" n="77"/>mirum si cogn ationem illam spiritualem
+            con<lb ed="#V" n="78" break="no"/>trahant, s'ed quod illi, qui ex necessitate iuri
+            di<lb ed="#V" n="79" break="no"/>uino obtemperant, illud patiantur
+            incommo<lb ed="#V" n="80" break="no"/>dum, durum apparet.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e553">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Profecto rationes non sunt contemnende.
+            <lb ed="#V" n="82"/>Et quidam ex Iurisconsultis, quos refert
+            Palu<lb ed="#V" n="83" break="no"/>dan. aiunt, de hoc esse Papam consulendum. At
+            <lb ed="#V" n="84"/>uero in his, quae ex mero statuto ecclesiae
+            pen<lb ed="#V" n="85" break="no"/>dent, non est tanta usurpanda licentia, ut ex
+            si<lb ed="#V" n="86" break="no"/>militudinibus aut coniecturis in retanti
+            mo<lb ed="#V" n="87" break="no"/>menti iudicium sumatur. Et ideo dicendum, qui
+            <lb ed="#V" n="88"/>eiusmodi baptismus causa est spiritualis
+            cogna<lb ed="#V" n="89" break="no"/>tionis. Nam canones absque ulla exceptione
+            <lb ed="#V" n="90"/>aiunt baptiz autem &amp; susceptorem cognationt
+            <lb ed="#V" n="91"/>contrahere cum baptizato. Et baptismus in ex
+            <lb ed="#V" n="92"/>trema neces sit ate vere sacramentum est. Et ideo
+            <lb ed="#V" n="93"/>cum postea in ecclesia adhibentur
+            satramenta<lb ed="#V" n="94" break="no"/>lia, non contrahitur cognatio, vt illico
+            repete<lb ed="#V" n="95" break="no"/>mus, quare nisi prius in baptismate nasceretut,
+            <lb ed="#V" n="96"/>nunquam oriretur. Veruntamen quia illic non
+            <lb ed="#V" n="97"/>celebratur solenniter sacramentum, non plane
+            <lb ed="#V" n="98"/>affirmarem, quod si quis puerum teneret, cui alter
+            <lb ed="#V" n="99"/>aquam infunderet, tenens ille cognationem
+            con<lb ed="#V" n="100" break="no"/>traheret, quia vbi non est solennitas, non
+            did<lb ed="#V" n="101" break="no"/>tur proprie susceptor.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e602">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Vnde ad obiectorum primum respondet, qui
+            <lb ed="#V" n="103"/>cum post contractum matrimonium lus iam
+            <lb ed="#V" n="104"/>sit quaesit um ad petendum debitum,
+            consenta<lb ed="#V" n="105" break="no"/>neum rationi est, vt cum adest necessitas,
+            cou<lb ed="#V" n="106" break="no"/>iux illo iure non denudetur, secus autem ante
+            <lb ed="#V" n="107"/>contractum, ubi nondum ius vllum acquisitum
+            <lb ed="#V" n="108"/>est. Et ad secundum respondetur, cognationtm
+            <lb ed="#V" n="109"/>in extrema necessitate contract au non
+            pIO<lb ed="#V" n="110" break="no"/>prie dici grauamem, sed potius ius amicitir, que
+            <lb ed="#V" n="111"/>cum baptizato, &amp; parentibus eius
+            contraul<lb ed="#V" n="112" break="no"/>tur. Et ideo quamuis iure diuino unusquilibet
+            <lb ed="#V" n="113"/>teneatur baptizare, nihilominus ecclesia
+            po<lb ed="#V" n="114" break="no"/>tuit ratione amic tiɇ prolatandae statuere, vt
+            <lb ed="#V" n="115"/>matrimonium non cum illis, sed cum alus
+            tnt<lb ed="#V" n="116" break="no"/>ret. Nihilommus profecto adiecerim, quod si
+            <lb ed="#V" n="117"/>sancta ecclesia casum illum extremae
+            necessita<lb ed="#V" n="118" break="no"/>tis exciperet, ut huiusmodi matruonia non,
+            <lb ed="#V" n="119"/>impediret, uel saltem non dirimeret fortasse
+            ni<lb ed="#V" n="120" break="no"/>hil aliud quam operaepret ium faceret. Neque si
+            <lb ed="#V" n="121"/>episcopus dispensaret, dum sacillimus non esset
+            <lb ed="#V" n="122"/>ad curiam transitus, ullum (ni fallor ] subeslet
+            <lb ed="#V" n="123"/>periculum.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e654">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur capiralium argumentum
+            <lb ed="#V" n="125"/>respondetur, quod quamuis cognatio spiritui
+            <lb ed="#V" n="126"/>lis propagationem non impediat camalem
+            ne<lb ed="#V" n="127" break="no"/>que uero cohabitationem domesticam, qui sun
+            <lb ed="#V" n="128"/>matrimonii fines, decurtat tamen amicitiae a
+            <pb ed="#V" n="153-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>plitudinem, nam cum ipsa per se sit sufficiens
+            <lb ed="#V" n="2"/>amicitiae nexns, expedit, ut per matrimonia
+            ea<lb ed="#V" n="3" break="no"/>dem amicitiae iura ad alios profundantur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e679">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum respondetur, quod in
+            matrimo<lb ed="#V" n="5" break="no"/>nio non tantum coniunctio inest corporalis,
+            <lb ed="#V" n="6"/>uera &amp; spiritualis, &amp; ideo quamuis cognatio
+            <lb ed="#V" n="7"/>spiritualis non transeat in carnalem,
+            nihilomi<lb ed="#V" n="8" break="no"/>nus impedit matrimonium, quia expedit, ut
+            spi<lb ed="#V" n="9" break="no"/>ritualis coniunctio ad alios, qui non funt illo
+            <lb ed="#V" n="10"/>modo coniuncti, dilatetur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e698">
+            Ad tertium denique
+            <lb ed="#V" n="11"/>respondetur, minime repugnare, ut duo
+            con<lb ed="#V" n="12" break="no"/>traria eidem tertio diuersis rationibus
+            aduer<lb ed="#V" n="13" break="no"/>sentur, sicut magnum &amp; paruum per duo
+            ex<lb ed="#V" n="14" break="no"/>trema opponuntar aequali. Qua utique
+            ratio<lb ed="#V" n="15" break="no"/>ne &amp; cultus disparitas &amp; cognatio
+            matrimo<lb ed="#V" n="16" break="no"/>nio aduersantur, illa quidem, quia plus distat,
+            <lb ed="#V" n="17"/>haec uero quia plus appropinquat, quam
+            ra<lb ed="#V" n="18" break="no"/>tio matrimonii contrahendi permittit.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e718">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="centred"/> Vtrum per solum baptismum
+            spi<lb ed="#V" n="20" break="no"/>ritualis cognatio contra
+            <lb ed="#V" n="21"/>hatur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b34egm-Dd1e729">
+          <head xml:id="ddsliv-b34egm-Hd1e731">Articulus 2</head>
+          <head xml:id="ddsliv-b34egm-Hd1e733" type="question-title">Utrum cognatio spiritualis per solum baptismum contrahatur</head>
+          <p xml:id="ddsliv-b34egm-d1e736">
+            <lb ed="#V" n="22"/>ARTICVLVS II.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e741">
+            <lb ed="#V" n="23"/><milestone ed="#V" unit="p" rend="initial"/> Ostquam constitutum est
+            cogna<lb ed="#V" n="24" break="no"/>tionem spirituale obstaculum
+            <lb ed="#V" n="25"/>matrimonio opponere,
+            conse<lb ed="#V" n="26" break="no"/>quens est, ut exploremus, p
+            <lb ed="#V" n="27"/>quid contrahitur, utrum per
+            <lb ed="#V" n="28"/>solum baptismum. Et
+            argui<lb ed="#V" n="29" break="no"/>tur a parte affirmanua, ex p
+            <lb ed="#V" n="30"/>portione corporalis ad spiritualem cognatio.
+            <lb ed="#V" n="31"/>ne. Cognatio corporalis per solam carnis
+            gene<lb ed="#V" n="32" break="no"/>rationem contrahitur, sed inter sacramenta solus
+            <lb ed="#V" n="33"/>baptismus formam habet generationis ergo
+            <lb ed="#V" n="34"/>per ipsum solum cognatio spiritualis
+            exur<lb ed="#V" n="35" break="no"/>git.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e773">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si ex alio sacramento a haptismo
+            <lb ed="#V" n="37"/>spiritualis pullularet cognatio, maxime, ut
+            <lb ed="#V" n="38"/>fertur, ex confirmatione, led hoc non, quia
+            po<lb ed="#V" n="39" break="no"/>tissimum id accideret propter characterem, qui
+            <lb ed="#V" n="40"/>illic imprimitur, sed tunc similiter deberet ex
+            <lb ed="#V" n="41"/>datione sacrorum ordinum oriri, quod est
+            fal<lb ed="#V" n="42" break="no"/>sum: ergo ex solo baptismo talis cognatio
+            ex<lb ed="#V" n="43" break="no"/>urgit. In contrarium autem est textus
+            Boni<lb ed="#V" n="44" break="no"/>facii octaui cap. 1. de cognatio. spir. lib. 6.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e797">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> De ista quaestione, ut hic D. Thom. refert,
+            <lb ed="#V" n="46"/>tres fuerunt opiniones. Quidam enim
+            dixe<lb ed="#V" n="47" break="no"/>runt, &amp; spiritualis regeneratio, sicut per
+            septi<lb ed="#V" n="48" break="no"/>formem spiritus sancti gratiam datur, ita per
+            <lb ed="#V" n="49"/>septenr efficitur, incipiendo a primo
+            pabulo<lb ed="#V" n="50" break="no"/>salis sacramenti usque ad confirmationem p
+            <lb ed="#V" n="51"/>episcopum factam, &amp; per quodlibet eorum
+            spi<lb ed="#V" n="52" break="no"/>ritu alis cognatio contrahitur. Pabulum salis
+            <lb ed="#V" n="53"/>nominatur, dum inter catechizandum
+            cate<lb ed="#V" n="54" break="no"/>chumenum, sal eius ori apponitur. Et haec
+            opt<lb ed="#V" n="55" break="no"/>nio refertur cano. Peruenit. 30. quaestio. 1. Sed
+            <lb ed="#V" n="56"/>re uera nunquam creditur in uniuersali
+            eccle<lb ed="#V" n="57" break="no"/>sia illud fuisse usu &amp; more receptum, quia
+            ne<cb ed="#V" n="b"/><lb ed="#V" n="58" break="no"/>que ulla id ratio permittit. Enimuero eu ma
+            <lb ed="#V" n="59"/>generatione carnali ad spiritualem ducere
+            exem<lb ed="#V" n="60" break="no"/>plum oporteat, sicut consanguinitas non nisi
+            <lb ed="#V" n="61"/>ex generatione enascitur, ita neque spiritualis
+            <lb ed="#V" n="62"/>filiatio nisi per generationem spiritualem, quae
+            <lb ed="#V" n="63"/>quidem non nisi per sacramentum fit, ubi gratia
+            <lb ed="#V" n="64"/>tia animae uiuificatrix confertur, cum ergo
+            il<lb ed="#V" n="65" break="no"/>la, quae baptismum antecedunt, non sint
+            sacra<lb ed="#V" n="66" break="no"/>mentum, sed sacramentalia, fit ut per illa
+            nul<lb ed="#V" n="67" break="no"/>la contrahatur spiritualis cognatio.
+            Glossan<lb ed="#V" n="68" break="no"/>dus ergo utcunque canon ille est, non quod si
+            <lb ed="#V" n="69"/>gillatim per illos catechismos contrahatur co
+            <lb ed="#V" n="70"/>gnatio, sed complexim, ut per omnia simul,
+            <lb ed="#V" n="71"/>si tamen usque ad baptismum fuerit
+            peruen<lb ed="#V" n="72" break="no"/>tum, talis oriatur cognatio. Similiter &amp; aliud
+            <lb ed="#V" n="73"/>quod eod. cano. Peruenit. institutum apparet,
+            <lb ed="#V" n="74"/>quod si maritus filium uxoris suae uel a se genitum
+            <lb ed="#V" n="75"/>uel ab alio, uel si uxor filium mariti sui
+            baptiza<lb ed="#V" n="76" break="no"/>uerit, separentur, nunquam receptum est, ut
+            cap<lb ed="#V" n="77" break="no"/>Si uir. de cognatio. spiritua. ait Alex. 3. Quare
+            <lb ed="#V" n="78"/>Magister senten. ait, uel illud solum ad terrorem
+            <lb ed="#V" n="79"/>dictum esse, uel intelligendum fore, on
+            cogna<lb ed="#V" n="80" break="no"/>tio illa matrimonium anteces sit. Alii deinde
+            di<lb ed="#V" n="81" break="no"/>xerunt, quod cognatio contrahatur per tria,
+            scili<lb ed="#V" n="82" break="no"/>cet, per baptismum, &amp; per catechismum, &amp; per
+            <lb ed="#V" n="83"/>sacramentum confirmationis. Sed isti, ut ait scilicet
+            <lb ed="#V" n="84"/>Tho. propriam uocem ignorarunt,
+            connumeran<lb ed="#V" n="85" break="no"/>tes catechismum inter sacramenta.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e891">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem ergo unica conclusione
+            re<lb ed="#V" n="87" break="no"/>spondetur. Cognatio spiritualis duntaxat per
+            <lb ed="#V" n="88"/>duo sacramenta baptismi &amp; confirmationis
+            <lb ed="#V" n="89"/>contrahitur, ut cano. citato Bonitacius. 8. ait.
+            <lb ed="#V" n="90"/>Et quidem de baptismo plures sunt cenones,
+            <lb ed="#V" n="91"/>ut citati, &amp; alii trigebma quaestione. 1. &amp; de
+            <lb ed="#V" n="92"/>cognatio. spirituali. Sed de confirmatione
+            <lb ed="#V" n="93"/>extat eadem caus. &amp; quaestione cano. Si quis
+            <lb ed="#V" n="94"/>filiastrum suum uel filiastram ante episcopum
+            <lb ed="#V" n="95"/>tenuerit ad confirmationem, separetur ab
+            <lb ed="#V" n="96"/>uxore, &amp; nunquam aliam accipiat.
+            Intelli<lb ed="#V" n="97" break="no"/>gitur autem si tenuerit ante matrimonium,
+            <lb ed="#V" n="98"/>sed si post, solum impeditur ab exactione
+            de<lb ed="#V" n="99" break="no"/>biti. Ratio uero cocclusionis est haec.
+            Cogna<lb ed="#V" n="100" break="no"/>tio spiritualis per generationem spiritualem
+            <lb ed="#V" n="101"/>successit: generatio autem spiritualis per
+            ba<lb ed="#V" n="102" break="no"/>ptismum fit, &amp; per confirmationem
+            confir<lb ed="#V" n="103" break="no"/>matur: confirmatio enim, distinctione. 7.
+            ex<lb ed="#V" n="104" break="no"/>plicuimus, nihil aliud est quam
+            augmenta<lb ed="#V" n="105" break="no"/>tio quaedam baptismalis gratiae: per
+            baptis<lb ed="#V" n="106" break="no"/>mum enim recipitur esse spirituale, &amp; per
+            con<lb ed="#V" n="107" break="no"/>firmationem irroboratur Christianus ad
+            pu<lb ed="#V" n="108" break="no"/>blicam fidei defensionem, sicut per
+            generatio<lb ed="#V" n="109" break="no"/>nem fit homo, &amp; per quantitatis
+            augmen<lb ed="#V" n="110" break="no"/>tum ualidus homo. Aliis uerbis eandem
+            ueri<lb ed="#V" n="111" break="no"/>tatem D. Tho. in praesentia &amp; Ricardus
+            expli<lb ed="#V" n="112" break="no"/>cant dicentes, quod sicut in generatione
+            natu<lb ed="#V" n="113" break="no"/>rali praecedunt dispositiones, &amp; subsequitur
+            <lb ed="#V" n="114"/>generatio, quam tandem consequitur
+            natiui<lb ed="#V" n="115" break="no"/>tas, ita in spirituali antecedunt catechismi, qui
+            <lb ed="#V" n="116"/>sunt praeparament a, &amp; subsequitar baptismus,
+            <lb ed="#V" n="117"/>ac demum consequitur confirmatio, quae est
+            <lb ed="#V" n="118"/>uelut natiuitas, per quin homo publicitus ex
+            <lb ed="#V" n="119"/>ponitur ad defendendam fidem. Et ideo sicut
+            <lb ed="#V" n="120"/>duplex est natiuitas, scilicet in utero, &amp; ex
+            ute<lb ed="#V" n="121" break="no"/>ro, ita generatio per baptisma est natiuitas ii
+            <pb ed="#V" n="153-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>utero, qua scilicet homo in utero ecclesiae
+            con<lb ed="#V" n="2" break="no"/>cipitur quasi ab ipsa fouendus, iuxta uerbum
+            <lb ed="#V" n="3"/>Christi. Nisi quis renatus fuerit ex aqua &amp;
+            spi<lb ed="#V" n="4" break="no"/>ritu sancto. Sed tamen per confirmationem
+            <lb ed="#V" n="5"/>exponitur iam homo extra uterum quasi
+            fi<lb ed="#V" n="6" break="no"/>de irroboratus, ut publicitus confessione
+            no<lb ed="#V" n="7" break="no"/>minis Christi tueatur, in ambobus
+            assignan<lb ed="#V" n="8" break="no"/>tur susceptores. Atque hinc consequitur
+            ra<lb ed="#V" n="9" break="no"/>tio, quare per nullum aliud sacramentorum
+            <lb ed="#V" n="10"/>huiusmodi cognatio contrahatur. Ratio enim
+            <lb ed="#V" n="11"/>est, quod aliorum nullum censetur generatio,
+            <lb ed="#V" n="12"/>sed uel alimentatio, ut eucharistia, uel sanatio
+            <lb ed="#V" n="13"/>&amp; reconciliat io, ut poenitentia, &amp;c.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1005">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Quod si canonem, Omnes. 30. quaestio. 1.
+            <lb ed="#V" n="15"/>obuicias, ubi Symmachus Papa ait, Omnes
+            <lb ed="#V" n="16"/>quos in poenitentia suscipimus, ita nostri sunt
+            <lb ed="#V" n="17"/>spirituales filii, ut &amp; ipsi, quos uel nobis su
+            sci<lb ed="#V" n="18" break="no"/>pientibus, uel sub trinae mersionis uocabulo
+            <lb ed="#V" n="19"/>mergentibus unda sacri baptismatis
+            regenera<lb ed="#V" n="20" break="no"/>uit. Respondetur, quod poenitentes non
+            dicun<lb ed="#V" n="21" break="no"/>tur ea ratione sacerdotis filii, ut cognatio illa
+            <lb ed="#V" n="22"/>matrimonium baptizati cum filia sacerdotis
+            <lb ed="#V" n="23"/>impediat, alioqui eius filii cum- nullo de tota
+            <lb ed="#V" n="24"/>paroecia possent contrahere. Sed dicuntur
+            fi<lb ed="#V" n="25" break="no"/>lii spirituales, quia per doctrinam, &amp;
+            moni<lb ed="#V" n="26" break="no"/>ta atque administrationem sacramenti
+            recon<lb ed="#V" n="27" break="no"/>ciliat eos Deo, quod quandam gerit cum
+            spi<lb ed="#V" n="28" break="no"/>rituali genitura similitudinem. Illud autem
+            <lb ed="#V" n="29"/>Symmachus ob id induxit, ut duos subinde
+            <lb ed="#V" n="30"/>canones appenderet, quibus cauere
+            sacerdoti<lb ed="#V" n="31" break="no"/>bus &amp; deinde episcopis iubet, ne se cum illis,
+            <lb ed="#V" n="32"/>quas a peccatis absoluerint, carnaliter
+            commi<lb ed="#V" n="33" break="no"/>sceant, esset enim graue sacr ilegium. Et ait hic
+            <lb ed="#V" n="34"/>D. Thom. tantum esse peccatum, quantum
+            <lb ed="#V" n="35"/>si cum filiis spiritualibus delinqueret, quod
+            <lb ed="#V" n="36"/>utrum uerum sit nescio, potest enim ex
+            circun<lb ed="#V" n="37" break="no"/>stantiis esse tam graue, imo grauius,
+            praeser<lb ed="#V" n="38" break="no"/>tim si ex confessione sacerdos nactus esset an
+            <lb ed="#V" n="39"/>sam complicandi se cum filia poenitenti.
+            At<lb ed="#V" n="40" break="no"/>tamen illa species peccati spiritalis icestus
+            <lb ed="#V" n="41"/>qui committitur inter cognatos spiritualer,
+            <lb ed="#V" n="42"/>non committitur nisi cum illis, quos uel
+            sacer<lb ed="#V" n="43" break="no"/>dos uel alius baptizauit, uel leuauit de fonte.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1074">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Aliud argumentum ex illo uerbo Pauli. 2.
+            <lb ed="#V" n="45"/>Corinth. 15. existit, In Christo Iesu per
+            euan<lb ed="#V" n="46" break="no"/>gelium ego uos genoi: ubi docet, per
+            praedica<lb ed="#V" n="47" break="no"/>tionem euangelii praedicatores fieri patres
+            spi<lb ed="#V" n="48" break="no"/>rituales, &amp; per pastoralem curam. Sed facile
+            <lb ed="#V" n="49"/>respondetur, quod dicuntur patres per
+            meta<lb ed="#V" n="50" break="no"/>phoram, quia conferunt subditis tria, que
+            secun<lb ed="#V" n="51" break="no"/>dum Philosophum. 8. Ethico, natis impendunt
+            <lb ed="#V" n="52"/>patres, scilicet, esse per gratiam sacramentorum,
+            <lb ed="#V" n="53"/>&amp; nutrimentum per doctrinae pabulum, &amp;
+            in<lb ed="#V" n="54" break="no"/>structionem per le gum lationem. Non tamen
+            <lb ed="#V" n="55"/>hoc sufficit ad contrahendam
+            cognationem<lb ed="#V" n="56" break="no"/>spuritua lem, sed sola collatio gratiae per
+            mo<lb ed="#V" n="57" break="no"/>dum gen rationis, qua anima spiritualis
+            in<lb ed="#V" n="58" break="no"/>funditur aut corroboratur. Vrgentius tamen
+            <lb ed="#V" n="59"/>argumentum imminet ex decreto Bonifacii.
+            <lb ed="#V" n="60"/>S. Per catechismum. de cognatio. spiritua. lib.
+            <lb ed="#V" n="61"/>ubi ait, Per catechismum, qui praecedit
+            ba<lb ed="#V" n="62" break="no"/>ptismum contrahendum matrimonium
+            impe<lb ed="#V" n="63" break="no"/>diri. Ad hoc autem duo respondentur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1121">
+            <lb ed="#V" n="64"/><milestone ed="#V" unit="p" rend="indent"/> Primum, illud non asleruisse nisi quia id sibi
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>uisus est ex decreto Clementis. J. euidenter
+            <lb ed="#V" n="66"/>collegisse, &amp; tamen in collectione non est
+            tan<lb ed="#V" n="67" break="no"/>ta euidentia. Verba enim Clementis capitu.
+            <lb ed="#V" n="68"/>Contracto. extra codem titu. sunt haec, Quod
+            <lb ed="#V" n="69"/>etsi constaret, quod uxor Petri filium eiusdem
+            <lb ed="#V" n="70"/>ante matrimontum in catechismo tenuisset,
+            <lb ed="#V" n="71"/>uix contrahendo matrimonio
+            impedimen<lb ed="#V" n="72" break="no"/>tum asserret. Ex hoc ergo, quum ait, nix
+            affer<lb ed="#V" n="73" break="no"/>ret, colligit Bonifacius Clementem sensisse,
+            <lb ed="#V" n="74"/>quod tale impedimentum afferret, cum tamen
+            <lb ed="#V" n="75"/>eius uerba potius sint dubitantis, quam
+            quid<lb ed="#V" n="76" break="no"/>piam asserentis. Secundo respondetur, ut ait
+            <lb ed="#V" n="77"/>hic Sanctus Thomas, quod secunduu aliquos ex
+            <lb ed="#V" n="78"/>catechismo contrahitur aliquid debilius qui
+            <lb ed="#V" n="79"/>cognatio, uidelicet, quod impediat
+            matrimo<lb ed="#V" n="80" break="no"/>nium contrahendum. I Et hoc est quod
+            Po<lb ed="#V" n="81" break="no"/>nifacius ex Clemente colligit ] non tamen
+            di<lb ed="#V" n="82" break="no"/>rimit contractum. Et ducitur exemplum de
+            <lb ed="#V" n="83"/>sponsalibus, nam sicut ex illis, quia non sunt
+            <lb ed="#V" n="84"/>uere matrimonium, sed eius praeparatio, non
+            <lb ed="#V" n="85"/>nascitur affinitas, quae matrimonium dirimat,
+            <lb ed="#V" n="86"/>sed sola publica honestas, quae impediat
+            con<lb ed="#V" n="87" break="no"/>trahendum, ita ex catechismo, quia est
+            disposi<lb ed="#V" n="88" break="no"/>tio baptismi, contrahitur non cognatio
+            pror<lb ed="#V" n="89" break="no"/>sus, sed debilius quiddam. Sed protecto, nescio
+            <lb ed="#V" n="90"/>an hoc usu iam obseruetur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1185">
+            <lb ed="#V" n="91"/><milestone ed="#V" unit="p" rend="indent"/> Ex his prudentis simus quisque colligat quo
+            <lb ed="#V" n="92"/>temporis articulo cognatio haec spiritualis
+            con<lb ed="#V" n="93" break="no"/>trahatur. Putat enim uulgus, quod qui ducunt
+            <lb ed="#V" n="94"/>infantem, eumque in ecclesiam comitantur,
+            pa<lb ed="#V" n="95" break="no"/>trini, quos ipsi nominant, existant, cum tamen non
+            <lb ed="#V" n="96"/>solum hoc falsum sit, uerum neque quae illum ad
+            <lb ed="#V" n="97"/>ualuas ecclesiae uel super fontem ad
+            catechis<lb ed="#V" n="98" break="no"/>mos &amp; exorcismos, &amp; unctiones tenet, ullam
+            <lb ed="#V" n="99"/>contrahit cognationem, quia nec sacerdos illi
+            <lb ed="#V" n="100"/>contrahit, saltem quae matrimonium dirimet.
+            <lb ed="#V" n="101"/>Quare si contingeret, ut Petrur baptizandum
+            <lb ed="#V" n="102"/>ad omnes illas caeremonias teneret, led illo at
+            <lb ed="#V" n="103"/>titulo quo baptizandus est, alter infantem ac
+            <lb ed="#V" n="104"/>ciperet, qui eum dum aqua infunditur, teneret,
+            <lb ed="#V" n="105"/>uel de fonte leuaret, solus ille secundus
+            cogna<lb ed="#V" n="106" break="no"/>tionem contraheret, Petrus uero minime.
+            Con<lb ed="#V" n="107" break="no"/>trahitur ergo tunc proprie cognatio haec cum
+            <lb ed="#V" n="108"/>quis infante tenet dum sacerdos aquam
+            suffun<lb ed="#V" n="109" break="no"/>dit, uel tunc cum illum de manibus
+            sacerdo<lb ed="#V" n="110" break="no"/>tis dum illum emersit, suscipit. Ille ueno qui
+            po<lb ed="#V" n="111" break="no"/>stea de manibus susceptoris accipit &amp;
+            inuol<lb ed="#V" n="112" break="no"/>uit, minime. Et idem est de confirmatione
+            di<lb ed="#V" n="113" break="no"/>cendum, ille enim solus, qui tenet puerum dum
+            <lb ed="#V" n="114"/>ab episcopo ungitur, iuxta tenorem capitu.
+            <lb ed="#V" n="115"/>citati, Si quis filiastrum. contrahit con
+            san<lb ed="#V" n="116" break="no"/>guinitatem. Syluest. uerb. Matrimo. 8. q. 7e
+            <lb ed="#V" n="117"/>S. 13. multa prodigit uerba de istis tactibus,
+            <lb ed="#V" n="118"/>qubus contrahitur cognatio, an scilicet,
+            sufti<lb ed="#V" n="119" break="no"/>ciat tangere puerum uel inteamina. Attamen
+            <lb ed="#V" n="120"/>ubi res rationibus definitur, non opus est
+            opi<lb ed="#V" n="121" break="no"/>nionibus. Re uera tangere uel uestes uel
+            puc<lb ed="#V" n="122" break="no"/>rum ipsum etiam ea intentione, ut
+            contraha<lb ed="#V" n="123" break="no"/>tur affinitas, minime sufficit. Nam solent
+            foe<lb ed="#V" n="124" break="no"/>minae esse auidae, ut dicantur commatres, &amp;
+            <lb ed="#V" n="125"/>ideo tangunt puerum, &amp; tamen ridiculum est
+            <lb ed="#V" n="126"/>dicere, quod tangere digito aut manu sufficiat,
+            <lb ed="#V" n="127"/>requiritur enim quod sic eum quis tangat, ut
+            te<lb ed="#V" n="128" break="no"/>neat uel leuet ex sacro fonte: illud enim
+            <pb ed="#V" n="154-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>esse suscepto rem. Nec refert, an teneat uestiti
+            <lb ed="#V" n="2"/>tacis uestibus, an nudum. Imo si eum tenerer
+            <lb ed="#V" n="3"/>in disco argenteo honoris gratia satis esset.
+            <lb ed="#V" n="4"/>Quapropter si multi ea intentione, nos dico
+            <lb ed="#V" n="5"/>tangant, sed teneant, omnes contrahunt cum
+            ba<lb ed="#V" n="6" break="no"/>ptiz ato consanguinitatem, ut habetur capit.
+            <lb ed="#V" n="7"/>Quamuis. de cognat spirit. in 6. licet peccatum
+            <lb ed="#V" n="8"/>sit plures esse susceptores, quia prohibitum est,
+            <lb ed="#V" n="9"/>de consecratio. distinct. 4. cano. Non plures.
+            Ni<lb ed="#V" n="10" break="no"/>si consuetudo patriae excuset, uel honoris gratia
+            <lb ed="#V" n="11"/>tia fiat. Imo nisi ex contemptu legis id fieret,
+            <lb ed="#V" n="12"/>fortasse nunquam esset mortale: quia non tanti
+            <lb ed="#V" n="13"/>illa prohibitio refert, sed solum ne
+            impedimen<lb ed="#V" n="14" break="no"/>ta matrimonii multiplicentur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1307">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Hinc fit, quod si quis adultus baptizetur aut
+            con<lb ed="#V" n="16" break="no"/>firmetur, necesse est, quo cognatio contrahatur
+            <lb ed="#V" n="17"/>a suscipiente, ut baptizandum teneat ad
+            baptis<lb ed="#V" n="18" break="no"/>mum sicuti &amp; confirmandum: quamuis cum
+            <lb ed="#V" n="19"/>illa tentio caeremonia sit, &amp; adultus per se
+            sta<lb ed="#V" n="20" break="no"/>re possit, satis est as sistat quasi in suam curam
+            <lb ed="#V" n="21"/>suscipiens. Tametsi tutius sit, ut manu teneat.
+            <lb ed="#V" n="22"/>Ex quo fit rursus, quod nec respondere ad
+            cace<lb ed="#V" n="23" break="no"/>chismos &amp; exorcismos ad cognationem sat est,
+            <lb ed="#V" n="24"/>neque uero requiritur, sed sufficit suscipere, ut
+            <lb ed="#V" n="25"/>nomen susceptoris admonet. Atque adeo ex
+            <lb ed="#V" n="26"/>his tandem colligitur, quod si infans domi ob
+            ne<lb ed="#V" n="27" break="no"/>cessitatem baptizatus fuerit, dum postea in
+            ec<lb ed="#V" n="28" break="no"/>clesia hae sacramentales caeremoniae adhibent,
+            <lb ed="#V" n="29"/>nulla contrahitur cognatio. Neque si uel
+            erro<lb ed="#V" n="30" break="no"/>re, uel de industria iteraretur baptizatio,
+            con<lb ed="#V" n="31" break="no"/>traheretur: quia illud secundum non esset
+            sa<lb ed="#V" n="32" break="no"/>cramentum. Sunt multi iuris canonici
+            pro<lb ed="#V" n="33" break="no"/>fessores, qui contrarium putant, dicentes illud
+            <lb ed="#V" n="34"/>esse sacramentum. nam alias non diceretur
+            ite<lb ed="#V" n="35" break="no"/>rari. Sed isti diuinam sacramenti rationem non
+            <lb ed="#V" n="36"/>penetrant: nam baptizatus aut confirmatus
+            <lb ed="#V" n="37"/>non est materia simile sacramenti iterum
+            susci<lb ed="#V" n="38" break="no"/>piendi. Sed dicitur iterari, quantum est de
+            inten<lb ed="#V" n="39" break="no"/>tione rebaptizantis aut reordinentis, quia
+            ten<lb ed="#V" n="40" break="no"/>tans quod facere nequit!, iniuriam irrogat
+            sa<lb ed="#V" n="41" break="no"/>cramento. Imo quamuis sub conditione, si non est
+            <lb ed="#V" n="42"/>baptizatus, baptizetur: si re uera erat
+            baptiza<lb ed="#V" n="43" break="no"/>tus, licet baptizans excusetur a culpa, re uera
+            <lb ed="#V" n="44"/>nullam contrahit cognationem, sed propter
+            <lb ed="#V" n="45"/>dubium ab ecclesia pra sumitur contraxisse.
+            <lb ed="#V" n="46"/>Quapropter si postmodum constaret illum fuisse
+            <lb ed="#V" n="47"/>prius baptizatum, pronunciaretur cognationem
+            <lb ed="#V" n="48"/>non fuisse contractam. Consueuit autem
+            in<lb ed="#V" n="49" break="no"/>ter magnates, praecipue inter principes &amp;
+            re<lb ed="#V" n="50" break="no"/>ges ut absentes contendant esse susceptores p
+            <lb ed="#V" n="51"/>procuratores uel nuncios, quos ad id
+            mune<lb ed="#V" n="52" break="no"/>ris delegant, quaeritur ergo an tales principes
+            <lb ed="#V" n="53"/>uere cognationem contrahant. De quo
+            Svlue<lb ed="#V" n="54" break="no"/>ster. uerb. Matrimo. 8. q. 7. S. 14 multos suo mo
+            <lb ed="#V" n="55"/>re utrinque citat.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1399">
+            At uero cum haec
+            impedimen<lb ed="#V" n="56" break="no"/>ta potius in re dubia restringenda sint, quam
+            <lb ed="#V" n="57"/>amplianda, credendum est nullam cognationem
+            <lb ed="#V" n="58"/>contrahere: praesertim cum ratio huic parti
+            lon<lb ed="#V" n="59" break="no"/>ge plus faueat. Illa enim quae per consensum
+            <lb ed="#V" n="60"/>&amp; rat ihabitionem transigi possunt, nil obstat
+            <lb ed="#V" n="61"/>quominus per procuratorem confici ualeant,
+            <lb ed="#V" n="62"/>quales sunt torenses causae, ad quas
+            agendas<lb ed="#V" n="63" break="no"/>procuratores substituuntur. Et eadem ratione
+            <lb ed="#V" n="64"/>p5t matrimontum per procuratorem contrahi, ca.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>fin. de procurato. li. 6. quia solus consentus at
+            <lb ed="#V" n="66"/>id sufficit, qui quidem per procuratorem aut
+            lite<lb ed="#V" n="67" break="no"/>ras, ut diximus, explicari potest. Ea aute, quae
+            <lb ed="#V" n="68"/>in actione personali suapte natura consistunt,
+            <lb ed="#V" n="69"/>nequeunt per procuratorem fieri. Qua utique
+            ra<lb ed="#V" n="70" break="no"/>tione dist. 18. diximus, per lit cras uel per
+            pro<lb ed="#V" n="71" break="no"/>curatorem neminem posse confiteri, aut
+            sacramen<lb ed="#V" n="72" break="no"/>taliter absolui: cum ergo susceptoris officium
+            <lb ed="#V" n="73"/>in actione personali consistat, quae est tenere &amp;
+            <lb ed="#V" n="74"/>suscipere baptizacuni: re uera nemo per
+            procu<lb ed="#V" n="75" break="no"/>ratorem ualet esse susceptor, ut cognationem
+            <lb ed="#V" n="76"/>ipse contrahat. Sed sunt illae caeremoniae, quae
+            <lb ed="#V" n="77"/>ad colendam pacem &amp; amicitiam fieri
+            consue<lb ed="#V" n="78" break="no"/>uerunt. Quare tunc procurator ille delegatus,
+            <lb ed="#V" n="79"/>est uere susceptor cognationem contrahens.
+            <lb ed="#V" n="80"/>Sicuti si Papa officium confirmandi simplici
+            <lb ed="#V" n="81"/>presbytero committeret, tunc non Papa, sed
+            <lb ed="#V" n="82"/>ille presbyter esset confirmator.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1462">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Simili de causa neq tota ciuitas uel
+            colle<lb ed="#V" n="84" break="no"/>gium potest esse susceptor, sed ille, quem ad id
+            mu<lb ed="#V" n="85" break="no"/>neris delegaret.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1472">
+            Ad primum igitur argumentum
+            <lb ed="#V" n="86"/>iam responsum est, quod quamuis proprie
+            regene<lb ed="#V" n="87" break="no"/>ratio in baptismate hat, nihilominus
+            confitma<lb ed="#V" n="88" break="no"/>tio est quaedam baptismatis irroboratio &amp; quasi
+            <lb ed="#V" n="89"/>quaedam natiuitas ex utero ad publicam fidei
+            <lb ed="#V" n="90"/>confessionem. Et per eandem solutionem di
+            <lb ed="#V" n="91"/>Iuitur secundum argumentum. Non enim
+            ra<lb ed="#V" n="92" break="no"/>tione solius characteris est cognationis causa,
+            <lb ed="#V" n="93"/>sed quia est quaedam generationis confirmatio
+            <lb ed="#V" n="94"/>&amp; natiuitas.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b34egm-Dd1e1496">
+          <head xml:id="ddsliv-b34egm-Hd1e1498">Articulus 3</head>
+          <head xml:id="ddsliv-b34egm-Hd1e1500" type="question-title">Utrum cognatio spiritualis duntaxat inter baptizantem et baptizatum contrahatur</head>
+          <p xml:id="ddsliv-b34egm-d1e1503">
+            <lb ed="#V" n="95"/>ARTICVLVS III.
+            <lb ed="#V" n="96"/>Vtrum cognatio spiritualis duntaxat
+            <lb ed="#V" n="97"/>inter baptizantem &amp; baptizatum
+            <lb ed="#V" n="98"/>contrahatur.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1514">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="initial"/> Vbsequitur tandem, ut de
+            per<lb ed="#V" n="100" break="no"/>sonis dicamus, inter quas hec
+            <lb ed="#V" n="101"/>spiritualis cognatio
+            interce<lb ed="#V" n="102" break="no"/>dit. Quaeritur ergo, utrum solum
+            <lb ed="#V" n="103"/>inter baptiz autem &amp; baptiza
+            <lb ed="#V" n="104"/>tum contrahatur. Et arguitur
+            <lb ed="#V" n="105"/>a parte affirmatiua. Si inter
+            <lb ed="#V" n="106"/>alios contrahererur, id maxime inter
+            suscipien<lb ed="#V" n="107" break="no"/>tem &amp; baptizatum, ut dictum est: hoc aute
+            nul<lb ed="#V" n="108" break="no"/>lam ex cognatione carnali similitudinem ducit:
+            <lb ed="#V" n="109"/>quippe quae non nisi ab illo, cuius semine
+            pro<lb ed="#V" n="110" break="no"/>les gignitur, deriuatur: ex parte nanque natum
+            su<lb ed="#V" n="111" break="no"/>scipientis infantem nulla contrahitur: ergo
+            <lb ed="#V" n="112"/>neque susceptor spiritualem ullam contrahit.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1548">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si suscepeor illam contraheret a
+            <lb ed="#V" n="114"/>uiro transmitteretur in uxorem, ut fertur, &amp; ab
+            <lb ed="#V" n="115"/>uxore in uirum, ut si Petrus esset susceptor,
+            e<lb ed="#V" n="116" break="no"/>ius uxor fieret cognata baptizato: hu us tamen
+            <lb ed="#V" n="117"/>falsitas inde uidetur colligi, quod cum coniunctto,
+            <lb ed="#V" n="118"/>quae est inter uirum &amp; uxorem, sit carnalis, co
+            <lb ed="#V" n="119"/>gnatio uero sacramentalis sit spiritualis:
+            car<lb ed="#V" n="120" break="no"/>nalis uero &amp; spiritualis sint res disparatae: non
+            <lb ed="#V" n="121"/>uidetur per carnalem sptritualis transmitei.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1572">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si praeter baptizantem alii quoque
+            <lb ed="#V" n="123"/>affinitatem contraherent, id etiam filiis
+            bapti<lb ed="#V" n="124" break="no"/>zantis &amp; susceptoris contingeret, ut a
+            parenti<pb ed="#V" n="154-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>bus traduceret in filios: hoc aut falsum
+            appa<lb ed="#V" n="2" break="no"/>ret, tum quod alioqui gradus in hac cognatione
+            <lb ed="#V" n="3"/>distingueretur: quia pfona generata, ut dictum
+            <lb ed="#V" n="4"/>est, mutat gradum, rum etiam quia eadem ratione
+            trans<lb ed="#V" n="5" break="no"/>funderetur ad patrem &amp; fratrem: nam sicut filius
+            <lb ed="#V" n="6"/>prem, ita frater fra re primo gradu
+            consangui<lb ed="#V" n="7" break="no"/>nitatis attingit: consequens tamen est falsum: quia non
+            <lb ed="#V" n="8"/>tantum extenditur: ergo solus baptizans est qui
+            <lb ed="#V" n="9"/>cum baptizato cognationem contrahit. In
+            con<lb ed="#V" n="10" break="no"/>trarium tamen est, quod bona spiritualia plus sunt quam
+            <lb ed="#V" n="11"/>corporalia effusa: consanguinitas autem
+            cor<lb ed="#V" n="12" break="no"/>poralis transit ad filios, &amp; per affinitatem ad
+            <lb ed="#V" n="13"/>uxores: ergo &amp; spiritualis cognatio.
+            <lb ed="#V" n="14"/>"Tres per tria proposita argumenta desi gnan
+            <lb ed="#V" n="15"/>tur cognationis spiritualis spteies, quas
+            prae<lb ed="#V" n="16" break="no"/>senti articulo explicare oper aepretium est. Istae
+            <lb ed="#V" n="17"/>autem species sunt, paternitas, compaternitas (ut
+            <lb ed="#V" n="18"/>aiunt) &amp; fraternitas. Et ideo ad quaestionem
+            tri<lb ed="#V" n="19" break="no"/>bus conclusionibus respondetur. Prima. Inter
+            <lb ed="#V" n="20"/>baptizantem &amp; similiter inter susceptorem &amp;
+            <lb ed="#V" n="21"/>baptizatum contrahitur spiritualis paternitas
+            <lb ed="#V" n="22"/>impediens ditimensque matrimonium, ut patet
+            <lb ed="#V" n="23"/>can. De eo. &amp; cano. Nosse. 30. quaestio. 1. &amp; 13.
+            <lb ed="#V" n="24"/>quaest. 2. can. si quis cuin matre, &amp; aliis eo. tit.
+            <lb ed="#V" n="25"/>de cognatio. spiritua &amp; ca. 1. eo. titu in 6.
+            Pro<lb ed="#V" n="26" break="no"/>batur exemplo carnalis generationis.
+            Enimue<lb ed="#V" n="27" break="no"/>ro quemadmodum homo naturaliter ex
+            pa<lb ed="#V" n="28" break="no"/>tre nascitur &amp; matre, ita &amp; spiritualiter per
+            sa<lb ed="#V" n="29" break="no"/>cramentum in baptismo nascitur filius Dei
+            tan<lb ed="#V" n="30" break="no"/>quam patris, &amp; ecclesiae tanquam matris, quae
+            <lb ed="#V" n="31"/>in suo gremio eum suscipit: minister autem, qui
+            <lb ed="#V" n="32"/>nomine Dei eius uice functus baptizat, gerit
+            <lb ed="#V" n="33"/>personam patris, susceptor uero personam
+            ma<lb ed="#V" n="34" break="no"/>tris, quae eum ad fouendum, educandum &amp;
+            in<lb ed="#V" n="35" break="no"/>struendum suscipit. Non negatur, quin etiam
+            <lb ed="#V" n="36"/>baptizans sit ecclesiae minister, sed tamen quia
+            <lb ed="#V" n="37"/>illa potestas, qua gratia confertur, a Deo
+            colla<lb ed="#V" n="38" break="no"/>ta est sacramento, quod administrat, dicitur
+            ge<lb ed="#V" n="39" break="no"/>rere personam patris. Et per hoc soluitur
+            <lb ed="#V" n="40"/>primum argumentum, (non enim in generatione
+            <lb ed="#V" n="41"/>naturali filius solius patris dicitur semen
+            mi<lb ed="#V" n="42" break="no"/>nistrantis, sed etiam matris ipsum concipientis,
+            cu<lb ed="#V" n="43" break="no"/>ius typum in spirituali generatione susceptor
+            <lb ed="#V" n="44"/>gerit. Quod si rursus arguas. Catechismus,
+            <lb ed="#V" n="45"/>et dictum est, nempe eruditio catechumeni non
+            <lb ed="#V" n="46"/>sufficit ad contrahendam cognationem: sed su
+            <lb ed="#V" n="47"/>sceptoris officium non est aliud, quam filium
+            <lb ed="#V" n="48"/>spiritualem ca echismis erudire, &amp; ideo apud
+            <lb ed="#V" n="49"/>Dionysium appellatur anadoxos: ergo ille non
+            <lb ed="#V" n="50"/>contrahit paternitate.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1693">
+            Negatur minor, nam et fi
+            <lb ed="#V" n="51"/>officium susceptoris sit erudire, non tamen ob
+            <lb ed="#V" n="52"/>id colligit paternitatem, sed quia suscipit curam
+            <lb ed="#V" n="53"/>tanquam mater: anadoxos enim ide est quod
+            <lb ed="#V" n="54"/>fideiussor. De officio autem &amp; functione
+            susce<lb ed="#V" n="55" break="no"/>a ptoris supra dist. 4. art. 5. dictum est.
+            Perple<lb ed="#V" n="56" break="no"/>xtor aute ambiguitas est, utrum ille, qui
+            non<lb ed="#V" n="57" break="no"/>dum baptizatus est, alium baptizet, uel de
+            sa<lb ed="#V" n="58" break="no"/>cro fonte leuet, consanguinitatem contralat.
+            <lb ed="#V" n="59"/>Est enim glossa can. In baptismate. de consecr.
+            <lb ed="#V" n="60"/>dist. 4, quae sub distinctione respondet dicens,
+            <lb ed="#V" n="61"/>baptizantem contrahere cognationem,
+            susce<lb ed="#V" n="62" break="no"/>ptorem uero non item. Quam glossam
+            sequun<lb ed="#V" n="63" break="no"/>tur summa angelica, &amp; summa Rosella. Est
+            ta<lb ed="#V" n="64" break="no"/>mtn glossa nulla ratione fulcita. Quapropter D.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Thom. Ricardus &amp; theologi omnes ueritatem
+            <lb ed="#V" n="66"/>meditati, negatiue de ambobus respondent.
+            <lb ed="#V" n="67"/>Nam in primis infidelis susceptor esse non
+            po<lb ed="#V" n="68" break="no"/>test: quia qui non est Christiane eruditus,
+            cu<lb ed="#V" n="69" break="no"/>ram erudiendi Christiani suscipere non ualet:
+            <lb ed="#V" n="70"/>at uero licet baptizare queat, cognatus tamen
+            <lb ed="#V" n="71"/>esse nequit spiritualis: cognatio siquidem haec
+            <lb ed="#V" n="72"/>fundamentum habet in fide, imo &amp; in
+            sacramen<lb ed="#V" n="73" break="no"/>to fidei: nam sicut qui nondum carnaliter
+            na<lb ed="#V" n="74" break="no"/>tus est nulli potest esse aut pater aut cognat',
+            <lb ed="#V" n="75"/>ita qui nondum baptismate regeneratus est,
+            pa<lb ed="#V" n="76" break="no"/>ter aut cognatus spir tualis esse nequit. Quare
+            <lb ed="#V" n="77"/>licet catechumenus baptizet, nullam acquirit
+            <lb ed="#V" n="78"/>cognationem, quod si nulla ante baptismum
+            con<lb ed="#V" n="79" break="no"/>trahitur, fit ut neque si postmodum ille
+            bapti<lb ed="#V" n="80" break="no"/>zans conuertatur, illam contrahat, quia quod
+            <lb ed="#V" n="81"/>a principio nullum fuit, conualescere nequit.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1765">
+            <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo sit quod baptizatus quamuis non
+            confir<lb ed="#V" n="83" break="no"/>matus teneat eum, qui confirmatur, uere
+            con<lb ed="#V" n="84" break="no"/>trahit cognatione: quia est christianus, &amp; ideo y
+            <lb ed="#V" n="85"/>capax cognationis spiritualis: &amp; pariter haert i
+            <lb ed="#V" n="86"/>ticus, quia habet characterem christiani.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1779">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Compaternitas duobus
+            <lb ed="#V" n="88"/>modis contrahitur: scilicet, inter baptiz autem
+            <lb ed="#V" n="89"/>similiter &amp; inter susceptorem &amp; baptin ati
+            paren<lb ed="#V" n="90" break="no"/>tes: praeterea inter baptizatum &amp; coniuges
+            ba<lb ed="#V" n="91" break="no"/>ptizantis &amp; susceptoris, &amp; idem est de
+            confit<lb ed="#V" n="92" break="no"/>matione. Itaque radix &amp; cem trum cognationis
+            spi<lb ed="#V" n="93" break="no"/>nitualis est habitudo baptiz antis &amp;
+            suscipien<lb ed="#V" n="94" break="no"/>tis ad baptizatum, &amp; inde trans fertur cognatio
+            <lb ed="#V" n="95"/>in parente baptizati, ut sint baptiz antis &amp;
+            su<lb ed="#V" n="96" break="no"/>sceptoris spirituales affines. Et ratio huius est,
+            <lb ed="#V" n="97"/>quod cum baptizans &amp; susceptor sint patres
+            <lb ed="#V" n="98"/>spirituales baptizati, &amp; qui eum genuerunt,
+            <lb ed="#V" n="99"/>sint patres carnales, fit ut inter se sint
+            compi<lb ed="#V" n="100" break="no"/>tres: id est, simul patres eiusdem filii diuersis
+            ri<lb ed="#V" n="101" break="no"/>tionibus. Et similiter baptizans &amp; susceptot
+            <lb ed="#V" n="102"/>eandem cognationem trans ferunt in suas
+            coniu<lb ed="#V" n="103" break="no"/>ges, ut pari ratione sint baptizati affines.
+            Cu<lb ed="#V" n="104" break="no"/>ius ratio est, quod cum maritus &amp; uxor sint
+            <lb ed="#V" n="105"/>una caro, afsinitatem quam unus contrahit
+            <lb ed="#V" n="106"/>cum baptizato, contrahit &amp; alter.
+            Affinita<lb ed="#V" n="107" break="no"/>tem, inquam, quoniam etsi omnes tres
+            spe<lb ed="#V" n="108" break="no"/>cies inter canonum protessores generali
+            nomi<lb ed="#V" n="109" break="no"/>ne dicantur cognatio: tamen proprie
+            cogna<lb ed="#V" n="110" break="no"/>tio, ut pote quae a nascendo dicitur inter
+            pa<lb ed="#V" n="111" break="no"/>tres spirituales: scilicet, baptizantem uel
+            susct<lb ed="#V" n="112" break="no"/>ptorem &amp; baptizat um consistit: sed
+            median<lb ed="#V" n="113" break="no"/>te baptizato, eius parentes etficiuntur
+            bapti<lb ed="#V" n="114" break="no"/>zantis &amp; susceptoris affines. Et ideo
+            significan<lb ed="#V" n="115" break="no"/>ter ait Sanctus Thomas hoc fieri per modum cuiusdam
+            <lb ed="#V" n="116"/>affinitatis: sicut in cognatione carnali
+            consan<lb ed="#V" n="117" break="no"/>guinei uxoris efficiuntur affines mariti. De
+            <lb ed="#V" n="118"/>utroque affinitatis modo habetur eod. cap 1. de
+            <lb ed="#V" n="119"/>cogn spir. lib. 6. Et de primo rursum ca. Super
+            <lb ed="#V" n="120"/>eo. &amp; cap. Veniens. de cogn. spir. De secundo
+            <lb ed="#V" n="121"/>est casus ca. Martinus. eod. titu. ubi habetur, quod
+            <lb ed="#V" n="122"/>Lotharius quidam Thebergae maritus
+            Marti<lb ed="#V" n="123" break="no"/>ni filium de fonte leuauerat, deinde
+            Lothario<lb ed="#V" n="124" break="no"/>defuncto Martinus tentauit cum eadem
+            The<lb ed="#V" n="125" break="no"/>berga contrahere, &amp; tame non fuit permissus:
+            <lb ed="#V" n="126"/>quoniam Lotharius transmiserat cognationt
+            <lb ed="#V" n="127"/>Martini in Thebergam. Idem casus
+            habetu<lb ed="#V" n="128" break="no"/>cano. Sciscitatur. 30. quaestio. 4. qui est Nico
+            <pb ed="#V" n="155-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ubi quidam, cuius uxor filium Bertae de fonte
+            <lb ed="#V" n="2"/>leuauerat, prohibitus est cum eade Berta
+            ma<lb ed="#V" n="3" break="no"/>trimonium contrahere, &amp; ibi habetur, quod non
+            po<lb ed="#V" n="4" break="no"/>tuit duas commatres successiue sibi
+            matrimo<lb ed="#V" n="5" break="no"/>nio coniungere. Et idem habetur in concil.
+            Chal<lb ed="#V" n="6" break="no"/>cedonen. ibid. cano. Si pater. Contrarium tamen
+            <lb ed="#V" n="7"/>definiri uidetur ibid. cano. Post uxoris. ubi
+            re<lb ed="#V" n="8" break="no"/>fertur, quod post uxoris obitum cum commatte
+            <lb ed="#V" n="9"/>uxoris liceat matrimonium contrahere. Quos
+            <lb ed="#V" n="10"/>quidem canones illic Gratianus sic
+            conciare<lb ed="#V" n="11" break="no"/>meditatus est,. quod si Petrus postquam uxor sua
+            <lb ed="#V" n="12"/>commater facta est alterius mulieris, eandem
+            uxo<lb ed="#V" n="13" break="no"/>rem coguouerit, non poterit postea uxore
+            or<lb ed="#V" n="14" break="no"/>batus cu illa commatre contrahere iuxta decre
+            <lb ed="#V" n="15"/>tum Nicolai &amp; Chalcedonem sis Synodi. Si uero
+            <lb ed="#V" n="16"/>uxore post non cognouerit, poterit illam
+            com<lb ed="#V" n="17" break="no"/>matrem ducere.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1915">
+            At uero Gratianus hoc loco
+            <lb ed="#V" n="18"/>ut ait glossa, hallucinatus est, nec rei punctum
+            <lb ed="#V" n="19"/>te igit. Est ergo oculate hic cum D. Tho. ad
+            <lb ed="#V" n="20"/>notandum, quod si quis cognationem spirituale
+            <lb ed="#V" n="21"/>non pet actum proprium sed per alienum contra
+            <lb ed="#V" n="22"/>hac, illam cognationem minime in suam uxorem
+            <lb ed="#V" n="23"/>transfert, ut si Petrus leuauit de fonte uel
+            ba<lb ed="#V" n="24" break="no"/>ptizauit filium Pauli qui non erat filius
+            uxo<lb ed="#V" n="25" break="no"/>ris eiusdem Pauli, tunc uxor Pauli non sit affi
+            <lb ed="#V" n="26"/>nis Petri, quia Paulus non per se contraxerat cum
+            <lb ed="#V" n="27"/>Petro cognationem, sed per actum Petri.
+            Se<lb ed="#V" n="28" break="no"/>cus si fuisset filius uxoris Pauli, quia tunc
+            pa<lb ed="#V" n="29" break="no"/>iter uxor &amp; maritus contraherent eandem
+            af<lb ed="#V" n="30" break="no"/>finitatem.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e1946">
+            At uero si Paulus baptizaret uelle
+            <lb ed="#V" n="31"/>uaret de fonte filium Petri, tunc qui a per
+            pro<lb ed="#V" n="32" break="no"/>prium actum contraheret cognationent cum
+            Pe<lb ed="#V" n="33" break="no"/>tro, eandem trans funderet in suam uxorem,
+            sci<lb ed="#V" n="34" break="no"/>licet, Pauli, ut esset affinis ei dem Petro.
+            Trans<lb ed="#V" n="35" break="no"/>fertur enim actio, sed non passio. Qua de re
+            uer<lb ed="#V" n="36" break="no"/>sus hi circuferuntur. Quae mihi uel cuius mea
+            <lb ed="#V" n="37"/>natum fonte leuauit. Haec mea commater fieri
+            <lb ed="#V" n="38"/>mea non ualet uxor. Hoc est, mulier quae uel
+            <lb ed="#V" n="39"/>mihi natum, puta meum filium, leuauit de fonte
+            <lb ed="#V" n="40"/>uel cuius natum mea leuauit, sic fit mea comma
+            <lb ed="#V" n="41"/>ter, ut nequeat fieri mea uxor. Sed mea dicat,
+            <lb ed="#V" n="42"/>quam carne me sociat. Et sequitur. Si qua mer na
+            <lb ed="#V" n="43"/>rum non ex me fonte leuauit. Hanc post fata
+            <lb ed="#V" n="44"/>meae inde uetabor habere. Hoc est, Si qua
+            mu<lb ed="#V" n="45" break="no"/>lier natum uxoris mox, quem non ex me genuit,
+            <lb ed="#V" n="46"/>fonte leuabit, post fata, id est, post obitum uxo.
+            <lb ed="#V" n="47"/>ris mox, non uetabor illam ducere quia non est
+            af<lb ed="#V" n="48" break="no"/>finis mea. Igitur canon Nicolai, &amp;
+            Chalcedonen<lb ed="#V" n="49" break="no"/>sis intelligunt in secundo casu, quod nullus
+            contra<lb ed="#V" n="50" break="no"/>hat cum commatre uxoris suae defunctae, si
+            ta<lb ed="#V" n="51" break="no"/>men uxor illa per actum proprium facta est
+            <lb ed="#V" n="52"/>commater alterius durante matrimonio cum
+            il<lb ed="#V" n="53" break="no"/>lo uiro. Vel si altera facta fuit Petro commater
+            <lb ed="#V" n="54"/>quia leuauit filium suum de fonte. Sed canon,
+            <lb ed="#V" n="55"/>Post uxoris loquitur quando uxor Petri erat
+            <lb ed="#V" n="56"/>commater alterius soeminae, quae non erat comma
+            <lb ed="#V" n="57"/>ter Petri, quia scilicet, illa toemina leuauerat
+            <lb ed="#V" n="58"/>de fonte filium uxoris Petri ex alio marito. Et
+            <lb ed="#V" n="59"/>idem habetur in concil. Triburiensi cano. Qui
+            <lb ed="#V" n="60"/>spiritualem. cad. cau. &amp; ouxstio. Adde quod
+            <lb ed="#V" n="61"/>ut baptizans uel leuas cognationem in uxorem
+            <lb ed="#V" n="62"/>transmittat, exigitur, ut iam tunc dum
+            bapti<lb ed="#V" n="63" break="no"/>zat uel leuat habeat illam uxorem
+            consumma<lb ed="#V" n="64" break="no"/>to, matrimonio, ut habetur cod. c. 1. de cogna.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>spiri. lib. 6. quoniam cognatio illa non transfert,
+            <lb ed="#V" n="66"/>nisi quia sunt duo in carne una, &amp; tamen non fiunt
+            <lb ed="#V" n="67"/>una caro nisi per contummationem copulae.
+            <lb ed="#V" n="68"/>Quare si non est tunc nisi matrimonium ratum
+            <lb ed="#V" n="69"/>licet postea consummet, non transmittitur, &amp;
+            <lb ed="#V" n="70"/>multo minus ad illas, cum quibus postea con
+            <lb ed="#V" n="71"/>traxerit. Eodem modo possunt uerificari
+            cano<lb ed="#V" n="72" break="no"/>nes, Qui Ipiritualem. &amp; Post uxoris Quod
+            au<lb ed="#V" n="73" break="no"/>tem dictum est de batismo, omnino de
+            confit<lb ed="#V" n="74" break="no"/>matione intelligatur, ut habetur ibidem can.
+            <lb ed="#V" n="75"/>Si quis ex uno. &amp; codem tit. lib. 6.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2049">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Dubium autem, quod hic graue reputatur,
+            <lb ed="#V" n="77"/>est, utrum cognatio haec per fornicariam
+            com<lb ed="#V" n="78" break="no"/>mistionem transmittacur, ut si Petrus
+            Bapti<lb ed="#V" n="79" break="no"/>zat, aut de fonte leuat quempiam, omnes
+            mulie<lb ed="#V" n="80" break="no"/>res cum quibus illuc usque ille fuerat sornica
+            <lb ed="#V" n="81"/>tus, contrahant spiritualem affinitat em cum
+            eo<lb ed="#V" n="82" break="no"/>dem baptizato. Ricardus quidem &amp; Paluda.
+            <lb ed="#V" n="83"/>negant quidem per impudicum concubitum
+            ta<lb ed="#V" n="84" break="no"/>lem contrahi asfinitatem, quam opinionem
+            com<lb ed="#V" n="85" break="no"/>plures Iurisconsultorum super cap. 1. eod. tit. Ii
+            <lb ed="#V" n="86"/>bro o sequuntur, quos refert Syluester, uerb.
+            <lb ed="#V" n="87"/>Matrimo. 8. quaest. 7. S. 5.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2079">
+            At uero D. Thom.
+            <lb ed="#V" n="88"/>impraesentiarum &amp; Albertus Magnus &amp;
+            anti<lb ed="#V" n="89" break="no"/>qui nihil haesitantes aiunt, perinde contrahi
+            af<lb ed="#V" n="90" break="no"/>finitatem ex concubltu fornicario, ac ex
+            ma<lb ed="#V" n="91" break="no"/>ritali. Idem tenet glo. in c. Si quis. 30. quaes. 4.
+            <lb ed="#V" n="92"/>Et re uera qui non opinant ium numero, sed
+            <lb ed="#V" n="93"/>pondere rem fuerit speculatus, aliud sentire ne
+            <lb ed="#V" n="94"/>quibit. Enimuero ratio huiusmodi
+            cognatio<lb ed="#V" n="95" break="no"/>nis a coniuge in coniugem trasmittendae non
+            <lb ed="#V" n="96"/>est spiritualis uirtus animorum, quae est in
+            con<lb ed="#V" n="97" break="no"/>iugio, aut indissolubile uicu lum, sed quia
+            am<lb ed="#V" n="98" break="no"/>bo sunt una caro, ut canones aiunt, qua
+            utiq<lb ed="#V" n="99" break="no"/>ratione per matrimonium duntaxat ratum nisi
+            <lb ed="#V" n="100"/>fuerit consummatum non transmittitur, in com
+            <lb ed="#V" n="101"/>missione autem fornicaria similiter uir &amp;
+            foe<lb ed="#V" n="102" break="no"/>mina efficiuntur una caro, quia ut ait Paulus 1.
+            <lb ed="#V" n="103"/>Corinth. 6 qui adhaeret meretrici, unum
+            cor<lb ed="#V" n="104" break="no"/>pus efficitur, ergo per eandem trans fertur co
+            <lb ed="#V" n="105"/>gnatio.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2121">
+            Et confirmatur hoc plane. Quoniam
+            <lb ed="#V" n="106"/>ob hanc eandem rationem supra diximus per
+            <lb ed="#V" n="107"/>fornicarium concubitum contrahi aftinitatem.
+            <lb ed="#V" n="108"/>Sed ait Ricardus, ob id non contrahi pro
+            forni<lb ed="#V" n="109" break="no"/>cationem, quia spiritualis cognatio per pure
+            <lb ed="#V" n="110"/>carnalem non contrahitur. Hoc tamen gratis
+            <lb ed="#V" n="111"/>dictum est, nam tam pure carnalis commistio
+            <lb ed="#V" n="112"/>est coniugalis quam fornicaria, quia pure carnale
+            <lb ed="#V" n="113"/>non eo dicitur, quod sit peccatum, siquidem
+            coniu<lb ed="#V" n="114" break="no"/>galis actus, qualis est clandestinus contra
+            pro<lb ed="#V" n="115" break="no"/>hibitionem ecclesiae, posset esse peccatun, sed
+            <lb ed="#V" n="116"/>dicitur carnalis, quia est commixtio carnis cum
+            <lb ed="#V" n="117"/>carne. Et ideo in dicto can. Scistit atur. ubi ad
+            <lb ed="#V" n="118"/>hoc propositum dicitur, quod uir &amp; uxor ꝑ con
+            <lb ed="#V" n="119"/>nubium fiunt una caro, exponit glossa, per
+            car<lb ed="#V" n="120" break="no"/>nalem copulam. Et idem habetur in glossa,
+            lu<lb ed="#V" n="121" break="no"/>per can. Agathosa. 27. quaest. 2. Quapropter
+            <lb ed="#V" n="122"/>in uersiculo supra citato dicitur, Sed mea
+            dica<lb ed="#V" n="123" break="no"/>tur, quae carne me sociatur. Addit praeterea
+            <lb ed="#V" n="124"/>supplementum esse sibi mirabile dictu, quod ex
+            <lb ed="#V" n="125"/>peccato abonunabili oriatur spiritualis parem
+            <lb ed="#V" n="126"/>rela, sicut ex glacie calor, &amp; qu publica
+            mere<lb ed="#V" n="127" break="no"/>trix fieret spiritualis cognata pluribus de
+            ciui<lb ed="#V" n="128" break="no"/>tate. Sed argumenta haec, ut ait Syluester
+            ru<pb ed="#V" n="155-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>dia sunt, procedunt enim ex sensu, sed non e
+            re<lb ed="#V" n="2" break="no"/>rum ratione. Admiratio enim inde procedit,
+            <lb ed="#V" n="3"/>quod non perpenditur rei causa. Concedimus ergo
+            <lb ed="#V" n="4"/>Ila, &amp; praeterea quod si impudicitia pa
+            roecialis<lb ed="#V" n="5" break="no"/>ipresbyteri tanta esset, ut plurimas
+            paroecianas<lb ed="#V" n="6" break="no"/>cognoscet, quam plurimas cognationes
+            spiri<lb ed="#V" n="7" break="no"/>tuales disseminaret.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2191">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Respondetur ergo ad secundum
+            argumen<lb ed="#V" n="9" break="no"/>tum principale, quod quamuis uniones
+            corpo<lb ed="#V" n="10" break="no"/>rales &amp; spirituales sint disparatae quoad esse,
+            <lb ed="#V" n="11"/>quia una nequit esse altera, non tamen sic
+            di<lb ed="#V" n="12" break="no"/>stant, quominus una possit esse causa
+            alte<lb ed="#V" n="13" break="no"/>rius, saltem per accidens. Quod si
+            redar<lb ed="#V" n="14" break="no"/>guas. Inter duos susceptores nulla
+            contrahi<lb ed="#V" n="15" break="no"/>tur affinitas, &amp; uidentur magis cuniungi in
+            <lb ed="#V" n="16"/>illo saceamento, cum sint patres
+            spiritua<lb ed="#V" n="17" break="no"/>les, quam susceptor &amp; sua uxor: ergo
+            su<lb ed="#V" n="18" break="no"/>sceptor non transtert illam cognationem in
+            <lb ed="#V" n="19"/>uxorem. Respondetur, quod duo
+            suscepto<lb ed="#V" n="20" break="no"/>res non per se, sed per accidens concurrunt
+            <lb ed="#V" n="21"/>ad idem sicramentum, &amp; ideo nullam
+            inter<lb ed="#V" n="22" break="no"/>se contrahunt cognationem, neque baptizans
+            <lb ed="#V" n="23"/>cum susceptores, ut uersiculus ille admonet.
+            <lb ed="#V" n="24"/>Vnus semper erit compatrum spiritualis,
+            al<lb ed="#V" n="25" break="no"/>ter carnalis, nec fallit regula talis. Maritus
+            ue<lb ed="#V" n="26" break="no"/>ro &amp; uxor sunt per se una caro, &amp; ideo unus
+            <lb ed="#V" n="27"/>transmittit suam cognationem in alterum
+            <lb ed="#V" n="28"/>Hinc ergo fit, quod si meritus &amp; uxor filium
+            <lb ed="#V" n="29"/>amici leuarent de fonte, uterque duplici
+            ratio<lb ed="#V" n="30" break="no"/>ne esset pater baptizati, scilicet, &amp; per actum
+            <lb ed="#V" n="31"/>proprium &amp; per actum coniugis.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2247">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Postrema ex his dubitatio exurgit, utrum
+            <lb ed="#V" n="33"/>si quis baptizet aut leuet de fonte filium Iu.
+            <lb ed="#V" n="34"/>daei uel Gentilis, contrahat cum patre
+            affinita<lb ed="#V" n="35" break="no"/>tem. Glossa cano. 1. 30. quaestio. 1. illud
+            affir<lb ed="#V" n="36" break="no"/>mat. At uero Diuus Thomas, id meritis simo
+            <lb ed="#V" n="37"/>negat, neque in dubium reuocari debet, quoniam
+            <lb ed="#V" n="38"/>fundamentum spiritualis cognotionis est
+            es<lb ed="#V" n="39" break="no"/>se spirituale, quod per regenerationem
+            baptis<lb ed="#V" n="40" break="no"/>mi suscipimus, &amp; ideo sicut non baptizatus
+            ba<lb ed="#V" n="41" break="no"/>ptizans nullam contrahit cognationem cum
+            <lb ed="#V" n="42"/>baptizato, ita ex aduerso neque baptizatus
+            ul<lb ed="#V" n="43" break="no"/>lam contrahit cum non baptizato.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2277">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Confratemnitas
+            contra<lb ed="#V" n="45" break="no"/>hitur inter filios baptizantis (&amp; pariter
+            susce<lb ed="#V" n="46" break="no"/>ptoris) &amp; baptizatum. Et idem de
+            confirma<lb ed="#V" n="47" break="no"/>tione. Conclusio est, quae cap. 1. &amp; ex literis de
+            <lb ed="#V" n="48"/>cognatio. spiritua. habetur, &amp; eodem titu. Lib.
+            <lb ed="#V" n="49"/>6. &amp; jo. quae ftione. J. cano. Pictatium. &amp; Non
+            <lb ed="#V" n="50"/>oportet. &amp; reliquis. Et ratio est haec. Filius, ut
+            <lb ed="#V" n="51"/>8. Ethico. ait Philosophus, est aliquid patris
+            <lb ed="#V" n="52"/>non tamen e diuerso pater est aliquid filii, aut
+            <lb ed="#V" n="53"/>frater aliquid fratris, &amp; ideo baptizans &amp;
+            susce<lb ed="#V" n="54" break="no"/>ptor transmittit cognationem in proprios
+            fi<lb ed="#V" n="55" break="no"/>lios, ut sint confratres baptizati, non tamen
+            <lb ed="#V" n="56"/>transmittunt eandem in parentes suos aut
+            fra<lb ed="#V" n="57" break="no"/>tres. Sed ista consanguinitas filiorum
+            baptizan<lb ed="#V" n="58" break="no"/>tis aut susceptoris solum intelligitur cum per
+            <lb ed="#V" n="59"/>sona baptizata, non tamen cum fratribuseius. Et
+            <lb ed="#V" n="60"/>hoc est decretum Vrbani can. Super quibus.
+            <lb ed="#V" n="61"/>3o. quaest. 3. cuius uerba sunt. Spiritu alium
+            pa<lb ed="#V" n="62" break="no"/>rentum filii uel filiae ante uel post paternitatem
+            <lb ed="#V" n="63"/>genitae possunt legitime coniungi, praeter illam
+            <lb ed="#V" n="64"/>personam, qua compatres sunt effecti. Est em
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>sensus, quod si Petrus leuauit de fonte Mariae
+            <lb ed="#V" n="66"/>filiam Pauli, &amp; Paulus habet alios filios &amp;
+            fi<lb ed="#V" n="67" break="no"/>lias, omnes filit &amp; filiae Petri tam ante quam
+            <lb ed="#V" n="68"/>post compaternit atem genitae possunt
+            contra<lb ed="#V" n="69" break="no"/>here cum omnibus filiis &amp; filiabus Pauli,
+            prae<lb ed="#V" n="70" break="no"/>terquam cum Maria. Textus tutem illico
+            Pa<lb ed="#V" n="71" break="no"/>schalis. Post susceptum. ait, quod geniti post com
+            <lb ed="#V" n="72"/>paternitatem siue a susceptore siue a
+            parenti<lb ed="#V" n="73" break="no"/>bus baptizati non possunt contrahere, quem
+            <lb ed="#V" n="74"/>quidem lex. Alexander. 3. cap. 1. extra de
+            co<lb ed="#V" n="75" break="no"/>gna. spirit. putat esse contrarium priori, quia
+            <lb ed="#V" n="76"/>restringit facultatem illam ad natos ante
+            com<lb ed="#V" n="77" break="no"/>paternitatem. Et ideo ait illum textum Paschalis ab
+            <lb ed="#V" n="78"/>rogatum esse pro textum Vrbani. Quod si uesum est,
+            <lb ed="#V" n="79"/>necesse est textum illum non esse Paschalis secundi
+            <lb ed="#V" n="80"/>quippe qui sedit post Vrbanti, led Paschalis
+            pri<lb ed="#V" n="81" break="no"/>mi, qui eum antecessit. Hugo uero glossator
+            eius<lb ed="#V" n="82" break="no"/>dem: can. Post susceptum. ait, Alexandrum illum non
+            in<lb ed="#V" n="83" break="no"/>tellexisse, nam Paschalis noluit prohibere
+            ma<lb ed="#V" n="84" break="no"/>trimon ium nisi inter filios baptizantis seu
+            susce<lb ed="#V" n="85" break="no"/>ptoris &amp; baptizatam. Et ideo nec contradix it
+            <lb ed="#V" n="86"/>Vrbano, nec cauom ille est abrogatus. Sed
+            pro<lb ed="#V" n="87" break="no"/>secto Alexander melius quam Hugo caput illud
+            in<lb ed="#V" n="88" break="no"/>tellexit, quoniam si noluisset prohibere
+            matri<lb ed="#V" n="89" break="no"/>monium nisi cum bapt iz ata, non fecisset
+            restri<lb ed="#V" n="90" break="no"/>ctionem ad filios genitos post compaternitatem
+            <lb ed="#V" n="91"/>quandoquidem neque praegeniti poterant cum
+            il<lb ed="#V" n="92" break="no"/>la contrahere. Et ideo Vrbanus consulto expret.
+            <lb ed="#V" n="93"/>sit ante uel post genitos a compatribus, ut
+            corri<lb ed="#V" n="94" break="no"/>gens dictum Paschalis eorum matrimonium
+            p<lb ed="#V" n="95" break="no"/>mitteret, praeterquam cum baptizato, uel
+            baptiza<lb ed="#V" n="96" break="no"/>ta. Et eodem modo intelligendus est lex. Innocem
+            <lb ed="#V" n="97"/>tit ca. Tua nos. de cogna. spirit. ubi ait, quod natus
+            <lb ed="#V" n="98"/>ante compaternitate filiam compatris sui non
+            po<lb ed="#V" n="99" break="no"/>test matrimonialiter copulare, intelligitur em
+            <lb ed="#V" n="100"/>de filia, quam pater illius nati leuauit de fonte,
+            <lb ed="#V" n="101"/>ut bene ibidem admonet glossa, nam cum alia
+            <lb ed="#V" n="102"/>sorore bene poterat, sicuti &amp; susceptor ipse ut
+            <lb ed="#V" n="103"/>habetur can. Per adoptionem 30. q. 3.
+          </p>
+          <p xml:id="ddsliv-b34egm-d1e2414">
+            <lb ed="#V" n="104"/><milestone ed="#V" unit="p" rend="indent"/> Ex his ergo tertium argumentum solut um
+            re<lb ed="#V" n="105" break="no"/>stat. Dictum enim est cur baptizans aut
+            susce<lb ed="#V" n="106" break="no"/>ptor non transferat cognationem in patres aut i
+            <lb ed="#V" n="107"/>fratres. Atque adeo ex dictis causa colligitur cur
+            <lb ed="#V" n="108"/>in hac cognatione spirituali non distinguant
+            <lb ed="#V" n="109"/>gradus, quoniam gradus intelliguntur in eodem
+            <lb ed="#V" n="110"/>genere, quemadmodum in consanguinitate &amp;
+            <lb ed="#V" n="111"/>asfinitate uisum est. Tria autem haec genere
+            dif<lb ed="#V" n="112" break="no"/>ferunt, nempe, paternitas, quae est ad
+            baptiza<lb ed="#V" n="113" break="no"/>tum, &amp; compaternitas ad eius parentes, &amp; con
+            <lb ed="#V" n="114"/>fraternitas inter filios baptizantis seu
+            susce<lb ed="#V" n="115" break="no"/>ptoris &amp; ipsum baptizatum. Et quamuis
+            ueli<lb ed="#V" n="116" break="no"/>mus illos gradus uocare, certe paternitas
+            bae<lb ed="#V" n="117" break="no"/>ptizantis ad baptizatum, &amp; fraternitas filii
+            <lb ed="#V" n="118"/>ipsius ad eundem baptizatum, idem est gradus,
+            <lb ed="#V" n="119"/>sed specie differunt, nam una est, ut diximus,
+            <lb ed="#V" n="120"/>proprie cognatio, &amp; alia quasi affinitas
+            Ipi<lb ed="#V" n="121" break="no"/>ritualis. Et similiter eadem est compaternitas
+            <lb ed="#V" n="122"/>inter baptizantem &amp; patrem baptizati, &amp;
+            in<lb ed="#V" n="123" break="no"/>ter uxorem ipsius baptizantis ( si erat
+            sacer<lb ed="#V" n="124" break="no"/>dos. Graecus) &amp; ipsum baptizatum, quan
+            <lb ed="#V" n="125"/>haec secunda oriatur mediante prima
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

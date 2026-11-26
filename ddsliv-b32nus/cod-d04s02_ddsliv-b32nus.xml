@@ -1,0 +1,2325 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 41, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 41, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="143-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b32nus"><!-- l4d41q1 -->
+        <head xml:id="ddsliv-b32nus-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b32nus-Hd1e103" type="question-title">De affinitate et eius annexis</head>
+        <p xml:id="ddsliv-b32nus-d1e106">
+          <lb ed="#V" n="75"/>DE AFFINITATE ET.
+          <lb ed="#V" n="76"/>eius annexis.
+          <lb ed="#V" n="77"/>DISTINCTIO. XXXXI.
+          <lb ed="#V" n="78"/>QVAESTIO. PNICA.
+        </p>
+        <div xml:id="ddsliv-b32nus-Dd1e117">
+          <head xml:id="ddsliv-b32nus-Hd1e119">Articulus 1</head>
+          <head xml:id="ddsliv-b32nus-Hd1e121" type="question-title">Utrum ex matrimonio affinitas aliqua contrahatur</head>
+          <p xml:id="ddsliv-b32nus-d1e124">
+            <lb ed="#V" n="79"/>ARTICVLVS. L.
+            <lb ed="#V" n="80"/>Vtrum ex matrimonio affinitas
+            <lb ed="#V" n="81"/>aliqua contrahatur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e133">
+            <lb ed="#V" n="82"/><milestone ed="#V" unit="p" rend="initial"/> D consanguinitatem
+            consequi<lb ed="#V" n="83" break="no"/>tur affinitas, de qua in prae sen
+            <lb ed="#V" n="84"/>ti distinctione disputatur.
+            Pri<lb ed="#V" n="85" break="no"/>mo igitur quaeritur, utrum ex
+            <lb ed="#V" n="86"/>ex connubio uterque coniugsi
+            <lb ed="#V" n="87"/>cum consanguineis alteris
+            at<lb ed="#V" n="88" break="no"/>finitatem contrahat. Et
+            argui<lb ed="#V" n="89" break="no"/>tur a parte negatiue per regulam Philosophi
+            <lb ed="#V" n="90"/>ex Posterioribus, Id, propter quod
+            unumquod<lb ed="#V" n="91" break="no"/>que est, magis est, uxor eutem propter copulam
+            <lb ed="#V" n="92"/>matrimoni non sit affinis matiti, ergo neque eius
+            <lb ed="#V" n="93"/>consanguinei fiunt propter ipsam eidem
+            mari<lb ed="#V" n="94" break="no"/>to affines.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e165">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si aliqua sunt inter se separata, ex
+            <lb ed="#V" n="96"/>eo quod aliqui uni eorum iungatur, non
+            sub<lb ed="#V" n="97" break="no"/>sequitur ut coniungatur aliis, consanguinel
+            <lb ed="#V" n="98"/>autem inter se separati sunt, ergo propterea
+            <lb ed="#V" n="99"/>quod una mulier per matrimonium iungatur
+            <lb ed="#V" n="100"/>uni, non censetur aliis mariti consanguineis
+            <lb ed="#V" n="101"/>coniungi, alioqui etiam consanguinei uxoris
+            <lb ed="#V" n="102"/>fierent affines consanguineorum mariti, quod
+            <pb ed="#V" n="143-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>est falsum. Tertio. Si affinitas ratione unius
+            <lb ed="#V" n="2"/>coniugis alteri competeret, sequeretur, quod
+            <lb ed="#V" n="3"/>mortuo illo coniuge affinitas cessaret, nam
+            <lb ed="#V" n="4"/>cessante causa cessat effectus, consequens
+            ta<lb ed="#V" n="5" break="no"/>men est falsum &amp; contra Gregorium can. Fra
+            <lb ed="#V" n="6"/>ternitatis. 35. q. 10. ergo nulla est affinitas.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e204">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Ia contrarium est, quod cum uir &amp; uxor per
+            co<lb ed="#V" n="8" break="no"/>pulam una caro fiant iuxta illud Gen 2. Erunt
+            <lb ed="#V" n="9"/>duo in carne una, fit ut consanguinei uxoris
+            <lb ed="#V" n="10"/>fiant marito afnines uxori.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e216">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem duabus conclusionibus
+            re<lb ed="#V" n="12" break="no"/>spondetur. Prima. Per matrimonium contrahitur
+            <lb ed="#V" n="13"/>affinitas inter unum coniuge &amp; consanguineos
+            <lb ed="#V" n="14"/>alterius, &amp; uice uersa. Probatur conclusio.
+            At<lb ed="#V" n="15" break="no"/>finitas idem est, quod confinitas, id est, finium
+            pro<lb ed="#V" n="16" break="no"/>pinquitas, dicuntur enim agri affines siue con
+            <lb ed="#V" n="17"/>gnes, quia fines unius proximus est fini
+            alte<lb ed="#V" n="18" break="no"/>rius &amp; ipsum attingens, cum ergo per copulam
+            <lb ed="#V" n="19"/>carnalem siant urr &amp; uxor uni caro, sanguis
+            <lb ed="#V" n="20"/>unius attingit sanguinem alterius, &amp; uice
+            uer<lb ed="#V" n="21" break="no"/>sa, atq. adeo consanguinei unius efficiuntur
+            al<lb ed="#V" n="22" break="no"/>teri afuines. I aq. sicut stipes consanguinitatis
+            <lb ed="#V" n="23"/>est pater, &amp; consanguinei iunguntur in
+            unio<lb ed="#V" n="24" break="no"/>ne patris &amp; filii, ita fundamentum affinit atis
+            <lb ed="#V" n="25"/>est copulatio mariti &amp; uxoris. Ex quibus e lic i
+            <lb ed="#V" n="26"/>tur illa uulgata definitio. Affinitas est
+            propin<lb ed="#V" n="27" break="no"/>quitas personarum ex carnali copula prou
+            c<lb ed="#V" n="28" break="no"/>niens omni carens parentela. Quam quidem
+            <lb ed="#V" n="29"/>postremam particulam ob id aduciunt, ut e
+            <lb ed="#V" n="30"/>consanguinitate secernatur, quae proprie
+            dici<lb ed="#V" n="31" break="no"/>tur parentela. Quamuis Gregor. can. Porro de
+            <lb ed="#V" n="32"/>aftinitate. 35. q. 5. non negat, affinitatem
+            spe<lb ed="#V" n="33" break="no"/>cient quandam elle parentelae.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e269">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Secundo probatur eadem conclusio ratione
+            <lb ed="#V" n="35"/>naturali Aristo. 8. Ethico. Consanguinitas em
+            <lb ed="#V" n="36"/>ut supra diximus, ob id uinculum naturale est,
+            <lb ed="#V" n="37"/>quia est fuadamentum amicitiae &amp;
+            familiari<lb ed="#V" n="38" break="no"/>tatis inter cognatos, qui in eodem stipite
+            con<lb ed="#V" n="39" break="no"/>nectuntur, sed affinitas simile fandamentum
+            <lb ed="#V" n="40"/>est amicitiae &amp; familiaritatis ratione
+            copulatio<lb ed="#V" n="41" break="no"/>nis uiri &amp; uxoris, que copulatio iure naturae
+            <lb ed="#V" n="42"/>instituta est ergo pari modo est naturale
+            uin<lb ed="#V" n="43" break="no"/>culum &amp; necessitudo, qua homines
+            coniun<lb ed="#V" n="44" break="no"/>guntur. Quapropter duas illic Aristoteles
+            na<lb ed="#V" n="45" break="no"/>e turales amcitiae necessitudines dignouit, unam
+            <lb ed="#V" n="46"/>scilicet, quae per carnis propagationem
+            descen<lb ed="#V" n="47" break="no"/>dit, alteram uero, quae per carnis
+            coniunctio<lb ed="#V" n="48" break="no"/>nem ad eandem generationem conglutinatur.
+            <lb ed="#V" n="49"/>Sunt autem duae istae necessitudines ratione
+            <lb ed="#V" n="50"/>diuersae. Nam illa, quae per generationem
+            de<lb ed="#V" n="51" break="no"/>scendit; quia personae eundem sanguinem ab
+            <lb ed="#V" n="52"/>eadem radice: rahunt, eandem rem &amp; nomen
+            <lb ed="#V" n="53"/>semper retinent, successores enim filu
+            consan<lb ed="#V" n="54" break="no"/>is guinei patris sunt, sicut antecessores patris
+            <lb ed="#V" n="55"/>consanguinei filii, licet plus minusue distent, at
+            <lb ed="#V" n="56"/>uero quia uxor non trahit sanguinemi a
+            mari<lb ed="#V" n="57" break="no"/>to, nec maritus ab uxore, consanguinei
+            uxo<lb ed="#V" n="58" break="no"/>ris non retinent eandem rem &amp; nomen cum
+            <lb ed="#V" n="59"/>marito, ut dicantur, eius consanguinei, sed tran
+            <lb ed="#V" n="60"/>sit necessitudo &amp; coniunctio in aliam speciem,
+            <lb ed="#V" n="61"/>ut dicantur affines, &amp; similiter
+            consanguinei<lb ed="#V" n="62" break="no"/>mariti respecto uxoris. Et hoc significatur
+            il<lb ed="#V" n="63" break="no"/>Io uersiculo. Mutat nupta genus, sed
+            genera<lb ed="#V" n="64" break="no"/>ta gradum, quia scilicet uxor mutat
+            necessi<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tudinis &amp; attinentir (ut aiunt) speciem, nam
+            <lb ed="#V" n="66"/>consanguineos facit affines, genita uero
+            pro<lb ed="#V" n="67" break="no"/>les non mutat genus, quia manet
+            consangui<lb ed="#V" n="68" break="no"/>nea, sed elongationem gradus. Discriminantur
+            <lb ed="#V" n="69"/>ergo duae istae pertinentiae seu necessitudines
+            <lb ed="#V" n="70"/>sicut ordo in causis uniuocis, &amp; ille, qui est in
+            <lb ed="#V" n="71"/>causis aequiuocis, sol enim &amp; homo generant
+            <lb ed="#V" n="72"/>hominem, homo autem est causa uniuoca, hoc
+            <lb ed="#V" n="73"/>est, eiusdem speciei &amp; nominis cum effectu,
+            <lb ed="#V" n="74"/>nempe, cum homine genito, &amp; huic assimilatur com
+            <lb ed="#V" n="75"/>saaguinitatis, sol uero est cause quiuoca, &amp; tom
+            <lb ed="#V" n="76"/>ex sole non generatur sol de res alius speciet. Et
+            <lb ed="#V" n="77"/>pari modi uxor non facit suos consangu neos
+            co<lb ed="#V" n="78" break="no"/>gnatos mariti, sed affines. Et est tenor
+            conclusio<lb ed="#V" n="79" break="no"/>nis adnot andus, scilicet, quod consanguinei uxoris
+            <lb ed="#V" n="80"/>efficiuntur affines mariti, non enim subinde fiunt
+            <lb ed="#V" n="81"/>affines consanguineorum mariti, quare
+            filiauxo<lb ed="#V" n="82" break="no"/>ris ex alio marito potest nubere filio sui mariti
+            <lb ed="#V" n="83"/>ex alia uxore, &amp; quae sorores duobus
+            fratri<lb ed="#V" n="84" break="no"/>bus, quae quidem tuc sorores dicuntur ianitrices
+            <lb ed="#V" n="85"/>quasi candem ianuam in triantes, ut ait
+            Ale<lb ed="#V" n="86" break="no"/>xand. 2c4 Quod autt. 35. q 5. Dubium tame etc,
+            <lb ed="#V" n="87"/>utrum attinit a es sint cocatenatae, ut una oriat
+            <lb ed="#V" n="88"/>ex alia Et apparet esse sit, quia comiltio carnis
+            <lb ed="#V" n="89"/>per culnam perinde affinitatem parit, ac
+            propaga<lb ed="#V" n="90" break="no"/>rio per generationem consanguinitate, sed una
+            con<lb ed="#V" n="91" break="no"/>sanguinitatis trahit aliam, nam propterea quod hlus
+            <lb ed="#V" n="92"/>est consanguineus patri, nepos est eiusdem con
+            <lb ed="#V" n="93"/>sangu neus, ergo pariter af finitas una aliam
+            ne<lb ed="#V" n="94" break="no"/>cit. Ideq contirmatur authoritate lulti Papae
+            <lb ed="#V" n="95"/>can Contradicimus. 37. q. 3 ubi ait: Reli ftam com
+            <lb ed="#V" n="96"/>sanzuineoro uxoris soae nullus ducat uxore.
+            <lb ed="#V" n="97"/>&amp; can proximo. Porco, ait idem Pontifex,
+            <lb ed="#V" n="98"/>Duae consanguineorum uxore uni uiro unam
+            <lb ed="#V" n="99"/>post alteramn ubere prohibentur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e417">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Nthilominus subnectirur secunda conclusio.
+            <lb ed="#V" n="101"/>Quanuis antiquo iure tria essent necess
+            itudi<lb ed="#V" n="102" break="no"/>num genera, quas pertinentia, &amp;
+            quodammo<lb ed="#V" n="103" break="no"/>do genera affinitatis apellabant, ut in citatis
+            <lb ed="#V" n="104"/>canonibus continetur, iam uero iure nouo
+            se<lb ed="#V" n="105" break="no"/>cundum &amp; tertium genus extincta sunt, &amp; solum
+            <lb ed="#V" n="106"/>durat primum, quod aliud neutiquam parit.
+            <lb ed="#V" n="107"/>Exempli gratia, quemadmodum D.
+            Thom<lb ed="#V" n="108" break="no"/>Rica dus &amp; Bonauentura explicant. Si Maria
+            <lb ed="#V" n="109"/>fratri meo esset matrimonio coniuncta, erat
+            mi<lb ed="#V" n="110" break="no"/>hi &amp; sorori meae affnis in primo genere. Si
+            au<lb ed="#V" n="111" break="no"/>tem fritre meo detuncto eadem Mrria
+            nube<lb ed="#V" n="112" break="no"/>ret Petro, ille fiebat mihi &amp; sorori mox affinis
+            <lb ed="#V" n="113"/>in secundo genere. Et si Maria defuncta illae
+            po<lb ed="#V" n="114" break="no"/>stea Petrus duceret Annam, illa efficiebatur
+            <lb ed="#V" n="115"/>mihi affinis in tertio genere. D cebantur autem
+            <lb ed="#V" n="116"/>istae non gradus, sed genera affinit atis, qui a non
+            <lb ed="#V" n="117"/>erant eiusdem speciei cum prima affinitate, nam
+            <lb ed="#V" n="118"/>in causis aequiuocis semper effectus mutat
+            ge<lb ed="#V" n="119" break="no"/>nus causae, ut diximus in sole &amp; homine, sol
+            <lb ed="#V" n="120"/>enim non genecat solem, sed alios effectus
+            alte<lb ed="#V" n="121" break="no"/>rius speciet. Vnde sicut copula coniugals non
+            <lb ed="#V" n="122"/>generat consanguitatem, sed aliud genus,
+            pu<lb ed="#V" n="123" break="no"/>ta affinitate, ita si mortuo primo marito uxor
+            <lb ed="#V" n="124"/>alteri nuberet, non exurgebat proprie
+            aftini<lb ed="#V" n="125" break="no"/>tas inter fratrem uel sororem prioris mariti, &amp;
+            <lb ed="#V" n="126"/>secundum maritum, sed aliud genus attinentrae
+            <lb ed="#V" n="127"/>aut necessitudinis. Et eadem ratione si
+            mortu<lb ed="#V" n="128" break="no"/>illa uxore secundus maritus alteram duceret, iu
+            <pb ed="#V" n="144-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ter fratres primi ma: iti &amp; illam non
+            contrahe<lb ed="#V" n="2" break="no"/>batur secundum necessitudinis genus, sed
+            ter<lb ed="#V" n="3" break="no"/>tium, iuxta uersiculum citatem, Mutat nupta
+            <lb ed="#V" n="4"/>genus, sed generata gradum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e496">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Antiquitus ergo ad omnes istas coniunctio
+            <lb ed="#V" n="6"/>nes impedimenta matrimonii extendehantur, ut
+            <lb ed="#V" n="7"/>nec consanguinea primi mariti posset cum
+            secun<lb ed="#V" n="8" break="no"/>do marito mortua uxore contrahere, neque con
+            <lb ed="#V" n="9"/>sanguinea secundi mariti cum tertio marito. Non
+            <lb ed="#V" n="10"/>quidem propter consanguinitatem aut attinicate,
+            <lb ed="#V" n="11"/>quae nulla erat, sed propter iustitiam publicae
+            ho<lb ed="#V" n="12" break="no"/>nestatis. Iam uero illa impedimenta prorsus eua
+            <lb ed="#V" n="13"/>nueruut, &amp; nullum iure nouo fit reliquum
+            ni<lb ed="#V" n="14" break="no"/>si in primo genere aftinitatis, ut patet can. Non
+            <lb ed="#V" n="15"/>debet. de com san. &amp; affini.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e523">
+            Quocirca loco illo
+            Iu<lb ed="#V" n="16" break="no"/>lii, qui can. Contradicimus. 35. q. 3. citatur, ubi
+            <lb ed="#V" n="17"/>exprimitur ius antiquum, non est legendum, ut
+            <lb ed="#V" n="18"/>mendosa impressio apud Sanctum Thomam dist. praesenti
+            <lb ed="#V" n="19"/>arti. 1. quaestiunc. 5. habet, Relictam
+            consangui<lb ed="#V" n="20" break="no"/>neam uxoris suae nullus ducat in uxorem, nam
+            <lb ed="#V" n="21"/>illud ius nouum est, &amp; sernandum, sensus enim
+            <lb ed="#V" n="22"/>est quod nullus maritus mortua sua uxore
+            du<lb ed="#V" n="23" break="no"/>cat consanguineam eiusdem uxoris usque ad quae
+            <lb ed="#V" n="24"/>tum gradum. Sed legendum est, Relictum con
+            <lb ed="#V" n="25"/>sanguinei seu consanguineorumsut ait Gratia
+            <lb ed="#V" n="26"/>nus Juxoris sux, erat enim ius illud, ut
+            mari<lb ed="#V" n="27" break="no"/>tus mortua sua uxore non posset ducere relictam
+            <lb ed="#V" n="28"/>fratris suae uxoris aut aliorum consanguineorum
+            <lb ed="#V" n="29"/>eius. Et similiter can.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e557">
+            Porro duorum. habetur,
+            <lb ed="#V" n="30"/>quod coniu ges duorum consanguineor u m,
+            pu<lb ed="#V" n="31" break="no"/>ta, duorum fratrum aut fratruelium maritis
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="32"/>mortuis non possent successiue eidem postea
+            <lb ed="#V" n="33"/>uiro nubere propter iustitiam publicae
+            hone<lb ed="#V" n="34" break="no"/>statis, quod quidem impedimentum iam
+            subla<lb ed="#V" n="35" break="no"/>tum est, &amp; merito, alioqui si quis duas
+            mulie<lb ed="#V" n="36" break="no"/>res cognosceret, neutra posset eidem nubere,
+            <lb ed="#V" n="37"/>quod est absurdum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e579">
+            Item si consanguinex
+            uxo<lb ed="#V" n="38" break="no"/>ris non efficiuntur affines
+            consanguineorum<lb ed="#V" n="39" break="no"/>mariti, ut dictum est, multo minus illi qui
+            po<lb ed="#V" n="40" break="no"/>stea uxori affinitare coniunguntur,
+            efficientur<lb ed="#V" n="41" break="no"/>affines mariti. Quare canones hic citati iam an
+            <lb ed="#V" n="42"/>tiquati sunt. Igitur secundum ius nouum
+            Con<lb ed="#V" n="43" break="no"/>stantiensis synodi gradus affinitatis ad normam
+            <lb ed="#V" n="44"/>graduum consanguinitatis exigendi sunt.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e597">
+            <lb ed="#V" n="45"/><milestone ed="#V" unit="p" rend="indent"/> Solet autem arbor affinit atis depingi tum
+            <lb ed="#V" n="46"/>trunca, tum nimium confusa. Pingitur autem
+            <lb ed="#V" n="47"/>secundum tenorem cano. Porro de affinitate.
+            <lb ed="#V" n="48"/>35. questione. 5. ubi ait Grogor. Ego &amp; foror
+            <lb ed="#V" n="49"/>uxoris mox in uno &amp; primo gradus scilicet at
+            <lb ed="#V" n="50"/>finitatis lerimus, filius uero eiussnempe,
+            soro<lb ed="#V" n="51" break="no"/>ris uxoris meae lin secundo gradu erit a me,
+            ne<lb ed="#V" n="52" break="no"/>ptis uero in tertio, &amp; proneptis in quarto. At
+            <lb ed="#V" n="53"/>uero non ille solus est primus gradus,
+            quo<lb ed="#V" n="54" break="no"/>niam &amp; parentes &amp; filii uxoris meae attingunt
+            <lb ed="#V" n="55"/>quoque me in primo gradu, idemque arctius
+            <lb ed="#V" n="56"/>quam eius fratres &amp; sorores. Sed quia si isti gratia
+            <lb ed="#V" n="57"/>dus usque ad quartum cum omnibus suis late
+            <lb ed="#V" n="58"/>ribus delineatentur, arbor cresceret
+            opacissi<lb ed="#V" n="59" break="no"/>ma &amp; confusis sima, satis est primum gradum
+            o<lb ed="#V" n="60" break="no"/>culis obiicere, per quem solertissimus quisque
+            a<lb ed="#V" n="61" break="no"/>lias diducendo lineas potest reliquos facile
+            pro<lb ed="#V" n="62" break="no"/>cipere. Esto ergo haec exempli gratia
+            figura<pb ed="#V" n="144-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>VEI hoc in primis cum D. Thoma, hic
+            ad<lb ed="#V" n="2" break="no"/>notandum est, quod gradus affinitatis non
+            distin<lb ed="#V" n="3" break="no"/>guuntur per se, sed ratione consangu ni atis,
+            un<lb ed="#V" n="4" break="no"/>de nascitur. Consanguinitatis enim est, quae p
+            <lb ed="#V" n="5"/>se habet ramos ratione cadetis sanguinis, sed
+            <lb ed="#V" n="6"/>affinitas non nisi ratione eiusdem sanguinis, cui
+            <lb ed="#V" n="7"/>maritus per uxorem coniungitur, aut uice uersa.
+            <lb ed="#V" n="8"/>In hac igitur figura sunt tres circuli dextri
+            <lb ed="#V" n="9"/>maritum circunitantes, scilicet, parentem,
+            filto<lb ed="#V" n="10" break="no"/>rum, &amp; fratrum. Isti erzo primo gradu af finita
+            <lb ed="#V" n="11"/>tis uxorem attingunt, &amp; pariter tres sinistri
+            eo<lb ed="#V" n="12" break="no"/>dem gradu ad maritum pertinent. Itaque quo
+            <lb ed="#V" n="13"/>gradu con sanguinitatis persona distat a
+            mari<lb ed="#V" n="14" break="no"/>to, codem gradu afunitatis distat ab uzore, &amp;
+            <lb ed="#V" n="15"/>uice uersa. Quare si protrahas lineas sursum
+            <lb ed="#V" n="16"/>ad auos, &amp; deorsum ad nepotes, &amp; ad latera ad
+            <lb ed="#V" n="17"/>filios fratrum eiusdem mariti, omnes distant
+            <lb ed="#V" n="18"/>secundo gradu afsinitatis ab uxore. Itemque in
+            <lb ed="#V" n="19"/>uxore contempleris respectu mariti &amp;c.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e683">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum per ea, quae
+            <lb ed="#V" n="21"/>dista suat respondetur, eam quamuis causa
+            prae<lb ed="#V" n="22" break="no"/>stantior sit effectu, nihilomius in aequiuocis
+            <lb ed="#V" n="23"/>id, quod est in enlectu, non eodem modo, sed
+            <lb ed="#V" n="24"/>stantiori est ia causa. Calor enim eminentiori
+            <lb ed="#V" n="25"/>modo est in sole, quam in ipsa terra, quam ille
+            cale<lb ed="#V" n="26" break="no"/>facit. Eodem ergo modo licet uxor copulata
+            ui<lb ed="#V" n="27" break="no"/>ro aflinitate generet suorum
+            cousanguineorunlcum<lb ed="#V" n="28" break="no"/>marito, ipsa tamen non fit ei aflinis, sed quid
+            pro<lb ed="#V" n="29" break="no"/>pinquius, nepe, quodammodo eadem caro,
+            quem<lb ed="#V" n="30" break="no"/>admodum etusdem ad se ipsum non est
+            similitu<lb ed="#V" n="31" break="no"/>do aut aequalitas, sed identitas.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e713">
+            Ad secundum
+            <lb ed="#V" n="32"/>respondetur, quod consanguinei licet interse sint se
+            <lb ed="#V" n="33"/>parati, quia sunt diuersae personae, sunt
+            nihilo<lb ed="#V" n="34" break="no"/>minus quodammodo idem propter unionem
+            san<lb ed="#V" n="35" break="no"/>guinis, &amp; hac ratione uxor copulata marito
+            <lb ed="#V" n="36"/>quodammodo coniugitur illis. Quod fi
+            meta<lb ed="#V" n="37" break="no"/>physice arguas. Illi consanguinet mariti propter
+            <lb ed="#V" n="38"/>eius matrimonin nullatenuns mutati sunt, ergo
+            <lb ed="#V" n="39"/>non acquirunt relatione affinitatis cum illa
+            uxo<lb ed="#V" n="40" break="no"/>re Negatur consequentia. Quemadmodum enim
+            <lb ed="#V" n="41"/>ego fio alii similis dum habitum ille meae
+            reli<lb ed="#V" n="42" break="no"/>gionis induit, licet ego non muter, propterea,
+            <lb ed="#V" n="43"/>quod eandem religionem ego antea fueram propter
+            <lb ed="#V" n="44"/>fessus, eodem modo isti propterea quod eodem
+            <lb ed="#V" n="45"/>sanguine, quo Petrus fuerant geniti, accid t
+            <lb ed="#V" n="46"/>eis ut Petro uxorem ducente, efficiantur
+            uxo<lb ed="#V" n="47" break="no"/>ris affines. Non tamen sequitur, quod
+            consan<lb ed="#V" n="48" break="no"/>guinei unius efficianturaffines consanguineorum
+            <lb ed="#V" n="49"/>alterius, quoniam requiritur unammmediata
+            <lb ed="#V" n="50"/>coniunctio, quam alia consequatur. Vxor uim da
+            <lb ed="#V" n="51"/>proxime unitur marito, fit cum eo una caro, &amp;
+            <lb ed="#V" n="52"/>ideo unitum, consanguineis mariti, sed tamen
+            <lb ed="#V" n="53"/>consanguinei mariti non utuntur immediate
+            <lb ed="#V" n="54"/>eius uxori, nec fiunt una ca o cum illa, &amp; i leo
+            <lb ed="#V" n="55"/>non efficiuntur affines consanguineorum eius.
+            <lb ed="#V" n="56"/>cap. Quod super, de consangut &amp; affinita.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e770">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium denique respondetur prima
+            con<lb ed="#V" n="58" break="no"/>sequentia interempta, nunquam enim
+            assinitas<lb ed="#V" n="59" break="no"/>deletur, quindiu illi, qui eam cont raxerunt,
+            su<lb ed="#V" n="60" break="no"/>perstites fuerint: Relatio etenim illa affinitatis
+            <lb ed="#V" n="61"/>non tundatur in actione transcunte, sicut illa
+            <lb ed="#V" n="62"/>qua est mouentis ad id, quod mouetur, &amp; e
+            con<lb ed="#V" n="63" break="no"/>uerso, sed in eo quod factum est, quod
+            qui<lb ed="#V" n="64" break="no"/>dem semper permanet. Veluti filius in
+            huma<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>nis non dicitur est filius patris, quia nunc actu
+            <lb ed="#V" n="66"/>gignituz, sed quia ab illo genitus est. Eodem,
+            <lb ed="#V" n="67"/>inquam, pacto quia Maria meo nuplit fratri, at
+            <lb ed="#V" n="68"/>finis mea est, quare sicut mortuo fratre
+            nmhi<lb ed="#V" n="69" break="no"/>lominus in me semper manet consanguinitas
+            <lb ed="#V" n="70"/>respectu uxoris eius uiduae. Nam cum atfinitas
+            <lb ed="#V" n="71"/>ut diximus, ex consanguinit ate oriatur,
+            secut<lb ed="#V" n="72" break="no"/>consanguinitas est perpetua uiuente persona,
+            <lb ed="#V" n="73"/>ita x affinitas. Quocirca licet, ut ait
+            Aposto<lb ed="#V" n="74" break="no"/>lus ad Roma 7. mortuo uitouxor foluatur a
+            <lb ed="#V" n="75"/>Lege uiri, non tamen ab affinitate eius
+            consan<lb ed="#V" n="76" break="no"/>guineorum qui sunt superstites. Imo quamuis
+            <lb ed="#V" n="77"/>ipsa moreretur, &amp; postea resurge, et, ut de con
+            <lb ed="#V" n="78"/>fanguinitate diximus, non possemus
+            matrimo<lb ed="#V" n="79" break="no"/>nium trausigere. Nam affinitas ut cum
+            morien<lb ed="#V" n="80" break="no"/>te mortuna fuerat, ita cum resurgente
+            resur<lb ed="#V" n="81" break="no"/>rexit.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b32nus-Dd1e830">
+          <head xml:id="ddsliv-b32nus-Hd1e832">Articulus 2</head>
+          <head xml:id="ddsliv-b32nus-Hd1e834" type="question-title">Utrum affinitas vel aliquod matrimonii impedimentum per sponsalia contrahatur</head>
+          <p xml:id="ddsliv-b32nus-d1e837">
+            <lb ed="#V" n="82"/>ARTICVLVS II.
+            <lb ed="#V" n="83"/>Vtrum affinitas, uel aliquod matrimoni
+            <lb ed="#V" n="84"/>impedimentum per sponsalia contrahatur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e846">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="initial"/> Vaeritur subinde, utrum sicut
+            <lb ed="#V" n="86"/>per matrimonium, ita per
+            spon<lb ed="#V" n="87" break="no"/>salia contrahatur affinitas Er
+            <lb ed="#V" n="88"/>arguitur a parte negatiua. At
+            <lb ed="#V" n="89"/>finitas potius per copulam
+            <lb ed="#V" n="90"/>contrahitur, quam per
+            consen<lb ed="#V" n="91" break="no"/>sum deiponsationis, quia per
+            <lb ed="#V" n="92"/>illam fiunt duo in carne una, sed per
+            fornicarium<lb ed="#V" n="93" break="no"/>concubirum non uidetur affinit a contrahi,
+            er<lb ed="#V" n="94" break="no"/>go necper spon salia. Pi obatur minor, tum quia
+            <lb ed="#V" n="95"/>affinit as est res honelt a quare non debet per
+            <lb ed="#V" n="96"/>turpem amplexum contrahi, tum quod alioqui
+            contra<lb ed="#V" n="97" break="no"/>heretur per fligitium contra naturam commissum,
+            <lb ed="#V" n="98"/>quod cano. Extraordinaria. 35. q. 3. negatur.
+            Se<lb ed="#V" n="99" break="no"/>cundo. Si per sponsalia contraneretur affinitas
+            <lb ed="#V" n="100"/>sequeretur quod per omnia sponsalia
+            contrahe<lb ed="#V" n="101" break="no"/>ret, ni eadem causa eundem semper eftectum pfert
+            <lb ed="#V" n="102"/>non tamen per omnia contrahitur, ut colligitur ex
+            <lb ed="#V" n="103"/>cap. Literas. de desponsatio. impub. ergo per
+            nul<lb ed="#V" n="104" break="no"/>la contrahitur. Tertio. Per matrimonium tatu non
+            <lb ed="#V" n="105"/>consummatum proprie non oritur afunitas, eo
+            que<lb ed="#V" n="106" break="no"/>contuges nisi per copulam non efficiuntur una
+            ca<lb ed="#V" n="107" break="no"/>ro, ergo multo minus contrahitur pro sponialis.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e899">
+            <lb ed="#V" n="108"/>In contrarium est textu Eugenii Papae cap. Inde
+            <lb ed="#V" n="109"/>nis. de sponsalib. ubi ex sponsalibus aliquid at
+            <lb ed="#V" n="110"/>finitati simile contrahi censet, quo matrimonium
+            <lb ed="#V" n="111"/>consangumnea spons impedirus. Tria in prae..
+            <lb ed="#V" n="112"/>senti arti. per tria proposita argumenta insiuna
+            <lb ed="#V" n="113"/>tur ad superiores intelligentiam pertinentia scilicet
+            u<lb ed="#V" n="114" break="no"/>trum affinitas contrahatut pro illicitum concubitum,
+            <lb ed="#V" n="115"/>&amp; per sponsalia, &amp; per matrimonium ratum non
+            con<lb ed="#V" n="116" break="no"/>summatum. Ad quam ideo quae tione tribus.
+            conclu<lb ed="#V" n="117" break="no"/>sionibus respondetur. Per illicitum concubitum,
+            <lb ed="#V" n="118"/>dummodo in uase leg timo copu a consummetur,
+            <lb ed="#V" n="119"/>contrahitur affinit as. Probatur primo naturali
+            <lb ed="#V" n="120"/>ratione. Muri alis quippe coniun sto duos
+            ha<lb ed="#V" n="121" break="no"/>bet, ut supra uisum est, fines, unus qur est pro
+            <lb ed="#V" n="122"/>liu germinatio, ac secundarius alter, qui ad
+            com<lb ed="#V" n="123" break="no"/>munione &amp; consortium otficioru spectat. Et
+            quan<lb ed="#V" n="124" break="no"/>uis secundus non nisi inter coniuges contistat,
+            <lb ed="#V" n="125"/>primus tame in quacunque copula, quae suapte
+            <pb ed="#V" n="145-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>natura genitrix est, reperitur. Hinc ergo
+            argu<lb ed="#V" n="2" break="no"/>mentum hoc colligitur. Matrimonium
+            quate<lb ed="#V" n="3" break="no"/>nus carnis commistio est ad germinandum,
+            affini<lb ed="#V" n="4" break="no"/>tatem parit, in illicito aut concubitu eade est
+            cor<lb ed="#V" n="5" break="no"/>porum commistio, ergo ex illo profertur affinitas.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e957">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Secundo explicatius arguitur. Affinitas ob
+            <lb ed="#V" n="7"/>id ex matrimonio contrahitur, quod duo illic
+            <lb ed="#V" n="8"/>una caro fiunt, iuxta uerbum Gregorti cano.
+            <lb ed="#V" n="9"/>Fraternitatis. 35. q. 10. ubi citans illud, Erunt
+            <lb ed="#V" n="10"/>in carne una, intert. Si una caro fuerint,
+            quo<lb ed="#V" n="11" break="no"/>modo potest aliquis eorum propinquus uni
+            <lb ed="#V" n="12"/>pertinere, nisi pertineat alteri? Hoc minime
+            <lb ed="#V" n="13"/>posse fieri credendum est, led qui adhaeret
+            me<lb ed="#V" n="14" break="no"/>retrici, ut. 1. Cor. 6. ait Paulus anum corpos
+            effi<lb ed="#V" n="15" break="no"/>citur. ubi idem citat testimonium, Erunt duo in
+            <lb ed="#V" n="16"/>carne una, ex Genes. 2. ergo per illicitum concu.
+            <lb ed="#V" n="17"/>bitum contragitur affinitas. Accedit, quod cum
+            <lb ed="#V" n="18"/>per illicitum concubitum etiam fiat
+            genera<lb ed="#V" n="19" break="no"/>tio, si fornicarius contraheret cum matre
+            forni<lb ed="#V" n="20" break="no"/>cariae, idem esset &amp; filius eius, &amp; priuignus,
+            nem<lb ed="#V" n="21" break="no"/>pe, nepos uxoris suae, etsi contraheret cum
+            so<lb ed="#V" n="22" break="no"/>rore fornicariae, idem esset filius &amp;
+            consobri<lb ed="#V" n="23" break="no"/>nus, &amp; sic geniti ex fornicaria &amp; ex legitima
+            <lb ed="#V" n="24"/>uxore necestitudines con sanguinitatis
+            confun<lb ed="#V" n="25" break="no"/>derent. Idem confirmatur ex can. si homo. 35.
+            <lb ed="#V" n="26"/>q. 3. ubi habetur, quod si homo fornicatu, fuerit
+            <lb ed="#V" n="27"/>cum muliere, &amp; frater eius nesciens eandem
+            du<lb ed="#V" n="28" break="no"/>xerit uxorem, ipsa sine spe coniugii maneat.
+            <lb ed="#V" n="29"/>Atque hac de causa in definitione afnnitatis
+            <lb ed="#V" n="30"/>non diximus contrahi duntaxat ex legitima
+            <lb ed="#V" n="31"/>copula coniugali, sed in genere ex quacunque
+            <lb ed="#V" n="32"/>copula, per quam duo fiunt una caro.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1019">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit, nec per oscula, &amp; impudicos
+            ta<lb ed="#V" n="34" break="no"/>ctus, imo nec per solam penetrat ionem, nec per
+            <lb ed="#V" n="35"/>effusionem seminis extra legitimum uas
+            affi<lb ed="#V" n="36" break="no"/>nitatem exurgere, quia per nullum illorum fiunt
+            <lb ed="#V" n="37"/>quo in carne una, quousque seminatio in
+            legiti<lb ed="#V" n="38" break="no"/>mo uase fiat. Neq obstat capi. cit atum
+            Iuue<lb ed="#V" n="39" break="no"/>nis, de sponsalib. cuius casus est, quod licet iuuenis
+            <lb ed="#V" n="40"/>puellam nondum septennem uitiare tentaret, nec
+            <lb ed="#V" n="41"/>tamen complere potuisset, nihilominus
+            aftinita<lb ed="#V" n="42" break="no"/>tem contraxit, ne posset eius consobrinam
+            duce<lb ed="#V" n="43" break="no"/>re, quoniam illa affinitas non fuit contracta
+            pro<lb ed="#V" n="44" break="no"/>pter illos impudicos tactus, sed quia illam sibi
+            <lb ed="#V" n="45"/>"desponsauerat. Quapropter neque per
+            nefa<lb ed="#V" n="46" break="no"/>riam seminationem contra naturam, ut ait
+            Vr<lb ed="#V" n="47" break="no"/>banus Papa can. Extraordinaria. 35. q. 3. ubi
+            <lb ed="#V" n="48"/>mendosa est litera, quae habet, Extraordinaria
+            <lb ed="#V" n="49"/>pollutio non nisi in naturalibus admissa &amp;c. sed
+            <lb ed="#V" n="50"/>expuncta priori negatione legendum est,
+            Ex<lb ed="#V" n="51" break="no"/>traot dinaria pollutio nisi in naturalibus
+            ad<lb ed="#V" n="52" break="no"/>misla non uidetur matrimonium impedire.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1066">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Quod si redarguas E u smodi nefanda
+            polln<lb ed="#V" n="54" break="no"/>cio ius facit innocenti coniugi petendi diuortium
+            <lb ed="#V" n="55"/>ut dist. 36. praedixmmus, ergo pari ratione
+            suffi<lb ed="#V" n="56" break="no"/>cit ad contrahendam affinit atem. Negatur
+            con<lb ed="#V" n="57" break="no"/>sequentia, quoniam per illam coniux trangit
+            fi<lb ed="#V" n="58" break="no"/>dem, quam coniugi debet, quia diuidit corpus
+            <lb ed="#V" n="59"/>suum in duo. Sed tamen non proprie illa fit una
+            <lb ed="#V" n="60"/>caro cum altero ad sensum illius uerbi, Erunt
+            <lb ed="#V" n="61"/>duo in carne una, scilicet, ad generan dum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1089">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Quod si obiicias textum in ca. Fraternitat i.
+            <lb ed="#V" n="63"/>deo, qui cogno. consang. uxo. ubi ille, qui
+            ex<lb ed="#V" n="64" break="no"/>traordinaria pollutione quandam
+            deturpaue<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>rat, prohibitus est cum eiusdem puellae sorore
+            <lb ed="#V" n="66"/>contrahere. Respondetur illud diuortium non
+            <lb ed="#V" n="67"/>esse factum propter affinitatem ratione
+            pollutio<lb ed="#V" n="68" break="no"/>nis, sed propter publicae honestatis iustitiam,
+            <lb ed="#V" n="69"/>quia cum eadem puella sponsalia pepigerat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1111">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> Aliter tamen arguitur. Affinitas, ut
+            diceba<lb ed="#V" n="71" break="no"/>mus, est propinquitas personarum ex carnali
+            <lb ed="#V" n="72"/>copula proueniens, omni carens parentela, si
+            <lb ed="#V" n="73"/>autem per illicitum concubitum
+            contrahere<lb ed="#V" n="74" break="no"/>tur, non omni affinitati haec definitio
+            conue<lb ed="#V" n="75" break="no"/>niret, ut pote si quis cum sorore uel alia sua com
+            <lb ed="#V" n="76"/>sanguinea incestum committeret, tunc enim
+            fie<lb ed="#V" n="77" break="no"/>ret affinis eisdem, quibus erat consanguineus,
+            <lb ed="#V" n="78"/>quae ideo affinitas non careret parentella.
+            Re<lb ed="#V" n="79" break="no"/>spondetur, quod cum parentela a parentibus
+            <lb ed="#V" n="80"/>proprie dicatur, uoluerunt Doctores puram
+            <lb ed="#V" n="81"/>&amp; nudam atfinitatem per hoc definire, quod
+            <lb ed="#V" n="82"/>non esset admixta consanguinitati.
+            Nihilomi<lb ed="#V" n="83" break="no"/>nus nihil uetat ambos respectus eidem
+            conueni<lb ed="#V" n="84" break="no"/>re posse. Imo non modo per incestum, uerum
+            <lb ed="#V" n="85"/>&amp; per legitimum matrimonium, ut si qui mihi
+            <lb ed="#V" n="86"/>ex parte mei patris consanguineus est,
+            consan<lb ed="#V" n="87" break="no"/>guineam meam ex parte meae matris duceret,
+            <lb ed="#V" n="88"/>quae illi non erat cousanguinea. Tunc enim meus
+            <lb ed="#V" n="89"/>consanguineus fit ex alia parte meus affinis.
+            Sa<lb ed="#V" n="90" break="no"/>tis ergo est, ut affinitas, quantum est de sua p
+            <lb ed="#V" n="91"/>pria ratione, sit carens parentela. Ex quo fit, quod
+            <lb ed="#V" n="92"/>si aliqui duo ex una parte consanguinei sunt,
+            <lb ed="#V" n="93"/>&amp; ex altera affines, super utrumque
+            impedimen<lb ed="#V" n="94" break="no"/>tum debeat Pontificia dispensatio obtineri
+            an<lb ed="#V" n="95" break="no"/>tequam coniugio copulentur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1171">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> Vnde ad primum argumentum
+            responde<lb ed="#V" n="97" break="no"/>tur, quod quamuis afnnitas res sit honesta,
+            nihilo<lb ed="#V" n="98" break="no"/>minus ex turpi congressu contrahitur, non
+            quate<lb ed="#V" n="99" break="no"/>nus turpitudinem habet, qua a matrimonio
+            dif<lb ed="#V" n="100" break="no"/>fert, sed quatenus cum matrimonio hoc
+            ha<lb ed="#V" n="101" break="no"/>bet naturale commune, quod per ipsum fit
+            <lb ed="#V" n="102"/>duorum una caro. Ad aliud uero membrum
+            <lb ed="#V" n="103"/>de nefanda copula iam dictum est, non esse
+            afti<lb ed="#V" n="104" break="no"/>nit atis causam.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1195">
+            <lb ed="#V" n="105"/>Secunda conclusio. Per sponsalia
+            impedimen<lb ed="#V" n="106" break="no"/>tum contrahitur, quod matrimonium tum
+            impe<lb ed="#V" n="107" break="no"/>dit, tum subinde dirimit, quod licet proprie
+            <lb ed="#V" n="108"/>non sit affinitas, est tamen quippiam ei smmile
+            <lb ed="#V" n="109"/>nempe, publica honestas. Decre u est
+            Alexan<lb ed="#V" n="110" break="no"/>dri tertii cap. Ad audientiam. Et cap. Iuueuis.
+            <lb ed="#V" n="111"/>de sponsalib. Et cap. unico. eod tit. lib. 6. Et ca.
+            <lb ed="#V" n="112"/>Discretionem. de eo qui cogno. cnnsang. uxor.
+            <lb ed="#V" n="113"/>Quod autem illa non sit proprie affinitas,
+            p<lb ed="#V" n="114" break="no"/>batur, nam cum sponsalia non consummata
+            <lb ed="#V" n="115"/>perfectam non obtineant matrimonii
+            ratio<lb ed="#V" n="116" break="no"/>nem, sed quandam inchoationem ac
+            praepa<lb ed="#V" n="117" break="no"/>rationem, consequens fit, ut nec proprie
+            affinita<lb ed="#V" n="118" break="no"/>tem ingenerent, sed quidpiam aliquantulo
+            mi<lb ed="#V" n="119" break="no"/>nus. Vnde publicae honeit atis iustitia est
+            pro<lb ed="#V" n="120" break="no"/>pinquitas ex sponsalibus prouentens, robur
+            <lb ed="#V" n="121"/>trahens ab ecclesiae institutione propter eius
+            <lb ed="#V" n="122"/>honestatem. Consequitur ergo ut citra
+            co<lb ed="#V" n="123" break="no"/>pulam caroalem contrahatur, nam si copula
+            <lb ed="#V" n="124"/>superueniat cum mariaali affectu, in
+            affinita<lb ed="#V" n="125" break="no"/>tem transit. Quod si contra conclusionem
+            <lb ed="#V" n="126"/>obiicias. Sponsalia non faciunt perpetuum
+            uincu<lb ed="#V" n="127" break="no"/>lum, nam genere suo multis modis dirimuntur
+            <lb ed="#V" n="128"/>neque faciunt obligationem cohabitandi, neq
+            <pb ed="#V" n="145-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>facultatem mutuam corporum, ergo nullum
+            im<lb ed="#V" n="2" break="no"/>pedimentum matrimonu secum adferunt.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1258">
+            Ne<lb ed="#V" n="3" break="no"/>gatur consequentia, quoniam sponsalia
+            nul<lb ed="#V" n="4" break="no"/>Ium adferunt impedimentum ex se ratione
+            no<lb ed="#V" n="5" break="no"/>di, quem in se habent, sed ratione uinculi
+            ma<lb ed="#V" n="6" break="no"/>trimonii, ad quod ordinantur &amp; referuntur, &amp;
+            <lb ed="#V" n="7"/>ideo sicut matrimonium est perpetuum
+            uincu<lb ed="#V" n="8" break="no"/>Ium, ita &amp; publica honestas, quae ex sponsalibus
+            <lb ed="#V" n="9"/>contrahitur, est
+            perpetua<lb ed="#V" n="10" break="no"/>Emergit hinc autem dubium, utum ex
+            quo<lb ed="#V" n="11" break="no"/>cunque sponsaliorum genere,
+            quomodocun<lb ed="#V" n="12" break="no"/>que illa componatur, publica honestas
+            oria<lb ed="#V" n="13" break="no"/>tur. Sanct. Thom. quaestiuncula praesenti ad 3.
+            <lb ed="#V" n="14"/>argum. respondet, quod omnia impedimenta,
+            <lb ed="#V" n="15"/>quae faciunt sponsalia non esse sponsalia, non
+            <lb ed="#V" n="16"/>permittunt ex pactione nupriarum aftinitate
+            <lb ed="#V" n="17"/>fieri.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1293">
+            Vnde siue habens defectum aetatis, siue
+            <lb ed="#V" n="18"/>uotum solenne continentiae, aut aliquod
+            hu<lb ed="#V" n="19" break="no"/>iusmodi impedimentum, sponsalia de facto
+            con<lb ed="#V" n="20" break="no"/>trahat, ex hoc non sequitur ulla publica
+            hone<lb ed="#V" n="21" break="no"/>stas, quia nec sponsalia ulla sunt, nec aliquis
+            af<lb ed="#V" n="22" break="no"/>finitatis modus Et idem ait Ricardus, &amp;
+            anti<lb ed="#V" n="23" break="no"/>qui omnes. Syluest. uerb. Matrimonium. 8.
+            quae<lb ed="#V" n="24" break="no"/>stio. 14. dicit S. Thomam fuisse secundum
+            ra<lb ed="#V" n="25" break="no"/>tionem naturalem locutum, quɇ docet, ut
+            <lb ed="#V" n="26"/>quod nihil est, nihil efficiat, &amp; secundum
+            anti<lb ed="#V" n="27" break="no"/>quas expositiones canonum. Nihilominus post
+            <lb ed="#V" n="28"/>secula Sanct. Thomae Bonifacius. 8. capit.
+            uni<lb ed="#V" n="29" break="no"/>co. de spontalib. in 6 decreuit. quod quocunque
+            <lb ed="#V" n="30"/>uitientur impedimento sponsalia siue
+            consan<lb ed="#V" n="31" break="no"/>guinitatis, siue atfinitatis, frigiditatis,
+            religio<lb ed="#V" n="32" break="no"/>nis, aut alia quamuis ratione sint nulla,
+            commo<lb ed="#V" n="33" break="no"/>do non sint nulla ex defectu consensus, oritur
+            <lb ed="#V" n="34"/>efficax impedimentum iustitiae publicae
+            ho<lb ed="#V" n="35" break="no"/>nestatis ad impediendum &amp; dirimendum
+            sub<lb ed="#V" n="36" break="no"/>sequentia sponsalia &amp; matrimonia, non
+            au<lb ed="#V" n="37" break="no"/>tem praecedentia. Sed profecto nequeo satis
+            <lb ed="#V" n="38"/>D. Thomam Ricardum &amp; alios intelligere, nam
+            <lb ed="#V" n="39"/>idem Alex ander tertius, quem ipsi longe
+            anti<lb ed="#V" n="40" break="no"/>quiorem ipsis citant, cap. Ad audientiam, de
+            <lb ed="#V" n="41"/>sponsalibus id ipsum decernit, quod postea
+            Bo<lb ed="#V" n="42" break="no"/>nifacius, sane ubi casus refertur, quod cum
+            qui<lb ed="#V" n="43" break="no"/>dam cum puella sponsalia contraxisset, inter
+            <lb ed="#V" n="44"/>quos impedimentum consanguinitates fuisset
+            <lb ed="#V" n="45"/>postea repettum ex parte patris sponsae,
+            fra<lb ed="#V" n="46" break="no"/>ter eius ex altera matre matrimonium cum
+            <lb ed="#V" n="47"/>eadem contrahere tentauit, &amp; non fuit
+            per<lb ed="#V" n="48" break="no"/>missus. Causa uero huius Pontificiae
+            sanctio<lb ed="#V" n="49" break="no"/>nis, ut sponsalia, (quae iure ipso nulla sunt,
+            im<lb ed="#V" n="50" break="no"/>pedimentum alteri matrimonio cum prioris
+            <lb ed="#V" n="51"/>tonsanguineo obiiciant, non aliam adferre
+            pos<lb ed="#V" n="52" break="no"/>sumus, quam quod consulta fuerit caucio ad
+            <lb ed="#V" n="53"/>obuiandum fraudibus, &amp; ad propellendam
+            ini<lb ed="#V" n="54" break="no"/>quitatem eorum, qui contra impedimenta
+            iu<lb ed="#V" n="55" break="no"/>ris sponsalia contexere nituntur, scientes, enim
+            <lb ed="#V" n="56"/>illa publica honestatem contrahi, cauebunt
+            <lb ed="#V" n="57"/>illa tentare. Consulto tamen Bonifacius ait,
+            <lb ed="#V" n="58"/>si sponsalia sint pura &amp; certa. Pura enim sunt,
+            <lb ed="#V" n="59"/>quae sine conditione absoluta contrahuntur,
+            <lb ed="#V" n="60"/>nam si contrahantur sub conditione, &amp; antequam
+            <lb ed="#V" n="61"/>adimpleatur, alter illorum cum alterius
+            consan<lb ed="#V" n="62" break="no"/>guinea contraxerit, secundum matrimoniun
+            <lb ed="#V" n="63"/>tenet, ut eod. cap. sancitur, quoniam cum conditio
+            <lb ed="#V" n="64"/>non fuerit adimpleta, locum non habuit publica
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>honestas, dummodo conditio non fit impos si
+            <lb ed="#V" n="66"/>bilis aut turpis, aut illarum, quae habentur pro
+            <lb ed="#V" n="67"/>non adiectis, sed sit honesta, quae faciat
+            sponsa<lb ed="#V" n="68" break="no"/>Iia esse infuturum pendentia, nam tunc
+            quous<lb ed="#V" n="69" break="no"/>que conditio sit impleta, sponsalia non sunt
+            fir<lb ed="#V" n="70" break="no"/>ma, atque adeo nec oritur publica honestas.
+            Cer<lb ed="#V" n="71" break="no"/>ta uero sunt, quae cum certa persona, nempe, cum
+            <lb ed="#V" n="72"/>Maria uel Ioanna contrahuntur, nam si quis in
+            <lb ed="#V" n="73"/>genere sponsalia contrahat cum aliqua filia
+            Pe<lb ed="#V" n="74" break="no"/>tri, certe illa non sunt efficacia ad concinnandam
+            <lb ed="#V" n="75"/>publicam honestatem.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1423">
+            Item requiritur, quod
+            de<lb ed="#V" n="76" break="no"/>fectus non sit ex parte consensus, nempe, quia
+            <lb ed="#V" n="77"/>defuit rationis usus, cuius casus habetur. c. I. i
+            <lb ed="#V" n="78"/>teras, de desponsa. impub. nam cum quidam
+            perfe<lb ed="#V" n="79" break="no"/>cae aetatis puellulam in cunabulis sibi
+            despon<lb ed="#V" n="80" break="no"/>sasset, postmodum contraxit cum puellae
+            ma<lb ed="#V" n="81" break="no"/>tre, &amp; matrimonium pronunciatum est
+            uali<lb ed="#V" n="82" break="no"/>dum propter defectum usus rationis in
+            puel<lb ed="#V" n="83" break="no"/>la Neque obstat cap. Iuuenis, de sponsalib. cit a
+            <lb ed="#V" n="84"/>tum, nam illa puel la iam proxime
+            septennium<lb ed="#V" n="85" break="no"/>attigerat, &amp; ideo prae sumpta est usum
+            habuis<lb ed="#V" n="86" break="no"/>se rationis. Alioqui sponsalia contracta ante se
+            <lb ed="#V" n="87"/>ptennium ex defectu consensus non pariunt
+            pu<lb ed="#V" n="88" break="no"/>blicam honestatem. Imo neque si contrahantur
+            <lb ed="#V" n="89"/>per parentes ante septennium filiorum, nisi
+            spon<lb ed="#V" n="90" break="no"/>si post septennium consentiant, uel scientes non
+            <lb ed="#V" n="91"/>contradicant. Et idem est si defectus consensus
+            <lb ed="#V" n="92"/>fuerit uel per errorem habitus, uel per metum
+            <lb ed="#V" n="93"/>cadentem in constantem uirum extortus.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1465">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Vbi tamen sponsalia fuerint pura &amp; certa
+            <lb ed="#V" n="95"/>liberoque consensu firmata puellae, quae cum
+            sa<lb ed="#V" n="96" break="no"/>cerdote uel monacho, uel frigido uel alias
+            im<lb ed="#V" n="97" break="no"/>pedito illa contraxerit, non potest cum
+            consan<lb ed="#V" n="98" break="no"/>guineo illius intra quartum gradum sine
+            dispen<lb ed="#V" n="99" break="no"/>satione contrahere. Aliud uero ait loco
+            cita<lb ed="#V" n="100" break="no"/>to S. Thom. uidelicet, quod si quis re uera frigidus
+            <lb ed="#V" n="101"/>uel maleficiatus in tenella aetate antequam
+            defe<lb ed="#V" n="102" break="no"/>ctus per experientiam explorari posset, post se
+            <lb ed="#V" n="103"/>ptennium tamen uel prope cum adulta spem
+            salia<lb ed="#V" n="104" break="no"/>contrahat, iure sunt legitima, quia tunc
+            inco<lb ed="#V" n="105" break="no"/>gnitus defectus spon salia non impediebat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1495">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc sulutum restat argumentum
+            se<lb ed="#V" n="107" break="no"/>cundum. Explicitum enim est quaenam
+            sponsa<lb ed="#V" n="108" break="no"/>lia pariant honestatem, quɇ uero minime.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1506">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Sequitur tandem de matrimonio rato non
+            <lb ed="#V" n="110"/>consummato, de quo tertia subtexitur conc lu
+            <lb ed="#V" n="111"/>sio. Per matrimonium ratum non
+            consumma<lb ed="#V" n="112" break="no"/>tum contrahitur impedimentum, quod matri.
+            <lb ed="#V" n="113"/>monium contrahendum impedit, &amp; contractum
+            <lb ed="#V" n="114"/>dirimit. Conclusio notis sima est, tum quia illud
+            <lb ed="#V" n="115"/>est uerum &amp; legitimum matrimonium, tum &amp;
+            <lb ed="#V" n="116"/>si ex sponsalibus tale oritur inpedimentum,
+            <lb ed="#V" n="117"/>multo efficacius ex matrimonio rato per
+            uer<lb ed="#V" n="118" break="no"/>ba de praesenti pullulabit. Dubium tamen est,
+            <lb ed="#V" n="119"/>an tale impedimentum sit affinitas, an uero
+            pu<lb ed="#V" n="120" break="no"/>blica honestas. Nam D. Tho. impraesentiarum
+            <lb ed="#V" n="121"/>ait, esse affinitatem, Scotus uero hic, cui
+            Palu<lb ed="#V" n="122" break="no"/>danus adnuere uidetur, &amp; Panor. c. Sponsam.
+            <lb ed="#V" n="123"/>de sponsalibus. &amp; iuris canonici pfessores aiunt
+            <lb ed="#V" n="124"/>esse publicam honestatem. Et possunt se illa
+            ra<lb ed="#V" n="125" break="no"/>tione tueri, quam tertio loco in capite
+            propo<lb ed="#V" n="126" break="no"/>suimus, quod affinitas non uidetur contrahi nisi per
+            <lb ed="#V" n="127"/>carnalem commistionem, qua coniuges una
+            ca<lb ed="#V" n="128" break="no"/>ro fiunt. Ad hoc tamen primum responde
+            <pb ed="#V" n="146-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tur, quaestionem non esse de re, sed de nomine:
+            <lb ed="#V" n="2"/>nam de re nemo dubitat, quin per
+            matrimo<lb ed="#V" n="3" break="no"/>nium ratum efficacius impedimentum contra
+            <lb ed="#V" n="4"/>hatur, quam per sponsalia: quaestio autem de
+            <lb ed="#V" n="5"/>nomine minimi momenti est. Sed nihulominus
+            <lb ed="#V" n="6"/>D. Tho. uidetur ad re uicinius loquimnam
+            cer<lb ed="#V" n="7" break="no"/>tum est, per matrimonium ratum maius
+            uin<lb ed="#V" n="8" break="no"/>culum contrahi, imo alterius generis, quam per
+            <lb ed="#V" n="9"/>sponsalia, cum sponsalia non nisi in uirtute
+            <lb ed="#V" n="10"/>mattimonu impedimentum germinent: &amp; id
+            <lb ed="#V" n="11"/>quod ratum est, uerum matrimonium existat:
+            <lb ed="#V" n="12"/>cum ergo inter publicam honestatem &amp;
+            afli<lb ed="#V" n="13" break="no"/>nit atem nullum intersit medium, colligitur ut
+            <lb ed="#V" n="14"/>impedimentum, quod fit per matrimonium
+            <lb ed="#V" n="15"/>ratum, nomen atfinitatis obtineat. Et ideo
+            be<lb ed="#V" n="16" break="no"/>ne ait Sanctus Thomas quod affinitas uon solum ratione
+            car<lb ed="#V" n="17" break="no"/>nalis copulae in actu contrahatur, sed etiam
+            se<lb ed="#V" n="18" break="no"/>cundum societatem coniugalem, quae naturali
+            <lb ed="#V" n="19"/>eodemque perpetuo uinculo perficitur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1598">
+            <lb ed="#V" n="20"/><milestone ed="#V" unit="p" rend="indent"/> Vnde ad argumentum in contrarium
+            respon<lb ed="#V" n="21" break="no"/>detur, quod quamuis per copulam carnale fiant
+            <lb ed="#V" n="22"/>coniuges una caro, nihilominus quia in
+            matri<lb ed="#V" n="23" break="no"/>monio rato traditur facultas corporum ad
+            ean<lb ed="#V" n="24" break="no"/>dem copulam, per illud dicitur etiam fieri una
+            <lb ed="#V" n="25"/>caro. Syluest. uerb. Matrimo. 8. quaest. 14. ait, quod
+            <lb ed="#V" n="26"/>dicatur affinitas inchoatiue. Sed qu de re inter
+            <lb ed="#V" n="27"/>nos conuenit, parui refert quomodo loquamur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b32nus-Dd1e1621">
+          <head xml:id="ddsliv-b32nus-Hd1e1623">Articulus 3</head>
+          <head xml:id="ddsliv-b32nus-Hd1e1625" type="question-title">Utrum affinitas matrimonium impediat</head>
+          <p xml:id="ddsliv-b32nus-d1e1628">
+            <lb ed="#V" n="28"/>ARTICVLVS. III.
+            <lb ed="#V" n="29"/>Vtrum asfinitas matrimonium
+            im<lb ed="#V" n="30" break="no"/>pediat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1637">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="initial"/> aquitur de affinitatis effectu,
+            <lb ed="#V" n="32"/>utrum. f. matrimonium
+            impe<lb ed="#V" n="33" break="no"/>diat, &amp; arguitur a parte
+            nega<lb ed="#V" n="34" break="no"/>tiua. Effectus rei non uidetur
+            <lb ed="#V" n="35"/>esse causa impedimenti eius:
+            <lb ed="#V" n="36"/>affinitas autem contrabitur
+            <lb ed="#V" n="37"/>ex matrimonio: ergo illud non
+            <lb ed="#V" n="38"/>impedit. Secundo. Ille qui mulierem per
+            car<lb ed="#V" n="39" break="no"/>nem cognoscit, immediattus ad illam attinet,
+            <lb ed="#V" n="40"/>quam etus consanguinei, qui non nisi ratione
+            il<lb ed="#V" n="41" break="no"/>lius efficiuntur mulieris propinqui: sed qui cum
+            <lb ed="#V" n="42"/>muliere fornicatur, potest cum illa deinceps
+            con<lb ed="#V" n="43" break="no"/>trahere: ergo affinitas matrimonio nihil
+            ob<lb ed="#V" n="44" break="no"/>stat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1671">
+            In contrarium autem est decretum Iulii
+            <lb ed="#V" n="45"/>Papae can. Aequaliter. 35. quaest. 3. ubi ait,
+            Ae<lb ed="#V" n="46" break="no"/>qualiter uir coniungatur consanguineis
+            pro<lb ed="#V" n="47" break="no"/>priis &amp; consanguineis uxoris sux.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1681">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestione duabus conclusionibus respou
+            <lb ed="#V" n="49"/>detur. Prima. Omnis affmitas usque ad quartum
+            <lb ed="#V" n="50"/>gradum impedimentum est matrimonium
+            con<lb ed="#V" n="51" break="no"/>trahendum impediens, &amp; contractum dirimens.
+            <lb ed="#V" n="52"/>Decretum est cano. citati. 35 quaest. 3. cum aliis
+            <lb ed="#V" n="53"/>ei ibidem multis adhaerentibus: scilicet, can. Et
+            <lb ed="#V" n="54"/>hoc &amp; Sane. &amp; Si uir. &amp; cano.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1700">
+            Porro. de affinit
+            a<lb ed="#V" n="55" break="no"/>te. eadem causa quaest. 5. &amp; can. Fraternitatis.
+            <lb ed="#V" n="56"/>quaest. 10 Et cap Discretionem. de eo qui cogn.
+            <lb ed="#V" n="57"/>tonsang. uxo. suae. Idemque ut supra expositum
+            <lb ed="#V" n="58"/>est, de iustitia publicae honestatis asserendum.
+            <lb ed="#V" n="59"/>Et quemadmodum superiori distinctione de
+            con<lb ed="#V" n="60" break="no"/>sanguinitate diximus, id ipsum d affinitate
+            sen<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>tiendum, nempe, quod antiquitus usque ad septimum
+            <lb ed="#V" n="62"/>gradum interdictum matrimonti proferebatur,
+            <lb ed="#V" n="63"/>iam uero post concilium Lateranense non ultra
+            <lb ed="#V" n="64"/>quartum protenditur, cuius uerba sunt in cap.
+            <lb ed="#V" n="65"/>Non debet. de consangui. &amp; affinita Prohibitio
+            <lb ed="#V" n="66"/>copulae coniugalis quartum consanguinitatis
+            <lb ed="#V" n="67"/>&amp; affinitatis gradum de caetero non excedat.
+            <lb ed="#V" n="68"/>Meminisseque subinde oportet eius, quod art i.
+            <lb ed="#V" n="69"/>1. diximus, uidelicet, secundum &amp; tertium
+            affini<lb ed="#V" n="70" break="no"/>tatis genus iam esse abolita, quorum unum
+            al<lb ed="#V" n="71" break="no"/>terum partiebat. Quare iam solum primum
+            du<lb ed="#V" n="72" break="no"/>ra, ut non nisi uxori consangumei mariti fiant
+            <lb ed="#V" n="73"/>afhnes, quod consanguinei uxoris soli marito.
+            <lb ed="#V" n="74"/>Quapropter quatuor illic canones, Si cuius.
+            <lb ed="#V" n="75"/>&amp; tres sequentes, Si qua mulier. 35. quaest. 10.
+            <lb ed="#V" n="76"/>iam non sunt in usu, quibus cauebatut, ne si
+            de<lb ed="#V" n="77" break="no"/>functo marito uxor ex altero sobole
+            suscepe<lb ed="#V" n="78" break="no"/>rit, liceret consanguineis prioris mariti cum
+            il<lb ed="#V" n="79" break="no"/>la sobole secundi matrimonio sociari. Imo
+            ue<lb ed="#V" n="80" break="no"/>ro possunt tratres prioris mariti cum filiis
+            uxo<lb ed="#V" n="81" break="no"/>ris ex altero marito coniugari. Sed si prior
+            ma<lb ed="#V" n="82" break="no"/>ritus resurgeret, ille non posset.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1764">
+            <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum respondetur, quod
+            <lb ed="#V" n="84"/>affinitas non impedit matrimonium, ex quo
+            con<lb ed="#V" n="85" break="no"/>trahitur, sed alia deinceps propter illas
+            ratio<lb ed="#V" n="86" break="no"/>nes, quae in con sanguinitate adduximus, &amp; po
+            <lb ed="#V" n="87"/>tis simum ad ampliandam amicitiam. Et quia
+            <lb ed="#V" n="88"/>cum coniux effciatur una caro cum altero,
+            quo<lb ed="#V" n="89" break="no"/>dammodo efficitur cum eius consangumeis.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1783">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Aliud uero sophisma est, nam qui
+            carnali<lb ed="#V" n="91" break="no"/>ter mulierem cognoscit, neque efficitur eius
+            con<lb ed="#V" n="92" break="no"/>sanguineus neque affinis, sed una caro, quae non
+            <lb ed="#V" n="93"/>impedit uinculum, imo illud facit.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1795">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Potissimum autem dubium huius articuli
+            <lb ed="#V" n="95"/>est simile illi, quod de consanguinitate
+            dispu<lb ed="#V" n="96" break="no"/>tauimus, utrum aliquis affinit atis gradus iure
+            <lb ed="#V" n="97"/>naturae sic matrimonium impediat &amp; dirimat,
+            <lb ed="#V" n="98"/>ut neque in lege naturae fuerit ualidum, neque
+            <lb ed="#V" n="99"/>modo per Papam possit super eo dispensari.
+            <lb ed="#V" n="100"/>Et totum ambiguitacis pondus in primum
+            gratia<lb ed="#V" n="101" break="no"/>dum incumbit, nam de secundo &amp; duobus
+            se<lb ed="#V" n="102" break="no"/>quentibus Ienocentius cap. Gaudemus de
+            di<lb ed="#V" n="103" break="no"/>uortuis. respondere uidetur, non eo rigore
+            es<lb ed="#V" n="104" break="no"/>se prohibitos iure naturae, quin in er infideles
+            <lb ed="#V" n="105"/>in eisdem gradibus inita connubia sint solida
+            <lb ed="#V" n="106"/>&amp; ualida. Primus autem affinitatis gradus
+            <lb ed="#V" n="107"/>instar pumi gradus consanguini-atis, imo
+            ra<lb ed="#V" n="108" break="no"/>tione prorsus ipsius constituitur. Est ergo in
+            <lb ed="#V" n="109"/>duplict specie, scilicet, secundum lineam rectam
+            <lb ed="#V" n="110"/>&amp; secundum latetalem. In linea recta
+            ascen<lb ed="#V" n="111" break="no"/>dentium est, si quis matrem &amp; post hliam
+            du<lb ed="#V" n="112" break="no"/>cat, aut si maritus matris ea mortua ducat pri
+            <lb ed="#V" n="113"/>uignam, aut si gener socrum. Aut ti una nubat
+            <lb ed="#V" n="114"/>patri &amp; filio, ut si nouerca nubat priuigno aut
+            <lb ed="#V" n="115"/>si nutus focero. In alia laterali specie primus
+            <lb ed="#V" n="116"/>gradus est, si quis duas successiue ducat
+            uxo<lb ed="#V" n="117" break="no"/>res, aut si una duobus fratribus nubat. Et ex
+            <lb ed="#V" n="118"/>his speciebus etficacior est illa, quae est in linea
+            <lb ed="#V" n="119"/>ascendentium, nam sicut in consanguinitate ar
+            <lb ed="#V" n="120"/>ctior est nexus inter patrem &amp; tiliam, quam
+            in<lb ed="#V" n="121" break="no"/>ter duos fratres, licet ambo sint primus
+            gratia<lb ed="#V" n="122" break="no"/>dus, ira in affinitate. Quae e tu pius esset matri
+            <lb ed="#V" n="123"/>montum si quis matrem &amp; filiam duceret
+            qua<lb ed="#V" n="124" break="no"/>si duas forores fibi copularet.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1866">
+            <pb ed="#V" n="146-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Disputemus ergo prius id, quod minus prae
+            <lb ed="#V" n="2"/>se fert dthonestatis: nempe, in laterali. Et
+            qui<lb ed="#V" n="3" break="no"/>dem casus uterque iam usu uenit in Hispania.
+            <lb ed="#V" n="4"/>Nam Rex Portugalliae Emanuel per
+            dispenta<lb ed="#V" n="5" break="no"/>tionem Alexandri sexti, duas subinde sorores
+            <lb ed="#V" n="6"/>matrimonio sibi coniunxit hlias
+            Catholico<lb ed="#V" n="7" break="no"/>rum Regum Hispaniae Ferdinandi &amp; Elisabeth.
+            <lb ed="#V" n="8"/>Et deinde serenis sima Catherina eorundem
+            Re<lb ed="#V" n="9" break="no"/>gum filia, quae Regi arcturo Angliae fuerat per
+            <lb ed="#V" n="10"/>uerba de praesenti desponsata, eodem absque
+            <lb ed="#V" n="11"/>liberis defuncto per dispensationem Iulii
+            se<lb ed="#V" n="12" break="no"/>cundi nupsit leuiro: scilicet, mariti fratri
+            Hen<lb ed="#V" n="13" break="no"/>rico octauo, ex quo Mariam genuit.
+            Postmo<lb ed="#V" n="14" break="no"/>dum uero idem Henricus occasionem ex quo
+            <lb ed="#V" n="15"/>dam negotio arripiens, quod ei non ex uoto
+            <lb ed="#V" n="16"/>successerat, ardentissima correptus cupidine
+            gi<lb ed="#V" n="17" break="no"/>gnendi masculinam prolem, causari coepit, non
+            <lb ed="#V" n="18"/>potuisse summum Pontificem super
+            matrimo<lb ed="#V" n="19" break="no"/>nium eius cum fratria dispensare, atque adeo
+            <lb ed="#V" n="20"/>posse aliam optare uxorem. Quae quidem
+            con<lb ed="#V" n="21" break="no"/>cepta opinio monstruo sam illam malorum
+            Hy<lb ed="#V" n="22" break="no"/>dram peperit, quae Angliam haeresum clade,
+            p<lb ed="#V" n="23" break="no"/>strauit.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1925">
+            <lb ed="#V" n="24"/><milestone ed="#V" unit="p" rend="indent"/> Fautores autem illius opinionis primum ai
+            <lb ed="#V" n="25"/>fundamentum ex Leuit. 18. subiiciebant, ubi
+            <lb ed="#V" n="26"/>legitur, Turpitudinem uxoris fratris tui non
+            <lb ed="#V" n="27"/>reuelabis, quia turpitudo fratris tui est, ubi
+            <lb ed="#V" n="28"/>idem gradus prohibetur. Quare Palud. distin.
+            <lb ed="#V" n="29"/>praesenti quaestio. 1. tenet, quod super hoc gradu
+            <lb ed="#V" n="30"/>affinitatis Papa dispensare nequeat, sicut &amp;
+            <lb ed="#V" n="31"/>Maioris supra citatus.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1946">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="indent"/> Mox secundum obmoliebantur
+            argumen<lb ed="#V" n="33" break="no"/>tum, quod Ioannes Baptista, ut Matt. 14. &amp; Marc.
+            <lb ed="#V" n="34"/>quod. legitur, ob id martyrio coronatus est, quod
+            <lb ed="#V" n="35"/>Herodem de incesto matrimonio uituperabat
+            <lb ed="#V" n="36"/>cum Herodiade uxore frattis sui Philippi:
+            un<lb ed="#V" n="37" break="no"/>de collectio fieri uidetur, adeo esse contra ius
+            <lb ed="#V" n="38"/>naturae, ut nullis unquam gentium fuerit
+            lici<lb ed="#V" n="39" break="no"/>tum. Deinde &amp; ex cap. Gaudemus. de
+            diuor<lb ed="#V" n="40" break="no"/>tiis. maius ducitur argumentum, ubi ait
+            Inno<lb ed="#V" n="41" break="no"/>centius, quod infideles ad lucem fidei conuersi si
+            <lb ed="#V" n="42"/>in primo gradu reperiantur contraxisse,
+            sepa<lb ed="#V" n="43" break="no"/>rentur, quod non dixisset, si gradus ille in
+            lu<lb ed="#V" n="44" break="no"/>mine naturae matrimonium non dirime ret: hic
+            <lb ed="#V" n="45"/>autem est primus gradus affinitatis.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e1980">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Nihilominus statuitur conclusio, quae sit
+            hu<lb ed="#V" n="47" break="no"/>ius articuli secunda. Connubium inter leuirum
+            <lb ed="#V" n="48"/>&amp; fratriam: scilicet, uxorem fratris: &amp; inter
+            soro<lb ed="#V" n="49" break="no"/>rem uxoris &amp; lororium: nempe, maritum sororis,
+            <lb ed="#V" n="50"/>licet aliquam prae se ferat iure naturae
+            turpitudi<lb ed="#V" n="51" break="no"/>nem &amp; foeditatem, non tamen usque adeo eodem
+            iu<lb ed="#V" n="52" break="no"/>re eiusmodi matrimonium uetitum est, ut
+            exclu<lb ed="#V" n="53" break="no"/>so quocunque iure ecclesiastico fuerit sub
+            ea<lb ed="#V" n="54" break="no"/>dem lege naturae nullum. Ad probatione
+            conclu<lb ed="#V" n="55" break="no"/>sionis illud per oculis semp habendum est, quod
+            <lb ed="#V" n="56"/>dist. praeced. abunde monstrasse credimus: nempe,
+            <lb ed="#V" n="57"/>ex lege Mosayca nullum ad euangelicam
+            argume<lb ed="#V" n="58" break="no"/>tum trahi, nisi quatenus eius praecepta moralia
+            <lb ed="#V" n="59"/>erant, &amp; iure naturae constituta: nam quod in ea
+            <lb ed="#V" n="60"/>iudiciale aut caeremontale erat, totum abolitum
+            <lb ed="#V" n="61"/>&amp; antiquatum est. Rursus &amp; illius quoque
+            memi<lb ed="#V" n="62" break="no"/>nisse oportet, quod ut illic dicebamus, quamuis
+            <lb ed="#V" n="63"/>ius naturae propter turpitudinem matrimonium
+            <lb ed="#V" n="64"/>uetet, non inde fit consequens, ut illud faciat
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>nullum, alioqui in secundo &amp; reliquis
+            consan<lb ed="#V" n="66" break="no"/>guinitatis gradibus anullaret matrimonium:
+            <lb ed="#V" n="67"/>quia in illis contrahere, etiam quidpiam
+            natu<lb ed="#V" n="68" break="no"/>ralis foeditatis habet, cuius de causa ecclesia
+            <lb ed="#V" n="69"/>eos gradus prohibuit. In iure autem naturae
+            <lb ed="#V" n="70"/>ut dicebamus, tres gradus discernuntur.
+            Quae<lb ed="#V" n="71" break="no"/>dam enim sunt sicut prima principia, quae
+            in<lb ed="#V" n="72" break="no"/>trinsece indiuiduam &amp; inseparabilem
+            rectitu<lb ed="#V" n="73" break="no"/>dinem iustitiae includunt, quae ob id
+            indispen<lb ed="#V" n="74" break="no"/>sabilia sunt, ut praecepta decalogi. Alia sunt,
+            <lb ed="#V" n="75"/>quae licet iure naturae sint honesta, &amp; eorum
+            con<lb ed="#V" n="76" break="no"/>traria inhonesta, nihilominus extrema
+            neces<lb ed="#V" n="77" break="no"/>sitas boni communis, potest ea iure ipso
+            natu<lb ed="#V" n="78" break="no"/>rali mutare, &amp; quod inhonestum erat facere
+            <lb ed="#V" n="79"/>honestum, ur diximus de matrimonio fratrum
+            <lb ed="#V" n="80"/>in primordiis mundi, sed tamen illa extrema
+            <lb ed="#V" n="81"/>necessitate cessante nulla lex humana potest
+            <lb ed="#V" n="82"/>illa mutare. Alia sunt in tertio gradu iure
+            <lb ed="#V" n="83"/>quidem naturae honesta, &amp; eorum contraria in
+            <lb ed="#V" n="84"/>honesta, quae etiam citra extremam neces
+            sita<lb ed="#V" n="85" break="no"/>tem propter honestas causas &amp; fines, prae
+            ser<lb ed="#V" n="86" break="no"/>tim si ad honum publicum spectent, possunt
+            <lb ed="#V" n="87"/>iura gentium &amp; ciurlia, &amp; multo efficacius
+            ec<lb ed="#V" n="88" break="no"/>clesiastica uariare &amp; mutare: nam id, quod ex
+            <lb ed="#V" n="89"/>mero iure naturae inhonestum erat, potest per
+            <lb ed="#V" n="90"/>aliud bonum repensari &amp; honestari. Imo &amp;ius
+            <lb ed="#V" n="91"/>ipsum naturae hanc mutationem persuadet
+            <lb ed="#V" n="92"/>Nam natura integra omnia ut essent
+            commu<lb ed="#V" n="93" break="no"/>nia admonebat, quae tamen corrupta
+            persua<lb ed="#V" n="94" break="no"/>sit, ut res per proprias posses siones
+            distribue<lb ed="#V" n="95" break="no"/>rentur &amp; diuiderentur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2094">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> Quod ergo nostra asserit conclusio est,
+            con<lb ed="#V" n="97" break="no"/>nubium in primo gradu affinitatis esse iure
+            na<lb ed="#V" n="98" break="no"/>turae turpe &amp; inhonestum in hoc tertio
+            pra<lb ed="#V" n="99" break="no"/>du. Quod enim turpe per le fit, si nude
+            conside<lb ed="#V" n="100" break="no"/>retur absque alia honestante causa, uerba illa
+            <lb ed="#V" n="101"/>legis ostendunt: sane cum in omnibus
+            prohibi<lb ed="#V" n="102" break="no"/>tionibus dicatur, Turpitudinem patris tui, aut
+            <lb ed="#V" n="103"/>matris tuae &amp;cnon reuelabis. Et eodem
+            modm<lb ed="#V" n="104" break="no"/>subiungitur, turpitudinem uxoris fratris tul
+            <lb ed="#V" n="105"/>non reuelabis. Lumen ergo ipsum naturae
+            tur<lb ed="#V" n="106" break="no"/>pitudinem oculis in huiusmodi connubiis
+            ot<lb ed="#V" n="107" break="no"/>fudit. Et illa inter alias de causa tum olim Deus
+            <lb ed="#V" n="108"/>tum modo ecclesia ciusmodi coniugia
+            inter<lb ed="#V" n="109" break="no"/>dixit. Quod autem ius naturae non usque adeo
+            <lb ed="#V" n="110"/>tale matrimontum inhibeat, ut illud prorsus
+            irri<lb ed="#V" n="111" break="no"/>tet &amp; casset, probatur. quia ratio naturalis ex
+            <lb ed="#V" n="112"/>fine sumenda est, quod autem quis duas subin.
+            <lb ed="#V" n="113"/>de sorores ducat, aut aliqua duobus fratribus
+            <lb ed="#V" n="114"/>nubat, neque primo fini matrimonii, nempe
+            <lb ed="#V" n="115"/>prolis gignendis &amp; educandis, neque secundo,
+            <lb ed="#V" n="116"/>scilicet, cohabitandi &amp; in domesticis officiis
+            com<lb ed="#V" n="117" break="no"/>mun candi obstat, ergo iure naturae tale
+            matri<lb ed="#V" n="118" break="no"/>montum non itritatur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2147">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Neque uero ineer patrem &amp;
+            <lb ed="#V" n="120"/>filiam matrimonium eisdem sinibus contra
+            pu<lb ed="#V" n="121" break="no"/>gnat, &amp; nihilominus diximus iure naturg
+            nul<lb ed="#V" n="122" break="no"/>Ium. Respondetur, quod alia ratio supra relata
+            <lb ed="#V" n="123"/>militat in palee &amp; filia, quae inter huiusmodi at
+            <lb ed="#V" n="124"/>finem non eandem uim obtinet, nempe, quod
+            <lb ed="#V" n="125"/>filia est pars patris ex eius lumbis decisa, &amp;
+            fi<lb ed="#V" n="126" break="no"/>lius pars matris ex eius uentre decisus, cui
+            pro<lb ed="#V" n="127" break="no"/>xime accedunt fratres ex eodem utero
+            prola<lb ed="#V" n="128" break="no"/>ti, quod quidem inter leuirum &amp; fratriam non
+            <pb ed="#V" n="147-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ceperitur, nulla ergo naturali ratione tale
+            ma<lb ed="#V" n="2" break="no"/>trimonium euacuatur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2181">
+            <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> Secundo probatur Philosophorum
+            autori<lb ed="#V" n="4" break="no"/>tate, qui naturali lumine peregregie
+            philoso<lb ed="#V" n="5" break="no"/>phati sunt, quorum fuere Aristoteles &amp; Plato
+            <lb ed="#V" n="6"/>atque alii id genus praeclari, qui nullibis tale com
+            <lb ed="#V" n="7"/>nubium tanquam nullum condennasse leguntur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2196">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur exemplo sanctorum patrum
+            <lb ed="#V" n="9"/>sub lege naturae. Iacob enim ante scriptam
+            le<lb ed="#V" n="10" break="no"/>gem Leuitici duas lorores unam ac deinceps
+            <lb ed="#V" n="11"/>alteram ambas superstites sibi associauit, &amp;
+            ta<lb ed="#V" n="12" break="no"/>men nulla uel legitur uel creditur tacta
+            dispen<lb ed="#V" n="13" break="no"/>satio, quia non erat tanta dispensandi
+            necessi<lb ed="#V" n="14" break="no"/>eas, ergo id fecit, quia sciebat iure naturae non
+            <lb ed="#V" n="15"/>esse adeo uetitum, quia bona de causa fieri
+            pos<lb ed="#V" n="16" break="no"/>set licite. Tandem &amp; ecclesiae autoritas, quae
+            <lb ed="#V" n="17"/>super hunc gradum dispensat, &amp; apud
+            catho<lb ed="#V" n="18" break="no"/>licos summum habet in terris momentum,
+            quo<lb ed="#V" n="19" break="no"/>scunque deberet conuincere, quae postquam
+            <lb ed="#V" n="20"/>id faciat, credenda est ius nature intelligere, ut
+            <lb ed="#V" n="21"/>si faciat, certum sit tenere. Haud enim Alex
+            an<lb ed="#V" n="22" break="no"/>der sextus, qui cum Rege Portugalliae
+            dispen<lb ed="#V" n="23" break="no"/>sauit, aut Iulius. 2. qui dispensauit cum Rege
+            An<lb ed="#V" n="24" break="no"/>gliae, primi huiuscemodi dispensat iones fuerunt
+            <lb ed="#V" n="25"/>autores, quoniam &amp; Innocentius tertius, ut
+            ca<lb ed="#V" n="26" break="no"/>pit. ulti. de diuortiis relatum est, cum quodam
+            <lb ed="#V" n="27"/>Lugoniensi dispensauit, ut uxorem fratris
+            du<lb ed="#V" n="28" break="no"/>ceret, licet ibidem prohibuerit, ne deinceps
+            fie<lb ed="#V" n="29" break="no"/>ret, quod est signum non tam lege naturae, quam
+            <lb ed="#V" n="30"/>ecclesiastica tale matrimonium esse
+            prohibi<lb ed="#V" n="31" break="no"/>tum. Et Archiepiscopus Florentinus. 2. par.: it.
+            <lb ed="#V" n="32"/>1. capit. n1. in fine retert Martinum quintum
+            <lb ed="#V" n="33"/>theologorum consilio dispensasse cum
+            quo<lb ed="#V" n="34" break="no"/>dam, ut contraheret cum illa, cuius
+            germanam<lb ed="#V" n="35" break="no"/>fornicarie occulte tamen cognouerat. Non
+            <lb ed="#V" n="36"/>quod certe dispensauerit ut frater cum
+            sorore<lb ed="#V" n="37" break="no"/>contraheret, ut putauit Syluester uerb. Papa
+            <lb ed="#V" n="38"/>quaestione. 17. Imo uero quod aliquando talis
+            <lb ed="#V" n="39"/>dispensatio expediat &amp; decet.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2269">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> In cuius confirmationem noua ex ueteri
+            le<lb ed="#V" n="41" break="no"/>ge argumenta ducuntur. Primum enim in
+            Le<lb ed="#V" n="42" break="no"/>uitico solum prohibetur, ne leuir uxoren
+            fra<lb ed="#V" n="43" break="no"/>tris ducat, scilicet, ne una uxor duabus
+            fratri<lb ed="#V" n="44" break="no"/>bus nubat, non autem prohibetur ne soror
+            v<lb ed="#V" n="45" break="no"/>xoris leuiro nubat, scilicet, ne quis duas
+            soro<lb ed="#V" n="46" break="no"/>res ducat, &amp; profecto si ius merum naturae con
+            <lb ed="#V" n="47"/>sulas, eadem est prorsus coniunctio &amp;
+            necessi<lb ed="#V" n="48" break="no"/>tudo, atque adeo prohibitio, nam est idem
+            pri<lb ed="#V" n="49" break="no"/>mus gradus affinitatis, quam ob rem ecclesia
+            <lb ed="#V" n="50"/>utrumque pari iure prohibet, ergo prohibere
+            <lb ed="#V" n="51"/>matrimonium leuiri cum fratria, &amp; non e
+            con<lb ed="#V" n="52" break="no"/>uerso fororis uxoris cum sororio, certe non
+            <lb ed="#V" n="53"/>erat prorsus moralis, sed partim iudicialis
+            man<lb ed="#V" n="54" break="no"/>dati, quare nullum inde ad nos argumentum
+            <lb ed="#V" n="55"/>trahitur. Sed tandem efficacius arguitur. Lex
+            <lb ed="#V" n="56"/>illa Leuirici non erat omnino
+            indispensabi<lb ed="#V" n="57" break="no"/>lis, quin bona de causa posset super illam
+            di<lb ed="#V" n="58" break="no"/>spensatio cadere. Imo alia erat huiusmodi lex
+            <lb ed="#V" n="59"/>Deutero. 25. Quando habitauerint fratres si.
+            <lb ed="#V" n="60"/>mul, &amp; unus ex eis absque liberis mortuus
+            fue<lb ed="#V" n="61" break="no"/>rit, uxor defundi non nubet alteri, sed accipiet
+            <lb ed="#V" n="62"/>eam frater eius, &amp; suscitabit semen fratris sui,
+            <lb ed="#V" n="63"/>&amp; primogenitum ex ea filium nomen illius
+            ap<lb ed="#V" n="64" break="no"/>pellabit, ut non deleatur nomen eius ex Israel.
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Quae quidem leges prima facie pugnare sibi ul
+            <lb ed="#V" n="66"/>dentur. Ob idque Maioris distinct. 40.
+            quae<lb ed="#V" n="67" break="no"/>stione. 3. sustinens super nullum casum
+            Leuiti<lb ed="#V" n="68" break="no"/>ci posse papam dispensare, &amp; cernens
+            dispen<lb ed="#V" n="69" break="no"/>satum esse cum Regis Portugalliae &amp; Angliae,
+            <lb ed="#V" n="70"/>ausus est dicere, illam prohibitionem, ne quis
+            <lb ed="#V" n="71"/>reuelaret turpitudinem uxoris fratris, non
+            es<lb ed="#V" n="72" break="no"/>se Leuiticam, sed scriptorum errore fuisse
+            adie<lb ed="#V" n="73" break="no"/>ctam. Vide quo nimius amor propriae
+            opi<lb ed="#V" n="74" break="no"/>nionis prorumpere soleat. Ambigere enim
+            ne<lb ed="#V" n="75" break="no"/>fas est talem prohibitionem illic esse cum aluis
+            <lb ed="#V" n="76"/>Dicendum ergo quod lex Leuitica in genere
+            <lb ed="#V" n="77"/>posita est de uxore fratris siue defuncti siue
+            ui<lb ed="#V" n="78" break="no"/>ui, siue filios habentis, siue illis carentis. Illa
+            au<lb ed="#V" n="79" break="no"/>tem Deuter. erat specialis de uxore fratris sine
+            <lb ed="#V" n="80"/>liberis defuncti, &amp; simul habitantis &amp;c.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2364">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Has autem leges sic forsan quis posset
+            intel<lb ed="#V" n="82" break="no"/>ligere, ut secunda esset dispensatio primae hoc
+            <lb ed="#V" n="83"/>pacto, quemadmodum nunc omne
+            matrimo<lb ed="#V" n="84" break="no"/>nium in quarto gradu prohibitum est, &amp;
+            nihi<lb ed="#V" n="85" break="no"/>lominus Papa singularite cun. Maria &amp;
+            Pe<lb ed="#V" n="86" break="no"/>tro dispensat, ita in Leuitico uniuersim
+            matri<lb ed="#V" n="87" break="no"/>monium cum uxore fritris esset prohibitum,
+            <lb ed="#V" n="88"/>sed postea dispensatum est fieri cum uxore de
+            <lb ed="#V" n="89"/>functi sine liberis. Sed re uera haec
+            interpreta<lb ed="#V" n="90" break="no"/>tio non uidetur idonea, quoniam dispensatio
+            <lb ed="#V" n="91"/>nunquam ponitur per modum legis. Multo
+            <lb ed="#V" n="92"/>autem minus credendus est Deus duas tulisse
+            <lb ed="#V" n="93"/>leges, unam quae esset dispensatio alterius. Non
+            <lb ed="#V" n="94"/>enum diuina sapientia &amp; prouidentia
+            permit<lb ed="#V" n="95" break="no"/>tit, ut credamus omne prorsus matrimonium
+            <lb ed="#V" n="96"/>leuiri cum fratria primum prohibuisse, &amp; illud
+            <lb ed="#V" n="97"/>statim per alteram legem relaxasse.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2404">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Colligitur ergo, quod lex illa Leuitici
+            nun<lb ed="#V" n="99" break="no"/>quam prohibuit connubium leuiri cum
+            uxo<lb ed="#V" n="100" break="no"/>re sratris desuncti sine liberis sicut lex, Non
+            oc<lb ed="#V" n="101" break="no"/>cides, nunquam prohibuit homicidium, quod
+            <lb ed="#V" n="102"/>fit a iustitia, uel ab illo, qui se caute, inculpate
+            <lb ed="#V" n="103"/>que defendit. Et tamen si merum ius naturae
+            <lb ed="#V" n="104"/>perspicias, aequaliter omne matrimonium
+            re<lb ed="#V" n="105" break="no"/>spuit cum uxore frat is detuncti, seu cum
+            libe<lb ed="#V" n="106" break="no"/>ris, seu sine liberis. Non ergo lex illa omnino
+            <lb ed="#V" n="107"/>moralis fuit, sed iudicialis. Et ideo nunc talis
+            <lb ed="#V" n="108"/>prohibitio ecclesiastica est &amp; Pontificia.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2431">
+            <lb ed="#V" n="109"/><milestone ed="#V" unit="p" rend="indent"/> Postremum igitur argumentum a fortiori ex
+            <lb ed="#V" n="110"/>illa lege deducitur. Si enim Deus illam ob
+            cau<lb ed="#V" n="111" break="no"/>sam tale matrimonium leuiri cum uxore
+            fra<lb ed="#V" n="112" break="no"/>tris desuncti permisit, ut semen fratris
+            suscita<lb ed="#V" n="113" break="no"/>ret, ne domus successoribus orbaretur, id quod
+            <lb ed="#V" n="114"/>nondum certum erat fore, aam poterat &amp;
+            se<lb ed="#V" n="115" break="no"/>cundus frater sterilis quoque esse, ut prior, &amp;
+            <lb ed="#V" n="116"/>forte uxor simpliciter ad pariendum
+            inhabi<lb ed="#V" n="117" break="no"/>lis, protecto nunc tam expediens esse potest
+            <lb ed="#V" n="118"/>eiusmodi dispensatio, nam possunt causae
+            con<lb ed="#V" n="119" break="no"/>currere publicae, quae illam naturalem
+            turpitu<lb ed="#V" n="120" break="no"/>dinem abluant, &amp; matrimonium honestent,
+            <lb ed="#V" n="121"/>ut si fieret ratione pacis inter principes
+            com<lb ed="#V" n="122" break="no"/>ponendae, aut ob aliam causam pualicam, nam
+            <lb ed="#V" n="123"/>propter alias leuioris momenti non deceret.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2467">
+            <lb ed="#V" n="124"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum ergo propositarum
+            obiectio<lb ed="#V" n="125" break="no"/>num de Leuitico iam respont um est, uim
+            mo<lb ed="#V" n="126" break="no"/>do non retinerc, nisi quatenus erat moralis, q
+            <lb ed="#V" n="127"/>huiusmodi matrimonium inter atsines non
+            red<lb ed="#V" n="128" break="no"/>didit nullum. Ex quo sequitur, &amp; est
+            adnotan<pb ed="#V" n="147-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>dum, quod si Iudaeus nunc, qui cum uxore
+            de<lb ed="#V" n="2" break="no"/>tuncti fratris contraxit, ad fidem modo cum
+            <lb ed="#V" n="3"/>sua uxore conuertatur, non sunt separandi, non
+            <lb ed="#V" n="4"/>quia uirtute legis antiquae matrimontum
+            te<lb ed="#V" n="5" break="no"/>neqat, quoniam lex illa, ut diximus, post
+            or<lb ed="#V" n="6" break="no"/>bem redemptum quaslata est prorsus &amp;
+            annul<lb ed="#V" n="7" break="no"/>lata, sed quia ius naturae non sic tale
+            matrimo<lb ed="#V" n="8" break="no"/>nium prohibet, ut aullum reddat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2502">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Ioannes uero Babtista Herodem illius
+            cri<lb ed="#V" n="10" break="no"/>minis increpabat, quod cum uxore uiuentis
+            <lb ed="#V" n="11"/>fratris sui incestum committeret, quod siue
+            <lb ed="#V" n="12"/>matrimonium esset siue adulterium, nefarium
+            <lb ed="#V" n="13"/>erat. Si uero defuncto fratre fratriam in
+            uxo<lb ed="#V" n="14" break="no"/>rem duceret, uel illum non abiurgasset, uel
+            <lb ed="#V" n="15"/>non tantum, ut martyrium illam ob causam
+            <lb ed="#V" n="16"/>oppeteret.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2523">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud uero Innocentii capit. Gaudemus.
+            <lb ed="#V" n="18"/>dicentis infideles, qui in primo gradu
+            contra<lb ed="#V" n="19" break="no"/>xerunt, esse separandos, respondendum est per
+            <lb ed="#V" n="20"/>Iuam ipsius Decretalem citam ultimam de
+            di<lb ed="#V" n="21" break="no"/>uortiis, nam postquam super illo gradu
+            di<lb ed="#V" n="22" break="no"/>spensauit, sensit tale matrimonium non esse
+            <lb ed="#V" n="23"/>contra ius naturae, quod illud irritaret. Atque
+            <lb ed="#V" n="24"/>adeo in cap. Gaudemus, non loquitur de illo
+            <lb ed="#V" n="25"/>primo gradu affinitacis n linea laterali, sed
+            con<lb ed="#V" n="26" break="no"/>sanguinitatis, ut diximus, &amp; fortasse
+            affinita<lb ed="#V" n="27" break="no"/>tis in linea recta ascendentium &amp;
+            descenden<lb ed="#V" n="28" break="no"/>tium, de qua disputare iam pergimus.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2553">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Quaeritur ergo utrum primus affinitatis gratia
+            <lb ed="#V" n="30"/>dus in linea ascendentium &amp; descendentium
+            <lb ed="#V" n="31"/>sic iure naturae sit a matrimonio repulsus, ut
+            <lb ed="#V" n="32"/>illud irritum &amp; inane efficiat. A parte enim
+            af<lb ed="#V" n="33" break="no"/>sirmatiua uidet Apostolus. 1. ad Conrinthios
+            <lb ed="#V" n="34"/>quinto. proclamare, Omnino, inquit, auditur
+            <lb ed="#V" n="35"/>inter uos fornicatio qualis neque inter gentes,
+            <lb ed="#V" n="36"/>(scilicet audiatur) ut uxorem patris sui aliquis
+            <lb ed="#V" n="37"/>habeat. Intell git enim de nouerca, inter quam &amp;
+            <lb ed="#V" n="38"/>priuignum primus est gradus affinitatis in
+            pri<lb ed="#V" n="39" break="no"/>ma specie, scilicet, in linea ascendentium &amp;
+            descen<lb ed="#V" n="40" break="no"/>dentium. Et idem est de genere cum socru,
+            <lb ed="#V" n="41"/>&amp; de nuru cum socero, &amp; de uitrico, scilicet,
+            <lb ed="#V" n="42"/>marito, matris, cum priuigna. Secundo est
+            ma<lb ed="#V" n="43" break="no"/>gnum argumentum quod ille gradus
+            prozi<lb ed="#V" n="44" break="no"/>me accedit ad illum consanguinitatis, qui est
+            <lb ed="#V" n="45"/>inter parrem &amp; filiam, unde in Leuitico simul
+            <lb ed="#V" n="46"/>componebantur. Turpitudinem matris tuae
+            <lb ed="#V" n="47"/>non discooperies, mater tua est. Et
+            turpitudi<lb ed="#V" n="48" break="no"/>nem uxoris patris tui non discooperies,
+            turpi<lb ed="#V" n="49" break="no"/>tudo enim patris tui est, eandem enim fere
+            pie<lb ed="#V" n="50" break="no"/>tatem hlii nouercis debent, quam patribus, &amp;
+            <lb ed="#V" n="51"/>filiae uitricis, cum ergo primus ille
+            consangui<lb ed="#V" n="52" break="no"/>nitatis gradus tanto cum rigore sit iure
+            natu<lb ed="#V" n="53" break="no"/>rae proh bitus, profecto adeo nefas apparet
+            <lb ed="#V" n="54"/>similia matrimonia contrahere, ut iure
+            natu<lb ed="#V" n="55" break="no"/>rae uideantur esse nulla. Nulla cum coniuges,
+            <lb ed="#V" n="56"/>ut dictum est, una fiant caro profecto eodem
+            <lb ed="#V" n="57"/>prope modum iure respui uidetur
+            matrimo<lb ed="#V" n="58" break="no"/>nium cum uxore patris, quo cum matre.
+            Vn<lb ed="#V" n="59" break="no"/>de quoniam Ruben cum Bala uxore patris
+            <lb ed="#V" n="60"/>sui iacob se se commiscuit, Genesis. 15.
+            refer<lb ed="#V" n="61" break="no"/>tur, acerbam postmodum ab eodem patre
+            <lb ed="#V" n="62"/>maledictionem, ut capit. 49. legitur, audiuit.
+            <lb ed="#V" n="63"/>Non crescas, quia ascendisti cubile patris tui,
+            <lb ed="#V" n="64"/>&amp; maculasti stratum eius. Et ut ibidem. 38..
+            ca<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>pi. uidere est, Thamar nutus Iudae, quia per
+            <lb ed="#V" n="66"/>fraudem socero se lubmisit, enorme
+            flagitium<lb ed="#V" n="67" break="no"/>commisisse censetur, quamuis id ea causa
+            fecis<lb ed="#V" n="68" break="no"/>set, quod socer nolebat fratrem mariti
+            defun<lb ed="#V" n="69" break="no"/>ci sine liberis cum ea coniugare ad
+            suscitan<lb ed="#V" n="70" break="no"/>dum eius semen. Accedit quod &amp; priuigno cu
+            <lb ed="#V" n="71"/>nouerca, aut nurui cum socero non est idonea
+            <lb ed="#V" n="72"/>xtatis ad matrimonium equalitas.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2653">
+            <lb ed="#V" n="73"/><milestone ed="#V" unit="p" rend="indent"/> Profecto quamuis contraria opinio
+            proba<lb ed="#V" n="74" break="no"/>bilitate forte non careat, probabilius tamen
+            <lb ed="#V" n="75"/>uidetur hanc primi gradus speciem atfinitatis
+            <lb ed="#V" n="76"/>sic esse natura prohibitam, ut super illam
+            Pa<lb ed="#V" n="77" break="no"/>pa dispensare non ualeat. Et ira tenet
+            praesen<lb ed="#V" n="78" break="no"/>ti distinctione Paludanus, imo &amp; Diuus
+            Tho<lb ed="#V" n="79" break="no"/>mas. 1. Corinth. 7. id sentire uidetur. Et est prae
+            <lb ed="#V" n="80"/>grande argumentum, quod nunquam talis
+            di<lb ed="#V" n="81" break="no"/>spensatio facta legitur. Nihilominus, ut dico.
+            <lb ed="#V" n="82"/>bam, contraria opinio non omni
+            probabili<lb ed="#V" n="83" break="no"/>tate destituta est, quia certe nouerca! non
+            <lb ed="#V" n="84"/>est uere mater, &amp; sic tale matrimonium non
+            <lb ed="#V" n="85"/>est prorsus contra eius finem. Paulus nanque. 1.
+            <lb ed="#V" n="86"/>Corin. 5. loquebatur de filio, qui uiuente patre
+            <lb ed="#V" n="87"/>cum nouerca consuetudinem habebat. Quod
+            <lb ed="#V" n="88"/>patet primo, quia alioqui non appellasset cam
+            <lb ed="#V" n="89"/>fornicationem qualis neque inter gentes audi
+            <lb ed="#V" n="90"/>tur. Item quia in 2. epistola capit. 7. ait, reprae.
+            <lb ed="#V" n="91"/>hensionem prioris epistolae non misisse,
+            pro<lb ed="#V" n="92" break="no"/>pter eum qui passus est, scilicet, pater, sed ad
+            ma<lb ed="#V" n="93" break="no"/>nifestandam, inquit, solicitudinem
+            uestram<lb ed="#V" n="94" break="no"/>Et Persis, lib. 3. quaestionum in Leuiticum quae
+            <lb ed="#V" n="95"/>stione. 61. ait Augustinus moris fuisse, ut
+            mor<lb ed="#V" n="96" break="no"/>tuo patre filius nouercam duceret. Et Plutar.
+            <lb ed="#V" n="97"/>chus in uita Demetrii de Seleuco narrat, qui
+            <lb ed="#V" n="98"/>filio suo Stratonicam, quae sua tuerat, in
+            uxo<lb ed="#V" n="99" break="no"/>rem dedit. Et Adonias filius Dauid petiit
+            Abi<lb ed="#V" n="100" break="no"/>sac Sunamitidem, quae fuerat patris uxor.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2717">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> At uero Persarum argumenta, &amp; aliarum
+            gen<lb ed="#V" n="102" break="no"/>tium non sunt satis idonea. Imo
+            Chrysosto<lb ed="#V" n="103" break="no"/>mus in 26. Homilia Pentecostes Persas de hoc
+            <lb ed="#V" n="104"/>tanquam de incestu obiurgat. Et Abisac non
+            <lb ed="#V" n="105"/>fuerat Dauidi cognita, imo non desunt qui ne
+            <lb ed="#V" n="106"/>gent eius fuisse uxorem. Praeterquam quod
+            <lb ed="#V" n="107"/>Adonias repulsam fuit passus.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2736">
+            <lb ed="#V" n="108"/><milestone ed="#V" unit="p" rend="indent"/> Faciamus ergo sub compendio eorum
+            epi<lb ed="#V" n="109" break="no"/>logum, quae dicta sunt. Primus
+            consanguinita<lb ed="#V" n="110" break="no"/>tis gradus ta in linea recta patris &amp; filiae, quam
+            <lb ed="#V" n="111"/>in transuersali fratris &amp; lororis, adeo iure
+            natu<lb ed="#V" n="112" break="no"/>rae est a matrimonio propulsus, ut etiam inter
+            <lb ed="#V" n="113"/>infideles nullum sit, quare conuersi ad fidem
+            <lb ed="#V" n="114"/>ieparandi sunt, nec super hunc gradum
+            Pon<lb ed="#V" n="115" break="no"/>tifex Maximus dispensare ualet. De secundo
+            <lb ed="#V" n="116"/>uero rectilineo puta, inter auum &amp; neptem,
+            li<lb ed="#V" n="117" break="no"/>cet res non sit tam certa, probabilius tame est
+            <lb ed="#V" n="118"/>idem esle censendum. In secundo uero gradu
+            <lb ed="#V" n="119"/>consangninitatis transuersali &amp; in tertio &amp; in
+            <lb ed="#V" n="120"/>quarto, &amp; in ascendenti, scilicet, inter patruum
+            <lb ed="#V" n="121"/>&amp; consobrinam, &amp; caeteris omnnibus, non est
+            <lb ed="#V" n="122"/>dubium inter infideles matrimonium tenere,
+            <lb ed="#V" n="123"/>atque adeo conuersos ad fidem non esse
+            sepa<lb ed="#V" n="124" break="no"/>randos, quapropter super illos non ambigitur,
+            <lb ed="#V" n="125"/>quin dispensatio Pontificis locum habet.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2780">
+            <lb ed="#V" n="126"/><milestone ed="#V" unit="p" rend="indent"/> At uero graduum omnium affinitatis, si
+            mo<lb ed="#V" n="127" break="no"/>do primum excipias ascendentium ( de quo
+            <lb ed="#V" n="128"/>proxime dicebamus, matrimonium iure na
+            <pb ed="#V" n="148-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>re etiam inter infideles forte dirimere) nullus
+            <lb ed="#V" n="2"/>est praeter ea matrimonia iure naturae irritans,
+            <lb ed="#V" n="3"/>quare super omnibus potest Papa dispensare.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2801">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Imo uero quartus gradus tam in
+            consangui<lb ed="#V" n="5" break="no"/>neis quam in affinibus, ut concilio Tridentino
+            <lb ed="#V" n="6"/>inter patres colloquebatur, non usqueadeo
+            <lb ed="#V" n="7"/>iam nunc aetatis tam necessarius uidetur. Quo
+            <lb ed="#V" n="8"/>circa si sanctum ecclesiae iudicium adesset,
+            for<lb ed="#V" n="9" break="no"/>tasse Christianae familie consultum foret in
+            <lb ed="#V" n="10"/>illo gradu matrimonia permittere,
+            dummo<lb ed="#V" n="11" break="no"/>do tam frequenti dispensandi usui uia in
+            caete<lb ed="#V" n="12" break="no"/>ris occluderetur. Nam de illa clementia
+            apo<lb ed="#V" n="13" break="no"/>stolicae sanctae sedis, quae facilius super
+            matri<lb ed="#V" n="14" break="no"/>monium consanguincorum de facto contra
+            <lb ed="#V" n="15"/>ctum dispensare solet, quam dum non est
+            con<lb ed="#V" n="16" break="no"/>tractum, ut contrahatur, uulgaris hominum
+            <lb ed="#V" n="17"/>astutia ansam arripuit, ut cognati de facto
+            in<lb ed="#V" n="18" break="no"/>cesta matrimonia contrahant &amp; consumment,
+            <lb ed="#V" n="19"/>quo per talem astum dispensationem facilius
+            <lb ed="#V" n="20"/>impetrare queant. Quapropter maiori cum
+            dif<lb ed="#V" n="21" break="no"/>ficultate, imo nullatenus esset cum illis
+            dispen<lb ed="#V" n="22" break="no"/>sandum. Nam delictum graue, &amp;
+            excommuni<lb ed="#V" n="23" break="no"/>catio, quam incurrunt, non deberet eis
+            patroci<lb ed="#V" n="24" break="no"/>nari, sed potius officere &amp; nocere, ne posset
+            <lb ed="#V" n="25"/>eis indnlgeri.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2852">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Publicae tandem honestatis, quae ex
+            sponsa<lb ed="#V" n="27" break="no"/>libus, contrahitur, nullus iam aut uix ullus est
+            <lb ed="#V" n="28"/>usus, quoniam pura sponsalia de futuro quam
+            <lb ed="#V" n="29"/>rarissime fiunt. Et ideo fortasse nullum esset
+            <lb ed="#V" n="30"/>periculum si sanctae ecclesia de rigore illius
+            le<lb ed="#V" n="31" break="no"/>gis aliquid remitteret. Immo si post sponsalia
+            <lb ed="#V" n="32"/>contra iustitiam publicae honestatis aliqui
+            con<lb ed="#V" n="33" break="no"/>trahant, &amp; expeditis simus non sit ad sacram
+            <lb ed="#V" n="34"/>sedem accessus, nullum esset periculum
+            quan<lb ed="#V" n="35" break="no"/>uis episcopus dispensaret.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b32nus-Dd1e2878">
+          <head xml:id="ddsliv-b32nus-Hd1e2880">Articulus 4</head>
+          <head xml:id="ddsliv-b32nus-Hd1e2882" type="question-title">Utrum qui extra verum matrimonium nascuntur filii sint illegitimi</head>
+          <p xml:id="ddsliv-b32nus-d1e2885">
+            <lb ed="#V" n="36"/>ARTICVLVS IIII.
+            <lb ed="#V" n="37"/>Vtrum qui extra uerum matrimonium
+            na<lb ed="#V" n="38" break="no"/>scuntur filij sint illegitimi.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2894">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="initial"/> D tracatum illegitimi matri
+            <lb ed="#V" n="40"/>monit spectat &amp; de
+            illegitimis<lb ed="#V" n="41" break="no"/>liberis disputare. Et ideo
+            quae<lb ed="#V" n="42" break="no"/>queritur, utrum extra
+            matri<lb ed="#V" n="43" break="no"/>monmm nascantur filii
+            illegi<lb ed="#V" n="44" break="no"/>timi. Et arguitur a parte
+            nega<lb ed="#V" n="45" break="no"/>tiua. Legitimus a lege dicitur,
+            <lb ed="#V" n="46"/>ergo qui secundum lege naturae nascuntur, qua
+            <lb ed="#V" n="47"/>les sunt qui fornicarie sunt geniti, ut legit imi
+            <lb ed="#V" n="48"/>sunt habedi, sane cum lex illa post aeternam
+            di<lb ed="#V" n="49" break="no"/>uinam omnium sit legum fundamentum &amp; basis.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2921">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si filii ex fornicario concubitu sunt
+            <lb ed="#V" n="51"/>illegit imi, uidentur subinde paterna
+            haeredita<lb ed="#V" n="52" break="no"/>te expoliandi, at uero iniquum apparet, ut
+            qui<lb ed="#V" n="53" break="no"/>spiam propter alienum peccatum, cuios non
+            <lb ed="#V" n="54"/>fuit causa, puniatur, quia ut Ezechiel. 18.
+            legi<lb ed="#V" n="55" break="no"/>tur, filius non debet puniri propter peccatum
+            <lb ed="#V" n="56"/>patris, qui autem ex nequam concubitu tuit
+            ge<lb ed="#V" n="57" break="no"/>nitus, non fuit in culpa sui conceptus, ergo nec
+            <lb ed="#V" n="58"/>haereditatis priuatione mulctandus est.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2945">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si filius extra matrimonium genitus
+            <lb ed="#V" n="60"/>esset illegitimus, per nullam posset legem
+            legi<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>timus fieri, quia prateritur concubitus, qui
+            il<lb ed="#V" n="62" break="no"/>legitimus fuit, non potest fieri legitimus. Item
+            <lb ed="#V" n="63"/>quia cum tantum legitimus ab illegitimo
+            di<lb ed="#V" n="64" break="no"/>stet, quantum e conuerso, &amp; legitimus nequeat.
+            <lb ed="#V" n="65"/>illegirimus fieri, fit ut neque ill egitimus possit
+            <lb ed="#V" n="66"/>fieri legitimus, consequens tamen uidetur
+            ab<lb ed="#V" n="67" break="no"/>suidum, ergo nulli sunt filii illegitimi.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e2969">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est, quod illegitimum id
+            dici<lb ed="#V" n="69" break="no"/>tur, quod est contra legem, sed qui nascuntur
+            <lb ed="#V" n="70"/>extra matrimonium, nascuntur contra legem,
+            er<lb ed="#V" n="71" break="no"/>go sunt illegitimi. Ad quaestionem iuxta
+            ar<lb ed="#V" n="72" break="no"/>gument oruni numerum trihus conclusionibus
+            <lb ed="#V" n="73"/>respondetur. Prima. Omnes filii, qui extra
+            ma<lb ed="#V" n="74" break="no"/>trimonium procreantur, gene ati nomine
+            di<lb ed="#V" n="75" break="no"/>cuntur illegitimi propter rationem modo
+            fa<lb ed="#V" n="76" break="no"/>ctam. Est enim lex non solum humana &amp;
+            diui<lb ed="#V" n="77" break="no"/>na, uerum &amp; homnibus naturalis, ut non nisi
+            <lb ed="#V" n="78"/>per matrimonium generatio fiat, quod quidem
+            <lb ed="#V" n="79"/>Deus &amp; natura ad illum finem instituit, ac
+            per<lb ed="#V" n="80" break="no"/>inde qui aliter nascutur, illegitimi sunt. Vnde
+            <lb ed="#V" n="81"/>quadruplex filiorum genus solet distingui,
+            <lb ed="#V" n="82"/>quod in glossa. cap. Tanta. qui filii sint legitimi.
+            <lb ed="#V" n="83"/>refertur. Quidam enim sunt naturales &amp; legit i
+            <lb ed="#V" n="84"/>mi, nempe, qui ex legitimo matrimonio
+            oriun<lb ed="#V" n="85" break="no"/>tur, quippe quibus procreandis &amp; natura &amp;
+            <lb ed="#V" n="86"/>lex conuenerunt. Alii sunt naturales &amp; non le
+            <lb ed="#V" n="87"/>gicimi, ut pote qui ex simplici fornicatione
+            na<lb ed="#V" n="88" break="no"/>scuntur. Dicuntur enim naturales, qui nuda
+            na<lb ed="#V" n="89" break="no"/>tura, qualis etiam in brutis reperitur, fuit illius
+            <lb ed="#V" n="90"/>generationis ministra sine alia grauiori culpa,
+            <lb ed="#V" n="91"/>quam est in illo simplici cougressu.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3025">
+            At uero quia
+            <lb ed="#V" n="92"/>contra legem matrimonii delictum commmittitur,
+            <lb ed="#V" n="93"/>sunt illegitimi. Alii uero uice uersa sunt
+            legiti<lb ed="#V" n="94" break="no"/>mi, sed non naturales, sicuti filii adoptiui.
+            Qui<lb ed="#V" n="95" break="no"/>dam denique nec legitimi sunt nec naturales,
+            <lb ed="#V" n="96"/>ut spurii qui de adulterio aut stupro aut de
+            sa<lb ed="#V" n="97" break="no"/>crilegio progignuntur, quia non solum
+            con<lb ed="#V" n="98" break="no"/>tra legem matrimonii &amp; humanam tam
+            cano<lb ed="#V" n="99" break="no"/>nicam quam ciuilem nascuntur, uerum etiam
+            <lb ed="#V" n="100"/>expresse contra legem naturae, quae homines
+            <lb ed="#V" n="101"/>arcet ab iniustitia adulterii, &amp; a foeditate
+            stu<lb ed="#V" n="102" break="no"/>pri &amp; a sacrorum uiolatione, quam committit
+            <lb ed="#V" n="103"/>uel clericus uel monachus uel monialis
+            Quan<lb ed="#V" n="104" break="no"/>uis cap. Nisi cum pridem de renuncia.
+            illegici<lb ed="#V" n="105" break="no"/>morum aliter distinguantur species. Sunt enim
+            <lb ed="#V" n="106"/>naturales, &amp; pra terea manzeres, nempe, qui
+            <lb ed="#V" n="107"/>ex ignoto scorto &amp; uaga meretrice omnibus
+            <lb ed="#V" n="108"/>exposita ortum ducunt. Et spurii qui ex
+            pecu<lb ed="#V" n="109" break="no"/>liari concubina suscipiuntur, quamuis si
+            etymo<lb ed="#V" n="110" break="no"/>logiam spectes graecam, spurius idem est quod
+            <lb ed="#V" n="111"/>seminatus ab spiro, quod est semine. Quare
+            <lb ed="#V" n="112"/>hoc nomine denotantur illi qui incerto patre
+            <lb ed="#V" n="113"/>nascuntur, quasi patre nihil aliud quam
+            se<lb ed="#V" n="114" break="no"/>men habentes. Nothi uero, ut Quintilia. lib. 2.
+            <lb ed="#V" n="115"/>inquit, sunt illi, qui ex uxore nou legit ima,
+            nem<lb ed="#V" n="116" break="no"/>pe, ex adulcerio sunt geniti, quicquid enim
+            in<lb ed="#V" n="117" break="no"/>certum est Graeci nothum appellant, ueluti
+            no<lb ed="#V" n="118" break="no"/>tham febrim, quae certum terminum &amp;
+            perio<lb ed="#V" n="119" break="no"/>dum non seruat. Illi uero qui ex sacrilegio,
+            nem<lb ed="#V" n="120" break="no"/>pe, ex clerico, monacho, uel moniali
+            procrea<lb ed="#V" n="121" break="no"/>ti sunt, petori etiam nomine sunt digni.
+            Quan<lb ed="#V" n="122" break="no"/>uis ad rem satis est has quatuor ad duas
+            spe<lb ed="#V" n="123" break="no"/>cies reducere, ut naturales &amp; manreres idem
+            <lb ed="#V" n="124"/>sint, scilicet, qui absque peiori crimine quam
+            <pb ed="#V" n="148-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Iornicatione nascuntur. Spurii uero &amp; nothi,
+            <lb ed="#V" n="2"/>quorum geniture adulterium uel stuprum uel
+            <lb ed="#V" n="3"/>sacrilegium adiicitur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3110">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Et per hoc primum argumentum solut um
+            re<lb ed="#V" n="5" break="no"/>stat, nam etsi spurii secundum naturae legem,
+            <lb ed="#V" n="6"/>quae est etiam brutis communis, generentur,
+            <lb ed="#V" n="7"/>non tamen secundum eam, quae hominibus est
+            <lb ed="#V" n="8"/>peculiaris.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3124">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas, legitimum matrimonium
+            <lb ed="#V" n="10"/>dupliciter usu uenire, scilicet, in con scientia
+            se<lb ed="#V" n="11" break="no"/>cundum ueritatem, &amp; in foro exteriori
+            secun<lb ed="#V" n="12" break="no"/>dum iudicium ecclesiae, tunc ergo accidere
+            po<lb ed="#V" n="13" break="no"/>test, ut qui sunt in rei ueritate legitimi, ceu ille
+            <lb ed="#V" n="14"/>gitimi habeantur, atque adeo contra iustitiae
+            ue<lb ed="#V" n="15" break="no"/>ritatem ab haereditare sint abdicati, quod nefas
+            <lb ed="#V" n="16"/>esse uidetur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3145">
+            Respondetur, quod si
+            contrahen<lb ed="#V" n="17" break="no"/>tes bona fide putent, nullum inter eos interesse
+            <lb ed="#V" n="18"/>impedimentum cognationis aut alius generis
+            <lb ed="#V" n="19"/>quominus matrimonium sit ualidum, &amp;
+            con<lb ed="#V" n="20" break="no"/>trahant non clam, sed in facie ecclesiae, culpae
+            <lb ed="#V" n="21"/>omnino expertes sunt, &amp; quamuis postmodum
+            <lb ed="#V" n="22"/>impedimentum compertum fuerit, matr
+            mo<lb ed="#V" n="23" break="no"/>niumque dissoluatur, nihilominus filii cum illa
+            <lb ed="#V" n="24"/>bona fide &amp; in facie ecclesiae geniti habentur
+            <lb ed="#V" n="25"/>legitimi, ut. c. Cum inter, qui filii sint legitimi.
+            <lb ed="#V" n="26"/>Si uero matrimonium fuit clandestinum, unc
+            <lb ed="#V" n="27"/>ignorantia &amp; bona fides parentum non
+            patroci<lb ed="#V" n="28" break="no"/>natur liberis, ut propter illam possint se in
+            iu<lb ed="#V" n="29" break="no"/>dicio tanquam liberi defendere, quia ecclesia in
+            <lb ed="#V" n="30"/>odium clandestini matrimonii bonam illam
+            fi<lb ed="#V" n="31" break="no"/>dem repellit, tum propter culpam, quam
+            clan<lb ed="#V" n="32" break="no"/>culo contrahendo committunt, tum quia illa
+            <lb ed="#V" n="33"/>ignorantia non prorsus bona fides reputatur,
+            <lb ed="#V" n="34"/>quoniam si publicitus contraherent,
+            praesumun<lb ed="#V" n="35" break="no"/>tur ueritatem potuisse nos. Et uice uersa si ma
+            <lb ed="#V" n="36"/>Ia fide contraxerunt, nempe, uel quia sciebant,
+            <lb ed="#V" n="37"/>se non posse contrahere, uel ignorantiam
+            habe<lb ed="#V" n="38" break="no"/>bant crassa. n quam u ncere tenebantur, tunc
+            <lb ed="#V" n="39"/>quamuis in facie ecclesiae publicitus contrahant,
+            <lb ed="#V" n="40"/>non tamen illa solennitas suffragatur filiis ut
+            <lb ed="#V" n="41"/>habeantur legitimi propter malam fidem
+            pa<lb ed="#V" n="42" break="no"/>rentum. Vtrumque membrum ut dist. 28. qu. 1.
+            <lb ed="#V" n="43"/>articu. 2. expositum reliquimus, definitum est
+            <lb ed="#V" n="44"/>cap.! Cum inhibitio de clandestina. desponsa.
+            <lb ed="#V" n="45"/>Itaque ad hoc quod filii sint legitimi, utrunque
+            <lb ed="#V" n="46"/>requiritur, &amp; bona fides parentum, &amp; quod
+            ma<lb ed="#V" n="47" break="no"/>trimonium sit publicum. Quamuis glossa
+            ibi<lb ed="#V" n="48" break="no"/>dem, &amp; foitasse non aspernenda, dicat, quod
+            quan<lb ed="#V" n="49" break="no"/>do matrimonium est publicum sufticit bona
+            <lb ed="#V" n="50"/>fides alterius coniugis, ut filui habeantur
+            legiri<lb ed="#V" n="51" break="no"/>mi.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3224">
+            Secunda conclusio. Filii il legit imi
+            utrius<lb ed="#V" n="52" break="no"/>que generis, scilicet, siue naturales sint &amp;
+            man<lb ed="#V" n="53" break="no"/>zeres, siue spurii &amp; nothi, honoribus publicis
+            <lb ed="#V" n="54"/>parentumque haereditate priuantur, quamuis
+            <lb ed="#V" n="55"/>non omnes eodem pacto, sed magno
+            discrimi<lb ed="#V" n="56" break="no"/>nis interuallo. Hanc conclusionem late &amp;
+            ex<lb ed="#V" n="57" break="no"/>plicite lib. 4. De iustitia &amp; iure, quaest. 5. artic. 1.
+            <lb ed="#V" n="58"/>pro capto nostro tractauimus. In primis
+            om<lb ed="#V" n="59" break="no"/>nes honoribus publicis priuantur, quia ad
+            or<lb ed="#V" n="60" break="no"/>dines sacros suscipiendos irregulares sunt, &amp; ad
+            <lb ed="#V" n="61"/>episcopatum inhabiles, nisi cum eis
+            dispense<lb ed="#V" n="62" break="no"/>tur, atque ad alia ciuilia munera obeunda
+            secun<lb ed="#V" n="63" break="no"/>dum quod Caesarum leges aut aliorum regum
+            <lb ed="#V" n="64"/>peculiares decreuerunt
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3255">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Sed quantum ad haereditatem niturales
+            qui<lb ed="#V" n="66" break="no"/>dem dummodo pater aut mater alios habeat
+            <lb ed="#V" n="67"/>legitimos, in nullam possunt, assis parte ab
+            in<lb ed="#V" n="68" break="no"/>teitato succedere nam testator non uidetur alie.
+            <lb ed="#V" n="69"/>uas successiones propriis anteponere. I. Cum
+            <lb ed="#V" n="70"/>acutis simi C. de lideicommist. Vnde lex Hisos.
+            <lb ed="#V" n="71"/>na. 9. Tauri, origine duxit, quae spurios ab
+            hae<lb ed="#V" n="72" break="no"/>reditate repellit. Potest tame mater haeredem
+            <lb ed="#V" n="73"/>illum ex quinta parte afsis instituere, imo &amp;
+            <lb ed="#V" n="74"/>pater: quia unusquisque potest quintam
+            par<lb ed="#V" n="75" break="no"/>tem, exceptis legatis piis, cuicunque extraneo
+            <lb ed="#V" n="76"/>legare: Si uero mater prolem non habet
+            legiti<lb ed="#V" n="77" break="no"/>mam, tunc tilius naturalis ei succedit ab
+            inte<lb ed="#V" n="78" break="no"/>stato, non tamen patri propter eius
+            certitudi<lb ed="#V" n="79" break="no"/>nem. Spurii uero &amp; nothi, nempe, qui ex dam.
+            <lb ed="#V" n="80"/>nato coitu nascuntur, scilicet, uel ex adulterio
+            <lb ed="#V" n="81"/>stupro, aut saccilegio, neque patri neque matri
+            <lb ed="#V" n="82"/>ab intestato succedunt. Tenentur autem pare.
+            <lb ed="#V" n="83"/>tes iure naturae illos alere &amp; educare, si habeant
+            <lb ed="#V" n="84"/>in bonis, &amp; possint id commode facere. Quod
+            <lb ed="#V" n="85"/>dixerim propter matrem adulteram, quae sine
+            <lb ed="#V" n="86"/>licentia mariti nihil potest expendere,
+            praeter<lb ed="#V" n="87" break="no"/>quam quod citra scandalum &amp; periculum
+            ne<lb ed="#V" n="88" break="no"/>quiret spurtum filium nutrire. Patrem uero li.
+            <lb ed="#V" n="89"/>cet esse matrimonio solutus, non arbitror ri.
+            <lb ed="#V" n="90"/>gore iuris teneri filium spurium tollere tale
+            <lb ed="#V" n="91"/>re, quia non tenetur credere suum esse. Neque
+            <lb ed="#V" n="92"/>uero si credat, cura sibi incumbit, sed matri, si
+            <lb ed="#V" n="93"/>potest, cuius certus est filius. Si uero mater non
+            <lb ed="#V" n="94"/>posset, tunc pater ex quadam naturali mi
+            seri<lb ed="#V" n="95" break="no"/>cordia deberet eum educare.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3328">
+            At uero neuter
+            <lb ed="#V" n="96"/>parentum uetatur quintam bonorum eis
+            lega<lb ed="#V" n="97" break="no"/>re. Hacenus de illis qui uel ex adulterio uel
+            <lb ed="#V" n="98"/>incestu oriuntur. Nam de illis, qui nascuntur
+            <lb ed="#V" n="99"/>ex sacrilegio, nempe, de filiis sacerdotum aut
+            <lb ed="#V" n="100"/>monachorum peculiares leges
+            Hispasorug<lb ed="#V" n="101" break="no"/>acrius acerbiusque in odium talis saeritegii
+            de<lb ed="#V" n="102" break="no"/>cernunt, ut loco citato latius explicuimus. E*.
+            <lb ed="#V" n="103"/>tat enim lex Regia. 22. tit. 3. lib. 1. &amp; l. 2. titu. 1.
+            <lb ed="#V" n="104"/>lb. 5. ordinamenti. quibus sancitur ne
+            clerico<lb ed="#V" n="105" break="no"/>rum filii (&amp; in. l. 9. Tauri extenditur usque ad si
+            <lb ed="#V" n="106"/>lios religiosorum) habieant neque haereditare
+            <lb ed="#V" n="107"/>possint bona suorum parentum aut
+            consangui<lb ed="#V" n="108" break="no"/>neorum, neque suscipiant. Habetur enim
+            Hisoa<lb ed="#V" n="109" break="no"/>ne, Ni ayan. Quo utique uerbo uidetur lex cos
+            <lb ed="#V" n="110"/>prorsus inhabiles reddere ad ssuscipiendum
+            do<lb ed="#V" n="111" break="no"/>minium eorum, quae sini per haereditatem
+            re<lb ed="#V" n="112" break="no"/>linquatur. Hoc ergo, n, tallor, discrimen est in
+            <lb ed="#V" n="113"/>ter filios ex adulterio secularium &amp; filios
+            cleri<lb ed="#V" n="114" break="no"/>eorum, quod licet utrique priuentur haereditate,
+            <lb ed="#V" n="115"/>non tamen prorsus aequaliter fiunt inhabiles
+            <lb ed="#V" n="116"/>ad suscipiendum. Et ideo quamuis si pater
+            adul<lb ed="#V" n="117" break="no"/>ter secularis cares legitima prole relinquat
+            bo<lb ed="#V" n="118" break="no"/>na suo filio spurio, fiscus possit fibi
+            adiudica<lb ed="#V" n="119" break="no"/>re, nihilominus lex illa penalis est, &amp; ideo que
+            <lb ed="#V" n="120"/>usque filius condennetur, potest illa bona
+            abs<lb ed="#V" n="121" break="no"/>que culpa possidere, atque adeo si pater bona
+            <lb ed="#V" n="122"/>illa secreto concredat amico, ut ea traducat in
+            <lb ed="#V" n="123"/>filium, tenetur ille amicus lege naturae
+            serua<lb ed="#V" n="124" break="no"/>re, &amp; dare filio, nisi fiscus eu praeueniat. Dico,
+            <lb ed="#V" n="125"/>tenetur, nisi tamen timeat, quod siscus postea
+            <lb ed="#V" n="126"/>re comperta, ab eo sit eadem exacurus bona:
+            <lb ed="#V" n="127"/>quoniam non tenetur damnum illud
+            incurre<lb ed="#V" n="128" break="no"/>re: sed loquor dum res potest secreto &amp; cautt
+            <pb ed="#V" n="149-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>transigi. In filiis autem secundum &amp;
+            mona<lb ed="#V" n="2" break="no"/>chorum non id prorsus crediderim, nam cum
+            <lb ed="#V" n="3"/>sit inhabiles ad suscipiem dum dominium [quae
+            <lb ed="#V" n="4"/>quidem lex in odium infamis sacrilegii potest
+            <lb ed="#V" n="5"/>esse iusta ] non est expectanda condemnatio,
+            <lb ed="#V" n="6"/>sed sacerdos bona sua amico suo sub illo
+            pa<lb ed="#V" n="7" break="no"/>cto expresso uel tacito concredat, ut det filio,
+            <lb ed="#V" n="8"/>donatio illa non tenet, nec per illam
+            transfer<lb ed="#V" n="9" break="no"/>tur dominium uel in amicum uel in filium, sed
+            <lb ed="#V" n="10"/>in conscientia succedunt haeredes eius ab
+            inte<lb ed="#V" n="11" break="no"/>stato, uel si nullos habeat, cedunt uel in usus
+            <lb ed="#V" n="12"/>pauperum, uel in alios publicos. Si tamen
+            ab<lb ed="#V" n="13" break="no"/>solute &amp; sine pacto illa dederit tali amico,
+            quam<lb ed="#V" n="14" break="no"/>uis amicus intellerit, animum sacerdotis
+            es<lb ed="#V" n="15" break="no"/>se, ut trans fundat in filium diuinum,
+            nihilo<lb ed="#V" n="16" break="no"/>minus acquirit, &amp; potest cum bona
+            conscien<lb ed="#V" n="17" break="no"/>tia, si uult, sibi retinere. Sed tames potest, si
+            li<lb ed="#V" n="18" break="no"/>buerit, tanquam bona sua propria dare filio sa
+            <lb ed="#V" n="19"/>cerdoris. Haec latius loco citare. De iustitia &amp;
+            <lb ed="#V" n="20"/>iure diduximus.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3450">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Vnde ad secundum argumentum
+            responde<lb ed="#V" n="22" break="no"/>tur, quod damnum potest quispiam
+            duplici<lb ed="#V" n="23" break="no"/>cer incurrere, uno modo ob id, quod ei
+            subtra<lb ed="#V" n="24" break="no"/>hitur, cuius iam ius sibi erat quaesitum &amp;
+            debi<lb ed="#V" n="25" break="no"/>tum. Et hoc pacto illegitimus filius nullum
+            dam<lb ed="#V" n="26" break="no"/>num incurrit. Alio modo per hoc, quod
+            ali<lb ed="#V" n="27" break="no"/>quid ei non sit debitum, quod alias posset esse
+            <lb ed="#V" n="28"/>debitum. Atque hoc modo nihil obstat,
+            quo<lb ed="#V" n="29" break="no"/>minus filiis, qui extra matrimonium na
+            scun<lb ed="#V" n="30" break="no"/>tur, non acquiratur ius, nec debitum fiat, id
+            <lb ed="#V" n="31"/>quod alias per matrimonium fieret debitum.
+            <lb ed="#V" n="32"/>Neque hoc tribuitur poenae propter eorum
+            <lb ed="#V" n="33"/>culpam, sed potius naturae &amp; fortunae. Haud
+            <lb ed="#V" n="34"/>enim reputatur poena, quod qui non nascitur
+            <lb ed="#V" n="35"/>parentibus regibus non sit Regni haeres, neque
+            <lb ed="#V" n="36"/>quod qui nascuntur ex paupere aut ex intecto
+            <lb ed="#V" n="37"/>sanguine, pauperiem aut aliam labem
+            contra<lb ed="#V" n="38" break="no"/>hant. Nisi poenam dixeris esse peccati Adae.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3493">
+            <lb ed="#V" n="39"/><milestone ed="#V" unit="p" rend="indent"/> Quod si rursus arguas. Lex humana instar
+            <lb ed="#V" n="40"/>diuinae condenda est. Deus autem bona
+            natu<lb ed="#V" n="41" break="no"/>ralia illegitimis filiis non subtrahit, imo
+            non<lb ed="#V" n="42" break="no"/>nunquam locupletur eis largitur, quam
+            legi<lb ed="#V" n="43" break="no"/>timis tam secundum corpus, quam secundum
+            <lb ed="#V" n="44"/>animam, ergo non decuit humanam legem
+            il<lb ed="#V" n="45" break="no"/>lud discrimen interficere. Negatur
+            consequen<lb ed="#V" n="46" break="no"/>tia. In congressu enm illegitimo consideratur
+            <lb ed="#V" n="47"/>quod naturale est, &amp; quod est culpabile,
+            qua<lb ed="#V" n="48" break="no"/>tenus enim naturalis est, &amp; legitimis &amp;
+            illegi<lb ed="#V" n="49" break="no"/>timis est communis, &amp; ideo Deus tanquam
+            au<lb ed="#V" n="50" break="no"/>thor naturae secundum illam rationis
+            aequali<lb ed="#V" n="51" break="no"/>tatem concurrit ad dotandam prolem bonis
+            <lb ed="#V" n="52"/>naturalibus. Secundum autem, quod est coitus
+            cul<lb ed="#V" n="53" break="no"/>pabils, lex humana illustrata etiam diuinitus
+            <lb ed="#V" n="54"/>tum per naturae lumen, tum etiam ecclesia per
+            <lb ed="#V" n="55"/>spiritum sanctum pronunciat filios illegitimos.
+            <lb ed="#V" n="56"/>Et est in lege ueteri nonnullum huiusce rei,
+            exem<lb ed="#V" n="57" break="no"/>plum. Legitur enim Genes. 25. quod Abraham
+            <lb ed="#V" n="58"/>dedit omnia bona Isaac filio Sarae, filiis autem
+            <lb ed="#V" n="59"/>concubinarum largitus est munera, &amp; tamen
+            <lb ed="#V" n="60"/>illi non erant filui illegitimi, quoniam matres
+            <lb ed="#V" n="61"/>eorum licet dicantur concubinae, erant tamen
+            <lb ed="#V" n="62"/>uxores, ut distinct. 33 explicuimus, ergo
+            for<lb ed="#V" n="63" break="no"/>ciori ratione potest lex humana illegitimos ab
+            <lb ed="#V" n="64"/>haereditate secludere,
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3553">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Possunt filum illegitimi fieri
+            <lb ed="#V" n="66"/>per legem legitimi, non quidem, ut tertium
+            ar<lb ed="#V" n="67" break="no"/>gumentum contendebat, faciendo quod
+            coi<lb ed="#V" n="68" break="no"/>tus, qui illegitimus fuerat, fiat legit imus, quia
+            <lb ed="#V" n="69"/>ad praeteritum non est potentia, sed hoc pacto,
+            <lb ed="#V" n="70"/>quod a damnis &amp; incommodis, quae illegitimi
+            <lb ed="#V" n="71"/>per legem incurrunt, per principes quoque aut
+            <lb ed="#V" n="72"/>per ecclesiam liberentur. Nam quod per legem
+            <lb ed="#V" n="73"/>inducitur, per legem quoque reuocari potest,
+            <lb ed="#V" n="74"/>cum igitur il legitimi per legem fiant, possunt
+            <lb ed="#V" n="75"/>priuilegio principum legitimi fieri.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3584">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Et sunt sex modi &amp; uiae, quibus il legitimi
+            <lb ed="#V" n="77"/>hoc beneficium consequuntur, duo scilicet
+            secun<lb ed="#V" n="78" break="no"/>dum canonica iura, &amp; quatuor secundum
+            Cae<lb ed="#V" n="79" break="no"/>sarea. Primus modus est, dum soluti ex
+            simpli<lb ed="#V" n="80" break="no"/>ci fornicatione filium suscipiunt, &amp;
+            postmo<lb ed="#V" n="81" break="no"/>dum in facie ecclesiae matrimonium contrahunt.
+            <lb ed="#V" n="82"/>Decretum est Alexandri. 3. cap. &amp; capi.
+            Tan<lb ed="#V" n="83" break="no"/>ta, qui filii sint legitimi. Id quod &amp; legibus
+            ci<lb ed="#V" n="84" break="no"/>uilibus concessum est, ut. S. ult. Insti. de nuptiis
+            <lb ed="#V" n="85"/>&amp; in l. Cum quis. C. de naturas. liber. &amp; in Au
+            <lb ed="#V" n="86"/>then. Quibus mod. naturales effician. legit. S.
+            <lb ed="#V" n="87"/>Si quis igitur collat. 7. Vtrum uero is
+            legiti<lb ed="#V" n="88" break="no"/>morum modus sit etiam sufficiens ad
+            hono<lb ed="#V" n="89" break="no"/>res ecclesiasticos, nempe, ad sacros ordines
+            su<lb ed="#V" n="90" break="no"/>scipiendos, ambigitur. At quia poenae
+            restrin<lb ed="#V" n="91" break="no"/>gendae sunt, fauoresque ampliandi, uer
+            isimi<lb ed="#V" n="92" break="no"/>lius est, quod simpliciter fiant legitimi etiam
+            <lb ed="#V" n="93"/>ad sacros ordines. Si uero uir uiuente uxore
+            <lb ed="#V" n="94"/>aut uxor uiuente uiro ex adultero talem
+            fi<lb ed="#V" n="95" break="no"/>lium susceperint, quamuis postea defuncto
+            con<lb ed="#V" n="96" break="no"/>iuge legitimum matrimonium contrahant,
+            <lb ed="#V" n="97"/>proles non sit legitima, ut habetur in dicto
+            ca<lb ed="#V" n="98" break="no"/>pitul. Tanta.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3637">
+            <lb ed="#V" n="99"/><milestone ed="#V" unit="p" rend="indent"/> Secundus modus est per dispensationem
+            <lb ed="#V" n="100"/>Pontificis. Sed tamen huiusmodi dispensatio
+            <lb ed="#V" n="101"/>locum duntaxat habet in sacris suscipiendis,
+            <lb ed="#V" n="102"/>nam per Pontificis dispensationem tollitur
+            ir<lb ed="#V" n="103" break="no"/>regularitas. Sed tamen quantum ad
+            baeredita<lb ed="#V" n="104" break="no"/>tis successionem res deferenda est ad Caesares
+            <lb ed="#V" n="105"/>&amp; Reges. Nam quamuis capitul. Per
+            uencrabi<lb ed="#V" n="106" break="no"/>lem, qui filum sint legit. Papa dicat, super hoc
+            <lb ed="#V" n="107"/>apostolicam sedem plenam habere potestatem,
+            <lb ed="#V" n="108"/>etiam ut filii parentibus succedant. Quod &amp;
+            <lb ed="#V" n="109"/>Ioannes Glossator illic extendit ad totum
+            Chri<lb ed="#V" n="110" break="no"/>stianum orbem propterea quod dum in
+            spiri<lb ed="#V" n="111" break="no"/>tualibus dispensat, uidetur a fortiori in
+            tempo<lb ed="#V" n="112" break="no"/>ralibus, quae minora sunt dispensare. Tamen
+            <lb ed="#V" n="113"/>glossa alia, quae plurimum usu &amp; more
+            celebra<lb ed="#V" n="114" break="no"/>tur est quod idem summus Pontifex quantum ad
+            <lb ed="#V" n="115"/>successiones nequeat spurios legit mos facere,
+            <lb ed="#V" n="116"/>nisi in terris, quae tibi sunt temporaliter
+            su<lb ed="#V" n="117" break="no"/>biectae, de quibus ideo textus ille glossandus
+            <lb ed="#V" n="118"/>est. Id quod Alexander eodem titu. ca. Lator.
+            <lb ed="#V" n="119"/>sentire uidetur. Nam haereditatum successio,
+            <lb ed="#V" n="120"/>ut quae res temporalis est, ad Rempublicam
+            ci<lb ed="#V" n="121" break="no"/>uilem spectat. Attamen causa cognoscendi ma
+            <lb ed="#V" n="122"/>trimouium, sit ne legitimum, ex quo pendet
+            <lb ed="#V" n="123"/>filios esse legitimos, atque adeo hae editas, ad
+            <lb ed="#V" n="124"/>summum attinet Pontisicem, ut eodem cap. La
+            <lb ed="#V" n="125"/>tor. habetur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3699">
+            <lb ed="#V" n="126"/><milestone ed="#V" unit="p" rend="indent"/> Alii quatuor modi sunt iuris Caesarum,
+            qui<lb ed="#V" n="127" break="no"/>bus naturalis fit legitimus. Primus est, si pater
+            <lb ed="#V" n="128"/>filium naturalem curiae Imperatoris ofterat
+            <pb ed="#V" n="149-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tunc enim propter curiae honestatem fit
+            legi<lb ed="#V" n="2" break="no"/>timus, ut locis citatis Institu. Authent. &amp; C. est
+            <lb ed="#V" n="3"/>uidere.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3720">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Secundus, si pater nominet eum legitimum
+            <lb ed="#V" n="5"/>haeredem, &amp; filius testamentum postmodum
+            im<lb ed="#V" n="6" break="no"/>peratori offerat. Intelligitur tamen, nisi
+            testa<lb ed="#V" n="7" break="no"/>tor filium habeat legitimum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3732">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Tertius casus est, si deficiente alio legitimo
+            <lb ed="#V" n="9"/>filius iple se curiae Caesaris oflerat ad officium
+            <lb ed="#V" n="10"/>aliquod obeundum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3742">
+            <lb ed="#V" n="11"/><milestone ed="#V" unit="p" rend="indent"/> Quartus!, si pater in publico instrumento cum
+            <lb ed="#V" n="12"/>trium testium subscriptione eum legitimum
+            no<lb ed="#V" n="13" break="no"/>minet.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3753">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Ricardus adhuc quintum adhibet, si filia
+            na<lb ed="#V" n="15" break="no"/>turalis nubat officialt curiae.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3761">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Et sextum, si ipsa concubina filium offerat
+            <lb ed="#V" n="17"/>Caesari. Sed ista, quia ex mero iure humano
+            <lb ed="#V" n="18"/>pendent, in diuersis prouinciis &amp; nationibus
+            <lb ed="#V" n="19"/>uarietatem suscipiunt, in quibus ideo non est
+            <lb ed="#V" n="20"/>plus immorandum. Tertium igitur
+            argumen<lb ed="#V" n="21" break="no"/>tum partim solutum est. Sed ad alterum
+            mem<lb ed="#V" n="22" break="no"/>brum respondetur, quod Papa &amp; principes
+            <lb ed="#V" n="23"/>possunt quidem ciuibus suis &amp; subditis per sua
+            <lb ed="#V" n="24"/>priuilegia beneficia indulgere, non tamen
+            eos<lb ed="#V" n="25" break="no"/>dem ciues suis iuribus sine ipsorum culpa spolia
+            <lb ed="#V" n="26"/>re. Et ideo possunt ex illegitimis legitimos
+            crea<lb ed="#V" n="27" break="no"/>re, non tamen subinde eos qui legitimi sunt, il
+            <lb ed="#V" n="28"/>legitimos efficere.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3793">
+            Caeterum quia dictum est
+            <lb ed="#V" n="29"/>per illicitum concubitum tum affinit ate contra
+            <lb ed="#V" n="30"/>hi, tum &amp; filios illegitimos procreari,
+            interse<lb ed="#V" n="31" break="no"/>runt hic nonnulli interpretes Magistri
+            Senven<lb ed="#V" n="32" break="no"/>tiarum, autorem ipsum secuti, species luxuriae.
+            <lb ed="#V" n="33"/>Quae certe ad propositum nihil attinet.
+            Perti<lb ed="#V" n="34" break="no"/>net enim disputatio haec ad materiam
+            tempe<lb ed="#V" n="35" break="no"/>rantiae. Quam ideo materiam Sanctus Thomas.
+            <lb ed="#V" n="36"/>2. 2. quaeit io. 154. coplosissime, quod suum m.
+            <lb ed="#V" n="37"/>geniam est, &amp; disertissime pertractat. Sunt autem
+            <lb ed="#V" n="38"/>species istae numero septem, quas generali
+            nomi<lb ed="#V" n="39" break="no"/>ne fornicationis Apostolus. 1. Golosseni. 3.
+            <lb ed="#V" n="40"/>comprehendit.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3822">
+            At uero dum mera fornicatio
+            so<lb ed="#V" n="41" break="no"/>luti cum soluta, etiam si sit uidua, nomen
+            gene<lb ed="#V" n="42" break="no"/>ris trahitur ad speciem, quare simplex
+            forni<lb ed="#V" n="43" break="no"/>catio, ponitur prima &amp; minima infimaque
+            spe<lb ed="#V" n="44" break="no"/>cies, luxuriae ex genere suo. Secunda species
+            ascen<lb ed="#V" n="45" break="no"/>dendo est stuprum, nempe, corruptio uit ginis.
+            <lb ed="#V" n="46"/>Additur enim illic noua ratio iniustx lae sionis
+            <lb ed="#V" n="47"/>propter damnum uirgini illatum, &amp; iniuriam
+            <lb ed="#V" n="48"/>parentibas irrogatam. Quamuis fortasse dum
+            <lb ed="#V" n="49"/>uirgo ultro se ottert species non mutetur, ut
+            <lb ed="#V" n="50"/>ut supra distinctio. 1B. quaestione. 2. articulo. 4.
+            <lb ed="#V" n="51"/>disputauimus. Si uero additur uiolentia, est
+            <lb ed="#V" n="52"/>raptus. Quarta species est adulterui, per quod
+            <lb ed="#V" n="53"/>uiolatur iustitia &amp; coniugalis fides. Quinta,
+            <lb ed="#V" n="54"/>incestus, puta, cum consanguinea uel affini.
+            <lb ed="#V" n="55"/>de quo distinctione. 37. Sexta est sacrilegium,
+            <lb ed="#V" n="56"/>nempe, sacerdotis, monachi uel monialis, &amp;
+            <lb ed="#V" n="57"/>propterea filii ex sacrilegio nati, longe
+            acer<lb ed="#V" n="58" break="no"/>bius ab omni haereditate propelluntur.
+            Septi<lb ed="#V" n="59" break="no"/>ma denique atque omnium pessima est
+            nefan<lb ed="#V" n="60" break="no"/>dum flagitium contra naturam. De quo
+            Au<lb ed="#V" n="61" break="no"/>gustinus in libr. de adulterinis coniugiis, &amp;
+            re<lb ed="#V" n="62" break="no"/>fertur cano. Adulterii. 32. quaestione septima.
+            <lb ed="#V" n="63"/>Adulterii malum uincit fornicationem,
+            uinci<lb ed="#V" n="64" break="no"/>tur ab incestu, sed horum omnium pessimum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>est quod contra naturam fit, ut si uir membro
+            <lb ed="#V" n="66"/>mulieris non ad hoc concesso utatur. Hoc
+            exe<lb ed="#V" n="67" break="no"/>crabiliter fit in meretrice, sed execrabilius fit in
+            <lb ed="#V" n="68"/>uxore. Horum autem disputatio presenti
+            lo<lb ed="#V" n="69" break="no"/>co praetereunda est.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b32nus-Dd1e3891">
+          <head xml:id="ddsliv-b32nus-Hd1e3893">Articulus 5</head>
+          <head xml:id="ddsliv-b32nus-Hd1e3895" type="question-title">Utrum omne coniugium quod inter consanguineos et affines contractum est sit per divortium dirimendum</head>
+          <p xml:id="ddsliv-b32nus-d1e3898">
+            <lb ed="#V" n="70"/>ARTICVLVS V.
+            <lb ed="#V" n="71"/>Vtrum omne coniugium, quod inter
+            consan<lb ed="#V" n="72" break="no"/>guineos &amp; affines contractum est, sit per
+            <lb ed="#V" n="73"/>diuortium dirimendum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3909">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="initial"/> Ande quaeritur de modo, quo
+            <lb ed="#V" n="75"/>est inter consanguineos &amp;
+            af<lb ed="#V" n="76" break="no"/>fines matrimonium dirimendum.
+            <lb ed="#V" n="77"/>Et arguitur, quod non omne
+            <lb ed="#V" n="78"/>huiusmodi coniuginm debeat
+            <lb ed="#V" n="79"/>dissolui Quicquid ecclesia
+            fa<lb ed="#V" n="80" break="no"/>cit, nutu dei efficit, solet aute
+            <lb ed="#V" n="81"/>aliquando secundum allegata &amp; probata cos
+            <lb ed="#V" n="82"/>coniugere, qui re uera erant occulte cognati, et
+            <lb ed="#V" n="83"/>go illos Deus tunc coniunxit, quos aute Dens
+            <lb ed="#V" n="84"/>coniunuit, homo separare non deb-t, ergo quum
+            <lb ed="#V" n="85"/>uis postea impedimentum comperiatur, non est
+            <lb ed="#V" n="86"/>matrimonium distoluendum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3941">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Si deberet eiusmodi matrimonit
+            di<lb ed="#V" n="88" break="no"/>strahi, per uiam accusationis esset procedendum,
+            <lb ed="#V" n="89"/>quandoquidem non nisi propter crimen distet
+            <lb ed="#V" n="90"/>uitur, accusationem uero in scripto praecedere
+            <lb ed="#V" n="91"/>debet, qua se homo poenae taRi onis subitcit,
+            <lb ed="#V" n="92"/>quod impraesentiarum locum nou habet, ergo
+            <lb ed="#V" n="93"/>non est dirimendum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3961">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si in iudicio ad ditimem dum
+            matrimo<lb ed="#V" n="95" break="no"/>nium esset procedendum, deberent legitimi
+            te<lb ed="#V" n="96" break="no"/>stes adhiberi, ueluti in aliis sorensibus causis,
+            <lb ed="#V" n="97"/>hoc tamen est falsum, quia in alus omnes fide
+            <lb ed="#V" n="98"/>digni producuntur, in hac uero non
+            admittun<lb ed="#V" n="99" break="no"/>tur extranei, ergo huiusmodi matrimonium uia
+            <lb ed="#V" n="100"/>iuridica non dirimitur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3980">
+            <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est textus Innocentii citatus
+            <lb ed="#V" n="102"/>in capitu. Non debet, de consanguinit. &amp;
+            affini<lb ed="#V" n="103" break="no"/>ta. ubi contrahentes in quarto gradu consan.
+            <lb ed="#V" n="104"/>guinitatis &amp; affinitatis separari iubentur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e3992">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Ad quaestionem, quae facillima est, secundum
+            <lb ed="#V" n="106"/>numerum argumentorum tribus conclusioni.
+            <lb ed="#V" n="107"/>bus respondetur. Prima. Omne matrimonium,
+            <lb ed="#V" n="108"/>quod cum impedimento dirimente contractum
+            <lb ed="#V" n="109"/>est, dissolui debet. Inter quae quidem
+            impe<lb ed="#V" n="110" break="no"/>dimenta, ut dictum est, consanguinitas,
+            aftini<lb ed="#V" n="111" break="no"/>tas, &amp; publica honestas connumerantur.
+            Con<lb ed="#V" n="112" break="no"/>clusio est liquida, quoniam si impedimentum
+            <lb ed="#V" n="113"/>est dirimens, concubitus est fornicarius atque
+            <lb ed="#V" n="114"/>adeo peccatum, quod si coniuges ipsi reputati
+            <lb ed="#V" n="115"/>cauere nequeunt, per ecclesiam sunt separandi.
+            <lb ed="#V" n="116"/>Et quidem conclusio iam in superioribus satis
+            <lb ed="#V" n="117"/>est comprobata.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4024">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Sed de forma quaeritur, utrum ipsi priuatim
+            <lb ed="#V" n="119"/>non expectato iudicio ecclesiae possint a se
+            in<lb ed="#V" n="120" break="no"/>uicem deuertere. Respondetur, quod si
+            impe<lb ed="#V" n="121" break="no"/>dimentum. satis nouerint, &amp; matrimontum
+            <lb ed="#V" n="122"/>fuerit clandestinum, non est dubium quin u
+            <pb ed="#V" n="150-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>terque altero inuito possit imo, debeat
+            separa<lb ed="#V" n="2" break="no"/>ri, quia de illo matrimonio, quod m iudicio,
+            <lb ed="#V" n="3"/>probari non potest, non est ecclesia sententia
+            <lb ed="#V" n="4"/>expectanda. Si uero matrimonium fuerit in
+            fa<lb ed="#V" n="5" break="no"/>cie ecclesiae celebratum, siue bona siue mala
+            fi<lb ed="#V" n="6" break="no"/>de, &amp; impedimentum fuerit uel antea vel post
+            <lb ed="#V" n="7"/>plane manifesteque cognitum, pariter possunt
+            <lb ed="#V" n="8"/>priuata authoritate ab inuicem discedere, &amp;
+            <lb ed="#V" n="9"/>uterque illorum ad alias nuptias transire, nisi
+            <lb ed="#V" n="10"/>propter scandalum dum uiciniae constare
+            impe<lb ed="#V" n="11" break="no"/>dimentum non potest, uel nisi ecclesia eos
+            coge<lb ed="#V" n="12" break="no"/>re tentauerit in coniugio persistere, tunc enim
+            <lb ed="#V" n="13"/>debent impedimentum ei patefacere.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4071">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Sed contra pugnare uidetur argumentum,
+            <lb ed="#V" n="15"/>primo factum, quando ecclesia eos coniunxit,
+            <lb ed="#V" n="16"/>decepta tamen. Respondetur nihilominus, qu
+            <lb ed="#V" n="17"/>in iudicio ecclesiae interuenit diuina autoritas,
+            <lb ed="#V" n="18"/>quam ei Christus impertitus est, &amp; haec semper
+            <lb ed="#V" n="19"/>est solida &amp; firma, concurrit nihilominus, &amp;
+            <lb ed="#V" n="20"/>humanum eius iudicium, quod de hominum
+            <lb ed="#V" n="21"/>testimoniis colligitur, qua utique ratione falli
+            <lb ed="#V" n="22"/>saepe potest, illos ergo tunc Dens non
+            coniun<lb ed="#V" n="23" break="no"/>xit, imo uero praecepti, ut ueritate comperta
+            ec<lb ed="#V" n="24" break="no"/>clesia suum retractet iudicium.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4098">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> Quod si contra rursus arguas. Vinculum
+            ma<lb ed="#V" n="26" break="no"/>trimonii tauorabilius est, quam dominium,
+            re<lb ed="#V" n="27" break="no"/>rum uero dominia certo praefinitoque a iure
+            <lb ed="#V" n="28"/>tempore praescribuntur, ergo &amp; matrimonium.
+            <lb ed="#V" n="29"/>Respondetur quod vt est in regulis iuris,
+            Pos<lb ed="#V" n="30" break="no"/>sessor malae fidei ullo tempore non praescribit.
+            <lb ed="#V" n="31"/>Cum primum autem coniuges impedimentum
+            <lb ed="#V" n="32"/>non nouerit, mala fide inficiuntur. Quare ut ait
+            <lb ed="#V" n="33"/>ad hoc ipsum propositum Innocen. in ca. Non
+            <lb ed="#V" n="34"/>debet. de consangui. &amp; affinita. diuturnitas
+            tem<lb ed="#V" n="35" break="no"/>poris non minuit peccatum, sed auget. Cum
+            er<lb ed="#V" n="36" break="no"/>go consanguinitas faciat, ut concubitus sit
+            for<lb ed="#V" n="37" break="no"/>nicarius, non habet illic locum praescriptio,
+            po<lb ed="#V" n="38" break="no"/>tius quam super alia peccata iure diuino
+            pro<lb ed="#V" n="39" break="no"/>hibita. Secus autem de rerum dominio, quod
+            <lb ed="#V" n="40"/>consuetudo transferre potest, eo quod
+            princi<lb ed="#V" n="41" break="no"/>pes ad tranquillum statum reipublicae ius
+            ha<lb ed="#V" n="42" break="no"/>bent de rebus ciuium ipsis inuitis ditponendi.
+            <lb ed="#V" n="43"/>Imo &amp; in iure percipiendi decimas, quamuis
+            spi<lb ed="#V" n="44" break="no"/>rituale quid habeant adnexum, uim obtinet
+            <lb ed="#V" n="45"/>praescriptio, ut habetur de praescriptio. capi. De
+            <lb ed="#V" n="46"/>quarta. Matrimonium vero iure diuino &amp;
+            na<lb ed="#V" n="47" break="no"/>turae constitutum est, ut non nisi per consensus
+            <lb ed="#V" n="48"/>fiat, quos quidem ecclesia impedire potest. Et
+            <lb ed="#V" n="49"/>ideo fornicatio in incestuoso matrimonio
+            sem<lb ed="#V" n="50" break="no"/>per Durat. Quapropter nullus est matrimonii,
+            <lb ed="#V" n="51"/>fauor, quod per praescriptionem solidum illud
+            <lb ed="#V" n="52"/>fiat, quod nullum erat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4163">
+            <lb ed="#V" n="53"/><milestone ed="#V" unit="p" rend="indent"/> Accedit ad robur huius conclusionis
+            Inno<lb ed="#V" n="54" break="no"/>centius in cap. Quod super. de consangu. &amp;
+            af<lb ed="#V" n="55" break="no"/>finit. ubi ne in gradibus prohibitis
+            contraha<lb ed="#V" n="56" break="no"/>tur, iubet Pontifex, non obstante aliqua
+            tonsue<lb ed="#V" n="57" break="no"/>tudine, quae dicenda est potius corruptela,
+            pu<lb ed="#V" n="58" break="no"/>blice mnhibendum esse.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4180">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Quando per rebellionem
+            <lb ed="#V" n="60"/>imo etiam si per ignorantiam &amp; bonam fidem,
+            <lb ed="#V" n="61"/>iIlegitimum matrimonium retinetur,
+            matrimo<lb ed="#V" n="62" break="no"/>nium ipsum accusationi fit obnoxium.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4192">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Et nota quod non solum accusantur
+            perso<lb ed="#V" n="64" break="no"/>ne in matrimonio illegitimo persistentes,
+            ue<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>rum &amp; matrimonium ipsum. Etenim sicut
+            ma<lb ed="#V" n="66" break="no"/>trimonium, ut. 31. distinct. dictum est, per se
+            ex<lb ed="#V" n="67" break="no"/>cu satur, ita quando cum impedimento aliquo
+            <lb ed="#V" n="68"/>ecclesiae contrahitur, idipsum matrimonium ac
+            <lb ed="#V" n="69"/>cusari potest. Et ideo titulus decretalium sub
+            <lb ed="#V" n="70"/>illa forma inscribitur. Qui matrimonium
+            accu<lb ed="#V" n="71" break="no"/>sare possunt. Quo fit, ut etiam dum personae
+            bo<lb ed="#V" n="72" break="no"/>na fide contraxerunt, &amp; per ignorantiam
+            inuin<lb ed="#V" n="73" break="no"/>cibilem a culpa excusantur, nihilominus
+            matri<lb ed="#V" n="74" break="no"/>monium ipsum accusatur. Et ita habetur illic
+            <lb ed="#V" n="75"/>capitulo a nobis. &amp; Videtur. &amp; cum tua.
+            Proba<lb ed="#V" n="76" break="no"/>tur conclusio, quoniam accusatio ad hoc
+            in<lb ed="#V" n="77" break="no"/>stituta est, ne qui innocens existimatur, in
+            cul<lb ed="#V" n="78" break="no"/>pa persistat, sicut autem ex ignorantia facti
+            cul<lb ed="#V" n="79" break="no"/>pabili contingit aliquem innocentem
+            reputa<lb ed="#V" n="80" break="no"/>ri, qui in culpa est, ita &amp; ex ignorantia
+            alicu<lb ed="#V" n="81" break="no"/>ius circunstantiae ad contractum requisitae usu
+            <lb ed="#V" n="82"/>venit, ut contractus ipsa uitiosus sit &amp; pactum
+            <lb ed="#V" n="83"/>nullum, atque hac de causa potest
+            matrimo<lb ed="#V" n="84" break="no"/>nium accusari tum: propter alia
+            impedimen<lb ed="#V" n="85" break="no"/>ta, tum propter illud, quod est
+            consanguinita<lb ed="#V" n="86" break="no"/>tis &amp; affinitatis. Atqui accusatio coram
+            eccle<lb ed="#V" n="87" break="no"/>sia, cui incumbit de sacramentis censere, &amp; per
+            <lb ed="#V" n="88"/>sacros canones fieri debet, ut cap. 10. de
+            consan<lb ed="#V" n="89" break="no"/>gui. &amp; affinitat.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4255">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Quod si arguas. Sponsaliorum contractus
+            mul<lb ed="#V" n="91" break="no"/>to facilius dissoluitur quam matrimonium, &amp;
+            <lb ed="#V" n="92"/>tamen sponsalia non accusantur secundum
+            iu<lb ed="#V" n="93" break="no"/>ra, ergo nec debet accusari matrimonium.
+            Re<lb ed="#V" n="94" break="no"/>spondetur, id quod nondum est colligatum, non
+            <lb ed="#V" n="95"/>est cur accusetur, &amp; quia sponsalia nondum
+            ha<lb ed="#V" n="96" break="no"/>bent perpetuum uinculum, nec sunt proprie
+            ma<lb ed="#V" n="97" break="no"/>trimonium, ideo non accusantur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4276">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Atqui quemadmodum potest matrimonium
+            <lb ed="#V" n="99"/>accusari, ut dirimatur, ita potest, ut
+            sustinea<lb ed="#V" n="100" break="no"/>tur, defendi. Vnde potest iudicium pro
+            matri<lb ed="#V" n="101" break="no"/>monio iniri aut sub forma petitorii, ut si
+            mu<lb ed="#V" n="102" break="no"/>lier petat hunc aut illum eam sibi desponsasse,
+            <lb ed="#V" n="103"/>&amp; nolle datae fidei stare, ut cap. Super eo. eod.
+            <lb ed="#V" n="104"/>titu. &amp; cap. 1. &amp; Ex parte. &amp; Veniens. de
+            spon<lb ed="#V" n="105" break="no"/>salibus Auc potest ipsa uel ipse agere super
+            pos<lb ed="#V" n="106" break="no"/>sessorio, quia solicet cum iure matrimonum
+            fue<lb ed="#V" n="107" break="no"/>rint usi, ipsa uel ipse aliqua uana
+            impedimen<lb ed="#V" n="108" break="no"/>ta causatur, ut discedat, ut cap. Ex
+            conquestio<lb ed="#V" n="109" break="no"/>ne, &amp; cap. Ex transmissa. de restitu. spoliat. Et
+            <lb ed="#V" n="110"/>in prima forma potest alte, qui accusatur,
+            ex<lb ed="#V" n="111" break="no"/>cipere, quod sint consanguinei, uet alio
+            impe<lb ed="#V" n="112" break="no"/>dimento interdicti. Et tunc quousque
+            cau<lb ed="#V" n="113" break="no"/>sa cognoscatur, non sunt ad cohabitandum
+            co<lb ed="#V" n="114" break="no"/>gendi cap. ult. de cognatio spirituali.
+            Verunta<lb ed="#V" n="115" break="no"/>men si foemina a uiro petitur, &amp; probatur, uim
+            <lb ed="#V" n="116"/>a parentibus uel tutoribus pati, auferenda est
+            <lb ed="#V" n="117"/>ab eorum potestate, &amp; loco honesto
+            seque<lb ed="#V" n="118" break="no"/>stranda. Sed in secundo casit, quia melior est,
+            <lb ed="#V" n="119"/>conditio pos sidentis, non obstante
+            exceptio<lb ed="#V" n="120" break="no"/>ne regulariter qui possidet restituendus est,
+            ni<lb ed="#V" n="121" break="no"/>si in quibusdam casibus, ut uiro petenti
+            co<lb ed="#V" n="122" break="no"/>habitationem, in promptu probatur saeuitia
+            <lb ed="#V" n="123"/>aut metus mortis, tunc enim sequestranda est
+            <lb ed="#V" n="124"/>vxor vt eodem capit. Ex transmissa. &amp; capit.
+            <lb ed="#V" n="125"/>Literas. de restitu. spoliato. Aut si probationes
+            <lb ed="#V" n="126"/>impedimenti sunt in promptu, aut si petenti
+            <lb ed="#V" n="127"/>se in posses sionem asseruari opponatur
+            haere<lb ed="#V" n="128" break="no"/>sis, aut quod sine contumelia creatoris
+            coha<pb ed="#V" n="150-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>bitare tenuit. capit. Gaudemus. de diuor. Aut si
+            <lb ed="#V" n="2"/>post matrimonium ratum petent i
+            consumma<lb ed="#V" n="3" break="no"/>tionem alter opponat se uelle religionem
+            pro<lb ed="#V" n="4" break="no"/>fiteri, nam tunc induciae duorum mensium ad
+            <lb ed="#V" n="5"/>deliberandum concedendae sunt, cap. Ex
+            publi<lb ed="#V" n="6" break="no"/>co. de conuersi. coniuga.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4362">
+            <lb ed="#V" n="7"/><milestone ed="#V" unit="p" rend="indent"/> Quod si opponatur adulterium, capi.
+            Signi<lb ed="#V" n="8" break="no"/>ficasti. de diuortiis. Dum autem opponitur
+            <lb ed="#V" n="9"/>exceptio rei iudicatae, a qua non est
+            appella<lb ed="#V" n="10" break="no"/>tum ait Paluda. quaestione. 2. reum esse
+            absol<lb ed="#V" n="11" break="no"/>nendum. ut capit. Lator. &amp; cap. Tenor. de
+            sen<lb ed="#V" n="12" break="no"/>tentia &amp; re iudic. At profedo contrarium ex
+            eis<lb ed="#V" n="13" break="no"/>dem capitulis colligitur, imo uero ex natura &amp;
+            <lb ed="#V" n="14"/>conditione matrimonii, quaecunque enim
+            sen<lb ed="#V" n="15" break="no"/>tentia vel de dissoluendo vel de conseruando
+            <lb ed="#V" n="16"/>matrimonio praecesserit, etiam si reus in eam
+            <lb ed="#V" n="17"/>consenserit, si postmodum constiterit
+            senten<lb ed="#V" n="18" break="no"/>tiam, quae secundum allegata &amp; probata lata
+            <lb ed="#V" n="19"/>est, contra rei ueritatem fuisse prolatam,
+            matri<lb ed="#V" n="20" break="no"/>monium, quod dissolutum crat, in suam uim
+            <lb ed="#V" n="21"/>restituendum est, &amp; quod pronunciatum fuerat
+            <lb ed="#V" n="22"/>esse validum, dirimendum. Nam cum
+            matrimo<lb ed="#V" n="23" break="no"/>nium iure diuino &amp; naturali fuerit institutum
+            <lb ed="#V" n="24"/>nec consistat nisi per consensus liberos, &amp; per
+            <lb ed="#V" n="25"/>ecclesiam non impeditos, nulla praescriptio aut
+            <lb ed="#V" n="26"/>sententia ex falsa praesumptione procedens
+            po<lb ed="#V" n="27" break="no"/>test quod legitimum erat irritate, aut quod
+            e<lb ed="#V" n="28" break="no"/>rat nullum, consolidare. Veruntamen quod post
+            <lb ed="#V" n="29"/>Lata sententiam, a qua non est appellatum,
+            ac<lb ed="#V" n="30" break="no"/>cusatio praesumitur non iterari, &amp; integrari
+            <lb ed="#V" n="31"/>nisi ad exhibendam molestiam innocenti, &amp;
+            <lb ed="#V" n="32"/>ad fugienda, &amp; eludendas iustitiae metas, non
+            <lb ed="#V" n="33"/>est admittenda.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4425">
+            <lb ed="#V" n="34"/><milestone ed="#V" unit="p" rend="indent"/> Adde quod accusare proprie matrimonium
+            <lb ed="#V" n="35"/>nemo potest, nisi cuius interest, nempe, alter
+            <lb ed="#V" n="36"/>coniux, aut qui eius habuerit speciale
+            manda<lb ed="#V" n="37" break="no"/>tum, nam sua solius propter refert
+            matrimo<lb ed="#V" n="38" break="no"/>nium dimittere aut retinere, &amp; quamuis
+            ma<lb ed="#V" n="39" break="no"/>trimonium non sit legitimum, possunt
+            coha<lb ed="#V" n="40" break="no"/>bitare, &amp; uit habere foeminam si non ut
+            uxo<lb ed="#V" n="41" break="no"/>rem, saltem ut sororem, canon. Consultationi.
+            <lb ed="#V" n="42"/>32. quaestione quinta, nisi ab ecclesia
+            separen<lb ed="#V" n="43" break="no"/>tur. Quare neque consanguinei, neque
+            extra<lb ed="#V" n="44" break="no"/>nei id possunt. At vero denunciare
+            quicun<lb ed="#V" n="45" break="no"/>que potest per viam correctionis fraternae, vt
+            <lb ed="#V" n="46"/>iudex proprio officio, aut procurator
+            fiscalis<lb ed="#V" n="47" break="no"/>pertinaces compellat. Et ita intelligendum est
+            <lb ed="#V" n="48"/>cad. Quod in tua. Qui matrimo. actus. possint.
+            <lb ed="#V" n="49"/>vbi agitur de matrimonii accusatore. Et cap. A
+            <lb ed="#V" n="50"/>nobis &amp; Significante. eod. tit.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4465">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> In ordine uero denunciandi praeferuntur
+            <lb ed="#V" n="52"/>consanguinet. cap. Consanguineos. 35. qu. 6. vt
+            <lb ed="#V" n="53"/>pater, mater, soror &amp;c. Verba capituli sunt,
+            <lb ed="#V" n="54"/>Consanguineos extraneorum nullus accuset,
+            <lb ed="#V" n="55"/>sed propinqui, &amp; c. ubi ait glossa, quod
+            accusa<lb ed="#V" n="56" break="no"/>re illic usutpatur pro agere, seu denunciare, nam
+            <lb ed="#V" n="57"/>certe proprie accusare non potest nisi coniux.
+            <lb ed="#V" n="58"/>Deficiente autem parentela possunt extranei
+            <lb ed="#V" n="59"/>admitti. Imo ordo ille non uidetur necessarius
+            <lb ed="#V" n="60"/>sed per iam corredtionis fraternae potest
+            qui<lb ed="#V" n="61" break="no"/>cunque denunciare. Verum est, quod cum filii
+            <lb ed="#V" n="62"/>sint sicut partes parentes possunt accusare pro
+            <lb ed="#V" n="63"/>filiis. Praesertim quod cum accusatio
+            matrimo<lb ed="#V" n="64" break="no"/>nu non sit accusatio contrahentium, sed
+            con<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tractus, quia illi possunt se per ignorantiam a
+            <lb ed="#V" n="66"/>culpa defendere, parum refert si illa
+            cognato<lb ed="#V" n="67" break="no"/>rum acio centeatur accusatio. Et rationem
+            il<lb ed="#V" n="68" break="no"/>lius ordinis accusatorum exponit hic D. Tho.
+            <lb ed="#V" n="69"/>hanc esse, quod cum extranei cognacionem
+            sci<lb ed="#V" n="70" break="no"/>re non praesumantur nisi per consanguineos,
+            <lb ed="#V" n="71"/>quando consanguineis tacentibus accusant
+            ex<lb ed="#V" n="72" break="no"/>tranei, in suspicionem veniunt, quod ex
+            male<lb ed="#V" n="73" break="no"/>uoletia, aut alia iniqua causa id faciant, Et ideo
+            <lb ed="#V" n="74"/>in presentia consanguineorum ab
+            accusatione<lb ed="#V" n="75" break="no"/>repelluntur.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4524">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Est tamen discrimen, quod quando
+            matrimo<lb ed="#V" n="77" break="no"/>nium ob aliquod impedimentum accusatur,
+            <lb ed="#V" n="78"/>quod perpetuum est, &amp; matrimonium dirimens,
+            <lb ed="#V" n="79"/>parentes etiam ipsi admittuntur, ut eod. causa.
+            Con<lb ed="#V" n="80" break="no"/>sanguineos, sancitur. &amp; can. Subsequenti.
+            Vide<lb ed="#V" n="81" break="no"/>tur, qui est Caelestini Papae, quod etiam citatur
+            <lb ed="#V" n="82"/>extra. Qui matrimo. accusa possunt. Quamuis in
+            <lb ed="#V" n="83"/>criminalibus causis &amp; contractibus non
+            admit<lb ed="#V" n="84" break="no"/>tantur in testes, ut illic habetur, iuxta illud
+            <lb ed="#V" n="85"/>vulgatum. Pater non recipiatur in causa filii,
+            <lb ed="#V" n="86"/>nam tunc sunt suspecti.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4551">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Et eadem ratione quando accusatur
+            matri<lb ed="#V" n="88" break="no"/>monium non propter impedimentum, sed quia
+            <lb ed="#V" n="89"/>negatur de tacto fuisse contractuni, parentes, ve
+            <lb ed="#V" n="90"/>ait hic S. Th. suspecti sunt. Si euim sunt diuites,
+            <lb ed="#V" n="91"/>&amp; sua non refert, vt filius vilem mulierem
+            du<lb ed="#V" n="92" break="no"/>xerit, non admittuntur in testes propter
+            suspitio<lb ed="#V" n="93" break="no"/>nem. Nec vice versa si sint pauperes, &amp; flius
+            e<lb ed="#V" n="94" break="no"/>ius aut filia cum ali uo vel aliqua superioris
+            <lb ed="#V" n="95"/>classis fuerint coniugati. Et isti sunt casus. c.
+            Su<lb ed="#V" n="96" break="no"/>per eo. de testibus quod eius interpretes male
+            <lb ed="#V" n="97"/>vexare solet. Repellitur enim mater illic a
+            testi<lb ed="#V" n="98" break="no"/>monio ferendo circa matrimonium filii, cum
+            ta<lb ed="#V" n="99" break="no"/>men in multis canonibus parentes in tali casu
+            <lb ed="#V" n="100"/>praeferantur. Sed est distinguendum, quod in
+            cau<lb ed="#V" n="101" break="no"/>sa, in qua agitur de impedimento
+            consanguini<lb ed="#V" n="102" break="no"/>tatis, praeferuntur parentes, quando uero
+            agi<lb ed="#V" n="103" break="no"/>tur de facto verum si contractum si e re sua
+            <lb ed="#V" n="104"/>sit esse validum, aut non esse validum, tunc sunt
+            <lb ed="#V" n="105"/>suspecti. Et ideo Papa, quod quia mater
+            filiae<lb ed="#V" n="106" break="no"/>increment um, &amp; honorem videtur diligere,
+            <lb ed="#V" n="107"/>voi vir superior est diuitiis, nobilitate,
+            po<lb ed="#V" n="108" break="no"/>tentia, vel honore, testimonium esse vali tum,
+            <lb ed="#V" n="109"/>est suspectum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4604">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Propter eandem denique causam qui cum
+            ma<lb ed="#V" n="111" break="no"/>trimonium celebrabatur, accusare poterant, si
+            <lb ed="#V" n="112"/>tunc siluerunt, postea accusationem
+            molienres<lb ed="#V" n="113" break="no"/>repelluntur, vt patet ca citato. Cum in tua, qui
+            <lb ed="#V" n="114"/>matrimonium accusare possunt. Nisi constiterit
+            <lb ed="#V" n="115"/>quando banna fiebant absentes fuisse, aut alia
+            <lb ed="#V" n="116"/>ratione tractationem matrimonu ad suas aures
+            <lb ed="#V" n="117"/>peruenisse non potuisse.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4625">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum igitur argumentum
+            respon<lb ed="#V" n="119" break="no"/>det duo Diuus Thom. Primum, quod
+            accufa<lb ed="#V" n="120" break="no"/>tio potest verbo &amp; scripto fieri, &amp; sectndo &amp;
+            <lb ed="#V" n="121"/>neque accusator obnoxius sit poenae talionis.
+            <lb ed="#V" n="122"/>Et ratio est hec saepe relata, quod accusatio
+            ma<lb ed="#V" n="123" break="no"/>trimonii non est accusacio personarum, sed
+            ip<lb ed="#V" n="124" break="no"/>siusmet contractus, qui praeter legem
+            confe<lb ed="#V" n="125" break="no"/>cus est. De hoc loquitur Innocentius. 3. capit.
+            <lb ed="#V" n="126"/>Tuae fraternitati. de ptocurato. sub
+            distinctio<lb ed="#V" n="127" break="no"/>ne, quod quando vir accusat
+            vxorem-crimi<lb ed="#V" n="128" break="no"/>naliter de adulterio coram iudice seculari, d
+            <pb ed="#V" n="151-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>bet accusationem in scripto porrigere, quod
+            <lb ed="#V" n="2"/>stiam habetur cano. Admonere. ¡¡, quaeflio. 2.
+            <lb ed="#V" n="3"/>debetque se poenae talionis submittere. Si uero
+            <lb ed="#V" n="4"/>accusat de adulterio coram ecclesiastico, tunc
+            <lb ed="#V" n="5"/>&amp;si tot san oporteat libellum inscribere, non
+            <lb ed="#V" n="6"/>tamen se debet ad poenam talionis obligare.
+            <lb ed="#V" n="7"/>Sed ille casus non est hic noster, quia ibi est ac
+            <lb ed="#V" n="8"/>esuatio de crimine ad diuortium tendens.
+            Quan<lb ed="#V" n="9" break="no"/>do uero non accusaeur crimen, sed
+            matrimo<lb ed="#V" n="10" break="no"/>nium propter impedimentum, multo minus
+            <lb ed="#V" n="11"/>rationis inest, ut inde exurgat ad talionem
+            o<lb ed="#V" n="12" break="no"/>bligacio.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4684">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. In accusationem
+            matrimo<lb ed="#V" n="14" break="no"/>nii testes sunt adhibendi, quia propter solam
+            con<lb ed="#V" n="15" break="no"/>iugum assertionem etiam iuratam non debet
+            <lb ed="#V" n="16"/>matrimonium dissolui. capit Consanguinei, de
+            <lb ed="#V" n="17"/>sententia &amp; re iudicata Ande capit. 1. da
+            consan<lb ed="#V" n="18" break="no"/>guinit. &amp; affinit a. testes circunspecti, &amp; omni
+            <lb ed="#V" n="19"/>exceptione maiores sunt coram iudice adhib em
+            <lb ed="#V" n="20"/>di, ut ueritas cum omni diligentia inquiratur. In
+            <lb ed="#V" n="21"/>ter quos ad dirimendum matrimonium
+            ratio<lb ed="#V" n="22" break="no"/>ne consanguinitatis praeferendi sunt cognati,
+            <lb ed="#V" n="23"/>imo ab stipite, si fieri potest, incipiendum est,
+            <lb ed="#V" n="24"/>nempe, a parentibus &amp; germanis. capit. Tua nos.
+            <lb ed="#V" n="25"/>eodem titu. cano. Consanguineos, &amp; cano.
+            Vide<lb ed="#V" n="26" break="no"/>tur. 15. quaestio. 6. &amp; ca. Videtur, extra, qui ma
+            <lb ed="#V" n="27"/>trimo. actus. possunt, puta, qui certiorem
+            co<lb ed="#V" n="28" break="no"/>gnationis notitiam habere censentur. De hac
+            <lb ed="#V" n="29"/>re habetur. 37. quaest. 6. &amp; illo titu. Qui
+            matri<lb ed="#V" n="30" break="no"/>moninm accusare possunt.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4727">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Sed est notandum aliquod testimonium
+            ua<lb ed="#V" n="32" break="no"/>lere ad impediendum matrimonium
+            contra<lb ed="#V" n="33" break="no"/>hendum, quod non sufficit ad id dirimendum
+            <lb ed="#V" n="34"/>postquam contractum fuerit. Atque hic est se
+            <lb ed="#V" n="35"/>cundus casus cap. Super eo. de testib, ubi
+            asseri<lb ed="#V" n="36" break="no"/>tur, quod si dum tractatur de matrimonio iuuenis,
+            <lb ed="#V" n="37"/>mater aut pater alterutrins asseruerit eos esse
+            <lb ed="#V" n="38"/>confanguineos, prohibendi sunt propter
+            peri<lb ed="#V" n="39" break="no"/>culum, ne contrahant, quousque. res fuerit com
+            <lb ed="#V" n="40"/>probata. Si autem fuerit iam contractum
+            pro<lb ed="#V" n="41" break="no"/>pter testimonium unius non est dirimendum,
+            <lb ed="#V" n="42"/>sed plura sunt accumulanda testimonia, nam
+            <lb ed="#V" n="43"/>cum melior sit conditio possidentis, plus
+            requi<lb ed="#V" n="44" break="no"/>ritur ad distrahendum matrimonium, quam ad
+            <lb ed="#V" n="45"/>contrahendum.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4763">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Addit praeterea hic S. Thom, quae in hac causa,
+            <lb ed="#V" n="47"/>qua non crimen, sed matrimonium accusatur,
+            <lb ed="#V" n="48"/>ut aiunt Iurisconsulti, plurima inueniuntur
+            spe<lb ed="#V" n="49" break="no"/>cialia, que in alits causarum speciebus non ad
+            <lb ed="#V" n="50"/>mittuntur. Potest enim esse hic unus accusator &amp;
+            <lb ed="#V" n="51"/>testis, praesertim si qui accusat non est ipse
+            con<lb ed="#V" n="52" break="no"/>iux, nam aliorum accusatio imaginem potius
+            <lb ed="#V" n="53"/>habet denunciationis quam accusationis, &amp;
+            de<lb ed="#V" n="54" break="no"/>uunciator potest esse testis.
+          </p>
+          <p xml:id="ddsliv-b32nus-d1e4786">
+            Item neque hic
+            iura<lb ed="#V" n="55" break="no"/>mentum calumniae exigitur. Tertio parentes &amp;
+            <lb ed="#V" n="56"/>cognati in testimonium admittuntur, quod in
+            <lb ed="#V" n="57"/>aliis causis non fit, cap. Si testes. 4. q. 3. Neque ad
+            <lb ed="#V" n="58"/>amusim ordo iudiciarius seruatur, quia
+            denun<lb ed="#V" n="59" break="no"/>ciatione facta contumax potest excommunicari
+            <lb ed="#V" n="60"/>Iite non contestata. Et admittitur testimonium
+            <lb ed="#V" n="61"/>de auditu. Et post publicationes testium testes
+            <lb ed="#V" n="62"/>etiam alii admittuntur. Hoc tamen ultimum al
+            <lb ed="#V" n="63"/>sertum inter canonum professores sunt qui non
+            <lb ed="#V" n="64"/>admittant, ut refert glossa super cap. Iurauit. de
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>probatio. Sed illorum opinio inde procedit, quod non
+            <lb ed="#V" n="66"/>distinguunt inter sponsalia &amp; uerum
+            matrimo<lb ed="#V" n="67" break="no"/>nium. Hac enim, quae in accusatione
+            matri<lb ed="#V" n="68" break="no"/>monti peculiariter, secus quam in alits causis
+            <lb ed="#V" n="69"/>conceduntur, duo habent fundamenta. Primum
+            <lb ed="#V" n="70"/>in fauorem matrimonii ne aut quod non est
+            le<lb ed="#V" n="71" break="no"/>gitimum, sustentetur, aut quod legitimum est
+            <lb ed="#V" n="72"/>irritetur. Et secundum fundamentum est, ne aut
+            <lb ed="#V" n="73"/>in peccato fornicationis existimati coniuges
+            <lb ed="#V" n="74"/>persistant, aut qui uere sunt coniuges, fidem to
+            <lb ed="#V" n="75"/>ri non seruent. Haec autem in sponsalibus non
+            <lb ed="#V" n="76"/>habent locum, quia illic nullum est uerum
+            ma<lb ed="#V" n="77" break="no"/>trimonium, quare non est fauor matrimonii,
+            <lb ed="#V" n="78"/>ut sponsalia tantopere defendantur, imo
+            me<lb ed="#V" n="79" break="no"/>lius illis esset alium statum castitatis eligere.
+            <lb ed="#V" n="80"/>Neque est idem periculum peccandi. Et ideo
+            cau<lb ed="#V" n="81" break="no"/>la in sponsalibus tractatur, ut reliquae forenses.
+            <lb ed="#V" n="82"/>Vnde in dicto cap. Iurauit, quia quidam iura
+            <lb ed="#V" n="83"/>uerat sponsalia, &amp; ali' legitime probauerant
+            il<lb ed="#V" n="84" break="no"/>lorum consanguinitatem, dum postea uoluit alius
+            <lb ed="#V" n="85"/>probare eosdem non esse consanguineos, non
+            <lb ed="#V" n="86"/>sunt admissi secundi testes. Quare eidem
+            capi<lb ed="#V" n="87" break="no"/>tulo non aduersantur alia, scilicet.
+            Fraternita<lb ed="#V" n="88" break="no"/>tis, &amp; Series, testibus, ut bene ait glossa eiusdem
+            <lb ed="#V" n="89"/>cap. Iurauit, quia in illo argitur de sponsalibus
+            <lb ed="#V" n="90"/>ad contrahendum matrimonium, ubi nullum
+            <lb ed="#V" n="91"/>est periculum, licet non contrahantur. Sed in
+            <lb ed="#V" n="92"/>cap. Fraternitatis, &amp; Series, agebatur de
+            ma<lb ed="#V" n="93" break="no"/>trimonio iam contracto, &amp; ideo post
+            publi<lb ed="#V" n="94" break="no"/>cationem testium propter periculum admissi
+            <lb ed="#V" n="95"/>sunt noui testes contrari. Et quamuis in dicto
+            <lb ed="#V" n="96"/>cap. Fraternitatis, admissi fuerint propter
+            no<lb ed="#V" n="97" break="no"/>ua capitula emergentia, nihilominus &amp; propter
+            <lb ed="#V" n="98"/>eadem sunt admittendi, ut insinuatur in dicto
+            <lb ed="#V" n="99"/>cap. Series. In summa, tantus est fauor &amp;
+            praee<lb ed="#V" n="100" break="no"/>minentia matrimonii coutracti, ut semper pro
+            <lb ed="#V" n="101"/>illo clamantes, aut reclamantes sint audiendi,
+            <lb ed="#V" n="102"/>si non uanam aut maleuolam, sed legitimam ad
+            <lb ed="#V" n="103"/>ferant probabilitatem. Et per haec solutum restat
+            <lb ed="#V" n="104"/>tertium argumentum.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

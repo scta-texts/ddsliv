@@ -1,0 +1,886 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 46, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 46, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="207-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3jj1v"><!-- l4d46q1 -->
+        <head xml:id="ddsliv-b3jj1v-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b3jj1v-Hd1e103" type="question-title">De Antichristo</head>
+        <p xml:id="ddsliv-b3jj1v-d1e106">
+          <lb ed="#V" n="18"/>DE SIGNIS QVAE
+          <lb ed="#V" n="19"/>iudicio
+          anteces<lb ed="#V" n="20" break="no"/>sura.
+          <lb ed="#V" n="21"/>DISTINCTIO. 46.
+          <lb ed="#V" n="22"/>QVAESTIO. I.
+        </p>
+        <div xml:id="ddsliv-b3jj1v-Dd1e119">
+          <head xml:id="ddsliv-b3jj1v-Hd1e121">Articulus 1</head>
+          <head xml:id="ddsliv-b3jj1v-Hd1e123" type="question-title">Utrum expediens sit ut adventui Christi ad iudicium Antichristus antecedat</head>
+          <p xml:id="ddsliv-b3jj1v-d1e126">
+            <lb ed="#V" n="23"/>ARTICVLVS I.
+            <lb ed="#V" n="24"/>Ftrum expediens sit, ut aduentui
+            <lb ed="#V" n="25"/>Christi ad iudicium
+            Antichri<lb ed="#V" n="26" break="no"/>stus antecedat.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e137">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="initial"/> N hac distinctione. 46.
+            Magi<lb ed="#V" n="28" break="no"/>Iter Sententiarum tractare
+            con<lb ed="#V" n="29" break="no"/>stituit de misericordia Dei,
+            <lb ed="#V" n="30"/>utrum in damnatis etiam
+            lu<lb ed="#V" n="31" break="no"/>ceat, ut circa condignum
+            pu<lb ed="#V" n="32" break="no"/>niantur. Atque huius
+            occa<lb ed="#V" n="33" break="no"/>sionem materiam de iustitia
+            <lb ed="#V" n="34"/>&amp; misericordia Dei hic commiscuit.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e158">
+            At uero
+            <lb ed="#V" n="35"/>cum de poenis damnatorum praepostera sit hic
+            <lb ed="#V" n="36"/>tractatio, ineptum quoque est de
+            misericor<lb ed="#V" n="37" break="no"/>dia Dei hic disputare. Distindtione enim. 40
+            <lb ed="#V" n="38"/>enarrandum est, quemadmodum beatis Deus
+            <lb ed="#V" n="39"/>ultra condignum praemia largiatur, &amp; in
+            quin<lb ed="#V" n="40" break="no"/>quagesima, quemadmodum damnatos citra
+            <lb ed="#V" n="41"/>condignum puniat. De misericordia vero, &amp;
+            <lb ed="#V" n="42"/>iustitia Dei quae eius sunt attributa, non est hic
+            <lb ed="#V" n="43"/>proprius dicendi locus. Est enim materia
+            pri<lb ed="#V" n="44" break="no"/>mi sententiarum, ubi de diuinis attubutis
+            di<lb ed="#V" n="45" break="no"/>sputatur. Quam idcirco speculat ionem D. Th.
+            <lb ed="#V" n="46"/>1: parte collocauit, quaestio. 21. De his ergo,
+            <lb ed="#V" n="47"/>ut legitimum teneauus ordinem, nullus hic a
+            <lb ed="#V" n="48"/>nobis habendus est sermo. Sed cum
+            refurre<lb ed="#V" n="49" break="no"/>ctionis tractatum in tria fuerimus membra
+            par<cb ed="#V" n="b"/><lb ed="#V" n="50" break="no"/>titi, &amp; primum de Resurrectione &amp; eius
+            for<lb ed="#V" n="51" break="no"/>ma, &amp; animarum receptaculis deque eorum
+            <lb ed="#V" n="52"/>connexis hactenus fuerit expeditum, iam
+            mo<lb ed="#V" n="53" break="no"/>do secundum, quod est de finali iudicio,
+            aggre<lb ed="#V" n="54" break="no"/>diamur oportet. Hoc autem membrum, tribus
+            <lb ed="#V" n="55"/>distinctionibus absoluetur. In hac nanque de
+            <lb ed="#V" n="56"/>antecedentibus iudicium &amp; in subsequenti de
+            <lb ed="#V" n="57"/>iudicio ipso, &amp; in quadragefima octaua, de
+            ha<lb ed="#V" n="58" break="no"/>bitu &amp; forma mandi, in qua post iudicium
+            re<lb ed="#V" n="59" break="no"/>Iinquetur est disserendum.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e217">
+            Caeterum distinctio
+            <lb ed="#V" n="60"/>praesens, duas exigit quaestiones, primam de
+            <lb ed="#V" n="61"/>Antichristo, &amp; secundam de signis iudicium
+            prae<lb ed="#V" n="62" break="no"/>euntibus. Quaeritur ergo primum. Vtrum
+            ex<lb ed="#V" n="63" break="no"/>pediens sit, ut aduentui Christi ad iudicium,
+            An<lb ed="#V" n="64" break="no"/>tichristus antecedat. Et arguitur a parte
+            ne<lb ed="#V" n="65" break="no"/>gatiua. Quo homines debiliores sunt, &amp; ad
+            <lb ed="#V" n="66"/>uirtutem magis languentes minus expedire uim
+            <lb ed="#V" n="67"/>petur, ut eos Deus acrioribus tentationibus
+            <lb ed="#V" n="68"/>concuri sinat, senescente autem mundo,
+            pro<lb ed="#V" n="69" break="no"/>pter maximam elongationem a primo
+            aduen<lb ed="#V" n="70" break="no"/>tu Christi, abundabit iniquitas, &amp; refrigescen
+            <lb ed="#V" n="71"/>charitas multorum, ut Matth. 24. ait Christus
+            <lb ed="#V" n="72"/>&amp; Lucoe. 21. Filius hominis uenient fidem in
+            <lb ed="#V" n="73"/>terra, persecutio uero Antichristi, ut ibidem
+            <lb ed="#V" n="74"/>ait dominus, erit qualis non fuit ab initio mip
+            <lb ed="#V" n="75"/>di. Ergo non uidetur expediens, ut illo
+            tem<lb ed="#V" n="76" break="no"/>poris articulo fiat.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e256">
+            Secundo arguitur. Non
+            mi<lb ed="#V" n="77" break="no"/>nus videtur congruere, vt Christus veniens ad
+            <lb ed="#V" n="78"/>iudicium praemitteret ante se nuntium, qui
+            or<lb ed="#V" n="79" break="no"/>bi poenitentiam praedicaret, quam dum venit
+            <lb ed="#V" n="80"/>ad redimendum nos, tunc aute praemisit
+            Ioan<lb ed="#V" n="81" break="no"/>ne Baptistam praedicantem fructus poenitentiae
+            <lb ed="#V" n="82"/>ergo uenturus ad iudicandum, similem debuit
+            <lb ed="#V" n="83"/>praetermittere nuncium, nempe, qui Christi fidem
+            <lb ed="#V" n="84"/>non impugnare, sed persuadere contenderet.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e276">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud. 2. ad Thessalo. 2. Nisi
+            <lb ed="#V" n="86"/>uenerit discefsio primum, &amp; reuelatus fuerit
+            ho<lb ed="#V" n="87" break="no"/>mo peccati, filius perditionis &amp;c. Scilicet non
+            <lb ed="#V" n="88"/>veniet dies domini De aductu Antichristi
+            ali<lb ed="#V" n="89" break="no"/>quid est certum, quod firma fide tenendum est,
+            <lb ed="#V" n="90"/>sed alia coniecturi colliguntur.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e293">
+            Respondetur
+            er<lb ed="#V" n="91" break="no"/>go ad quaestionem unica conclusione.
+            Aduen<lb ed="#V" n="92" break="no"/>tum Christi praecessurus est Antichristus, idg.
+            <lb ed="#V" n="93"/>Deo optime disponente. Atqui Antichristus, vt
+            <lb ed="#V" n="94"/>nomen sonat, &amp; Augu. super epistolam
+            Ioan<lb ed="#V" n="95" break="no"/>nis tractatu tert o, Interpretatur, idem est lati
+            <lb ed="#V" n="96"/>ne quod contrarius Christo. Non enim quia ante
+            <lb ed="#V" n="97"/>Christum uenturus est illud sortitur nomen, sed ga
+            <lb ed="#V" n="98"/>aduersarius Illi futurus e, Sicuti antagonistis,
+            <lb ed="#V" n="99"/>qui alteri contra pugnat. Vnde
+            oseudoprophe<lb ed="#V" n="100" break="no"/>tae &amp; quicunq. fidei Christi aduerfantur
+            Anti<lb ed="#V" n="101" break="no"/>christi dicutur. Verunt amen quia ille omnium
+            <lb ed="#V" n="102"/>mebrorum diaboli acerrimus erit Curisti hostis
+            <lb ed="#V" n="103"/>per antonomasiam d'citur Antichristus Et quidenr
+            <lb ed="#V" n="104"/>conclusio haec catholica est, cuius negatio esset
+            <lb ed="#V" n="105"/>haeretica om assertio est Pauli loco citato. Sed
+            <lb ed="#V" n="106"/>quontam Deus omnia suauiter d'sponit,
+            congruen<lb ed="#V" n="107" break="no"/>tiam tam ingentis per secutionis illo tempore fu
+            <lb ed="#V" n="108"/>turx exploramus. Ad plenum autem
+            intelle<lb ed="#V" n="109" break="no"/>ctum percipiendum, animaduertendum est, Apo t
+            <lb ed="#V" n="110"/>stolum duo signa posuisse praecedentia diem
+            <lb ed="#V" n="111"/>domini. Scil cet discesstone primum, &amp; reuelationem
+            <lb ed="#V" n="112"/>Antichristi.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e343">
+            At uero eum Christus Matthae. 24.
+            <lb ed="#V" n="113"/>tertium aliud constit uerit, scilicet, &amp; praedicabitur
+            <pb ed="#V" n="207-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tot euangelium segni in uniuerso orbe
+            testimo<lb ed="#V" n="2" break="no"/>aium omnious gentibus, &amp; tuc ueniet
+            consum<lb ed="#V" n="3" break="no"/>matio, necessarium est tria haec certo ordine do.
+            <lb ed="#V" n="4"/>cere. De reliquis nanque coelorum astrorumque si
+            <lb ed="#V" n="5"/>guis &amp; portetis, quae sunt sub id teporis
+            appa<lb ed="#V" n="6" break="no"/>ritura. q. 2. futurus est sermo. Et cum discessio, ut
+            <lb ed="#V" n="7"/>ait Paulus, fit proxime Antichristum antecessu
+            <lb ed="#V" n="8"/>ra aut cum ipso simul uentura, operaepretium est,
+            <lb ed="#V" n="9"/>ut praedicatio euangelii primum consummetur,
+            <lb ed="#V" n="10"/>mox discessio fiat, ac demum Antichristus
+            reue<lb ed="#V" n="11" break="no"/>letur. Necessitas aute promulgandi euangelii
+            <lb ed="#V" n="12"/>in uniuersum orbe ante diem iudicii fuit, quod cum
+            <lb ed="#V" n="13"/>r uniuersi, qui illum non receperint sint a regno
+            <lb ed="#V" n="14"/>excludendi, iuxta illud. Nisi quis renatus fuerit
+            <lb ed="#V" n="15"/>ex aqua &amp; spiritu sancto, non potest introire in
+            <lb ed="#V" n="16"/>regnum Dei, necesse est, ut uniuersi tunc
+            morta<lb ed="#V" n="17" break="no"/>les omni sint excusatione nudati, ne quicquam
+            <lb ed="#V" n="18"/>cautari possint cur illum non receperunt. At
+            quo<lb ed="#V" n="19" break="no"/>niam ut ait ad Rom. 10. Paul. nulli possunt
+            cre<lb ed="#V" n="20" break="no"/>dere nisi audient, neque audire fine praedicante,
+            ne<lb ed="#V" n="21" break="no"/>cesse est, ut ante mundi consummationem sit
+            prae<lb ed="#V" n="22" break="no"/>dicatum euangelium in vniuer so orbe. Chrys. autem
+            <lb ed="#V" n="23"/>arbitratur illic consummationem referri ad
+            de<lb ed="#V" n="24" break="no"/>structionem Hierosolymitanam, antequem prae
+            di<lb ed="#V" n="25" break="no"/>candum erat euangelium, ob idque ait Paulum
+            lo<lb ed="#V" n="26" break="no"/>co citato ad auferendam Iudaeis excusationem,
+            ci<lb ed="#V" n="27" break="no"/>tare illud Psalmi. 18. In omnem terram exiuit
+            so<lb ed="#V" n="28" break="no"/>nus eorum, quasi tunc iam esset ubique euangelium
+            <lb ed="#V" n="29"/>praedicatum.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e415">
+            At uero ut q. 2. uidebimus, negari
+            <lb ed="#V" n="30"/>non potest, illic Christum de com summae ione
+            quo<lb ed="#V" n="31" break="no"/>que seculi habuisse termone, antequam
+            euan<lb ed="#V" n="32" break="no"/>gelium in uniuerso orbe euulgandum est. Et ideo
+            <lb ed="#V" n="33"/>Aug. super eundem psalmum, &amp; in epistola ad
+            Esi<lb ed="#V" n="34" break="no"/>chiu ait, apostolum citasse prophetiam, ut
+            iace<lb ed="#V" n="35" break="no"/>bat de praeterito, propter certitudine futuri,
+            ni<lb ed="#V" n="36" break="no"/>hilominus nondum esse omni no completam, sed
+            <lb ed="#V" n="37"/>certissime implendam, quae quidem opinio
+            ue<lb ed="#V" n="38" break="no"/>ro similior est. Et in illo sensu intelligitur
+            il<lb ed="#V" n="39" break="no"/>Iud uerbum. Euntes in mundum uniuersum
+            prae<lb ed="#V" n="40" break="no"/>dicate euangelium scilicet per uos, uel per
+            successo<lb ed="#V" n="41" break="no"/>res uestros. Nam profecto, ut super eundem lo
+            <lb ed="#V" n="42"/>causa Pauli scripsimus si Ethiopiam &amp; Indiam &amp;
+            Eu<lb ed="#V" n="43" break="no"/>ropam, atque alias regiones in quas apostoli
+            di<lb ed="#V" n="44" break="no"/>spersi sunt, consideres, non omnen orbe
+            peragra<lb ed="#V" n="45" break="no"/>runt, led uix quaitam eius partem. Quae tunc in
+            <lb ed="#V" n="46"/>usu erat appellari uniuersum orbe, ut Luc. 2.
+            <lb ed="#V" n="47"/>Extit edictum a Caesare Augusto, ut
+            describere<lb ed="#V" n="48" break="no"/>tur uniuer sus orbis. Et ab Coloss. 1. ait Aposto
+            <lb ed="#V" n="49"/>Ius, ueritatem euangelii esse in uniuer so
+            mun<lb ed="#V" n="50" break="no"/>do. Et tamen, non est uero simile quod toto trans
+            <lb ed="#V" n="51"/>misso pelago in omne mundi angulum
+            peruo<lb ed="#V" n="52" break="no"/>Iassent. Ad intentionem nanque Pauli uolentis
+            ob<lb ed="#V" n="53" break="no"/>tendiculum excusationis Iudaeis adimere &amp;
+            co<lb ed="#V" n="54" break="no"/>gnitis gentibus, satis erat, quod tunc
+            euangeli<lb ed="#V" n="55" break="no"/>ca tuba, in Europam, Aliam &amp; Africam
+            into<lb ed="#V" n="56" break="no"/>nuissec. Et quamuis Hieronymus super
+            Mat<lb ed="#V" n="57" break="no"/>thaeum, opiniones, sic conciliet, quod
+            tempo<lb ed="#V" n="58" break="no"/>re Apostolorum nulla remansisset gens quae
+            <lb ed="#V" n="59"/>Christum ignorasset. Nam saltem rumor, &amp;
+            <lb ed="#V" n="60"/>fama, agente in gentem delata, torum orbem
+            <lb ed="#V" n="61"/>conpleuerat, non tamen hoc satis est ad
+            inten<lb ed="#V" n="62" break="no"/>tionem Christi, sed requiri uidetur, ante
+            supre<lb ed="#V" n="63" break="no"/>mam diem mundi, sic euangelium ubique
+            agen<lb ed="#V" n="64" break="no"/>tium audiri, ut omnis eis tunc tollatur
+            excusa<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tio, qui ipsum non fuerint professi, licet
+            mo<lb ed="#V" n="66" break="no"/>do in opinione uersetur an quipiam excusentur
+            <lb ed="#V" n="67"/>ignorantia inuincibili. Ad quod non satis est
+            <lb ed="#V" n="68"/>rumor &amp; fama, sed oportet, ut in praesentia
+            <lb ed="#V" n="69"/>praedicetur, &amp; explicetur, &amp; eatenus
+            suadea<lb ed="#V" n="70" break="no"/>tur, ut nisi audientium culpa obstiterit,
+            persua<lb ed="#V" n="71" break="no"/>deri ualeat.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e511">
+            <lb ed="#V" n="72"/><milestone ed="#V" unit="p" rend="indent"/> Haud ergo praedicationem euangelii in
+            uni<lb ed="#V" n="73" break="no"/>uerso orbe Christus tanquam signum posuit,
+            <lb ed="#V" n="74"/>post quod statim futura est consummatio
+            se<lb ed="#V" n="75" break="no"/>culi, ut ad Esichium ait Augustinus Hoc enim d un
+            <lb ed="#V" n="76"/>taxat sibi uoluit, quod non ueniet finis
+            mun<lb ed="#V" n="77" break="no"/>di, antequam euangelium praedicetur in uniuet
+            <lb ed="#V" n="78"/>so orbe. Hic nanque sensus ad hanc quam
+            expli<lb ed="#V" n="79" break="no"/>cuimus rationem satis est. Atque hoc sonant illa
+            <lb ed="#V" n="80"/>uerba. Praedicabitur eungelium &amp;c. in test imo
+            <lb ed="#V" n="81"/>nium omnibus gentibus, id est, in
+            testimo<lb ed="#V" n="82" break="no"/>nium ueritatis, ne sibi mortales
+            exculationem<lb ed="#V" n="83" break="no"/>praetexerant. Et tunc, id est, postea tandem erit
+            <lb ed="#V" n="84"/>consummatio. Eadem de causa Elias &amp; Enoch
+            <lb ed="#V" n="85"/>qui in paradiso terrestri esse dicuntur, ad illum
+            <lb ed="#V" n="86"/>ministerium euangelicae promulgationis ex.
+            <lb ed="#V" n="87"/>plendum, tunc ante aduentum Antich isti,
+            com<lb ed="#V" n="88" break="no"/>parebunt, iuxta prophetiam Malathix. capit.
+            <lb ed="#V" n="89"/>4. ubi de aduentu domine uaticinatus ait. Ecce
+            <lb ed="#V" n="90"/>dies ueniet succensa quasi caminus, &amp; erunt,
+            <lb ed="#V" n="91"/>omnes superbi &amp; omnes facientes implet atem
+            <lb ed="#V" n="92"/>stipula, &amp; inflammabit eos dies ueniens, quae
+            <lb ed="#V" n="93"/>non relinquet eis radicem &amp; germen. Et
+            sub<lb ed="#V" n="94" break="no"/>dit. Ecce ego mit tam ad uos Etiam prophetam
+            <lb ed="#V" n="95"/>antequam ueniet dies domini magnus &amp;
+            hor<lb ed="#V" n="96" break="no"/>ribilis. Et conuertet cor patrum ad filios, &amp;
+            <lb ed="#V" n="97"/>cor filiorum ad patres corums scilicet reliquis e
+            <lb ed="#V" n="98"/>Israel ad legem quam eorum patres
+            expacta<lb ed="#V" n="99" break="no"/>bant ] ne forte ueniant, &amp; percutiant terram
+            <lb ed="#V" n="100"/>anathemate. Quod eodem loco Hieronymi &amp;
+            <lb ed="#V" n="101"/>Augutt. 20. de ciuitate Dei, cap. 19. ad
+            lueram<lb ed="#V" n="102" break="no"/>interpretati sunt, de praedicatione Eliae, qui
+            <lb ed="#V" n="103"/>Antichristum sunt anteuersuri. Ante enim quam
+            <lb ed="#V" n="104"/>Deus filium illum perditionis permittat in
+            ec<lb ed="#V" n="105" break="no"/>clesiam grassari, premittet Etiam, qui eandem
+            <lb ed="#V" n="106"/>ecclesiam illustret, atque irroboret. Quocircs
+            <lb ed="#V" n="107"/>uerbo illo Christi Matth. 11. de Ioanne
+            Bapri<lb ed="#V" n="108" break="no"/>sta. Ipse est Elias, qui uenturus est, non
+            insinua<lb ed="#V" n="109" break="no"/>tur illum fuisse uerum Etiam, sed eius
+            imagt<lb ed="#V" n="110" break="no"/>nem. Credebant enim Iudaei Etiam aduentui
+            <lb ed="#V" n="111"/>Christi praeuenturum, nescientes de secundo
+            <lb ed="#V" n="112"/>aduentu id intelligendum. Et ideo ait illis
+            do<lb ed="#V" n="113" break="no"/>minus. Ipse est qui idipsum officium quod Elias
+            <lb ed="#V" n="114"/>in secundo meo aduentu facit in primo, nempe
+            <lb ed="#V" n="115"/>mendum ad poenitentiam inuitare.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e610">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="indent"/> Atque hoc illud pe-tinet Pauli ad Rom. II.
+            <lb ed="#V" n="117"/>Caecitas ex parte contingit in Israel, donec
+            ple<lb ed="#V" n="118" break="no"/>nitudo gentium intraret, &amp; sic omnis Israel
+            sal<lb ed="#V" n="119" break="no"/>uus fieret. Primitiae enim Israel
+            conuersitfue<lb ed="#V" n="120" break="no"/>runt, ut apostoli, &amp; nonnulli alii, ilico
+            prius<lb ed="#V" n="121" break="no"/>quam gentes euangelio auscultarent, re liquo
+            <lb ed="#V" n="122"/>uero populo excaecato geates in ecclesiam
+            in<lb ed="#V" n="123" break="no"/>gressae sunt, sed in fine mundi dispersi per
+            or<lb ed="#V" n="124" break="no"/>bem Iudae i ad praedicationem Eliae
+            conuerten<lb ed="#V" n="125" break="no"/>tur. Neque uero Iudaei soli, ue um &amp; gentes,
+            <lb ed="#V" n="126"/>aliis quibuscunque sectis infecte.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e637">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Imo uero sunt, qui autument uniuersos tunc
+            <lb ed="#V" n="128"/>mortales Chiistianum nomen professuros,
+            si<pb ed="#V" n="208-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>illud intelligentes Ioan. 10. vt fiat vnum ouile
+            <lb ed="#V" n="2"/>&amp; unus pastor. Nulla tamen apparet necessaria
+            <lb ed="#V" n="3"/>ratio quae hoc conuincat. Sensus enim illius, ut
+            <lb ed="#V" n="4"/>fiat unum onile, non est alius, quam quod
+            ne<lb ed="#V" n="5" break="no"/>mo extra ecclesiam Christi seruari potest. Quod
+            <lb ed="#V" n="6"/>autem omnes re uera sint ouile ingressuri, non
+            <lb ed="#V" n="7"/>est concessum necessarium, neque quod ait
+            Pau<lb ed="#V" n="8" break="no"/>lus, plenitudinem gentium fidem professum ire
+            <lb ed="#V" n="9"/>aliter intelligitur, quam quod uniuersi, qui pre
+            <lb ed="#V" n="10"/>destinati sent per fidem Christi seruandi,
+            intra<lb ed="#V" n="11" break="no"/>bunt iuxta illud Dani-. 12. In tempore illos
+            lo<lb ed="#V" n="12" break="no"/>quitur enim de fiue mundi]sa lu abitur populus
+            <lb ed="#V" n="13"/>tuus omnis, qui inuentus fuerit scriptus in lib.
+            <lb ed="#V" n="14"/>Fit autem coniectura, Eliae praedicationem
+            tri<lb ed="#V" n="15" break="no"/>bus annis cum dimidio, ueluti quam fecit Chri
+            <lb ed="#V" n="16"/>ftus duraturam.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e682">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Peracta ergo Euangelica praedicatione, ait
+            <lb ed="#V" n="18"/>Paulus non uenturum diem domini, nisi
+            uene<lb ed="#V" n="19" break="no"/>rit disces sio primum, &amp; reuelatus fuerit homo
+            <lb ed="#V" n="20"/>peccati. Siue dices sio praecessura sit Antichristum
+            <lb ed="#V" n="21"/>siue per ipsum facienda. Atqui receptis simum,
+            <lb ed="#V" n="22"/>est, atque inter omnes constantis simum, de
+            di<lb ed="#V" n="23" break="no"/>sces sione ab imperio Romano, uerbum esse
+            ac<lb ed="#V" n="24" break="no"/>cipiendum, nisi quod inter quosdam' ambigitur
+            <lb ed="#V" n="25"/>intelligatur, ne de discessione ab imperio
+            tem<lb ed="#V" n="26" break="no"/>porali &amp; ciuili, an uero de disces sione a
+            potesta<lb ed="#V" n="27" break="no"/>te spirituali &amp; ecclesiastica, cuius Romanus
+            pom<lb ed="#V" n="28" break="no"/>tisex caput existat. Sed re penitus pensata, de
+            <lb ed="#V" n="29"/>vtraque intelligitur, imo de spirituali
+            potissi<lb ed="#V" n="30" break="no"/>mum. Rationem enim huius August. cod. 20.
+            li<lb ed="#V" n="31" break="no"/>bro de ciuit. Dei. capit. 23. a visione Danielis
+            be<lb ed="#V" n="32" break="no"/>stiarum quatuor deducit capit. 7. quae quatuor
+            <lb ed="#V" n="33"/>futura regua designabant, nempe Chaldaeorum
+            <lb ed="#V" n="34"/>quibus Nabuchodonosor tunc regnabat, &amp;
+            <lb ed="#V" n="35"/>Modorum ac Persar um, ac subinde Graecorum,
+            <lb ed="#V" n="36"/>ac tandem Romanorum. Quae itidem regna
+            <lb ed="#V" n="37"/>idem sanctus Propheta in quadrisormi statua
+            <lb ed="#V" n="38"/>illa, ex auro, argento, aere, &amp; ferro conflata,
+            <lb ed="#V" n="39"/>prauiderat, ut ca. 2. legitur. Vbi ait', quod
+            la<lb ed="#V" n="40" break="no"/>ois de monte sine manibus abscissus eam
+            per<lb ed="#V" n="41" break="no"/>cussit, &amp; comminuit, ac subinde lapis factus est
+            <lb ed="#V" n="42"/>mons magnus &amp; impleuit uniuersam terram. Il
+            <lb ed="#V" n="43"/>Ie enim fuit Christus, sine homine genitus, qui
+            <lb ed="#V" n="44"/>quatuor illos potentatus diabolica potestate
+            <lb ed="#V" n="45"/>subactos dissipauit, sed in imperio postremo,
+            <lb ed="#V" n="46"/>nempe, Romanorum, quod Propheta appellat
+            <lb ed="#V" n="47"/>terribilem, atque adm rabilem bestiam, serream
+            <lb ed="#V" n="48"/>&amp; fortem nimis, &amp; omnia conculcantem
+            uica<lb ed="#V" n="49" break="no"/>nom suum constituit, qui ceu caput ecclesiae
+            <lb ed="#V" n="50"/>suae illic sederet, fidens suam docens &amp;
+            prote<lb ed="#V" n="51" break="no"/>gans.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e761">
+            Vnde quamuis ciuile Romanorum
+            impe<lb ed="#V" n="52" break="no"/>rium iam cessauerit, non subinde finitus est
+            mun<lb ed="#V" n="53" break="no"/>dus, quemadmodum temporale illud, ut in
+            ser<lb ed="#V" n="54" break="no"/>mone de Apostolis ait Leo! Papa in spirituale
+            <lb ed="#V" n="55"/>fuit commutatum. Quapropter quanto
+            tem<lb ed="#V" n="56" break="no"/>pore est duratur euangelica fides, stabit Romam
+            <lb ed="#V" n="57"/>sedes. Atque adeo absces sio &amp; desecti totius
+            or<lb ed="#V" n="58" break="no"/>bis ab illa lede signum erit consummationis
+            se<lb ed="#V" n="59" break="no"/>culi. Nam cum mundus, non nisi propter
+            homi<lb ed="#V" n="60" break="no"/>nes conditus fuerit, &amp; homines non nisi
+            pro<lb ed="#V" n="61" break="no"/>pter coelest em gloriam, quam nemo nisi per
+            <lb ed="#V" n="62"/>euangelicam fidem ualeat adipisci, fit ut
+            mun<lb ed="#V" n="63" break="no"/>dus non fit amplius duraturus, quam fides, nec
+            <lb ed="#V" n="64"/>fides quam obedientia Romano pontifici
+            debi<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>ta. Huius exemplum in Templo Hierosolymita
+            <lb ed="#V" n="66"/>no praecessit. Illud enim Deus extrui iussit, ut
+            <lb ed="#V" n="67"/>locus esset quo sacrificia &amp; oblationes, &amp;
+            cele<lb ed="#V" n="68" break="no"/>britates synagogae fierent, quod ideo non erat
+            <lb ed="#V" n="69"/>amplius quam lex illa duraturum. Atque hac
+            <lb ed="#V" n="70"/>de causa cum primum euangelium sanguine
+            <lb ed="#V" n="71"/>Christi confirmatum fuit, templum illud, ubi
+            <lb ed="#V" n="72"/>sanguis animalium fondebatur, destructum est
+            <lb ed="#V" n="73"/>&amp; velut umbra in praesentia ueritatis abolitum.
+            <lb ed="#V" n="74"/>Pari ergo modo, quia euangelium Christi non
+            <lb ed="#V" n="75"/>in uno templo aut angulo, sed uniuerso orbe
+            <lb ed="#V" n="76"/>debet suscopi, &amp; eius ecclesia coli eiusque
+            sacra<lb ed="#V" n="77" break="no"/>mentum celebrari, extincta fide per disces sione
+            <lb ed="#V" n="78"/>ab apostolica, sede totus mundus uanus erit,
+            <lb ed="#V" n="79"/>ac deinceps incassum processurus. Quapropter
+            <lb ed="#V" n="80"/>ceu deserta domus tunc protinus corruet. Et
+            <lb ed="#V" n="81"/>haec fuit pollicitat io Christi, dum dixit Petro,
+            <lb ed="#V" n="82"/>Orabo pro te, ut non deficiat fides tua, scilicet,
+            <lb ed="#V" n="83"/>usque ad mundi terminum.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e834">
+            Atqui rationem
+            il<lb ed="#V" n="84" break="no"/>lius disces sionis, nostri moribus tribuit
+            Paul<lb ed="#V" n="85" break="no"/>2. ad Timo. 3. videlicet, quia in quouis simis
+            die<lb ed="#V" n="86" break="no"/>bus instabunt tempora periculosa &amp; erunt
+            ho<lb ed="#V" n="87" break="no"/>mines se ipsos amantes, cupidi, elati, superbi,
+            <lb ed="#V" n="88"/>&amp;c. Duas quippe ciuitates Dei, &amp; Dabylonis,
+            <lb ed="#V" n="89"/>quas in libris de ciuit. Dei descripsit Aug. duo
+            <lb ed="#V" n="90"/>amores diuidunt in homine, nempe, amor Dei
+            <lb ed="#V" n="91"/>usque ad contemptum suum, &amp; amor sui usque
+            <lb ed="#V" n="92"/>ad contemptum Dei. Expauescant ergo mortales
+            <lb ed="#V" n="93"/>quam sit pestilens amor sui. Inde enim
+            dimanat<lb ed="#V" n="94" break="no"/>elatio &amp; superbia, quae sub ducatu tandem
+            An<lb ed="#V" n="95" break="no"/>tichristi ciuitatem Dei labefactabit. Sed tamen
+            <lb ed="#V" n="96"/>huius amoris cultores eo mittentur, ubi
+            perpe<lb ed="#V" n="97" break="no"/>tuas poenas pendant.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e868">
+            <lb ed="#V" n="98"/><milestone ed="#V" unit="p" rend="indent"/> Tum demum, ut ad constitutam
+            conclusio<lb ed="#V" n="99" break="no"/>nem respiciamus, reuelandum est, uti ait
+            Apo<lb ed="#V" n="100" break="no"/>stolus, filius perditionis. Conclusio ergo
+            prae<lb ed="#V" n="101" break="no"/>ter autoritatem Pauli, probatur testimonio
+            <lb ed="#V" n="102"/>Christi Mat. 24. Erit tribulatio magna &amp; c. Iquem
+            <lb ed="#V" n="103"/>locum quaestione seq. enarraturi sumus. Sed com
+            <lb ed="#V" n="104"/>monstratur praeterea ex loco illo Apoca. 20.
+            <lb ed="#V" n="105"/>quem dist. 43. enarrauimus. Vidit enim Ioannes
+            <lb ed="#V" n="106"/>angelum descendentem de caelo, nempe
+            Chri<lb ed="#V" n="107" break="no"/>stum, habentem clauem abys si, scilicet,
+            potesta<lb ed="#V" n="108" break="no"/>tem in fernorum, &amp; catenam in manu sua,
+            nem<lb ed="#V" n="109" break="no"/>pe, euangelium fidei, legibus consiliis, &amp;
+            lacra<lb ed="#V" n="110" break="no"/>mentis, ceu nodis quibusdam, consertam, qua
+            <lb ed="#V" n="111"/>draconem terpentem antiquum, qui est
+            diabo<lb ed="#V" n="112" break="no"/>lus &amp; Satanas ligauit per annos mille, ne
+            scili<lb ed="#V" n="113" break="no"/>cet tanto impetu grassaretur in orbem,
+            quan<lb ed="#V" n="114" break="no"/>to illuc usque in gentes &amp; synagogam saeuiebat
+            <lb ed="#V" n="115"/>sed tineret euangelicam fidem propagari. Quo
+            <lb ed="#V" n="116"/>quidem annorum perfecto numero, tempus
+            to<lb ed="#V" n="117" break="no"/>tum ab orbe redempto usque ad finem mundi
+            <lb ed="#V" n="118"/>designatur. Vnde sequitur. Et cum
+            consumma<lb ed="#V" n="119" break="no"/>ti fuerint mille anni, soluetur Satanas de
+            carce<lb ed="#V" n="120" break="no"/>re suo, &amp; exibit &amp; seducet gentes, que sunt
+            su<lb ed="#V" n="121" break="no"/>per omnes quatuor angulos terrae, nempe
+            su<lb ed="#V" n="122" break="no"/>per uniuer sum orbem, quas nominibus illis,
+            <lb ed="#V" n="123"/>Goy, &amp; Magog signant, ut eodem lib. C. 11. ait
+            <lb ed="#V" n="124"/>Aug. Et congregabit, inquit, eos in praelium,
+            <lb ed="#V" n="125"/>quorum numerus est sicut arena maris. Et
+            ascam<lb ed="#V" n="126" break="no"/>derunt super latitudinem terrae, &amp;
+            circuiuerunt<lb ed="#V" n="127" break="no"/>castra sanctorum &amp; ciuitatem dilectam, nempe
+            <lb ed="#V" n="128"/>ecclesiam. Et descendit ignis a Deo de coelo d
+            <pb ed="#V" n="208-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>deuorauit eos, &amp; diabolus, qui subducebat, eos
+            <lb ed="#V" n="2"/>misius est in stagnum ignis &amp; sulphuris, vbi &amp;
+            <lb ed="#V" n="3"/>bestias videlicet Antichristus ] &amp;
+            pseudopro<lb ed="#V" n="4" break="no"/>phetaeseius administri] cruciabuntur die ac no
+            <lb ed="#V" n="5"/>ce in secula seculorum. Hic ergo graphice
+            be<lb ed="#V" n="6" break="no"/>stia illa diabolico soiritu inuecta depingitur,
+            <lb ed="#V" n="7"/>quae Christianam ecclesiam demoliri perget.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e958">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Quod si roges. Quae ratio sapientissimam
+            cle<lb ed="#V" n="9" break="no"/>mentiam diuinam adducere potuit vtit am
+            atro<lb ed="#V" n="10" break="no"/>cem ac diram daemonis rabiem in iuam
+            tamilid<lb ed="#V" n="11" break="no"/>debach ari sinat Re vera ratione non caret.
+            Pri<lb ed="#V" n="12" break="no"/>mum ergo, de similitudine duorum aduentuum
+            <lb ed="#V" n="13"/>Christi uenari possumus. Quando enim ad suam
+            <lb ed="#V" n="14"/>praedicandam fidem sub habitu humilitatis com
+            <lb ed="#V" n="15"/>rectus de coelo venit, decuit, vt Baptista, ceu
+            e<lb ed="#V" n="16" break="no"/>ius Angelus praeiret faciem eius, poenitentiam
+            <lb ed="#V" n="17"/>reis praedicando, per quam idonei fierent ad
+            e<lb ed="#V" n="18" break="no"/>ius suscipiendam misericordiam, sed ilico
+            na<lb ed="#V" n="19" break="no"/>scente fide in ecclesia, haereticorum tyrannorum
+            <lb ed="#V" n="20"/>que &amp; pleudoprophetarum impetus irruit, qui
+            <lb ed="#V" n="21"/>illam debellarent, ut probarentur, electi
+            con<lb ed="#V" n="22" break="no"/>gruentius, ergo quando uenturus est ad
+            exi<lb ed="#V" n="23" break="no"/>gendam factorum rationem ab hominibus, que
+            <lb ed="#V" n="24"/>admodum indultam sibi misericordiam
+            mo<lb ed="#V" n="25" break="no"/>ribus excoluerint, quousque fructus ex illo
+            di<lb ed="#V" n="26" break="no"/>uino semine protulerint, trucem illam fidei per
+            <lb ed="#V" n="27"/>seaeutionem permittet priori truculentiorem,
+            <lb ed="#V" n="28"/>qua rursum selectissimi examinentur, &amp; quasi
+            <lb ed="#V" n="29"/>aurum in fornace excoletur, nempe, ut qui de
+            <lb ed="#V" n="30"/>fide deciderint, &amp; ab eius militia defecerint,
+            pla<lb ed="#V" n="31" break="no"/>ne conuincantur quam sint igne aeterno digni,
+            <lb ed="#V" n="32"/>in quem sunt demergendi, &amp; qui in eadem fide
+            <lb ed="#V" n="33"/>perstiterint, &amp; charitate, summo honore trium
+            <lb ed="#V" n="34"/>phum de parta uictoria ilico percipiant Vnde.
+            <lb ed="#V" n="35"/>a. ad Thesse. 2. Aduentus, inquit, Antichristi
+            se<lb ed="#V" n="36" break="no"/>cundum operationem Satanae, in omni sedudtio
+            <lb ed="#V" n="37"/>ne iniquitatis, his qui pereunt, eo quod
+            charita<lb ed="#V" n="38" break="no"/>tem ueritatis non receperunt, ut salui fierent.
+            <lb ed="#V" n="39"/>Idco mitcet illis Deus operationem erroris, vt
+            <lb ed="#V" n="40"/>credant mendacio, ut iudicentur omnes qui
+            <lb ed="#V" n="41"/>non crediderunt ueritati, sed consenserunt ini.
+            <lb ed="#V" n="42"/>quitati.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1037">
+            <lb ed="#V" n="43"/><milestone ed="#V" unit="p" rend="indent"/> Secunda ratio sumitur ex parte daemonum.
+            <lb ed="#V" n="44"/>Nam cum tunc coniecturis sint percepturi finem
+            <lb ed="#V" n="45"/>mundi properare. post quem nullus eis
+            relinquen<lb ed="#V" n="46" break="no"/>dus est locus suum uirus euomendi, suamque
+            <lb ed="#V" n="47"/>aduersus Deum exercendum, cyrannidem,
+            no<lb ed="#V" n="48" break="no"/>uos assument ammos nouaque exacuent arma
+            <lb ed="#V" n="49"/>ut homines possint a caelo cohibere, quibus sua
+            <lb ed="#V" n="50"/>tartara imbleant.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1058">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec &amp; ex parte Christi accedit, quod cum
+            <lb ed="#V" n="52"/>militia Christiana, Illuc usque sit sustinenda,
+            <lb ed="#V" n="53"/>tunc Christus, dum receptui cauere iubebit,
+            e<lb ed="#V" n="54" break="no"/>xercitus recensebit suos, hostemque lacesset, ut
+            <lb ed="#V" n="55"/>supremo conserto praelio, de summa aut
+            faelici<lb ed="#V" n="56" break="no"/>tate, aut miseria decertetur, ut coronatis uicto
+            <lb ed="#V" n="57"/>ribus, uictos cum suo duce Lucifero, suoque an
+            <lb ed="#V" n="58"/>tesignano Antichristo, in infernorum baratrum
+            <lb ed="#V" n="59"/>igne &amp; sulphure conuolutos in perpetuum
+            ob<lb ed="#V" n="60" break="no"/>trudat. Quapropter ut eod. lib. 20. cap. 8. ait
+            Au<lb ed="#V" n="61" break="no"/>gust. non solum quamplurimi tunc persistent
+            <lb ed="#V" n="62"/>in uiua fide, uerum &amp; multi, constantiam
+            mar<lb ed="#V" n="63" break="no"/>tyrum aspiciens, eandem suscipient fidem, ut
+            a<lb ed="#V" n="64" break="no"/>cus ille postremus ecclesiae Christianae suis
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>primordiis respondeat, quando cruentati
+            mat<lb ed="#V" n="66" break="no"/>tyres plures per secutorum Christo
+            lucrifacie<lb ed="#V" n="67" break="no"/>bant. Raros tamen credendum est tunc
+            euasu<lb ed="#V" n="68" break="no"/>ros Christi nos, qui non martyrio
+            coronen<lb ed="#V" n="69" break="no"/>tur. Argumenta igitur contraria per ea quae di
+            <lb ed="#V" n="70"/>da sunt dissoluuntur. Nam etsi propter mundi
+            <lb ed="#V" n="71"/>senium homines tunc tore cre lantur spiritu
+            de<lb ed="#V" n="72" break="no"/>biles, camem ex altera parte clementis simus Deus
+            <lb ed="#V" n="73"/>tum praeuia Eliae predicatione, tum &amp;
+            sinpula<lb ed="#V" n="74" break="no"/>ri subsidio &amp; auxilio corroporabit suos, ut
+            pos<lb ed="#V" n="75" break="no"/>sint contra hostilia tela persistere. Praesertim
+            <lb ed="#V" n="76"/>quod eam ob rem non sinet diu persecutionem
+            <lb ed="#V" n="77"/>prolacati, iuxta verbum Christi Matth. 24 Nisi
+            <lb ed="#V" n="78"/>breuiari fuissent dies illi, non fieret salua
+            om<lb ed="#V" n="79" break="no"/>nis caro, sed propter electos breuiabuntur.
+            Quem<lb ed="#V" n="80" break="no"/>admodum in primo aduentu ante
+            tyranno<lb ed="#V" n="81" break="no"/>rum persecutionem Ioan. Bapti stam &amp; subinde
+            <lb ed="#V" n="82"/>Apostolos misit, qui fidem propugnarent.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3jj1v-Dd1e1134">
+          <head xml:id="ddsliv-b3jj1v-Hd1e1136">Articulus 2</head>
+          <head xml:id="ddsliv-b3jj1v-Hd1e1138" type="question-title">Utrum Antichristus futurus sit omnium malorum caput</head>
+          <p xml:id="ddsliv-b3jj1v-d1e1141">
+            <lb ed="#V" n="83"/>ARTICVLVS II.
+            <lb ed="#V" n="84"/>Vtrum Antichristus futurus sit omnium
+            ma<lb ed="#V" n="85" break="no"/>lorum caput.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1150">
+            <lb ed="#V" n="86"/><milestone ed="#V" unit="p" rend="initial"/> Quoniam Antichristum fore
+            <lb ed="#V" n="87"/>constitutum est, expedit eius
+            <lb ed="#V" n="88"/>ingenium &amp; mores nosse, ob
+            <lb ed="#V" n="89"/>idque interrogamus, utrum
+            fu<lb ed="#V" n="90" break="no"/>turus sit omnium malorum
+            <lb ed="#V" n="91"/>caput. Et arguitur a parte
+            ne<lb ed="#V" n="92" break="no"/>gariua. Vnius corporis non
+            <lb ed="#V" n="93"/>sunt diuersa capita, malorum omnium
+            diabo<lb ed="#V" n="94" break="no"/>lus caput, qui primuo primis homimbus
+            fug<lb ed="#V" n="95" break="no"/>geslit crimen, ergo Antichristus non est
+            futu<lb ed="#V" n="96" break="no"/>rus ipsorum caput. Secundo caput influit in
+            <lb ed="#V" n="97"/>membt a, sed Antichristus nullam influxit
+            ma<lb ed="#V" n="98" break="no"/>lignitatem in eos qui eum praecesserunt &amp; sunt
+            <lb ed="#V" n="99"/>ptaecessuri, ergo non est omnium malorum
+            ca<lb ed="#V" n="100" break="no"/>put, sed vnum praecipue inter illos membrum
+            <lb ed="#V" n="101"/>diaboli.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1188">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est glossa super illud Iob. 21.
+            <lb ed="#V" n="103"/>Interrogate vnum de viatoribus &amp;c. quae ait.
+            <lb ed="#V" n="104"/>Dum de omnium malorum corpore
+            loquere<lb ed="#V" n="105" break="no"/>tur, subito ad omnium iniquorum caput
+            Anti<lb ed="#V" n="106" break="no"/>christum verba conuertit.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1203">
+            <lb ed="#V" n="107"/><milestone ed="#V" unit="p" rend="indent"/> Questiunculum hanc D. Tho.; par.
+            quaeflio<lb ed="#V" n="108" break="no"/>8. art 8. mouit, quamn breuissime expediuit. Nos
+            <lb ed="#V" n="109"/>autem ea ratione proponimus, ut locum illum
+            <lb ed="#V" n="110"/>Pauli. 2. Thes-z. enarremus, ubi Anhtichrist um
+            <lb ed="#V" n="111"/>suis lmneis effigiat. At ne morem deseramus
+            no<lb ed="#V" n="112" break="no"/>strum, tribus conclusionibus respondetur.
+            Pri<lb ed="#V" n="113" break="no"/>ma iuxta quaestionis titulum sit. Antichristus
+            <lb ed="#V" n="114"/>modo quodam futurus est omnium malorum
+            <lb ed="#V" n="115"/>caput. Quatuor enim sunt quae in capite
+            relpe<lb ed="#V" n="116" break="no"/>ctu membrorum considerantur. Primum
+            tem<lb ed="#V" n="117" break="no"/>poris anteces sio, &amp; secundum influxus, &amp; in
+            flu<lb ed="#V" n="118" break="no"/>it enim caput membra, &amp; tertium est excessus,
+            <lb ed="#V" n="119"/>&amp; perfectio rei illis, secundum quam est coput.
+            <lb ed="#V" n="120"/>Acd emum quartum, quod omnia membra ad
+            se<lb ed="#V" n="121" break="no"/>ipsum veluti ad finem refert. His igitur quatuor
+            <lb ed="#V" n="122"/>modi, Christus fuit caput ecclesiae. Fuit enim
+            <lb ed="#V" n="123"/>primum angularis lapis eius, in quam uirtuti
+            <pb ed="#V" n="209-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>chari smata inti insecis iuspi rationibus influit,
+            <lb ed="#V" n="2"/>candemque exterius gubernat, &amp; dona quae
+            ec<lb ed="#V" n="3" break="no"/>clesiae ad mensuram largitur, plenissi ma
+            redun<lb ed="#V" n="4" break="no"/>dantia in se continet, ec tandem membra sua ad
+            <lb ed="#V" n="5"/>se trahit. Atqui eisdem quodammodo rationibus
+            <lb ed="#V" n="6"/>diabolus est caput omnium malorum, nam &amp;
+            <lb ed="#V" n="7"/>antiquior fuit hominibus, quibus iniquitatem
+            <lb ed="#V" n="8"/>intus suggess it, &amp; continenter suggerit, licet non
+            <lb ed="#V" n="9"/>co modo quo Deus uirtutes, quia non est uiae
+            <lb ed="#V" n="10"/>dominus uoluntatis. Et quodam pacto iniquos
+            homi<lb ed="#V" n="11" break="no"/>nes gubernat, quare Iob. 41. appellatur rex
+            su<lb ed="#V" n="12" break="no"/>per omnes filtos superbiae. Et ad suum proprium
+            <lb ed="#V" n="13"/>finem homines mducit, nempe, ut aues tantur a
+            <lb ed="#V" n="14"/>Deo, iuxta illud fere. 2 A seculo confregisti
+            iu<lb ed="#V" n="15" break="no"/>gum, rupisti uincula, dixisti, Non seruiam.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1280">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Antichristus ergo duobus prioribus modis
+            <lb ed="#V" n="17"/>nequibit esse malorum caput, quoniam neque
+            uni<lb ed="#V" n="18" break="no"/>uersis mortalibus antecessit, neque suos
+            anteces<lb ed="#V" n="19" break="no"/>tores ad malum iastigauit, duobus autem
+            poste<lb ed="#V" n="20" break="no"/>rioribus rationibus hoc potest nomen sortiri,
+            <lb ed="#V" n="21"/>nempe, quia malignitate &amp; scolerum
+            ummanita<lb ed="#V" n="22" break="no"/>te iniquos omnes superabit, &amp; cuctos quos
+            pote<lb ed="#V" n="23" break="no"/>rit ad suam pertrahet nequitiam, ut a Deo
+            defi<lb ed="#V" n="24" break="no"/>ciant. Vnde super illum locum-2. ad Thes. 2.
+            Osten<lb ed="#V" n="25" break="no"/>dens se tanquam sit Deus, ait glossa. Sicut in
+            Chri<lb ed="#V" n="26" break="no"/>sto omnis plenitudo diuinitatis ihabitauit, ita
+            <lb ed="#V" n="27"/>in Antichristo omnis malitiae plenitudo. Non
+            <lb ed="#V" n="28"/>quidem ita, quod humanitas eius sit assumpta
+            <lb ed="#V" n="29"/>a diabolo in unitatem personae, sicut humanitas
+            <lb ed="#V" n="30"/>Christi a filio Dei, sed quod diabolus suam
+            mali<lb ed="#V" n="31" break="no"/>tiam eminentius ei influet suggerendo, quan
+            <lb ed="#V" n="32"/>omnibus aliis. Qua utique ratione &amp; respectu
+            <lb ed="#V" n="33"/>praecedentium inqquorum fuit quodammodo
+            <lb ed="#V" n="34"/>caput. Nam sicut omnes sancti prophetae
+            ima<lb ed="#V" n="35" break="no"/>gmem quandam suis uirtutibus Christi
+            praefe<lb ed="#V" n="36" break="no"/>rebaut, &amp; ira omnes oseudo prophetae &amp;
+            ty<lb ed="#V" n="37" break="no"/>ranni, quali quandam effigiem &amp; umbram
+            An<lb ed="#V" n="38" break="no"/>tichristi praemonstrabant, iuxta illud eiusdem
+            <lb ed="#V" n="39"/>apoftolici loci. Mysterium iam operatur
+            ini<lb ed="#V" n="40" break="no"/>quita is, quasi Nero 'am tunc atque alii subinde
+            <lb ed="#V" n="41"/>tyrannt mystenum essent Antichristi. Quo
+            <lb ed="#V" n="42"/>autem ingenium bestiae apectius perpendatur,
+            <lb ed="#V" n="43"/>fertur, ut Hieronymus ait super Dan. c. 11. ex
+            Iudai<lb ed="#V" n="44" break="no"/>ca gente in Baby lonae nastiturum, atq, alii addunt
+            <lb ed="#V" n="45"/>ex tribu Dan, quia uerba Iacob patris eius Gen.
+            <lb ed="#V" n="46"/>49. plurimum ad rem alludut. Dan coluber in
+            <lb ed="#V" n="47"/>uia, ceractes in semiea. Etenim sicut antiquus
+            <lb ed="#V" n="48"/>hostis sub forma co lubri primos parentes ad
+            <lb ed="#V" n="49"/>ortus est, sic &amp; Antichristus per fraudes &amp;
+            te<lb ed="#V" n="50" break="no"/>chuas, uias sepiet, ut uix se possint homines ab
+            <lb ed="#V" n="51"/>eius laqueis extricare. Est enim cerastes, ut ait
+            <lb ed="#V" n="52"/>Solinus, serpentis genus callidissimum.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1364">
+            Vnde
+            <lb ed="#V" n="53"/>subditur in prophetia Mordens ungula equi, ut
+            <lb ed="#V" n="54"/>cadat ascensor eius retro, scilicet, ut a Deo
+            rece<lb ed="#V" n="55" break="no"/>dat. Quapropter truculent iam per secutionis con
+            <lb ed="#V" n="56"/>templaeus Iacob concludut, Salutare tuum
+            ex<lb ed="#V" n="57" break="no"/>pectabo dne. Atque eam ob re, suspicantur non
+            <lb ed="#V" n="58"/>nulli Ioan in Apoca-c. 7. ubi tribus Israel
+            recen<lb ed="#V" n="59" break="no"/>suit, quibus signantur electi, silentio
+            praeteriisse<lb ed="#V" n="60" break="no"/>tribum Dan Quod autem a Babylone sit
+            uen<lb ed="#V" n="61" break="no"/>turus, coniestura fit non leuis, quod sicut
+            Nebrot<lb ed="#V" n="62" break="no"/>aediticans Babilonicam turrim, ut Cene. 11.
+            legi<lb ed="#V" n="63" break="no"/>tur, bellum iudixit Deo, a quo proinde Heber,
+            <lb ed="#V" n="64"/>pater Hebraeorum populi Dei segregatus fuit,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ita ab eadem Babylone sit supremus
+            ecclesi<lb ed="#V" n="66" break="no"/>hostis reuelandus. Erit autem uilibus
+            despectisq<lb ed="#V" n="67" break="no"/>pacentibus ortus, quod uerbo illo Dant. 11. de
+            <lb ed="#V" n="68"/>An tiocho Eptphane significatur. Et st abit in
+            <lb ed="#V" n="69"/>loco eius despectus, &amp; non tribuetur ei honor
+            <lb ed="#V" n="70"/>regius, &amp; ueniet clam, &amp; obtinebit regnum in
+            <lb ed="#V" n="71"/>fraudulentia. Antiochus enim ille, qui ut libris
+            <lb ed="#V" n="72"/>Machabaeorum memoriae proditum est,
+            popu<lb ed="#V" n="73" break="no"/>Ium Dei atrocissimis bel lis deuexauit, figura
+            <lb ed="#V" n="74"/>ut nostri tradunt, fuit Antichristi. Quapropter
+            <lb ed="#V" n="75"/>sicut ille ita Antichristus aegyptum prius sibi
+            <lb ed="#V" n="76"/>suppeditabit, ac subinde potentissima inuadet
+            <lb ed="#V" n="77"/>Romanorum brachia Non autem defuerunt, ut
+            <lb ed="#V" n="78"/>loco citato ait Hieronymus &amp;. 20. de ciuit. Dei. c. 19.
+            <lb ed="#V" n="79"/>Aug. qui opinati fuerint Neronem tuisse, qui
+            <lb ed="#V" n="80"/>resurrecturus est, ut sit Antichriitus, propter
+            <lb ed="#V" n="81"/>uerbum pauli loco citato. Qui tenet nuncs
+            sci<lb ed="#V" n="82" break="no"/>licet Romanum imperium ] teneat donec de
+            me<lb ed="#V" n="83" break="no"/>dio fiat, hoc est, eius auferatur regnum, quae
+            qui<lb ed="#V" n="84" break="no"/>dem illic uerba August. &amp; in epistola ad
+            Esi<lb ed="#V" n="85" break="no"/>chium ait non intelligere Attanien sensus est,
+            <lb ed="#V" n="86"/>quod qui tenet imperium Romanum &amp;
+            tene<lb ed="#V" n="87" break="no"/>bit spritua le-teneat quousque in fide mundi ab
+            <lb ed="#V" n="88"/>eo tollatur. Quare satis est dicere Neront
+            fuis<lb ed="#V" n="89" break="no"/>se Antichritti umbram &amp; praesagium, in quo
+            <lb ed="#V" n="90"/>mysterium. hoc est, figura iniquitatis
+            operaba<lb ed="#V" n="91" break="no"/>tur.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1453">
+            Secunda conclusio. Antichristus pessimus
+            <lb ed="#V" n="92"/>omnium futurus est mortalium qui hactenus
+            <lb ed="#V" n="93"/>fuerunt, &amp; qui post hac futuri sunt. At ne quis
+            <lb ed="#V" n="94"/>peccatum siue Adae siue Inde obiiciat, non con
+            <lb ed="#V" n="95"/>ferimus peccatum cum peccato, sed cum
+            perso<lb ed="#V" n="96" break="no"/>nis personam. Fuit enim peccatum Adae tum
+            <lb ed="#V" n="97"/>ex aliis cirtunstantiis graue, tum ratione
+            uni<lb ed="#V" n="98" break="no"/>uersalis detrimenti, quod generi humano intu
+            <lb ed="#V" n="99"/>Iit, grauissimum, &amp; peccatum Iudae &amp; eorum,
+            <lb ed="#V" n="100"/>qui Christum crucifixerunt ex obiecto
+            scele<lb ed="#V" n="101" break="no"/>ra issimum, simul ac impietissimum, quia
+            fui<lb ed="#V" n="102" break="no"/>occisio Dei. Se l tamen nullum illorum fuit in
+            <lb ed="#V" n="103"/>finitae malitiae, sed illa communi ratione omnium
+            <lb ed="#V" n="104"/>peccatorum, qua auersio a Deo dicitur
+            infini<lb ed="#V" n="105" break="no"/>ta Quocirca possunt tot sce lera, sacri legia, &amp;
+            <lb ed="#V" n="106"/>impietates in uno homine accumu lari, ut
+            per<lb ed="#V" n="107" break="no"/>sonam peiorem faciant illis, qui illa peccata
+            <lb ed="#V" n="108"/>Adae &amp; Iudae commiserunt. Hanc
+            conclusio<lb ed="#V" n="109" break="no"/>nem atfirmar Apostolus, ubi eum aut tore
+            ho<lb ed="#V" n="110" break="no"/>minem peccati &amp; filium perditionis, sunt enim
+            <lb ed="#V" n="111"/>Hebraismi, quibus significatur
+            malignitatis<lb ed="#V" n="112" break="no"/>exundantia Neque tamen asserimus futurum in
+            <lb ed="#V" n="113"/>finite malum, quia malum nequit totum
+            bo<lb ed="#V" n="114" break="no"/>num corrumpere. Quapropter non quomodo
+            <lb ed="#V" n="115"/>in Dro plenitudo uirtutis, ita in eo plenitudo
+            <lb ed="#V" n="116"/>iniquit atis abundabit. Attamen, uc Christum:
+            <lb ed="#V" n="117"/>omntum tuit bonorum optimus, ita &amp; ipse erit
+            <lb ed="#V" n="118"/>omnium malorum pessimus.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1514">
+            Vnde ut ab eius
+            <lb ed="#V" n="119"/>statim concepeu contrarius Christo uideantur,
+            <lb ed="#V" n="120"/>aiunt, quod sicut Christus opera spiritus sancti com
+            <lb ed="#V" n="121"/>c plus fuit, ita eum spiritu diabol co ab utero
+            <lb ed="#V" n="122"/>matris sux occupand um, quin uero a diabolo
+            <lb ed="#V" n="123"/>ipso arreptum iti. Non quod eum prorsus, ut
+            <lb ed="#V" n="124"/>reliquos arreptitios dementet, sed sano
+            iudi<lb ed="#V" n="125" break="no"/>cio quo peccare possit seruato, uoluntatem
+            <lb ed="#V" n="126"/>eius omni replebt spurcitia &amp; iniquitate. Et
+            <lb ed="#V" n="127"/>ideo fertur, uel per incestum grauissimum,
+            <lb ed="#V" n="128"/>uel per sacrilegium ex sacris parentibus con
+            <pb ed="#V" n="209-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>tipiendum. Hoc autem nulla fulcitur
+            autorita<lb ed="#V" n="2" break="no"/>te, tamen cum Apostolus eum hominem
+            pecca<lb ed="#V" n="3" break="no"/>ti, &amp; filium perditionis appellet, certum est in
+            <lb ed="#V" n="4"/>hoc solum concipiendum, ut omnium sit scelerum
+            <lb ed="#V" n="5"/>ac flagitiorum sentina. Et primum eo
+            super<lb ed="#V" n="6" break="no"/>biae, quae initium est omnis peccati, eleuabitur, ut
+            <lb ed="#V" n="7"/>non solum Deo aduersetur, ut ait Paulus sqd
+            <lb ed="#V" n="8"/>nomen eius sonat ] sed extollatur supra omne
+            <lb ed="#V" n="9"/>quod dicitur Deus, siue uere sit Deus, ut qui
+            <lb ed="#V" n="10"/>est in coelo, siue falso nomine colatur, ut Dii
+            <lb ed="#V" n="11"/>gentium, siue per adoptione sic nominetur,
+            quem<lb ed="#V" n="12" break="no"/>admodum ait sanctis uiris Dauid. Ego dixi Dii
+            <lb ed="#V" n="13"/>estis, &amp; filii excelsi omne. Similia enim de illo
+            <lb ed="#V" n="14"/>prophetauit Daniel sub hgura Antiochi. Ait
+            <lb ed="#V" n="15"/>quippe cap. 11. Eleuabitur &amp; magnificabitur
+            <lb ed="#V" n="16"/>aduersus omnem Deum, &amp; aduerses Deum
+            <lb ed="#V" n="17"/>Deorum loquetur magnifica. Quod certe de
+            <lb ed="#V" n="18"/>solo Antichristo dici potuit, cuius ideo figura
+            <lb ed="#V" n="19"/>praecessit in Caesare, qui fertur statuam suam
+            <lb ed="#V" n="20"/>in templo adorandam posuisse, &amp; in rege
+            Ty<lb ed="#V" n="21" break="no"/>ri, de quo lesitur Ezechi. 28 Dixisti qui a Deus
+            <lb ed="#V" n="22"/>ego sum. Nam ut Apostolus ait, sedebit in
+            tem<lb ed="#V" n="23" break="no"/>plo, ostendens se tanquam sit Deus. In quo
+            ui<lb ed="#V" n="24" break="no"/>debitur, non solum superbiam Adae, qui uoluit
+            <lb ed="#V" n="25"/>esse ut Deus transcendere, uerum &amp; Luciferi,
+            <lb ed="#V" n="26"/>qui uoluit esse aqualis Deo. Nam ob hoc
+            po<lb ed="#V" n="27" break="no"/>tissimum nomen habebit Antichristi, quod
+            Chri<lb ed="#V" n="28" break="no"/>stum praedicabit tuisse falsum Deum,
+            falsamque<lb ed="#V" n="29" break="no"/>praedicasse fidem, &amp; iniquas condidisie leges,
+            <lb ed="#V" n="30"/>uerumque se esse Messiam illum filium Dei, qui
+            <lb ed="#V" n="31"/>fuerat Abrahae patribusque subinde promissus.
+            <lb ed="#V" n="32"/>Et re uera hoc est expauescendum mortalium
+            <lb ed="#V" n="33"/>nostrum, quod homini impuro, tamque
+            inso<lb ed="#V" n="34" break="no"/>Ienter absurdo, &amp; impudico, possit quispiam
+            <lb ed="#V" n="35"/>ullam adhibere fidem, dicenti se esse aut Deum,
+            <lb ed="#V" n="36"/>aut probum hominem.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1621">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. Antichristus erit omni
+            ar<lb ed="#V" n="38" break="no"/>te fallendi instructus, omnique potestate huius
+            <lb ed="#V" n="39"/>seculi coarmatus, ut humanas mentes possit se
+            <lb ed="#V" n="40"/>ducere humanasque uoluntates, tum quantum
+            <lb ed="#V" n="41"/>ad uim concupiscibilem allicere, tum &amp;
+            quan<lb ed="#V" n="42" break="no"/>tum ad irascibilem exterrere, ut alios per talia
+            <lb ed="#V" n="43"/>cias, aliosque blanditiis, sed alios metu &amp;
+            pauo<lb ed="#V" n="44" break="no"/>re commoueat. Hac enim de causa in bestia
+            il<lb ed="#V" n="45" break="no"/>Ia Apoca. 13. quae Cosdroae filium designabat,
+            <lb ed="#V" n="46"/>delineatus fuit, quae capita habebat septem, &amp;
+            <lb ed="#V" n="47"/>cornua decem, scilicet, regna plura &amp;
+            potenta<lb ed="#V" n="48" break="no"/>tus plurimos, &amp; nomina super capita
+            blasphe<lb ed="#V" n="49" break="no"/>miae. Eratque similis pardo utrsicolori, nam erit
+            <lb ed="#V" n="50"/>omnimoda uitiorum uarletate intinctus, &amp;
+            ha<lb ed="#V" n="51" break="no"/>bebit ungulam ursi ad conculcan dam ecclesiam,
+            <lb ed="#V" n="52"/>&amp; Leonis os ferocissimum, qui draco, id est,
+            dia<lb ed="#V" n="53" break="no"/>bolus, uirtutem suam magnam collaturus est.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1662">
+            <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Haud tamen uirtutem ullam supernaturalem
+            <lb ed="#V" n="55"/>habebit, quare nec uera miracula edere
+            pote<lb ed="#V" n="56" break="no"/>rit. Miracula enim sola Dei uirtute fieri
+            pos<lb ed="#V" n="57" break="no"/>sunt, quam nunquam neque ipse exercuit, neque
+            <lb ed="#V" n="58"/>ulli creaturae commisit, nisi ad fidem
+            catholi<lb ed="#V" n="59" break="no"/>cam asserendam, multo ergo minus illam
+            An<lb ed="#V" n="60" break="no"/>tichristo tribuet ad illam labefactandam. Erit
+            <lb ed="#V" n="61"/>tamen prompte paratissimoque daemonum
+            sa<lb ed="#V" n="62" break="no"/>tellitio constipatus, quo possit ficta
+            seducto<lb ed="#V" n="63" break="no"/>riaque miracula ostentare, uel aerem
+            immutan<lb ed="#V" n="64" break="no"/>do, ut praestigiatores faciunt, uel phantasticas
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>species commouendo, ut res quae non sunt, aut
+            <lb ed="#V" n="66"/>quales non sunt appareant, quod diabolus
+            fa<lb ed="#V" n="67" break="no"/>cere potest, imo &amp; pernicis simo motu poterit
+            <lb ed="#V" n="68"/>agentia naturalia passis admouere, ut quam
+            <lb ed="#V" n="69"/>citissime res fiant naturales, quae possint
+            aesti<lb ed="#V" n="70" break="no"/>mari miracula. Quod in Magis Pharaonis
+            se<lb ed="#V" n="71" break="no"/>cundum August. usu uenit, qui fecerunt
+            serpen<lb ed="#V" n="72" break="no"/>tes, &amp; reliqua.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1709">
+            Vnde eodem loco Apostolus
+            <lb ed="#V" n="73"/>Erit inquit aduentus eius secundum
+            operatio<lb ed="#V" n="74" break="no"/>nem Satanae, in omni uirtute, &amp; signis, &amp;
+            pro<lb ed="#V" n="75" break="no"/>digiis mendacibus, &amp; in omni seductione
+            ini<lb ed="#V" n="76" break="no"/>quitatis his qui pereunt. Atque illis
+            apparen<lb ed="#V" n="77" break="no"/>tibus mirabilibus, homines uanos &amp; ad
+            creden<lb ed="#V" n="78" break="no"/>dum faciles, dementabit, auaros uero opibus,
+            <lb ed="#V" n="79"/>&amp; superbos honoribus, &amp; uoluptuosus
+            uolu<lb ed="#V" n="80" break="no"/>ptatibus, &amp; meticulosos terroribus. Pletosque
+            <lb ed="#V" n="81"/>tamen immanitate tormentorum
+            exequisitis<lb ed="#V" n="82" break="no"/>simaque trucidandi arte euincet. Nam alia uia
+            <lb ed="#V" n="83"/>quomodo poterit tam turpe tamque nefandum
+            <lb ed="#V" n="84"/>hominis monstrum quempiam allicere, quem
+            <lb ed="#V" n="85"/>in suam amicitiam conciliet? Dies autem
+            per<lb ed="#V" n="86" break="no"/>secutionis eius, ut Christus ait, breues erunt p
+            <lb ed="#V" n="87"/>pter electos. Durabit enim illius per
+            secutionis<lb ed="#V" n="88" break="no"/>truculentia, ut supra diximus, &amp; Augustin. 20.
+            <lb ed="#V" n="89"/>de ciuit cap. 8. refert tribus annis cum quarto
+            <lb ed="#V" n="90"/>dimidiato. Tantum enim fere durauit
+            praedi<lb ed="#V" n="91" break="no"/>catio Christi, processuraq est praedicatio Eliae,
+            <lb ed="#V" n="92"/>ac subinde Antichristi calamitas, de qua
+            Da<lb ed="#V" n="93" break="no"/>niel. cap. 12. uaticinatus est. Visio autem fuit,
+            <lb ed="#V" n="94"/>quod cum interrogasset Angelum usquequo
+            <lb ed="#V" n="95"/>finis illorum mirabilium? respondit quia in
+            tem<lb ed="#V" n="96" break="no"/>pus &amp; tempora &amp; dimidium temporis, scilicet,
+            <lb ed="#V" n="97"/>in unum annum atque alteros duos &amp; dimidium
+            <lb ed="#V" n="98"/>quarti, idemque inferius repetit dicens, A
+            tem<lb ed="#V" n="99" break="no"/>pore cum ablatum fuerit iuge sacrificium,
+            sci<lb ed="#V" n="100" break="no"/>licet ecclesiae, &amp; cum posita fuerit
+            abomina<lb ed="#V" n="101" break="no"/>tio, scilicet Antichristi, in desolationem dies nil
+            <lb ed="#V" n="102"/>Ie ducenti nonaginta, qui idem fere tempus
+            red<lb ed="#V" n="103" break="no"/>dunt. Finis autem eius erit quod Michael
+            ec<lb ed="#V" n="104" break="no"/>clesiae princeps, quia diabolicum de coelo
+            deie<lb ed="#V" n="105" break="no"/>cit exercitum, illum extinguet, &amp; ut tertur in
+            <lb ed="#V" n="106"/>monte Oliueti, unde Christus ascendit. Idem
+            <lb ed="#V" n="107"/>Daniel in initio eiusdem capitis insinuat dicens:
+            <lb ed="#V" n="108"/>In tempore illo consurget Michael princeps
+            <lb ed="#V" n="109"/>magnus, qui stat pro filiis populi tui, &amp; ueniet
+            <lb ed="#V" n="110"/>tempus quale non fuit ab eo ex quo gentes esse
+            <lb ed="#V" n="111"/>coeperunt usque ad tempus illud, &amp; multi ex his,
+            <lb ed="#V" n="112"/>qui dormiunt in terrae puluere euigil bint, a lu
+            <lb ed="#V" n="113"/>in uitam aeternam, alii in opprobrium, &amp;c. Et
+            <lb ed="#V" n="114"/>hoc est quod ait eodem loco Paulus. Tunc
+            re<lb ed="#V" n="115" break="no"/>uelabitut ille iniquus, quem dominus Iesus
+            in<lb ed="#V" n="116" break="no"/>terficiet spiritu oris sui, &amp; destruet illustratio
+            <lb ed="#V" n="117"/>ne aduentus sui eum, cuius est aduentus
+            secun<lb ed="#V" n="118" break="no"/>dum operationem Sat anae &amp;c.
+          </p>
+          <p xml:id="ddsliv-b3jj1v-d1e1811">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum responde.
+            <lb ed="#V" n="120"/>tur, Diabolum &amp; Antichristum non esse duo,
+            <lb ed="#V" n="121"/>sed unum caput, quoniam Antichristus
+            uirtu<lb ed="#V" n="122" break="no"/>te diaboli utetur. Veluti Deus est caput
+            Chri<lb ed="#V" n="123" break="no"/>sti, &amp; Christus caput ecclesiae in uirtute Dei.
+            <lb ed="#V" n="124"/>Et summus Pontifex dicitur caput ecclesiae
+            tan<lb ed="#V" n="125" break="no"/>quam Christi uicarius, cuius uirtute &amp;
+            autho<lb ed="#V" n="126" break="no"/>ritate fungitur. Atque adeo nihil obstat, quo
+            <lb ed="#V" n="127"/>minus sit, &amp; mebrum diaboli, &amp; malorum caput
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 28, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 28, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="55-v"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b24bbd"><!-- l4d28prae -->
+        <head xml:id="ddsliv-b24bbd-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b24bbd-d1e103">
+          <pb ed="#V" n="55-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>DE CLANDESTINO
+          <lb ed="#V" n="2"/>matrimonio.
+          <lb ed="#V" n="3"/>DISTINCFIO. XXFIII.
+        </p>
+        <p xml:id="ddsliv-b24bbd-d1e116">
+          <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> Trum uero consensus de
+          <lb ed="#V" n="5"/>praesenti quemadmodum
+          <lb ed="#V" n="6"/>ad matrimonium
+          requiri<lb ed="#V" n="7" break="no"/>tur, ita sufficiat,
+          exploran<lb ed="#V" n="8" break="no"/>dum superet. Vbi primum
+          om<lb ed="#V" n="9" break="no"/>nium, de clandestino
+          ma<lb ed="#V" n="10" break="no"/>trimonio hoc ab ecclesia consultissime
+          <lb ed="#V" n="11"/>cautum est, ne ullo pacto fiat, nempe,
+          absq<lb ed="#V" n="12" break="no"/>arbitris, quorum testimonio ecclesiae
+          ip<lb ed="#V" n="13" break="no"/>si innotescere ualeat. Nam &amp; parentum
+          <lb ed="#V" n="14"/>ius prohibet, ne ipsis insciis filii de
+          nu<lb ed="#V" n="15" break="no"/>ptiis deliberent, &amp; amoris nexus
+          perpe<lb ed="#V" n="16" break="no"/>tuando matrimonio necessarius,
+          expo<lb ed="#V" n="17" break="no"/>stulat ne leuiter concilientur. Ac demum
+          <lb ed="#V" n="18"/>tum absurda incommoda, quae ex
+          clau<lb ed="#V" n="19" break="no"/>culario matrimonio crebrescunt, tum &amp;
+          <lb ed="#V" n="20"/>sacramenti religio, quod per sacerdotes
+          <lb ed="#V" n="21"/>celebrari decet id ipsum efflagitat.
+          Nihi<lb ed="#V" n="22" break="no"/>lo secius quamuis in angulo abditissime
+          <lb ed="#V" n="23"/>per liberum mutuumque de praesenti
+          con<lb ed="#V" n="24" break="no"/>sensum inter legitimas personas
+          matri<lb ed="#V" n="25" break="no"/>monium concilietur, uerum est &amp; solidum.
+        </p>
+        <p xml:id="ddsliv-b24bbd-d1e167">
+          <lb ed="#V" n="26"/>Quocirca canon illius prisci Pontificis
+          <lb ed="#V" n="27"/>Euaristi, quo ait legit imum non fieri
+          con<lb ed="#V" n="28" break="no"/>iugium nisi ab iis, qui super ipsam soemi
+          <lb ed="#V" n="29"/>nam dominationem habere uidentur,
+          <lb ed="#V" n="30"/>uxor petatur, &amp; a parentibus
+          desponse<lb ed="#V" n="31" break="no"/>tur, &amp; Em leges docetur, &amp; suo tempore
+          <lb ed="#V" n="32"/>benedicatur &amp;c. de solenni matrimonio
+          <lb ed="#V" n="33"/>auscultandus est, quod magnopere con
+          <lb ed="#V" n="34"/>decet tali ritu &amp; more celebrari. Vnde
+          <lb ed="#V" n="35"/>quod subdit. Aliter praesumpta, non con
+          <lb ed="#V" n="36"/>iugia, sed adulteria aut stupra censenda,
+          <lb ed="#V" n="37"/>intelligitur quoad forum &amp; aestimatione
+          <lb ed="#V" n="38"/>ecclesiae, quia secundum eius sanctiones
+          <lb ed="#V" n="39"/>non sunt legitima, secus in foro
+          conscien<lb ed="#V" n="40" break="no"/>tiae. Banna uero sic iure nominari
+          fo<lb ed="#V" n="41" break="no"/>Iita, hoc est, publicae proclamationes,
+          <lb ed="#V" n="42"/>quae uetustam in quibusdam ecclesiis
+          ori<lb ed="#V" n="43" break="no"/>ginem duxerunt, &amp; ab Inuocentio sunt
+          <lb ed="#V" n="44"/>ad totam ecclesiam generaliter
+          proroga<lb ed="#V" n="45" break="no"/>ta, non ubique more &amp; usu perseuerant.
+          <lb ed="#V" n="46"/>Imo fortasse nec tanti iam modo
+          refe<lb ed="#V" n="47" break="no"/>runt, ut tanto sint cum rigore
+          obseruan<lb ed="#V" n="48" break="no"/>da. Eo potissimum, qui canones per
+          uul<lb ed="#V" n="49" break="no"/>las uel excommunicationis, uel alius
+          ge<cb ed="#V" n="b"/><lb ed="#V" n="50" break="no"/>neris censuras illa fieri urgeant, atq adeo
+          <lb ed="#V" n="51"/>consultius sanctiusque forsan esset, ut
+          ne<lb ed="#V" n="52" break="no"/>que particulares inferioresque antistites
+          <lb ed="#V" n="53"/>ciulmodi censuras de bannis adhiberent.
+        </p>
+        <p xml:id="ddsliv-b24bbd-d1e231">
+          <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> Vnde quamuis culpa sit absque
+          legiti<lb ed="#V" n="55" break="no"/>ma causa eiusmodi banna, ubi eorum com sue
+          <lb ed="#V" n="56"/>tudo uiget, praetermittere, multa tamen
+          <lb ed="#V" n="57"/>euenire assolent, ob quae dispensare ne
+          <lb ed="#V" n="58"/>fiant, operae pretium est. Id quod episcopi
+          <lb ed="#V" n="59"/>praestare possunt, neque super ciusmodi,
+          <lb ed="#V" n="60"/>dispensationibus disficiles se debent
+          exhi<lb ed="#V" n="61" break="no"/>bere. Imo ubi constiterit nunquam aut
+          <lb ed="#V" n="62"/>uix unquam obsaruari, sanctius esset eius
+          <lb ed="#V" n="63"/>modi bannorum ritum de medio tollere.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 10, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 10, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="169-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a2nbdm"><!-- l4d10prae -->
+        <head xml:id="ddsliv-a2nbdm-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a2nbdm-d1e103">
+          <lb ed="#V" n="14"/>DE MODO, QVOE
+          <lb ed="#V" n="15"/>Christus, &amp; accidentia
+          <lb ed="#V" n="16"/>existunt in
+          sacra<lb ed="#V" n="17" break="no"/>mento.
+          <lb ed="#V" n="18"/>DISTINCTIO DECIMA.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e116">
+          <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="initial"/> Adem igitur nos
+          catholi<lb ed="#V" n="20" break="no"/>ca fides commonitos
+          ha<lb ed="#V" n="21" break="no"/>bet, virtute praefatae
+          con<lb ed="#V" n="22" break="no"/>uersionis totum
+          Chri<lb ed="#V" n="23" break="no"/>stum sub vtrisque
+          specie<lb ed="#V" n="24" break="no"/>bus veraciter contineri:
+          <lb ed="#V" n="25"/>nempe, sub speciebus panis corpus cius
+          <lb ed="#V" n="26"/>ex vi sacramenti videlicet virtute conse
+          <lb ed="#V" n="27"/>cratricis formae, Hoc est corpus meum,
+          <lb ed="#V" n="28"/>quae facit, vt panis directe conuertatur
+          <lb ed="#V" n="29"/>in corpus: sanguinem vero per
+          conco<lb ed="#V" n="30" break="no"/>mitantiam, ob id, q &amp; in coelo corpori
+          <lb ed="#V" n="31"/>coniunctus est. Sub speciebus autem vini
+          <lb ed="#V" n="32"/>vice versa se habent sanguis &amp; corpus.
+          <lb ed="#V" n="33"/>Ex quo fit consequens, vt in triduo
+          domi<lb ed="#V" n="34" break="no"/>nicae sepulturae, nec sub speciebus vini
+          <lb ed="#V" n="35"/>corpus, quod erat exangue, contineretur.
+          <lb ed="#V" n="36"/>Eademque ratione quantitas eiusdem
+          cor<lb ed="#V" n="37" break="no"/>poris, &amp; sanguinis, dimensiua, licet non
+          <lb ed="#V" n="38"/>ex vi sacramenti, tamen ex eadem
+          natu<lb ed="#V" n="39" break="no"/>rali concomitantia in eodem sacramento
+          <lb ed="#V" n="40"/>existit. Vnde subsequitur, vt sub
+          singu<lb ed="#V" n="41" break="no"/>Iis specierum particulis, siue vnitas,
+          fiue<lb ed="#V" n="42" break="no"/>fractas consideres, totus vere sit
+          Chri<lb ed="#V" n="43" break="no"/>stus iuxta verbum Augustini in
+          sermo<lb ed="#V" n="44" break="no"/>ne, qui de consec. distinct. 2. can. Singuli.
+          <lb ed="#V" n="45"/>refertur, quo ait, Singuli accipiunt
+          Chri<lb ed="#V" n="46" break="no"/>stum Dominum, &amp; in singulis
+          portioni<lb ed="#V" n="47" break="no"/>bus totus est, nec per singulos minuitur,
+          <lb ed="#V" n="48"/>sed integrum le praebet in singulis. Hxc
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="49"/>ille. Corpus enim incorruptibile est
+          qua<lb ed="#V" n="50" break="no"/>re per se non diuiditur, sed fractione
+          spe<lb ed="#V" n="51" break="no"/>cierum frangitur, secundum Apostolum,
+          <lb ed="#V" n="52"/>vbi ait, Panis, quem frangimus, nonne
+          <lb ed="#V" n="53"/>participatio Domini est?
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e198">
+          <lb ed="#V" n="54"/><milestone ed="#V" unit="p" rend="indent"/> At vero cum Christus in hoc
+          sacra<lb ed="#V" n="55" break="no"/>mento non sit secundum modum suꝵ
+          <lb ed="#V" n="56"/>quantitatis, fit vt nec sit tanquam in
+          lo<lb ed="#V" n="57" break="no"/>co, aut circunscriptiue, aut definitiue, sed
+          <lb ed="#V" n="58"/>sacramentaliter: atque eadem ratione non
+          <lb ed="#V" n="59"/>per se, sed specierum motu moueretur.
+          <lb ed="#V" n="60"/>Atque adeo neque vllo corporeo oculo,
+          <lb ed="#V" n="61"/>aut sensu percipi potest, sed solo
+          intelle<lb ed="#V" n="62" break="no"/>ctu illius, qui beatifica Dei visione
+          frui<lb ed="#V" n="63" break="no"/>tur. Nam dum aliqua humana effigies,
+          <lb ed="#V" n="64"/>manentibus specierum dimensionibus, in
+          <lb ed="#V" n="65"/>sacramento apparet, non est vera Christi
+          <lb ed="#V" n="66"/>caro, sed'similitudinaria per mutationem
+          <lb ed="#V" n="67"/>reliquorum accidentium panis.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e232">
+          <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Sunt igitur in hoc venerabili
+          sacramen<lb ed="#V" n="69" break="no"/>to, vt fides catholica docet, accidentia
+          pa<lb ed="#V" n="70" break="no"/>nis &amp; vini sine subiecto, cui inhaereant,
+          ta<lb ed="#V" n="71" break="no"/>metsi quantitas modo quodam non
+          im<lb ed="#V" n="72" break="no"/>proprio reliquorum subiectum
+          censea<lb ed="#V" n="73" break="no"/>tur. Vnde Augustinus lib. sententiarum
+          Prospe<lb ed="#V" n="74" break="no"/>ri, Nos, inquit, in specie panis &amp; vini,
+          <lb ed="#V" n="75"/>quam videmus, res inuisibiles, id est,
+          car<lb ed="#V" n="76" break="no"/>nem, &amp; sanguinem honoramus. Ob ido;
+          <lb ed="#V" n="77"/>&amp; agere possunt, &amp; vsque ad sui
+          corru<lb ed="#V" n="78" break="no"/>ptionem peregrinis actionibus affici.
+          <lb ed="#V" n="79"/>Sensu enim deprehendimus, &amp; in
+          pulue<lb ed="#V" n="80" break="no"/>res verti, &amp; in vermes putrefieri, &amp;, vt
+          <lb ed="#V" n="81"/>est in confessione Berengarij, frangi, &amp;
+          <lb ed="#V" n="82"/>&amp; dentibus alteri: quare, &amp; sumptae
+          nu<lb ed="#V" n="83" break="no"/>trire valent. Quo alludens Paulus ait.
+          <lb ed="#V" n="84"/>Alius quidem esurit, alius ebrius est.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e273">
+          <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Cum autem speciebus vini liquor
+          a<lb ed="#V" n="86" break="no"/>lius infunditur, quandiu illae manent,
+          san<lb ed="#V" n="87" break="no"/>guis sub illis tantum continetur.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e283">
+          <lb ed="#V" n="88"/><milestone ed="#V" unit="p" rend="centred"/> Nam liquor infusus, vt can
+          <lb ed="#V" n="89"/>Cum Marthae, de celeb.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e291">
+          <lb ed="#V" n="90"/>missa. ait Innocen.
+        </p>
+        <p xml:id="ddsliv-a2nbdm-d1e296">
+          <lb ed="#V" n="91"/>nec transit in
+          <lb ed="#V" n="92"/>san<lb ed="#V" n="93" break="no"/>guinem, neque vero
+          sangui<lb ed="#V" n="94" break="no"/>ni, sed accidentibus
+          <lb ed="#V" n="95"/>prioris vini
+          com<lb ed="#V" n="96" break="no"/>misce¬<lb ed="#V" n="97" break="no"/>tur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

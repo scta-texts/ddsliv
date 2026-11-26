@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 18, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 18, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="307-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a3f8rv"><!-- l4d18prae -->
+        <head xml:id="ddsliv-a3f8rv-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a3f8rv-d1e103">
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="61"/>DE CONFESSIONE.
+          <lb ed="#V" n="62"/>DISTINCTIO XVIII.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e112">
+          <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="initial"/> Ecunda pars
+          sacramen<lb ed="#V" n="64" break="no"/>ti poenitentiae est
+          con<lb ed="#V" n="65" break="no"/>fessio, quam etsi
+          haere<lb ed="#V" n="66" break="no"/>tici non defuerint, qui
+          <lb ed="#V" n="67"/>i contritis corde
+          negaue<lb ed="#V" n="68" break="no"/>1 rint necessariam,
+          catho<lb ed="#V" n="69" break="no"/>lica tamen nos veritas admonet,
+          nemi<lb ed="#V" n="70" break="no"/>ni, qui post baptismum in lethale crimen
+          <lb ed="#V" n="71"/>lapsus fuerit, absque ea in re, vel in voto
+          <lb ed="#V" n="72"/>patere salutem. Fuit enim per Christum
+          <lb ed="#V" n="73"/>lo. zo. instituta. Nam vbi spiritu sancto
+          <lb ed="#V" n="74"/>in discipulos insufflato, plenarium eis
+          iu<lb ed="#V" n="75" break="no"/>dicium remittendi peccata tr buit,
+          sacra<lb ed="#V" n="76" break="no"/>mentum subinde poenitentiae instituit,
+          at<lb ed="#V" n="77" break="no"/>que adeo cunctos fideles a gratia
+          bapti<lb ed="#V" n="78" break="no"/>smatis in mortale relapsos sacerdotum
+          <lb ed="#V" n="79"/>iudicio subiecit, praeceptoque adeo
+          confes<lb ed="#V" n="80" break="no"/>sionis obligauit. Cuius deinde ecclesia
+          <lb ed="#V" n="81"/>tempus definiens, vt id quotannis facere
+          <lb ed="#V" n="82"/>mus, iure nos pontificio perstringit.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e159">
+          <lb ed="#V" n="83"/><milestone ed="#V" unit="p" rend="indent"/> Est ergo confessio ecclesiastica,
+          sacra<lb ed="#V" n="84" break="no"/>mentalis quaedam peccatorum accusatio
+          <lb ed="#V" n="85"/>ad indulgentiam virtute clauium ecclesiae
+          <lb ed="#V" n="86"/>obtinendam. Cuius qualitates patres
+          cir<lb ed="#V" n="87" break="no"/>cunscrihentes aiunt. Sit simplex,
+          humi<lb ed="#V" n="88" break="no"/>lis confessio, pura, fidelis. Atque
+          fre<lb ed="#V" n="89" break="no"/>quens, nuda, discreta, libens, verecunda.
+          <lb ed="#V" n="90"/>Integra, secreta, lachry mabilis,
+          accelera<lb ed="#V" n="91" break="no"/>ta. Fortis &amp; accusans, &amp; sit parere
+          para<lb ed="#V" n="92" break="no"/>ta. Debet ergo prudentissimus quisque
+          <lb ed="#V" n="93"/>Christianis cuncta sua peccata cordis,
+          <lb ed="#V" n="94"/>oris, &amp; operis, tam secreta, quam
+          publi<lb ed="#V" n="95" break="no"/>ca, saltem mortalia, cum omnibus suis
+          cir<lb ed="#V" n="96" break="no"/>cunstantijs notabili macula
+          aggrauanti<lb ed="#V" n="97" break="no"/>bus confiteri, eademque eidem sacerdoti,
+          <lb ed="#V" n="98"/>nisi legitima obstiterit causa. Nequiret
+          <lb ed="#V" n="99"/>enim aliter qualis est, talem se diuino
+          sa<lb ed="#V" n="100" break="no"/>cerdotis tribunali sistere.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e202">
+          <lb ed="#V" n="101"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit consequens, vt quamuis
+          con<lb ed="#V" n="102" break="no"/>fessio, quantum ad suam attinet essentiam,
+          <lb ed="#V" n="103"/>non exigat necessario, vt sit secreta,
+          ni<lb ed="#V" n="104" break="no"/>hilominus, nisi clam fieret, nequiret
+          faci<lb ed="#V" n="105" break="no"/>Ie in ecclesia sustineri, vt occultorum
+          om<lb ed="#V" n="106" break="no"/>nium scelerum, quod necessarium est,
+          fie<lb ed="#V" n="107" break="no"/>ret. Quapropter qui clanculariam
+          auricu<lb ed="#V" n="108" break="no"/>laremque confessionem exterminare ab
+          ec<lb ed="#V" n="109" break="no"/>clesia student, religionem a Christo
+          sem<pb ed="#V" n="307-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>per obseruatam de medio tollere
+          haereti<lb ed="#V" n="2" break="no"/>co contendunt.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e233">
+          <lb ed="#V" n="3"/><milestone ed="#V" unit="p" rend="indent"/> Legitimus autem sacramenti
+          poeni<lb ed="#V" n="4" break="no"/>tentiae minister est sacerdos, qui vel
+          or<lb ed="#V" n="5" break="no"/>dinaria vel delegata fungitur
+          iurisdictio<lb ed="#V" n="6" break="no"/>s ne, iuxta tenorem canonis, proprio
+          sa<lb ed="#V" n="7" break="no"/>e cerdoti vel de eius licentia confiteatur,
+          <lb ed="#V" n="8"/>Nam cum absolutio iuridicus sit actus
+          <lb ed="#V" n="9"/>clauium ecclesiae, non sufficit, vt valida
+          <lb ed="#V" n="10"/>sit, sacerdotalis character iurisdictione
+          <lb ed="#V" n="11"/>t. vacuus. Consulto enim Christus
+          Pe<lb ed="#V" n="12" break="no"/>tro pascendum suum gregem commisit,
+          <lb ed="#V" n="13"/>vt pascendi iurisdictio, ab ipso per
+          ec<lb ed="#V" n="14" break="no"/>clesiae membra deriuaretur. Vbi ergo
+          <lb ed="#V" n="15"/>non est iurisdictio, nulla est absolutio,
+          <lb ed="#V" n="16"/>&amp; multo minus quae a sacerdote non fit.
+          <lb ed="#V" n="17"/>Quapropter confiteri laico in nullo
+          ca<lb ed="#V" n="18" break="no"/>su necessarium est, &amp; quam rarissime
+          <lb ed="#V" n="19"/>vtile propter verecundiam ad
+          capien<lb ed="#V" n="20" break="no"/>dum consilium. Imo vero iam
+          eiusmo<lb ed="#V" n="21" break="no"/>di confessio aboleuisse videtur ab vsu.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e278">
+          <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> Absit autem, ut dicas sacerdotem
+          poe<lb ed="#V" n="23" break="no"/>nitentiam absolutum ostendere, &amp; non
+          <lb ed="#V" n="24"/>vere absoluere, dicente Christo ad Petrum,
+          <lb ed="#V" n="25"/>Quodcunque solueris, &amp; postea,
+          discipu<lb ed="#V" n="26" break="no"/>lis, Quorum remiseritis peccata: non
+          <lb ed="#V" n="27"/>autem, Quorum ostenderitis remissa.
+          <lb ed="#V" n="28"/>Vnde author libri de vera &amp; falsa
+          poeni<lb ed="#V" n="29" break="no"/>" tentia, quod de poenitent. distinct. 1.
+          re<lb ed="#V" n="30" break="no"/>fertur. Ipsi inquit, sacerdotes euangelici
+          <lb ed="#V" n="31"/>plus possunt prodesse quam veteres, plus
+          <lb ed="#V" n="32"/>confitentibus parcere: quibus enim
+          re<lb ed="#V" n="33" break="no"/>mittunt, remittit Dominus. Et infra,
+          <lb ed="#V" n="34"/>non dixit, Quos putatis ligare aut
+          sol<lb ed="#V" n="35" break="no"/>uere, sed in quos exercueritis opus
+          iusti<lb ed="#V" n="36" break="no"/>tiae aut misericordiae. Quapropter
+          ef<lb ed="#V" n="37" break="no"/>sectus sacramenti poenitentiae non est
+          <lb ed="#V" n="38"/>ostendere remissa peccata, sed vere
+          re<lb ed="#V" n="39" break="no"/>mittere, vt antea de poenitentia virtute
+          <lb ed="#V" n="40"/>dictum est. Nam praeterquam quod saepe
+          <lb ed="#V" n="41"/>sacerdos absolutione sua arttitum
+          iusti<lb ed="#V" n="42" break="no"/>ficat, tunc etiam quando contritus &amp;
+          iu<lb ed="#V" n="43" break="no"/>stus ad sacramentum accedit, quia
+          con<lb ed="#V" n="44" break="no"/>tritio virtuti suscipiendi sacramenti
+          ni<lb ed="#V" n="45" break="no"/>tebatur, vere eum sacerdos quantum
+          <lb ed="#V" n="46"/>ex parte sua est absoluit, vt forma sonat.
+          <lb ed="#V" n="47"/>"Dum ergo homo ex intentione nullum
+          <lb ed="#V" n="48"/>mortale in confessione praetermittit,
+          ta<lb ed="#V" n="49" break="no"/>metsi forte legitimus non haereat in
+          cor<lb ed="#V" n="50" break="no"/>de dolor, vt gratiam consequatur, erit
+          <lb ed="#V" n="51"/>quidem confessio informis,
+          sacramen<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>tum vero nihilominus validum, vt non
+          <lb ed="#V" n="53"/>sit iteranda confessio, sed per legitimam
+          <lb ed="#V" n="54"/>postea contritionem fiat pratix reparatio.
+        </p>
+        <p xml:id="ddsliv-a3f8rv-d1e354">
+          <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> Quanto vero sacerdos teneatur
+          di<lb ed="#V" n="56" break="no"/>uino vinculo auditam confessionem
+          si<lb ed="#V" n="57" break="no"/>gillo secreti obsignarc, natura ipsa
+          con<lb ed="#V" n="58" break="no"/>fessionis quam maxime necessariae
+          pa<lb ed="#V" n="59" break="no"/>lam commonet, quae absque
+          arctissima<lb ed="#V" n="60" break="no"/>secreti fide sustineri non posset.
+          Igi<lb ed="#V" n="61" break="no"/>tur vt apud Deum peccata remissa
+          con<lb ed="#V" n="62" break="no"/>tecta sunt prorsus, iuxta illud Psalm.
+          <lb ed="#V" n="63"/>Beati quorum remissae sunt iniquitates,
+          <lb ed="#V" n="64"/>&amp; quorum tecta sunt peccata: sic debent
+          <lb ed="#V" n="65"/>esse in pectore sacerdotis recondita.
+          Ca<lb ed="#V" n="66" break="no"/>ueat ergo omnino, vt canone admonitus
+          <lb ed="#V" n="67"/>est, ne verbo, aut signo, aut alio
+          quo<lb ed="#V" n="68" break="no"/>uis modo aliquatenus prodat
+          peccato<lb ed="#V" n="69" break="no"/>rem: imo perinde obmutescat, ac si nihil
+          <lb ed="#V" n="70"/>audiuisset, ne &amp; in iram in primis Dei,
+          <lb ed="#V" n="71"/>&amp; in iudicium quoque ecclesiae impingat,
+          <lb ed="#V" n="72"/>vt sacerdotali officio depositus, in
+          arctum<lb ed="#V" n="73" break="no"/>monasterium detrudatur.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

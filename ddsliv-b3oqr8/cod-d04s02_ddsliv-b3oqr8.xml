@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 48, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 48, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="224-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3oqr8"><!-- l4d48prae -->
+        <head xml:id="ddsliv-b3oqr8-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-b3oqr8-d1e103">
+          <lb ed="#V" n="85"/>DE
+          PVRGATIO<lb ed="#V" n="86" break="no"/>ne &amp; innouatione
+          <lb ed="#V" n="87"/>mundi.
+          <lb ed="#V" n="88"/>DISTINC. XIVIII.
+        </p>
+        <p xml:id="ddsliv-b3oqr8-d1e114">
+          <lb ed="#V" n="89"/><milestone ed="#V" unit="p" rend="initial"/> Est haec quemadmodum
+          <lb ed="#V" n="90"/>sit mundus in
+          sempiter<lb ed="#V" n="91" break="no"/>num speciosior qui
+          man<lb ed="#V" n="92" break="no"/>soris amandum nobis
+          su<lb ed="#V" n="93" break="no"/>per est. Enimuero cum
+          <lb ed="#V" n="94"/>nen nisi in hominibus
+          <lb ed="#V" n="95"/>ob equium cond itus fuerit, quippe cui
+          <lb ed="#V" n="96"/>ut Genes. 1 leguur, dominium eis
+          fue<lb ed="#V" n="97" break="no"/>rit concessum, consentaneum est diuinae
+          <lb ed="#V" n="98"/>quae prouidentiae condecens, ut
+          huma<lb ed="#V" n="99" break="no"/>no generi perpugato, &amp; per gloriam
+          in<lb ed="#V" n="100" break="no"/>nouato, mundus quoque lustretur,
+          pur<lb ed="#V" n="101" break="no"/>gatutque innouerit illud autem
+          miuiste<lb ed="#V" n="102" break="no"/>rium ignis oui eidem muneri a ccommo
+          <lb ed="#V" n="103"/>datam h. bet natt ram exhebebit. Vnde in
+          <lb ed="#V" n="104"/>Psal. In conf ctu eius exardescet ignis,
+          <lb ed="#V" n="105"/>&amp; in circuitu ers tempestas ualida.
+          At<lb ed="#V" n="106" break="no"/>que cum duos sir habiturus effectus,
+          nem<lb ed="#V" n="107" break="no"/>pe &amp; mundum expiate, &amp; damnatos cum
+          <lb ed="#V" n="108"/>damonibus conuolutos in infernum
+          ob<lb ed="#V" n="109" break="no"/>trudere, prioit que ante, pester iorem ne
+          <lb ed="#V" n="110"/>ro post indicium, cons quens fit, ut factae
+          <lb ed="#V" n="111"/>iudicis sit antecessurus. Vnde in alio l'sa.
+          <lb ed="#V" n="112"/>Dauid ignis ante ipsum praecedet, &amp;
+          in<lb ed="#V" n="113" break="no"/>flann abit mn circuitu inimicos eius. Et
+          <lb ed="#V" n="114"/>Ioelis. 2. Ante faciem eius ignis uoran
+          <lb ed="#V" n="115"/>&amp; post eum exurent flamma.
+        </p>
+        <p xml:id="ddsliv-b3oqr8-d1e176">
+          <pb ed="#V" n="225-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/><milestone ed="#V" unit="p" rend="indent"/> Primum igitur electos, quos uiuos
+          re<lb ed="#V" n="2" break="no"/>pererit purgationis egentes, citissima
+          <lb ed="#V" n="3"/>morte perpurgabit, dende elementa tria
+          <lb ed="#V" n="4"/>nobis attigua, quae nobis subinde usui
+          <lb ed="#V" n="5"/>sunt, nempe, terra, aqua, &amp; aer eodem
+          <lb ed="#V" n="6"/>igne conflagrantia expurgabuntur, ac
+          <lb ed="#V" n="7"/>perinde ignis, qui apud nos in aliena ar
+          <lb ed="#V" n="8"/>det materia. Hoc nos Petrus Aposte lus
+          <lb ed="#V" n="9"/>docuit dicens, qui coeli, qui prius erant,
+          <lb ed="#V" n="10"/>&amp; terra &amp; aqua, aquarum
+          inundatione<lb ed="#V" n="11" break="no"/>perierunt. Vbi palam coelorum nomine,
+          <lb ed="#V" n="12"/>ut 2o. li. de ciuit. Dei ait Augustinus
+          uento<lb ed="#V" n="13" break="no"/>si aeresque coeli intelliguntur, non
+          aetherei<lb ed="#V" n="14" break="no"/>coelestes. Quos subinde coelos, ait igni
+          <lb ed="#V" n="15"/>reseruatos in diem iudicii. Ac demum de
+          <lb ed="#V" n="16"/>eisdem subdit, quod cum uenerit dies
+          domi<lb ed="#V" n="17" break="no"/>ni ut fur, celi cum magno impetu
+          transi<lb ed="#V" n="18" break="no"/>bunt, &amp; ardentes soluentur, &amp; elementa
+          <lb ed="#V" n="19"/>ignis ardore tabescent, &amp; opera
+          nem<lb ed="#V" n="20" break="no"/>pe mista, quae in terra sunt, exurentur.
+          <lb ed="#V" n="21"/>Ascendet ergo, ut inde colligitur, ignis
+          <lb ed="#V" n="22"/>ille, ueluti aqua diluuii, cubitos
+          quin<lb ed="#V" n="23" break="no"/>decim super moncium cacumina, quare
+          <lb ed="#V" n="24"/>iad elementum ignis, quod purgatione
+          <lb ed="#V" n="25"/>non indiget, non pertinget. Tandem,
+          p<lb ed="#V" n="26" break="no"/>Iata sententia iudicii complicatos cum
+          <lb ed="#V" n="27"/>demonibus miteros homines in infernum
+          <lb ed="#V" n="28"/>rapiet.
+        </p>
+        <p xml:id="ddsliv-b3oqr8-d1e245">
+          <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Eiusmodi ergo purgatione peracta
+          <lb ed="#V" n="30"/>speciosior mundus innouatus
+          permane<lb ed="#V" n="31" break="no"/>bit, iuxta illud Apocaly. 21. Vidi caelum
+          <lb ed="#V" n="32"/>nouum &amp; terram nouam, primum enim
+          <lb ed="#V" n="33"/>celum &amp; prima terra abiit. Vnde diuus
+          <lb ed="#V" n="34"/>Petrus nouos, inquit, coelos, &amp; terram
+          no<lb ed="#V" n="35" break="no"/>uam secundum ipsius promissione
+          expe<lb ed="#V" n="36" break="no"/>ctamus, in quibus. iustitia inhabitet. Nem
+          <lb ed="#V" n="37"/>peut secundum hominis gloriam,
+          cu<lb ed="#V" n="38" break="no"/>ius gratia mundi machina tabricata est,
+          <lb ed="#V" n="39"/>mundus ipse noua pulchritudine
+          done<lb ed="#V" n="40" break="no"/>tur. Et creatura quae, ut ait ad Roman.
+          <lb ed="#V" n="41"/>Paul. reuelatione filiorum Dei expectat,
+          <lb ed="#V" n="42"/>liberetur a seruitute corruptions in
+          li<lb ed="#V" n="43" break="no"/>bertatem glortae ipsorum.
+          <lb ed="#V" n="44"/>leitur cum celi non in aliud moueantur
+          <lb ed="#V" n="45"/>officium, quam ut humano generi
+          pro<lb ed="#V" n="46" break="no"/>pagando alendoque seruiant, illa tunc
+          <lb ed="#V" n="47"/>nceessitate cessante, a suo motu
+          requie<lb ed="#V" n="48" break="no"/>Icent, ut nec dies amplius noctesque
+          di<lb ed="#V" n="49" break="no"/>stinguant aut menses &amp; annos, lucem
+          <lb ed="#V" n="50"/>autem non amittent, imo iuxta uerbum
+          <lb ed="#V" n="51"/>Esai-Erit lux lunae sicut lux solis, &amp; lux
+          <lb ed="#V" n="52"/>solis, se ptempliciter, non autem dier &amp;
+          <cb ed="#V" n="b"/>
+          <lb ed="#V" n="53"/>noctis uicissitudine. Ac perinde
+          elemen<lb ed="#V" n="54" break="no"/>ta suo ordine &amp; gradu caelorum
+          amoeni<lb ed="#V" n="55" break="no"/>tatem imitabuntur. Nempe, ut terrae
+          <lb ed="#V" n="56"/>superficies, peruia ut utrum sit aqua
+          si<lb ed="#V" n="57" break="no"/>cut crystallus, aer ueluti caelum, ac
+          deni<lb ed="#V" n="58" break="no"/>que ignis ceu lumina ria caeli. Animalia
+          <lb ed="#V" n="59"/>uero &amp; mixta, quia suapte natura
+          cor<lb ed="#V" n="60" break="no"/>ruptibilia etiam in totum existunt, non
+          <lb ed="#V" n="61"/>innouabuntur, sed prorsus &amp; ignis con
+          <lb ed="#V" n="62"/>flagratione, &amp; caelorum niotu cessante
+          <lb ed="#V" n="63"/>interibunt, ut quemadmodum homo,
+          <lb ed="#V" n="64"/>qui corpus seminat corruptibile in
+          in<lb ed="#V" n="65" break="no"/>corruptionem resurget, ita cunctis cor
+          <lb ed="#V" n="66"/>ruptilibus peremptis, soli caeli, qui
+          sua<lb ed="#V" n="67" break="no"/>pte natura incorruptibiles sint, atque
+          <lb ed="#V" n="68"/>elementa quae in totum non sunt
+          corru<lb ed="#V" n="69" break="no"/>ptioni subiecta, perseuerent.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

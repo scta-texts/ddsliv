@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 1, Quaestio 6</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 1, Quaestio 6</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="48-r"/>
+        <cb ed="#V" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a21cir"><!-- l4d1q6 -->
+        <head xml:id="ddsliv-a21cir-Hd1e101">Quaestio 6</head>
+        <head xml:id="ddsliv-a21cir-Hd1e103" type="question-title">De numero et necessitate sacramentorum</head>
+        <p xml:id="ddsliv-a21cir-d1e106">
+          <lb ed="#V" n="28"/>DE NVMEROET
+          <lb ed="#V" n="29"/>necessitate
+          sacramen<lb ed="#V" n="30" break="no"/>torum,
+          <lb ed="#V" n="31"/>QVAESTIOVI.
+        </p>
+        <p xml:id="ddsliv-a21cir-d1e117">
+          <lb ed="#V" n="32"/>S. Thomas. 3. parte, quaest. 65.
+        </p>
+        <div xml:id="ddsliv-a21cir-Dd1e122">
+          <head xml:id="ddsliv-a21cir-Hd1e124">Articulus 1</head>
+          <head xml:id="ddsliv-a21cir-Hd1e126" type="question-title">Utrum debeant esse septem sacramenta ecclesiae</head>
+          <p xml:id="ddsliv-a21cir-d1e129">
+            <lb ed="#V" n="33"/>ARTICVLVS. I.
+            <lb ed="#V" n="34"/>Vtrum debeant esse septem sacramenta
+            <lb ed="#V" n="35"/>ecclesia.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e138">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="initial"/> Ostremum capitulum textus
+            <lb ed="#V" n="37"/>fuit de sacrametorum
+            nume<lb ed="#V" n="38" break="no"/>ro, de quo praesenti quaestio.
+            <lb ed="#V" n="39"/>per quatuor articulos
+            dispu<lb ed="#V" n="40" break="no"/>tatur. Quorum primus est,
+            <lb ed="#V" n="41"/>plura ne sint, pauciorave quam
+            <lb ed="#V" n="42"/>septem. Et quamuis haec sit
+            <lb ed="#V" n="43"/>tituli forma, tamen non quae
+            <lb ed="#V" n="44"/>ritur de numeri certitudine, illa si quidem
+            eccle<lb ed="#V" n="45" break="no"/>siae traditione &amp; vsu citra disputationem
+            con<lb ed="#V" n="46" break="no"/>stantistima est. Sed de eius conuenientia, hoc
+            <lb ed="#V" n="47"/>enim est theologi officium vt ait Petrus
+            apo<lb ed="#V" n="48" break="no"/>stolus. 1. Petr. 3. rationem reddere eorum
+            dog<lb ed="#V" n="49" break="no"/>mmatum, quae ecclesia per spiritum sanctum
+            san<lb ed="#V" n="50" break="no"/>ciuit. Conclusione ergo vnica respondetur
+            hu<lb ed="#V" n="51" break="no"/>iusmodi. Conuenienter septem sacramenta
+            ec<lb ed="#V" n="52" break="no"/>clesiae ponuntur. Quam quidem conculsionem
+            <lb ed="#V" n="53"/>ex duabus illis celeberrimis qualitatibus
+            sacra<lb ed="#V" n="54" break="no"/>mentorum quas ab initio per totum decursum,
+            <lb ed="#V" n="55"/>ceu duo lumina prae oculis adduximus,
+            proba<cb ed="#V" n="b"/><lb ed="#V" n="56" break="no"/>tur. Sunt enim tum religionis caeremoniae,
+            qui<lb ed="#V" n="57" break="no"/>bus nos ad Deum colendum perficimur, tum
+            <lb ed="#V" n="58"/>medicamina, quibus Deus vicissim depulsis
+            no<lb ed="#V" n="59" break="no"/>stris spiritualibus morbis nostram operatur
+            sa<lb ed="#V" n="60" break="no"/>lutem. Ex quorum vtroque capite mirifice pro
+            <lb ed="#V" n="61"/>fecto D. Tho. eiusmodi congruentiam ad
+            decen<lb ed="#V" n="62" break="no"/>tiam deducit. Nam quantum ad primum instar
+            <lb ed="#V" n="63"/>corporalis vitae in spirituali perficimur. In
+            cor<lb ed="#V" n="64" break="no"/>porali vero, cum homo sit ciuile animal &amp;
+            so<lb ed="#V" n="65" break="no"/>ciale, duabus rationibus perficitur scilicet &amp;
+            quan<lb ed="#V" n="66" break="no"/>tum ad propriam personam, &amp; respectu aliorum
+            <lb ed="#V" n="67"/>quatenus respublicae membrum. Respectu autem
+            <lb ed="#V" n="68"/>propriae personae bifariam, nimrum tam per se
+            <lb ed="#V" n="69"/>acquirendo, quae sibi conueniunt, quam per
+            acci<lb ed="#V" n="70" break="no"/>dens ea quae nocent obstacula propellendo, vt
+            <lb ed="#V" n="71"/>morbos, atque alia id genus incommoda. Per
+            <lb ed="#V" n="72"/>se autem sibi conuenientia acquirit tria.
+            Pri<lb ed="#V" n="73" break="no"/>mum scilicet per generationem esse &amp; viuere, quod
+            <lb ed="#V" n="74"/>aliorum est omnium primum fundamentum.
+            <lb ed="#V" n="75"/>Atque huic in vita spirituali respondet
+            baptis<lb ed="#V" n="76" break="no"/>mus, quod (vt ad Titum. 3. ait Paulus ) est
+            laua<lb ed="#V" n="77" break="no"/>crum regenerationis.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e234">
+            Vnde Christus Ioan. 3.
+            <lb ed="#V" n="78"/>Nisi quis renatus fuerit ex aqua &amp; spiritu
+            san<lb ed="#V" n="79" break="no"/>cto, non potest introire in regnum Dei.
+            Secun<lb ed="#V" n="80" break="no"/>do per augmentum acquirit homo iustam
+            aeta<lb ed="#V" n="81" break="no"/>tem, ac subinde virium virtutumque robur ad
+            <lb ed="#V" n="82"/>exercenda opera vitae. Atque huic augmento
+            <lb ed="#V" n="83"/>in vita spirituali respondet confirmatio. Vnde
+            <lb ed="#V" n="84"/>baptizatis Apostolis dictum est Lucae vlt. Sedete
+            <lb ed="#V" n="85"/>in ciuitate donec induamini virtute exalto.
+            <lb ed="#V" n="86"/>Tertio denique requiritur in homine nutritio
+            <lb ed="#V" n="87"/>per quotidianum cibum, sine quo temporalis
+            <lb ed="#V" n="88"/>vita consistere non posset. Et vicem huius in
+            <lb ed="#V" n="89"/>vita spirituali gerit eucharistia: secundum
+            il<lb ed="#V" n="90" break="no"/>Iud Ioann. 6. Nisi manducaueritis carnem filii
+            <lb ed="#V" n="91"/>hominis, &amp; biberitis eius sanguinem, non
+            habe<lb ed="#V" n="92" break="no"/>bitis vitam in vobis. Ecce tria, quae homini
+            <lb ed="#V" n="93"/>ideo per se conuenire dicuntur in vita
+            tempora<lb ed="#V" n="94" break="no"/>li, quod si illam haberet perpetuam, vt in statu
+            natu<lb ed="#V" n="95" break="no"/>rae integrae, nullo alio indigeret, imo hrc tria
+            <lb ed="#V" n="96"/>illi sufficerent. At quoniam ex peccato multa
+            <lb ed="#V" n="97"/>incurrit det rimenta, tam corporalia quam
+            spiritua<lb ed="#V" n="98" break="no"/>lia in utraque uita indiget duobus alijs
+            reme<lb ed="#V" n="99" break="no"/>diis, vno scilicet ad sanitatem comparandam
+            quan<lb ed="#V" n="100" break="no"/>do incidit in morbum, &amp; locum huius in uita
+            <lb ed="#V" n="101"/>ipiriruali tenet poenitentia, iuxta illud psalmi,
+            <lb ed="#V" n="102"/>Sana animam meam, quia peccaui tibi: atque
+            <lb ed="#V" n="103"/>altero ad recuperandam pristinam
+            valetudi<lb ed="#V" n="104" break="no"/>nem ex languore per dictam &amp; exercitium. Cui
+            <lb ed="#V" n="105"/>in vita spirituali respondet extrema vnctio, quae
+            <lb ed="#V" n="106"/>remouet peccatorum reliquias, hominemque
+            <lb ed="#V" n="107"/>adeo ad iter caelestis gloriae eapessendum
+            para<lb ed="#V" n="108" break="no"/>tam reddit. De qua re Iacobi. yEt si in peccatis
+            <lb ed="#V" n="109"/>est, remittentur ei. Ecce quinque sacramenta,
+            <lb ed="#V" n="110"/>quae homini quantum ad suam propriam
+            perso<lb ed="#V" n="111" break="no"/>nam congruentia sunt. Respectu autem
+            huma<lb ed="#V" n="112" break="no"/>nae societatis duobus praeterea modis homo per
+            <lb ed="#V" n="113"/>ficitur, vno scilicet suscipiendo potestatem
+            ad<lb ed="#V" n="114" break="no"/>ministrandae rei publicae. Et imaginem huius in
+            <lb ed="#V" n="115"/>vita spirituali gerit sacramentum ordinis,
+            secun<lb ed="#V" n="116" break="no"/>dum illud ad Hebrae. 7. Sacerdotes hostins
+            offe<lb ed="#V" n="117" break="no"/>runt non solum pro se, sed etiam pro populo: al
+            <lb ed="#V" n="118"/>tcro modo quantum ad naturalem
+            propaga<lb ed="#V" n="119" break="no"/>tionem, quod fit per matrimonium vtraque
+            vita<pb ed="#V" n="48-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>Est enim &amp; officium naturae &amp; sacramentum
+            <lb ed="#V" n="2"/>gratiae, quo idcirco licet generentur homines
+            <lb ed="#V" n="3"/>naturaliter filij irae, in hoc tamen procreantur
+            <lb ed="#V" n="4"/>ut renascantur filij gratiae.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e339">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Eisdem fere rationibus colligitur
+            idem'nu<lb ed="#V" n="6" break="no"/>merus si sacramenta considerentur quatenus
+            <lb ed="#V" n="7"/>sunt medicinae, &amp; remedia contra peccatum.
+            <lb ed="#V" n="8"/>Nam baptismus institutus est contra carentiam
+            <lb ed="#V" n="9"/>vitae, quae fit per peccatum originale.
+            Confit<lb ed="#V" n="10" break="no"/>matio vero contra infirmitatem, &amp;
+            imbecilli<lb ed="#V" n="11" break="no"/>tatem, quae est in nuperrime natis, hoc est in
+            <lb ed="#V" n="12"/>ncophytis incipientibus christianam vitam.
+            <lb ed="#V" n="13"/>Sed eucharistia contra labilitatem, quam ex
+            <lb ed="#V" n="14"/>originali contraximus ad astidue cadendum,
+            re<lb ed="#V" n="15" break="no"/>c dendumque identidem in peccata. Sicut enim
+            <lb ed="#V" n="16"/>in vita temporali humidum, quod per
+            conti<lb ed="#V" n="17" break="no"/>nentem caloris actionem consumitur, per
+            assi<lb ed="#V" n="18" break="no"/>duos cibos recuperamus, ita fit per
+            sumptio<lb ed="#V" n="19" break="no"/>nem sacri alimenti altaris. Poenitentia vero
+            va<lb ed="#V" n="20" break="no"/>let contra actualia peccata post baptismum com
+            <lb ed="#V" n="21"/>missa. Ac demum extrema vnctio contra
+            re<lb ed="#V" n="22" break="no"/>liquias peccatorum: nempe, contra corruptos
+            <lb ed="#V" n="23"/>babitus &amp; inclinationes, quae nobis ex vsu
+            pec<lb ed="#V" n="24" break="no"/>candi telinquuntur. De his enim peccatorum
+            <lb ed="#V" n="25"/>effectibus late docteque; D. Th. 1. 2. q. 85. disserit.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e388">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> Subdit autem hoc loco quosdam numerum
+            <lb ed="#V" n="27"/>sacramentorum venar per quandam
+            adapta<lb ed="#V" n="28" break="no"/>tionem eorum ad septem virtutes, tres scilicet
+            <lb ed="#V" n="29"/>theologas, &amp; quatuor cardinales, &amp; contra
+            <lb ed="#V" n="30"/>tria peccatorum; quatuor autem poenalitatum
+            <lb ed="#V" n="31"/>genera. Cum enim Christus ab omni nos
+            cul<lb ed="#V" n="32" break="no"/>pa &amp; poena per sacramentorum gratiam, &amp;
+            vir<lb ed="#V" n="33" break="no"/>tutes liberauit, &amp; ex culpa originali praeter
+            <lb ed="#V" n="34"/>labilitatem in mortale &amp; venialem, omnis
+            po<lb ed="#V" n="35" break="no"/>tentia per aliquam poenam fuerit lae sa- vt
+            intel<lb ed="#V" n="36" break="no"/>lectus per ignorantiam, &amp; voluntas per
+            ma<lb ed="#V" n="37" break="no"/>litiam, &amp; irascibilis per infirmitatem, ac
+            deni<lb ed="#V" n="38" break="no"/>que irascibilis per concupiscentiam, virtuu
+            fi<lb ed="#V" n="39" break="no"/>dei respondet baptismus contra culpam
+            origi<lb ed="#V" n="40" break="no"/>nalem. Spei uero extrema vnctio contra
+            ve<lb ed="#V" n="41" break="no"/>nialem. Charitati autem eucharistia contra
+            <lb ed="#V" n="42"/>malitiae poenalitatem, charitati contrariam.
+            <lb ed="#V" n="43"/>Sed ordo coaptatur prudentiae contra
+            poe<lb ed="#V" n="44" break="no"/>nam ignorantiae, &amp; iustitiae poenitentia
+            con<lb ed="#V" n="45" break="no"/>tra peccatum mortale. Temperantiae autem
+            <lb ed="#V" n="46"/>matrimonium contra poenam concupiscentiae.
+            <lb ed="#V" n="47"/>Ac demum fortitudini confirmatio contra
+            in<lb ed="#V" n="48" break="no"/>firmitatem.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e441">
+            <lb ed="#V" n="49"/><milestone ed="#V" unit="p" rend="indent"/> Conclusio praesentis articuli, vt initio
+            dice<lb ed="#V" n="50" break="no"/>bamus, non est solum dodorum assertio, sed
+            <lb ed="#V" n="51"/>ecclesiae orthodoxae catholica fides: quam idco
+            <lb ed="#V" n="52"/>negare haereticum esset. Hunc enim
+            nume<lb ed="#V" n="53" break="no"/>rum concilium Florentinum in instructione
+            Ar<lb ed="#V" n="54" break="no"/>menorum expressit, vnde &amp; Tridentinum
+            po<lb ed="#V" n="55" break="no"/>stea eundem suscepit numerum. Et in cap. ad
+            <lb ed="#V" n="56"/>abolendam. de haere. tanquam haeretici
+            excom<lb ed="#V" n="57" break="no"/>municantur qui aliter de sacramentis
+            ecclesi<lb ed="#V" n="58" break="no"/>senserint, quam docet ecclesia Romana.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e466">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> igitur vt Deus septem dierum curriculo
+            mun<lb ed="#V" n="60" break="no"/>dum creauit, sic &amp; Christus septem
+            sacramento<lb ed="#V" n="61" break="no"/>rum ordine recreationis mysterium nobis
+            im<lb ed="#V" n="62" break="no"/>pertitur, quae illuminandis perficiendisque
+            no<lb ed="#V" n="63" break="no"/>stris septem virtutibus ceu septem
+            splendidis<lb ed="#V" n="64" break="no"/>sime planetarum stellae sub fidei firmamento
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>nobis irradiarent, nostrisque medendis
+            scelerl<lb ed="#V" n="66" break="no"/>bus, quae per septem plagas Aegypti
+            designan<lb ed="#V" n="67" break="no"/>tur, salutifera essent medicamina. Rationem
+            <lb ed="#V" n="68"/>autem huius numeri Alexam. 4. par. q. 8. memb.
+            <lb ed="#V" n="69"/>7. art. 2. quem fere omnes doctores sequuntur,
+            <lb ed="#V" n="70"/>hoc secundo modo, quem in calce D. Thom.
+            <lb ed="#V" n="71"/>cubiunxit, explicat, quare illo duntaxat idem
+            <lb ed="#V" n="72"/>doctor sanctus in 4. distin. 2. contentus fuit.
+            <lb ed="#V" n="73"/>Hic vero alterum excogitauit modum multo
+            <lb ed="#V" n="74"/>luculentius rem exprime tem: quam deinde
+            Du<lb ed="#V" n="75" break="no"/>ran-distindt. 2. q. 2. complexus est. Quocirca
+            qui<lb ed="#V" n="76" break="no"/>s. Thom. non in summa, vbi deberent, sed in
+            <lb ed="#V" n="77"/>quarto legunt, sine causa eundem modum
+            <lb ed="#V" n="78"/>Durando attribuunt: connumerantes D.
+            Tho<lb ed="#V" n="79" break="no"/>mam cum reliquo vulgo in opinione
+            Alexan<lb ed="#V" n="80" break="no"/>dri. In secundo autem modo scias id quod
+            di<lb ed="#V" n="81" break="no"/>citur, sacramentum extremae vnctionis
+            ordi<lb ed="#V" n="82" break="no"/>nari contra culpam venialem, postmodum in
+            <lb ed="#V" n="83"/>eius proprio loco examinandum esse, imo
+            re<lb ed="#V" n="84" break="no"/>probandum: quia non ordinatur nisi contra
+            <lb ed="#V" n="85"/>languores, qui criminibus nostris &amp; delictis
+            <lb ed="#V" n="86"/>relinquuntur
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e532">
+            <lb ed="#V" n="87"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum S. Thom, est. Vna est
+            <lb ed="#V" n="88"/>diuina virtus, unaque Christi passio, qua
+            Chri<lb ed="#V" n="89" break="no"/>stus, vt habetur ad Hebrae. 10. vna oblatione
+            <lb ed="#V" n="90"/>consummauit nostram salutem: erpo vnicum
+            de<lb ed="#V" n="91" break="no"/>buit esse sacramentum. Negatur autem consequentia?
+            <lb ed="#V" n="92"/>quia una causa principalis ad plures effectus
+            plu<lb ed="#V" n="93" break="no"/>ribus vtitur instrumentis, qualia sunt sacrameta.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e551">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Secundum argumentum est. Sacramena
+            insti<lb ed="#V" n="95" break="no"/>tuuntur contra defectus peccati: illi autem sunt
+            <lb ed="#V" n="96"/>tantum duo scilicet culpa &amp; poena ergo
+            duotantum<lb ed="#V" n="97" break="no"/>sufficiebant' sacramenta: Respondetur ad
+            mino<lb ed="#V" n="98" break="no"/>rem, quod licet culpa sit vna genere, habet tamen
+            <lb ed="#V" n="99"/>plures species: &amp; pariter poenae sunt diuersae, vt
+            <lb ed="#V" n="100"/>in postrema parte articuli dictum est, quare
+            sa<lb ed="#V" n="101" break="no"/>cramenta condecuit esse plura.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e573">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Sacramenta pertinent ad
+            <lb ed="#V" n="103"/>actiones hierachicas, vt Dionysius libro
+            eccle<lb ed="#V" n="104" break="no"/>siasticae hierarchiae autor est: illae autem sunt tantum
+            <lb ed="#V" n="105"/>tres scilicet purgatio, illuminatio, &amp; perfectio: ergo
+            <lb ed="#V" n="106"/>tria satis erant sacramenta. In responsione aut
+            <lb ed="#V" n="107"/>addit tertium modum collipendi septenarium
+            <lb ed="#V" n="108"/>sacramentorum numerum considerando illa
+            quan<lb ed="#V" n="109" break="no"/>tum ad ecclesiasticam bierarchiam. In
+            hierar<lb ed="#V" n="110" break="no"/>chia nanque considerantur &amp; illi, qui sacra
+            tri<lb ed="#V" n="111" break="no"/>buunt, &amp; illi qui illa suscipiunt, atque actiones
+            <lb ed="#V" n="112"/>ipsae. Quantum ad agentes ministros institutum
+            <lb ed="#V" n="113"/>est sacramentum ordinis, per quod potestatem
+            <lb ed="#V" n="114"/>conferendi sacra accipiunt, &amp; quantum ad
+            su<lb ed="#V" n="115" break="no"/>scipientes, sacramentum matrimonij: per quod
+            <lb ed="#V" n="116"/>homines ad Dei culturam generantur.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e609">
+            At vero
+            <lb ed="#V" n="117"/>quantum ad actiones purgatio sola non potest
+            <lb ed="#V" n="118"/>sacramento nouae legis congruere. Purgatio
+            <lb ed="#V" n="119"/>enim est illa, per quam homines praeparantur
+            <lb ed="#V" n="120"/>ad sacra, quod in veteri lege fiebat per
+            levales<lb ed="#V" n="121" break="no"/>sacramentalesque purgationes: sacramenta vero
+            <lb ed="#V" n="122"/>nouae legis, quia gratiam conferunt, non illo
+            <lb ed="#V" n="123"/>praecise modo purgant, sed expurgant animae
+            <lb ed="#V" n="124"/>a peccatis, simul illuminando per infusam fidem.
+            <lb ed="#V" n="125"/>Atque hoc potissimum pertinet secundum
+            Dio<lb ed="#V" n="126" break="no"/>nys. ad baptismum, &amp; propter recidiuum
+            rela<lb ed="#V" n="127" break="no"/>bentium in actualia, ad poenitentiam &amp;
+            extre<lb ed="#V" n="128" break="no"/>mam vnctionem. Perfectio autem quantum
+            <pb ed="#V" n="49-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ad robur virtutis ad ambulandum in via Dei,
+            <lb ed="#V" n="2"/>conuenit confirmationi, sed quantum ad
+            assc<lb ed="#V" n="3" break="no"/>quutione fnis spiritualis omnium sacramento rum
+            <lb ed="#V" n="4"/>in hac vita competit sacrosancz eucharitix.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e651">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> At vero contra hoc D. Thomae responstim est
+            <lb ed="#V" n="6"/>argumentum, quod Diony. illic non recensuit
+            sacra<lb ed="#V" n="7" break="no"/>mentum matrimonij, neque vero poenitentic:
+            <lb ed="#V" n="8"/>quare tantum explicuit quinque, Respondetur
+            <lb ed="#V" n="9"/>autt cum D. Tho. in 4. distin. 4. q. 1. aruic. 2. 9
+            <lb ed="#V" n="10"/>Dionysij intentio illic non erat omnia
+            pernar<lb ed="#V" n="11" break="no"/>tare sacramenta, sed actiones hierarchias, per
+            <lb ed="#V" n="12"/>quas homo &amp; consecrat, &amp; consecratur. In
+            ba<lb ed="#V" n="13" break="no"/>ptismo nanque, confirmatione, ordine, &amp;
+            extre<lb ed="#V" n="14" break="no"/>ma vndione, per vnctionem consecratur homo,
+            <lb ed="#V" n="15"/>&amp; in eucharistia consecratur corpus &amp; sanguis.
+            <lb ed="#V" n="16"/>In poenitentia vero &amp; matrimonto nulla fit
+            con<lb ed="#V" n="17" break="no"/>secratio. Prudentia tamen D. Thomae fuit, haec
+            <lb ed="#V" n="18"/>eadem duo sacramenta ad illam hicrarchiam
+            <lb ed="#V" n="19"/>reducere. Atqui Durando neganti, vt distin. 1.
+            <lb ed="#V" n="20"/>diximus, matrimonium esse sacramentum, in
+            <lb ed="#V" n="21"/>eius proprio loco respondebitur. Quarto
+            ar<lb ed="#V" n="22" break="no"/>guitur ex Augustino qui lib. 19. contra Faustum ait
+            <lb ed="#V" n="23"/>sacramenta nouae legis esse numero pauciora
+            <lb ed="#V" n="24"/>quam sacramenta veteris: illic autem etsi
+            cit<lb ed="#V" n="25" break="no"/>cuncisic baptismo respondeat, &amp; vsus agni
+            pa<lb ed="#V" n="26" break="no"/>schalis eucharistiae, &amp; consecrat iones sacerdotum
+            <lb ed="#V" n="27"/>ordinibus, &amp; expiationes peccatorum
+            poeniten<lb ed="#V" n="28" break="no"/>tiae, ac demum erat matrimonium: nullum tamen erat
+            <lb ed="#V" n="29"/>sacramentum respond ens aut extremae vnctioni,
+            <lb ed="#V" n="30"/>aut confirmationi. Egregia profecto est
+            respon<lb ed="#V" n="31" break="no"/>sio, videlicet, quod quia per confirmationem datur
+            <lb ed="#V" n="32"/>spiritus sancti robur, quod illi legi non
+            compe<lb ed="#V" n="33" break="no"/>tebat, quia non abundabat sacramentis
+            conse<lb ed="#V" n="34" break="no"/>rentibus gratiam sicut nostra, in qua est
+            pleni<lb ed="#V" n="35" break="no"/>tudo spiritus sancti: &amp; extrema vnctio praeparat
+            <lb ed="#V" n="36"/>hominem ad caeli ingressum, cuius ostium
+            non<lb ed="#V" n="37" break="no"/>dum erat apertum: non fuit tunc sacramentum
+            <lb ed="#V" n="38"/>indultum, quod istis responderet. Nihilominus
+            <lb ed="#V" n="39"/>propter multitudine sacrificiorun,, &amp; caeremoniarum
+            <lb ed="#V" n="40"/>illius legis septem nostra sunt illis pauciora.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e733">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Quinto denique arguitur. Luxuria non est pes
+            <lb ed="#V" n="42"/>catorum grauissimum: ergo cum in temtdium
+            <lb ed="#V" n="43"/>aliorum nullum fuerit institutum sacramentum,
+            <lb ed="#V" n="44"/>fit vt nec debuerit in remedium concupiscentiae
+            <lb ed="#V" n="45"/>institui sacramentum coniugii Responderi
+            qui<lb ed="#V" n="46" break="no"/>dem in superficie posset, quod quia matrimonium
+            <lb ed="#V" n="47"/>erat necessarium officium naturae, factum est
+            sa<lb ed="#V" n="48" break="no"/>cramentum contra luxuriam. At vero quia
+            argu<lb ed="#V" n="49" break="no"/>mentum probare contendit satis fuisse vt
+            ma<lb ed="#V" n="50" break="no"/>neret tanquam officium naturae &amp; virtutis
+            tem<lb ed="#V" n="51" break="no"/>perantiae, nec fuisse necessarium institui tanquam
+            <lb ed="#V" n="52"/>sacramentum, respondetur idcirco fuisse
+            insti<lb ed="#V" n="53" break="no"/>tutum sacramentum gratiae, quod fomes ille
+            con<lb ed="#V" n="54" break="no"/>cupiscentiae ex originali culpa relictus, non so
+            <lb ed="#V" n="55"/>Ium personam, sed naturam humanam inficit. Ob
+            <lb ed="#V" n="56"/>hoc enim originalis culpa dicitur peccatum
+            na<lb ed="#V" n="57" break="no"/>turae, quare abluta persona per baptismum a
+            <lb ed="#V" n="58"/>culpa traducitur ille fomes cum natura per
+            ge<lb ed="#V" n="59" break="no"/>nerationem. Secundo quia concupiscentiae
+            pio<lb ed="#V" n="60" break="no"/>prium est plurimum iudicium absorbere
+            ratio<lb ed="#V" n="61" break="no"/>nis: quare cum inter omnia officia naturae,
+            ma<lb ed="#V" n="62" break="no"/>trimonium sit maxime necessarium, decuit ad
+            <lb ed="#V" n="63"/>illam exorbitantiam reprimendam illud
+            sta<lb ed="#V" n="64" break="no"/>tui sacramentum, quod esset gratiae efficax.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e789">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/><milestone ed="#V" unit="p" rend="indent"/> Ecce argumenta quinque soluta, quibus
+            coa<lb ed="#V" n="66" break="no"/>tenditur, non debuisse tot sacramenta institui.
+            <lb ed="#V" n="67"/>Possumus aut, &amp; hoc adhibere. Sacramenta sunt
+            <lb ed="#V" n="68"/>in remissionem pecca orum instituta, tria sunt
+            tan<lb ed="#V" n="69" break="no"/>tum peccatorum genera: vt originale, mortaleb
+            <lb ed="#V" n="70"/>&amp; veniale, ergo duntaxat, baptismus,
+            poeniten<lb ed="#V" n="71" break="no"/>tia, extrema vnctio formaliter distinguntur in
+            <lb ed="#V" n="72"/>ratione sacramenti. Argumentum est
+            Guiliel<lb ed="#V" n="73" break="no"/>mi cuiusdam de Rubione, quo conuictus ait
+            so<lb ed="#V" n="74" break="no"/>la haec tria sacramenta forn aliter distingui,
+            re<lb ed="#V" n="75" break="no"/>liqua vero materialiter tanquam dispositiones,
+            <lb ed="#V" n="76"/>aut perfectiones horum. Vt ordo est dist ositio ad
+            <lb ed="#V" n="77"/>omnia conferenda, &amp; matrimonium
+            quodammo<lb ed="#V" n="78" break="no"/>do ad omnia suscipienda, eucharistia vero
+            fi<lb ed="#V" n="79" break="no"/>nis est omnium, sed confirmatio est baptismi
+            per<lb ed="#V" n="80" break="no"/>sectio. At vero opinio haec iam est extincta. Imo
+            <lb ed="#V" n="81"/>sacramenta omnia formaliter distinguntur ex
+            <lb ed="#V" n="82"/>suis proprijs peculiaribuso, effedibus. Sicut
+            e<lb ed="#V" n="83" break="no"/>nim in vita temporali alia est species motus,
+            <lb ed="#V" n="84"/>vel mutationis generatio, qua acquiritur esse,
+            <lb ed="#V" n="85"/>&amp; alia augmentatio, qua acquiritur
+            quanti<lb ed="#V" n="86" break="no"/>tas, &amp; alia nutritio, qua conseruatur esse, &amp;
+            ali<lb ed="#V" n="87" break="no"/>fanitas, qua pellitur morbus, atque alia vegctatio
+            <lb ed="#V" n="88"/>contra debilttatem valetudinarij: sic in vita
+            <lb ed="#V" n="89"/>spirituali formaliter distinguntur baptismus,
+            con<lb ed="#V" n="90" break="no"/>firmatio, eucharistia, poenitentia, &amp; extrema va
+            <lb ed="#V" n="91"/>ctio. Inter ordinis autem sacramentum, &amp;
+            ma<lb ed="#V" n="92" break="no"/>trimonium, quorum hoc ad procreandos
+            natu<lb ed="#V" n="93" break="no"/>rales filios, illud vero ad propagandos
+            spiritua<lb ed="#V" n="94" break="no"/>les instituta sunt, liquida est differentia.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e860">
+            <lb ed="#V" n="95"/><milestone ed="#V" unit="p" rend="indent"/> Sunt deinceps, &amp; argumenta alia, quod debuerinty
+            <lb ed="#V" n="96"/>esse plura. Primum, ( quod apud Sanctum Thomam est
+            sex<lb ed="#V" n="97" break="no"/>tum) Sanctificationes altaris &amp; vasorum
+            eccle<lb ed="#V" n="98" break="no"/>six atque aqua benedict a vident esse sacramenta.
+            <lb ed="#V" n="99"/>Negatur tamen, imo consecrationes illae sunt
+            di<lb ed="#V" n="100" break="no"/>spositiones ad sacramenta perficienda, vt ad
+            <lb ed="#V" n="101"/>eucharistiam &amp; reliqua. Aqua vero benedicta, 4
+            <lb ed="#V" n="102"/>S. Th. valet tum contra daemonum infidias, tum r
+            <lb ed="#V" n="103"/>etiam ad remissionem venialium, ac perinde ad idoneam
+            <lb ed="#V" n="104"/>sacramentorum tam collationem, quam susceptionem:
+            <lb ed="#V" n="105"/>&amp; ideo dicitur aqua lustralis, id est
+            purificato<lb ed="#V" n="106" break="no"/>ria, &amp; expiatoria. Atque hoc pacto intelligendus
+            <lb ed="#V" n="107"/>est can. Aquam. de consecra. dist. 3. qui est Alex. 1. 1
+            <lb ed="#V" n="108"/>vbi ait aquam sale conspersam valere ad coin;
+            <lb ed="#V" n="109"/>quinatorum sanctificationem, &amp; purgationem.
+            <lb ed="#V" n="110"/>Ex quo nonnulli sctoli sibi videntur elicere
+            es<lb ed="#V" n="111" break="no"/>se sacramentum. At vero ipse se se exponit,
+            san<lb ed="#V" n="112" break="no"/>ctificationem vocans purgationem a venialibus.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e904">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Sed arguis. Illum habet effectum ex opere
+            ope<lb ed="#V" n="114" break="no"/>rato ergo est sacramentum. Conceditur antecedens.
+            <lb ed="#V" n="115"/>Haud enimtantum per modum meriti, vt reliqua
+            <lb ed="#V" n="116"/>virtutis officia, quae augendo characteris
+            feruo<lb ed="#V" n="117" break="no"/>rem &amp; meritum, remittunt venialia: sed virtute
+            <lb ed="#V" n="118"/>operis illa abluit ad modum sacramenti.
+            Nega<lb ed="#V" n="119" break="no"/>tur tamen consequentia, qua infert esse
+            sacramen<lb ed="#V" n="120" break="no"/>tum, vt D. Tho. q. 60. antic. 2 docuit: qm nec
+            <lb ed="#V" n="121"/>est signum, nec causa gratiae: atque adeo non
+            per<lb ed="#V" n="122" break="no"/>sect am sanctitatem sed dispositionem operatur.
+            <lb ed="#V" n="123"/>Si enm esset sacramentum, non potuisset ab
+            ec<lb ed="#V" n="124" break="no"/>clesia institui: eatenus enim penitus protenditur
+            <lb ed="#V" n="125"/>eius facultas, vt possit sacramentalia instituere.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e936">
+            <lb ed="#V" n="126"/><milestone ed="#V" unit="p" rend="indent"/> Septimo arguitur S. Thom. ex Hugone,
+            con<lb ed="#V" n="127" break="no"/>ponens enim ille oblationes, &amp; decimas &amp;
+            sa<lb ed="#V" n="128" break="no"/>grificia vateris legis ait omnia tria fuisse
+            sacra<pb ed="#V" n="49-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>menti: ergo sicut sacrificium altaris est
+            satra<lb ed="#V" n="2" break="no"/>mentum, pariter sunt &amp; decimae &amp; oblationes.
+            <lb ed="#V" n="3"/>Respondetur tam oblationes, quam decimas sub
+            <lb ed="#V" n="4"/>vtraque lege, naturae, &amp; scripta eo fuisse h. bita
+            lo<lb ed="#V" n="5" break="no"/>co sacramentorum, quod erant nostrorum figurae.
+            <lb ed="#V" n="6"/>Quare, cum in nostra lege desierint esse
+            figu<lb ed="#V" n="7" break="no"/>rae, fit vt nec sint nomine sacramenti digna.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e963">
+            <lb ed="#V" n="8"/><milestone ed="#V" unit="p" rend="indent"/> Octauo arguitur. Tria sunt peccatorum
+            ge<lb ed="#V" n="9" break="no"/>nera: sed contra originale sunt instituta
+            sacra<lb ed="#V" n="10" break="no"/>menta bapti'mi &amp; poenitentiae: ergo contra
+            ve<lb ed="#V" n="11" break="no"/>niale debuit aliud adhiberi. Hoc argumentum
+            <lb ed="#V" n="12"/>non currit contra alios doctores, quippe cum
+            <lb ed="#V" n="13"/>plerique omnium censtant sacramentum
+            extre<lb ed="#V" n="14" break="no"/>mae vnctionis ordinari contra veniale. At
+            quo<lb ed="#V" n="15" break="no"/>niam S. Thom. non dicit nisi valere contra
+            reli<lb ed="#V" n="16" break="no"/>quias peccatorum, respondet, quod cum ad
+            dele<lb ed="#V" n="17" break="no"/>tionem venialis non requiratur gratiae insusio,
+            <lb ed="#V" n="18"/>qui est eftectus sacramentorum nouae legis,
+            nul<lb ed="#V" n="19" break="no"/>lo opus fuit sacramento ad eius remissionem,
+            <lb ed="#V" n="20"/>sed remittitur per lustralem aquam, &amp;
+            tunsio<lb ed="#V" n="21" break="no"/>nem pectoris, atque alia id genus sacramentalia.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e997">
+            <lb ed="#V" n="22"/><milestone ed="#V" unit="p" rend="indent"/> His aute alia appenduntur minutiora
+            argu<lb ed="#V" n="23" break="no"/>menta Primum. Multa sunt ordinum sacramenta,
+            <lb ed="#V" n="24"/>vt diaconatus, &amp; sobdiaconatus, imo vero
+            epi<lb ed="#V" n="25" break="no"/>scopatus censeri potest ordo: multo enim magis
+            <lb ed="#V" n="26"/>apparet rat oni consonum, vt episcopo conferatur
+            <lb ed="#V" n="27"/>gratia &amp; character ad administrandam suam
+            dioece<lb ed="#V" n="28" break="no"/>tim quam sacerdoti: ergo plura sunt quam septem.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1016">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Corpus Christi sub speciebus
+            pa<lb ed="#V" n="30" break="no"/>nis consecratis est sacramentum, quod adoramus:
+            <lb ed="#V" n="31"/>nempe, continens rem sacram, &amp; pariter
+            san<lb ed="#V" n="32" break="no"/>guis sub speciebus veni: praeterea sumptio
+            eius<lb ed="#V" n="33" break="no"/>dem corporis &amp; sanguinis est sacramentum gratia
+            <lb ed="#V" n="34"/>tiam conferens: &amp; in matrimonio consensus
+            <lb ed="#V" n="35"/>amborum sunt sacramentum: nam per illos
+            gratia<lb ed="#V" n="36" break="no"/>tia confertur, &amp; postea dicitur manere
+            sacramen<lb ed="#V" n="37" break="no"/>tum matrimonij, quia manet vinculum: ergo
+            <lb ed="#V" n="38"/>sunt plura, quam septem. Tertio. Martyrium
+            <lb ed="#V" n="39"/>est sacramentum: nam virtute operis gratiam
+            <lb ed="#V" n="40"/>confert non ponenti obicem, sicut baptismus.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1046">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Haec autem atque his similia non est hic
+            dispu<lb ed="#V" n="42" break="no"/>tandi locus, sed suis singulorum sedibus. In
+            ma<lb ed="#V" n="43" break="no"/>teria nanque ordinum dist. 24. videbimus
+            diaco<lb ed="#V" n="44" break="no"/>natum &amp; subdiaconatum ordines esse
+            partia<lb ed="#V" n="45" break="no"/>les, qui cum sacerdotio in vnum coeunt
+            sacra<lb ed="#V" n="46" break="no"/>mentum, &amp; de episcopatu videbimus dist. 24.
+            <lb ed="#V" n="47"/>non deesse, qui eum velint facere sacramentum,
+            <lb ed="#V" n="48"/>conferens gratiam, connumerantes illum
+            sa<lb ed="#V" n="49" break="no"/>cris ordinibus, pro co quod plus, inquiunt, gratiae
+            <lb ed="#V" n="50"/>ep scopo ad suam administrationem necessarium
+            <lb ed="#V" n="51"/>est quam sacerdoti ad suam. At vero, vt illic D. Tho.
+            <lb ed="#V" n="52"/>quaest. 3. art. 2. autor est, neutiquam hoc dici
+            po<lb ed="#V" n="53" break="no"/>test: quia episcopus non accipit nouam potestatem
+            <lb ed="#V" n="54"/>supra corpus Christi, ad quod omnes ordines
+            <lb ed="#V" n="55"/>referuntur, sed solum supra mysticum. Quare
+            <lb ed="#V" n="56"/>gratia episcopo necessaria non est noua, praeter
+            <lb ed="#V" n="57"/>illam, quam accepit in sacerdotio. Et licet aliquam
+            <lb ed="#V" n="58"/>potestatem indelebilem recipiat, non tamen proprie
+            <lb ed="#V" n="59"/>characterem, nisi dicas characterem sacerdotis
+            <lb ed="#V" n="60"/>amplius in episcopo extendi ad conserem a nona
+            <lb ed="#V" n="61"/>sacramenta: scilicet, confirmatione &amp; ordines.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1096">
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Pari modo de sacramento altaris, vt suo
+            lo<lb ed="#V" n="63" break="no"/>co videb mus, dicendum, corpus sub speciebus
+            <lb ed="#V" n="64"/>panis, &amp; sanguinem sub speciebus vini duo csse
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>partialia sacramenta, ex quibus vnum constat.
+            <lb ed="#V" n="66"/>Est enim vnum conuiuium, quod ex cibo &amp; po
+            <lb ed="#V" n="67"/>tu fit integrum. Sumptio autem non tam
+            dici<lb ed="#V" n="68" break="no"/>tur sacramentum, quam sumptio sacramenti,
+            <lb ed="#V" n="69"/>neque illa proprie gratiam confert, sed
+            corpu<lb ed="#V" n="70" break="no"/>ipsum quod sumitur, sicut neque consecratiu est
+            <lb ed="#V" n="71"/>sacramentum, sed species corporis &amp; sanguinis.
+            <lb ed="#V" n="72"/>Est enim discrimen inter eucharistiam, &amp; alia
+            <lb ed="#V" n="73"/>sacramenta, que consistunt in vsu. Aqua enim
+            <lb ed="#V" n="74"/>baptismi non habet in se virtutem
+            sanctisican<lb ed="#V" n="75" break="no"/>di, sed illa virtus est in vst per modum
+            transeun<lb ed="#V" n="76" break="no"/>tis: quare baptiz atio ipsa est, quae gratiam
+            con<lb ed="#V" n="77" break="no"/>sert, sicut chrismatio in confirmatione, &amp;c.
+            <lb ed="#V" n="78"/>Sacramentum autem cuchanstiae non est eius
+            <lb ed="#V" n="79"/>vsus, sed species corporis &amp; sanguini-:
+            quapro<lb ed="#V" n="80" break="no"/>pter res istae contentae sunt virtus per quam gratia
+            <lb ed="#V" n="81"/>tia confertur. In matrimonio vero consensus mu
+            <lb ed="#V" n="82"/>tui sunt sacramentum: ibi nanque gratia
+            confer<lb ed="#V" n="83" break="no"/>tur, sed postea manet insolubile vinculum, quod
+            <lb ed="#V" n="84"/>non est sacramentum, sed effectus sacramenti.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1152">
+            <lb ed="#V" n="85"/><milestone ed="#V" unit="p" rend="indent"/> Martyrium autem non esse sacramentum,
+            <lb ed="#V" n="86"/>dist. 3. artic. vlt. disputabitur, vbi monstrabitut
+            <lb ed="#V" n="87"/>esse baptismum sanguinis. Haud enim gratiam
+            <lb ed="#V" n="88"/>confert tanquam signum eius ad id institutum, sed
+            <lb ed="#V" n="89"/>per modum meriti tanquam actus fortitudinis,
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1166">
+            <lb ed="#V" n="90"/><milestone ed="#V" unit="p" rend="indent"/> Quod fi arguas. Secundum illam
+            opinjo<lb ed="#V" n="91" break="no"/>nem, quae tenet sacramenta non aliter conferre
+            <lb ed="#V" n="92"/>gratiam, quam in genere signi, videtur pati
+            ra<lb ed="#V" n="93" break="no"/>tione non solum martyrium, sed omnia officia,
+            <lb ed="#V" n="94"/>quae ex charitate procedunt esse sacramenta,
+            <lb ed="#V" n="95"/>quandoquidem propter illa nobis Deus
+            gratia<lb ed="#V" n="96" break="no"/>tiam impertitur. Respondetur primo illam
+            opl<lb ed="#V" n="97" break="no"/>nionem esse falsam. Secundo, etiam secundum
+            <lb ed="#V" n="98"/>cam est lata disterentia: nam sacramenta sunt
+            <lb ed="#V" n="99"/>signa ex institutione diuina gratiae, quae sub
+            il<lb ed="#V" n="100" break="no"/>lis confertur. Opera vero charitatis non sunt
+            <lb ed="#V" n="101"/>hoc modo diuin tus instituta tanquam signa gratia
+            <lb ed="#V" n="102"/>tiae, sed suapte natura tanquam virtutum
+            officia<lb ed="#V" n="103" break="no"/>si modo ex gratia fiant, funt merita apud Deum
+            <lb ed="#V" n="104"/>ex pacto ipsius conducentis operarios in vineom
+            <lb ed="#V" n="105"/>suam, vt quod iustum fuerit reddateis.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a21cir-Dd1e1206">
+          <head xml:id="ddsliv-a21cir-Hd1e1208">Articulus 2</head>
+          <head xml:id="ddsliv-a21cir-Hd1e1210" type="question-title">Utrum sacramenta secundum ordinem praedictum in priori parte praecedentis articuli convenienter ordinentur</head>
+          <p xml:id="ddsliv-a21cir-d1e1213">
+            <lb ed="#V" n="106"/>ARTICVLVS. II.
+            <lb ed="#V" n="107"/>Vtrum sacramenta secundum ordinem pradictum is
+            <lb ed="#V" n="108"/>priori parte pracidentis articuli
+            conue<lb ed="#V" n="109" break="no"/>miemter ordinentur.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1224">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="initial"/> Osr sacramentorum
+            nume<lb ed="#V" n="111" break="no"/>rum sequitur de eorum
+            or<lb ed="#V" n="112" break="no"/>dine: nam ordo in numero
+            <lb ed="#V" n="113"/>est, &amp; numerus ordine lucet.
+            <lb ed="#V" n="114"/>Et respondet D. Tho. vnica
+            <lb ed="#V" n="115"/>conclusione. Debitus, ordo
+            <lb ed="#V" n="116"/>septem sacramentorum est
+            <lb ed="#V" n="117"/>huiu modi, Baptismus,
+            con<lb ed="#V" n="118" break="no"/>firmatio, eucharistia, poenitentia, extrema
+            vn<lb ed="#V" n="119" break="no"/>cio, ordo, &amp; matrimonium. Probatio autem triplex
+            <lb ed="#V" n="120"/>habet membrum. Primum, cum vnitas
+            naturali<lb ed="#V" n="121" break="no"/>ter sit multitudine prior, illa quinque
+            sacramen<lb ed="#V" n="122" break="no"/>ta, quae ad perfectionem cuiusque personae attinent,
+            <lb ed="#V" n="123"/>priora suapte natura sunt, quam ordo &amp;
+            matri<lb ed="#V" n="124" break="no"/>monium, quae respectu multitudinis sunt
+            insti<lb ed="#V" n="125" break="no"/>tuta. Ordo autem quia ad filios
+            procreando<pb ed="#V" n="50-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>gubernandosque; spirituales refertur, prior est
+            <lb ed="#V" n="2"/>matrimonio, per quod generantur hilij
+            natura<lb ed="#V" n="3" break="no"/>les, &amp; carnales. Secundo inter illa, quae ad
+            per<lb ed="#V" n="4" break="no"/>sectionem vnius cuiuslibet personae
+            dirigun<lb ed="#V" n="5" break="no"/>tur, illa tria naturalites praecedunt, quae per se
+            <lb ed="#V" n="6"/>vitae spirituali competunt, quam poenitentia &amp;
+            <lb ed="#V" n="7"/>extrema vnctio, quae per accidens illi ad
+            remo<lb ed="#V" n="8" break="no"/>uendum noxia adiunguntur. Poenitentia vero,
+            <lb ed="#V" n="9"/>per quam sanitas recuperatur, prior natura est
+            <lb ed="#V" n="10"/>quam extrema vnctio, per quam conseruatur.
+            <lb ed="#V" n="11"/>Tertio denique inter tria illa priora manifestum
+            <lb ed="#V" n="12"/>est primum esse baptismum, per quem fit
+            rege<lb ed="#V" n="13" break="no"/>neratio, acquiriturque spirituale esse. Mox
+            con<lb ed="#V" n="14" break="no"/>firmatio, per quam virtus augetur, roboratur,
+            <lb ed="#V" n="15"/>&amp; perficitur. Deinde eucharistia, in qua finis
+            <lb ed="#V" n="16"/>in hoc seculo totius christianae vitae consistit.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1299">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> Res est clarissima, ouae nulla indiget discussio
+            <lb ed="#V" n="18"/>ne, si hoc duntaxat animaduertas, quod hic non
+            <lb ed="#V" n="19"/>exploratur perfectionis ordo inter
+            sacramen<lb ed="#V" n="20" break="no"/>ta, de hoc enim art. proximo dicendum restat.
+            <lb ed="#V" n="21"/>Neque vero ordo generationis eorum
+            acciden<lb ed="#V" n="22" break="no"/>tarius. Nam praeter baptismum, qui necessario
+            <lb ed="#V" n="23"/>primum requiritur, quippe sine quo nullum aliud
+            <lb ed="#V" n="24"/>potest recipi, inter reliqua nullus est necessarius
+            <lb ed="#V" n="25"/>ordo. Potest enim poenitentia recipi ante
+            con<lb ed="#V" n="26" break="no"/>firm ationem imo &amp; eucharistia. Rursus &amp;
+            ma<lb ed="#V" n="27" break="no"/>trimonium potest esse validum absque
+            euchari<lb ed="#V" n="28" break="no"/>stia vel poenitentia. Sed constituimus ordinem,
+            <lb ed="#V" n="29"/>qui ex natura rei colligitur. Et post baptismum
+            <lb ed="#V" n="30"/>vt vsu primitiuae ecclesiae docemur, illico si
+            epi<lb ed="#V" n="31" break="no"/>scopus aderat, neophytus confirmabatur, ac
+            <lb ed="#V" n="32"/>subinde porrigebatur eucharistia: quia qui
+            <lb ed="#V" n="33"/>post bapt. smum non incidit in mortale,
+            nul<lb ed="#V" n="34" break="no"/>lo indiget sacramento poenitentiae. Errant
+            er<lb ed="#V" n="35" break="no"/>go qui sacramentum poenitentiae ordine
+            ad<lb ed="#V" n="36" break="no"/>ministrationis eucharistiae praeferunt.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1347">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Primum igitur argumentum D. Tho. est
+            se<lb ed="#V" n="38" break="no"/>cundum Paul. 1. Corint. 15. Prius, quod
+            anima<lb ed="#V" n="39" break="no"/>le est, deinde quod spirituale: per matrimonium
+            <lb ed="#V" n="40"/>autem generatur animalis homo: ergo prius est
+            <lb ed="#V" n="41"/>quam baptismus, quo regeneratur spiritualis.
+            <lb ed="#V" n="42"/>Respondetur, quod matrimonium quatenus ad
+            vi<lb ed="#V" n="43" break="no"/>tam animalem ordinatur, nihil habet
+            spiritua<lb ed="#V" n="44" break="no"/>Iitatis, sed est officium naturae: hac igitur ratione
+            <lb ed="#V" n="45"/>non habet certum ordinem inter sacramenta.
+            <lb ed="#V" n="46"/>Quatenus autem est sacramentum: quia
+            mini<lb ed="#V" n="47" break="no"/>mum habet spiritualitatis, collocatur vltimum.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1374">
+            <lb ed="#V" n="48"/><milestone ed="#V" unit="p" rend="indent"/> Secundo per sacramentum ordinis suscipitur
+            <lb ed="#V" n="49"/>potestas administrandi alia sazramenta: agens
+            <lb ed="#V" n="50"/>autem prius est actione: ergo ordo est prior
+            ba<lb ed="#V" n="51" break="no"/>ptismo, &amp; caeteris personalibus. Respondetur,
+            <lb ed="#V" n="52"/>quod agens debet esse prius in se perfectum, quam
+            <lb ed="#V" n="53"/>alia perficiat: &amp; ideo sacramenta, quae
+            perso<lb ed="#V" n="54" break="no"/>nam proprie exornat, priora sunt illis, quae
+            re<lb ed="#V" n="55" break="no"/>spectum habent ad aliorum perfectionem.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1395">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Tertio eucharistia est spirituale nutrimentum,
+            <lb ed="#V" n="57"/>confirmatio vero comparatur augmento:
+            nutri<lb ed="#V" n="58" break="no"/>mentum aut est causa augmenti: ergo prior est
+            <lb ed="#V" n="59"/>eucharistia confirmatione. Inter respondendum
+            <lb ed="#V" n="60"/>concordiam conciliat inter Dionysium, &amp; Magistrum
+            <lb ed="#V" n="61"/>Sentent. Diony. nanque lib. de eccle siast. hierarch.
+            <lb ed="#V" n="62"/>anteponit eucharistiam confirmationi, Magister
+            ve<lb ed="#V" n="63" break="no"/>ro in. 4. in initio distinctionis. 2. praeponit
+            confir<lb ed="#V" n="64" break="no"/>matione, &amp; vterque est sustentabilis. Nam
+            nu<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>trimentum antecedit augmento, s'eut causa effe
+            <lb ed="#V" n="66"/>cui: augetur enim homo per
+            nutrimentum<lb ed="#V" n="67" break="no"/>Subsequitur vero augmentationem sicut
+            conser<lb ed="#V" n="68" break="no"/>uans hominem, in quantitate &amp; virtute perfecta.
+            <lb ed="#V" n="69"/>Priorem ergo rationem secutus est Dionys,
+            po<lb ed="#V" n="70" break="no"/>steriorem vero Magister: cuius opinio a pluribus
+            <lb ed="#V" n="71"/>est recepta. Tametsi ead. distin. D. Tho. quest.
+            1<lb ed="#V" n="72" break="no"/>artic. 3. aliam subiunxerit rationem: nempe, qui
+            <lb ed="#V" n="73"/>Diony. ordinem magis aspexit dispensationis,
+            <lb ed="#V" n="74"/>quam effectuum. Nam eucharistia, inquit, in
+            pri<lb ed="#V" n="75" break="no"/>mordijs ecclesiae illico conferebatur baptizatis,
+            <lb ed="#V" n="76"/>non autem confirmatio. Hoc autem
+            intelligen<lb ed="#V" n="77" break="no"/>dum arbitror, quia episcopus non praesto aderat
+            <lb ed="#V" n="78"/>vniuscuiusque baptismo: nam quando erat
+            prae<lb ed="#V" n="79" break="no"/>sens crediderim, vt supra diximus, quod protinus
+            <lb ed="#V" n="80"/>baptiratum ad minus, si erat adultus,
+            confir<lb ed="#V" n="81" break="no"/>mabat, &amp; forte ante quam eucharistiam
+            sume<lb ed="#V" n="82" break="no"/>ret. Infantulis autem conferebatur
+            euchari<lb ed="#V" n="83" break="no"/>stia, vt. q. de sumptione eucharistiae,
+            adnotabi<lb ed="#V" n="84" break="no"/>mus. Et forsan sine confirmatione. Nam
+            con<lb ed="#V" n="85" break="no"/>firmatio aliqualem cognitionem in suscipiente
+            <lb ed="#V" n="86"/>exigit, vt distin. 7. videbimus. Hanc igitur ob
+            <lb ed="#V" n="87"/>causam prius de confirmatione, quam de
+            eu<lb ed="#V" n="88" break="no"/>charistia a doctoribus tractatur. Quibus, &amp;
+            <lb ed="#V" n="89"/>alia adiungitur ratio, vt infra apud Sanctum Thomam.
+            <lb ed="#V" n="90"/>quaest. 7 3. artic. 1. videbitur, quod augmentum
+            <lb ed="#V" n="91"/>est perfectio intrinseca quantitatis hominis,
+            <lb ed="#V" n="92"/>mutatio vero fit per sumptionem extrinsecus
+            <lb ed="#V" n="93"/>ibi, intrinseca autem perfectio dignior est.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1482">
+            <lb ed="#V" n="94"/><milestone ed="#V" unit="p" rend="indent"/> Quartum argumentum est. Poenitentia
+            prae<lb ed="#V" n="95" break="no"/>parat hominem ad eucharistiam: ergo est prior.
+            <lb ed="#V" n="96"/>Respondetur ad antecedens, quod illa praeparatio
+            <lb ed="#V" n="97"/>non est per se necessaria, sed per accidens: nam si
+            <lb ed="#V" n="98"/>homo innocenter sine peccato mortali
+            viue<lb ed="#V" n="99" break="no"/>ret, nulla indigeret poenitentia, iuxta illud. 2.
+            <lb ed="#V" n="100"/>Patalipo. vlt. Tu domine iustorum non posuisti
+            poe<lb ed="#V" n="101" break="no"/>nitentiam iustis, &amp; ideo com sequentia non est valida.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1503">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Hic ergo adnotandum vbi non est peccatum
+            <lb ed="#V" n="103"/>mortale, nullam esse necessariam confessionem
+            <lb ed="#V" n="104"/>neque propter praeceptum ecclesiae semel in
+            <lb ed="#V" n="105"/>anno: quoniam illud non est nisi
+            determina<lb ed="#V" n="106" break="no"/>tio iuris diuini: iure autem diuino
+            sacramen<lb ed="#V" n="107" break="no"/>tum poenitentiae non est institutum, nisi ad
+            re<lb ed="#V" n="108" break="no"/>cuperandam gratiam, &amp; amicitiam Dei, iuxta
+            <lb ed="#V" n="109"/>illud Lucae. 13. Nisi poenitentiam habueritis,
+            <lb ed="#V" n="110"/>omnes simul peribitis: per peccatum autem
+            <lb ed="#V" n="111"/>veniale, neque amicitia perditur, neque
+            homi<lb ed="#V" n="112" break="no"/>nes pereunt. Quare praecedenti articulo dixit
+            <lb ed="#V" n="113"/>D. Thom. ob peccatum veniale nullum esse
+            sa<lb ed="#V" n="114" break="no"/>cramentum institutum, saltem de poenitentia
+            <lb ed="#V" n="115"/>( quicquid alij de extrema vnctione dixerint)
+            <lb ed="#V" n="116"/>certum est. Et reuera si peccata venialia
+            ca<lb ed="#V" n="117" break="no"/>dunt sub praecepto ecclesiae, nunquam canon
+            <lb ed="#V" n="118"/>iussisset, vt vnusquisque omnia sua peccata
+            con<lb ed="#V" n="119" break="no"/>fiteretur: quandoquidem de venialibus id non
+            <lb ed="#V" n="120"/>sit humano more possibile.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1548">
+            <lb ed="#V" n="121"/><milestone ed="#V" unit="p" rend="indent"/> Quinto denique arguitur. Extrema vnctio,
+            <lb ed="#V" n="122"/>quae non datur nisi iam iam decessuris,
+            pro<lb ed="#V" n="123" break="no"/>pinquior quam reliqua sacramenta est, vltimo
+            <lb ed="#V" n="124"/>fini beatitudinis: ergo est sacramentorum
+            vl<lb ed="#V" n="125" break="no"/>timum. Respondetur conclusionem consequi,
+            <lb ed="#V" n="126"/>si intelligatur de sacramentis quae ad vnam
+            <lb ed="#V" n="127"/>personam spectant. Ordo autem, &amp;
+            matrimo<lb ed="#V" n="128" break="no"/>nium sunt postrema.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a21cir-Dd1e1570">
+          <head xml:id="ddsliv-a21cir-Hd1e1572">Articulus 3</head>
+          <head xml:id="ddsliv-a21cir-Hd1e1574" type="question-title">Utrum sacramentum eucharistiae sit potissimum inter sacramenta</head>
+          <p xml:id="ddsliv-a21cir-d1e1577">
+            <pb ed="#V" n="50-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ARTICVLVS. III.
+            <lb ed="#V" n="2"/>Vtrimu sacramentum cucharistie sit
+            petisime<lb ed="#V" n="3" break="no"/>inter sacramenta.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1590">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="initial"/> CET ordinem
+            sacramento<lb ed="#V" n="5" break="no"/>rum, sequitur eorum
+            explo<lb ed="#V" n="6" break="no"/>randa comparatio in
+            perse<lb ed="#V" n="7" break="no"/>ctione. De qua re D. Thom.
+            <lb ed="#V" n="8"/>duabus conclusionibus
+            re<lb ed="#V" n="9" break="no"/>spondet. Prior. Sacramentum
+            <lb ed="#V" n="10"/>eucharistiae est inter omnia
+            <lb ed="#V" n="11"/>sacramenta potissimum.
+            Pro<lb ed="#V" n="12" break="no"/>batur tripliciter. Primo ratione eius rei, quam
+            <lb ed="#V" n="13"/>continet: est enim sub eius speciebus Christi
+            cor<lb ed="#V" n="14" break="no"/>pus substantialiter. In reliquis vero non nisi
+            <lb ed="#V" n="15"/>quaedam eius virtus participata, vt quaest. 3. visum
+            <lb ed="#V" n="16"/>est. Id autem quod est per essentiam, praestantius est
+            <lb ed="#V" n="17"/>eo, quod fit per participationem, vt ignis, quam
+            <lb ed="#V" n="18"/>alia calida. Secundo quia sacramentum
+            euchari<lb ed="#V" n="19" break="no"/>stiae, vt hactenus crebro diximus, est caeterorum
+            <lb ed="#V" n="20"/>finis. Sacramentum siquidem ordinis ad eius
+            conse<lb ed="#V" n="21" break="no"/>crationem institutum est: baptismus vero ad eius
+            <lb ed="#V" n="22"/>susceptionem ordinatur, ad quam etiam
+            perfici<lb ed="#V" n="23" break="no"/>tur homo per confirmationem. Poenitentia
+            au<lb ed="#V" n="24" break="no"/>tem &amp; extrema vnctio est, sicut praeparatio ad
+            <lb ed="#V" n="25"/>eius sumptionc. Matrimonium saltem sua
+            signi<lb ed="#V" n="26" break="no"/>fcatione hoc etiam sacramentum attingit,
+            quate<lb ed="#V" n="27" break="no"/>nus coniunctionem significat Christi, &amp; ecclesiae,
+            <lb ed="#V" n="28"/>cuius vnitas per sacramentum eucharistiae
+            desi<lb ed="#V" n="29" break="no"/>gnatur, ea ratione qua Christo illic per nostram
+            <lb ed="#V" n="30"/>incorporatione vnimur. Vnde Paulus ad Ephes. 5.
+            <lb ed="#V" n="31"/>Sacramentum hoc ( scilicet matrimonij )
+            ma<lb ed="#V" n="32" break="no"/>gnum est, ego autem dico in Christo &amp; ecclesia.
+            <lb ed="#V" n="33"/>Tertio, id probatur ex sacramentorum ritu, nam
+            <lb ed="#V" n="34"/>et. 3. cap. ecclesiatt hierar. autor est Diony.
+            ple<lb ed="#V" n="35" break="no"/>raque sacramenta in eucharistia confummantur.
+            <lb ed="#V" n="36"/>Or linati nanque illico communicant &amp; etiam
+            <lb ed="#V" n="37"/>baptizati si sint adulti. Imo &amp; in primitiua
+            ec<lb ed="#V" n="38" break="no"/>clesia, (vt in. q. de suscipientibus eucharistiam
+            pa<lb ed="#V" n="39" break="no"/>tebit) etiam paruulis porrigebatut eucharistia.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1672">
+            <lb ed="#V" n="40"/><milestone ed="#V" unit="p" rend="indent"/> Posterior conclusio. Aliorum sacramentorum
+            <lb ed="#V" n="41"/>comparatio adinuicem potest essc
+            multiplexqua<lb ed="#V" n="42" break="no"/>re secundum diuersas qualitates habent se, sicut
+            <lb ed="#V" n="43"/>excedens, &amp; excessum. Nam si necessitatem
+            spe<lb ed="#V" n="44" break="no"/>ctes, baptismus est omnium potissimum, co quod
+            <lb ed="#V" n="45"/>sine illo neque poterit esse salus, neque vllum
+            <lb ed="#V" n="46"/>aliud recipi sacramentum. Si vero perfectionem
+            <lb ed="#V" n="47"/>consideres, ordo post eucharistiam alijs praecellit.
+            <lb ed="#V" n="48"/>Deinde confirmatio. Pust vero poenitentia &amp;
+            <lb ed="#V" n="49"/>extrema vnctio ob id, quod non per se, sed per
+            <lb ed="#V" n="50"/>accidens, vt dictum est, sunt necessaria ad
+            remouen<lb ed="#V" n="51" break="no"/>das incide ntes culpas. Et inter haec duo
+            poeni<lb ed="#V" n="52" break="no"/>tentia est maioris necessitatis ad delenda
+            pecca<lb ed="#V" n="53" break="no"/>ta, extrema vero vnctio est maioris perfectionis:
+            <lb ed="#V" n="54"/>quia purificat ctiam peccatorum reliquias.
+            <lb ed="#V" n="55"/>Refertur enim ad poenitentia: sicuti confirmatio
+            <lb ed="#V" n="56"/>ad baptismum. Nam sicut abstersa per baptismum
+            <lb ed="#V" n="57"/>originali culpa augetur per confirmationem
+            <lb ed="#V" n="58"/>gratia: sic respectu actualium delictorum vsu
+            <lb ed="#V" n="59"/>venit in poenitentia &amp; extrema vnctione.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1720">
+            <lb ed="#V" n="60"/><milestone ed="#V" unit="p" rend="indent"/> Perspicua haec omnia sunt &amp; cuicunque per
+            <lb ed="#V" n="61"/>uia. Sed si quis arguat non eucharistiam, sed ba
+            <lb ed="#V" n="62"/>ptitmum omnium esse simpliciter
+            perfectissi<cb ed="#V" n="b"/><lb ed="#V" n="63" break="no"/>mum, eo quod cum sacramenta ordinentur in
+            no<lb ed="#V" n="64" break="no"/>stram salutem, illud apparet simpliciter
+            perse<lb ed="#V" n="65" break="no"/>cissimum, quod est simpliciter necessarium:
+            ne<lb ed="#V" n="66" break="no"/>gatur, ex necessitate argui simpliciter
+            perfectio<lb ed="#V" n="67" break="no"/>nem, imo ex ipsa rei substantia aestimanda est:
+            <lb ed="#V" n="68"/>substantia autem sacramenti est id, quod in se
+            <lb ed="#V" n="69"/>continet. Et ideo eucharistia est simpliciter
+            per<lb ed="#V" n="70" break="no"/>secistimom, baptismus vero secundum quid.
+            <lb ed="#V" n="71"/>Alias eadem ratione diceres poenitentiam esse
+            <lb ed="#V" n="72"/>pariter perfectiorem, quia existenti in peccato
+            <lb ed="#V" n="73"/>magis est necessaria. Et quod fortitudo est
+            ma<lb ed="#V" n="74" break="no"/>gis perfecta quam iustitta, quia in bello est
+            ma<lb ed="#V" n="75" break="no"/>gis necessaria. In summa quod pecunia est
+            ma<lb ed="#V" n="76" break="no"/>gis perfecta sapientia, quia pauperi est magis
+            <lb ed="#V" n="77"/>necessaria. Quae omnia salsissima sunt.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1764">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Sed si rursus in D. Thom. insurgas, vbi ait,
+            <lb ed="#V" n="79"/>poenitentiam &amp; extremam vnctionem esse
+            di<lb ed="#V" n="80" break="no"/>spositionem ad eucharistiam: eo quod tunc
+            seque<lb ed="#V" n="81" break="no"/>retur prius esse infirmum vngendum, quam
+            <lb ed="#V" n="82"/>consecrata viatica buccella ei porrigeretur,
+            <lb ed="#V" n="83"/>Respondetur, quod extrema vnctio non perinde est
+            <lb ed="#V" n="84"/>praeparatio ad cuchacistiam, vt poenitentia sed
+            <lb ed="#V" n="85"/>quodammodo quantum ad effectum. Sanites
+            <lb ed="#V" n="86"/>enim animae est praeparatio, vt vntamur
+            Chri<lb ed="#V" n="87" break="no"/>sto, &amp; quia extrema vndio perficit illam
+            sanita<lb ed="#V" n="88" break="no"/>tem, dicitur praeparatio ad eucharistiam. At
+            ve<lb ed="#V" n="89" break="no"/>ro ad illam suscipiendam suficit poenitentia, per
+            <lb ed="#V" n="90"/>quam remouentur peccatorum culpae.
+            Postmo<lb ed="#V" n="91" break="no"/>dum vero per extremam vnctionem remouentur
+            <lb ed="#V" n="92"/>eorum vestigia &amp; cicatrices, vt digne accdentes
+            <lb ed="#V" n="93"/>in coelo ad illam mensam, quam Christus nobis
+            <lb ed="#V" n="94"/>disposuit, edamus &amp; bibamus supra coelestem
+            <lb ed="#V" n="95"/>eucharistiam, hoc est, eius glorioso corpore &amp;
+            <lb ed="#V" n="96"/>sanguine facie ad faciem saturemur, iuxta illud
+            <lb ed="#V" n="97"/>cius verbum Matth. 26. Non bibam amodo de
+            <lb ed="#V" n="98"/>hoc genimine vitis, vsque in diem illum, quo illud
+            <lb ed="#V" n="99"/>bibam vobiscum nouum in regno patris mel,
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1815">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Primum argumentum S. Tho. est de
+            matrimo<lb ed="#V" n="101" break="no"/>nio, quod inter respondendum praetermiserat. Bonum
+            <lb ed="#V" n="102"/>commune praestantius est particulari, vt. 1. Eth.
+            <lb ed="#V" n="103"/>Atist. autor est, matrimonium aut ordinatur in
+            <lb ed="#V" n="104"/>bonum commune propagationis humant generis,
+            <lb ed="#V" n="105"/>eucharistia vero in fudum peculiare sumentis:
+            <lb ed="#V" n="106"/>ergo illud praestantius est. Respondetur priorem
+            <lb ed="#V" n="107"/>praemissam esse veram caeteris paribus:
+            matrimo<lb ed="#V" n="108" break="no"/>nium autem ordinatur in bonum naturale &amp;
+            tem<lb ed="#V" n="109" break="no"/>porale, ordo vero sacramentorum aestimatur
+            pe<lb ed="#V" n="110" break="no"/>nes rem spiritualem, qua vtique ratione
+            euchari<lb ed="#V" n="111" break="no"/>stia est maximum, &amp; matrimontum minimum.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1845">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Secundo. Illa videntur digniora
+            sacramen<lb ed="#V" n="113" break="no"/>ta, quae superiores expostulant ministros:
+            confir<lb ed="#V" n="114" break="no"/>matio autem &amp; ordo non nisi per episcopos
+            con<lb ed="#V" n="115" break="no"/>feruntur: ergo sunt digniora, quam sacramentum
+            <lb ed="#V" n="116"/>eucharistiae, quod simplex sacerdos conficit.
+            <lb ed="#V" n="117"/>Negatur maior praemissa, ordinem enim &amp;
+            confit<lb ed="#V" n="118" break="no"/>mationeni, non -quia digniora, sed quia per ipsa
+            <lb ed="#V" n="119"/>instituuntur ordinati &amp; confirmati ad publica
+            <lb ed="#V" n="120"/>officia, principibus, quales sunt episcopi, conferre
+            <lb ed="#V" n="121"/>incumbit, instar reipublicae humanae.
+            Sacerdo<lb ed="#V" n="122" break="no"/>tes quippe ordinantur ad administranda
+            po<lb ed="#V" n="123" break="no"/>pulo sacramenta: per confirmationem autem
+            <lb ed="#V" n="124"/>Christiani instituontur ad propugnandam
+            fi<lb ed="#V" n="125" break="no"/>dem aduersus publicos hostes. Quod si arguis,
+            <lb ed="#V" n="126"/>aquam baptismalem, cum valeat ad colendam
+            <pb ed="#V" n="51-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>fidem, valere quoque ad illam tuendam.
+            Responde<lb ed="#V" n="2" break="no"/>tur, gratiam baptismalem opem ferre contra
+            pe<lb ed="#V" n="3" break="no"/>culiares hostes fidei in propria persona,
+            scili<lb ed="#V" n="4" break="no"/>cet, contra mfestationem carnis, &amp; daemonum:
+            <lb ed="#V" n="5"/>gratia autem confirmationis ad defendendum illam
+            <lb ed="#V" n="6"/>aduersus publicos hostes: nempe, aduersus
+            he<lb ed="#V" n="7" break="no"/>reticos, ly rannos &amp; infideles. Idcirco per illam
+            <lb ed="#V" n="8"/>constituitur homo publicus miles fidei.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1903">
+            <lb ed="#V" n="9"/><milestone ed="#V" unit="p" rend="indent"/> Tertio arguitur. Illa sacramenta sunt potiora,
+            <lb ed="#V" n="10"/>quae vehementiorem habent virtutem, tria ergo
+            sa<lb ed="#V" n="11" break="no"/>cramenta characterem imprimentia perfectiora
+            <lb ed="#V" n="12"/>sunt, quam eucharistia. Negatur vtique consequenua:
+            <lb ed="#V" n="13"/>nam per characteres configuramur sacerdotio
+            <lb ed="#V" n="14"/>Christi: maior autem virtus inest eucharistiae,
+            <lb ed="#V" n="15"/>per quam ipsi Christo incorporamur.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1922">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Quarto denique arguitur. Illud est
+            praeeminen<lb ed="#V" n="17" break="no"/>tius sacramentum, ex quo aliud pendensine
+            ba<lb ed="#V" n="18" break="no"/>ptismo autem non potest eucharistia suscipi ergo est
+            <lb ed="#V" n="19"/>praeeminentior. Respondetur argumentum solum
+            <lb ed="#V" n="20"/>probare praeeminentiam baptismi respectu
+            neces<lb ed="#V" n="21" break="no"/>sitatis. Imo inde praestantia eucharistiae
+            argui<lb ed="#V" n="22" break="no"/>tur, quod est posterior generatione, posterius enim
+            vi<lb ed="#V" n="23" break="no"/>uit foetus anima ronnali, quam sensuali. Subdit
+            <lb ed="#V" n="24"/>aute D. Th. que sicut ordo, &amp; confirmatio sunt
+            di<lb ed="#V" n="25" break="no"/>gniora sacrameta ratione ministri a quo
+            conferun<lb ed="#V" n="26" break="no"/>tur, sic &amp; matrimonium ratione significanonis est
+            <lb ed="#V" n="27"/>dignissimum, signoficat enim, vt ait Paulus ad
+            <lb ed="#V" n="28"/>Ephes. 5. coniunctionem Christi &amp; ecclesiae.
+          </p>
+        </div>
+        <div xml:id="ddsliv-a21cir-Dd1e1955">
+          <head xml:id="ddsliv-a21cir-Hd1e1957">Articulus 4</head>
+          <head xml:id="ddsliv-a21cir-Hd1e1959" type="question-title">Utrum omnia sacramenta sint de necessitate salutis</head>
+          <p xml:id="ddsliv-a21cir-d1e1962">
+            <lb ed="#V" n="29"/>ARTICVLVS. IIII.
+            <lb ed="#V" n="30"/>Virum omnia sacramenta sint de
+            <lb ed="#V" n="31"/>necessitate salutir.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e1971">
+            <lb ed="#V" n="32"/><milestone ed="#V" unit="p" rend="initial"/> VPEREST demum post
+            sacramen<lb ed="#V" n="33" break="no"/>torum perfectionem, &amp; circa
+            co<lb ed="#V" n="34" break="no"/>rum necessitatem perscrutari, an
+            <lb ed="#V" n="35"/>omnia sint necessaria. ht
+            respon<lb ed="#V" n="36" break="no"/>omnia sint necefaria. Et
+            respon<lb ed="#V" n="37" break="no"/>bus conclusionibus. Necessarium enim, vt. 5.
+            Me<lb ed="#V" n="38" break="no"/>taphysi. tex. 6. ait Philosophus, multis modis
+            di<lb ed="#V" n="39" break="no"/>citur. Accipitur enim &amp; pro naturali, vt
+            neces<lb ed="#V" n="40" break="no"/>se est graui si permittatur, deorsum ferri, &amp; leui,
+            <lb ed="#V" n="41"/>sursum: &amp; pro violento, vt necesse est
+            iaculum<lb ed="#V" n="42" break="no"/>proiectum moueri, &amp; quod ad rem pertinet
+            re<lb ed="#V" n="43" break="no"/>spectu finis, atque id dupliciter. Vno, modo,
+            sim<lb ed="#V" n="44" break="no"/>pliciter, vt sine quo finis obtineri nequit, vt
+            ci<lb ed="#V" n="45" break="no"/>bus est necessarius ad vitam. Atque alio modo
+            se<lb ed="#V" n="46" break="no"/>cundum quid, vt line quo attingi commode non
+            <lb ed="#V" n="47"/>potest: quemadmodum itineri songo
+            peragen<lb ed="#V" n="48" break="no"/>do necessarius est equus.
+            <lb ed="#V" n="49"/>Est ergo prior conclusio. Primo modo
+            necel<lb ed="#V" n="50" break="no"/>sitatis tria sunt sacramenta necessaria, licet
+            di<lb ed="#V" n="51" break="no"/>uersin ode. Baptismus enim est per se
+            simplici<lb ed="#V" n="52" break="no"/>ter &amp; ab 'olute cuicunque singulari personae,
+            ne<lb ed="#V" n="53" break="no"/>cessarius, poenitentia vero per accidens,
+            suppo<lb ed="#V" n="54" break="no"/>sito scilicet peccaro mortali: sed sacramentum
+            <lb ed="#V" n="55"/>ordmnis, est quidem simpliciter necessarium, non
+            <lb ed="#V" n="56"/>tamen singulan personae, sed ecelesix in
+            com<lb ed="#V" n="57" break="no"/>muni, hoc est: fidelium vniuersitati, imo
+            cuicun<lb ed="#V" n="58" break="no"/>que prouinciae Probatur, quia sine
+            sacerdoti<lb ed="#V" n="59" break="no"/>bus, &amp; episcopis non posset diuinus cultus
+            admi<lb ed="#V" n="60" break="no"/>niltrari, iuxta illud Piouerb. 11. Vbi non est
+            gu<lb ed="#V" n="61" break="no"/>bernator populus corruct.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e2040">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="62"/><milestone ed="#V" unit="p" rend="indent"/> Posterior conclusio. Secundo modo necessitatis
+            <lb ed="#V" n="63"/>reliqua quatuor sacramenta sunt necessaria.
+            Pio<lb ed="#V" n="64" break="no"/>batur, quia confirmatio, vt supra diximus,
+            quo<lb ed="#V" n="65" break="no"/>dammom perficit baptismum: sicut extrema
+            yn<lb ed="#V" n="66" break="no"/>ct o, poenitentiam. Matrimonium vero ecclesiae
+            mul<lb ed="#V" n="67" break="no"/>titudinem per propaga ionem conseruat. Sed
+            eu<lb ed="#V" n="68" break="no"/>charistia est spiritualis al monia ad reficiendam
+            <lb ed="#V" n="69"/>virtutem, quae assidua infestatione daemonum,
+            <lb ed="#V" n="70"/>&amp; sensualitatis quotidie deteritur.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e2066">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Neque hic quippiam est, quod nos debeat
+            re<lb ed="#V" n="72" break="no"/>morari, nisi quod for fan quis dubitet cur ma
+            rimo<lb ed="#V" n="73" break="no"/>nium non est in priori conclusione, collocarum. O
+            uan<lb ed="#V" n="74" break="no"/>doquidem sicut ordo, sic &amp; ipsum est rei
+            publi<lb ed="#V" n="75" break="no"/>cae necessarium. Respondetur, quod ratione
+            spiri<lb ed="#V" n="76" break="no"/>tualitatis, qua enus est sacramentum non est
+            sim<lb ed="#V" n="77" break="no"/>pliciter necessarium, sed quatenus ofticium
+            na<lb ed="#V" n="78" break="no"/>turae, quod illi mn lege naturae, pariter
+            compete<lb ed="#V" n="79" break="no"/>bat, &amp; ideo non connumeratur inter ea
+            sacra<lb ed="#V" n="80" break="no"/>menta nouae legis, quam sunt simpliciter necessaria.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e2091">
+            <lb ed="#V" n="81"/><milestone ed="#V" unit="p" rend="indent"/> Primum ig tur argumentum D. Tho. iam est
+            <lb ed="#V" n="82"/>solutum, quod est hoc. In operibus Dei nihil est
+            <lb ed="#V" n="83"/>superfluum, quia esset frustre: id autem quod non
+            <lb ed="#V" n="84"/>est necessarium est superfluum: ergo omnia
+            sa<lb ed="#V" n="85" break="no"/>cramenta sunt necessaria Respondetur nanque
+            <lb ed="#V" n="86"/>ad minorem negando, id quod non est
+            simpli<lb ed="#V" n="87" break="no"/>citer necessarium, esse subinde superfluum. Satis
+            <lb ed="#V" n="88"/>est enim, quod sit secundo modo necessarium
+            <lb ed="#V" n="89"/>ad finis commoditatem. Sed in secundo
+            ar<lb ed="#V" n="90" break="no"/>gumento mater inest difficultas. Sicut de
+            ba<lb ed="#V" n="91" break="no"/>ptismo Ioan 3. legitur. Nisi quis renatus fuerit
+            <lb ed="#V" n="92"/>ex aqua &amp; spiritu sancto, non potest introire in
+            <lb ed="#V" n="93"/>regnum Dei: ita Ioan. 6. de eucharistia. Nisi
+            <lb ed="#V" n="94"/>manducaueritis carnem filij hominis, &amp;
+            bibe<lb ed="#V" n="95" break="no"/>ritis eius sanguinem, non habebitis vitam in
+            vo<lb ed="#V" n="96" break="no"/>bis: ergo sicut baptismus, ita &amp; eucharistia est
+            <lb ed="#V" n="97"/>sacramentum simpliciter necessarium.
+            Respon<lb ed="#V" n="98" break="no"/>det breuissime, quod illud verbum
+            euchari<lb ed="#V" n="99" break="no"/>stiae secundum Augustinum in commentarijs eiusdem
+            <lb ed="#V" n="100"/>loci, intelligitur de manducatione spirituali, &amp;
+            <lb ed="#V" n="101"/>non de sacramentali.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e2140">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Contra hanc autem solutionem est argumentum,
+            <lb ed="#V" n="103"/>&amp; ad rem, &amp; ad hominem. Nam sumptio
+            eucha<lb ed="#V" n="104" break="no"/>ristiae est in praecepto diuino, quod ecclesia
+            de<lb ed="#V" n="105" break="no"/>terminat fieri semel in anno: atque ipsum D. Th.
+            <lb ed="#V" n="106"/>infra. q. 80. arti 11. in hoc testimonio Christi
+            <lb ed="#V" n="107"/>fundat: ergo manducatio eucharistiae non solum
+            <lb ed="#V" n="108"/>spiritualis, sed realis est simpliciter necessaria
+            <lb ed="#V" n="109"/>priori modo necessitatis. Ad huius intellectum
+            <lb ed="#V" n="110"/>animaduertendum est, aliquid esse necessarium
+            <lb ed="#V" n="111"/>simpliciter bifariam. Vno modo necessitate
+            fi<lb ed="#V" n="112" break="no"/>nis, &amp; altero necessitate praecepti Id dicitur
+            ne<lb ed="#V" n="113" break="no"/>cestarium necessitate finis, sine quo finis
+            obtine<lb ed="#V" n="114" break="no"/>ri non potest. Et isto modo tria sacramenta
+            prio<lb ed="#V" n="115" break="no"/>ris conclusionis sunt simpliciter necessania, &amp;
+            <lb ed="#V" n="116"/>eucharistia quantum ad manducationem
+            spir<lb ed="#V" n="117" break="no"/>tualem per fidem vt docet Augustinus &amp; nos infra
+            di<lb ed="#V" n="118" break="no"/>stin 8. articul. 3. declarabimus. Vbi eadem
+            quae<lb ed="#V" n="119" break="no"/>stio mouebitur, vtrum eucharistia sit ad
+            falu<lb ed="#V" n="120" break="no"/>tem necessaria. Etenim quia ipsa est proprius
+            <lb ed="#V" n="121"/>finis baptismi, ad quem ille ordinatur, per
+            fi<lb ed="#V" n="122" break="no"/>dem quae recipitur in baptismo, suscipitur
+            eu<lb ed="#V" n="123" break="no"/>charistia in voto. Et hoc est quod ant August.
+            <lb ed="#V" n="124"/>crede &amp; manducasti. Necessitate autem
+            prae<lb ed="#V" n="125" break="no"/>cepti sumptio eucharistiae in re est necessaria.
+            <pb ed="#V" n="51-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Quare D. Tho. quaest. 73. art. 3. Tam baptismus,
+            <lb ed="#V" n="2"/>inqu t, quam eucharistia sunt sacramenta
+            necessa<lb ed="#V" n="3" break="no"/>ria, diuersimode tamen. Quod si rogas, cum
+            ver<lb ed="#V" n="4" break="no"/>ba citata de vtroque sacramento siut simillima,
+            <lb ed="#V" n="5"/>vnde illa diserepantia fingitur, illic eruemus
+            cau<lb ed="#V" n="6" break="no"/>sam ex natura rei. Nam baptismus est
+            necessa<lb ed="#V" n="7" break="no"/>rius ad incboandam spiritualem vitam: quare sine
+            <lb ed="#V" n="8"/>illo in re vbi copia eius adest, non possumus
+            <lb ed="#V" n="9"/>inire primam gratiam cum Deo, quod est esse
+            ne<lb ed="#V" n="10" break="no"/>cessarium necellitate finis. Eucharistia autem est
+            <lb ed="#V" n="11"/>necessaria sicut consummatio baptismi, &amp; ideo
+            <lb ed="#V" n="12"/>sumptio eiusdem eucharistiae in voto sufficit
+            <lb ed="#V" n="13"/>ad gratia iam, licet vis maneat praecepti vt
+            tem<lb ed="#V" n="14" break="no"/>pore ab ecclesia destinato suscipiatur in re.
+          </p>
+          <p xml:id="ddsliv-a21cir-d1e2230">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Tertium argumentum est. Sine baptismo
+            po<lb ed="#V" n="16" break="no"/>test quis assequi salutem, nisi adsit eius
+            contem<lb ed="#V" n="17" break="no"/>ptus, vt dist. 3. artic. 11. patebit: sed omnium
+            sa<lb ed="#V" n="18" break="no"/>cramentorum contemptus pariter nocet saluti:
+            <lb ed="#V" n="19"/>ergo omnia sunt pariter necessaria.
+            Responde<lb ed="#V" n="20" break="no"/>tur, omnium quidem contemptum esse delictum,
+            <lb ed="#V" n="21"/>sed differentia est, quod alia sacramenta non
+            su<lb ed="#V" n="22" break="no"/>scipere, ctiam si adsit copia illorum, non est
+            <lb ed="#V" n="23"/>contemptus, vt de ordine &amp; matrimonio
+            pa<lb ed="#V" n="24" break="no"/>tet: imo &amp; de eucharistia &amp; poenitentia,
+            quan<lb ed="#V" n="25" break="no"/>do non vrget praeceptum ecclesiae. Baptismum
+            <lb ed="#V" n="26"/>autem, vbi adest opportunitas, non suscipere
+            <lb ed="#V" n="27"/>contemptus est. Atque hoc arguit ipsum esse
+            <lb ed="#V" n="28"/>solum sacramentum simpliciter necessitatis.
+            <lb ed="#V" n="29"/>Et haec de sacramentis in genere. De qua re
+            <lb ed="#V" n="30"/>dist. 1. fuerat instituta.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

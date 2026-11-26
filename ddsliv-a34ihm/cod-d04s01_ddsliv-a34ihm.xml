@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 15, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 15, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="270-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a34ihm"><!-- l4d15prae -->
+        <head xml:id="ddsliv-a34ihm-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a34ihm-d1e103">
+          <lb ed="#V" n="76"/>DEEEFECT
+          <lb ed="#V" n="77"/>poenitentiae.
+          <lb ed="#V" n="78"/>DISTINCTIO XV.
+        </p>
+        <p xml:id="ddsliv-a34ihm-d1e112">
+          <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="initial"/> Oenitentiae huius tam fecun
+          <lb ed="#V" n="80"/>dum rationem sacramenti,
+          <lb ed="#V" n="81"/>quam secundum rationem
+          <lb ed="#V" n="82"/>virtutis eftectus est, ut
+          supe<lb ed="#V" n="83" break="no"/>riori eius definitione insinuauimus,
+          om<lb ed="#V" n="84" break="no"/>nium peccatorum remissio, quae
+          Chri<lb ed="#V" n="85" break="no"/>stiani post baptismum commiserint,
+          iu<lb ed="#V" n="86" break="no"/>xta illud Ezech. 18. Si impius egerit
+          poe<lb ed="#V" n="87" break="no"/>nitentiam ab omnibus peccatis suis &amp;c.
+          <lb ed="#V" n="88"/>omnium iniquitatum eius quas operatus
+          <lb ed="#V" n="89"/>est, non recordabor. Et cap. 13. Viuo
+          <lb ed="#V" n="90"/>ego dicit Dominus, nolo mortem impij,
+          <lb ed="#V" n="91"/>sed magis vt conuertatur &amp; viuat,
+          qua<lb ed="#V" n="92" break="no"/>cunque scilicet peccati labe fuerit maculatus.
+          <lb ed="#V" n="93"/>Imo adeo est virtus haec necessaria, vt
+          ab<lb ed="#V" n="94" break="no"/>sque illa impossibile sit peccatum vllum
+          di<lb ed="#V" n="95" break="no"/>mitti, admonente per Hieremiam Dno.
+          <lb ed="#V" n="96"/>Si poenitentiam egerit gens illa a malo, quod
+          fe<lb ed="#V" n="97" break="no"/>cit, agam &amp; ego poenitentiam super malo,
+          <lb ed="#V" n="98"/>quod cogitaui, vt facerem ei. Acsi dixerit,
+          <lb ed="#V" n="99"/>Absque poenitentia nemini ignoscam.
+          Vn<lb ed="#V" n="100" break="no"/>de &amp; Luc. 13. Nisi poenitentiam
+          habue<lb ed="#V" n="101" break="no"/>ritis, omnes simul peribitis.
+        </p>
+        <p xml:id="ddsliv-a34ihm-d1e165">
+          <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Ex ijs fit consequens remissionem
+          pec<lb ed="#V" n="103" break="no"/>catorum post baptisinnm proprium esse
+          <lb ed="#V" n="104"/>poenitentiae effectum: nam veluti per
+          ba<lb ed="#V" n="105" break="no"/>ptismatis vndam diuina gratia peccatum
+          <lb ed="#V" n="106"/>originale dimittit, ita &amp; per poenitentiam
+          <lb ed="#V" n="107"/>subsequentia mortalia. Tametsi differant,
+          <lb ed="#V" n="108"/>quod super factum. fontem, vt supra
+          di<lb ed="#V" n="109" break="no"/>ctum est, plenissima fit culpae &amp; poenae
+          <lb ed="#V" n="110"/>indulgentia, per poenitentiam vero non
+          <lb ed="#V" n="111"/>iter, led vsu saepe venit, vt remissa culpa
+          <lb ed="#V" n="112"/>reatus poenae relinquatur per
+          satisfacto<lb ed="#V" n="113" break="no"/>rios poenitentiae fructus expurgandae. Nam
+          <lb ed="#V" n="114"/>Vt 2. Reg. historia refert, postquam
+          Da<lb ed="#V" n="115" break="no"/>uidi suam confitentt culpam remissa est,
+          <pb ed="#V" n="270-v"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>poenss orbitate filij luit. Vt enim Dei
+          <lb ed="#V" n="2"/>clementia est supplicibus condonare
+          ve<lb ed="#V" n="3" break="no"/>niam, sic &amp; eius iustitia castigare delicta,
+          <lb ed="#V" n="4"/>vel in inferno, si non sit deleta culpa, vel
+          <lb ed="#V" n="5"/>in purgatorio, si hic plenaria non fiat
+          <lb ed="#V" n="6"/>satisfactio.
+          <lb ed="#V" n="7"/>3. Atqui cum originalium, aut
+          morta<lb ed="#V" n="8" break="no"/>lium remissio fieri nisi per id non possit,
+          <lb ed="#V" n="9"/>quod homo in gratiam Dei recipiatur,
+          <lb ed="#V" n="10"/>nequaquam vnum absque reliquis, si
+          plu<lb ed="#V" n="11" break="no"/>ra sint simul abstergi potest. Vnde
+          au<lb ed="#V" n="12" break="no"/>tor libri de poenitentia, Quaedam inquit
+          <lb ed="#V" n="13"/>impietas infidelitatis est, ab illo, qui
+          iu<lb ed="#V" n="14" break="no"/>stus &amp; iustitia est, dimidiam sperare
+          ve<lb ed="#V" n="15" break="no"/>niam. Repugnaret enim praeterea
+          im<lb ed="#V" n="16" break="no"/>mensae eius misericordiae, cuius, vt est in
+          <lb ed="#V" n="17"/>2. Deut. perfecta sunt opera.
+          <lb ed="#V" n="18"/>4.
+        </p>
+        <p xml:id="ddsliv-a34ihm-d1e242">
+          <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Remissionis autem venialium alia est
+          <lb ed="#V" n="20"/>ratio. Nam cum non sint diuinae gratiae
+          <lb ed="#V" n="21"/>repugnantia, vt committi possunt salua
+          <lb ed="#V" n="22"/>gratia &amp; amicitia Dei: ita &amp; remitti
+          abs<lb ed="#V" n="23" break="no"/>que houae gratiae infusiones: non tamen
+          <lb ed="#V" n="24"/>absque gratiae &amp; charitatis vsu &amp; actu,
+          <lb ed="#V" n="25"/>qui poenitentia sit, licet non formalis &amp;
+          <lb ed="#V" n="26"/>actualis, saltem virtualis. De qua Augus.
+          <lb ed="#V" n="27"/>in libr. de poenitentia, est, inquit, quaedam
+          <lb ed="#V" n="28"/>poenitentia, quae quotidie agitur in
+          eccle<lb ed="#V" n="29" break="no"/>sia pro leuioribus culpis: nam in multis
+          <lb ed="#V" n="30"/>offendimus omnes. Quapropter
+          persi<lb ed="#V" n="31" break="no"/>stenti in peccato mortali nullum po-est
+          <lb ed="#V" n="32"/>veniale remitti. Asserere nanque vllum
+          <lb ed="#V" n="33"/>peccati genus absque gratia Christi, eius
+          <lb ed="#V" n="34"/>que virtute passionis, deleri posse, impium
+          <lb ed="#V" n="35"/>est, cum eum solum, vt ait ad Rom. Pau.
+          <lb ed="#V" n="36"/>proposuerit Deus propitiatorem per
+          fi<lb ed="#V" n="37" break="no"/>dem in sanguine ipsius. Et Ioannes in
+          pri<lb ed="#V" n="38" break="no"/>ma canonica. Ipse est propitiatio pro
+          pec<lb ed="#V" n="39" break="no"/>catis nostris &amp; totius mundi.
+          Pos<lb ed="#V" n="40" break="no"/>sunt praeterea per
+          aspersio<lb ed="#V" n="41" break="no"/>nem lustralis aquae,
+          alia<lb ed="#V" n="42" break="no"/>que id genus
+          sacra<lb ed="#V" n="43" break="no"/>mentalia, quae
+          <lb ed="#V" n="44"/>virtute
+          cla<lb ed="#V" n="45" break="no"/>uium ad
+          <lb ed="#V" n="46"/>id
+          <lb ed="#V" n="47"/>muneris ecclesia instituit,
+          <lb ed="#V" n="48"/>aboleri.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>

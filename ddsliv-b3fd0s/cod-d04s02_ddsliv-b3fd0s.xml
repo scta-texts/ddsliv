@@ -1,0 +1,2458 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 45, Quaestio 1</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 45, Quaestio 1</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s02">Venice, 1570, v. 2</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="188-r"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-b3fd0s"><!-- l4d45q1 -->
+        <head xml:id="ddsliv-b3fd0s-Hd1e101">Quaestio 1</head>
+        <head xml:id="ddsliv-b3fd0s-Hd1e103" type="question-title">De receptaculis animarum post mortem</head>
+        <p xml:id="ddsliv-b3fd0s-d1e106">
+          <lb ed="#V" n="76"/>DE RECEPTACVLIS
+          <lb ed="#V" n="77"/>animarum post
+          mor<lb ed="#V" n="78" break="no"/>tem.
+          <lb ed="#V" n="79"/>DISTINCTIO. XLV.
+          <lb ed="#V" n="80"/>QVAESTIO. I.
+        </p>
+        <div xml:id="ddsliv-b3fd0s-Dd1e119">
+          <head xml:id="ddsliv-b3fd0s-Hd1e121">Articulus 1</head>
+          <head xml:id="ddsliv-b3fd0s-Hd1e123" type="question-title">Utrum animabus post mortem receptacula sint assignanda</head>
+          <p xml:id="ddsliv-b3fd0s-d1e126">
+            <lb ed="#V" n="81"/>ARTICVLVSI.
+            <lb ed="#V" n="82"/>Vtrum animabus post mortem
+            recepta<lb ed="#V" n="83" break="no"/>cula sint arsignanda.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e135">
+            <lb ed="#V" n="84"/><milestone ed="#V" unit="p" rend="initial"/> D plenam resurrectionis
+            cor<lb ed="#V" n="85" break="no"/>porum notitiam nosse
+            opor<lb ed="#V" n="86" break="no"/>tet de receptaculis animam,
+            <lb ed="#V" n="87"/>tum quod inde in iudicium
+            <lb ed="#V" n="88"/>euocandae sunt, tum quod
+            eo<lb ed="#V" n="89" break="no"/>dem post latam sententiam
+            <lb ed="#V" n="90"/>sunt cum suis corporibus
+            re<lb ed="#V" n="91" break="no"/>mittendae. Et ideo ante tudicii speculationem
+            <lb ed="#V" n="92"/>operaepretium fuit dej eiusmodi receptaculis
+            <lb ed="#V" n="93"/>sermonem praemittere. At quoniam &amp; illi,
+            <lb ed="#V" n="94"/>qui in purgatorio detinentur, nostris egent
+            <lb ed="#V" n="95"/>suffraguis, &amp; qui in caelo existunt sancti suis
+            <lb ed="#V" n="96"/>nobis orationibus suffragantur, tres
+            quae<lb ed="#V" n="97" break="no"/>stiones praesens distinctio postulat: nempe, de
+            <lb ed="#V" n="98"/>receptaculis omnium, de sufiragiis pro illis q
+            <lb ed="#V" n="99"/>purgantur, &amp; de orationibus tam quas sancti
+            <lb ed="#V" n="100"/>pro nobis fundunt, quam quas nos ad
+            illo<pb ed="#V" n="188-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>dirigimus. Primus igitur articulus est' utrum
+            <lb ed="#V" n="2"/>receptacula sint animabus post mortem as
+            si<lb ed="#V" n="3" break="no"/>guanda. Et arguitur a parte negatiua. Boetius
+            <lb ed="#V" n="4"/>is lib. de hebdomadib. communis, inquit,
+            ani<lb ed="#V" n="5" break="no"/>mi conceptio est apud sapientes, incorporalia
+            <lb ed="#V" n="6"/>in loco non esse: cui August. 12. super Gene. ad
+            <lb ed="#V" n="7"/>Literam cap. 32 uerbis illis concinit, ubi
+            inter<lb ed="#V" n="8" break="no"/>rogans, quo terantur animae corporibus
+            exu<lb ed="#V" n="9" break="no"/>tae. Cito, inquit, responderim, ad corporalia
+            <lb ed="#V" n="10"/>loca eas uel non ferri nisi cum aliquo
+            corpo<lb ed="#V" n="11" break="no"/>re, uel non loca iter ferri: subdit autem
+            illi<lb ed="#V" n="12" break="no"/>co, animam non esse corpoream sed
+            spiritua<lb ed="#V" n="13" break="no"/>lem: ergo ad lotum corporeum non fertur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e206">
+            <lb ed="#V" n="14"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur. Si animae separatae
+            corpo<lb ed="#V" n="15" break="no"/>reis locis deputarentur, id esset propter
+            apti<lb ed="#V" n="16" break="no"/>tudinem &amp; coactionem ad illum locum: sed
+            a<lb ed="#V" n="17" break="no"/>nimaous, cum sint spiritus, nihil cum locis
+            cor<lb ed="#V" n="18" break="no"/>poreis conuenit: ergomnullis locis recipiuntur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e221">
+            <lb ed="#V" n="19"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Si locis aliquibus ad seriberentur, id
+            <lb ed="#V" n="20"/>praesertim ratione aut praemii esset aut
+            suppli<lb ed="#V" n="21" break="no"/>cii, quo frui illic debent aut plecti: antmae
+            ue<lb ed="#V" n="22" break="no"/>ro separatae a locis corporeis nihil uel
+            reci<lb ed="#V" n="23" break="no"/>piunt uel patiuntur: ergo super flua
+            esufmodi<lb ed="#V" n="24" break="no"/>funt receptacula.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e238">
+            <lb ed="#V" n="25"/><milestone ed="#V" unit="p" rend="indent"/> In contrarium est illud. 2 Co. is. Si terrena
+            <lb ed="#V" n="26"/>nostra habitatio dissoluatur, domum habemus
+            <lb ed="#V" n="27"/>non manu factam conseruatam in caelis: ergo
+            <lb ed="#V" n="28"/>dissoluta animae camnisque compagine, iustorum
+            <lb ed="#V" n="29"/>animae, qualis erat Paulus, in caelum rec
+            piun<lb ed="#V" n="30" break="no"/>tur, &amp; eadem ratione iniquorum animae
+            detru<lb ed="#V" n="31" break="no"/>duntur in internum.
+            <lb ed="#V" n="32"/>Ad quaestionem, quae digna est stitu, tribus
+            <lb ed="#V" n="33"/>conclusionibus respondetur. Primo autem
+            cir<lb ed="#V" n="34" break="no"/>ca nominis significatum notandum, quod cum
+            du<lb ed="#V" n="35" break="no"/>plex sit animarum status, unus in hoc seculo mi
+            <lb ed="#V" n="36"/>litandi, nempe merendi &amp; demerendi, &amp; alter
+            <lb ed="#V" n="37"/>in futuro retributionem suscipiendi, triumphi
+            <lb ed="#V" n="38"/>aut suppticli, seculum hoe non dicitur
+            recepta<lb ed="#V" n="39" break="no"/>culum, quia non recipiuntur in eo animae nisi
+            <lb ed="#V" n="40"/>in corporibus per-creationem, sed loca illa,
+            qui<lb ed="#V" n="41" break="no"/>bus exutae corporibus excipiuntur, dicuntur
+            <lb ed="#V" n="42"/>earum receptacula.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e281">
+            Quare recept aculum non est
+            <lb ed="#V" n="43"/>ad merendum, sed ad recipiendum
+            retributio<lb ed="#V" n="44" break="no"/>nem pro praectritis n eritis. Enimuero quamuis
+            <lb ed="#V" n="45"/>spirituales substantiae secundum saum esse a
+            <lb ed="#V" n="46"/>corpore non pendeant, sed absque illo
+            subsi<lb ed="#V" n="47" break="no"/>stere possint, nihilominus, ut Augustinus 3. de trinit.
+            <lb ed="#V" n="48"/>&amp; Grego. 4. dialogo. au ores sunt, corporalia
+            <lb ed="#V" n="49"/>Deus per spiritualia gubernat: &amp; ideo
+            substan<lb ed="#V" n="50" break="no"/>tiae spirituales per conuenientiam quandam &amp;
+            <lb ed="#V" n="51"/>congruentiam ad corpora adaptantur, atque
+            <lb ed="#V" n="52"/>adeo praestantiores ad sublimiora,
+            quemadmo<lb ed="#V" n="53" break="no"/>dum Philosophi secundum ordinem mobilium
+            <lb ed="#V" n="54"/>orbium substantias illis spirituales
+            accommo<lb ed="#V" n="55" break="no"/>darunt. Hac ergo ratione quamuis animae
+            cor<lb ed="#V" n="56" break="no"/>poribus nudatae non deputentur corporeis
+            lo<lb ed="#V" n="57" break="no"/>cis, tanq eorum formae aut motrices.
+            adaptan<lb ed="#V" n="58" break="no"/>tur tamen eis secundum suorum meritorum
+            di<lb ed="#V" n="59" break="no"/>gnitatem eo modo, quo plus Deo fuel
+            propin<lb ed="#V" n="60" break="no"/>quiores sint uel elongatiores. Quapropter qua
+            <lb ed="#V" n="61"/>litate illorum locorum uel oblect antur, ut
+            foe<lb ed="#V" n="62" break="no"/>lices animae nobilitate, sublimitate &amp;
+            splendo<lb ed="#V" n="63" break="no"/>re coeli: &amp; infoelices uilitate abiectione &amp; tene
+            <lb ed="#V" n="64"/>brolitate. Si igitur prima conclusio. Quinque
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>ab orbe condito fuerunt animarum
+            receptacu<lb ed="#V" n="66" break="no"/>la: scilicet, caelum empyreum, infernus,
+            purga<lb ed="#V" n="67" break="no"/>torium, limbus puerorum, &amp; limbus patrum.
+            <lb ed="#V" n="68"/>Enimuero si finem, quo Deus, dun angelos
+            ho<lb ed="#V" n="69" break="no"/>mines q. condidit, propositum suum retulit, com
+            <lb ed="#V" n="70"/>templemur, non nisi unicum omnium rect
+            pta<lb ed="#V" n="71" break="no"/>culum cunctis proposuit, nempe, caelum: num has
+            <lb ed="#V" n="72"/>duas creaturas eo fine condidit, ut suam ipsius
+            <lb ed="#V" n="73"/>toelicitatem eis in coelo impertiret, sed tamen
+            <lb ed="#V" n="74"/>per occasionem si forte a sua lege &amp;
+            uolunta<lb ed="#V" n="75" break="no"/>te deuiarent, infernum praeparauit, quo suos
+            <lb ed="#V" n="76"/>inimicos obtruderet. Et quoniam angelus
+            pri<lb ed="#V" n="77" break="no"/>mus fuit transgressor, ait Christus Matth. 25.
+            <lb ed="#V" n="78"/>Ignem aeternum ab initio mundi paratum esse
+            <lb ed="#V" n="79"/>diabolo &amp; angelis eius. Praeterquam quod
+            ange<lb ed="#V" n="80" break="no"/>lis reprobis, ut alias diximus, quos suorum et
+            <lb ed="#V" n="81"/>ratorum poenitere non potest, insernus
+            desti<lb ed="#V" n="82" break="no"/>natus est. Homihes nanque etiam peccatores p
+            <lb ed="#V" n="83"/>poenitentiam illum cauere possunt. Duo ergo
+            <lb ed="#V" n="84"/>haec sunt extrema recptacula, alterum summa
+            <lb ed="#V" n="85"/>foelicitate, alterum uero summa miseria
+            ple<lb ed="#V" n="86" break="no"/>num. Peccatum uero primorum parentum triae
+            <lb ed="#V" n="87"/>nobis ostendit alia receptacula media.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e383">
+            Nam cum
+            <lb ed="#V" n="88"/>post illam praeuaricationem cuncti mortales
+            <lb ed="#V" n="89"/>cum labe originali nascantur, neque ulli
+            un<lb ed="#V" n="90" break="no"/>quau, nisi per fidem Christi, patuerit salus,
+            ne<lb ed="#V" n="91" break="no"/>cesse est, ut paruulis, quibus citra usum
+            ratio<lb ed="#V" n="92" break="no"/>nis antequam eis eadem fides tuerit applicita,
+            <lb ed="#V" n="93"/>ab hac luce decedunt, neque in consortium
+            fi<lb ed="#V" n="94" break="no"/>Iiorum Dei admittantur, neque uero, cum nul
+            <lb ed="#V" n="95"/>Ium actuale crimen commiserint, inter
+            sum<lb ed="#V" n="96" break="no"/>mos eius inimicos prorsus deputentur,
+            decre<lb ed="#V" n="97" break="no"/>tus fuit limbus, ubi sic a regno exulent,
+            diui<lb ed="#V" n="98" break="no"/>noque conspectu priuentur, ut tamen
+            igneos<lb ed="#V" n="99" break="no"/>interni cruciatus non sentiant. Rursus quia
+            in<lb ed="#V" n="100" break="no"/>gressus caeli nemini conceditur, nisi eo sit
+            ni<lb ed="#V" n="101" break="no"/>tore: quem in baptismo suscepit, aut olim in
+            <lb ed="#V" n="102"/>dreuncisione, aut simili in iure naturae, ut
+            sci<lb ed="#V" n="103" break="no"/>licet sit quemadmodum ad Ephes-tait Paul, non
+            <lb ed="#V" n="104"/>habens maculam neque rugam: scilicet, neque
+            <lb ed="#V" n="105"/>lethalem maculam, neque uero uenialem aut
+            <lb ed="#V" n="106"/>ullius reatum poenae, fit ut non solum inimici
+            <lb ed="#V" n="107"/>Dei ab introitu caeli prorsus excludantur: uerum
+            <lb ed="#V" n="108"/>&amp; amici dum perpurgantur, remorentur,
+            qui<lb ed="#V" n="109" break="no"/>bus ideo purgatorius locus assignatus est.
+            Tan<lb ed="#V" n="110" break="no"/>dem cum ante peract am per Christum redemptio.
+            <lb ed="#V" n="111"/>nem nemini apertu esse potuerit caelum, ad hibi
+            <lb ed="#V" n="112"/>tum est receptaculum quintum, quo patres tam
+            <lb ed="#V" n="113"/>legis naturae quam lcriptae in amicitia Dei hac
+            <lb ed="#V" n="114"/>uita defuncti, postquam purgati essent, quasi in
+            <lb ed="#V" n="115"/>deposito recipientur, qui quidem locus &amp;
+            lim<lb ed="#V" n="116" break="no"/>bus patrum &amp; sinus Abrahae, ut illico
+            expli<lb ed="#V" n="117" break="no"/>cabitur, appellatus est.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e451">
+            Vnde Augustinus
+            su<lb ed="#V" n="118" break="no"/>per loannem tracta-49. Omnes animɇ cum de
+            <lb ed="#V" n="119"/>hoc seculo exierint, diuersas habent
+            receptio<lb ed="#V" n="120" break="no"/>nes: bonae habent gaudium, malae uero
+            tot<lb ed="#V" n="121" break="no"/>menta. Sed cum facta fuerit resurrectio, &amp;
+            <lb ed="#V" n="122"/>bonorum gaudium amplius erit, &amp;
+            malo<lb ed="#V" n="123" break="no"/>rum tormenta grauiora, quando cum
+            corpo<lb ed="#V" n="124" break="no"/>ribus torquebuntur. Igitur ante Christi
+            mor<lb ed="#V" n="125" break="no"/>tem quatuor tantum fuerunt recept acula, quia
+            <lb ed="#V" n="126"/>in cxlo nemo recipiebatur. Post eandem ue.
+            <lb ed="#V" n="127"/>ro passionem limbus patrum uacuus mansit,
+            <lb ed="#V" n="128"/>quoniam animae inde in caelum translatae sunt.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e477">
+            <pb ed="#V" n="189-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>Quare nec modo sunt nisi quatuor, siquidem
+            <lb ed="#V" n="2"/>pro illum limbo substitutum est caelum. Sed
+            tan<lb ed="#V" n="3" break="no"/>dem post diem tiudicii purgatorium quoque
+            <lb ed="#V" n="4"/>euacuabitur, quapropter non erunt deinceps
+            <lb ed="#V" n="5"/>nisiltria, eadema, necessaria receptacula,
+            nem<lb ed="#V" n="6" break="no"/>pr, caelum, infernus, &amp; puer orn limbus, uel qui
+            <lb ed="#V" n="7"/>cunque fuerit locus, in quo recipientur distin.
+            <lb ed="#V" n="8"/>48. dicemus. Ex sit quo nec purgatorin esse nec
+            <lb ed="#V" n="9"/>Iimbum patrum fuisse humanorum corporum
+            <lb ed="#V" n="10"/>receptaculum.
+            <lb ed="#V" n="11"/>Quod ergo numerus hic receptaculorum tum
+            <lb ed="#V" n="12"/>necessarius, tum etiam sufficiens sit, hac
+            ratio<lb ed="#V" n="13" break="no"/>ne colligitur. Antma, ut dictum est, in hoc se
+            <lb ed="#V" n="14"/>culo in statu est merendi &amp; demerendi, corpus
+            <lb ed="#V" n="15"/>uero egressa eo est loco excipienda, quem in
+            <lb ed="#V" n="16"/>corpore commeruit, igitur vel merita est
+            per<lb ed="#V" n="17" break="no"/>petuur pramium, quod est haereditas regni
+            <lb ed="#V" n="18"/>caelestis, aut perpetuum exilium ab eodem
+            re<lb ed="#V" n="19" break="no"/>gni coelestis, aut perpetuum exiltum ab eodem
+            <lb ed="#V" n="20"/>regno, si praemium, tunc uel aliquod habet
+            im<lb ed="#V" n="21" break="no"/>pedimentum, quo ab eius ingressu retardetur, aut
+            <lb ed="#V" n="22"/>aullum, si nullum, destinatum ei receptaculum
+            <lb ed="#V" n="23"/>est caelestis paradilus, si autem quodpiam
+            ha<lb ed="#V" n="24" break="no"/>bet obstaculum, aut est ratione personae
+            pro<lb ed="#V" n="25" break="no"/>pter ueniale, aut mortalium reliquias, &amp; tunc
+            <lb ed="#V" n="26"/>eius receptaculum est purgatorium, aut
+            ra<lb ed="#V" n="27" break="no"/>tione naturae, quia non erat redempta, &amp; ideo
+            <lb ed="#V" n="28"/>olim adhibebatur limbue patrum. Si uero
+            ani<lb ed="#V" n="29" break="no"/>ma est in exilium relegata, tunc aut propter
+            <lb ed="#V" n="30"/>mortale crimen, &amp; propter hoc obtruditur in
+            <lb ed="#V" n="31"/>infernum, aut propter originalem labem, &amp; tunc
+            <lb ed="#V" n="32"/>recipitur in limbum puerorum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e554">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Quod si contra arguas. Receptacula non sunt
+            <lb ed="#V" n="34"/>nisi ratione meritorum praecedentium
+            praepa<lb ed="#V" n="35" break="no"/>rata, non sunt autem nisi duo meritorum
+            ge<lb ed="#V" n="36" break="no"/>nera, scilicet, bonum &amp; malum, &amp; non est nisi
+            <lb ed="#V" n="37"/>vnum receptaculum pro bonis, ergo non
+            de<lb ed="#V" n="38" break="no"/>bet esse nisi alterum pro malis Item. Non sunt
+            <lb ed="#V" n="39"/>nisi tria peccatorum genera, originale,
+            morta<lb ed="#V" n="40" break="no"/>Ie, &amp; veniale, ergo'non debent esse nisi tria
+            rece<lb ed="#V" n="41" break="no"/>ptacula.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e577">
+            Ad primum respondetur, quod cum
+            bo<lb ed="#V" n="42" break="no"/>num, ut Dionysius. 4. cap. de diuinis nominibus
+            <lb ed="#V" n="43"/>&amp; Philosophus autores sunt, non nisi uno
+            mo<lb ed="#V" n="44" break="no"/>do contingat, malum uero multifarie, nihil
+            mi<lb ed="#V" n="45" break="no"/>rum si pro bonis vnum sit tandem finale
+            rece<lb ed="#V" n="46" break="no"/>ptaculum, pro exulibus uero sint plura. Ad
+            se<lb ed="#V" n="47" break="no"/>cundum respondetur, quod quia originali culpa
+            <lb ed="#V" n="48"/>potest teneri aliquis uel ratione naturae, quia
+            <lb ed="#V" n="49"/>non fuit redempta, assignantur illi duo limbi.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e597">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Sed alia in contrarium extremum
+            obiiciun<lb ed="#V" n="51" break="no"/>tur, argumenta, solicet, quod plura esse debeant
+            <lb ed="#V" n="52"/>recept acula. Primum quod si contingeret
+            quem<lb ed="#V" n="53" break="no"/>piam cum solo origmali &amp; ueniali peccato de
+            <lb ed="#V" n="54"/>cedere, uidetur illius anima in nullo istorum
+            re<lb ed="#V" n="55" break="no"/>cipienda, quia in purgatorium nullus recipitur
+            <lb ed="#V" n="56"/>nisi qui inde euolaturus sit in coelum, &amp; in
+            infer<lb ed="#V" n="57" break="no"/>num, nisi propter peccatum mortale, neque in
+            <lb ed="#V" n="58"/>Iimbum puerorum nisi ob solum originale.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e620">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> secundo. Quia multi in hoc aere puniuntur
+            <lb ed="#V" n="60"/>tam damnati quam qui purgantut, vt ex
+            Gre<lb ed="#V" n="61" break="no"/>gorio. 4. libr. dialogo, colligitur, quare iste aer
+            <lb ed="#V" n="62"/>debet poni aliud recept aculum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e632">
+            <lb ed="#V" n="63"/><milestone ed="#V" unit="p" rend="indent"/> Tertio. Sicut nonnulli in gratia decedentes
+            <lb ed="#V" n="64"/>quibusdam sordescunt aut uenialibus aut
+            mor<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>talium reatibus, ita decedentes in peccato met
+            <lb ed="#V" n="66"/>rali solent complura bona opera h'nc secum
+            <lb ed="#V" n="67"/>ferre, quae in hoc seculo praestiterunt, ergo
+            si<lb ed="#V" n="68" break="no"/>cut detignatum est purgatorium, ubi priores
+            <lb ed="#V" n="69"/>purgentur, signandum est aliud receptacu lum
+            <lb ed="#V" n="70"/>vbi posteriores praemium suorum operum
+            reci<lb ed="#V" n="71" break="no"/>piant, ut suam illud obtineat axioma
+            uerita<lb ed="#V" n="72" break="no"/>tem. Nullum est malum, quod non punietur,
+            <lb ed="#V" n="73"/>neque bonum, quod non praemietur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e661">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Tandem. Sicut ante orbem redemptum
+            pa<lb ed="#V" n="75" break="no"/>tres a plena fuitione cohibebantur, ita &amp;
+            mo<lb ed="#V" n="76" break="no"/>do animae a fruitione gloriae corporum,
+            er<lb ed="#V" n="77" break="no"/>go sicut tunc consignatus illis erat limbus, ita
+            <lb ed="#V" n="78"/>&amp; nunc debet aliud receptaculum animabus ad
+            <lb ed="#V" n="79"/>scribi, ubi sint antequam recipiant corpora.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e679">
+            <lb ed="#V" n="80"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum au-em respondetur, impolsibi:
+            <lb ed="#V" n="81"/>Ie esse aliquem in originali cum solo ueniali vi,
+            <lb ed="#V" n="82"/>uere, quia primum peccatum peruenientis ad
+            ra<lb ed="#V" n="83" break="no"/>tionis usuram non potest esse nisi mortale, si
+            ho<lb ed="#V" n="84" break="no"/>mo non se conuertat, ut D. Thomas autor est.
+            <lb ed="#V" n="85"/>Sed illo tamen admisso euentu respondetur
+            re<lb ed="#V" n="86" break="no"/>ceptaculum illius animae esse infernum,
+            quo<lb ed="#V" n="87" break="no"/>niam si uenialis culpa in ingressu purgatorii,
+            <lb ed="#V" n="88"/>deletur, &amp; poena tam uenialis quam mortali deli
+            <lb ed="#V" n="89"/>ci illic persoluitur, id accidit propter gratiam
+            <lb ed="#V" n="90"/>in qua homo decedit, quoniam nisi culpa prius
+            <lb ed="#V" n="91"/>per gratia fuerit remissa, non potest poena
+            per<lb ed="#V" n="92" break="no"/>folu. Quare qui cum originali &amp; ueniali
+            decede<lb ed="#V" n="93" break="no"/>ret, perpetuo in inferno pro illa culpa ueniali
+            <lb ed="#V" n="94"/>puniretur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e715">
+            Ad secundum respondetur, quod etsi
+            <lb ed="#V" n="95"/>nonnunquam, ut loco citato ait Gregorius animae
+            <lb ed="#V" n="96"/>separatae in hoc nostro habitationis loco
+            pu<lb ed="#V" n="97" break="no"/>niantur, hoc non est, quia iste sit locus lege
+            com<lb ed="#V" n="98" break="no"/>muni destinati ad supplicium, sed hoc fit uel
+            <lb ed="#V" n="99"/>propter nostram instructionem, ut earum cruciatus
+            <lb ed="#V" n="100"/>uidentes a delictis abstineamus, uel propter
+            suf<lb ed="#V" n="101" break="no"/>fragia, quae a nobis exposcunt. Et ideo non est
+            <lb ed="#V" n="102"/>hic noster aer inter receptacula computandus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e735">
+            <lb ed="#V" n="103"/><milestone ed="#V" unit="p" rend="indent"/> Ad tertium respondetur qui summum bonum
+            <lb ed="#V" n="104"/>absque missione alicuius mali esse potest, ut
+            <lb ed="#V" n="105"/>Deus, &amp; ideo qui in cius consortium admitte
+            <lb ed="#V" n="106"/>di sunt, nihil debent mali admistum habere,
+            <lb ed="#V" n="107"/>quare conditus est purgandi locus. Malum autem
+            <lb ed="#V" n="108"/>non potest tantum esse, quin habeat
+            fundamen<lb ed="#V" n="109" break="no"/>tum in buno, saltem naturae, in illis ergo, qui
+            <lb ed="#V" n="110"/>in delicto decedunt mortali, si consideretur
+            tan<lb ed="#V" n="111" break="no"/>tum bonum naturae, nihil eis supra naturam
+            debe<lb ed="#V" n="112" break="no"/>tur, sed seruantur in suis naturalibus. [Si uero
+            con<lb ed="#V" n="113" break="no"/>siderentur opera bona, quae per Dei gratiam
+            <lb ed="#V" n="114"/>fecerunt, quia tota ratio boni in eius, ex
+            specia<lb ed="#V" n="115" break="no"/>li auxilio Dei &amp; diuina! acceptatione inerat,
+            <lb ed="#V" n="116"/>ius per peccatum amiserunt, ut eorum
+            retributio<lb ed="#V" n="117" break="no"/>nem reciperent, ob idque tam opera illa quam mo
+            <lb ed="#V" n="118"/>talia ex obiecto bona, qnae in peccato
+            exhi<lb ed="#V" n="119" break="no"/>buerunt, nulla sunt digna remuneratione apud
+            <lb ed="#V" n="120"/>Deum, quae proprie d'cuntur retributio. Sed
+            ni<lb ed="#V" n="121" break="no"/>hilominus propter illa minus habebunt in
+            poe<lb ed="#V" n="122" break="no"/>nis &amp; mitius patientur. Non quod poenarum, quas
+            <lb ed="#V" n="123"/>meruerunt, quidpiam eis remittatur, nam
+            secun<lb ed="#V" n="124" break="no"/>dum mensuram delicti erit &amp; plagarum
+            mo<lb ed="#V" n="125" break="no"/>dus, aut quod vermis conscientiae remittatur, nam
+            <lb ed="#V" n="126"/>&amp; hoc ad poenam attinet, ut dist. 19. q. 1. ar. 5.
+            <lb ed="#V" n="127"/>explicuimus. Sed que, vt illic dicebamus, per eius
+            <lb ed="#V" n="128"/>modi opera impediuntur in hac uita plura ma
+            <pb ed="#V" n="189-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>ioraque delicta, &amp; fit ad bonum frequenter
+            con<lb ed="#V" n="2" break="no"/>suetudo, nam dum quis bene agit, non agit
+            per<lb ed="#V" n="3" break="no"/>peram. Et per opera in peccato mortali
+            exhibi<lb ed="#V" n="4" break="no"/>ta possunt impleri mandata quantum ad
+            sub<lb ed="#V" n="5" break="no"/>stantiam, ut euitetur nouum peccatum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e810">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Ad postremum denique negatur,
+            similitudi<lb ed="#V" n="7" break="no"/>nem consistere, nam gloria animae est
+            estentia<lb ed="#V" n="8" break="no"/>lis, &amp; ideo patres, dum illa potiri non poterant,
+            <lb ed="#V" n="9"/>deponebantur in limbo. Gloria uero corporum
+            <lb ed="#V" n="10"/>est animabus accidentiaria, &amp; ideo propter
+            eo<lb ed="#V" n="11" break="no"/>rum defectum non debent animae detineri, quo
+            <lb ed="#V" n="12"/>minus in coelum euolent, ut art. 3. dicturi sumus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e829">
+            <lb ed="#V" n="13"/><milestone ed="#V" unit="p" rend="indent"/> Post haec ergo operaepretium est loca
+            rima<lb ed="#V" n="14" break="no"/>ri, quibus haec sunt receptacula. Igitur quo a
+            <lb ed="#V" n="15"/>supremo exordiamur, subiungitur, secunda
+            con<lb ed="#V" n="16" break="no"/>clusio. Receptaculum foelicium animarum, in
+            <lb ed="#V" n="17"/>quibus nihil extat purgandum, est coelum.
+            Con<lb ed="#V" n="18" break="no"/>clusio haec assertio est catholicae fidei, quam
+            <lb ed="#V" n="19"/>negare esset haereticum. Probatur non solum
+            <lb ed="#V" n="20"/>loco citato Pauli. 2. ad Corinthios 5. quo
+            asse<lb ed="#V" n="21" break="no"/>rit, demum aeternam nobis in coelo edificatam
+            <lb ed="#V" n="22"/>uerum &amp; ex illo Matthaei. 5. Merces uestra
+            co<lb ed="#V" n="23" break="no"/>piosa est in coelo. Et Matth. 16. Tibi dabo.
+            <lb ed="#V" n="24"/>dlaues regni caelorum. Et Ioan. 14. ait Christus.
+            <lb ed="#V" n="25"/>In domo patri mei mansiones multae sunt.
+            <lb ed="#V" n="26"/>Vnde subdit. Ego uado parare uobis locum,
+            <lb ed="#V" n="27"/>&amp; loquebatur de coelo, quo erat ascensurus. Et
+            <lb ed="#V" n="28"/>ad Colossenses. 1. ait Paulus Cupio dissolui, &amp;
+            es<lb ed="#V" n="29" break="no"/>se cum Christo. Vnde. 4. dialogos. Gregor.
+            in<lb ed="#V" n="30" break="no"/>tert, quod cum Christus sit in coelo,
+            pronculdu<lb ed="#V" n="31" break="no"/>bio &amp; Paulus cum caeteris sanctorum animis
+            <lb ed="#V" n="32"/>est ibidem, quem quidem librum integrum
+            exem<lb ed="#V" n="33" break="no"/>plis referunt animarum defunctorum, quae de
+            <lb ed="#V" n="34"/>corporibus exeuntes in caelum euolarunt, uel
+            <lb ed="#V" n="35"/>etiam ab angelis sunt deportate. De hac ergo
+            <lb ed="#V" n="36"/>ueritate ambigere nefas est.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e885">
+            At uero de caelo
+            il<lb ed="#V" n="37" break="no"/>lo, quod sedes est beatorum, non est per
+            catholi<lb ed="#V" n="38" break="no"/>cam ueritatem constitutum, led tamen
+            cre<lb ed="#V" n="39" break="no"/>dendum est cum patribus uniuersis, esse coelum
+            <lb ed="#V" n="40"/>empyreun, nempe, decimum, omniumque
+            su<lb ed="#V" n="41" break="no"/>ptem um. Sunt enim, ut ab inferioribus
+            inchoe<lb ed="#V" n="42" break="no"/>mus, septem planetarum, orbes, super quibus
+            <lb ed="#V" n="43"/>eminet octaua sphera, puta, firmamentum, a.
+            <lb ed="#V" n="44"/>stris consitum &amp; splendidum, cui superpositum
+            <lb ed="#V" n="45"/>est aqueun, quod ideo cystallinum appellant.
+            <lb ed="#V" n="46"/>Legitur enim Genes. ¡. Fiat firmament um in
+            <lb ed="#V" n="47"/>medio aquarum, &amp; diuidat aquas ab aquis,
+            di<lb ed="#V" n="48" break="no"/>uisit que aquas, quae erant sub firmamento, ab
+            <lb ed="#V" n="49"/>his, que erant super firmamentum. Illudque iam
+            <lb ed="#V" n="50"/>nunc temporis asseritur esse primum mobile,
+            <lb ed="#V" n="51"/>quod tempore Aristotelis firmamento
+            tri<lb ed="#V" n="52" break="no"/>buebatur, quippe quod tunc nona sphera non
+            <lb ed="#V" n="53"/>dum philosophis innotuerat. Atqui cum
+            Ari<lb ed="#V" n="54" break="no"/>stot. &amp; philosophorum reliqui orbes caelestes
+            <lb ed="#V" n="55"/>non nisi de motu perpenderint, neque nisi
+            pro<lb ed="#V" n="56" break="no"/>pter generationes &amp; corruptiones horum
+            in<lb ed="#V" n="57" break="no"/>feriorum eorum necessitatem rimati fuerint,
+            <lb ed="#V" n="58"/>nullum caelum posuerunt immobile, sed
+            pri<lb ed="#V" n="59" break="no"/>mum mobile opinati sunt fuisse supremum. Et
+            <lb ed="#V" n="60"/>ideo ut D. Thom. 1. part. qua stio. 66. artic. 2.
+            <lb ed="#V" n="61"/>ait, caelum empyreum non inueniri positum
+            <lb ed="#V" n="62"/>nisi per aut horitatem Strabonis, Bedae &amp;
+            Basi<lb ed="#V" n="63" break="no"/>lii magni. 2. lib. hexameron, quod utique immo
+            <lb ed="#V" n="64"/>bile &amp; quietissimum atque ab omni motu &amp;
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>Iatione semotissimum adstrunt, ntpe, ut
+            aptit<lb ed="#V" n="66" break="no"/>sima sit beatorum sedes, &amp; requies, altissimae
+            <lb ed="#V" n="67"/>illi contemplationi accommodata, quae ab
+            om<lb ed="#V" n="68" break="no"/>ni motu &amp; mutatione longissime esse debet
+            exom<lb ed="#V" n="69" break="no"/>pta.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e962">
+            Quocirca, ut idem ait Strabo, ubi dictum est.
+            <lb ed="#V" n="70"/>In principio creauit Deus caelum &amp; terram,
+            intel<lb ed="#V" n="71" break="no"/>ligitur non firmamentum, sed celum empyreum,
+            <lb ed="#V" n="72"/>quod ubi primum fabricatum fuit, spiritibus
+            <lb ed="#V" n="73"/>angelicis fuit repletum, ut illa esset inchoatio
+            <lb ed="#V" n="74"/>gloriae, quae postmodum hominum
+            supplemen<lb ed="#V" n="75" break="no"/>to &amp; consortio, amplifitanda erat &amp; perncienda.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e978">
+            <lb ed="#V" n="76"/><milestone ed="#V" unit="p" rend="indent"/> Dicitur ergo caelum empyreum, id est, igneum
+            <lb ed="#V" n="77"/>non quidem ad ardore, sed ab splendore, ut
+            lo<lb ed="#V" n="78" break="no"/>cus sit localis aptissimus. Consistit enim
+            bea<lb ed="#V" n="79" break="no"/>titudo, ut distinct. 49. uidebimus, in illa ocula
+            <lb ed="#V" n="80"/>ri Dei uisione &amp; conspectu, qui summa
+            glo<lb ed="#V" n="81" break="no"/>riae claritate beatos perfundit, amoreque
+            ta<lb ed="#V" n="82" break="no"/>pit, ut immobiles tum contemplatione dei, tum
+            <lb ed="#V" n="83"/>etiam charitate sint ei infixi, ut pace summa
+            <lb ed="#V" n="84"/>&amp; tranquillitate fruantur. Quod si contra
+            v<lb ed="#V" n="85" break="no"/>tramque illius caeli qualitatem arguas. Omne
+            <lb ed="#V" n="86"/>corpus sensibile, ut. 8. Physi. ait Philosophus
+            <lb ed="#V" n="87"/>est mobile, illud autem caelum, si est, sensibile
+            <lb ed="#V" n="88"/>esle oportet, ergo mouetur. Rursum sit lucidum
+            <lb ed="#V" n="89"/>est, cum omnes subtus caelestes oibes sint
+            dia<lb ed="#V" n="90" break="no"/>phani &amp; transparentes, quapropter per
+            me<lb ed="#V" n="91" break="no"/>dios Planetarum orbes astra firmamenti
+            no<lb ed="#V" n="92" break="no"/>bis promicant, sequeretur, quod caelum illud aerem
+            <lb ed="#V" n="93"/>hunc nostrum perpetuo splendore noctu etiam
+            <lb ed="#V" n="94"/>illustraret. Respondetur autem ad primom,
+            axio<lb ed="#V" n="95" break="no"/>ma illud, omne corpus sensibile esse mobile, in
+            <lb ed="#V" n="96"/>de habuisse ortum, quod Philosophi nihil
+            sensibi<lb ed="#V" n="97" break="no"/>Ie nisi per motum cognouerunt, &amp; ideo id, quod
+            <lb ed="#V" n="98"/>non moueretur, cciosum putabant. Neque
+            in<lb ed="#V" n="99" break="no"/>telligentias, nisi tanquam coelorum motrices
+            agno<lb ed="#V" n="100" break="no"/>uerunt. At uero quia in consummatione
+            mun<lb ed="#V" n="101" break="no"/>di, quam ipsi ignorarunt, motus illi caelorum
+            <lb ed="#V" n="102"/>cessabunt, congruit vt ab initio supremum
+            im<lb ed="#V" n="103" break="no"/>mobile crearetur, quod quietis aliorum esset
+            <lb ed="#V" n="104"/>exemplar.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1044">
+            Ad secundum uero respondetur,
+            <lb ed="#V" n="105"/>non esse lucidum per condensat am lucem, quam
+            <lb ed="#V" n="106"/>possit emicandos foras emittere, ut sol, sed per
+            <lb ed="#V" n="107"/>subtilissimam tenuissimamque claritatem
+            glo<lb ed="#V" n="108" break="no"/>riae beatorum simillimam, quem habet imbibitam.
+            <lb ed="#V" n="109"/>Quomodo autem post resurrectionem
+            corpo<lb ed="#V" n="110" break="no"/>ra ipsa glorificata illic existent, dist. 49.
+            uidebi<lb ed="#V" n="111" break="no"/>mus, ubi de dote subtilitatis acturi sumus.
+            <lb ed="#V" n="112"/>Haud enim supro connexum coeli erigentur in
+            <lb ed="#V" n="113"/>vacuo, quia vacuum non est corporum locus,
+            <lb ed="#V" n="114"/>sed intra ipsum coeli solidum, cum quo se per
+            do<lb ed="#V" n="115" break="no"/>tem subtilitatis penetrabunt. Nunc enim interim
+            <lb ed="#V" n="116"/>de solis an: mabus, quae spiritus sunt, agimus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1073">
+            <lb ed="#V" n="117"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio superiori similis. Infernum esse
+            <lb ed="#V" n="118"/>damnatorum carcerem fides catholica docet, quo
+            <lb ed="#V" n="119"/>aute loco sit situs, nondum tanta est certitudine
+            <lb ed="#V" n="120"/>compertum. Prior pars patet, quoniam inferni
+            no<lb ed="#V" n="121" break="no"/>mine damnatorum lotum intelligimus, de quibus
+            <lb ed="#V" n="122"/>&amp; Christus Ioan.. ait Procedent, qui mala
+            fece<lb ed="#V" n="123" break="no"/>runt in resurrectionem iudicii. Et Matth. 21. Ite
+            <lb ed="#V" n="124"/>maledicti in ignem aeternum. Et Matt. 11. Et tu Ca
+            <lb ed="#V" n="125"/>pharnaum nunquit in coelum exaltaberis, usque
+            <lb ed="#V" n="126"/>in infernum descendes? Et Dauid Psalm. 54. de
+            im<lb ed="#V" n="127" break="no"/>piis. Veniet mors super illos, &amp; descendent in
+            <lb ed="#V" n="128"/>infernum uiuentes. Et Lucae. 16. Mortuus est
+            <pb ed="#V" n="190-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>diues, &amp; sepultus est in inferno, ut vna habe
+            <lb ed="#V" n="2"/>lectio. Quod autem locus eius &amp; situs non sit
+            <lb ed="#V" n="3"/>tanta cum certitudine notus, patet tam ex
+            Au<lb ed="#V" n="4" break="no"/>gustino. 20. de ciuit. Dei. capit.:6. quam ex
+            Gre<lb ed="#V" n="5" break="no"/>gor. 4. libr. dialog. capitu. 42. qui id in dubium
+            <lb ed="#V" n="6"/>reuocant. Et Augu. Arbitratur hominem scire
+            <lb ed="#V" n="7"/>neminem nisi forte cui spiritus diuinus
+            osten<lb ed="#V" n="8" break="no"/>dit. Gregorius uero ait, quod de hac re temere
+            <lb ed="#V" n="9"/>desinire non audet. Nonnulli enim, inquit, in
+            <lb ed="#V" n="10"/>quadam terrarum parte infernum esse
+            putaue<lb ed="#V" n="11" break="no"/>runt[ scilicet in superficie cerrae ] nempe in
+            ali<lb ed="#V" n="12" break="no"/>qua horrida ualle aut in tenebroso aere. Alui
+            <lb ed="#V" n="13"/>uero ait ibidem Grego. sub terra esse aestimant.
+            <lb ed="#V" n="14"/>Et hac ipse sententiam libentius amplectitur.
+            <lb ed="#V" n="15"/>Chrysostomus uero sermo. quod im. 19. de
+            ge<lb ed="#V" n="16" break="no"/>hena ait, quosdam dicere illam esse in valle
+            Io<lb ed="#V" n="17" break="no"/>saphat constitutam vbi atrocis simum bellum
+            <lb ed="#V" n="18"/>olim gestum fertur. Sed tamen potius iple
+            cre<lb ed="#V" n="19" break="no"/>dit, infernum &amp; gehennam esse extra terrarum
+            <lb ed="#V" n="20"/>orbem. Scilicet, in aere caliginoso, vt alii volunt.
+            <lb ed="#V" n="21"/>Quo alludere uidetur Paul. 1. Ephes o. dicens,
+            <lb ed="#V" n="22"/>Non est nobis colluctatio aduersus carnem &amp;
+            <lb ed="#V" n="23"/>sanguinem, sed aduersus principes &amp; potestates
+            <lb ed="#V" n="24"/>aduersus mundi rectores tenebrarum harum,
+            con<lb ed="#V" n="25" break="no"/>tra spiritualia nequitiae in caelestibes. Idemque
+            <lb ed="#V" n="26"/>ait autor imperfecti Homilia. 55. super illud
+            <lb ed="#V" n="27"/>Matt. 25. Proiicite eum in tenebras exteriores.
+            <lb ed="#V" n="28"/>In cuius alii confirmationem illud Iob. 18. co
+            <lb ed="#V" n="29"/>memorant. Expellet eum de lucem tenebras, &amp;
+            <lb ed="#V" n="30"/>de orbe transferent eum, quod de Antichristo
+            <lb ed="#V" n="31"/>Greg. enarrat. Vnde sunt qui dicant esse in
+            super<lb ed="#V" n="32" break="no"/>ficie terrae opposita nobis uersus antipodas
+            <lb ed="#V" n="33"/>sub orbe tristi, &amp; ideo respectu nostri dici
+            in<lb ed="#V" n="34" break="no"/>fernum. Quo alludit Isidorus dicens, quod post
+            <lb ed="#V" n="35"/>finem mundi Sol &amp; Luna in ordine, quo
+            crea<lb ed="#V" n="36" break="no"/>ti sunts scilicet in Oriente &amp; Ocidente jstabunt,
+            <lb ed="#V" n="37"/>ne impit in tormentis fruantur eorum luce. Si
+            <lb ed="#V" n="38"/>autem essent in uisceribus terrae, quocunque
+            or<lb ed="#V" n="39" break="no"/>dine luminaria sit a esset, absconderentur. Alii
+            au<lb ed="#V" n="40" break="no"/>tem aiunt eodem loco corpora puniri, quo
+            de<lb ed="#V" n="41" break="no"/>Iiquerant, sic illud intelligentes Sapien. 11. per
+            <lb ed="#V" n="42"/>quae peccat quis per haec &amp; torquetur, atque
+            <lb ed="#V" n="43"/>adeo in eodem loco. Ad quod reterunt
+            histo<lb ed="#V" n="44" break="no"/>rlas Oregor. in. 4. Dialogo, narrantis animas
+            <lb ed="#V" n="45"/>aliquorum in balneis, &amp; alii diuersis locis
+            <lb ed="#V" n="46"/>cruciari.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1207">
+            <lb ed="#V" n="47"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen iis atque id genus aliis
+            praeter<lb ed="#V" n="48" break="no"/>missis, profecto quamuis hoc expressa sacrae
+            pa<lb ed="#V" n="49" break="no"/>ginae autoritate non connitatur minime
+            am<lb ed="#V" n="50" break="no"/>bigendum est, quin infernus sit subter terram.
+            <lb ed="#V" n="51"/>Imo adeo hoc est &amp; autoribus, &amp;
+            rationtbus<lb ed="#V" n="52" break="no"/>subnixum, quin vero &amp; sacris oraculis
+            conso<lb ed="#V" n="53" break="no"/>num, ut crediderim plus quam temerarium
+            es<lb ed="#V" n="54" break="no"/>se id negare. Primum enim nomen ipsum,
+            in<lb ed="#V" n="55" break="no"/>fernum, id plane admonet. Sonat eum locum
+            <lb ed="#V" n="56"/>infimum, non quidem tantun respectu nostri
+            <lb ed="#V" n="57"/>sed simpliciter, infimus autem locum sub terra
+            <lb ed="#V" n="58"/>est. Vnde psalmo. 85. Liberasti animam meam
+            <lb ed="#V" n="59"/>ex inferno inferiori, ubi Grego: adnotauit,
+            in<lb ed="#V" n="60" break="no"/>fern um quoque esse super terram, vbi animae
+            <lb ed="#V" n="61"/>nonnunquam cruciantur, atque alium subtus.
+            <lb ed="#V" n="62"/>Quamuis potius crediderim solum esse
+            empha<lb ed="#V" n="63" break="no"/>sim &amp; epitheton inferni uocare eum
+            inferio<lb ed="#V" n="64" break="no"/>rem. Nist mauis, ut infernus damnatorum
+            dica<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tur, inferior, respectu limbi patrum, qui est
+            su<lb ed="#V" n="66" break="no"/>perior. Ec Esaiae. 14. Infernus subtus conturba.
+            <lb ed="#V" n="67"/>tus est in occursum tui. Et super illud Ionae. 2.
+            <lb ed="#V" n="68"/>Posuisti me in protundo in corde maris, ait
+            <lb ed="#V" n="69"/>glossa, quid in elligitur infernus, pro quo
+            Chri<lb ed="#V" n="70" break="no"/>stus Matth. 12. dixit, quod sicut Tonas fuit in
+            <lb ed="#V" n="71"/>uentre ceti tribus diebus, ita filius hominis
+            <lb ed="#V" n="72"/>erit in corde terrae tribus diebus &amp; tribus
+            no<lb ed="#V" n="73" break="no"/>cibus. Infernus ergo in corde terrae est. Et
+            Nu<lb ed="#V" n="74" break="no"/>me. 16. de Dathan &amp; Abiron legitur, quod
+            de<lb ed="#V" n="75" break="no"/>scenderunt in internum uiuentes, eo quod
+            aper<lb ed="#V" n="76" break="no"/>ta terra eos absorbuit. Quo allusit Dauid
+            psal<lb ed="#V" n="77" break="no"/>mo. 54. Veniat mors super illos, &amp; delcendant
+            <lb ed="#V" n="78"/>in infernum uiuentes.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1281">
+            Item Lucae. 8. eiedi
+            dae<lb ed="#V" n="79" break="no"/>mones a corporibus obsessis rogabant
+            Chri<lb ed="#V" n="80" break="no"/>stum, ne mittere eos in abyssum, scilicet, ne gratia
+            <lb ed="#V" n="81"/>uius illic torquerentur, abyssus autem
+            profun<lb ed="#V" n="82" break="no"/>ditatem significat. Et simile illud est Apocaly.
+            <lb ed="#V" n="83"/>19. ubi legitur de illis, qui adorauerunt bestiam,
+            <lb ed="#V" n="84"/>quod ii missi sunt in stagnum ignis
+            ardentis<lb ed="#V" n="85" break="no"/>sulphure.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1300">
+            Item Apocaly. 5. quod Crego. loco
+            ci<lb ed="#V" n="86" break="no"/>tato ad hoc propositum adfert, cum signatum
+            <lb ed="#V" n="87"/>librum septem sigillis uidisset, ait, quod nemo
+            <lb ed="#V" n="88"/>est inuentus dignus neque in caelo, neque inter
+            <lb ed="#V" n="89"/>ra, neque subtus terram aperire librum. Et
+            sub<lb ed="#V" n="90" break="no"/>dit, quod omnes creatura, quae in coelo est, &amp; in
+            <lb ed="#V" n="91"/>terra &amp; sub terra adorauerunt agnum, qui
+            oc<lb ed="#V" n="92" break="no"/>cisus est &amp; angelos, &amp; uiuentes homines, &amp;
+            <lb ed="#V" n="93"/>eos, qui sub terra degunt, spiritus designaret.
+            <lb ed="#V" n="94"/>Quemadmodum ad Philippen. 2. ait Paulus In
+            no<lb ed="#V" n="95" break="no"/>mine Iesu omne genu flectatur, caelestium,
+            ter<lb ed="#V" n="96" break="no"/>restrium, &amp; infernorum, quamuis damnati
+            Chri<lb ed="#V" n="97" break="no"/>stum non adorant. Et Esaiae. 7.; Pete tibi signum
+            <lb ed="#V" n="98"/>a Domino, in profundum inferni siue in
+            excel<lb ed="#V" n="99" break="no"/>sum supra.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1333">
+            <lb ed="#V" n="100"/><milestone ed="#V" unit="p" rend="indent"/> Ad haec limbus patrum sub terra fuisse
+            cen<lb ed="#V" n="101" break="no"/>setur quo patres antiqui descendere
+            diceban<lb ed="#V" n="102" break="no"/>tur, iuxta illud Genes. 44. de Iacob.
+            Deducetis<lb ed="#V" n="103" break="no"/>senectutem meam cum tristitia ad inferos.
+            Quam<lb ed="#V" n="104" break="no"/>uis Aug. 12. super Gene. c. 34. de inferno
+            pecca<lb ed="#V" n="105" break="no"/>eorum id intelligat, quod art. seq. repetendum
+            <lb ed="#V" n="106"/>est. At uero quamuis lib. 20. de ciuit. Dei, de
+            in<lb ed="#V" n="107" break="no"/>ferno anceps fuerit, tamen hoc proxime citato
+            <lb ed="#V" n="108"/>loco ipsum sub terra desit escere affirmat.
+            Pri<lb ed="#V" n="109" break="no"/>mum quod cum animae amore carnis
+            delique<lb ed="#V" n="110" break="no"/>runt consentaneum sit, ut hoc eis exhibeatur,
+            <lb ed="#V" n="111"/>quod mortuae carni exhiberi solet, scilicet, ut
+            <lb ed="#V" n="112"/>supra terra coudantur. Deinde quod illud sic
+            <lb ed="#V" n="113"/>animabus tristitia, &amp; laetitia, quod corporibus
+            <lb ed="#V" n="114"/>grauitas &amp; leuitas. Et ideo sicut electorum
+            gau<lb ed="#V" n="115" break="no"/>dio conueniens est empyreum caelum, sic
+            repro<lb ed="#V" n="116" break="no"/>borum moestitiae &amp; tristitiae congruat locus
+            <lb ed="#V" n="117"/>sub terra infimus. Et quoniam illic sub
+            disiun<lb ed="#V" n="118" break="no"/>Gione dixerat, sub terris dicuntur infert uel
+            <lb ed="#V" n="119"/>creduntur, postmodum lib. 2. retracta. c. 24. ait,
+            <lb ed="#V" n="120"/>quod potius debuisset docere, quod sub terris
+            <lb ed="#V" n="121"/>sint, quam rationem reddere, cur sub terris
+            es<lb ed="#V" n="122" break="no"/>se credantur. Illud uero Luce. 16. Mortuus est
+            di<lb ed="#V" n="123" break="no"/>ues &amp; sepultus est in inferno, non sic legit illic
+            <lb ed="#V" n="124"/>Aug. sed puncto praeposito scilicet, Mortuus
+            <lb ed="#V" n="125"/>est diues, &amp; sepustus est in inferno autem eleuans
+            <lb ed="#V" n="126"/>oculos suos, &amp;c. sed parum refert.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1395">
+            <lb ed="#V" n="127"/><milestone ed="#V" unit="p" rend="indent"/> Prae his autem omnibus ponderat, quod
+            Chri<lb ed="#V" n="128" break="no"/>stus, ut articulus Christianae confessionis
+            ha<pb ed="#V" n="190-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>bet, descendit ad inferos, &amp; ipse asserit fuisset
+            <lb ed="#V" n="2"/>in corde terrae. Et Paul. ad Ephes. 4. Qui
+            ascen<lb ed="#V" n="3" break="no"/>dit, inquit), ipse est qui descendit ad inferiores
+            <lb ed="#V" n="4"/>partes terrae. Vnde Actuum. 2. ait Petrus, Quem
+            <lb ed="#V" n="5"/>Deus suscitauit solutis doloribus inferni,
+            iux<lb ed="#V" n="6" break="no"/>ta quod impossibile erat teneri illum ab eo,
+            si<lb ed="#V" n="7" break="no"/>ue dolorum nominelintel ligatur anxietas, quae
+            <lb ed="#V" n="8"/>patres in limbo expectantes affligebat, siue
+            pur<lb ed="#V" n="9" break="no"/>gatorius ignis, a quo, vt supra diximus,
+            Chri<lb ed="#V" n="10" break="no"/>stus forte eos, qui purgabantur, eripuit. Cui ap
+            <lb ed="#V" n="11"/>plaudit loco proxime citato super Genes.
+            Au<lb ed="#V" n="12" break="no"/>gust. Re uera his perspectius meditatis, non
+            ui<lb ed="#V" n="13" break="no"/>deo quomodo negari queat infernum esse sub
+            <lb ed="#V" n="14"/>terra, qui idcirco Graece Tartaros, profundis si
+            <lb ed="#V" n="15"/>mos infernorum locus dicitur, est enim
+            Tarta<lb ed="#V" n="16" break="no"/>rizen, cum tremore quodam obrigere, hortere,
+            <lb ed="#V" n="17"/>&amp; expauescere. Quare omnia receptacula
+            di<lb ed="#V" n="18" break="no"/>cuncur tartara.
+            <lb ed="#V" n="19"/>Quinuero quam maxima fit probabilitate
+            <lb ed="#V" n="20"/>credibile existere in centro grauitatis terrae.
+            <lb ed="#V" n="21"/>Quod re vera Grego. loco citato sub his
+            uer<lb ed="#V" n="22" break="no"/>bis insinuat. Si idcirco infernus dicitur, quod in
+            <lb ed="#V" n="23"/>ferius iacet, quod terra a caelo est, hoc esse
+            de<lb ed="#V" n="24" break="no"/>bet infernus a terra, id est, sicut terra centrum
+            <lb ed="#V" n="25"/>est respectu orbium caelestium, ita &amp; infernus
+            <lb ed="#V" n="26"/>centrum est terrae. Sed ratio praeterea profecto
+            <lb ed="#V" n="27"/>id etiam persuadet. Nam si beati &amp; damnati
+            <lb ed="#V" n="28"/>meritis &amp; premiis e diametro distant,
+            congru<lb ed="#V" n="29" break="no"/>ens est, ut loco sint etiam quam maxime
+            semo<lb ed="#V" n="30" break="no"/>ti &amp; diuersi, cum ergo beati sint in supremo cae
+            <lb ed="#V" n="31"/>Io, fit vt damnati sint deorsum i puncto inde
+            lon<lb ed="#V" n="32" break="no"/>gissime distant, illud autem est centrum
+            graui<lb ed="#V" n="33" break="no"/>tatis terrae. Cum enim non sint aequaliter vnde
+            <lb ed="#V" n="34"/>quaque pondero sa, nam quae parte aquas
+            tan<lb ed="#V" n="35" break="no"/>git, ponderosior est, &amp; qua usui nostri patet,
+            le<lb ed="#V" n="36" break="no"/>uior, non idem est punctum quantitatis medium,
+            <lb ed="#V" n="37"/>&amp; grauitatis. Hoc autem, quo grauia cuncta
+            <lb ed="#V" n="38"/>referuntur, miaxime a lunari orbe remotum est.
+            <lb ed="#V" n="39"/>Imo si a Philosophis sua placita mutuari licet
+            <lb ed="#V" n="40"/>Pythagorici Itali, ut. 2. de Caelo &amp; mundo lex.
+            <lb ed="#V" n="41"/>73. ait Philosophus, in centro mundi aiebant,
+            <lb ed="#V" n="42"/>elementum ignis inclusum, squem Iouis
+            custo<lb ed="#V" n="43" break="no"/>diam appellabant. Multa etenim Pythagoras a
+            <lb ed="#V" n="44"/>Chaldaeis &amp; Aegyptii inter quos Habres com
+            <lb ed="#V" n="45"/>morali sunt, didicit, quae suis Dus adscripsit.
+            <lb ed="#V" n="46"/>Et poetae omnes fabulantur, in cauemnis terrae
+            <lb ed="#V" n="47"/>subesse, ut apud Virg. lib. 6. AEneid. qui AEnxam
+            <lb ed="#V" n="48"/>inducit ad inferos, descendisse. Et Quid. lib. 4.
+            <lb ed="#V" n="49"/>Met am. Est via funesta nubila taxo. Duxit ad
+            <lb ed="#V" n="50"/>infernas per multa silentia sedes.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1513">
+            <lb ed="#V" n="51"/><milestone ed="#V" unit="p" rend="indent"/> Illis ergo, qui put abant, infernum esse in ual
+            <lb ed="#V" n="52"/>la Iosaphat, propterea quod campus illic
+            pa<lb ed="#V" n="53" break="no"/>tens dicebatur gehenna, &amp; Christus infernum
+            <lb ed="#V" n="54"/>appellat gehennam ignis, respondetur, qui a
+            ido<lb ed="#V" n="55" break="no"/>Iolatrae filii Ennon illic daemonibus filios
+            sa<lb ed="#V" n="56" break="no"/>crificantes igne concremabant, usu inter Hebre
+            <lb ed="#V" n="57"/>os fuisse receptum, ut infernum appellarent
+            ge<lb ed="#V" n="58" break="no"/>hennam, quod est, uallis Ennon.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1534">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> Illud uero Iob cap. 18. Expellet eum de luce,
+            <lb ed="#V" n="60"/>&amp; de orbe transferet eum, Gregorius sic
+            inter<lb ed="#V" n="61" break="no"/>pretatur, quod Antichristus supremo
+            apparen<lb ed="#V" n="62" break="no"/>te iudice de hoc mundo tolletur. Nam illud
+            <lb ed="#V" n="63"/>Christi, proiicite eum in tenebras exteriores,
+            <lb ed="#V" n="64"/>non aliud significat, quam tenebras, quae sint
+            ex<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>tra caelum, quare quo sub terra profundius ab
+            <lb ed="#V" n="66"/>duntur, eo plus exterae censentur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1556">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud de daemonibus respondetur, quod
+            <lb ed="#V" n="68"/>non sunt huic aeri, quo nos uiuimus, eo
+            depu<lb ed="#V" n="69" break="no"/>tati, quo illic pro meritis sint puniendi,
+            quan<lb ed="#V" n="70" break="no"/>doquidem ad hoc deputatus est illis ignis
+            aeter<lb ed="#V" n="71" break="no"/>nus, iuxta illud Matihae. 25. Ite in ignem
+            aeter<lb ed="#V" n="72" break="no"/>num, qui paratus est uobis, &amp;c. Sed sunt in
+            ae<lb ed="#V" n="73" break="no"/>re tanquam in loco ad colluctandum nobiscum
+            <lb ed="#V" n="74"/>idoneo, ut Paulus significat, quod propter
+            no<lb ed="#V" n="75" break="no"/>strum exercitium, &amp; meritorum augmentum
+            <lb ed="#V" n="76"/>permissum est.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1582">
+            <lb ed="#V" n="77"/><milestone ed="#V" unit="p" rend="indent"/> Ad aliud tandem, quod aliqui aiunt, animas
+            <lb ed="#V" n="78"/>eisdem locis, quibus delinquunt, apud nos
+            cru<lb ed="#V" n="79" break="no"/>ciari, respondetur, non posse constare, quoniam
+            <lb ed="#V" n="80"/>anima pro diuersis peccatis, quae diuersis locis
+            <lb ed="#V" n="81"/>&amp; temporibus commisit, simul ponitur. Et
+            se<lb ed="#V" n="82" break="no"/>cundum illos deberet successiue omnia loca
+            di<lb ed="#V" n="83" break="no"/>scurrere. Praeterea usu uenit, ut quam plurimi
+            <lb ed="#V" n="84"/>eodem loco diuersis temporibus delinquant,
+            <lb ed="#V" n="85"/>deberent ergo illic simul puniri. Sed de poenis
+            <lb ed="#V" n="86"/>inferni minus probabilitatis habet, nam illae
+            <lb ed="#V" n="87"/>sunt perpetuae, &amp; in hac uita non sunt
+            sempi<lb ed="#V" n="88" break="no"/>ternae poenae. Item quia affliguntur nunc
+            ani<lb ed="#V" n="89" break="no"/>mae, ubi postea cum co poribas torquebuntur,
+            <lb ed="#V" n="90"/>post resurrectionem uero non erunt hic
+            dam<lb ed="#V" n="91" break="no"/>natorum corpora. Neque Sapiens ait, quod
+            <lb ed="#V" n="92"/>eodem loco, quo quis peccat, debet puniri, sed
+            <lb ed="#V" n="93"/>per quae peccat, nempe, per animam &amp; corpus.
+            <lb ed="#V" n="94"/>Tametsi, ut ait Augustinus ad poenas potius huius
+            <lb ed="#V" n="95"/>uitae id sit referendum, vt qui gladio perimunt,
+            <lb ed="#V" n="96"/>gladio pereant, &amp; qui adulterantur, eandem
+            <lb ed="#V" n="97"/>in suo toro patiantut iniuriam. Igitur si
+            ali<lb ed="#V" n="98" break="no"/>que forte damnatorum animae in noc seculo
+            <lb ed="#V" n="99"/>torquentur, illud est extraordinarium &amp;
+            acci<lb ed="#V" n="100" break="no"/>dent arium, &amp; in tempus, nam tandem in
+            tarta<lb ed="#V" n="101" break="no"/>ra sunt recludendae.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1640">
+            <lb ed="#V" n="102"/><milestone ed="#V" unit="p" rend="indent"/> Aba vero obiiciun ur argumenta. Primum
+            <lb ed="#V" n="103"/>de ignis natura. Nullum enim violentum esse
+            <lb ed="#V" n="104"/>potest perpetuum, ignis autem quippe cuius
+            na<lb ed="#V" n="105" break="no"/>turalis locus sursum est, Lunae proximus,
+            ne<lb ed="#V" n="106" break="no"/>quit sub terra nisi per violentiam detrusus
+            es<lb ed="#V" n="107" break="no"/>se, non ergo illic manere poterit perpetuo. Item
+            <lb ed="#V" n="108"/>contra loct capacitatem arguitur. Locus ille
+            <lb ed="#V" n="109"/>post resurrectionem vniuersa capturus est da m
+            <lb ed="#V" n="110"/>natorum corpora quae nulla erunt dote
+            subti<lb ed="#V" n="111" break="no"/>luatis donata, sed vtrum quoque suum
+            occupa<lb ed="#V" n="112" break="no"/>bit locum. Cum ergo illa numerosis sima sit
+            <lb ed="#V" n="113"/>gentium turba, quia ut Ecclesiastici. 1. legitur,
+            <lb ed="#V" n="114"/>Stultorum intinitus est numerus, fit vt locus
+            <lb ed="#V" n="115"/>ille esse debeat capacissimus, atque adeo
+            am<lb ed="#V" n="116" break="no"/>plior &amp; spaciosior, quam in illo centro terrae
+            <lb ed="#V" n="117"/>tingi potest.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1678">
+            <lb ed="#V" n="118"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum autem respondetur, quod ignis
+            <lb ed="#V" n="119"/>illic non per naturam, sed diuinitus per ordine
+            <lb ed="#V" n="120"/>diuinae iustitiae tenetur, neque est pure
+            elemen<lb ed="#V" n="121" break="no"/>taris, est enim sulphure missus, multoque
+            ar<lb ed="#V" n="122" break="no"/>dentior, propter antiperistasim terrae, qua
+            vn<lb ed="#V" n="123" break="no"/>dique cinoitur. Nec tamen nutritur
+            consum<lb ed="#V" n="124" break="no"/>ptibili esca, quantum nec animas nunc, nec
+            cor<lb ed="#V" n="125" break="no"/>pora tunc consumet. Et similiter respondetur
+            <lb ed="#V" n="126"/>ad secundum, quod uirtute diuina ab initio
+            re<lb ed="#V" n="127" break="no"/>lictum est aeoncauum in centro terrae, quod
+            es<lb ed="#V" n="128" break="no"/>set omnium damnandorum capax, ino insatia
+            <pb ed="#V" n="191-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>bilis illud Prouerb. 3o. Infernus, &amp; os vuluae,
+            <lb ed="#V" n="2"/>&amp; terra, quae non satiatur aqua, ignis uero
+            nun<lb ed="#V" n="3" break="no"/>quam dicit, sufficit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1716">
+            <lb ed="#V" n="4"/><milestone ed="#V" unit="p" rend="indent"/> Vtrum uero infernus portis claudatur, &amp;
+            <lb ed="#V" n="5"/>vectibus ferreis sit obseratus, uana est per con
+            <lb ed="#V" n="6"/>tari. Nulla enim est horum necessitas, quippe
+            <lb ed="#V" n="7"/>cum absque huiusmodi impedimentis Deus
+            <lb ed="#V" n="8"/>uirtute sua potuerit illic miseros inuitos
+            te<lb ed="#V" n="9" break="no"/>nere. Sed per Metaphoram ad significandum
+            im<lb ed="#V" n="10" break="no"/>possibile esse inde regressum, dicitur infernus
+            <lb ed="#V" n="11"/>habere portas, ut in Psalmio. 23. Attollite
+            por<lb ed="#V" n="12" break="no"/>tas principes uestras. Et Psalmo. 106.
+            Eduxit<lb ed="#V" n="13" break="no"/>tos de tenebris &amp; vmbra mortis, &amp; vincula
+            eo<lb ed="#V" n="14" break="no"/>rum dirupit, contriuit portas ereis, &amp;
+            uectes<lb ed="#V" n="15" break="no"/>ferreos confregit. Imo &amp; haereticos per quos
+            <lb ed="#V" n="16"/>infernus aperitur, appellauit Christus Matth.
+            <lb ed="#V" n="17"/>16. portas infert. Dicens. Et portae infert non
+            <lb ed="#V" n="18"/>praeualebunt aduersus eam. Dicitur autem
+            Chri<lb ed="#V" n="19" break="no"/>stus erupisse vincula, vt educeret uinctos, quia
+            <lb ed="#V" n="20"/>ingressus ad inferos iniquis omnibus ultro
+            pa<lb ed="#V" n="21" break="no"/>tet, ut intrent, sed non ut exeant. Quod &amp;
+            ethni<lb ed="#V" n="22" break="no"/>ci cecinere. Vnde illud Maronis. 6. Aeneidos,
+            fa<lb ed="#V" n="23" break="no"/>cilis desensus auerni. Noctes atque dies patet
+            <lb ed="#V" n="24"/>atri ianua ditis. Sed reuocare gradum superasque
+            <lb ed="#V" n="25"/>euadere ad auras. Hoc opus, hic labor est.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1767">
+            <lb ed="#V" n="26"/><milestone ed="#V" unit="p" rend="indent"/> De modo autem, quo nunc animae, &amp;
+            cor<lb ed="#V" n="27" break="no"/>pora sunt igne torquenda, non est hic locus
+            <lb ed="#V" n="28"/>disputando proprius, quo de solis receptaculis
+            <lb ed="#V" n="29"/>agimus, sed distinctione. 50. quae de statu &amp;
+            <lb ed="#V" n="30"/>supplicio damnatorum instituetur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1781">
+            <lb ed="#V" n="31"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argumentum
+            responde<lb ed="#V" n="32" break="no"/>tur, Boetium &amp; Augustinum solum docuisse,
+            <lb ed="#V" n="33"/>spiritualia non esse in loco, modo nobis
+            secun<lb ed="#V" n="34" break="no"/>dum naturam consueto, id est, quod loco
+            cir<lb ed="#V" n="35" break="no"/>ruatcribantur. Quare anima non est in loco
+            <lb ed="#V" n="36"/>nisi per accidens ratione corporis. Sunt tamen
+            <lb ed="#V" n="37"/>in loco modo nobis non plane manifesto, quia
+            <lb ed="#V" n="38"/>est supra naturam. Philosophi enim tantum
+            <lb ed="#V" n="39"/>itellexerunt, animam esse in corpore, &amp; int
+            el<lb ed="#V" n="40" break="no"/>ligentias admotas esse coelestibus orbibus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1807">
+            <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Ad secundum autem respondetur per dist in
+            <lb ed="#V" n="42"/>Gionem secundae praemissae. Spiritualia enim
+            <lb ed="#V" n="43"/>non adaptantur loco, eo quod aliqua
+            qualita<lb ed="#V" n="44" break="no"/>te cum loco conueniant, ut calida inuicem
+            <lb ed="#V" n="45"/>conueniunt coaptantur tamen per quandam
+            <lb ed="#V" n="46"/>proportionalitatem &amp; met aphoram, qua quid
+            <lb ed="#V" n="47"/>piam a corporalibus ad spiritualia trans fertur
+            <lb ed="#V" n="48"/>ueluti solis nomen Deo transcribitur, eo quod
+            <lb ed="#V" n="49"/>sicut sol corporibus luminis &amp; uitae fons est,
+            <lb ed="#V" n="50"/>ita &amp; Deus spiritus. Hac ergo ratione animae
+            <lb ed="#V" n="51"/>fulgore gratiae illuminatae lucis corporibus
+            <lb ed="#V" n="52"/>adscribuntur, ueluti &amp; illae, quae culpae
+            nubi<lb ed="#V" n="53" break="no"/>lo tenebreseunt, tenebrosis mancipantur. At
+            <lb ed="#V" n="54"/>quemadmodum illic torqueantur, distinc. 50.
+            <lb ed="#V" n="55"/>videbimus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1843">
+            <lb ed="#V" n="56"/><milestone ed="#V" unit="p" rend="indent"/> Vbi solutio tertii argumenti clarescet.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3fd0s-Dd1e1850">
+          <head xml:id="ddsliv-b3fd0s-Hd1e1852">Articulus 2</head>
+          <head xml:id="ddsliv-b3fd0s-Hd1e1854" type="question-title">Utrum purgatorium, limbus patrum et puerorum loco cum inferno conveniant</head>
+          <p xml:id="ddsliv-b3fd0s-d1e1857">
+            <lb ed="#V" n="57"/>ARTICVLVS II
+            <lb ed="#V" n="58"/>Vtrum purgatorium, limbus patri
+            <lb ed="#V" n="59"/>&amp; puerorum loco cum ir
+            <lb ed="#V" n="60"/>ferno conuenias
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1868">
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="initial"/> Vobus extremis receptaculis
+            <lb ed="#V" n="62"/>praestitutis, subsequitur ut de
+            <lb ed="#V" n="63"/>tribus mediis exploremus an
+            <lb ed="#V" n="64"/>scilicet loco &amp; situ conueniant.
+            <lb ed="#V" n="65"/>Et arguitur a parte
+            affirmati<lb ed="#V" n="66" break="no"/>ua primode limbo patrum. Lim
+            <lb ed="#V" n="67"/>bus enim ille dicitur sinus
+            Abra<lb ed="#V" n="68" break="no"/>hae, quo mendicus Lazarus ab angelis portatus
+            <lb ed="#V" n="69"/>est, fuit autem in infernum ductus, ut habet glof
+            <lb ed="#V" n="70"/>sa Iob. j0. super illud. Vbi constituta est
+            do<lb ed="#V" n="71" break="no"/>mus omni uiuenti, ait enim Glossa, quod
+            infer<lb ed="#V" n="72" break="no"/>nus domus erat omnium uiuentium ante adue
+            <lb ed="#V" n="73"/>tum Christi, atq. adeo illic erat sinus Abrahae.
+            <lb ed="#V" n="74"/>cui consonat illud Genes. 44. Deducetis
+            canos<lb ed="#V" n="75" break="no"/>meos, cum dolore ad inferos. Item quia
+            Chri<lb ed="#V" n="76" break="no"/>stus dicitur descendiste ad inferos, &amp; tamen non
+            <lb ed="#V" n="77"/>descendit, nisi ad liberandos patres.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1911">
+            <lb ed="#V" n="78"/><milestone ed="#V" unit="p" rend="indent"/> Secundo, arguitur, quod limbus patrum non
+            <lb ed="#V" n="79"/>solum sit idem, quod infernos, uerum idem
+            quod<lb ed="#V" n="80" break="no"/>infernus danatorum. Christus enim dicitur,
+            in<lb ed="#V" n="81" break="no"/>fernum momordisse, iuxta illud Oseae. 13.
+            <lb ed="#V" n="82"/>Morsus tuus ero inferno, mordere aute est
+            par<lb ed="#V" n="83" break="no"/>tem capere, cum ergo Christus omnes
+            san<lb ed="#V" n="84" break="no"/>ctos patres eduxerit, &amp; damnatos
+            relique<lb ed="#V" n="85" break="no"/>rit, subsequitur sanctos patres fuisse partem
+            <lb ed="#V" n="86"/>inferni. Tertio arguitur, quod limbus
+            puero<lb ed="#V" n="87" break="no"/>rum &amp; patrum. n idem sit, atque adeo idem cuuo
+            <lb ed="#V" n="88"/>inferno. Poena debet respondere culpae, sed
+            <lb ed="#V" n="89"/>tam patres quam pueri pro culpa originali
+            deti<lb ed="#V" n="90" break="no"/>nebantur, quare &amp; utrique poena damni,
+            scili<lb ed="#V" n="91" break="no"/>cet, carentia uisionis puniebantur, ergo erant
+            <lb ed="#V" n="92"/>in eodem loco. Quarto de purgatorto
+            ar<lb ed="#V" n="93" break="no"/>guitur. Bodem igne purganti electi a reatu
+            <lb ed="#V" n="94"/>poenarum, que de peccatis contraxerant, &amp;
+            <lb ed="#V" n="95"/>cruciantur damnati, nisi quod horum
+            suppli<lb ed="#V" n="96" break="no"/>cia aeterna sunt, illorum uero temporalia,
+            er<lb ed="#V" n="97" break="no"/>go in eodem sunt loco.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1959">
+            In contrarium
+            ta<lb ed="#V" n="98" break="no"/>men est, quod diuersis meritis &amp; poenis diuersa
+            <lb ed="#V" n="99"/>accommodantur loca, damnati uero in
+            per<lb ed="#V" n="100" break="no"/>petuum poena sensus cruciantur, &amp; purgandi
+            <lb ed="#V" n="101"/>in tempus, pueri autem nullum percipiunt sensu
+            <lb ed="#V" n="102"/>dolorem, ergo loco distant. Praeterea patres in
+            <lb ed="#V" n="103"/>Iimbo spe beatitudinis fruebantut, ergo eorum
+            <lb ed="#V" n="104"/>limbus a limbo puerorum loco differebant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1977">
+            <lb ed="#V" n="105"/><milestone ed="#V" unit="p" rend="indent"/> Quaestio praesens, non mouetur, uel
+            purga<lb ed="#V" n="106" break="no"/>torium aduersus Lutheranus adstruere hic me
+            <lb ed="#V" n="107"/>temur, de quo superius distinctio. 19. q. 3.
+            dis<lb ed="#V" n="108" break="no"/>seruimus, &amp; quaest. proxima uerbum unum
+            re<lb ed="#V" n="109" break="no"/>petemus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e1991">
+            Neque uero de puerorum poena
+            lo<lb ed="#V" n="110" break="no"/>cus est hic disputandi, utrum scilicet sola
+            poe<lb ed="#V" n="111" break="no"/>na damni, an vero poena sensus crucientur. Id
+            <lb ed="#V" n="112"/>enim. lib. 1. de napura &amp; gratia cap. 14. diffuse
+            <lb ed="#V" n="113"/>tractauimus. De qua re Aug. uarie sentire
+            vi<lb ed="#V" n="114" break="no"/>detur. Sed supposita ueritate, quae iam ab
+            il<lb ed="#V" n="115" break="no"/>lo seculo receptiss ma est, videlicet, duntaxat
+            <lb ed="#V" n="116"/>poenam damni, hoc est, priuationem diuinae
+            <lb ed="#V" n="117"/>uisionis pati, de solo loco &amp; receptaculo
+            hoc<lb ed="#V" n="118" break="no"/>loco ambigitur, quod &amp; Lutherani etiam
+            ne<lb ed="#V" n="119" break="no"/>gare contendunt, dicentes, originale peccatum
+            <lb ed="#V" n="120"/>etiam inferno dignum esse, imo nec per
+            baptis<lb ed="#V" n="121" break="no"/>mum satis deleri, ut secudus eorum articulus ad
+            <lb ed="#V" n="122"/>Leonem continet. Quod nos lib. 1. de natu. &amp;
+            <lb ed="#V" n="123"/>gratis, cap. 9. expugliduimus. Ad rem ergo ve
+            <lb ed="#V" n="124"/>redeamus, quaestio quatuor exigit
+            conclufio<pb ed="#V" n="191-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>nes. Primum autem de nomine sunt qui
+            pu<lb ed="#V" n="2" break="no"/>tent, quatuor illa receptacula subter terram
+            ge<lb ed="#V" n="3" break="no"/>nerali nomine uocati, inferos, locum uero
+            dan<lb ed="#V" n="4" break="no"/>natorum peculiariter uocari infernum. At
+            ve<lb ed="#V" n="5" break="no"/>ro certe infernus &amp; infert idem sunt. Paulus
+            e<lb ed="#V" n="6" break="no"/>nim ubi ait. Omne genu flectatur coelestium,
+            <lb ed="#V" n="7"/>terrestrium &amp; infernorum, cunctos sub terra
+            <lb ed="#V" n="8"/>degentes insinuat. Nomen enim tam
+            infero<lb ed="#V" n="9" break="no"/>rum quam infetnornm, &amp; pro personis ipsis,
+            <lb ed="#V" n="10"/>nempe, pro daemonibus &amp; hominibus subtus
+            <lb ed="#V" n="11"/>Iatentibus, &amp; pro locis, in quibus abduntur,
+            y<lb ed="#V" n="12" break="no"/>surpaturi Infernus autem singulariter
+            accipi<lb ed="#V" n="13" break="no"/>tur pro loco. Limbus uero uome graecum est
+            <lb ed="#V" n="14"/>idem sonans, quod gulosus &amp; insatiabilis, &amp; uo
+            <lb ed="#V" n="15"/>rax. Quare &amp; inferno quoque potest
+            accommo<lb ed="#V" n="16" break="no"/>dari. Sed iam Theologorum vsu pro locis, vbi
+            <lb ed="#V" n="17"/>nulla est poena sensus, sed tantum carentia
+            di<lb ed="#V" n="18" break="no"/>uinae visionis, usurpatur. Nec desunt qui
+            pu<lb ed="#V" n="19" break="no"/>tent limbum seu puerorum seu patrum aliam
+            <lb ed="#V" n="20"/>esse concauitatem muro distinctam ab
+            infer<lb ed="#V" n="21" break="no"/>no, in qua sunt pueri &amp; fuerunt patres. At
+            ve<lb ed="#V" n="22" break="no"/>ro D. Thom. arti, 2. eundem esse putat locum
+            <lb ed="#V" n="23"/>inferni, &amp; purgatorii, &amp; utriusque Iimbi quantum
+            <lb ed="#V" n="24"/>ad situm, licet qualitatibus discrepent. Et
+            cer<lb ed="#V" n="25" break="no"/>te est opinio longe probabilior. Et propter
+            il<lb ed="#V" n="26" break="no"/>las diuersas qualitates &amp; distantias diuersa
+            di<lb ed="#V" n="27" break="no"/>cuntur receptacula. Atqui omnia illa
+            subter<lb ed="#V" n="28" break="no"/>ranea loca plus minusue tenebrosa sunt. Et
+            <lb ed="#V" n="29"/>cum tenebrae in uno loco sint, quo lux non
+            pe<lb ed="#V" n="30" break="no"/>netrat, secundum tenebrarum gradus perpendi
+            <lb ed="#V" n="31"/>tur qui nam locus inferior sit, quisque infimus
+            <lb ed="#V" n="32"/>ac supremus. Est autem lux duplex spiritualis,
+            <lb ed="#V" n="33"/>scilicet, gratiae &amp; gloriae, quare tam priuatio
+            <lb ed="#V" n="34"/>gratiae quam gloriae tenebre dicuntur, quibus
+            <lb ed="#V" n="35"/>possunt &amp; tenebrae infernalis ignis adhiberi.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2104">
+            <lb ed="#V" n="36"/><milestone ed="#V" unit="p" rend="indent"/> Igitur in damnatis tria sunt tenebrarum
+            ge<lb ed="#V" n="37" break="no"/>nera, sunt enim obducti tenebris gloriae &amp;
+            gratia<lb ed="#V" n="38" break="no"/>tiae, &amp; nonnulli etiam fidei, &amp; insuper
+            crucian<lb ed="#V" n="39" break="no"/>tur tenebroso igne poena sensus. Sancti uero
+            <lb ed="#V" n="40"/>patres perpurgati solis tenebris glorir eisdeque
+            <lb ed="#V" n="41"/>in tempus usque ad passionem Christi
+            teneban<lb ed="#V" n="42" break="no"/>tur. At uero iusti in purgatorio binas
+            tene<lb ed="#V" n="43" break="no"/>bras patiuntur, scilicet, gloriae, &amp; crucianti,
+            <lb ed="#V" n="44"/>ignis. Puer i uero non nisi tenebras gloriae &amp;
+            fi<lb ed="#V" n="45" break="no"/>dei easdem tamen in perpetuum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2129">
+            <lb ed="#V" n="46"/><milestone ed="#V" unit="p" rend="indent"/> Ex his ergo colligitur prima conclusio
+            hu<lb ed="#V" n="47" break="no"/>ius articuli, quae in uniuer sum est receptiss ima
+            <lb ed="#V" n="48"/>Limbus patrum supremus erat inter omnia
+            <lb ed="#V" n="49"/>subtetranea receptacula. Probatur, quoniam
+            <lb ed="#V" n="50"/>illic minimum tenebrarum existit, scilicet,
+            glo<lb ed="#V" n="51" break="no"/>riae, neque enim illuc ignis inferni cruciatus
+            per<lb ed="#V" n="52" break="no"/>tingebat, neque spes gloriae tollebat, sed fide
+            fir<lb ed="#V" n="53" break="no"/>ma &amp; spe illam praestolabantur. Et huc
+            allu<lb ed="#V" n="54" break="no"/>dit illud Lucae. C. 16. Abrahae ad epulonem diui
+            <lb ed="#V" n="55"/>rem, quem epulo eleuans oculos a longe
+            uide<lb ed="#V" n="56" break="no"/>rat. In his omnibus inter nos &amp; uos chaos
+            ma<lb ed="#V" n="57" break="no"/>gnum firmatum est.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2159">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> De reliquis uero duobus, scilicet,
+            purgato<lb ed="#V" n="59" break="no"/>rio &amp; limbo puerorum, nondum inter
+            Docto<lb ed="#V" n="60" break="no"/>res satis constat, quo ordine disponantur. Nam
+            <lb ed="#V" n="61"/>quidam, ut Palud. distinct, praesenti. quaest. 3.
+            <lb ed="#V" n="62"/>atque ali:, arbitrantur, quod saltem post diem
+            <lb ed="#V" n="63"/>iudicii pueri erunt in superficiae terrae luce
+            so<lb ed="#V" n="64" break="no"/>lis fruentes. De hoc tamen nonnihil sermonis
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>distinct. 48. redibit. Interim tamen neganduma
+            <lb ed="#V" n="66"/>non est sasserente id Augustino in libr. de
+            ba<lb ed="#V" n="67" break="no"/>ptismo paruulorum, &amp; refertur de consecrat.
+            <lb ed="#V" n="68"/>distin. 4. cano. Nulla praeter ] esse in perpetuis
+            <lb ed="#V" n="69"/>tenebris, atque adeo sub terra. Videtur ergo ex
+            <lb ed="#V" n="70"/>vna parte limbus puerorum esse inferior, tum
+            <lb ed="#V" n="71"/>quod fide &amp; amicitia Dei careant, tum subinde quod
+            <lb ed="#V" n="72"/>in perpetuum a regno exulare debeant. Quam
+            <lb ed="#V" n="73"/>rationem D. Thom. secutus in 3. distinct. 22.
+            <lb ed="#V" n="74"/>quaestio. 2. arti. 1. limbum puerorum sub
+            pur<lb ed="#V" n="75" break="no"/>gatorio collocauit. Et hanc opinionem Ricard.
+            <lb ed="#V" n="76"/>dist. presenti artic. 1. quaest. 2. atque alii
+            sequun<lb ed="#V" n="77" break="no"/>tur. Sed ex altera uidetur purgatorium esse
+            in<lb ed="#V" n="78" break="no"/>ferius, infernoque dannatorum proximum, nam
+            <lb ed="#V" n="79"/>qui poenam sensus patiuntur, uidetur inferius
+            <lb ed="#V" n="80"/>subsidere, pueri nanque illius expertes suntt,
+            <lb ed="#V" n="81"/>imo uidentur eodem igne, quo damnati
+            cru<lb ed="#V" n="82" break="no"/>ciantur purgari. Quam utique rationem idem
+            <lb ed="#V" n="83"/>Doctor Sanctus amplexus in a. distinct. 21. q.
+            <lb ed="#V" n="84"/>1. artic. 1. ait, locum purgatorii esse inferno
+            dam<lb ed="#V" n="85" break="no"/>natorum coniunctum, quia eodem igne
+            pur<lb ed="#V" n="86" break="no"/>gantur. Et hac distin. praesenti. q. 1. articu. 2. ait
+            <lb ed="#V" n="87"/>Iimbum puerorum &amp; patrum secundum situm
+            <lb ed="#V" n="88"/>eundem esse locum, nisi quod patres sunt in loco,
+            <lb ed="#V" n="89"/>superiori. Igitur cum D. Thom. atque alii de
+            <lb ed="#V" n="90"/>hoc uarie fuerint locuti, statuitur tanquam
+            pro<lb ed="#V" n="91" break="no"/>babilior secunda conclusio. Infernus
+            damna<lb ed="#V" n="92" break="no"/>torum infimus omnium est, locus uero,
+            purga<lb ed="#V" n="93" break="no"/>torii illi superius coniunctus, limbus autem
+            pue<lb ed="#V" n="94" break="no"/>rorum proxime superior, sed limbus patrum
+            <lb ed="#V" n="95"/>supremus. Duorum extremorum, scilicet,
+            in<lb ed="#V" n="96" break="no"/>ferni damnatorum &amp; limbi patrum, ratio est
+            <lb ed="#V" n="97"/>plana. Sed quod ordo hic purgatorii &amp; limbi pu e
+            <lb ed="#V" n="98"/>rorum congruentior sit, atque adeo probabiliore,
+            <lb ed="#V" n="99"/>videtur ratio haec modo tacta conuincere.
+            Quic<lb ed="#V" n="100" break="no"/>quid absque rerum multiplicatione satis
+            intelsi<lb ed="#V" n="101" break="no"/>gi potest, ut superfluam eandem
+            multiplicatio<lb ed="#V" n="102" break="no"/>nem respuit, potest autem &amp; damnatorum
+            <lb ed="#V" n="103"/>cruciatus, &amp; iustorum purgatio ab eodem igne
+            <lb ed="#V" n="104"/>commode fieri, ergo superuacaneum est
+            diuer<lb ed="#V" n="105" break="no"/>sos distinguere.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2270">
+            At uero si idem ignis utrosque
+            <lb ed="#V" n="106"/>attingit, necesse est loca esse coniuncta, nam si
+            <lb ed="#V" n="107"/>puerorum limbus incerstaret, nequiret ignis il,
+            <lb ed="#V" n="108"/>le pueros praetermittere, &amp; remotiores utendo
+            <lb ed="#V" n="109"/>purgare. Nisi quis fingeret, puerorum limbum
+            <lb ed="#V" n="110"/>ex una parte, &amp; purgatorium ex altera medium
+            <lb ed="#V" n="111"/>internum circumcingere, quod nullam habet
+            <lb ed="#V" n="112"/>ueritatis similitudinem.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2288">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Secundo idem ordo comprobatur, quia illo
+            <lb ed="#V" n="114"/>constituto facile intelligitur quemadmodum
+            <lb ed="#V" n="115"/>ignis inferni in profundo damnatos discruciet
+            <lb ed="#V" n="116"/>&amp; sursum iustos compurget, &amp; superius
+            pue<lb ed="#V" n="117" break="no"/>ros non attingat, &amp; multo minus patres
+            teti<lb ed="#V" n="118" break="no"/>gerit, quare non opus est tunc diuersas
+            cauer<lb ed="#V" n="119" break="no"/>nas fingere, ut interpositus murus ignem a lim
+            <lb ed="#V" n="120"/>bis arceat, sed sint omnes quasi in eodem
+            car<lb ed="#V" n="121" break="no"/>cere. Et tertio inde idem ordo aptissimus
+            appa<lb ed="#V" n="122" break="no"/>ret, qui cum duplex sit poena, scilicet, &amp; sensus
+            <lb ed="#V" n="123"/>&amp; danni, locus suppliciorum sensus sit subtus,
+            lo<lb ed="#V" n="124" break="no"/>cus aut solius penae danni lit supra, &amp; rursus
+            y<lb ed="#V" n="125" break="no"/>terque sit bipertitus, nempe, vt qui perpetuis
+            cru<lb ed="#V" n="126" break="no"/>ciatibus sunt addicti, in ima Tartarorn aby
+            sso<lb ed="#V" n="127" break="no"/>tint obtrusi, qui uero temporalibus cn spe
+            beati<lb ed="#V" n="128" break="no"/>tudinis purgantur, superstent. Et pari modo in
+            <pb ed="#V" n="192-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>superiori loco pueri, qui diuino conspectu ahi
+            <lb ed="#V" n="2"/>que vlla spe priuati sunt, inferius subiint, qui
+            <lb ed="#V" n="3"/>vero patres cum certa spe beatitudinis
+            potiun<lb ed="#V" n="4" break="no"/>dae esusdem conspectu saluatorem
+            praestolaban<lb ed="#V" n="5" break="no"/>tur, in supremo fuerint receptaculo.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2341">
+            <lb ed="#V" n="6"/><milestone ed="#V" unit="p" rend="indent"/> Quapropter ad argumentum in fauorem
+            al<lb ed="#V" n="7" break="no"/>terius opinionis factum respondetur, quod recepta
+            <lb ed="#V" n="8"/>culorum ordo non est perpendendus tam
+            se<lb ed="#V" n="9" break="no"/>cundum accident arium differentiam, quam
+            se<lb ed="#V" n="10" break="no"/>cundum essentialem. Essentialis vero est illa,
+            <lb ed="#V" n="11"/>quae sumitur secundum poenarum genus,
+            scili<lb ed="#V" n="12" break="no"/>cet sensus &amp; damni, &amp; ideo illi sunt subtus, &amp;
+            <lb ed="#V" n="13"/>supra. Accidentaria vero est illa, quae sumitur
+            <lb ed="#V" n="14"/>secundum tempus. Et ideo in utroque loco illi,
+            <lb ed="#V" n="15"/>qui perpetuam patiuntur, sunt inferius, qui
+            tem<lb ed="#V" n="16" break="no"/>poralem superius.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2368">
+            <lb ed="#V" n="17"/><milestone ed="#V" unit="p" rend="indent"/> At nosse hie oportet, quod non cuncta
+            in<lb ed="#V" n="18" break="no"/>fernorum supplicia eos, qui purgantur, torquem
+            <lb ed="#V" n="19"/>vt distinct. 5o. monstrabitur, sed solus ignis,
+            cu<lb ed="#V" n="20" break="no"/>ius natura est purgare.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2380">
+            <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Quomom autem hic inferiorum &amp; superiorum
+            <lb ed="#V" n="22"/>ordo distinguatur, coniecturis explorandum
+            <lb ed="#V" n="23"/>est. Nam cum qui centro terrae quocunque uersus
+            <lb ed="#V" n="24"/>fiat ascensus, nempe, ad superficiem, quae
+            rotun<lb ed="#V" n="25" break="no"/>da est, appropinquatio, dubium est versus quod
+            <lb ed="#V" n="26"/>punctum coeli ascensio illa locorum sit
+            consi<lb ed="#V" n="27" break="no"/>deranda. Et respondere possumus, quod versus
+            <lb ed="#V" n="28"/>orientem aut versus angelum mediae diei, quae
+            <lb ed="#V" n="29"/>puncta sunt caeli praestantis sima. Vel aliter
+            for<lb ed="#V" n="30" break="no"/>tasse dicendum, quod cum damnati sint in
+            cen<lb ed="#V" n="31" break="no"/>tro in circulo quocunque uersus sunt illi, qui
+            <lb ed="#V" n="32"/>purgantur, &amp; superius, quo ignis non attingit,
+            <lb ed="#V" n="33"/>sunt pueri, &amp; in alio supremo circulo erant
+            pa<lb ed="#V" n="34" break="no"/>tres.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2414">
+            <lb ed="#V" n="35"/><milestone ed="#V" unit="p" rend="indent"/> Vtrum autem una sit omnium cauerna, non
+            <lb ed="#V" n="36"/>dum inter patres constitutum est, quia ex
+            sa<lb ed="#V" n="37" break="no"/>cris literis colligi, non potest, sed ex
+            coniectu<lb ed="#V" n="38" break="no"/>ris. Atqui quantum ad nudas animas non est
+            <lb ed="#V" n="39"/>necessaria caueruarum distinctio, quam cum nul
+            <lb ed="#V" n="40"/>Ia grauitate deorsum ferantur, possunt in
+            subli<lb ed="#V" n="41" break="no"/>mi quasi in aere esse suspensae. Post
+            resurrectio<lb ed="#V" n="42" break="no"/>nem uero, quia damnatorum corpora nulla
+            <lb ed="#V" n="43"/>erunt agilitate dotata, cuncta referuntur ad cen
+            <lb ed="#V" n="44"/>tum, quare tunc si cauerna est in imo centro
+            <lb ed="#V" n="45"/>terrae, necesse est dicere, quod erunt congesta &amp;
+            <lb ed="#V" n="46"/>aliud super alio cong lomerata ad centrum, &amp;
+            <lb ed="#V" n="47"/>ut in acerno lapides, compressa, saxorum
+            in<lb ed="#V" n="48" break="no"/>star, quae in cammo ignis exuruntur, ut fiant
+            <lb ed="#V" n="49"/>calix. Portento sa miserorum calamitas, altis
+            si<lb ed="#V" n="50" break="no"/>maque meditatione exhorrenda. Nisi torte Deo
+            <lb ed="#V" n="51"/>aliter disponente ita sint corpora illic
+            pendu<lb ed="#V" n="52" break="no"/>la, ut inuicem non se tangant. Qui autem
+            dice<lb ed="#V" n="53" break="no"/>re uoluerit fore tunc in pauimento lacentia,
+            ne<lb ed="#V" n="54" break="no"/>cesse est dicat, cauentae illius concauitatem non
+            <lb ed="#V" n="55"/>esse circum centrum, nam alias illuc corruentia
+            <lb ed="#V" n="56"/>corpora conceruarentur, sed citra centrum. Et
+            <lb ed="#V" n="57"/>tunc distinguenda esset alia cauerna, quae esset
+            <lb ed="#V" n="58"/>puerum cum suis corporibas receptaculum.
+            <lb ed="#V" n="59"/>Nisi forsan supra terra sint deinceps
+            habitatu<lb ed="#V" n="60" break="no"/>ri, de quo distin. 7. rursum dubitabimus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2475">
+            <lb ed="#V" n="61"/><milestone ed="#V" unit="p" rend="indent"/> At uero contra id, quod de limbo patrum
+            di<lb ed="#V" n="62" break="no"/>ctum est, arguitur. Limbus patrum idem est,
+            <lb ed="#V" n="63"/>quod sinus Abrahae, ut Lucae. 16. admonemur,
+            <lb ed="#V" n="64"/>ubi legitur, quod mortuus Lazarus portacus
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>T est ab angelis in sinum Abrahae, sinus autem
+            <lb ed="#V" n="66"/>Abrahae etiam nunc perseuerat, ait enim Augustinus.
+            <lb ed="#V" n="67"/>9. lib. confessionem de Nebridio, amico suo,
+            <lb ed="#V" n="68"/>quod in sinu Abrahae uiuebat, nunc autem
+            ne<lb ed="#V" n="69" break="no"/>mo purgatus descendit ad inferos, ergo non
+            <lb ed="#V" n="70"/>fuit illic limbus patrum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2502">
+            <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="indent"/> Secundo idem August. 12. super Gene. ad
+            li<lb ed="#V" n="72" break="no"/>teram cap. 3j. ait, nondum inuenisse inferos
+            ap<lb ed="#V" n="73" break="no"/>pellatos ubi iustorum animae requiescunt, &amp; in
+            <lb ed="#V" n="74"/>ferius subdit, Nec mihi occurrit inferos
+            alicu<lb ed="#V" n="75" break="no"/>bi in bonum posuisse scripturam canonicam,
+            <lb ed="#V" n="76"/>Iimbus autem Abrahae in bonum sonat, vbi
+            <lb ed="#V" n="77"/>iustorum animae requiescunt, ergo nunquam
+            <lb ed="#V" n="78"/>fuit sub terra.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2523">
+            <lb ed="#V" n="79"/><milestone ed="#V" unit="p" rend="indent"/> Ob hoc ergo statuitur tertia conclusio. Si
+            <lb ed="#V" n="80"/>nus Abrahae est quicunque locus, quo animae
+            <lb ed="#V" n="81"/>compurgatae requiescunt, qui ideo per se
+            para<lb ed="#V" n="82" break="no"/>disus caelestis est, accidit tamen ei ante orbem
+            <lb ed="#V" n="83"/>redemptum, vt esset sub terra. Nomen enim
+            <lb ed="#V" n="84"/>hoc, sinus Abrahae, ex fide Abrahae originem
+            <lb ed="#V" n="85"/>duxit. Nemo enim post peccatum Adae, ut
+            cre<lb ed="#V" n="86" break="no"/>berrime diximus, nisi per vnius fidem Christi
+            <lb ed="#V" n="87"/>seruari potuit, iuxta illud Actuum. 4. Non est
+            <lb ed="#V" n="88"/>aliud nomen datum sub caelo, in quo oporteat
+            <lb ed="#V" n="89"/>nos saluos fieri. Primus autem mortalium, cum
+            <lb ed="#V" n="90"/>quo Deus de mysterio uenturi Mes siae
+            tracta<lb ed="#V" n="91" break="no"/>uit, fuit Abraham, cui pollicitus fuit, in semme
+            <lb ed="#V" n="92"/>suo omnes gentes benedictionem suscepturas,
+            <lb ed="#V" n="93"/>&amp; quia in senectute sua &amp; vxoris iam effoetae
+            <lb ed="#V" n="94"/>id credidit, fidei laudem meruit, iuxta illud
+            Ge<lb ed="#V" n="95" break="no"/>ne. 15. Credidit Abraham Deo, &amp; reputatum
+            <lb ed="#V" n="96"/>est illi ad iustitia, quod ad Roma. 4 refert
+            Apo<lb ed="#V" n="97" break="no"/>stolus. Ob idque characterem circuncisionis
+            ac<lb ed="#V" n="98" break="no"/>cepit, quae erat signaculum &amp; professio
+            iusti<lb ed="#V" n="99" break="no"/>tiae fidei, atque adeo nomen haereditauit, ut ait
+            <lb ed="#V" n="100"/>Apostolus, ut esse pater omnium credentium &amp;
+            <lb ed="#V" n="101"/>quia patris est filios in sinu suo souere &amp;
+            pro<lb ed="#V" n="102" break="no"/>tegere, sicut gallinam sub alias suos
+            comple<lb ed="#V" n="103" break="no"/>citur pullos, inde finus Abrabae, ut eodem lib.
+            <lb ed="#V" n="104"/>ait Augustinus locus ille, quicunque sit, censetur, ubi
+            <lb ed="#V" n="105"/>nitore fidei &amp; charitatis sine macula &amp; sine
+            ru<lb ed="#V" n="106" break="no"/>ga splendentes requiescunt. Et quoniam ante
+            <lb ed="#V" n="107"/>Christi mortem, quando pretium redemptionis
+            <lb ed="#V" n="108"/>solutum non erat, nemo in caelum recipi
+            pote<lb ed="#V" n="109" break="no"/>rat, sinus ille quo iusti recondebantur ab
+            Hae<lb ed="#V" n="110" break="no"/>breis apotheca &amp; custodia iustorum dicebatur,
+            <lb ed="#V" n="111"/>a Christo autem appellatus fuit sinus
+            Abra<lb ed="#V" n="112" break="no"/>hae, ut fidem significaret, in cuius uirtute
+            seru<lb ed="#V" n="113" break="no"/>batur. Itaque limbus ille bifariam est
+            conside<lb ed="#V" n="114" break="no"/>randus, nam quatenus spe certa patres illi
+            re<lb ed="#V" n="115" break="no"/>creabantur possidendae regni haereditatis sinus
+            <lb ed="#V" n="116"/>Abrahae appellabatur, sed quatenus aliquid eis
+            <lb ed="#V" n="117"/>requiei deerat, quia nondum uisione Dei
+            frue<lb ed="#V" n="118" break="no"/>bantur, dicebatur limbus inferni.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2613">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Quapropter haesitare quis posset, utrum
+            ca<lb ed="#V" n="120" break="no"/>rentia illa uisionis diuinae aliquatenus eos
+            af<lb ed="#V" n="121" break="no"/>fligeret. Respondetur, negari non posse, quin ex
+            <lb ed="#V" n="122"/>natura rei, nempe, desiderii, quo ardebant
+            aduen<lb ed="#V" n="123" break="no"/>tus Messie, per quem erant in possessionem
+            hae<lb ed="#V" n="124" break="no"/>reditatis mittendi, afflictarentur. Sed tamen
+            cer<lb ed="#V" n="125" break="no"/>ta spes, quam suae foelititatis habebant, &amp;
+            prae<lb ed="#V" n="126" break="no"/>terea quia cognoscebant secundum diuinam
+            <lb ed="#V" n="127"/>dispositionem, quae omni est aequitate plena,
+            <lb ed="#V" n="128"/>cuique suam habebant uoluntatem conforme,
+            <pb ed="#V" n="192-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>aduentum domini non tard are, diuina
+            cousola<lb ed="#V" n="2" break="no"/>aione eandem afflictiouem, vel repensabant, vel
+            <lb ed="#V" n="3"/>cohibebant. Vnde illa suspiria, vt caeli iustum
+            <lb ed="#V" n="4"/>rorarent, &amp; quod Deus coelos inclinaret, &amp;
+            de<lb ed="#V" n="5" break="no"/>scenderet, &amp; similia, non tam afflictionis erant
+            <lb ed="#V" n="6"/>indicia, quam firmissimae spei &amp; ardentissimae
+            <lb ed="#V" n="7"/>charitatis, igitur post Christi mortem,
+            resurre<lb ed="#V" n="8" break="no"/>ctionem &amp; scensionem sinus Abrahae caelestis
+            <lb ed="#V" n="9"/>paradisus est, quae nomen propter dignitatem
+            <lb ed="#V" n="10"/>fidei retinet. In quo sensu ecclesia in
+            defuncto<lb ed="#V" n="11" break="no"/>rum exequiis Deum precatur, vt eos in sinu
+            <lb ed="#V" n="12"/>Abrahae suscipiat. Atque illic. Aug. suum
+            puta<lb ed="#V" n="13" break="no"/>bat esse Nebridium. Et sinu Abrahae ait, animas
+            <lb ed="#V" n="14"/>sanctorum expectare resurrectionem, per quani
+            <lb ed="#V" n="15"/>sua recipiant corpora.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2675">
+            <lb ed="#V" n="16"/><milestone ed="#V" unit="p" rend="indent"/> Ex quo fit tandem consequens, sinum
+            Abra<lb ed="#V" n="17" break="no"/>hae significare per se locum, in quo Deus facie
+            <lb ed="#V" n="18"/>ad factem videtur, nam visio illa est merces
+            fi<lb ed="#V" n="19" break="no"/>dei Christi, quam professus est Abraham. Fuit
+            <lb ed="#V" n="20"/>nihilominus eidem Abrahae sinui ante Christi
+            <lb ed="#V" n="21"/>mortem aacidentarium, vt tunc illa visione non
+            <lb ed="#V" n="22"/>illustraretur. In illis vero quadraginta diebus
+            <lb ed="#V" n="23"/>inter resurrectionem &amp; ascensionem
+            interiectis<lb ed="#V" n="24" break="no"/>sinus Abrahae erat in superficie terrae, ubi
+            ani<lb ed="#V" n="25" break="no"/>mae illae beatae Deum videbant, iuxta uerbum
+            <lb ed="#V" n="26"/>Christi ad lationem, Hodie mecum erit in
+            para<lb ed="#V" n="27" break="no"/>diso. Vnde vt ad Augustinum respondeamus,
+            <lb ed="#V" n="28"/>quando dicit, inferos non appellari vbi
+            iusto<lb ed="#V" n="29" break="no"/>rum animae requiescunt, neque in bono
+            vsurpa<lb ed="#V" n="30" break="no"/>ri, intelligit, ea ratione, qua infert &amp; limbns
+            si<lb ed="#V" n="31" break="no"/>gnificant, non quidem quietis rationem, sed
+            <lb ed="#V" n="32"/>quietis defectum. Nihilominus accidentarie fue
+            <lb ed="#V" n="33"/>nunc coniuncta infernus, id est, locus sub terra
+            <lb ed="#V" n="34"/>&amp; sinus Abrahae. Sic s. Tho. respondet &amp; aliit,
+            <lb ed="#V" n="35"/>quamuis meus, illic Aug. non sit satis liquida.
+            <lb ed="#V" n="36"/>Fortasse nanque aliquando ea fuit imbutus
+            o<lb ed="#V" n="37" break="no"/>pinione quam post deseruit ] vt arti. proximo
+            <lb ed="#V" n="38"/>videbitur quod animae non euoleut in caelum
+            <lb ed="#V" n="39"/>usque ad diem iudicii, sed sint etiam nunc in
+            <lb ed="#V" n="40"/>limbo qui non erat nec est subter terram. Et
+            <lb ed="#V" n="41"/>idcirco ait de sanctis patribus nunquam esse
+            <lb ed="#V" n="42"/>assertum, descendendi ad inferos tanquam ad si
+            <lb ed="#V" n="43"/>num Abrahae, quare illud Gen 44 de Iacob, De
+            <lb ed="#V" n="44"/>ducetis senectutem meam tum tristitia ad infer
+            <lb ed="#V" n="45"/>nos, de loco damnatorum intelligit. Videtur
+            <lb ed="#V" n="46"/>enim, inquit, hoc magis rimuisse, ne nimia
+            tristi<lb ed="#V" n="47" break="no"/>tia sic perturbaretur, ut non ad requiem
+            beato<lb ed="#V" n="48" break="no"/>rum iret, led ad inferos peccatorum, quae re
+            ue<lb ed="#V" n="49" break="no"/>ra interpretatio non est nisi docta. Quare &amp;
+            co<lb ed="#V" n="50" break="no"/>dem pacto illud Iob. 17. intellgi potest, In pro
+            <lb ed="#V" n="51"/>tundislimum internum descendet omnia mea.
+            <lb ed="#V" n="52"/>Tametsi &amp; de limbo patrum ratione supra
+            di<lb ed="#V" n="53" break="no"/>ca intelligi possit, quem insinuauerat dicens,
+            <lb ed="#V" n="54"/>Infernus domus mea est. Vnde subdit, Putasne
+            <lb ed="#V" n="55"/>saltem ibi erit requies mihi, quia illic in limbo
+            <lb ed="#V" n="56"/>non erat plena.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2767">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur principale argumentum
+            <lb ed="#V" n="58"/>respondetur, concludere quod loco &amp; situ lim
+            <lb ed="#V" n="59"/>bus patrum &amp; infernus idem sit, nempe, sub
+            ter<lb ed="#V" n="60" break="no"/>ra, &amp; quod probabileus duximus, in eadem
+            con<lb ed="#V" n="61" break="no"/>cauitate. Sed nihilominus limbus patrum est in
+            <lb ed="#V" n="62"/>suprema parte, quo ignis inferni non attingit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2785">
+            <lb ed="#V" n="63"/>Ad secundum commune fere omnium
+            respon<lb ed="#V" n="64" break="no"/>sum est, sic intelligentium articulum fidei de
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>descensu Christi ad inferos, quod non
+            descen<lb ed="#V" n="66" break="no"/>derit, nisi usque ad limbum patrum, &amp; quia
+            il<lb ed="#V" n="67" break="no"/>los inde eduxit, dicitur infernum momordisse,
+            <lb ed="#V" n="68"/>accipiendo infernum pro omnibus simul
+            rece<lb ed="#V" n="69" break="no"/>ptaculi, quorum pars erat ille limbus, qui
+            reli<lb ed="#V" n="70" break="no"/>ctus est uacuus, nam nec de limbo puerorum,
+            <lb ed="#V" n="71"/>nec de inferno damnatorum vllum excepit. Et
+            <lb ed="#V" n="72"/>sic intelligitur illud Zachariae. 6. Tu uero in
+            san<lb ed="#V" n="73" break="no"/>guine testamenti eduxisti uinctos de lacu.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2814">
+            Ne<lb ed="#V" n="74" break="no"/>que uero, ut communis habet opinio, de
+            purga<lb ed="#V" n="75" break="no"/>torio quempiam eripuit, nisi illos, qui
+            secun<lb ed="#V" n="76" break="no"/>dum diuinam iustitiam essent purgati. Aut illos
+            <lb ed="#V" n="77"/>ut. 3 p. q. 52. artic. 8. ait Sanctus Thomas qui dum viuerent
+            <lb ed="#V" n="78"/>per fidem &amp; deuotionem ad mortem Christi,
+            <lb ed="#V" n="79"/>meruerunt vt illuc descendente liberarentur. Et
+            <lb ed="#V" n="80"/>re vera si rigorem iustitiae Dei speculemur, ita
+            <lb ed="#V" n="81"/>dicendum est. Nihilominus profecto, ut
+            supe<lb ed="#V" n="82" break="no"/>rius dicebamus, nihil absurdi dixisse uidetur
+            <lb ed="#V" n="83"/>qui dixeris, ex singuli priuilegio tunc Christum
+            <lb ed="#V" n="84"/>inde omnes liberasse, idque uirtute suae
+            passio<lb ed="#V" n="85" break="no"/>nis nam si eadem uirtute, qua indulgentiae
+            pon<lb ed="#V" n="86" break="no"/>tificiae modo nituntur, propter aliquod
+            celeber<lb ed="#V" n="87" break="no"/>rimum factum aut festum conceduntur
+            indul<lb ed="#V" n="88" break="no"/>gentiae, &amp; nonnunquam liberationes animarum
+            <lb ed="#V" n="89"/>a purgatorio, nil mirum si in tanta testiuit
+            a<lb ed="#V" n="90" break="no"/>te, quantam tunc inferis presentia Christi
+            atu<lb ed="#V" n="91" break="no"/>lit, libertate omnes donarentur, qui filii Dei,
+            <lb ed="#V" n="92"/>erant. Et uidetur sententia Augustini loco
+            cita<lb ed="#V" n="93" break="no"/>to. 2. super Gen. ca 33. ubi ait, Christi animam
+            <lb ed="#V" n="94"/>descendisse usque ad ea loca, in quibus peccato
+            <lb ed="#V" n="95"/>res cruciantur, quos esse soluendos occulta sua
+            <lb ed="#V" n="96"/>nobis iustitia indicabat. Quo sensu intelligit
+            <lb ed="#V" n="97"/>illud Petri Actuum. 2. Quem Deus suscitauit
+            <lb ed="#V" n="98"/>ex mortuis solutis doloribus inferoruin, quia
+            <lb ed="#V" n="99"/>non poterat teneri ab cis. Et eadem uidetur
+            sen<lb ed="#V" n="100" break="no"/>tentia Damasce. in serm. de fideli. defun ubi ait,
+            <lb ed="#V" n="101"/>quod eduxit omnes illos, qui in fide formata
+            <lb ed="#V" n="102"/>discesserant, Atque hoc pacto efficacior
+            intelli<lb ed="#V" n="103" break="no"/>gitur morsus, quo infernum momordit,
+            scili<lb ed="#V" n="104" break="no"/>cet, ut ex quatuor receptaculis, duo euacuerit.
+            <lb ed="#V" n="105"/>Sed hoc iudicio prudent ium committitur, dum
+            <lb ed="#V" n="106"/>ecclesia aliud non definit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2888">
+            Tertium argumentum
+            <lb ed="#V" n="107"/>solutum restat, ubi concessimus ambos limbos
+            <lb ed="#V" n="108"/>esse in codem loco, extra ignemtamen, licet il.
+            <lb ed="#V" n="109"/>le puerorum sit ordine inferior.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2897">
+            <lb ed="#V" n="110"/><milestone ed="#V" unit="p" rend="indent"/> Et pari tandem proportione solutum restat
+            <lb ed="#V" n="111"/>&amp; quartum.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3fd0s-Dd1e2907">
+          <head xml:id="ddsliv-b3fd0s-Hd1e2909">Articulus 3</head>
+          <head xml:id="ddsliv-b3fd0s-Hd1e2911" type="question-title">Utrum statim post mortem quorumcumque animae in istorum aliquem locorum deducantur</head>
+          <p xml:id="ddsliv-b3fd0s-d1e2914">
+            <lb ed="#V" n="112"/>ARTICVLVS. III.
+            <lb ed="#V" n="113"/>Vtrum statim post mortem
+            quoruncun<lb ed="#V" n="114" break="no"/>quae animae in istorum aliquem lo
+            <lb ed="#V" n="115"/>eorum deducantur,
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e2925">
+            <lb ed="#V" n="116"/><milestone ed="#V" unit="p" rend="initial"/> O C ordine receptaculis dispo
+            <lb ed="#V" n="117"/>sitis, quaeritur de modo, quo
+            <lb ed="#V" n="118"/>illuc animae ingrediantur, &amp;
+            <lb ed="#V" n="119"/>articu. seq. de modo, quo
+            exe<lb ed="#V" n="120" break="no"/>ant Quaeritur ergo, utrum
+            eo<lb ed="#V" n="121" break="no"/>dem momento, quo anima
+            <lb ed="#V" n="122"/>corporis ergastulo liberatur,
+            <lb ed="#V" n="123"/>ad suum deducatur receptaculum.. Et arguitur
+            <pb ed="#V" n="193-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>4 parte regatiua. Anima, ut 1. de aia lex. 49.
+            <lb ed="#V" n="2"/>&amp; subseque autor est. Aristo. cum sit adtus
+            corpo<lb ed="#V" n="3" break="no"/>ris, per le de loco ad locum non mouetur, sed per
+            <lb ed="#V" n="4"/>accides ad motum corporis, quenadmod um idem
+            <lb ed="#V" n="5"/>ait Philosophus, quod motis nobis mouentur ea,
+            <lb ed="#V" n="6"/>que in nobis sunt, ergo anima separata
+            moue<lb ed="#V" n="7" break="no"/>ri localiter non potest, quandoquidem localis
+            mo<lb ed="#V" n="8" break="no"/>tus a corpore pendere uideatur, unde
+            colligi<lb ed="#V" n="9" break="no"/>tur, quod anima exuta corpore, si non portetur,
+            <lb ed="#V" n="10"/>ad nullum ualeat receptaculum commigrare, quod
+            <lb ed="#V" n="11"/>aute portetur ab aliis non est necesse. Secundo.
+            <lb ed="#V" n="12"/>Videntur iustorum animae, in quibus nulla
+            reatu<lb ed="#V" n="13" break="no"/>macula purganda existit, in nullum protinus
+            re<lb ed="#V" n="14" break="no"/>ceptaculum euolare, nam si in aliquod euolaren,
+            <lb ed="#V" n="15"/>illud esset caelum, quod aute illuc non ferantur,
+            ui<lb ed="#V" n="16" break="no"/>detur sentire Aug. in glossa super illud Psalmi.
+            <lb ed="#V" n="17"/>36. Adhuc pusillum &amp; non erit peccatum, dicens,
+            <lb ed="#V" n="18"/>quod licet sancti liberentur in fine uitae, post hac
+            <lb ed="#V" n="19"/>tame uita non ibi erunt sancti, quibus dicetur,
+            <lb ed="#V" n="20"/>Venite benedicti patris mei. Et in Enchirid. c.
+            <lb ed="#V" n="21"/>100. (quod refertur. 13. q. 2. can-tepus lait,
+            Tem<lb ed="#V" n="22" break="no"/>pus quod inter hominis mortem &amp; ultimam
+            re<lb ed="#V" n="23" break="no"/>surrectione interposi tum est, animas abditis
+            re<lb ed="#V" n="24" break="no"/>ceptaculis continet, sicut quaeque digna est, uel re
+            <lb ed="#V" n="25"/>quie, uel aerumna per eo, quod sortita est in
+            car<lb ed="#V" n="26" break="no"/>ne dum uiueret.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3007">
+            In contrarium tamen est, quod
+            <lb ed="#V" n="27"/>de iustis ait Paulus ad Philippem. i. Cupio dissolui
+            <lb ed="#V" n="28"/>&amp; esse cum Christo, ex quo Greg. 4 dialogo.
+            in<lb ed="#V" n="29" break="no"/>fert. Qui ergo Christunin caelo esse non dubitat,
+            <lb ed="#V" n="30"/>nec Pauli animam esse in caelo negat. Et de danna
+            <lb ed="#V" n="31"/>tis habet Lucae. 16. Mortuus est diues &amp;
+            sepul<lb ed="#V" n="32" break="no"/>tus est in inferno, ut uulgo legitur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3024">
+            <lb ed="#V" n="33"/><milestone ed="#V" unit="p" rend="indent"/> Ouaestio in duobus argumentis tres conclu
+            <lb ed="#V" n="34"/>fiones deposcit. Primo enim argumento
+            quae<lb ed="#V" n="35" break="no"/>stio submouetur, utrum anima separata per
+            <lb ed="#V" n="36"/>se moueatur localiter, quae, pfecto quaestio non
+            <lb ed="#V" n="37"/>est conteneda, nam cum unicuique, rei actiones iuxta
+            <lb ed="#V" n="38"/>naturam suam congruant, &amp; anima non sit per se lup
+            <lb ed="#V" n="39"/>positum, sed forma suppositi, quinuis anima
+            sepa<lb ed="#V" n="40" break="no"/>rata possit per se intelligere &amp; uelle, quia
+            ill<lb ed="#V" n="41" break="no"/>sunt actiones a corpore non dependent es, non tamen
+            <lb ed="#V" n="42"/>posse uidetur secundum locum moueri, eo quod
+            mo<lb ed="#V" n="43" break="no"/>tus localis corporalis sit. Et secundo arguitur,
+            <lb ed="#V" n="44"/>quia si anima moueretur secundum locum, deberet
+            <lb ed="#V" n="45"/>moueri successiue secundum tempus nostrum
+            quen<lb ed="#V" n="46" break="no"/>admodum mouetur in corpore, nam dicere quod
+            mo<lb ed="#V" n="47" break="no"/>uebitur secundum angelorum instantie, quae non
+            <lb ed="#V" n="48"/>sunt nostri teporis, esse concedere eidem rei
+            <lb ed="#V" n="49"/>duos diuersissimos mouendi modos suapte
+            na<lb ed="#V" n="50" break="no"/>tura conipetere, neque rursus dicere, quod
+            separa<lb ed="#V" n="51" break="no"/>ta mouebitur secundum tempus nostrum, uidetur
+            <lb ed="#V" n="52"/>rationi consentaneum, propterea quod sit tunc
+            pu<lb ed="#V" n="53" break="no"/>rus spiritus, atque adeo nullatenus a loco &amp; tempore
+            <lb ed="#V" n="54"/>pendens. Tertio. Si anima separata se ipsam
+            <lb ed="#V" n="55"/>mouere ualeret, com sequens fieret, ut posset
+            sub<lb ed="#V" n="56" break="no"/>inde mouere corpus, quemadmodum angelus,
+            <lb ed="#V" n="57"/>postquam est pariter spiritus, cui corpora sub
+            <lb ed="#V" n="58"/>sunt, consequens tamen ostendit falsum
+            Di<lb ed="#V" n="59" break="no"/>Tho. 1. part. q. 117. articul. 4 quia ob id, quod sua
+            <lb ed="#V" n="60"/>parte natura est actus corporis, non habet nisi
+            <lb ed="#V" n="61"/>unicum determinatum medium ipsum mouendi,
+            <lb ed="#V" n="62"/>scilicet, animando &amp; uiuificando quare nec mem.
+            <lb ed="#V" n="63"/>brum mortuum dum est in corpore mouere
+            <lb ed="#V" n="64"/>potest, neque corpus egressa potest suum mouere
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>cadauer. Item consequeretur quod posset dum
+            <lb ed="#V" n="66"/>uellet corpus relinquere &amp; abire nuda.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3103">
+            <lb ed="#V" n="67"/><milestone ed="#V" unit="p" rend="indent"/> Certe argumenta non sunt despicanda,
+            ni<lb ed="#V" n="68" break="no"/>hilominus const tuitur prima conclusio. Ani.
+            <lb ed="#V" n="69"/>ma separata potest se ipsam localiter mouere.
+            <lb ed="#V" n="70"/>Conclusio in sententia Aristotelis non potest
+            <lb ed="#V" n="71"/>planum fundamentum habere, eo quod de
+            ani<lb ed="#V" n="72" break="no"/>ma separata nunquam fuit clare locutus,
+            ne<lb ed="#V" n="73" break="no"/>que praeter intelligere &amp; uelle de aliqua eius
+            <lb ed="#V" n="74"/>actione tractauit, nisi in corpore. Probatur
+            ta<lb ed="#V" n="75" break="no"/>men hac ratione. Anima, ut distinctione. 47.
+            <lb ed="#V" n="76"/>articulo. 1. monstrauimus, est per se
+            subsi<lb ed="#V" n="77" break="no"/>stens, nempe, natura sua potens separata
+            sub<lb ed="#V" n="78" break="no"/>sistere, cui tunc intelligere &amp; uelle competit, de
+            <lb ed="#V" n="79"/>mus ergo praeter legem animam sine culpa
+            <lb ed="#V" n="80"/>&amp; gratia a corpore separatam, ut si homo in
+            <lb ed="#V" n="81"/>puris naturalibus conditus moreretur, qui
+            ne<lb ed="#V" n="82" break="no"/>garet animam se posse mouere, fateri
+            tene<lb ed="#V" n="83" break="no"/>retur, quod eodem loco, quo corpus
+            egredi<lb ed="#V" n="84" break="no"/>tur, deberet perpetuo manere, consequens
+            ta<lb ed="#V" n="85" break="no"/>mem uidet absurdum, nam posset illa aia alia a se
+            di<lb ed="#V" n="86" break="no"/>stantia loca agnoscere, ac subinde appetere,
+            <lb ed="#V" n="87"/>cum ergo suapte natura corpore non indigeat,
+            <lb ed="#V" n="88"/>ut sit, uidetur eade natura ei tribu sse, ut
+            pos<lb ed="#V" n="89" break="no"/>sit de loco in locum migrare. Adde quod cum
+            <lb ed="#V" n="90"/>Aristoteles illa animalia, quae de loco in lo.
+            <lb ed="#V" n="91"/>cum se non possunt conferre, ut conchilia,
+            imper<lb ed="#V" n="92" break="no"/>fectissima esse dixerit, non est animae, cui
+            perfe<lb ed="#V" n="93" break="no"/>ctissimam uitam natura tribuit, illa
+            denegan<lb ed="#V" n="94" break="no"/>da mouendi facultas. Secundo id probatur.
+            <lb ed="#V" n="95"/>Animae separatae possent gregatim uitam
+            du<lb ed="#V" n="96" break="no"/>cere, &amp; Rempub. suo ordine gubernare,
+            pos<lb ed="#V" n="97" break="no"/>sent ergo moueri, secundum quod earum
+            pru<lb ed="#V" n="98" break="no"/>dentia disponeret, possetque unaquaeque
+            incom<lb ed="#V" n="99" break="no"/>modum fugere, si in uno loco ei immineret
+            at<lb ed="#V" n="100" break="no"/>que adeo inde fugiendo recedere.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3180">
+            Item Anima
+            <lb ed="#V" n="101"/>uirtutem motricem uiuen ti corpori impertitur
+            <lb ed="#V" n="102"/>uelut i alia quaecunque uitae opera, ergo
+            post<lb ed="#V" n="103" break="no"/>quam motus localis non repugnat spiritui se
+            <lb ed="#V" n="104"/>parato, non est cur non eandem uirtute separata
+            <lb ed="#V" n="105"/>retineat mouendi se se. Ad haec, ut ar. subseque
+            <lb ed="#V" n="106"/>uidebimus, animae separatae possunt de suis
+            re<lb ed="#V" n="107" break="no"/>ceptaculis exire, &amp; uiuis apparere, ut Augustinus.
+            <lb ed="#V" n="108"/>lib. de cura pro more. gerenda &amp; D. Tho. 1.
+            <lb ed="#V" n="109"/>par. q. 89. arti. 8. ait, ergo possunt localiter
+            mo<lb ed="#V" n="110" break="no"/>ueri, nam si dicas id non posse, nisi Deo eis
+            su<lb ed="#V" n="111" break="no"/>pranaturalem uirtutem tribuente, non est
+            ne<lb ed="#V" n="112" break="no"/>cessarium. Praesertim quod tunc sequeretur,
+            a<lb ed="#V" n="113" break="no"/>nimas damnates non posse a tartaris exire,
+            <lb ed="#V" n="114"/>quod nulla ratione conuincitur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3213">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum igitur argm in capite
+            quaestio<lb ed="#V" n="116" break="no"/>nis propositum respondetur, ob id quod anima
+            <lb ed="#V" n="117"/>sic est actus corporis, ut tamen sit per se
+            subsi<lb ed="#V" n="118" break="no"/>stens, ei conuenire non solum corpus mouere,
+            <lb ed="#V" n="119"/>uerum &amp; seipsam separatam. Et pariter alia
+            <lb ed="#V" n="120"/>soluitur ratio, qua obiiciebatur, animam non et
+            <lb ed="#V" n="121"/>se suppositum, satis enim est per se subsistere,
+            <lb ed="#V" n="122"/>ut mouere se ualeat. Vnde ad aliud
+            respon<lb ed="#V" n="123" break="no"/>detur, non moueri tunc ea successione, quae
+            tem<lb ed="#V" n="124" break="no"/>pore nostro meturatur, ille enim motus a
+            corpo<lb ed="#V" n="125" break="no"/>re pendet, sed secundum tepus angelicum,
+            cu<lb ed="#V" n="126" break="no"/>ius instantia possunt esse immediata, ita ut
+            pos<lb ed="#V" n="127" break="no"/>sit in hoc instanti anima esse in hoc loco, &amp; in
+            <lb ed="#V" n="128"/>altero fine medio tempore esse in alio loco,
+            <pb ed="#V" n="193-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>quemadmodum de angelis ait Sanctus Thomas 1. pa. q.
+            <lb ed="#V" n="2"/>5j. ar. 3. Neque obstat postquam habet naturam
+            <lb ed="#V" n="3"/>quodammodo duplicem, ut scilicet, sit actus
+            cor<lb ed="#V" n="4" break="no"/>poris; &amp; praeterea per se subsistens, quod
+            ha<lb ed="#V" n="5" break="no"/>beat duos illos mouendi modos. Ad
+            postre<lb ed="#V" n="6" break="no"/>mum respondetur negata consequentia, non enim
+            <lb ed="#V" n="7"/>si se animae separatae possunt mouere, fit
+            conse<lb ed="#V" n="8" break="no"/>quens, ut mouere ualeant corpora. Enimuero
+            <lb ed="#V" n="9"/>angeli, quia sunt substantiae spirituales,
+            quo<lb ed="#V" n="10" break="no"/>rum uirtutes non determinantur per respe dum
+            <lb ed="#V" n="11"/>ad corpus, habent ut corpora quaecunque
+            obe<lb ed="#V" n="12" break="no"/>dientia eis sint in locali motu, animae uero non
+            <lb ed="#V" n="13"/>habent uirtutem motricem corporum nisi
+            de<lb ed="#V" n="14" break="no"/>terminatam ad certa corpora, &amp; certum modum,
+            <lb ed="#V" n="15"/>&amp; ideo nequeunt illa nisi uinificando
+            moue<lb ed="#V" n="16" break="no"/>re. Et multo minus consequitur ut possit dum
+            <lb ed="#V" n="17"/>ei libuerit corpus egredi illudq. relinquere, quia
+            <lb ed="#V" n="18"/>cum sit actus corporis, sicut non potest illud
+            <lb ed="#V" n="19"/>ingredi nisi per generationem hominis, ita nec
+            <lb ed="#V" n="20"/>potest abire nisi per eiusdem hominis
+            corru<lb ed="#V" n="21" break="no"/>ptionem. Contra hanc autem definitionem
+            <lb ed="#V" n="22"/>militare uidetur illud Lucae. 19. Factum est,
+            <lb ed="#V" n="23"/>ut moreretur mendicus, &amp; portaretur ab
+            an<lb ed="#V" n="24" break="no"/>gelis in sinum Abrahae, quo uerbo docemur,
+            <lb ed="#V" n="25"/>angelos animas defunctorum deferre, und?
+            ui<lb ed="#V" n="26" break="no"/>detur subsequi, quod non ipsae se ipsas moueant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3308">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Ad hoc per secundam conclusionem
+            respon<lb ed="#V" n="28" break="no"/>detur. Animae defunctorum non quidem
+            neces<lb ed="#V" n="29" break="no"/>sitate, eo quod in sua receptacula conferre se ipsae
+            <lb ed="#V" n="30"/>nequeant, sed aliis de causis deferuntur uel ap
+            <lb ed="#V" n="31"/>angelis uel a daemonibus. Et primo, ut a
+            iusto<lb ed="#V" n="32" break="no"/>rum animabus exordiamur, quae nihil habent
+            <lb ed="#V" n="33"/>purgandum, led cum innocentia baptismali absque
+            <lb ed="#V" n="34"/>macula &amp; ruga, a corporibus liberantur,
+            nul<lb ed="#V" n="35" break="no"/>lam habent acces sitatem, ut ab aliis spiritibus
+            <lb ed="#V" n="36"/>euchantur, sed ipsae euolare possunt.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3333">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="indent"/> Ad intellectum autem huius &amp; subsequentium
+            <lb ed="#V" n="38"/>conclusionum adnotandum eodem momento
+            <lb ed="#V" n="39"/>quo anima corpus exuit, eodem loco
+            iudica<lb ed="#V" n="40" break="no"/>ri, nam illas, quae uel inferno uel purgatorio uel
+            <lb ed="#V" n="41"/>puerorum limbo sunt adigendae, non est
+            pu<lb ed="#V" n="42" break="no"/>tandum in celum ad tribunal Christi prius
+            <lb ed="#V" n="43"/>aduolare, ut sententiam audiant, sed ex
+            corpo<lb ed="#V" n="44" break="no"/>ribus recta in sua quaeque receptacula
+            mittun<lb ed="#V" n="45" break="no"/>eur, cum ergo missio illa sit iudicii sententieque
+            <lb ed="#V" n="46"/>executio, &amp; sententia debeat executionem
+            ante<lb ed="#V" n="47" break="no"/>cedere, tanquam causa effectum, iuxta illud
+            Mat<lb ed="#V" n="48" break="no"/>thaei. 25. Quia dedistis mihi manducare, ite
+            be<lb ed="#V" n="49" break="no"/>nedicti, &amp; quia non dedistis, ite maledicti, con.
+            <lb ed="#V" n="50"/>sequitur ut eodem protinus loco, quo quaeuis
+            <lb ed="#V" n="51"/>anima a corpore expiratur, iudicetur. Fit
+            au<lb ed="#V" n="52" break="no"/>tem iudicium illud mentaliter, reuelatur,
+            in<lb ed="#V" n="53" break="no"/>quam, cuique animae, idque uirtute Christi aut
+            <lb ed="#V" n="54"/>per Angelum custodem, aut certe per
+            infusio<lb ed="#V" n="55" break="no"/>nem specierum aut cognitionis quo statu
+            qui<lb ed="#V" n="56" break="no"/>busque meritis decedant, adiecta sententia, quam
+            <lb ed="#V" n="57"/>inde stat im anima exequi pergit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3383">
+            <lb ed="#V" n="58"/><milestone ed="#V" unit="p" rend="indent"/> Et quia ista iudicii reuelatio fit uirtute &amp;
+            <lb ed="#V" n="59"/>autoritate Christi, cui datum est iudicium
+            face<lb ed="#V" n="60" break="no"/>re, quia ut ipse ait Ioan. 5. Pater non iudicat quen
+            <lb ed="#V" n="61"/>quam, sed omne iudicium dedit filio, in
+            mor<lb ed="#V" n="62" break="no"/>te cuiusque dicitur idem dominus illuc
+            adue<lb ed="#V" n="63" break="no"/>nire. De quo aduentu ait Matthaei. 24.
+            Vigila<lb ed="#V" n="64" break="no"/>te, quia nescitis qua hora Dominus uester
+            uen<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>turus sit, ut bene illic adnotauit Abulensis quae
+            <lb ed="#V" n="66"/>stione. 239. Non quod corpore illic adsit, sed
+            <lb ed="#V" n="67"/>uirtute &amp; effectu. Quemadmodum dicitur
+            ueni<lb ed="#V" n="68" break="no"/>re in cor nostrum dum illud suo numine
+            tan<lb ed="#V" n="69" break="no"/>git. Igitur, ut ad conclusionem reuectamur,
+            <lb ed="#V" n="70"/>iustoruni animae nihil purgandum habentes
+            <lb ed="#V" n="71"/>per se illico possunt i caelum euolare, quia nec
+            <lb ed="#V" n="72"/>facultas eis deest, ut dictum est, mouendi se,
+            ne<lb ed="#V" n="73" break="no"/>que loci, quo iturae sunt notitia, &amp; uiam
+            quo<lb ed="#V" n="74" break="no"/>que sciunt, nam postquam in ipso exitu
+            cor<lb ed="#V" n="75" break="no"/>porum iam sunt beatae, quicquid ad earum
+            <lb ed="#V" n="76"/>beatitudinem attinet, illico noscunt, alioqui non
+            <lb ed="#V" n="77"/>essent perfecte beatae, &amp; quando id non per se
+            <lb ed="#V" n="78"/>possent, per iudicii sententiam agnoscerent.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3433">
+            <lb ed="#V" n="79"/>Praeterea auiditas eos tenet inpetissima in
+            cae<lb ed="#V" n="80" break="no"/>lum cuolandi. Ad haec &amp; lumina obedientia
+            ob<lb ed="#V" n="81" break="no"/>temperandi Christo. Quare sola eius uoluntas
+            <lb ed="#V" n="82"/>&amp; iussio sutfleeret, ut ciuiss me illuc se raperet
+            <lb ed="#V" n="83"/>Nihilominus angelico ministerio euchuntur
+            <lb ed="#V" n="84"/>honoris gratia, &amp; praesertim unaquaeque
+            ani<lb ed="#V" n="85" break="no"/>ma a suo angelo custode eleuantur, quam
+            Chri<lb ed="#V" n="86" break="no"/>sto quasi suo munere functus oflerat.
+            Dein<lb ed="#V" n="87" break="no"/>de &amp; secundum meritorum cuiusque
+            cumu<lb ed="#V" n="88" break="no"/>lum illic angeli aduentant, ut de Diuo
+            Benedi<lb ed="#V" n="89" break="no"/>cto, Antonio &amp; Martino Gregorius atque
+            a<lb ed="#V" n="90" break="no"/>lii referunt, nam tanta est angelorum erga Dei
+            <lb ed="#V" n="91"/>seruos, sibique adeo conseruos charitas, ut non
+            <lb ed="#V" n="92"/>tantum in caelo eos praestolentur, sed
+            morien<lb ed="#V" n="93" break="no"/>tibus adfint, &amp; eorum animas tanquam
+            Chri<lb ed="#V" n="94" break="no"/>sti sponsas ad cius thalamum deferant, &amp;
+            tan<lb ed="#V" n="95" break="no"/>quam uictrices ad triumphum deducant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3472">
+            <lb ed="#V" n="96"/><milestone ed="#V" unit="p" rend="indent"/> De damnatis uero diuersa est ratio, nam et
+            <lb ed="#V" n="97"/>si per latam sententiam mente nouerint cui
+            <lb ed="#V" n="98"/>sint carceni mancipandi, tamen neque oportet
+            <lb ed="#V" n="99"/>eos uiam scire, neque adnuunt, imo
+            renuunt<lb ed="#V" n="100" break="no"/>horrentq. il luc ire. Neque sunt iudici
+            obedien<lb ed="#V" n="101" break="no"/>tes, ut eius iussa capessant, sed odio &amp; rebellio
+            <lb ed="#V" n="102"/>ne recalcitrant. Quare non sufficeret illas
+            ani<lb ed="#V" n="103" break="no"/>mas uerbo mittere, nisi aliqua Dei potestas
+            il<lb ed="#V" n="104" break="no"/>las surriperet, instat secularis iustitiae, quae
+            <lb ed="#V" n="105"/>per suos ministros, reos in carcerem trudit.
+            <lb ed="#V" n="106"/>Praterquam qui potestates illae tenebrarum
+            a<lb ed="#V" n="107" break="no"/>deo sunt animas torquendi cupidae, ut etiam
+            <lb ed="#V" n="108"/>si non iuberen tur, sed tantum permitterentur, eas
+            <lb ed="#V" n="109"/>de corporibus egressas illico surriperent.
+            Qua<lb ed="#V" n="110" break="no"/>re certum est illas proripere, &amp; secum
+            impor<lb ed="#V" n="111" break="no"/>tare. Atque idem est de puerorum animabus
+            <lb ed="#V" n="112"/>sine baptismo decedentium, quamuis non
+            per<lb ed="#V" n="113" break="no"/>mittantur daemones tam truces &amp; feri eas
+            ra<lb ed="#V" n="114" break="no"/>pere, quian unquam se per propriam
+            uolun<lb ed="#V" n="115" break="no"/>tatem illis submiserunt, led tanquam
+            executo<lb ed="#V" n="116" break="no"/>res sententiae aduersus Adam latae, &amp; illius
+            Chri<lb ed="#V" n="117" break="no"/>sti, Nisi quis renatus fuerit ex aqua spiritusan
+            <lb ed="#V" n="118"/>do non intrabit in regnum coelorum, illas ut
+            <lb ed="#V" n="119"/>coniicitur, ad limbum adsportant, ubi illas re
+            <lb ed="#V" n="120"/>liquunt, quia cum non debeant illas torquere,
+            <lb ed="#V" n="121"/>non est cur illas sua praesentia molestent.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3532">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> De illis uero, quae purgatorio
+            deputan<lb ed="#V" n="123" break="no"/>tur, medio modo dicendum. Sciunt, inquam
+            <lb ed="#V" n="124"/>in quem sint locum adigendae. Et quamuis
+            tor<lb ed="#V" n="125" break="no"/>mentorum conditio eas absterreret, ut ire
+            il<lb ed="#V" n="126" break="no"/>luc renuerent, tamen quia obedientes sunt
+            di<lb ed="#V" n="127" break="no"/>uinis mandatis, &amp;jsciunt ad patriam, cui
+            desti<lb ed="#V" n="128" break="no"/>natae sunt, non posse nisi per purgatorium
+            <pb ed="#V" n="194-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>transeuntes perumire, absque alio spiritu, qui
+            <lb ed="#V" n="2"/>eas importaret, sua sponte irent. Vero
+            similli<lb ed="#V" n="3" break="no"/>mum tamen est ab angelo saltem custode illuc
+            <lb ed="#V" n="4"/>deferri, tum ut Angelus animam uiam
+            igno<lb ed="#V" n="5" break="no"/>rantem ducat tum ut sua consolatione
+            ami<lb ed="#V" n="6" break="no"/>sam consortet. Vt solent eos amici, qui in
+            <lb ed="#V" n="7"/>supplicium rapiuntur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3570">
+            At uero chorus
+            Ange<lb ed="#V" n="8" break="no"/>lorum, qui solet tanctas animas in caelum
+            co<lb ed="#V" n="9" break="no"/>mirari, non creditur eas in purgatorium
+            dedu<lb ed="#V" n="10" break="no"/>cere, quoniam iubilus ille angelicus solis
+            purga<lb ed="#V" n="11" break="no"/>tis debetur. At in purgatorio Angeli animas
+            <lb ed="#V" n="12"/>non cruciant, quia non est angelorum caelestium
+            of<lb ed="#V" n="13" break="no"/>ficium eas, ut carnifices torquere.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3586">
+            Neque uero
+            <lb ed="#V" n="14"/>daemones eas torquere existimantur, quia sunt
+            <lb ed="#V" n="15"/>filiae Dei, eiusque regni haeredes &amp; cohaeredes
+            <lb ed="#V" n="16"/>Chritti sed damma ab inferno exultans eas
+            <lb ed="#V" n="17"/>compurgat. Materia uero secundi
+            argu<lb ed="#V" n="18" break="no"/>menti in aliam nos meditatione mittit, ut
+            ex<lb ed="#V" n="19" break="no"/>ploremus, utrum sanctorum animae illico de
+            cor<lb ed="#V" n="20" break="no"/>pore absque mora transferantur in caelum. Et
+            ea<lb ed="#V" n="21" break="no"/>dem est meditatio de illis, quae sunt in
+            purga<lb ed="#V" n="22" break="no"/>torio cum primum fuerint perpugatae. Haud
+            <lb ed="#V" n="23"/>enim defuerunt qui opinione negatiua fuerint
+            <lb ed="#V" n="24"/>intincti. Et sunt qui illam diuo Bernardo
+            tan<lb ed="#V" n="25" break="no"/>quam eius autori impingere moliantur, qui
+            <lb ed="#V" n="26"/>sermone. 4. de festo omnium sanctorum
+            uide<lb ed="#V" n="27" break="no"/>tur eam multis uerbis affirmare. Fuit tamen longe
+            <lb ed="#V" n="28"/>antiquor, nam D, Hierony, super Ezechielem
+            <lb ed="#V" n="29"/>ca. 16. plures antiquorum eosdemque
+            catholi<lb ed="#V" n="30" break="no"/>cos in eandem refert sententiam. Et Vigilantius
+            <lb ed="#V" n="31"/>contra quem idem Hierony. scripsit, eodem
+            te<lb ed="#V" n="32" break="no"/>nebatur erorre. Et si coniecturis agendum est,
+            <lb ed="#V" n="33"/>uidetur a Papia Ioannis discipulo originem
+            du<lb ed="#V" n="34" break="no"/>xisse ex illo scilicet supra memorato errore,
+            <lb ed="#V" n="35"/>quod Christus post sex annorum milliaria
+            uen<lb ed="#V" n="36" break="no"/>eurus essent instauratusque Hierusalem, ubi
+            mil<lb ed="#V" n="37" break="no"/>Ie annis cum iustis regnaret, &amp; postmodum
+            fu<lb ed="#V" n="38" break="no"/>tura essent generalis resurrectio. Inde enim, ut
+            <lb ed="#V" n="39"/>coniicio, in hunc sunt errorem collapsi, quod
+            <lb ed="#V" n="40"/>esque ad illam resurrectionem animae iustorum non
+            <lb ed="#V" n="41"/>sint caelum ingressurx. Quam opinione Ireneus
+            <lb ed="#V" n="42"/>Ii. i. aduersus Valentinianos fuit sequutus, ut
+            <lb ed="#V" n="43"/>in etus prologo colligit Erasmus. Et Tertullia
+            <lb ed="#V" n="44"/>lib. 4. aduersus Marcionem ait, quod sinus
+            Abra<lb ed="#V" n="45" break="no"/>hae, de quo sit mentio Lucae. 16. locus est non
+            <lb ed="#V" n="46"/>caelestis subliminor tamen inseris, interim
+            refri<lb ed="#V" n="47" break="no"/>gerium animarum iustorum, donec
+            consum<lb ed="#V" n="48" break="no"/>matio rerum per resurrectionem omnium
+            ple<lb ed="#V" n="49" break="no"/>nitudine mercedis coelesti apparitura eas
+            ex<lb ed="#V" n="50" break="no"/>pungat. Vbi insinuat iustorum animas non
+            sta<lb ed="#V" n="51" break="no"/>tim in caelum euolare, sed in limbum patrum,
+            <lb ed="#V" n="52"/>ut olim, descendere, quem ideo locum in
+            Apo<lb ed="#V" n="53" break="no"/>logetico cap. ulti. paradisum appellat). Atque
+            <lb ed="#V" n="54"/>huius opinionis sine autorum nominatione
+            me<lb ed="#V" n="55" break="no"/>minit S. Thom. 4. contra gentes cap. 91. ubi de
+            <lb ed="#V" n="56"/>hac re disserit. Et in eadem opinione fuit
+            Lactan<lb ed="#V" n="57" break="no"/>tius lab. 7. Bernardus uero postmodum loco
+            ci<lb ed="#V" n="58" break="no"/>tato non prorsum cum illis antiquis
+            consen<lb ed="#V" n="59" break="no"/>sit, quippe qui sandorum animas in caelo
+            collo<lb ed="#V" n="60" break="no"/>cat, sed ait solum frui uisione humanitatis Chri,
+            <lb ed="#V" n="61"/>sic illud exponens Apocalyp. 6. Sub altare
+            <lb ed="#V" n="62"/>Dei audiui uoces occisorum, Vndica Domine
+            <lb ed="#V" n="63"/>sangumem sanctorum ruorum, &amp;c. Quo utique
+            <lb ed="#V" n="64"/>altaris nomine Christi humanitate designat,
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>cuius sola nunci uisione animae recreantur. Sed
+            <lb ed="#V" n="66"/>postmodum resumpris corporibus ex
+            alcabun<lb ed="#V" n="67" break="no"/>tur, inquit, superaltare, ut diuinitatem
+            conspi<lb ed="#V" n="68" break="no"/>ciant, quia tunc, inquit, Christus ostendet so
+            <lb ed="#V" n="69"/>non in forma serui, sed in forma Deil. Ostendet
+            <lb ed="#V" n="70"/>que subinde patrem &amp; spiritum sanctum, Haec
+            <lb ed="#V" n="71"/>Bernardus. De hac re late in nostris
+            lectioni<lb ed="#V" n="72" break="no"/>bus scripsimus super D. Thomam. 1. 2. quaest. 4
+            <lb ed="#V" n="73"/>artic. 5. quo rem hanc etiam discutit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3722">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Sit ergo tertia praesentis articult conclusio.
+            <lb ed="#V" n="75"/>sanctorum animae, quae uel nil habent
+            purgan<lb ed="#V" n="76" break="no"/>dum, uel iam sunt purgat ae absque, ulla
+            mor<lb ed="#V" n="77" break="no"/>protinus recipiuntur in caelum, ubi diuinam
+            <lb ed="#V" n="78"/>essentiam clara uisione contuentur. Hanc
+            con<lb ed="#V" n="79" break="no"/>clusionem impraesentia rum D. Thom. ceu
+            ca<lb ed="#V" n="80" break="no"/>tholicam affirmat, dicens quod huic ueritati au
+            <lb ed="#V" n="81"/>toritates scripturae canonicae manifeste
+            atte<lb ed="#V" n="82" break="no"/>stantur, &amp; documenta sancto rum patrum,
+            un<lb ed="#V" n="83" break="no"/>de contrarium pro haeresi, inquit, est
+            haben<lb ed="#V" n="84" break="no"/>dum. In summa tamen loco citato solum
+            asse<lb ed="#V" n="85" break="no"/>rit contrarium esse falsum. Iam uero
+            Pontifi<lb ed="#V" n="86" break="no"/>cia authoritate ueritas, haec definita est, nam
+            <lb ed="#V" n="87"/>Ioannes Papa. 22. ut Marsilius refert in. 4. que
+            <lb ed="#V" n="88"/>stio. 13. articu. 3. errorem illum Lanctantii &amp;
+            <lb ed="#V" n="89"/>Irinaei tenuit &amp; publice praedicauit, sed ex
+            De<lb ed="#V" n="90" break="no"/>creto Parisiensis uniuersitatis illum re
+            racta<lb ed="#V" n="91" break="no"/>uit, &amp; tandem Benedictus. 12. in sua extrauag.
+            <lb ed="#V" n="92"/>quae incipit. Animas purgatas, sanciuit
+            tan<lb ed="#V" n="93" break="no"/>quam catholicum, quod animae sanctorum
+            <lb ed="#V" n="94"/>utriusque testamenti postquam Christus in
+            cae<lb ed="#V" n="95" break="no"/>lum ascendit cum primum fuerint purgatae
+            <lb ed="#V" n="96"/>ante corporum resurrectionem sunt in caelo
+            <lb ed="#V" n="97"/>in consortio angelorum &amp; uident diuinam
+            es<lb ed="#V" n="98" break="no"/>seutiam. Et cui Pontifex gratis id
+            sanxis<lb ed="#V" n="99" break="no"/>se uideatur, testimoniis sacrae scripturae &amp;
+            san<lb ed="#V" n="100" break="no"/>ctorum &amp; rationibus comprobatur. Et primum
+            <lb ed="#V" n="101"/>omnium est illud testimonium Pauli 2. ad.
+            Co<lb ed="#V" n="102" break="no"/>rinth. 5. Scimus quoniam si terrena domus
+            no<lb ed="#V" n="103" break="no"/>stra huius habitationis dissoluatur, quod
+            aedifica<lb ed="#V" n="104" break="no"/>tionem ex Deo habemus, domum non manu
+            <lb ed="#V" n="105"/>factam aeternam in caelis, ubi insinuat, nullum
+            <lb ed="#V" n="106"/>esse interuallum aut temporis aut loci, sed quod
+            <lb ed="#V" n="107"/>dissoluta habitatione corporis, illico
+            commi<lb ed="#V" n="108" break="no"/>gramus in aeternam cohabitationem, quae est in
+            <lb ed="#V" n="109"/>caelis. Ad quod alludit aliud Lucae. 16. Facite
+            <lb ed="#V" n="110"/>uobis amigos de mammona iniquitatis, ut cum
+            <lb ed="#V" n="111"/>defeceritis ( scilicet per mortem temporalem)
+            <lb ed="#V" n="112"/>recipiant uos ( idest protinus excipiant) in
+            ae<lb ed="#V" n="113" break="no"/>terna tabernacula. Sed clarius codem loco
+            Pau<lb ed="#V" n="114" break="no"/>lus. Quandiu sumus, inquit, in corpore
+            pere<lb ed="#V" n="115" break="no"/>grinamur a Domino: &amp; quia peregrinari idem
+            <lb ed="#V" n="116"/>est, quod absentem esse, rationem
+            absenti<lb ed="#V" n="117" break="no"/>explicat dicens: per fidem enim cognoscimus
+            <lb ed="#V" n="118"/>&amp; non per speciem: ergo per oppositum esse
+            <lb ed="#V" n="119"/>praesentes Deo est cognoscere per speciem
+            <lb ed="#V" n="120"/>Deum &amp; intuitiue, sed animae sanctorum
+            cor<lb ed="#V" n="121" break="no"/>poribus exutae illico sunt Deo praesentes, nam
+            <lb ed="#V" n="122"/>subiungit continuo Paulus, Habemus
+            uolun<lb ed="#V" n="123" break="no"/>tatem peregrinari a corpore &amp; esse
+            praesen<lb ed="#V" n="124" break="no"/>tes Deo, ergo animae peregrinantes a
+            corpo<lb ed="#V" n="125" break="no"/>re protinus sunt in caelo, atque adeo Deum
+            <lb ed="#V" n="126"/>per speciem non in aenigmate contuentes.
+            <lb ed="#V" n="127"/>Cui &amp; illud consonat ad Philippenses. 1.
+            Cu<lb ed="#V" n="128" break="no"/>pio dissolui &amp; esse cum Christo, quasi null,
+            <pb ed="#V" n="194-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>interfit mora, si modo quisque talis sit qualis
+            <lb ed="#V" n="2"/>Paulus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3853">
+            Vnde Luc. 23 Christus ad Latronem
+            <lb ed="#V" n="3"/>Hodie, inquit, mecum eris in paradiso, quod
+            <lb ed="#V" n="4"/>non potest nisi de uisione beatifica intelligi.
+            <lb ed="#V" n="5"/>Et Actuum. 7. Stephanus, Ecce, inquit, uideo
+            <lb ed="#V" n="6"/>caelos apertos &amp; lesum stantem ad dextris
+            uir<lb ed="#V" n="7" break="no"/>tutis Dei. Quasi illuc esset statim recipiendus.
+            <lb ed="#V" n="8"/>Et Apostoli, ut Matthaei. 19. legitur,
+            assessuri<lb ed="#V" n="9" break="no"/>sun Ch isto ad iudicandum, ergo ante diem
+            <lb ed="#V" n="10"/>iud ci in caelo existunt. Sunt &amp; sarctorum
+            <lb ed="#V" n="11"/>testimonia, ut Augustini. 9. confessio. qui suum
+            <lb ed="#V" n="12"/>Nebridium, ait, esse in illo sinu Abrabae, ubi
+            <lb ed="#V" n="13"/>bibit ad fontem quantam potest sapientiam
+            <lb ed="#V" n="14"/>sine fine felix. Et in lib. supputatio. ait ad
+            san<lb ed="#V" n="15" break="no"/>ctos, Foelices sancti omnes de pulchritudine
+            <lb ed="#V" n="16"/>Dei sam satiamini, de cuius beatis sima uisione
+            <lb ed="#V" n="17"/>semper gaudetis. Et Gregorius. 4 dialogorum,
+            <lb ed="#V" n="18"/>id tanquam catholicum desinit quam plurimis
+            <lb ed="#V" n="19"/>fubiundtis exemplis animarum, qua a
+            corpo<lb ed="#V" n="20" break="no"/>ribus recta in caelum angelorum comitatu per
+            <lb ed="#V" n="21"/>ductae sent. Vnde cap. 25. allegato loco Pauli,
+            <lb ed="#V" n="22"/>Cupio dissolui &amp; esse cum Christo, collectiene
+            <lb ed="#V" n="23"/>hanc subiungit, Qui ergo Christum in caelo
+            es<lb ed="#V" n="24" break="no"/>se non dubitat, nec Pauli animam esse in caelo
+            <lb ed="#V" n="25"/>negat. Et Origenes homil. 3. Is, inquit, qui de
+            <lb ed="#V" n="26"/>corpore exierit, si mundum habuerit cor,
+            sta<lb ed="#V" n="27" break="no"/>tim meretur diuina uidere, quia spiritualia
+            il<lb ed="#V" n="28" break="no"/>L non uiden ur per corpus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3912">
+            <lb ed="#V" n="29"/><milestone ed="#V" unit="p" rend="indent"/> Hic Origenes primam rationem conclusionis
+            <lb ed="#V" n="30"/>insinuat, quae est haec. Vera beatitudo in
+            uisio<lb ed="#V" n="31" break="no"/>ne diuinae essentiae consistit: intellectus autem
+            <lb ed="#V" n="32"/>ad huiusmodi uisionem corporeo
+            phantafma<lb ed="#V" n="33" break="no"/>te non indiget, quia diuina essentia, quae pure
+            <lb ed="#V" n="34"/>spiritus est, per phantasma uideri nequit, quo
+            <lb ed="#V" n="35"/>intellectus in corpore utitur: ergo corpus ad
+            <lb ed="#V" n="36"/>per fedionem beatitudinis essentialem non est
+            <lb ed="#V" n="37"/>necessarium, atque adeo non est cur anima
+            se<lb ed="#V" n="38" break="no"/>parata corporis resurrectionem expectet ad
+            ui<lb ed="#V" n="39" break="no"/>dendum Deum: nam diuina opera ordine &amp;
+            se<lb ed="#V" n="40" break="no"/>pientia sunt disposita: quare si ex natura rei
+            p<lb ed="#V" n="41" break="no"/>sentia corporis ad uisionem illam non est
+            ne<lb ed="#V" n="42" break="no"/>cessaria, error est dicere, absque corporibus
+            ani<lb ed="#V" n="43" break="no"/>mas non uidere Deum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3948">
+            <lb ed="#V" n="44"/><milestone ed="#V" unit="p" rend="indent"/> Quinuero arguitur secundo. Beatitudo, ut
+            <lb ed="#V" n="45"/>Matth. 5. ai. Dominus, merces est operum, quae
+            <lb ed="#V" n="46"/>per Dei gratiam fiunt: mandatum uero Dei Le
+            <lb ed="#V" n="47"/>uitio. 19. ext at. Ne merces mercena ii maneret
+            <lb ed="#V" n="48"/>apud Dominum usque mane: aequis simus
+            er<lb ed="#V" n="49" break="no"/>go Deus nil moratur mercedem ret ribuere: cum
+            <lb ed="#V" n="50"/>ergo in exitu animae a corpore finiatur
+            meren<lb ed="#V" n="51" break="no"/>diltempus, fit ut habenti cor mundum illico
+            <lb ed="#V" n="52"/>merces illa uisionis tribuatur, iuxta illud
+            Mat<lb ed="#V" n="53" break="no"/>thaei. 5. Beati mundo corde: quoniam ipsi
+            Deu<lb ed="#V" n="54" break="no"/>uidebunt. &amp; Apoca lyp. 14. Beati mortui qui in
+            <lb ed="#V" n="55"/>Domino moriuntur, quo infinuatur, illico a
+            <lb ed="#V" n="56"/>morte esse beatos.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e3980">
+            <lb ed="#V" n="57"/><milestone ed="#V" unit="p" rend="indent"/> Et est tertium maximum argumentum, quod si
+            <lb ed="#V" n="58"/>fandorum animae non illico in haereditatem
+            <lb ed="#V" n="59"/>gloriae admittuntur, sed usque ad diem iudicii
+            <lb ed="#V" n="60"/>expecant, non multum nobis profuisset, quod
+            <lb ed="#V" n="61"/>tanto tempore ante illum diem christus nos
+            <lb ed="#V" n="62"/>redemistet: uam poterant animae nostra usque
+            <lb ed="#V" n="63"/>in illum diem ueluti tanctorum patrum in
+            lim<lb ed="#V" n="64" break="no"/>hum descendere: consequens tamen haereticum
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>est contra illud Matt. 4. Poenitentiam agite, &amp;
+            <lb ed="#V" n="66"/>apprepinquabit regnum coelorum:
+            apptopin<lb ed="#V" n="67" break="no"/>quari enim nihil aliud est quam aperiri caelum.
+            <lb ed="#V" n="68"/>Baptismus nanque ut cap. Maiores, de
+            baptis<lb ed="#V" n="69" break="no"/>mo &amp; eius effedu decret um est, regnum
+            caelo<lb ed="#V" n="70" break="no"/>rum aperit. ob idque lex nostra dicitur lex
+            gratia<lb ed="#V" n="71" break="no"/>tiae, quae iam adoptiuos filios non ceu seruos,
+            <lb ed="#V" n="72"/>&amp; ut ait ad Galat. 3. Paul. tanquam paruulos
+            <lb ed="#V" n="73"/>sub paedagogo ab haereditatis posses fione
+            co<lb ed="#V" n="74" break="no"/>hibet, ut antiquos patres, sed tanquam liberis
+            <lb ed="#V" n="75"/>&amp; prouectis eandem haereditatem tribuit.
+            Su<lb ed="#V" n="76" break="no"/>mus enim, ut ad Roma. 8. ait idem Apostolus
+            <lb ed="#V" n="77"/>haeredes Dei, cohaeredes autem Christi, atque
+            <lb ed="#V" n="78"/>adeo ut ipse suam humanitatem in caelum
+            eue<lb ed="#V" n="79" break="no"/>xit, ubi diuina uisione fuitur, sic &amp; omnia sua
+            <lb ed="#V" n="80"/>membra: empe, animas, dummodo sint fine
+            ma<lb ed="#V" n="81" break="no"/>cula &amp; ruga, ad eandem protinus haereditatem
+            <lb ed="#V" n="82"/>admittit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4042">
+            Quarto arguitur. Deus longe
+            pro<lb ed="#V" n="83" break="no"/>pensior ad miserendum est largiendumque
+            prae<lb ed="#V" n="84" break="no"/>mia, quam ad uindicanda crimina, r eprobot um
+            <lb ed="#V" n="85"/>autem animae absque mora per suam iustitiam de
+            <lb ed="#V" n="86"/>truduntur in tartara: quia nulla fingi potest
+            <lb ed="#V" n="87"/>causa, cur debeant corporum resurrectione
+            ex<lb ed="#V" n="88" break="no"/>pectare: &amp; pariter puerorum animae abduntut
+            <lb ed="#V" n="89"/>in limbum, &amp; qui purgandi sunt, addicuntur
+            <lb ed="#V" n="90"/>purgatorio. Ergo cum corpus, ut dictum est,
+            <lb ed="#V" n="91"/>ad uisione intellectualem Dei non sit
+            requisi<lb ed="#V" n="92" break="no"/>tum, fortiori ratione animae corpora exeuntes
+            <lb ed="#V" n="93"/>caelum aduolant. Neque naturalis
+            similitu<lb ed="#V" n="94" break="no"/>do deest, quae rem confirmet. Quod enim in
+            <lb ed="#V" n="95"/>corporibus grauitas est &amp; leuitas, hoc in
+            ani<lb ed="#V" n="96" break="no"/>mabus est merieum &amp; demeritum: ergo sicut
+            <lb ed="#V" n="97"/>graue corpus protinus deorsum fertur, &amp;
+            le<lb ed="#V" n="98" break="no"/>ue sursum, ita &amp; anima lethali crimine onusta
+            <lb ed="#V" n="99"/>at ima descendit, &amp; quae per gratiam Dei sub
+            <lb ed="#V" n="100"/>limem habet affectum, nisi aliquid impediat
+            <lb ed="#V" n="101"/>quod sit purgandum, statim sursum ad Deum
+            <lb ed="#V" n="102"/>aduolat. At secundum igitur argu,
+            respon<lb ed="#V" n="103" break="no"/>derur, primo, ut supra dicere coepimus, quod
+            su<lb ed="#V" n="104" break="no"/>spittone non caret, aliquando Augustinum illa
+            <lb ed="#V" n="105"/>fu sle tentum opinione, quod iustorum animae ante
+            R<lb ed="#V" n="106" break="no"/>nalem resurrectionem non sint in caelo, sed in
+            <lb ed="#V" n="107"/>limbo patrum, qui erat sinus Abrahae, quem non
+            <lb ed="#V" n="108"/>putabat esse sub terram, ut. 12. super Gene. ad
+            It<lb ed="#V" n="109" break="no"/>teram cap. 33. insinuat, sed super terram in
+            ali<lb ed="#V" n="110" break="no"/>quo honora bili loco: nam expresse ait in
+            glos<lb ed="#V" n="111" break="no"/>sa citat a Psalmi, quod post hanc uitam non erunt
+            <lb ed="#V" n="112"/>ibi, ubi erunt sancti, quibus dicetur, Venite
+            be<lb ed="#V" n="113" break="no"/>nedici patris mei, &amp;c. Etenim eius mentem sic
+            <lb ed="#V" n="114"/>interpretari, quod duntaxat uoluerit dicere, quod
+            <lb ed="#V" n="115"/>non habebunt duplicem sto lam animae &amp; corpo.
+            <lb ed="#V" n="116"/>ris, non plene illi uerbo satis facit, Non erunt
+            <lb ed="#V" n="117"/>ibi, ubi erunt sandi. Et secundus locus in
+            En<lb ed="#V" n="118" break="no"/>chiridio id prae se fert, cum tempore inter
+            ho<lb ed="#V" n="119" break="no"/>minis mortem &amp; resurrectionem inter posito
+            <lb ed="#V" n="120"/>dicat animas abditis receptaculis teneri:
+            abdi<lb ed="#V" n="121" break="no"/>ta nanque non caelum, sed terrena
+            habitacu<lb ed="#V" n="122" break="no"/>la designat.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4132">
+            At uero certum est postmodum
+            <lb ed="#V" n="123"/>sententiam mutasse, atq adeo confessum animas
+            <lb ed="#V" n="124"/>in caelo Deum uidere, ut patet locis citatis, &amp;
+            <lb ed="#V" n="125"/>lib. 9. confessio. ubi eum esse ait in loco, in
+            <lb ed="#V" n="126"/>quo Deum uidet, atque aliis locis frequentibus.
+            <lb ed="#V" n="127"/>Qui uero sustinere uoluerit, Augustinum
+            nun<lb ed="#V" n="128" break="no"/>quam aliter, quam ueritas habet, fuisse opinatum,
+            <pb ed="#V" n="195-r"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>gtosset ipsum cum S. Thoma, qui cum ait, non
+            <lb ed="#V" n="2"/>esse nunc ibi, ubi erunt sancti, intelligat, non
+            <lb ed="#V" n="3"/>habere nunc utramque stolam, &amp; cum ait,
+            in<lb ed="#V" n="4" break="no"/>ter mortem hominis &amp; resurrectionem esse
+            ani<lb ed="#V" n="5" break="no"/>mas in abditis recept aculis, inter ipsa abdit a re
+            <lb ed="#V" n="6"/>ceptacula connumerasse tam caelum quam
+            in<lb ed="#V" n="7" break="no"/>fernum, sed designauit illud tempus medium,
+            <lb ed="#V" n="8"/>quia tunc non habent completum affectum,
+            <lb ed="#V" n="9"/>quem habent ad corpora Et per hoc
+            respon<lb ed="#V" n="10" break="no"/>detur ad aliud argumentum, quod Grego. 4.
+            <lb ed="#V" n="11"/>lib. dialogorum soluit. Poena &amp; praemium, que
+            <lb ed="#V" n="12"/>per sententiam iudicii redduntur, non debent
+            <lb ed="#V" n="13"/>iudicium ipsum antecedere, supplicia uero
+            in<lb ed="#V" n="14" break="no"/>ferni &amp; gaudia paradisi reddentur per
+            senten<lb ed="#V" n="15" break="no"/>tiam Christi in ultimo iudicio. ut patet Mite.
+            <lb ed="#V" n="16"/>25. Ite benedicti, &amp;c. etgo antea non sunt in
+            il<lb ed="#V" n="17" break="no"/>lis locis. Respondet, inquam, Grego. quod tunc
+            <lb ed="#V" n="18"/>sententia mittet non solum animas, sed
+            danna<lb ed="#V" n="19" break="no"/>tos ipsos cum suis etiam corporibus, in quibus.
+            <lb ed="#V" n="20"/>illuc usque non erunt corpora. Ad illud uero,
+            <lb ed="#V" n="21"/>quod fuit Pernardi fundamentum Apocaly.
+            <lb ed="#V" n="22"/>6. Vidi subtus altare animas interfectorum, &amp;c.
+            <lb ed="#V" n="23"/>respondet glossa interlinearis, illud non
+            intel<lb ed="#V" n="24" break="no"/>ligi de animabus existentibus in ecclesia
+            trium<lb ed="#V" n="25" break="no"/>phante, sed in isto mundo sub agone martyrii
+            <lb ed="#V" n="26"/>Sunt enim tunc sub altari Dei, id est, sub pote
+            <lb ed="#V" n="27"/>ctione Christi. Vel dicuntur esse animae
+            subal<lb ed="#V" n="28" break="no"/>tariid est, in templis, ubi condita sunt
+            corpo<lb ed="#V" n="29" break="no"/>ra, praenunciantes tyrannorum uindictam. Neque
+            <lb ed="#V" n="30"/>tamen credendus est Bernardus in illa
+            opinio<lb ed="#V" n="31" break="no"/>ne permansisse, nam alibi saepe uidetur uerit
+            a<lb ed="#V" n="32" break="no"/>tem confessus, scilicet, quod animae uisione
+            beatifi<lb ed="#V" n="33" break="no"/>ca fruantur.
+          </p>
+        </div>
+        <div xml:id="ddsliv-b3fd0s-Dd1e4224">
+          <head xml:id="ddsliv-b3fd0s-Hd1e4226">Articulus 4</head>
+          <head xml:id="ddsliv-b3fd0s-Hd1e4228" type="question-title">Utrum animae ex praedictis receptaculis aliquando egredi valeant</head>
+          <p xml:id="ddsliv-b3fd0s-d1e4231">
+            <lb ed="#V" n="34"/>ARTICVLVS IIII.
+            <lb ed="#V" n="35"/>Vtrum animae ex praedictis receptaculis
+            ali<lb ed="#V" n="36" break="no"/>quando egredi ualeant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4240">
+            <lb ed="#V" n="37"/><milestone ed="#V" unit="p" rend="initial"/> Vniam constitutum est, animas
+            <lb ed="#V" n="38"/>statim post mortem ad sua trans
+            <lb ed="#V" n="39"/>mitti receptacula, quaeritur,
+            <lb ed="#V" n="40"/>an inde ualeant exire. Et
+            ar<lb ed="#V" n="41" break="no"/>guitur a parte negatiua,
+            pri<lb ed="#V" n="42" break="no"/>mum ex authoritate AuguAi
+            <lb ed="#V" n="43"/>ni lib de cura per mortuis
+            geren<lb ed="#V" n="44" break="no"/>da. c. 1. dicentis, Si rebus. uiuentium uterentur
+            ani<lb ed="#V" n="45" break="no"/>mae mortuorum, ut de aliis taceam, me ipsum pia
+            <lb ed="#V" n="46"/>mater nulla nocte desereret, quae terra
+            mari<lb ed="#V" n="47" break="no"/>que secuta est, ut mecum uiueret, unde
+            colli<lb ed="#V" n="48" break="no"/>git, mortuorum animas uiuentium rebus non
+            <lb ed="#V" n="49"/>interesse.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4272">
+            <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Secundo arguitur ex illo Psalmi, ut
+            inhabi<lb ed="#V" n="51" break="no"/>tem in domo Domini omnibus diebus
+            uit<lb ed="#V" n="52" break="no"/>meae, &amp; Iob. 13. Qui descendit ad inferos non
+            <lb ed="#V" n="53"/>ascendet, ergo saltem ex interno aut paradiso
+            <lb ed="#V" n="54"/>nulla potest egtedi anima.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4287">
+            <lb ed="#V" n="55"/><milestone ed="#V" unit="p" rend="indent"/> In contra-ium est Hieronymus contra
+            Vigi<lb ed="#V" n="56" break="no"/>lantium, cit endens, animas illis receptaculis
+            <lb ed="#V" n="57"/>non sic esse mancipatas, quin Deo sic disponente,
+            <lb ed="#V" n="58"/>permittere, uel iubente, egredi ad nos ua leant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4299">
+            <lb ed="#V" n="59"/><milestone ed="#V" unit="p" rend="indent"/> De exitu animarum a suis receptaculis
+            bifa<lb ed="#V" n="60" break="no"/>riam loqui possumus. Vno modo ut
+            simpli<cb ed="#V" n="b"/><lb ed="#V" n="61" break="no"/>citer inde exeant, nunquam illuc reuersurae, atque
+            <lb ed="#V" n="62"/>alio modo ut in tempus egrediantur, iterum
+            re<lb ed="#V" n="63" break="no"/>gressurae. Praecera exire de receptaculis potest
+            <lb ed="#V" n="64"/>uno modo contingere circa corporum resurre.
+            <lb ed="#V" n="65"/>ctionem, scilicet, ut uel nude exeant, uel sic
+            cor<lb ed="#V" n="66" break="no"/>poribus aflumptis, ut non sint in illis uita
+            ani<lb ed="#V" n="67" break="no"/>mali usurae. Sed alio modo per ueram
+            suscita<lb ed="#V" n="68" break="no"/>tionem sicuti puer quem Elisaeus suscitauit.
+            <lb ed="#V" n="69"/>&amp; Lazarus atq. alii, quos suscitauit Christus.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4328">
+            <lb ed="#V" n="70"/><milestone ed="#V" unit="p" rend="indent"/> His praenotatis modis ad quaestionem
+            quin<lb ed="#V" n="71" break="no"/>que conclusionibus respondetur. Prima,
+            Beato<lb ed="#V" n="72" break="no"/>rum animae, secundum beatitudinis positam
+            <lb ed="#V" n="73"/>legem, nequeunt in de exire nunquam
+            reuersu<lb ed="#V" n="74" break="no"/>rae Conclusio est liquid a, quia beatitudo est
+            ui<lb ed="#V" n="75" break="no"/>ta aeterna, aeternum aut id sonat, quod nunquam
+            <lb ed="#V" n="76"/>habiturum finem. Item beatitudo est status
+            <lb ed="#V" n="77"/>omnium bonorum aggregatione pertectus,
+            <lb ed="#V" n="78"/>uon autem esset status pertectus, nisi beatus
+            <lb ed="#V" n="79"/>suae haberet beatitudinis certitudinem,
+            haesita<lb ed="#V" n="80" break="no"/>tio enim, an homo possit perdere quod habet,
+            <lb ed="#V" n="81"/>non posset non anxium eum reddere, atque
+            <lb ed="#V" n="82"/>adeo non esset ille simpliciter beatus, cum
+            er<lb ed="#V" n="83" break="no"/>go beatitudo sit uita aeterna, quicunque
+            bea<lb ed="#V" n="84" break="no"/>tus est certus se habere uitam aeteram, neque
+            <lb ed="#V" n="85"/>ab illo statu cadere posse, quo utique iudicio
+            <lb ed="#V" n="86"/>falli nequit. Si autem inde extre posset non
+            re<lb ed="#V" n="87" break="no"/>uersus, falsum haberet iudicium, repugnat
+            er<lb ed="#V" n="88" break="no"/>go ut hoc pacto exire ualeat. Atque hoc
+            do<lb ed="#V" n="89" break="no"/>cuit Paulus. 1. ad Thessalonicen. 4. Rapiemur
+            <lb ed="#V" n="90"/>obuiam Domino in aera, &amp; sic semper cum
+            <lb ed="#V" n="91"/>Domino erimes.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4379">
+            <lb ed="#V" n="92"/><milestone ed="#V" unit="p" rend="indent"/> Secunda conclusio. Neque de inferno, neque
+            <lb ed="#V" n="93"/>ue: o de limbo puerorum possibilis est
+            egres<lb ed="#V" n="94" break="no"/>sus, qui non sit regressum habiturus.
+            Pro<lb ed="#V" n="95" break="no"/>batur ratione per contrarium simili. Nam
+            in<lb ed="#V" n="96" break="no"/>fernus suopte nomine mortem etiam aeternam
+            <lb ed="#V" n="97"/>significat, nullam habens redemptionem,
+            iux<lb ed="#V" n="98" break="no"/>ta illud Matthaei. 25. Item ignem aeternum,
+            <lb ed="#V" n="99"/>quare secundum legem illius status nemo
+            <lb ed="#V" n="100"/>inde egredi potest non reuersurus. Et idem
+            <lb ed="#V" n="101"/>est de puerorum limbo, nam sunt in pe
+            pe<lb ed="#V" n="102" break="no"/>tuum a regno caelorum relegati iuxta uerbum
+            <lb ed="#V" n="103"/>Domini Ioan. 3 Nisi quis renatus fuerit ex
+            a<lb ed="#V" n="104" break="no"/>qua &amp; spiritu sancto non potest introire
+            mre<lb ed="#V" n="105" break="no"/>gnum Dei. Nisi quod in damnatis est noua
+            ra<lb ed="#V" n="106" break="no"/>tio, quod habent in odio Dei obstinatam
+            uo<lb ed="#V" n="107" break="no"/>luntauem, iuxta illud Psalm. 73. Superbia
+            eo<lb ed="#V" n="108" break="no"/>rum qui te oderunt, ascendit semper, poena
+            au<lb ed="#V" n="109" break="no"/>tem remitti non potest nisi deleta culpa, quare
+            <lb ed="#V" n="110"/>&amp; eorum obstinatio facit, ut aulla esse possit
+            <lb ed="#V" n="111"/>ab inferno redemptio.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4426">
+            <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Tertia conclusio. A purgatorio &amp; limbo
+            pa<lb ed="#V" n="113" break="no"/>trum constat possibile, mmo necessarium fieri
+            <lb ed="#V" n="114"/>in caelum tranfitum. Contra secundam autem
+            <lb ed="#V" n="115"/>conclusionem fit argumentum de Traiano,
+            <lb ed="#V" n="116"/>qui fertur precibus beati Gregorii ab inferno,
+            <lb ed="#V" n="117"/>ubi multis annis egerat, exiisse liber. D. hoc
+            <lb ed="#V" n="118"/>tamen quaestio proxima fiet sermo.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4445">
+            <lb ed="#V" n="119"/><milestone ed="#V" unit="p" rend="indent"/> Quarta conclusio. Quamuis secundum legem
+            <lb ed="#V" n="120"/>ordm ariam animabus separatis congruentem
+            <lb ed="#V" n="121"/>neque ad nos exeant, neque ullum nobiscum
+            <lb ed="#V" n="122"/>habeant commercium, tamen secundum
+            per<lb ed="#V" n="123" break="no"/>missionem aut dispensationem diumam &amp;
+            <lb ed="#V" n="124"/>extraordinariam legem, nil uetat quominu
+            <pb ed="#V" n="195-v"/>
+            <cb ed="#V" n="a"/>
+            <lb ed="#V" n="1"/>in quocunque sint recept aculo ad nos
+            reuertan<lb ed="#V" n="2" break="no"/>rur. Prima pars inde probatur, quod animae se
+            <lb ed="#V" n="3"/>patatx eo quod corpora exuunt, &amp; a uita prae
+            <lb ed="#V" n="4"/>lenti &amp; mortali decedunt, a nostra rebusque
+            no<lb ed="#V" n="5" break="no"/>stris, officiis &amp; moribus segregantur, &amp; ideo
+            <lb ed="#V" n="6"/>ordinaria lege sicut nos mortales rebus earum
+            <lb ed="#V" n="7"/>non adsumus, ita neque immortales ipsae
+            no<lb ed="#V" n="8" break="no"/>stris intertunt. Atque hanc communem
+            ordi<lb ed="#V" n="9" break="no"/>nariamque legem explicat illis uerbis August.
+            <lb ed="#V" n="10"/>in argumento quod primo loco obiecimus.
+            <lb ed="#V" n="11"/>Si rebus uiuentium interessent animae
+            mor<lb ed="#V" n="12" break="no"/>tuorum, ut de aliis taceam, me ipsum pia
+            ma<lb ed="#V" n="13" break="no"/>ter nulla nocte des-teret, ut mecum uiueret,
+            ab<lb ed="#V" n="14" break="no"/>sic enim ut facta sit uita foeliciori crudelis. Et
+            <lb ed="#V" n="15"/>confirmat hoc ex illo. 4. Regu. 22. ad
+            pientissi<lb ed="#V" n="16" break="no"/>mum Regem Iosiam, cui cum Deus exitium
+            <lb ed="#V" n="17"/>regni &amp; gentis suae praenunciasset, pollicitus
+            <lb ed="#V" n="18"/>est subinde dicens. Ecce ego apponam te ad
+            <lb ed="#V" n="19"/>patres tuos, &amp; apponeris cum pace, &amp; non
+            <lb ed="#V" n="20"/>uidebunt oculi tui omnia mala, quae ego
+            in<lb ed="#V" n="21" break="no"/>duco in locum hunc, &amp; qui commorantur in
+            <lb ed="#V" n="22"/>eo. Secunda uero pars colligitur ex uerbis
+            Hie<lb ed="#V" n="23" break="no"/>ronymi contra Vigilantium, qui putabat
+            a<lb ed="#V" n="24" break="no"/>postolorum &amp; martyrum animas in
+            fortuna<lb ed="#V" n="25" break="no"/>torum insulis &amp; campis Elisaeis, ut ethnici de
+            <lb ed="#V" n="26"/>animabus philosophantur, detineri, in quem
+            <lb ed="#V" n="27"/>Hieronymus sic inuehitur. Ais uel in sinu
+            A<lb ed="#V" n="28" break="no"/>brahae uet in loco refrigerii. uel subter aram
+            <lb ed="#V" n="29"/>Dei animas apostolorum &amp; martyrum
+            conte<lb ed="#V" n="30" break="no"/>disse, nec posse suis tumulis, nec ubi uoluerint
+            <lb ed="#V" n="31"/>adesse presentis, Quasi dicat, Falsus id ais.
+            <lb ed="#V" n="32"/>Et subdit, Tu Deo leges ponis, Tu
+            aposto<lb ed="#V" n="33" break="no"/>lis uincula iniicies, ut usque ad diem iudicii
+            <lb ed="#V" n="34"/>teneantur in custodia, nec sint cum Dom no
+            <lb ed="#V" n="35"/>suo de quibus scriptum est, Sequuntur agnum
+            <lb ed="#V" n="36"/>quocunque ierit. Et August. in lib. de cura pro
+            <lb ed="#V" n="37"/>mortuis gerenda cap. 19. ait. Felicem
+            conses<lb ed="#V" n="38" break="no"/>sorem cum a ba bari, Nota oppugnaretur
+            hu<lb ed="#V" n="39" break="no"/>manis aspectibuz fuisse uisum, non incertis ru
+            <lb ed="#V" n="40"/>moribus, sed testibus certis. Verum ista,
+            in<lb ed="#V" n="41" break="no"/>quit, diuinitus exhibentur longe aliter quam se
+            <lb ed="#V" n="42"/>habet usit atus ordo. Alii neque sunt, ait,
+            huma<lb ed="#V" n="43" break="no"/>narum limites rerum, alia humarum signa
+            uir<lb ed="#V" n="44" break="no"/>tutum, alia sunt, quae naturaliter, alia, quae
+            mi<lb ed="#V" n="45" break="no"/>rabiliter fiunt. Ambas igitur conclusionis
+            par<lb ed="#V" n="46" break="no"/>tes hisce uerbis edocet August. nempe, quod
+            secun<lb ed="#V" n="47" break="no"/>dum ordinarium &amp; uisitatum cursum animarum
+            <lb ed="#V" n="48"/>e suis non exeunt receptaculis, sed tamen
+            secun<lb ed="#V" n="49" break="no"/>dum diuinam dispensationem exire &amp;
+            pos<lb ed="#V" n="50" break="no"/>eunt &amp; assolent. Id quod cumulatis exemplis
+            <lb ed="#V" n="51"/>Gregor. 4. lib. dialogo. confirmat. Qua
+            pro<lb ed="#V" n="52" break="no"/>pter ex omnibus fere exire solent, scilicet, ex
+            <lb ed="#V" n="53"/>parapiso, ex inferno, &amp; purgatorio, &amp; ex?
+            lim<lb ed="#V" n="54" break="no"/>bo patrum, ut de Samuele, ut 3. Reg. 28. legitur
+            <lb ed="#V" n="55"/>qui apparuit Sauli. Quamuis ut Augustinus eod. libr.
+            <lb ed="#V" n="56"/>de cura pro mor. geren cap. 15. refert, non de
+            <lb ed="#V" n="57"/>siut, qui negent, uerum fuissem Samuelem. Sed
+            <lb ed="#V" n="58"/>tamen Moyses, ut Matth. 17. legitur, in
+            trans<lb ed="#V" n="59" break="no"/>figuratione Domini apparuit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4595">
+            Atqui &amp; usu
+            <lb ed="#V" n="60"/>apparitiones istae accidere solent, ut ibidem
+            <lb ed="#V" n="61"/>August. cap. 16. autor est, siue ad uiuorum
+            qua<lb ed="#V" n="62" break="no"/>lecunque solatium, ad quos pertinent illi
+            mor<lb ed="#V" n="63" break="no"/>tui, siue ut iis admonitionibus more humano
+            <lb ed="#V" n="64"/>sepulture commendet ur humanitas. Anmme
+            <cb ed="#V" n="b"/>
+            <lb ed="#V" n="65"/>nanque beatae Deo dispensante possunt
+            appa<lb ed="#V" n="66" break="no"/>rere suis, uel ut eos consolentur, ostendentes se
+            <lb ed="#V" n="67"/>diuino conspectu faui, uel ut eos admncneant,
+            <lb ed="#V" n="68"/>&amp; ad eandem beatitudinem allician. Vel ut
+            <lb ed="#V" n="69"/>suis reliquis iustos honores deferant, ut de Ioan
+            <lb ed="#V" n="70"/>ne Baptista &amp; aliis legitur. Existentes uero in
+            <lb ed="#V" n="71"/>pure atorio solent praeterea apparendo
+            suffia<lb ed="#V" n="72" break="no"/>gia si fieri deposceret. De limbo uero
+            puero<lb ed="#V" n="73" break="no"/>rum nulla est ratio cur egrediantur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4630">
+            <lb ed="#V" n="74"/><milestone ed="#V" unit="p" rend="indent"/> Addit uero hic D. Thomas interesse inter
+            <lb ed="#V" n="75"/>sanctos &amp; damnatos, quod sancti, cum
+            uolue<lb ed="#V" n="76" break="no"/>rint, apparere possunt uiuentibus, non tamen
+            <lb ed="#V" n="77"/>damnati. Meruerunt, inquit, sancti in hac uita,
+            <lb ed="#V" n="78"/>ut aliquando gratiarum dona sanitatum, quae re
+            <lb ed="#V" n="79"/>probis non conueninut, ita ut post hanc
+            ui<lb ed="#V" n="80" break="no"/>tam cum expedierit, possint hunc redire. Haec
+            <lb ed="#V" n="81"/>D. Tho.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4651">
+            At uero parentis sima ratio est, quod
+            bea<lb ed="#V" n="82" break="no"/>ti nihil optare possent, nisi quod rationi sit
+            <lb ed="#V" n="83"/>ac perinde diuinae uoluntati consent aneum,
+            quic<lb ed="#V" n="84" break="no"/>quid autem hu iu smodi Deum poscunt,
+            obti<lb ed="#V" n="85" break="no"/>nent, ergo quoties uolunt exire exeuut.
+            In<lb ed="#V" n="86" break="no"/>fernales tandem animae exire non
+            permittun<lb ed="#V" n="87" break="no"/>tur dum uolunt, sed dum ob aliquod mysterium,
+            <lb ed="#V" n="88"/>nobis occultum diuinitus permittuntur,
+            uelu<lb ed="#V" n="89" break="no"/>ti doemones. Quare diues epulo, ut legitur
+            Lu<lb ed="#V" n="90" break="no"/>cae. 16. rogare non audebat, ut fineretur ipse
+            <lb ed="#V" n="91"/>ad suos ire, sed rogabat Abraham, ut Laz
+            arum<lb ed="#V" n="92" break="no"/>mitteret. Neq. uero illi egredi cupiunt, ut
+            ali<lb ed="#V" n="93" break="no"/>quod beneficium nobis conserant, eo quod nobis
+            <lb ed="#V" n="94"/>bonum optent, quia adeo a charitate longe
+            <lb ed="#V" n="95"/>distant, ut neque naturalem inclinationem
+            per<lb ed="#V" n="96" break="no"/>mittant, actus rectos elicere.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4686">
+            Quocirca epulo
+            <lb ed="#V" n="97"/>ille uon tam ex naturali amore, quo ferebatur
+            <lb ed="#V" n="98"/>in suos, quam ex superbia cupiebat, ne sui
+            necessa<lb ed="#V" n="99" break="no"/>rii in illum tormentorum locum uenirent, mal
+            <lb ed="#V" n="100"/>sent enim damnati, ut omnes secum essent
+            mise<lb ed="#V" n="101" break="no"/>ri, sed quando id non possunt efficere, uolunt in
+            <lb ed="#V" n="102"/>hoc aliis eminere ut sui aliis praeferantur. Vel
+            <lb ed="#V" n="103"/>forte illa petitio nihil aliud significat, quam rei
+            <lb ed="#V" n="104"/>ipsius infernalis naturam, nempe, tam trucem
+            <lb ed="#V" n="105"/>esse &amp; atrocem, ut summopere omnes debeant
+            <lb ed="#V" n="106"/>illam cauere. Nescio tamen, an affirmare liceat
+            <lb ed="#V" n="107"/>miseras quandoque animas officium ipsorum
+            dae<lb ed="#V" n="108" break="no"/>monum usurpare, ut scilicet ceu ministri
+            Sata<lb ed="#V" n="109" break="no"/>nae ad tentandos homines teudendaque illis retia
+            <lb ed="#V" n="110"/>&amp; parandos laqueos ueniant. Certum est
+            ta<lb ed="#V" n="111" break="no"/>men hoc non esse earum officium. Tametsi cum
+            <lb ed="#V" n="112"/>sint odin Dei obstinatae ac subinde nostri, nil
+            <lb ed="#V" n="113"/>mirum si eodem odio id paratae sint facere.
+            <lb ed="#V" n="114"/>An uero Deus id quandoque siuerit, ipse nouit.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4728">
+            <lb ed="#V" n="115"/><milestone ed="#V" unit="p" rend="indent"/> Caeterum ita est possibile animas ex suis
+            lo<lb ed="#V" n="116" break="no"/>cis huc remeare, ut tamen non sit tacile
+            credi<lb ed="#V" n="117" break="no"/>tu toties id accidere, quoties nobis apparet.
+            <lb ed="#V" n="118"/>Primum, quod ut ide Aug. lib. de cura pro mor.
+            <lb ed="#V" n="119"/>geren. ait, quando inter somnia nobis uidentur
+            <lb ed="#V" n="120"/>charor um animae aut aliae nobis infestae
+            ap<lb ed="#V" n="121" break="no"/>parere, rarissime accidit, ut sint ipsae animae,
+            <lb ed="#V" n="122"/>imo quam saepissime contingit, ut non nisi sub
+            <lb ed="#V" n="123"/>earum imaginibus in sensu communi propter
+            <lb ed="#V" n="124"/>nostras praecedentes cogitationes appareant
+            <lb ed="#V" n="125"/>illa phantasmata. Sed uanitas uulgi est, credere
+            <lb ed="#V" n="126"/>animas esse ueras. Praeterquam quod quam
+            plu<lb ed="#V" n="127" break="no"/>rimas etuscemodi fallacias: praestigiatores &amp;
+            <lb ed="#V" n="128"/>praestigiatrices mulierculae uulgo offerre
+            so<pb ed="#V" n="196-r"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tene, quibus ignorantibus illudunt. Nam
+            ani<lb ed="#V" n="2" break="no"/>mae foelices raro cupiunt ab illo caelesti loco
+            <lb ed="#V" n="3"/>exire, &amp; ad admonendum uiuos non est
+            neces<lb ed="#V" n="4" break="no"/>sarium ut ueniant.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4773">
+            Quare nec Lazarus
+            permis<lb ed="#V" n="5" break="no"/>sus est uenire, quia habemus leges &amp;
+            prophe<lb ed="#V" n="6" break="no"/>tas, quibus nos Deus satis edocuit, &amp; in dies
+            <lb ed="#V" n="7"/>commonefacit, quibus nisi credamus, neque si
+            dan<lb ed="#V" n="8" break="no"/>nati, neque illi, qui purgantur, ea quae illic fiunt
+            <lb ed="#V" n="9"/>nobis, denuncient, fidem eis dabimus. Imo de
+            <lb ed="#V" n="10"/>hoc Deus offenditur, Iquod simus magis parati
+            ap<lb ed="#V" n="11" break="no"/>parentibus defunctis, quam suo euangelio
+            cre<lb ed="#V" n="12" break="no"/>dere. Primum igitur argumentum, quod est
+            <lb ed="#V" n="13"/>autoritas Augustini, iam solutum est, quod
+            loqua<lb ed="#V" n="14" break="no"/>tur de lege communi. Et pariter intelliguntur
+            te<lb ed="#V" n="15" break="no"/>stimonia alia secundi argumenti ex Psalmo &amp;
+            <lb ed="#V" n="16"/>ex libro lob accersita. Si ucro tandem obii.
+            <lb ed="#V" n="17"/>cias, quod animae eo sunt suis receptaculis
+            adscri<lb ed="#V" n="18" break="no"/>ptae, ut sua illic uel praemia uel supplicia
+            ha<lb ed="#V" n="19" break="no"/>beant: si uero ad nos uenirent,
+            interrumperen<lb ed="#V" n="20" break="no"/>tur praemia &amp; supplicia, negatur illatio, quia
+            <lb ed="#V" n="21"/>propterea quod ab illis receptaculis
+            egredian<lb ed="#V" n="22" break="no"/>tur, neque animae beatae desinunt uidere Deu,
+            <lb ed="#V" n="23"/>neque quae cruciantur a suis eripiuntur
+            tor<lb ed="#V" n="24" break="no"/>mentis. Superett autem ut de alio exeundi
+            <lb ed="#V" n="25"/>modo dicamus per resumptionem uitae
+            mor<lb ed="#V" n="26" break="no"/>talis, quemadmodum resuscitati reliquis ab Elia
+            <lb ed="#V" n="27"/>&amp; Elisaeo, a Christo, &amp; apostolis &amp; deinceps
+            <lb ed="#V" n="28"/>sanctis e suis receptaculis prodierunt.
+            Subiun<lb ed="#V" n="29" break="no"/>gitur ergo conclusio quinta. Nullus anquam,
+            <lb ed="#V" n="30"/>cuius foelix anima cae testem paradisum
+            inha<lb ed="#V" n="31" break="no"/>bitaret, in uitam more alem resuscitatus est
+            Con<lb ed="#V" n="32" break="no"/>clusio haec quamuis in sacris Bibliis non sit
+            ez<lb ed="#V" n="33" break="no"/>pressa, efficaci tamen ratione illa probatur, qua
+            <lb ed="#V" n="34"/>primam asseruimus. Beatus enim nemo est, nisi
+            <lb ed="#V" n="35"/>qui certo scit se sempiternam uitam, hoc est
+            <lb ed="#V" n="36"/>indetectibilem possidere, quo utique iudicio
+            <lb ed="#V" n="37"/>falli nequit: nam si ambiguus haereret, uel falli
+            <lb ed="#V" n="38"/>posset, non esset plenarie foelix: si uero potest
+            <lb ed="#V" n="39"/>in uitam mortalem redire, beatitudo illa inter
+            <lb ed="#V" n="40"/>pollaretur, atque adeo talsum fuisset iudicium:
+            <lb ed="#V" n="41"/>ergo illud fieri nequit. Nam si obiicias de
+            Chri<lb ed="#V" n="42" break="no"/>sto seruatore nostro, qui fuit beatus, &amp; tamen
+            <lb ed="#V" n="43"/>naturam habuit mortalem, nihil ad rem
+            affe<lb ed="#V" n="44" break="no"/>ras, tum quia erat uere Deus &amp; homo, &amp; ra io
+            <lb ed="#V" n="45"/>ne unionis anima uisione fruebatur illam bea
+            <lb ed="#V" n="46"/>te, &amp; ratione redemptionis corpus erat
+            mor<lb ed="#V" n="47" break="no"/>tale: tum praesertim quod passiones, quas
+            secun<lb ed="#V" n="48" break="no"/>dum corpus pertulit, repugnant beatorum st
+            a<lb ed="#V" n="49" break="no"/>tui, quo fuuntur in cxlo. Ex quo alia
+            colli<lb ed="#V" n="50" break="no"/>gitur ratio, quod Deus animae iustorum, praecipue
+            <lb ed="#V" n="51"/>qui sunt confirmati in gratia &amp; gloria, nihil
+            <lb ed="#V" n="52"/>confert, nisi quod eis sit beneficium.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4881">
+            At uero
+            <lb ed="#V" n="53"/>quamuis resuscitatum illum Deus confirmaret
+            <lb ed="#V" n="54"/>in gratia, priuaretur tamen illa beatifica
+            uisio<lb ed="#V" n="55" break="no"/>ne, &amp; esset multis molestiis peruius in
+            corpo<lb ed="#V" n="56" break="no"/>re, quae anima illa non duceret pro beneficio,
+            <lb ed="#V" n="57"/>sed pro damno: quare ex natura rei non esset
+            <lb ed="#V" n="58"/>ei resuscitatio grata, ut uitam degeret
+            morta<lb ed="#V" n="59" break="no"/>lem. Atque idem protinus sub equi uidetur
+            <lb ed="#V" n="60"/>de illis, qui sunt in inferno. Sunt enim
+            damna<lb ed="#V" n="61" break="no"/>ti ad xternam poenam, quae ideo illis
+            interpol<lb ed="#V" n="62" break="no"/>lari nequit: cuius contrarium usu ueniret, si
+            dan<lb ed="#V" n="63" break="no"/>natus in uiam noitram resuscitaretur. Sed
+            ta<lb ed="#V" n="64" break="no"/>men hoc quaestio. sequen. emunctius
+            examina<cb ed="#V" n="b"/><lb ed="#V" n="65" break="no"/>bimus contra Altisiodorensem, qui contra opi
+            <lb ed="#V" n="66"/>natus est. Et idem est de illis, qui in puerorum
+            <lb ed="#V" n="67"/>Iimbo tenentur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e4917">
+            <lb ed="#V" n="68"/><milestone ed="#V" unit="p" rend="indent"/> Fit ergo consequens, si haec quae diximus
+            <lb ed="#V" n="69"/>uera sunt, ut quotquot resu scitati sunt, uel ex
+            <lb ed="#V" n="70"/>purgatorio uel ex limbo patrum prodierint.
+            <lb ed="#V" n="71"/>Supponimus enim manifestam ueritatem quod
+            <lb ed="#V" n="72"/>nemo unquam uere fuerit resuscitatus, aut per
+            <lb ed="#V" n="73"/>naturam, aut daemonum potestate, sed solo
+            di<lb ed="#V" n="74" break="no"/>uino miraculo. Quare si Samuel, de quo. 1.
+            Re<lb ed="#V" n="75" break="no"/>gum. 14 legitur, uerus tuit suscitatus Samuel,
+            <lb ed="#V" n="76"/>diuino numine fuit uitae restitutus: quoniam
+            <lb ed="#V" n="77"/>operis huius supranaturalis neque homo
+            ne<lb ed="#V" n="78" break="no"/>que angelus per propriam uirtutem potest
+            es<lb ed="#V" n="79" break="no"/>se causa: sed sola uirtute diuina. Illi ergo, quos
+            <lb ed="#V" n="80"/>Elias &amp; Elisaeus suscitarunt, in limbo patrum
+            <lb ed="#V" n="81"/>fuisse creduntur: erant enim circuncisi, &amp; mino
+            <lb ed="#V" n="82"/>res aetate, quam ut possent mortaliter deliquis
+            <lb ed="#V" n="83"/>le. Et Lazarus uel in limbo erat patrum, uel in
+            <lb ed="#V" n="84"/>purgatorio. In summa ide forte de cunctis
+            cre<lb ed="#V" n="85" break="no"/>dendum est. Sed profecto nec satis fit animo
+            <lb ed="#V" n="86"/>ut quiescat. Arguitur enim fic. Quicunque in
+            <lb ed="#V" n="87"/>limbo patrum erant, aut in purgatorio nodo
+            <lb ed="#V" n="88"/>existunt, certi, ut supra diximus, in exitu
+            cor<lb ed="#V" n="89" break="no"/>porum facti sunt praedestinatos se esse ad
+            glo<lb ed="#V" n="90" break="no"/>riam, quo utique iudicio falli non possunt,
+            <lb ed="#V" n="91"/>imo sunt &amp; in gratia &amp; amicitia Dei
+            confirma<lb ed="#V" n="92" break="no"/>ti: cum uero ad uitam mortalem redeunt,
+            nul<lb ed="#V" n="93" break="no"/>la apparet lex ut sint uel in gratia contirmati:
+            <lb ed="#V" n="94"/>uel sux salutis intallibiliter certi: ergo
+            resusci<lb ed="#V" n="95" break="no"/>tatio illa nullatenus illis potest esse expediens:
+            <lb ed="#V" n="96"/>nam a firmis simo statu salutis exire, &amp;
+            pericu<lb ed="#V" n="97" break="no"/>lo perdition s subiici, summum profecto
+            detri<lb ed="#V" n="98" break="no"/>mentum est: praeterea iudicium illud certum
+            de<lb ed="#V" n="99" break="no"/>serere, &amp; haesitatione, qualem nos de nostra
+            <lb ed="#V" n="100"/>praedestinatione habemus, torqueri, nemo
+            sa<lb ed="#V" n="101" break="no"/>nae mentis eligeret: quare nemo illorum uellet
+            <lb ed="#V" n="102"/>suscitari, neque tamen concedendum, quod eos
+            in<lb ed="#V" n="103" break="no"/>uitos Deus ad nostras miserias remittat:
+            prae<lb ed="#V" n="104" break="no"/>sertim illos, qui erant in limbo patrum, ubi
+            o<lb ed="#V" n="105" break="no"/>mni dolore &amp; poena erant exempti.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5003">
+            <lb ed="#V" n="106"/><milestone ed="#V" unit="p" rend="indent"/> Imo &amp; de illis, qui sunt in purgatorio,
+            a:<lb ed="#V" n="107" break="no"/>guitur. Aut enim dum suscitantur debitas omnes
+            <lb ed="#V" n="108"/>poenas luerant, aut secus: si luerant, idem, quod
+            <lb ed="#V" n="109"/>beatis, iudicium illis patrocinatur, quia inde iam
+            <lb ed="#V" n="110"/>euolant in uitam aeternam: si uero non omnia
+            <lb ed="#V" n="111"/>debita persoluerant, non seruatur iustitia
+            diui<lb ed="#V" n="112" break="no"/>na, cum ante tempus inde eruantur.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5022">
+            <lb ed="#V" n="113"/><milestone ed="#V" unit="p" rend="indent"/> Ad primum ut respondeamus, haec primnm
+            <lb ed="#V" n="114"/>ueritas pientissime credenda est, quod nemo
+            <lb ed="#V" n="115"/>unquam a morte tuerit in uitam nostram
+            exci<lb ed="#V" n="116" break="no"/>tatus, qui non tandem tuerit saluus. It aq.
+            nun<lb ed="#V" n="117" break="no"/>quam fuit ullus resuscitatus nisi praedestinatus.
+            <lb ed="#V" n="118"/>Veritas est, quam Abulensis super. 4. Reg. 4. q. 56.
+            <lb ed="#V" n="119"/>inter narrandam suscitatione pueri ab Elisaeo,
+            <lb ed="#V" n="120"/>affirmat dicens, quod quamuis non habeatur in
+            sa<lb ed="#V" n="121" break="no"/>cris scripturis, est tamen pie credenda.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5045">
+            <lb ed="#V" n="122"/><milestone ed="#V" unit="p" rend="indent"/> Atqui praeter eius aut horitatem hac
+            ratio<lb ed="#V" n="123" break="no"/>ne colligitur, saltem admisso quod nemo nisivel
+            <lb ed="#V" n="124"/>ex purgatorio uel li bo patrum fuerit unquam
+            <lb ed="#V" n="125"/>suscitatus. Nemo un quam nisi Dei uirtute
+            re<lb ed="#V" n="126" break="no"/>suscitatus tuit, neque uero aliunde, quam uel
+            <lb ed="#V" n="127"/>ex limbo patrum uel ex purgatorio: cum ergo
+            <lb ed="#V" n="128"/>nemini Deus tantum, quantum est
+            resuscita<pb ed="#V" n="196-v"/><cb ed="#V" n="a"/><lb ed="#V" n="1" break="no"/>tionis beneficium detrimentum sempiternae
+            sa<lb ed="#V" n="2" break="no"/>lutis contulerit, certum est quod illos, qui in
+            <lb ed="#V" n="3"/>uia erant salutis certissima, in eandem uitam
+            <lb ed="#V" n="4"/>aeternam tandem remittat.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5075">
+            <lb ed="#V" n="5"/><milestone ed="#V" unit="p" rend="indent"/> Accedit &amp; ex eorum conditione ratio alia.
+            <lb ed="#V" n="6"/>Nam cum se uiderint ad uitam aeternam
+            desti<lb ed="#V" n="7" break="no"/>natos, in uigilia semper erunt &amp; cautissima eu
+            <lb ed="#V" n="8"/>ra, ne inde decidant. Quin uero addiderim, in
+            <lb ed="#V" n="9"/>gratia &amp; meritis cumulat ioribus ab hac luce
+            <lb ed="#V" n="10"/>post demigrasse quamn prius: praesertim illi, a
+            <lb ed="#V" n="11"/>purgatorii tormeta tuerint experti, quam sint
+            <lb ed="#V" n="12"/>grauia. Id cuius &amp; Lazari egregia
+            sanctimonia<lb ed="#V" n="13" break="no"/>documentum est. Et illum uiduae filium
+            resusci<lb ed="#V" n="14" break="no"/>tatum aiunt postea fuisse Diuum.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5101">
+            <lb ed="#V" n="15"/><milestone ed="#V" unit="p" rend="indent"/> Sed neque hac satis argumento facit, nisi
+            ter<lb ed="#V" n="16" break="no"/>tium assertum add derimus. Crediderim, inquam,
+            <lb ed="#V" n="17"/>omnes illos semper mansiste in gratia
+            confir<lb ed="#V" n="18" break="no"/>matos: &amp; praeterea de sua selute certis simos:
+            <lb ed="#V" n="19"/>nam postquam fuerant confirmati, nulla est
+            <lb ed="#V" n="20"/>ratio cur ab eadem fuerint confirmatione de.
+            <lb ed="#V" n="21"/>pulsi: neque uero iudicii, quod certis simum
+            <lb ed="#V" n="22"/>de sua salute habuerunt, cur fuerint obliti. Si
+            <lb ed="#V" n="23"/>enim Paulus memor erat, se in tertio caelo
+            ar<lb ed="#V" n="24" break="no"/>cana uidisse Dei, multo iustius illam iudicii
+            <lb ed="#V" n="25"/>certitudinem suscitati ietinent, alioqui
+            Chri<lb ed="#V" n="26" break="no"/>stus minime cum illis clementer egisset.
+          </p>
+          <p xml:id="ddsliv-b3fd0s-d1e5131">
+            <lb ed="#V" n="27"/><milestone ed="#V" unit="p" rend="indent"/> Et ideo respondetur ad primum
+            argumen<lb ed="#V" n="28" break="no"/>tum, quod etsi existentes in limbo ad molestias
+            <lb ed="#V" n="29"/>huius uitae fuerint reuersi, non id illis in
+            dam<lb ed="#V" n="30" break="no"/>num, sed certe in magnum cessit lucrum
+            &amp;me<lb ed="#V" n="31" break="no"/>riti augmentum. Resuscitati uero ex
+            purgato<lb ed="#V" n="32" break="no"/>rio non sunt credendi omnino fuisse per
+            pur<lb ed="#V" n="33" break="no"/>gatos, sed nihilominus reliquum poenarum, quas
+            <lb ed="#V" n="34"/>pasturi erant, poterant reuiuiscentes operibus
+            <lb ed="#V" n="35"/>satisfactionis persoluere, aut si negligentiores
+            <lb ed="#V" n="36"/>essent, postmodum secundo defuncti illas in
+            <lb ed="#V" n="37"/>purgatorio luerent.
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

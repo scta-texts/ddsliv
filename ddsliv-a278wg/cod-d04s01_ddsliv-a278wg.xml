@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Liber 4, Distinctio 3, Praeambulum</title>
+        <author ref="#DomingoDeSoto">Domingo de Soto</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Liber 4, Distinctio 3, Praeambulum</title>
+          <date when="2026-11-26">Nov 26, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="V" n="cod-d04s01">Venice, 1570, v. 1</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+          guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-11-26" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#V" n="64-v"/>
+        <cb ed="#V" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="ddsliv-a278wg"><!-- l4d3prae -->
+        <head xml:id="ddsliv-a278wg-Hd1e101">Praeambulum</head>
+        <p xml:id="ddsliv-a278wg-d1e103">
+          <lb ed="#V" n="67"/>DE BAPTISMI
+          <lb ed="#V" n="68"/>definitione, &amp; cius
+          <lb ed="#V" n="69"/>partibus.
+          <lb ed="#V" n="70"/>DISTINCTIOTERTIA.
+        </p>
+        <p xml:id="ddsliv-a278wg-d1e114">
+          <lb ed="#V" n="71"/><milestone ed="#V" unit="p" rend="initial"/> IS ergo praeiactis', ad
+          <lb ed="#V" n="72"/>baptismum
+          sacramento<lb ed="#V" n="73" break="no"/>rum primum
+          descenda<lb ed="#V" n="74" break="no"/>mus. Est enim
+          baptis<lb ed="#V" n="75" break="no"/>mus, vt ex Christi
+          ver<lb ed="#V" n="76" break="no"/>bo Ioan. 3. colligitur,
+          sa<lb ed="#V" n="77" break="no"/>cramentum regenerationis ex spiritu
+          san<lb ed="#V" n="78" break="no"/>cto. Et vt Apostolus ad Ephesi. 5. insi I
+          <lb ed="#V" n="79"/>nuat, lauacrum seu ablutio aquae in
+          ver<lb ed="#V" n="80" break="no"/>bo vitae ab originali culpa. Quod
+          do<lb ed="#V" n="81" break="no"/>ctores explicatius aiunt. Baptismus est
+          <lb ed="#V" n="82"/>ablutio corporis, exterius facta sub
+          prae<lb ed="#V" n="83" break="no"/>scripta verborum forma. Vnde
+          Augu<lb ed="#V" n="84" break="no"/>tract. 15. super Ioan. Tolle, inquit, aqua,
+          <lb ed="#V" n="85"/>non est baptismus. Et tract. 8o. verbo
+          <lb ed="#V" n="86"/>baptisma consecratur. Dettahe verbum,
+          <lb ed="#V" n="87"/>&amp; quid est aqua nisi aqua? Accedit
+          ver<lb ed="#V" n="88" break="no"/>bum ad elementum, &amp; fit sacramentum.
+          <lb ed="#V" n="89"/>Christus autem seruator noster hoc
+          sa<lb ed="#V" n="90" break="no"/>cramentum illic instituit, vbi vim ei
+          tri<lb ed="#V" n="91" break="no"/>buit sanctificandi: nempe vbi
+          baptisma<lb ed="#V" n="92" break="no"/>te Ioannis intinctus vim regeneratiuam
+          <lb ed="#V" n="93"/>(vt ait Beda) contulit aquis. Vnde
+          Au<lb ed="#V" n="94" break="no"/>gust. in sermone Epiphaniae. Ex quo
+          <lb ed="#V" n="95"/>Christus, inquit, in aqua mergitur, ex
+          <lb ed="#V" n="96"/>co omnium peccata abluit aqua. Eius
+          <lb ed="#V" n="97"/>autem necessitatem vniuersis mortalibus
+          <lb ed="#V" n="98"/>postquam resurrexit indixit: vti
+          aposto<lb ed="#V" n="99" break="no"/>los in orbem dimittens ait. Docete
+          om<lb ed="#V" n="100" break="no"/>nes gentes.
+          &amp;c<lb ed="#V" n="101" break="no"/>Materia ergo necessaria baptismi est
+          <lb ed="#V" n="102"/>aqua simplex: nempe, quae legitimam
+          <lb ed="#V" n="103"/>aquae speciem seruet: admonente
+          Chri<lb ed="#V" n="104" break="no"/>sto, nisi quis renatus fuerit ex aqua &amp;
+          <lb ed="#V" n="105"/>spiritu sancto, &amp;c. Huiusmndi quippe
+          <lb ed="#V" n="106"/>elementum, vt quo viuentia
+          procrean<lb ed="#V" n="107" break="no"/>tur regenerandis mortalium animis aptum
+          <lb ed="#V" n="108"/>erat, praeterquam, quod adeo vbique
+          <lb ed="#V" n="109"/>peruium est, &amp; commune, vt
+          exuberan<lb ed="#V" n="110" break="no"/>tissima eius copia aecessitati baptismi
+          <lb ed="#V" n="111"/>maxime congruat,
+        </p>
+        <p xml:id="ddsliv-a278wg-d1e206">
+          <lb ed="#V" n="112"/><milestone ed="#V" unit="p" rend="indent"/> Forma autem verborum illa est, quam
+          <pb ed="#V" n="65-r"/>
+          <cb ed="#V" n="a"/>
+          <lb ed="#V" n="1"/>Christus docuisse iussisseque; modo
+          dice<lb ed="#V" n="2" break="no"/>bamus. Ego te baptizo, in nomine patris
+          <lb ed="#V" n="3"/>&amp; filij &amp; spiritus sancti. Vbi confessio
+          <lb ed="#V" n="4"/>expressa fit trinitatis, cuius fidem
+          baptis<lb ed="#V" n="5" break="no"/>mate profitemur. In huius enim
+          testimo<lb ed="#V" n="6" break="no"/>nium in baptismate Christi tres omnes
+          <lb ed="#V" n="7"/>trinitatis personae comparuerunt:
+          videli<lb ed="#V" n="8" break="no"/>cet, pater in voce, filius in carne, &amp;
+          spiri<lb ed="#V" n="9" break="no"/>tus sanctus in effigie columbae. Vnde
+          Za<lb ed="#V" n="10" break="no"/>charias Papa. ca. in svnodo. de cosecr. d. 4.
+          <lb ed="#V" n="11"/>Perfectus, inquit, christianus nemom est,
+          <lb ed="#V" n="12"/>nisi in nomine patris &amp; filij &amp; spiritus
+          <lb ed="#V" n="13"/>sancti fuerit baptizatus. Nam si quis vnam
+          <lb ed="#V" n="14"/>de trinitate personam in baptismo non
+          no<lb ed="#V" n="15" break="no"/>minaret, illud baptisma verum esse non
+          pos<lb ed="#V" n="16" break="no"/>set. Tametsi apostoli, vt in actis aposto.
+          <lb ed="#V" n="17"/>crebro legitur, flamine sancto aspirati, vt
+          <lb ed="#V" n="18"/>nomen Christi celebrarent, in tempus vsi
+          <lb ed="#V" n="19"/>sunt forma baptizandi in nomine Christi,
+          <lb ed="#V" n="20"/>quem vsum iam pridem ecclesia dimisit.
+        </p>
+        <p xml:id="ddsliv-a278wg-d1e259">
+          <lb ed="#V" n="21"/><milestone ed="#V" unit="p" rend="indent"/> Forma veroactionn solennissima est
+          <lb ed="#V" n="22"/>immersio, qua Christi sepultur a
+          comme<lb ed="#V" n="23" break="no"/>- moratur, iuxta verbum Apost. ad Rom. 6.
+          <lb ed="#V" n="24"/>Quicunque baptizati sumus in Christo
+          <lb ed="#V" n="25"/>Iesu, in morte ipsius baptizati sumus.
+          <lb ed="#V" n="26"/>Consepulti enim sumus cum illo per
+          ba<lb ed="#V" n="27" break="no"/>1 ptismum in mortem. Vnde. Chrys. super
+          <lb ed="#V" n="28"/>Ioan. ca. 3. Sicut in quodam sepulchro in
+          <lb ed="#V" n="29"/>aqua submergentibus nobis capita vetus
+          <lb ed="#V" n="30"/>homo sepelitur, &amp; submersus deorsum
+          oc<lb ed="#V" n="31" break="no"/>cultatur, deinde nouus rursus ascendit.
+          <lb ed="#V" n="32"/>Quinuero olim in honorem sanctae
+          Trini<lb ed="#V" n="33" break="no"/>tatis, vsus trinae mersionis fuit
+          celeberri<lb ed="#V" n="34" break="no"/>mus, vt inter canones apostolorum cano.
+          <lb ed="#V" n="35"/>Si quis presbyter. extat. Haec autem forma
+          <lb ed="#V" n="36"/>non est de necessitate, quinuero trinae
+          mer<lb ed="#V" n="37" break="no"/>sionis vsus quam rarissimus est. Caeterum
+          <lb ed="#V" n="38"/>quauis vnica mersio, vbi commode fieri
+          <lb ed="#V" n="39"/>potest, obseruanda sit, tamen iustis de
+          cau<lb ed="#V" n="40" break="no"/>sis nonnunquam licite praetermittitur.
+        </p>
+        <p xml:id="ddsliv-a278wg-d1e307">
+          <lb ed="#V" n="41"/><milestone ed="#V" unit="p" rend="indent"/> Atqui cum authore ad Ephes. 4.
+          Apo<lb ed="#V" n="42" break="no"/>stolo sicut vnica fides, ita &amp; vnicum sit
+          ba<lb ed="#V" n="43" break="no"/>ptisma, haud qua quam illud iterari licet:
+          <lb ed="#V" n="44"/>nam quod vnum est, geminari non debet:
+          <lb ed="#V" n="45"/>vnde qui contrarium sentiunt haeretici sunt,
+          <lb ed="#V" n="46"/>&amp; sacris canonibus aduersi. de consecr.
+          <lb ed="#V" n="47"/>di. a. ca. Rebaptizare. quinimo &amp;
+          Aposto<lb ed="#V" n="48" break="no"/>lorum svmbolo, vbi vnicum confitemur
+          <lb ed="#V" n="49"/>baptisma in remissionem peccatorum.
+        </p>
+        <p xml:id="ddsliv-a278wg-d1e330">
+          <lb ed="#V" n="50"/><milestone ed="#V" unit="p" rend="indent"/> Veruntamen licet vnicum sit baptismi
+          <lb ed="#V" n="51"/>sacramentum, tria tamen hoc nomine
+          deno<cb ed="#V" n="b"/><lb ed="#V" n="52" break="no"/>tantur propterea, quod &amp; baptismus tam
+          san<lb ed="#V" n="53" break="no"/>guinis quam flaminis tacramenti baptismi
+          vi<lb ed="#V" n="54" break="no"/>cem supplent. Nam &amp; more vrium Apoc. 7.
+          <lb ed="#V" n="55"/>illis designatur lotionis verbis. Hi sunt
+          <lb ed="#V" n="56"/>qui venerunt ex magna tribulatione, &amp;
+          <lb ed="#V" n="57"/>lauerunt stolas suas, &amp; dealbauerunt eas
+          <lb ed="#V" n="58"/>in sanguine agni. Et baptismum flaminis
+          <lb ed="#V" n="59"/>insinuauit. Esa. cap. 4. dicens. Si abluerit
+          <lb ed="#V" n="60"/>Dominus sordes filiarum Sion, &amp;
+          sangui<lb ed="#V" n="61" break="no"/>nem Hierusalem lauerit in spiritu iudicin,
+          <lb ed="#V" n="62"/>&amp; spiritu ardotis. Horum aute baptisma
+          <lb ed="#V" n="63"/>tum excellentissimum est sanguinis, iuxta
+          <lb ed="#V" n="64"/>verbum Domini loan. 17. Maiorem hac
+          <lb ed="#V" n="65"/>dilectionem nemo habet, quam vt animam
+          <lb ed="#V" n="66"/>suam ponat quis pro amicis fuis.
+        </p>
+      </div>
+    </body>
+  </text>
+</TEI>
