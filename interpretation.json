@@ -1,9 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-11-30T00:00:00Z",
     "model": "claude-opus-5-5",
-    "prompt_version": "scta-interpretation-ancestors-v1",
+    "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
     "generation_method": "hierarchical",
     "scope": "Ancestor (above-item) nodes from the ddsliv EDF. Currently covers Distinctio 13 (complete), a partial Liber 4 entry and a partial whole-work entry.",
@@ -36,7 +37,7 @@
       "polemica antilutherana"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ddsliv-a2zqs3",
@@ -45,7 +46,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "scta-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-30T00:00:00Z",
       "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
       "source_structure": "/scta-projectfiles/ddsliv.xml"
@@ -65,7 +66,7 @@
       "polemica antilutherana"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ddsliv-a2zc59"
@@ -73,7 +74,7 @@
       "partial": true,
       "coverage": "1 of 51 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "scta-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-30T00:00:00Z",
       "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
       "source_structure": "/scta-projectfiles/ddsliv.xml"
@@ -99,7 +100,7 @@
       "partial": true,
       "coverage": "1 of 1 direct children have interpretations (that child is itself partial)",
       "model": "claude-opus-5-5",
-      "prompt_version": "scta-interpretation-ancestors-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-30T00:00:00Z",
       "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
       "source_structure": "/scta-projectfiles/ddsliv.xml"
