@@ -1,0 +1,108 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-11-30T00:00:00Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "scta-interpretation-ancestors-v1",
+    "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor (above-item) nodes from the ddsliv EDF. Currently covers Distinctio 13 (complete), a partial Liber 4 entry and a partial whole-work entry.",
+    "source_structure": "/scta-projectfiles/ddsliv.xml",
+    "structure_commit": "1759c32c2572fe2623aa9ed41527c99399777fba"
+  },
+  "ddsliv-a2zc59": {
+    "summary": "Distinction 13 of Domingo de Soto's commentary on Book IV of the Sentences turns from the Eucharist as sacrament (d.8-12) to the Eucharist as sacrifice, in a sustained post-Reformation defence of the Mass that follows Aquinas, ST III qq.82-83. The Praeambulum sets the programme: only a priest, acting in Christ's person, consecrates and must himself communicate under both species; unworthy and even heretical priests validly consecrate by the indelible character; the Eucharist, from the Lucan words of institution, is a sacrifice in which the Christ once immolated on the cross is immolated daily as a memorial; and its rite of time, place, vestments and ceremonies is of apostolic origin. Question 1, on the minister, defends against Wyclif and Luther's universal priesthood a hierarchical, sacramental priesthood distinct from the spiritual priesthood of all the just, drawing on Soto's own disputations with Lutherans; treats concelebration (tentatively, only the first to finish the form consecrates), the priest's communion as consummating the sacrifice, the valid but unlawful consecration by sinful, heretical, excommunicated and degraded priests, the greater value of a good priest's Mass (with Scotus's point against Cajetan), the avoidance only of those excommunicated by name (Constance), and the mortal obligation of a priest to celebrate at least a few times a year. Question 2, on the rite and the sacrifice, holds against Wyclif and Luther (De abroganda missa privata) that the Mass is a true sacrifice identical with that of the cross, re-presenting the passion in deed and applying its sufficient merits efficaciously; it places the sacrifice in offering, consecration and especially consumption, analyses its fruits (merit, satisfaction, impetration; ex opere operato and operantis), revises Soto's earlier view on Masses for many and condemns multiple stipends, upholds Sunday Mass as a precept grounded in divine law, and then defends the positive-law solemnity of the Mass (daily celebration and hours, consecrated churches and altars, vestments, the apostolic and silently recited canon, the ceremonies and signs of the cross) against Reformation rejection of ceremonies, ending with a casuistry of defects in celebration. Throughout, Soto identifies Wyclif and Luther as the main adversaries, relies on Clichtove and Netter in the polemic, and among scholastics usually follows Aquinas, weighs Durandus, Paludanus, Scotus and Cajetan, and occasionally corrects his own De iustitia et iure.",
+    "claims": [
+      "Only a priest, acting in the person of Christ by the power of ordination, can consecrate the Eucharist; the Reformers' universal priesthood is heretical.",
+      "Sinful, heretical, excommunicated and degraded priests validly but unlawfully consecrate, because the priestly character is indelible.",
+      "The Mass is a true sacrifice, the same as that of the cross, re-presenting the passion and applying its fruit.",
+      "The sacrifice consists in offering, consecration and consumption; the priest's communion consummates it.",
+      "The fruits of the Mass depend both on the victim offered and on the devotion and state of grace of the offerers; the priest's special application is divided among its beneficiaries.",
+      "Hearing Mass on feasts is commanded under mortal sin, and priests sin mortally if they never celebrate.",
+      "The time, place, vestments, words and ceremonies of the Mass are of positive law, instituted by the Spirit-guided Church from apostolic tradition, and meaningful representations of the passion."
+    ],
+    "concepts": [
+      "sacrificium missae",
+      "minister sacramenti",
+      "in persona Christi",
+      "sacerdotium universale",
+      "character indelebilis",
+      "repraesentatio passionis",
+      "identitas sacrificii",
+      "opus operatum",
+      "fructus missae",
+      "ritus missae",
+      "caeremoniae",
+      "polemica antilutherana"
+    ],
+    "_metadata": {
+      "level": "distinctio",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ddsliv-a2zqs3",
+        "ddsliv-a30kqm",
+        "ddsliv-a31yf4"
+      ],
+      "partial": false,
+      "model": "claude-opus-5-5",
+      "prompt_version": "scta-interpretation-ancestors-v1",
+      "generated_at": "2026-11-30T00:00:00Z",
+      "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
+      "source_structure": "/scta-projectfiles/ddsliv.xml"
+    }
+  },
+  "ddsliv-a0lr6r": {
+    "summary": "Liber 4 of Domingo de Soto's commentary covers the sacraments and the last things across a Prooemium and 50 distinctions. This summary rests only on Distinction 13, 1 of the 51 direct children of the book, and must not be read as a summary of the whole book: Soto's general treatment of the sacraments (d.1), baptism, confirmation, the Eucharist as sacrament (d.8-12), penance, extreme unction, orders, matrimony and the last things are not represented. In the part covered, Soto defends the Eucharist as a sacrifice against Wyclif and Luther: the Mass, offered only by priests acting in Christ's person, is the same sacrifice as the cross, re-presented and applied daily, valid even when offered by sinful or heretical priests, fruitful according to the victim and the offerers' devotion, and surrounded by a rite of positive law and apostolic origin (time, place, vestments, canon, ceremonies) whose meaning he expounds and defends against the Reformers.",
+    "claims": [
+      "In the covered distinction, the Mass is a true sacrifice identical with that of the cross and offered only by ordained priests.",
+      "In the covered distinction, the Reformers' denial of the sacrificial Mass, of the priesthood and of the ceremonies is rejected as heresy."
+    ],
+    "concepts": [
+      "sacramenta",
+      "sacrificium missae",
+      "sacerdotium",
+      "ritus missae",
+      "polemica antilutherana"
+    ],
+    "_metadata": {
+      "level": "liber",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ddsliv-a2zc59"
+      ],
+      "partial": true,
+      "coverage": "1 of 51 direct children have interpretations",
+      "model": "claude-opus-5-5",
+      "prompt_version": "scta-interpretation-ancestors-v1",
+      "generated_at": "2026-11-30T00:00:00Z",
+      "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
+      "source_structure": "/scta-projectfiles/ddsliv.xml"
+    }
+  },
+  "ddsliv": {
+    "summary": "Domingo de Soto's Commentarii in quartum librum Sententiarum, as encoded in this edition, comprises a single book, Book IV of Peter Lombard's Sentences, on the sacraments and the last things. This summary rests only on the partial Liber 4 entry, which in turn rests on a single distinction (d.13, on the minister of the Eucharist and the Mass as sacrifice); it must not be read as a summary of the whole commentary. What is covered shows Soto, writing in the Tridentine period, using Aquinas as his guide to defend the sacrificial character of the Mass, the sacramental priesthood and the Church's liturgical rites against Wyclif and Luther, while engaging Durandus, Scotus, Cajetan and the canonists on disputed questions of sacramental practice.",
+    "claims": [
+      "In the covered part, the Mass is defended as a true sacrifice offered by ordained priests against the Reformers."
+    ],
+    "concepts": [
+      "sacramenta",
+      "sacrificium missae",
+      "sacerdotium",
+      "polemica antilutherana"
+    ],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "ddsliv-a0lr6r"
+      ],
+      "partial": true,
+      "coverage": "1 of 1 direct children have interpretations (that child is itself partial)",
+      "model": "claude-opus-5-5",
+      "prompt_version": "scta-interpretation-ancestors-v1",
+      "generated_at": "2026-11-30T00:00:00Z",
+      "source_commit": "b513a82d2d6d149082e073c488f3852e9c7545be",
+      "source_structure": "/scta-projectfiles/ddsliv.xml"
+    }
+  }
+}
